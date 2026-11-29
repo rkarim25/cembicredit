@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "id": "ardshinbank",
+    "name": "Ardshinbank CJSC",
+    "ticker": "ARDSHIN",
+    "country": "Armenia",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "Ardshinbank $600m 6.600% Jan-31 (XS3239201414)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ardshinbank_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-81a2-a7ed-c7d6a82dbf89",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ardshinbank_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "AMD",
+    "provenance": "Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AMD",
+      "source": "Ardshinbank FY24 Audited IFRS",
+      "assets": 2299792.0,
+      "loans": 1123747.0,
+      "equity": 197019.0,
+      "net_profit": 133000.0,
+      "car_pct": 22.2,
+      "cet1_pct": 21.2,
+      "observations": "FY24 assets AMD 2.30trn ($5.80bn); net loans AMD 1.12trn; equity AMD 197.0bn; net profit ~AMD 133bn; CBA CAR 22.2%, T1 21.2%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AMD",
+      "source": "Ardshinbank FY25 Audited IFRS",
+      "assets": 2670358.0,
+      "loans": 1464143.0,
+      "equity": 444395.0,
+      "net_profit": 137000.0,
+      "car_pct": 22.6,
+      "observations": "FY25 assets AMD 2.67trn (~$7.0bn); net loans AMD 1.46trn; equity AMD 444.4bn (~$1.1bn); net profit AMD 137bn ($354m); CAR 22.6%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AMD",
+      "source": "Ardshinbank 9M 2026 IFRS Filing",
+      "assets": 2870000.0,
+      "loans": 1670000.0,
+      "observations": "9M26 assets ~AMD 2.87trn; net loans ~AMD 1.67trn; cash & equivalents AMD 325.5bn-449bn."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Ardshinbank $600m 6.600% Jan-31",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "6.600%",
+      "maturity": "2031-01-22",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3239201414"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031_plus": 600.0,
+    "total_outstanding_usd_m": 600.0,
+    "source": "Ardshinbank Jan-26 Eurobond Prospectus"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight / Armenia's #1 Bank with 22.6% CAR & Positive Outlooks (BB-/Ba3 Pos)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurobond ($2.1bn book) anchor credit against regional geopolitical tail risk."
+    },
+    "positives": [
+      "Dominant #1 Armenian banking franchise with AMD 444.4bn equity (~$1.1bn) and 22.6% CBA CAR.",
+      "Dual Positive rating outlooks from Fitch (BB- Pos) and Moody's (Ba3 Pos) mirroring Armenian macro resilience.",
+      "Landmark $600m 6.60% Jan-31 Eurobond (XS3239201414) eliminates near-term wholesale refinancing walls."
+    ],
+    "negatives": [
+      "Elevated single-country Armenian macroeconomic and regional geopolitical sensitivity.",
+      "Potential normalization of exceptional 2022–2025 Russia-relocation FX/fee windfall revenues.",
+      "High asset growth (loans +48% from FY24 to 9M26) requires seasoning discipline."
+    ],
+    "background": "Ardshinbank CJSC is Armenia's largest bank by assets, loans, and equity, serving corporate, SME, retail, and treasury segments after integrating HSBC Bank Armenia.",
+    "recent_drivers": [
+      {
+        "date": "Jan 2026",
+        "driver": "Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book)",
+        "impact": "Deeply extended funding duration and diversified international investor base."
+      },
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn",
+        "impact": "Continued core credit growth backed by AMD 325bn+ cash liquidity."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 audited IFRS report & Fitch/Moody's Positive outlook review",
+        "credit_impact": "Potential BB/Ba2 upgrade trigger"
+      },
+      {
+        "date": "22-Jan-31",
+        "event": "Ardshinbank $600m 6.60% Eurobond maturity (XS3239201414)",
+        "credit_impact": "Sole benchmark USD maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & Liquidity Buffers",
+      "management_target": "Maintain CBA CAR >18% and high FX liquidity",
+      "current_runrate": "CAR ~22.6%, cash AMD 325.5bn+",
+      "tracking_status": "Beating",
+      "variance_analysis": "Substantial equity accretion from FY25/26 profits",
+      "last_guided_source": "Ardshinbank 2026 Filings",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.ardshinbank.am/en/investors",
+    "days_to_earnings": 106
+  },
+  "management_questions": [
+    {
+      "question": "What share of 9M26 net income and net fees still comes from non-resident FX and payment flows?",
+      "focus_area": "Earnings Normalization",
+      "relevance": "Sustainability of ROE"
+    },
+    {
+      "question": "How has HSBC Armenia integration performed on corporate asset quality and cost synergies?",
+      "focus_area": "Integration",
+      "relevance": "NPL and CIR trajectory"
+    },
+    {
+      "question": "What is the current Stage 3 NPL ratio and coverage at 9M26?",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit loss buffer"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ardshinbank",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings",
+      "note": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurobond ($2.1bn book) anchor credit against regional geopolitical tail risk."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings)",
+      "source": "Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings",
+      "summary": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurobond ($2.1bn book) anchor credit against regional geopolitical tail risk."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (National Central Bank)",
+      "covenant_threshold": "min 12.0% (Basel III)",
+      "actual_current": "22.6% (FY25/26 CBA)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% CET1",
+      "actual_current": "21.2% Tier 1 (CBA)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">180% (CBA Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under National Central Bank prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Ardshinbank IFI Credit Lines & $600m Eurobond Liquidity Pool",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and National Central Bank prudential liquidity compliance."
+  }
+}

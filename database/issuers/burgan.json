@@ -234,6 +234,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "A+ (Fitch) / BBB+ (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -271,5 +284,47 @@
       "source": "financials built 23-Nov-26 from Burgan Bank FY2025 & 9M 2026 Boursa Kuwait filings (Nov-26); quotes await [BBG] capture",
       "summary": "9M26 assets KWD 9.4bn, deposits KWD 5.5bn (+6%), loans KWD 5.1bn (+8%), NPAT KWD 22m (Turkey IAS 29 drag), CoR 50bp. $500m 2.75% T2 Dec-31 (XS2265369491) & $500m 5.7492% Perp AT1 (XS2019231823)."
     }
-  ]
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Central Bank of Kuwait (CBK))",
+      "covenant_threshold": "min 13.0% (+ D-SIB 0.5%-2.0%)",
+      "actual_current": "~17.5% (9M26)",
+      "headroom": "Maintains solid regulatory capital buffer above supervisory minimum",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 9.5% (+ D-SIB)",
+      "actual_current": "~12.8% (CET1)",
+      "headroom": "Adequate loss-absorbing CET1 headroom above AT1/T2 PONV triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">135% (CBK Compliant)",
+      "headroom": "Substantial HQLA & core deposit funding liquidity surplus",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 15.0% capital base",
+      "actual_current": "Compliant",
+      "headroom": "Monitored under Central Bank of Kuwait (CBK) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / AT1 / Tier 2 statutory PONV & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$650M GCC Syndicated & Bilateral Liquidity Lines",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per Syndicated / IFI / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Kuwait (CBK) prudential compliance."
+  }
 }

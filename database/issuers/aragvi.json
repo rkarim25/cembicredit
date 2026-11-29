@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -1546,6 +1546,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "CCC- (S&P, Nov-26) / C (Fitch, Nov-26)",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1707,14 +1720,14 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)",
       "target_price": null,
       "current_price": 89.0,
       "ytm": 12.15,
       "spread_bp": 780,
-      "summary": "In Nov-26 Aragvi missed an initial coupon, entered its 10-day grace period, and launched a consent solicitation to postpone ~$44m of coupon payments on its 11.125% 2029 and 12.75% 2031 notes until March 2027. S&P downgraded Aragvi to CCC- and Fitch to C, warning of imminent default or distressed exchange if consent fails."
+      "summary": "Aragvi/Trans-Oil missed its 20-Nov coupon on the EUR 450m 2029 notes and negotiated an emergency deferral package moving the deferral deadline forward to late Feb-27 while conceding strict creditor covenants: a $1.342bn total debt cap, suspension of dividend/RP baskets, and mandatory monthly rolling cash-flow forecasts. Fitch cut to 'C' and S&P placed 'CCC-' on CreditWatch Negative."
     },
     "positives": [
       "Strategic Black Sea / Danube grain and oilseed origination and port export infrastructure (Giurgiulesti, Reni, Chornomorsk).",
@@ -1732,6 +1745,16 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026)",
+        "impact": "Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative."
+      },
+      {
+        "date": "Nov 2026",
+        "driver": "Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026)",
+        "impact": "Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative."
+      },
       "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD).",
       "Nov-26: Launched consent solicitation to defer ~$44m coupons to Mar-27 after missing payment; S&P cut to CCC-, Fitch to C.",
       "Nov 2026: S&P downgraded Aragvi to B- with Negative outlook citing weakened cash flow, ~$165M EBITDA vs ~$148M financing charges, and covenant waivers.",
@@ -1740,18 +1763,24 @@
     ],
     "catalysts": [
       {
-        "date": "H1 2027",
-        "event": "$247M PXF Extension to Jun-27 & $400M RCF Closing",
-        "impact": "Essential to avoid working-capital squeeze ahead of 2027 harvest purchases."
+        "date": "30-Nov-26",
+        "event": "Grace period & consent solicitation voting deadline on EUR 450m 2029 / $300m 2031 notes (~$44m coupon deferral)",
+        "credit_impact": "Critical binary default/deferral event"
       },
       {
-        "date": "Semi-Annual",
-        "event": "11.125% 2029 Eurobond Coupon Payments",
-        "impact": "Immediate liquidity test given ~1.1x EBITDA/fixed-charge coverage."
+        "date": "Late Feb-27",
+        "event": "Revised deferred coupon payment deadline under emergency creditor package",
+        "credit_impact": "Tests working capital release post-harvest"
       }
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Emergency Coupon Deferral Package & Strict Debt Cap Concessions",
+      "source": "Fitch Ratings / S&P Global / Market Disclosures (Nov-26)",
+      "summary": "Trans-Oil negotiated an emergency deferral package pushing the deferred coupon deadline to late Feb-27 in exchange for a $1.342bn debt cap, RP/dividend freeze, and monthly rolling cash-flow forecasts. Fitch at C, S&P CCC- CreditWatch Neg."
+    },
     {
       "date": "2026-11-28",
       "title": "20-30 Nov 26 Grace Period & Consent Mechanics (0.75% Fee, \u20ac450m/29 & $300m/31)",

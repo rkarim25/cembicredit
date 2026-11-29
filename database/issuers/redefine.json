@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "id": "redefine",
+    "name": "Redefine Properties Limited",
+    "ticker": "RDF",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Real Estate",
+    "type": "corporate",
+    "rating": "Ba2 Stable (Moody's) / Aa2.za",
+    "tier": "High Yield",
+    "benchmark_bond": "Redefine DMTN Senior Unsecured Notes (ZAG000190075)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Redefine_Properties_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8191-a2ac-f683859554af",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Redefine_Properties_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Redefine FY25 JSE Annual Report (Aug-25)",
+      "revenue": 11007.0,
+      "calculated_ebitda": 8387.0,
+      "reported_ebitda": 8387.0,
+      "ebitda": 8387.0,
+      "ebitda_margin_pct": 76.2,
+      "gross_debt": 42000.0,
+      "net_debt": 40500.0,
+      "net_leverage": 4.83,
+      "interest_coverage": 2.4,
+      "observations": "FY25 (ended Aug-25) revenue ZAR 11.01bn; NOP margin 76.2%; distributable income ZAR 3.6bn; LTV 40.6%; cash+undrawn ZAR 6.7bn; portfolio ZAR 103.2bn."
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Redefine FY26 JSE Audited Results (Ended 31-Aug-26)",
+      "revenue": 11297.0,
+      "calculated_ebitda": 8699.0,
+      "reported_ebitda": 8699.0,
+      "ebitda": 8699.0,
+      "ebitda_margin_pct": 77.0,
+      "capex": 1900.0,
+      "gross_debt": 42500.0,
+      "net_debt": 39600.0,
+      "net_leverage": 4.55,
+      "interest_coverage": 2.6,
+      "observations": "FY26 (ended Aug-26) revenue ZAR 11.30bn (+2.6%); NOP margin 77.0%; distributable income ZAR 3.9bn (+7.5%); SA REIT LTV improved to 38.8%; cash+undrawn ZAR 7.3bn; portfolio ZAR 102.1bn."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Redefine ZAR DMTN Senior Unsecured Notes",
+      "instrument_type": "Domestic MTN Notes",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "JIBAR + 135-175 bps",
+      "maturity": "2027-2030",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "Incl. ZAG000190075 Sep-27"
+    },
+    {
+      "tranche_name": "SA & Polish (EPP) Bank Term & Secured Facilities",
+      "instrument_type": "Secured / Syndicated Bank Debt",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 1700.0,
+      "coupon": "JIBAR/EURIBOR Floating",
+      "maturity": "2027-2031",
+      "seniority": "Secured / OpCo",
+      "governing_law": "SA / Polish Law"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 550.0,
+    "2028": 500.0,
+    "2029": 450.0,
+    "2030": 400.0,
+    "2031_plus": 300.0,
+    "total_outstanding_usd_m": 2350.0,
+    "source": "Redefine FY26 Results"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "38.8% LTV (~2.6x Asset Coverage)",
+    "restructuring_framework": "South African Companies Act Business Rescue",
+    "thesis": "ZAR 102.1bn diversified South African & Polish (EPP) commercial property portfolio at 38.8% LTV and 77.0% NOP margin provides strong 2.5x+ hard asset backing, though senior unsecured bondholders sit behind OpCo property-level secured debt."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Group LTV ceiling 50.0%-55.0% (actual 38.8% FY26) and ICR min 1.75x-2.0x (actual ~2.6x)",
+    "restricted_payments_covenant": "SA REIT 75%+ distributable income payout rule",
+    "change_of_control_put": "Standard JSE DMTN CoC provisions",
+    "negative_pledge": "Unencumbered asset pool ratio tests"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Redefine Committed Revolving & DMTN Liquidity Buffer",
+    "total_committed_capacity_usd_m": 405.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 405.0,
+    "drawn_margin": "JIBAR + 155 bps",
+    "undrawn_commitment_fee": "40 bps",
+    "maturity": "2028-08-31",
+    "syndicate_banks": "Major South African Banks",
+    "rcf_financial_covenants": "LTV <=50% (38.8%) & ICR >=2.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Neutral / Deleveraging South Africa & Poland Commercial REIT (Ba2/Aa2.za)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Redefine Properties closed FY26 (31-Aug-26) with ZAR 11.30bn revenue (+2.6%), 77.0% NOP margin, +7.5% distributable income growth (ZAR 3.9bn), and ZAR 7.3bn cash plus undrawn liquidity. Crucially, SA REIT LTV improved 180 bps to 38.8% (portfolio ZAR 102.1bn), strengthening Moody's 'Ba2' Stable cushion despite structural subordination to property-level secured debt."
+    },
+    "positives": [
+      "LTV reduced by 180 bps to 38.8% at FY26 alongside ZAR 7.3bn cash & undrawn facilities.",
+      "77.0% net operating profit margin and +7.5% distributable income growth (ZAR 3.9bn).",
+      "Geographic and asset diversification across South Africa (retail, office, industrial) and Poland (EPP retail + self-storage)."
+    ],
+    "negatives": [
+      "Structural subordination of unsecured DMTN noteholders behind secured asset-level SA and Polish EUR bank debt.",
+      "South African commercial office vacancy headwinds and high JIBAR/EURIBOR interest expense.",
+      "Predominantly domestic ZAR DMTN funding rather than liquid USD Eurobonds."
+    ],
+    "background": "Listed on the JSE (RDF), Redefine Properties is one of South Africa's largest diversified REITs managing ZAR 102.1bn of retail, office, industrial, and logistics assets across South Africa and Poland (EPP).",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%",
+        "impact": "Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics."
+      },
+      {
+        "date": "2026",
+        "driver": "South Africa Sovereign Improvement & Rate Easing Cycle",
+        "impact": "Gradual tailwind to property cap rates and domestic interest coverage."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "May-27",
+        "event": "H1 FY27 interim results (period ending Feb-27)",
+        "credit_impact": "Tracks SA office reversions and LTV <38%"
+      },
+      {
+        "date": "Sep-27",
+        "event": "DMTN ZAG000190075 maturity & 2027 bank refinancings",
+        "credit_impact": "Routine ZAR DMTN rollover"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "SA REIT LTV & Margin",
+      "management_target": "LTV 38%-40% band with >76% NOP margin",
+      "current_runrate": "FY26 LTV 38.8%, NOP margin 77.0%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Disciplined ZAR 1.9bn capex and asset recycling",
+      "last_guided_source": "Redefine FY26 Results",
+      "last_verified_period": "FY26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-05-05",
+    "period_reporting": "H1 FY27",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.redefine.co.za/investors/",
+    "days_to_earnings": 157
+  },
+  "management_questions": [
+    {
+      "question": "What percentage of the ZAR 102.1bn property portfolio remains unencumbered to support senior unsecured DMTN holders?",
+      "focus_area": "Structural Subordination",
+      "relevance": "Unsecured recovery"
+    },
+    {
+      "question": "How are Polish EPP retail yields and EUR debt hedging performing heading into FY27?",
+      "focus_area": "Poland / EPP",
+      "relevance": "Hard-currency cash flow"
+    },
+    {
+      "question": "What is the weighted-average cost of debt and hedge ratio across ZAR and EUR debt?",
+      "focus_area": "Interest Coverage",
+      "relevance": "Distributable cash"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "redefine",
+      "sector": "Real Estate",
+      "topic": "Filings & Credit Assessment",
+      "source": "Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings",
+      "note": "Redefine Properties closed FY26 (31-Aug-26) with ZAR 11.30bn revenue (+2.6%), 77.0% NOP margin, +7.5% distributable income growth (ZAR 3.9bn), and ZAR 7.3bn cash plus undrawn liquidity. Crucially, SA REIT LTV improved 180 bps to 38.8% (portfolio ZAR 102.1bn), strengthening Moody's 'Ba2' Stable cushion despite structural subordination to property-level secured debt."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings)",
+      "source": "Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings",
+      "summary": "Redefine Properties closed FY26 (31-Aug-26) with ZAR 11.30bn revenue (+2.6%), 77.0% NOP margin, +7.5% distributable income growth (ZAR 3.9bn), and ZAR 7.3bn cash plus undrawn liquidity. Crucially, SA REIT LTV improved 180 bps to 38.8% (portfolio ZAR 102.1bn), strengthening Moody's 'Ba2' Stable cushion despite structural subordination to property-level secured debt."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Ba2 Stable (Moody's) / Aa2.za",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

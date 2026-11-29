@@ -218,6 +218,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -255,5 +268,47 @@
       "source": "financials built 23-Nov-26 from Nedbank FY2025 & H1 2026 financial filings (2026); quotes await [BBG] capture",
       "summary": "H126 assets ~R1.56tn, loans R1,010bn (+7%), deposits R1,250bn (+7%), CET1 12.6%, Stage 3 1.49% (vs 1.81%), CLR 95bp. Fitch affirmed BB Stable (Oct-26); Moody's Ba2 Stable / opco Baa3 Pos."
     }
-  ]
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (South African Reserve Bank (SARB PA))",
+      "covenant_threshold": "min 12.5% (incl. CCB & D-SIB)",
+      "actual_current": "~15.6% (H126)",
+      "headroom": "Maintains solid regulatory capital buffer above supervisory minimum",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 9.5% (incl. CCB & Pillar 2A)",
+      "actual_current": "13.3% (H126 CET1)",
+      "headroom": "Adequate loss-absorbing CET1 headroom above AT1/T2 PONV triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": "129.0% (H126)",
+      "headroom": "Substantial HQLA & core deposit funding liquidity surplus",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Monitored under South African Reserve Bank (SARB PA) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / AT1 / Tier 2 statutory PONV & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$1.0B International Syndicated & SARB Repo Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per Syndicated / IFI / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
+    "rcf_financial_covenants": "CAR, CET1, LCR and South African Reserve Bank (SARB PA) prudential compliance."
+  }
 }

@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "id": "inpost",
+    "name": "InPost S.A.",
+    "ticker": "INPOST",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Industrials",
+    "type": "corporate",
+    "rating": "BB+ Stable (Fitch) / BB (S&P)",
+    "tier": "High Yield",
+    "benchmark_bond": "InPost EUR 850m 4.000% Apr-31 (XS3176794595)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "InPost_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8102-a7c5-ccd43f70a036",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/InPost_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "InPost FY24/FY25 Annual Reports & H1 2026 Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "InPost FY24 Annual Report",
+      "revenue": 10920.0,
+      "calculated_ebitda": 3600.0,
+      "reported_ebitda": 3600.0,
+      "ebitda": 3600.0,
+      "ebitda_margin_pct": 33.0,
+      "fcf": 1000.0,
+      "cash": 762.0,
+      "net_debt": 6840.0,
+      "net_leverage": 1.9,
+      "interest_coverage": 6.5,
+      "observations": "FY24 revenue PLN 10.92bn (+23.5% YoY); Adj. EBITDA PLN 3.60bn (+33.5%); net leverage 1.9x; cash PLN 762m."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "InPost FY25 Annual Report",
+      "revenue": 14710.0,
+      "calculated_ebitda": 4100.0,
+      "reported_ebitda": 4100.0,
+      "ebitda": 4100.0,
+      "ebitda_margin_pct": 27.9,
+      "cash": 944.1,
+      "net_debt": 10250.0,
+      "net_leverage": 2.5,
+      "interest_coverage": 5.5,
+      "observations": "FY25 revenue PLN 14.71bn (EUR 3.47bn, +34.7% YoY); Adj. EBITDA EUR 967.3m (~PLN 4.10bn); net leverage 2.5x; cash PLN 944.1m."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "InPost Q1/Q2 2026 Filings",
+      "revenue": 8200.0,
+      "capex": 864.0,
+      "fcf": -300.0,
+      "net_leverage": 2.5,
+      "observations": "Q126 rev PLN 3.9bn (+31% YoY), capex PLN 360m, FCF -PLN 410m; Q226 capex PLN 504m; network >68,000 APMs; net leverage 2.5x."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "InPost EUR 850m 4.000% Apr-31",
+      "instrument_type": "Senior Unsecured Notes",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 920.0,
+      "coupon": "4.000%",
+      "maturity": "2031-04-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3176794595 (RegS) / XS3176794678 (144A)"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 400.0,
+    "2029": 400.0,
+    "2030": 0.0,
+    "2031_plus": 920.0,
+    "total_outstanding_usd_m": 1720.0,
+    "source": "InPost Bond & Bank Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 65.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 65.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "7.0x EV/EBITDA",
+    "restructuring_framework": "Dutch/Polish Cross-Border Restructuring",
+    "thesis": "Market-leading automated parcel locker (APM) platform (>68,000 APMs) with dominant Polish cash-cow EBITDA and moderate 2.5x net leverage; solid asset/network value supports senior unsecured recovery."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Senior notes incurrence & RCF maintenance net leverage <=3.5x (actual 2.5x)",
+    "restricted_payments_covenant": "RP basket governed by leverage & FCF tests",
+    "change_of_control_put": "101% CoC put on EUR 850m 2031 notes",
+    "negative_pledge": "Standard HY senior notes negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "InPost Syndicated Revolving Credit & Term Bank Facilities",
+    "total_committed_capacity_usd_m": 650.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 500.0,
+    "drawn_margin": "EURIBOR/WIBOR + 175 bps",
+    "undrawn_commitment_fee": "60 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "European Commercial Banks",
+    "rcf_financial_covenants": "Max Net Leverage 3.5x (actual 2.5x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight BB+ / Rising-Star CEE E-Commerce Logistics Leader (BB+/BB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
+    },
+    "positives": [
+      "Dominant Polish APM out-of-home delivery moat funding European expansion with ~28%-33% group EBITDA margins.",
+      "Moderate 2.5x net leverage and cleared near-term bond wall after Sep-25 EUR 850m 2031 notes redeemed 2027s.",
+      "Fitch 'BB+' Stable rating on double-digit volume growth (>50% international revenue share)."
+    ],
+    "negatives": [
+      "Front-loaded international APM deployment capex (PLN 864m in H126) drove negative Q126 group FCF (-PLN 410m).",
+      "UK & Ireland segment transformation/integration costs (Yodel/Menzies) compressing consolidated margins vs Poland.",
+      "Private equity / consortium ownership dynamics could create event risk around leverage targets."
+    ],
+    "background": "Headquartered in Luxembourg with core operations in Poland, UK, France, Italy, and Iberia, InPost operates Europe's largest automated parcel machine network (>68,000 lockers).",
+    "recent_drivers": [
+      {
+        "date": "2026",
+        "driver": "H126 Scaling: >68,000 APMs, 2.5x Net Leverage, Elevated Capex",
+        "impact": "Q126 rev +31% YoY while PLN 864m H1 capex and UK transformation weighed on short-term FCF."
+      },
+      {
+        "date": "Sep 2025",
+        "driver": "EUR 850m 4.00% Apr-31 Senior Notes Refinanced EUR 490m 2027 Notes",
+        "impact": "Extended debt maturity profile and simplified capital structure."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 annual report & UK EBITDA break-even milestone check",
+        "credit_impact": "Key catalyst for Fitch BBB- upgrade trajectory"
+      },
+      {
+        "date": "01-Apr-31",
+        "event": "InPost EUR 850m 4.00% Senior Notes maturity (XS3176794595)",
+        "credit_impact": "Main benchmark bond maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Leverage & Capex",
+      "management_target": "Keep net leverage ~2.0x-2.5x while expanding international APMs",
+      "current_runrate": "2.5x at Q226",
+      "tracking_status": "On Track",
+      "variance_analysis": "Polish EBITDA growth offsetting UK integration costs",
+      "last_guided_source": "InPost Q226 Release",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-26",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://inpost.eu/investors",
+    "days_to_earnings": 117
+  },
+  "management_questions": [
+    {
+      "question": "When will UK & Ireland operations reach sustained positive EBITDA and FCF post-Yodel integration?",
+      "focus_area": "UK Turnaround",
+      "relevance": "Consolidated margin expansion"
+    },
+    {
+      "question": "What is the 2027 capex envelope once the 68,000+ APM rollout matures?",
+      "focus_area": "FCF Inflection",
+      "relevance": "Deleveraging pace"
+    },
+    {
+      "question": "Are any consortium/sponsor stake transactions under review that could alter leverage policy?",
+      "focus_area": "Event Risk",
+      "relevance": "BB+ rating stability"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "inpost",
+      "sector": "Industrials",
+      "topic": "Filings & Credit Assessment",
+      "source": "InPost FY24/FY25 Annual Reports & H1 2026 Filings",
+      "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (InPost FY24/FY25 Annual Reports & H1 2026 Filings)",
+      "source": "InPost FY24/FY25 Annual Reports & H1 2026 Filings",
+      "summary": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB+ Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 3600.0,
+      "fcf": 1000.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

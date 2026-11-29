@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "id": "mbank",
+    "name": "mBank S.A.",
+    "ticker": "MBK",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "mBank EUR 500m Green Senior Non-Preferred Sep-30 (XS2907137736)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "mBank_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/mBank_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "PLN",
+    "provenance": "mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "mBank FY24 Annual Report",
+      "assets": 245960.0,
+      "loans": 121420.0,
+      "deposits": 200810.0,
+      "equity": 17770.0,
+      "net_profit": 2243.0,
+      "roe_pct": 17.0,
+      "observations": "FY24 assets PLN 245.96bn; net loans PLN 121.42bn; deposits PLN 200.81bn; equity PLN 17.77bn; net profit PLN 2.24bn; ROTE 17.0% despite >PLN 4.3bn CHF legal provisions."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "mBank FY25 Annual Report",
+      "assets": 280250.0,
+      "loans": 133220.0,
+      "deposits": 229150.0,
+      "equity": 21410.0,
+      "net_profit": 3544.0,
+      "roe_pct": 20.8,
+      "observations": "FY25 record net profit PLN 3.54bn (+58% YoY); assets PLN 280.25bn (+16.2%); net loans PLN 133.22bn; deposits PLN 229.15bn; ROTE 20.8%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "mBank 9M 2026 WSE Filing (Oct-26)",
+      "assets": 305000.0,
+      "loans": 164400.0,
+      "deposits": 254700.0,
+      "net_profit": 3098.0,
+      "npl_pct": 2.9,
+      "roe_pct": 21.3,
+      "observations": "9M26 net profit PLN 3,098m (+23.8% YoY; Q3 record PLN 1,085m); gross loans PLN 164.4bn (+17.7% YoY); deposits PLN 254.7bn (+19.0%); NPL 2.9%; 9M ROTE 21.3%; CET1 +330 bps over KNF req."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "mBank EUR 500m Green Bond Sep-30",
+      "instrument_type": "Senior Non-Preferred / MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "Green EMTN",
+      "maturity": "2030-09-30",
+      "seniority": "Senior Non-Preferred",
+      "governing_law": "German/Polish Law",
+      "observation": "XS2907137736"
+    },
+    {
+      "tranche_name": "mBank EUR 500m Green Bond Mar-32",
+      "instrument_type": "Senior Non-Preferred / MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "Green EMTN",
+      "maturity": "2032-03-31",
+      "seniority": "Senior Non-Preferred",
+      "governing_law": "German/Polish Law",
+      "observation": "XS3244863729"
+    },
+    {
+      "tranche_name": "mBank EUR 750m Green Bond May-33",
+      "instrument_type": "Senior Non-Preferred / MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "Green EMTN",
+      "maturity": "2033-05-31",
+      "seniority": "Senior Non-Preferred",
+      "governing_law": "German/Polish Law",
+      "observation": "Issued mid-2026"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 540.0,
+    "2031_plus": 1350.0,
+    "total_outstanding_usd_m": 1890.0,
+    "source": "mBank Investor Relations"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight Core CEE / Post-CHF Inflection & 21.3% ROTE Polish Digital Leader",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Green MREL issuance (Sep-30, Mar-32, May-33) underpin strong IG credit momentum."
+    },
+    "positives": [
+      "Record earnings trajectory (9M26 net profit PLN 3,098m, +23.8% YoY; 21.3% ROTE) as CHF mortgage legal costs fade.",
+      "Deposit-rich balance sheet (PLN 254.7bn deposits vs PLN 164.4bn gross loans; ~64.5% LDR) and clean 2.9% NPL ratio.",
+      "330 bps CET1 headroom over KNF supervisory requirements and Commerzbank AG strategic parentage."
+    ],
+    "negatives": [
+      "Residual tail sensitivity to Polish banking tax, credit-holiday extensions, or EU CJEU consumer mortgage rulings.",
+      "EUR MREL senior non-preferred structure sits below senior preferred deposits in EU BRRD resolution.",
+      "Commerzbank M&A dynamics (UniCredit stake) create longer-term strategic ownership overhang."
+    ],
+    "background": "mBank S.A. is Poland's fifth-largest bank and leading digital franchise, majority owned by Commerzbank AG, issuing benchmark EUR Green MREL bonds on Luxembourg Stock Exchange.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: Record Q3 Profit PLN 1,085m, 9M Profit PLN 3,098m (+23.8% YoY)",
+        "impact": "Strong loan (+17.7%) and deposit (+19.0%) expansion with NPL improving to 2.9%."
+      },
+      {
+        "date": "Mid-2026",
+        "driver": "EUR 750m May-2033 Green Bond Issuance",
+        "impact": "Pre-funded MREL requirements and extended debt profile into 2033."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 WSE results & residual CHF litigation provision closure check",
+        "credit_impact": "Confirms full exit from CHF drag"
+      },
+      {
+        "date": "Sep-30",
+        "event": "mBank EUR 500m Green Bond maturity (XS2907137736)",
+        "credit_impact": "Next benchmark EUR MREL bond"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "ROTE & Asset Quality",
+      "management_target": "Sustain ROTE >18% with NPL <3.5%",
+      "current_runrate": "9M26 ROTE 21.3%, NPL 2.9%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Fading legal charges unlocked core earnings power",
+      "last_guided_source": "mBank 9M26 WSE Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-06",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.mbank.pl/en/investor-relations/",
+    "days_to_earnings": 69
+  },
+  "management_questions": [
+    {
+      "question": "What remaining unprovided CHF mortgage litigation exposure exists as of Q3 2026?",
+      "focus_area": "Legal Risk",
+      "relevance": "Clean earnings run-rate"
+    },
+    {
+      "question": "What is mBank's exact MREL ratio and remaining 2027 EUR issuance need?",
+      "focus_area": "MREL Supply",
+      "relevance": "Spread technicals"
+    },
+    {
+      "question": "How sensitive is 2027 NII to NBP policy rate cuts?",
+      "focus_area": "Margin Sensitivity",
+      "relevance": "Earnings durability"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "mbank",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings",
+      "note": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Green MREL issuance (Sep-30, Mar-32, May-33) underpin strong IG credit momentum."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings)",
+      "source": "mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings",
+      "summary": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Green MREL issuance (Sep-30, Mar-32, May-33) underpin strong IG credit momentum."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Polish FSA (KNF) / EU CRR)",
+      "covenant_threshold": "min 12.5%-14.5% (SREP + buffers)",
+      "actual_current": ">17.5% (KNF Compliant)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5%-10.5% CET1",
+      "actual_current": "+330 bps surplus over KNF min (9M26)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">180% (KNF Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under Polish FSA (KNF) / EU CRR prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "mBank EUR Green EMTN MREL Programme & NBP Liquidity Window",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Polish FSA (KNF) / EU CRR prudential liquidity compliance."
+  }
+}

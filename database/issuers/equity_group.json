@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "id": "equity_group",
+    "name": "Equity Group Holdings Plc",
+    "ticker": "EQTY",
+    "country": "Kenya",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+    "tier": "High Yield",
+    "benchmark_bond": "Equity Group DFI Tier 2 & Multilateral Facilities",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Equity_Group_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8131-ab4f-d6bd653d028b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Equity_Group_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KES",
+    "provenance": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KES",
+      "source": "Equity Group FY24 NSE Annual Report",
+      "assets": 1820000.0,
+      "loans": 840000.0,
+      "deposits": 1335000.0,
+      "net_profit": 48800.0,
+      "npl_pct": 12.2,
+      "observations": "FY24 assets ~KES 1.82trn; net loans ~KES 840bn; deposits ~KES 1.34trn; PAT KES 48.8bn; NPL 12.2%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KES",
+      "source": "Equity Group FY25 NSE Annual Report",
+      "assets": 1970000.0,
+      "loans": 882500.0,
+      "deposits": 1460000.0,
+      "net_profit": 75500.0,
+      "npl_pct": 13.0,
+      "observations": "FY25 assets KES 1.97trn (+9% YoY); net loans KES 882.5bn (+8%); deposits KES 1.46trn (+4%); PAT surged 55% to KES 75.5bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KES",
+      "source": "Equity Group 9M 2026 NSE Filing (Nov-26)",
+      "assets": 2150000.0,
+      "loans": 1010000.0,
+      "deposits": 1580000.0,
+      "net_profit": 71500.0,
+      "npl_pct": 9.3,
+      "observations": "9M26 assets crossed KES 2.15trn (+18% YoY; >55% regional subsidiaries); net loans KES 1.01trn (+17%); deposits KES 1.58trn (+19%); PAT KES 71.5bn (+32% YoY); NPL dropped to 9.3% w/ 71% coverage."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Equity Group DFI Tier 2 & Senior Facilities (IFC/AfDB/EIB)",
+      "instrument_type": "DFI Term & Subordinated Debt",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "SOFR-linked",
+      "maturity": "2028-2031",
+      "seniority": "Senior / Tier 2",
+      "governing_law": "English / Kenyan Law"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 50.0,
+    "2027": 120.0,
+    "2028": 180.0,
+    "2029": 150.0,
+    "2030": 150.0,
+    "2031_plus": 0.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "Equity Group Annual Report"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight East African Banking Leader / Regional Diversification & 9.3% NPL Drop (B/B3)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Equity Group is East/Central Africa's largest commercial banking franchise (KES 2.15trn assets at 9M26; >55% outside Kenya across DRC, Uganda, Tanzania, Rwanda). 9M26 PAT jumped 32% YoY to KES 71.5bn while NPLs improved sharply from 12.1% to 9.3% (71% coverage) and deposits (KES 1.58trn) provide a low 63.9% LDR."
+    },
+    "positives": [
+      "Regional diversification (>55% of KES 2.15trn assets outside Kenya, led by Equity BCDC in DRC) buffers single-sovereign risk.",
+      "Sharp asset quality turnaround: 9M26 NPL compressed to 9.3% (from 12.1% 9M25) with 71% coverage.",
+      "Abundant deposit liquidity (63.9% LDR; KES 1.58trn deposits) and Moody's upgrade to B3 Stable."
+    ],
+    "negatives": [
+      "Ratings capped by Kenya sovereign ceiling (B S&P / B3 Moody's / B- Fitch) and Kenyan government bond holdings.",
+      "Operating and political/FX risk across frontier markets including eastern DRC.",
+      "Primarily DFI-funded externally rather than liquid public USD Eurobonds."
+    ],
+    "background": "Listed on the Nairobi Securities Exchange, Equity Group Holdings operates banking and insurance subsidiaries across Kenya, DRC, Uganda, Tanzania, Rwanda, and South Sudan.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Assets Pass KES 2.15trn, PAT +32% YoY to KES 71.5bn, NPL 9.3%",
+        "impact": "Strong regional subsidiary growth and NPL compression lifted earnings and capital generation."
+      },
+      {
+        "date": "2026",
+        "driver": "Moody's Upgrade of Top Kenyan Banks to B3 Stable (from Caa1)",
+        "impact": "Tracked Kenya's improved external buffers and reduced near-term sovereign default risk."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 audited NSE results & CBK core capital compliance review",
+        "credit_impact": "Confirms full-year >KES 90bn PAT run-rate"
+      },
+      {
+        "date": "2027",
+        "event": "Potential inaugural public USD Eurobond / sustainability bond watch",
+        "credit_impact": "Would establish liquid CEMBI benchmark"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Asset Quality & Regional Share",
+      "management_target": "Single-digit NPL (<10%) & >50% regional assets",
+      "current_runrate": "9M26 NPL 9.3%, regional assets >55%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong recoveries and DRC scaling ahead of plan",
+      "last_guided_source": "Equity Group 9M26 Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://equitygroupholdings.com/investor-relations/",
+    "days_to_earnings": 116
+  },
+  "management_questions": [
+    {
+      "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 — recoveries or rapid loan denominator growth?",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit quality sustainability"
+    },
+    {
+      "question": "How is Equity BCDC (DRC) performing on FX liquidity and operational continuity?",
+      "focus_area": "DRC Exposure",
+      "relevance": "Key regional profit engine"
+    },
+    {
+      "question": "Does Equity Group plan to tap public USD Eurobond markets or remain DFI-funded?",
+      "focus_area": "Funding Strategy",
+      "relevance": "CEMBI inclusion watch"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "equity_group",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings",
+      "note": "Equity Group is East/Central Africa's largest commercial banking franchise (KES 2.15trn assets at 9M26; >55% outside Kenya across DRC, Uganda, Tanzania, Rwanda). 9M26 PAT jumped 32% YoY to KES 71.5bn while NPLs improved sharply from 12.1% to 9.3% (71% coverage) and deposits (KES 1.58trn) provide a low 63.9% LDR."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings)",
+      "source": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings",
+      "summary": "Equity Group is East/Central Africa's largest commercial banking franchise (KES 2.15trn assets at 9M26; >55% outside Kenya across DRC, Uganda, Tanzania, Rwanda). 9M26 PAT jumped 32% YoY to KES 71.5bn while NPLs improved sharply from 12.1% to 9.3% (71% coverage) and deposits (KES 1.58trn) provide a low 63.9% LDR."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (National Central Bank)",
+      "covenant_threshold": "min 12.0% (Basel III)",
+      "actual_current": "~18.5% (CBK Compliant)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% CET1",
+      "actual_current": "~15.0% (CBK Compliant)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">150% (CBK Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under National Central Bank prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Equity Group IFC/AfDB/EIB Subordinated & Trade Finance DFI Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and National Central Bank prudential liquidity compliance."
+  }
+}

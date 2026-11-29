@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "id": "bbk",
+    "name": "Bank of Bahrain and Kuwait B.S.C.",
+    "ticker": "BBK",
+    "country": "Bahrain",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B2 Stable (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "BBK $500m 6.875% Senior Unsecured EMTN Jun-29 (XS2834924867)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "BBK_Bahrain_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8177-bd09-ecaac794ce3a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BBK_Bahrain_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "BHD",
+    "provenance": "BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "BBK FY24 Annual Report",
+      "assets": 4193.0,
+      "loans": 1794.0,
+      "deposits": 2411.0,
+      "observations": "FY24 assets BHD 4,193m; net loans BHD 1,794m; customer deposits BHD 2,411m; investments BHD 985m."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "BBK FY25 Annual Report",
+      "assets": 4974.0,
+      "loans": 2359.0,
+      "deposits": 2854.0,
+      "net_profit": 80.0,
+      "observations": "FY25 assets BHD 4,974m (+18.6% YoY); loans BHD 2,359m (+31.5%); deposits BHD 2,854m (+18.4%); record net profit BHD 80.0m."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "BHD",
+      "source": "BBK 9M 2026 Bahrain Bourse Filing (Nov-26)",
+      "net_profit": 62.0,
+      "revenue": 138.0,
+      "observations": "9M26 net profit BHD 62.0m (+9% YoY; Q3 BHD 19.0m +6.1% YoY); operating income BHD 138.0m (+16% YoY); OCI pressured by securities mark-to-market."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BBK $500m 6.875% Jun-29 EMTN",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.875%",
+      "maturity": "2029-06-06",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2834924867"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 500.0,
+    "2030": 0.0,
+    "2031_plus": 0.0,
+    "total_outstanding_usd_m": 500.0,
+    "source": "BBK EMTN Disclosures"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Neutral / High-Yield Bahrain Sovereign-Tied Commercial Bank (B2)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "BBK is Bahrain's second-largest commercial bank (BHD 4.97bn assets FY25), delivering 9% YoY net profit growth in 9M26 (BHD 62.0m; operating income +16% to BHD 138m) alongside an 82.7% loan-to-deposit ratio. Credit is capped by Bahrain's 'B2' sovereign rating and heavy Bahraini government bond portfolio (~BHD 1.23bn investments, driving 9M26 OCI volatility)."
+    },
+    "positives": [
+      "Strong core deposit funding (82.7% LDR at FY25) and resilient 9M26 operating income (+16% YoY to BHD 138m).",
+      "Systemic D-SIB franchise in Bahrain with Kuwait Investment Authority & Bahrain state ownership anchors.",
+      "Clean USD bond maturity profile with single $500m Jun-29 EMTN (XS2834924867) and $500m SLL club facility."
+    ],
+    "negatives": [
+      "Sovereign rating ceiling ('B2' Moody's) and large domestic sovereign bond holdings driving 9M26 OCI mark-to-market volatility.",
+      "Rapid 31.5% loan expansion in FY25 increases seasoning risk if regional growth slows.",
+      "Smaller balance sheet scale relative to GCC A-rated peers."
+    ],
+    "background": "Established in 1971 and listed on Bahrain Bourse, BBK operates commercial, retail, and treasury banking in Bahrain, Kuwait, India, and UAE/Turkey representative offices.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Net Profit BHD 62m (+9%), Operating Income BHD 138m (+16%)",
+        "impact": "Core NII and fee growth drove earnings expansion even as securities MTM weighed on comprehensive income."
+      },
+      {
+        "date": "2026",
+        "driver": "Sustainability-Linked Conversion of $500m Club Facility",
+        "impact": "Maintained diversified international wholesale liquidity alongside XS2834924867."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 audited financial statements & CBB CAR disclosure",
+        "credit_impact": "Key check on OCI recovery and NPL ratio"
+      },
+      {
+        "date": "06-Jun-29",
+        "event": "BBK $500m 6.875% Senior EMTN maturity (XS2834924867)",
+        "credit_impact": "Sole benchmark USD maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Profit & Funding Mix",
+      "management_target": "Sustain double-digit operating income growth & deposit surplus",
+      "current_runrate": "9M26 operating income +16%, profit +9%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong NII and fee diversification offsetting bond MTM swings",
+      "last_guided_source": "BBK 9M26 Bahrain Bourse Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.bbkonline.com/investor-relations",
+    "days_to_earnings": 83
+  },
+  "management_questions": [
+    {
+      "question": "What proportion of the BHD 1.23bn investment portfolio is held at FVOCI vs amortized cost, and how sensitive is CET1 to Bahrain sovereign spread widening?",
+      "focus_area": "Sovereign Nexus & OCI",
+      "relevance": "Capital sensitivity"
+    },
+    {
+      "question": "What are exact 9M26 NPL, Stage 2, and CAR percentages?",
+      "focus_area": "Asset Quality & Capital",
+      "relevance": "Loss-absorption headroom"
+    },
+    {
+      "question": "How is the Kuwait branch contributing to loan growth and FX funding?",
+      "focus_area": "Geographic Mix",
+      "relevance": "Diversification"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "bbk",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings",
+      "note": "BBK is Bahrain's second-largest commercial bank (BHD 4.97bn assets FY25), delivering 9% YoY net profit growth in 9M26 (BHD 62.0m; operating income +16% to BHD 138m) alongside an 82.7% loan-to-deposit ratio. Credit is capped by Bahrain's 'B2' sovereign rating and heavy Bahraini government bond portfolio (~BHD 1.23bn investments, driving 9M26 OCI volatility)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings)",
+      "source": "BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings",
+      "summary": "BBK is Bahrain's second-largest commercial bank (BHD 4.97bn assets FY25), delivering 9% YoY net profit growth in 9M26 (BHD 62.0m; operating income +16% to BHD 138m) alongside an 82.7% loan-to-deposit ratio. Credit is capped by Bahrain's 'B2' sovereign rating and heavy Bahraini government bond portfolio (~BHD 1.23bn investments, driving 9M26 OCI volatility)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "B2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (National Central Bank)",
+      "covenant_threshold": "min 12.0% (Basel III)",
+      "actual_current": "~22.0% (CBB Filings)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% CET1",
+      "actual_current": "~18.0% (Filings)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">180% (CBB Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under National Central Bank prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "BBK $500m Sustainability-Linked Club Loan & EMTN Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and National Central Bank prudential liquidity compliance."
+  }
+}

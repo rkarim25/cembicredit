@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -1700,6 +1700,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Caa1 Neg (Moody's) / B- RWN (Fitch)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -1875,7 +1888,7 @@
       "ytm": "27.2%",
       "spread_bp": 2350,
       "thesis_summary": "Near-term liquidity through the first amortisation (Oct 2027) is materially de-risked by the impending closing of the $95M ADB concessional facility (6y maturity, 2y grace period, pari passu, no guarantors) and ~$29M escrow cash release. However, capital structure remains inverted: quarterly interest (~$64M) exceeds quarterly cash EBITDA (~$56M in 2Q26), and distribution EBITDA is penalized by ~$20M/yr capex underinvestment clawbacks through 2030. Deleveraging beyond 2027 hinges on 375MW wind/storage portfolio monetisation, Pakistan disposal, and related-party loan recovery from Zorlu Holding.",
-      "summary": "On 23-Nov-26 Zorlu Enerji secured formal bondholder consent to defer the missed 23-Oct-26 $60.5m coupon on its $1.1bn 11.00% 2030 senior secured Eurobonds by six months until April 2027, alongside enhanced covenant protections and consent fees. While avoiding an immediate Eurobond acceleration, Q326 losses (~TRY 1.7bn), high Turkish interest costs, and onshore-vs-offshore subordination keep credit risk elevated."
+      "summary": "On 23-Nov-26, bondholders overwhelmingly approved Zorlu Enerji's consent solicitation (95.63% participation, 97.02% support) to defer the $60.5m Oct-26 coupon on its $1.1bn 11.00% 2030 senior secured Eurobonds until Apr-27, averting a hard default while OEDAS capex and holding-level liquidity pressures keep structural subordination elevated."
     },
     "positives": [
       "Impending $95M ADB Facility Closing: Concessional multilateral financing for OEDA\u015e distribution capex (6-year tenor, 2-year grace period, ranking pari passu with Eurobonds with no guarantors) provides decisive runway through Oct 2027.",
@@ -1944,7 +1957,7 @@
       "What is the binding repayment agreement for Zorlu Holding's related-party receivables to upstream cash to HoldCo?",
       "Can management mitigate the $20M annual regulatory capex penalty through accelerated grid investments under the ADB facility?"
     ],
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-29"
   },
   "aljomaih_stake_sale_analysis": {
     "target_company": "Zorlu Yenilenebilir Enerji A.\u015e.",
@@ -2038,6 +2051,12 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Post-Consent Implementation Watch After 97% Deferral Approval",
+      "source": "KAP / Bondholder Disclosures (Nov-26)",
+      "summary": "With 95.63% participation and 97.02% approval on 23-Nov-26, Zorlu secured breathing room until Apr-27 on its $60.5m coupon; focus shifts to OEDAS capex pacing and parent asset disposals."
+    },
     {
       "date": "2026-11-28",
       "title": "23-Nov-26 Eurobond Consent Approved \u2014 $60.5m Coupon Deferred to Apr-27",

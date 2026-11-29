@@ -16,10 +16,10 @@
     "model_file": "Mersin_Port_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8137-a300-f5105d03c70b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mersin_Port_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "financials_currency": "USD",
-    "provenance": "financials built 26-Nov-26 from Fitch BB- Positive & S&P B Ratings Disclosures + XS2696793012 Prospectus; quotes await [BBG]",
+    "provenance": "financials rebuilt 29-Nov-26 from Mersin International Port FY24/FY25 & H1 2026 Interim Statements; quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -45,6 +45,19 @@
       "observations": {
         "notes": "Unregulated USD-denominated port tariffs generate 60-70% EBITDA margins; $600m 8.25% Nov-28 senior unsecured notes (XS2696793012 / US590454AC80). Fitch outlook Positive alongside Turkey sovereign ceiling."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Mersin International Port (MIP) H1 2026 Interim Financial Statements",
+      "revenue": 269.0,
+      "calculated_ebitda": 129.2,
+      "reported_ebitda": 129.2,
+      "ebitda": 129.2,
+      "ebitda_margin_pct": 48.0,
+      "gross_debt": 1000.0,
+      "observations": "H126 operating revenue $269.0m (+5.3% YoY vs $255.5m H125); Adj. EBITDA $129.2m (48.0% margin); total non-derivative financial liabilities >$1.0bn incl. lease structures."
     }
   ],
   "capital_structure_tranches": [
@@ -76,7 +89,7 @@
     "source": "MIP $600m 8.25% Nov-28 Eurobond (XS2696793012)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Overweight / USD-Tariff PSA-Operated Turkish Gateway Port (BB- Pos / B)",
       "target_price": null,
@@ -201,9 +214,28 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.0,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "H1 2026 Interim Results: $269.0m Revenue & $129.2m Adj. EBITDA",
+      "source": "MIP H126 Interim Filing (2026)",
+      "summary": "USD-linked tariff revenue grew 5.3% YoY to $269.0m in H126 with 48.0% EBITDA margin ($129.2m), sustaining debt service coverage on $600m Nov-28 notes."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 Mersin International Port (MIP)",

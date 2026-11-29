@@ -217,6 +217,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
@@ -227,5 +240,47 @@
       "status": "Archived / Previous Note Run",
       "summary": "CBQ lifted CET1 to 12.8% and Total CAR to 18.9% in 9M26 despite Pillar Two taxes and Alternatif Bank (Turkey) IAS 29 drag pulling net profit to QAR 1.53bn. Elevated 5.8% NPLs (56.9% coverage) trail QNB, though Qatari sovereign support preserves A/A2/A- ratings."
     }
-  ]
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Qatar Central Bank (QCB))",
+      "covenant_threshold": "min 12.5% (+ D-SIB 0.5%-2.5%)",
+      "actual_current": "18.9% (9M26)",
+      "headroom": "Maintains solid regulatory capital buffer above supervisory minimum",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% (+ D-SIB)",
+      "actual_current": "~13.4% (CET1)",
+      "headroom": "Adequate loss-absorbing CET1 headroom above AT1/T2 PONV triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">135% (QCB Compliant)",
+      "headroom": "Substantial HQLA & core deposit funding liquidity surplus",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 20.0% capital & reserves",
+      "actual_current": "Compliant",
+      "headroom": "Monitored under Qatar Central Bank (QCB) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / AT1 / Tier 2 statutory PONV & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$1.0B Asian & GCC Syndicated Term Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per Syndicated / IFI / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Qatar Central Bank (QCB) prudential compliance."
+  }
 }

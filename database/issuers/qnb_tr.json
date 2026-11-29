@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "id": "qnb_tr",
+    "name": "QNB Bank A.Ş. (QNB Türkiye)",
+    "ticker": "QNBTR",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB- Stable (Fitch)",
+    "tier": "High Yield",
+    "benchmark_bond": "QNB Türkiye $500m 7.250% Senior May-29 (XS2798098310)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "QNB_Bank_Turkey_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-818c-8650-c51a147e9b21",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/QNB_Bank_Turkey_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "TRY",
+    "provenance": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "QNB Türkiye FY24 BRSA Statements",
+      "assets": 1460000.0,
+      "loans": 850000.0,
+      "deposits": 810000.0,
+      "net_profit": 36000.0,
+      "observations": "FY24 BRSA bank-only franchise ahead of 2025 corporate expansion."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "QNB Türkiye FY25 BRSA Statements",
+      "assets": 1880000.0,
+      "loans": 1080000.0,
+      "deposits": 950000.0,
+      "net_profit": 42000.0,
+      "observations": "Strong private-bank market share expansion backed by QNB Group (Qatar) ownership."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "QNB Türkiye 9M 2026 BRSA Filing (Oct-26)",
+      "assets": 2384000.0,
+      "loans": 1359000.0,
+      "deposits": 1175000.0,
+      "equity": 213300.0,
+      "net_profit": 43700.0,
+      "car_pct": 15.4,
+      "roe_pct": 30.2,
+      "observations": "9M26 bank-only assets TRY 2,384bn; net loans TRY 1,359bn; deposits TRY 1,175bn; equity TRY 213.3bn; net profit TRY 43.7bn; RoAE 30.2%; CAR 15.4%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "QNBTR $500m 7.250% Senior May-29",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "7.250%",
+      "maturity": "2029-05-21",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2798098310"
+    },
+    {
+      "tranche_name": "QNBTR 10.750% Tier 2 Nov-33",
+      "instrument_type": "Subordinated Tier 2",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "10.750%",
+      "maturity": "2033-11-15",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "English Law",
+      "observation": "XS2678233243"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 500.0,
+    "2030": 0.0,
+    "2031_plus": 300.0,
+    "total_outstanding_usd_m": 800.0,
+    "source": "QNB Türkiye KAP & Deutsche Boerse"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight Turkish Bank Credit / QNB-Backed 30% RoAE Private Bank (BB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+    },
+    "positives": [
+      "Strategic 99.88% ownership by Qatar National Bank (QNB Group) providing unmatched FX funding and capital support.",
+      "30.2% RoAE in 9M26 (TRY 43.7bn net profit) funding organic equity expansion (TRY 213.3bn).",
+      "Well-termed international debt stack ($500m May-29 senior + 2033 Tier 2)."
+    ],
+    "negatives": [
+      "Turkish sovereign ceiling ('BB-') and elevated domestic TRY deposit funding costs.",
+      "115.7% loan-to-deposit ratio (TRY 1,359bn loans vs TRY 1,175bn deposits) relying on money market & institutional lines.",
+      "15.4% BRSA CAR sits closer to BDDK thresholds than domestic state/tier-1 peers."
+    ],
+    "background": "Formerly Finansbank and acquired by Qatar National Bank in 2016, QNB Türkiye is one of Turkey's largest private commercial banks across corporate, SME, retail, and digital (Enpara) banking.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn",
+        "impact": "Strong core earnings growth absorbed tight TRY liquidity conditions."
+      },
+      {
+        "date": "2026",
+        "driver": "Enpara Operational Spin-off / Digital Banking Scaling",
+        "impact": "Sustains low-cost retail acquisition alongside corporate FX franchise."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 BRSA audited consolidated results & CBRT rate-cut NIM tailwind",
+        "credit_impact": "Margin expansion expected as policy rates normalize"
+      },
+      {
+        "date": "21-May-29",
+        "event": "QNBTR $500m 7.25% Senior Eurobond maturity (XS2798098310)",
+        "credit_impact": "Benchmark senior bullet"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "RoAE & Capitalization",
+      "management_target": "Sustain RoAE >25% and CAR >15%",
+      "current_runrate": "9M26 RoAE 30.2%, CAR 15.4%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong fee and margin capture",
+      "last_guided_source": "QNB Türkiye 9M26 BRSA Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-12",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.qnb.com.tr/en/investor-relations",
+    "days_to_earnings": 75
+  },
+  "management_questions": [
+    {
+      "question": "What is QNB Türkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
+      "focus_area": "Capital Quality",
+      "relevance": "BDDK forbearance phase-out"
+    },
+    {
+      "question": "How much parent funding from QNB Qatar sits within the TRY 374bn institutional borrowings?",
+      "focus_area": "Parent Support",
+      "relevance": "FX liquidity resilience"
+    },
+    {
+      "question": "What is the 9M26 Stage 3 NPL and Stage 2 migration trend in SME/credit card books?",
+      "focus_area": "Asset Quality",
+      "relevance": "Cost of risk"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "qnb_tr",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
+      "note": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings)",
+      "source": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
+      "summary": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (BDDK (BRSA) Turkey)",
+      "covenant_threshold": "min 12.0% target (8.0% legal + CCB/D-SIB)",
+      "actual_current": "15.4% (9M26 BRSA)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 7.0%-8.5% CET1",
+      "actual_current": "~12.6% (9M26)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">145% (BDDK Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% own funds",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under BDDK (BRSA) Turkey prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "QNB Türkiye International Syndicated & Parent QNB Group Funding Lines",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and BDDK (BRSA) Turkey prudential liquidity compliance."
+  }
+}

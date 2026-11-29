@@ -16,10 +16,10 @@
     "model_file": "KEGOC_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81a9-8030-c485efb3307f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KEGOC_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "financials_currency": "KZT",
-    "provenance": "KEGOC FY25 Audited Financial Statements & S&P Apr-26 Upgrade Filing, read 28-Nov-26"
+    "provenance": "KEGOC FY24/FY25 Audited & H1/9M 2026 KASE Filings, updated 29-Nov-26; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -46,6 +46,16 @@
       "observations": {
         "notes": "FY25 revenue KZT 397bn (~$736m), S&P-adjusted EBITDA KZT 152bn (38.3% margin), FFO/debt >45%; S&P upgraded to BBB- Stable (Apr-26), Moody's Baa1, Fitch BBB."
       }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KZT",
+      "source": "KEGOC 9M 2026 KASE Interim Financial Statements (Nov-26)",
+      "revenue": 355700.0,
+      "net_profit": 84700.0,
+      "net_leverage": 0.53,
+      "observations": "9M26 revenue KZT 355.7bn; net profit KZT 84.7bn (up sharply on tariff revisions); H126 rev KZT 240.1bn (+31.1% YoY); net debt/EBITDA ~0.50x-0.53x."
     }
   ],
   "capital_structure_tranches": [
@@ -81,7 +91,7 @@
     "source": "KEGOC KASE domestic bond curve (KZ2C00003572/3978/6658/7797) and IBRD/EBRD grid loans."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Constructive / Full IG Natural Monopoly Transmission Grid (BBB-/Baa1/BBB)",
       "target_price": null,
@@ -106,6 +116,16 @@
       "ownership_governance": "Samruk-Kazyna (~85%), minority public float listed on KASE/AIX."
     },
     "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn",
+        "impact": "Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x."
+      },
+      {
+        "date": "Nov 2026",
+        "driver": "9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn",
+        "impact": "Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x."
+      },
       "Apr-26: S&P upgraded KEGOC to BBB- Stable (SACP bb+) on >45% FFO/debt visibility.",
       "FY25: Revenue KZT 397bn (~$736m), S&P Adj EBITDA KZT 152bn (38.3% margin)."
     ],
@@ -169,6 +189,12 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-11-29",
+      "title": "9M 2026 KASE Interim Results: Tariff Recovery & 0.53x Leverage",
+      "source": "KEGOC / KASE (Nov-26)",
+      "summary": "9M26 revenue KZT 355.7bn and net income KZT 84.7bn confirm strong regulatory tariff pass-through despite West Kazakhstan grid expansion capex."
+    },
+    {
       "date": "2026-11-28",
       "title": "Initiation \u2014 S&P BBB- Upgrade & FY25 Audited Results",
       "source": "KEGOC FY25 Audited Financial Statements & S&P Apr-26 Upgrade Filing, read 28-Nov-26",
@@ -180,6 +206,19 @@
       "date": "2026-11-28",
       "period_name": "2026-11-28",
       "timestamp": "2026-11-28T05:13:19.476197",
+      "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 115000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
       "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

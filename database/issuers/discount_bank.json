@@ -233,6 +233,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -270,5 +283,47 @@
       "source": "financials built 23-Nov-26 from Israel Discount Bank Q3/9M 2026 financial filings (mid-Nov-26); quotes await [BBG] capture",
       "summary": "9M26 NPAT NIS 3.04bn (13.4% adj ROE), assets ~NIS 483.5bn, NPL 0.64% (189% cov), CET1 10.32%, CAR 13.12%, LCR 121.6%. $800m 5.375% Jan 2028 senior notes (IL0011920878)."
     }
-  ]
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Bank of Israel (Supervisor of Banks))",
+      "covenant_threshold": "min 12.5% (incl. D-SIB)",
+      "actual_current": "13.12% (9M26)",
+      "headroom": "Maintains solid regulatory capital buffer above supervisory minimum",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 9.0%-10.0% CET1",
+      "actual_current": "10.65% (9M26 CET1)",
+      "headroom": "Adequate loss-absorbing CET1 headroom above AT1/T2 PONV triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">125% (BOI Compliant)",
+      "headroom": "Substantial HQLA & core deposit funding liquidity surplus",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 15.0% single / 25.0% group",
+      "actual_current": "Compliant",
+      "headroom": "Monitored under Bank of Israel (Supervisor of Banks) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / AT1 / Tier 2 statutory PONV & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$800M Bank of Israel Repo & Correspondent FX Lines",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per Syndicated / IFI / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Bank of Israel (Supervisor of Banks) prudential compliance."
+  }
 }

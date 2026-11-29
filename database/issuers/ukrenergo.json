@@ -16,7 +16,7 @@
     "model_file": "Ukrenergo_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-815b-b83c-c56416d2aa59",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ukrenergo_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials built 25-Nov-26 from Ukrenergo Fitch Oct-26 Post-Restructuring Review & Mavka Finance Exchange Docs; quotes await [BBG]",
@@ -92,7 +92,7 @@
     "source": "Oct-26 Mavka Finance debt-for-energy swap ($494.75m 2041 DFC-insured + $395m 2031 unsecured; saved ~$135m debt service)."
   },
   "credit_view": {
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Overweight (Mavka DFC-Insured) / Landmark Oct-26 Debt-for-Energy Swap (Fitch CCC)",
       "target_price": null,
@@ -237,6 +237,19 @@
       "ebitda": -500.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": -500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -249,6 +262,12 @@
     "thesis": "Ukrenergo closed its landmark Oct-2026 restructuring of $825m 2028 green bonds (97.49% bondholder participation) into DFC-insured Mavka Finance 2041 reconstruction notes ($494.75m at 7.30%) and unsecured 2031 notes ($395m at 8.50%), generating ~$135m in debt-service savings earmarked for HV grid repairs and earning a Fitch upgrade to CCC. Structural recovery anchored by Ukraine utilities asset perimeter and MAVKA Secured Reconstruction Notes 7.30% Oct 2041 (XS3450183101) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Fitch Upgrade to 'CCC' (from 'RD') Post-$825m Reconstruction Exchange",
+      "source": "Fitch Ratings (Oct/Nov-26)",
+      "summary": "Fitch upgraded Ukrenergo to 'CCC' from 'RD' following completion of the $825m state-guaranteed Eurobond restructuring into DFC-insured Mavka Finance notes, eliminating near-term maturity cliffs."
+    },
     {
       "date": "2026-11-27",
       "title": "NPC Ukrenergo \u2014 Verified Filings & Credit Profile",

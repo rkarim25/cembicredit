@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -1662,10 +1662,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1691,6 +1704,16 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing",
+        "impact": "Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
+      },
+      {
+        "date": "Nov 2026",
+        "driver": "Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing",
+        "impact": "Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
+      },
       "24-Nov-26: Formalized agreement in principle ($10.9bn+ claims, $4.9bn recap: $2.25bn rights issue with $1.3bn anchor backstop, up to $3.6bn D2E, >=2031 secured takeback debt at 10.5% weighted avg with PIK toggle through Dec-28); court extension sought.",
       "Late-Nov 2026: Non-binding out-of-court agreement in principle ($10.9bn+ claims; $2.25bn rights issue, $3.6bn D2E, 2031 takeback debt at 10.5%).",
       "Late-Nov 2026: Agreed $4.9bn out-of-court rescue deal ($1.3bn Petrobras/IG4 equity injection + $3.6bn creditor D/E swap), averting RJ bankruptcy ahead of deadline.",
@@ -1733,6 +1756,12 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Updated ~$11bn Out-of-Court Proposal Raises Principal Write-Off Risk",
+      "source": "Market & Broker Disclosures (Nov-26)",
+      "summary": "Updated restructuring proposals in late Nov-26 introduced potential partial debt principal write-offs and ~$2bn in new priority financing amid prolonged petrochemical spread troughs."
+    },
     {
       "date": "2026-11-28",
       "title": "24-Nov-26 Agreement in Principle Terms ($1.3bn Equity Backstop & Dec-28 PIK Toggle)",

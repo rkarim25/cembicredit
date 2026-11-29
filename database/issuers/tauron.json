@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "id": "tauron",
+    "name": "TAURON Polska Energia S.A.",
+    "ticker": "TPE",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corporate",
+    "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+    "tier": "Investment Grade",
+    "benchmark_bond": "TAURON EUR 500m 2.375% Jul-27 (XS1577960203)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "TAURON_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8136-b46e-c45631caab20",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TAURON_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "TAURON FY24 WSE Annual Report",
+      "revenue": 35100.0,
+      "calculated_ebitda": 6470.0,
+      "reported_ebitda": 6470.0,
+      "ebitda": 6470.0,
+      "ebitda_margin_pct": 18.4,
+      "gross_debt": 13650.0,
+      "net_debt": 11000.0,
+      "net_leverage": 1.7,
+      "interest_coverage": 7.5,
+      "observations": "FY24 EBITDA PLN 6.47bn; net debt/EBITDA ~1.7x."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "TAURON FY25 WSE Annual Report",
+      "revenue": 34360.0,
+      "calculated_ebitda": 6500.0,
+      "reported_ebitda": 6500.0,
+      "ebitda": 6500.0,
+      "ebitda_margin_pct": 18.9,
+      "gross_debt": 13650.0,
+      "net_debt": 11200.0,
+      "net_leverage": 1.72,
+      "interest_coverage": 7.2,
+      "observations": "FY25 revenue PLN 34.36bn; net profit PLN 3.31bn; leverage ~1.7x-2.0x."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "TAURON 9M 2026 WSE Filing & Fitch Sep-26",
+      "revenue": 26000.0,
+      "calculated_ebitda": 5400.0,
+      "reported_ebitda": 5400.0,
+      "ebitda": 5400.0,
+      "ebitda_margin_pct": 20.8,
+      "gross_debt": 13650.0,
+      "net_leverage": 2.06,
+      "observations": "9M26 revenue ~PLN 26.0bn (+3% YoY); EBITDA +10% YoY; Fitch revised outlook to Stable (BBB-) in Sep-26 expecting FFO net leverage to rise toward ~3.9x on heavy grid/renewables capex."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "TAURON EUR 500m 2.375% Jul-27",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "2.375%",
+      "maturity": "2027-07-05",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS1577960203"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 540.0,
+    "2028": 400.0,
+    "2029": 400.0,
+    "2030": 300.0,
+    "2031_plus": 1500.0,
+    "total_outstanding_usd_m": 3140.0,
+    "source": "TAURON WSE & Bank Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Regulated Polish Distribution Grid (RAB)",
+    "restructuring_framework": "Polish Insolvency / State-Controlled Utility Support",
+    "thesis": "Majority Polish state-controlled electricity utility anchored by regulated power distribution network (dominant share of EBITDA) and low ~1.7x-2.1x starting net leverage, ensuring full senior unsecured IG recovery."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank & EIB facility Net Debt/EBITDA maintenance covenant <=3.5x-4.0x (compliant ~2.1x)",
+    "restricted_payments_covenant": "Suspended dividends during heavy decarbonization capex",
+    "change_of_control_put": "Polish Treasury control protection",
+    "negative_pledge": "Standard EMTN negative pledge (XS1577960203)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "TAURON Syndicated Revolving & Polish National Recovery (KPO) Grid Loans",
+    "total_committed_capacity_usd_m": 2500.0,
+    "drawn_amount_usd_m": 500.0,
+    "undrawn_available_usd_m": 2000.0,
+    "drawn_margin": "WIBOR/EURIBOR + 110 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "Polish & European Syndicates / BGK KPO / EIB",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=3.5x (actual ~2.06x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Neutral IG / Regulated Polish Grid Utility Facing Heavy Transition Capex (BBB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "TAURON is Poland's second-largest electric utility (30% state-owned), generating PLN 34.4bn FY25 revenue and +10% YoY 9M26 EBITDA growth anchored by regulated power distribution. While current net leverage is low (~2.06x), Fitch revised its 'BBB-' outlook from Positive to Stable in Sep-26 as grid and renewables capex lifts projected FFO net leverage toward ~3.9x."
+    },
+    "positives": [
+      "High-visibility regulated Polish electricity distribution earnings forming the core EBITDA pillar.",
+      "Low current leverage (~1.7x-2.1x) and access to subsidized Polish KPO / EU green grid loans.",
+      "30% Polish State Treasury ownership and investment-grade 'BBB-' Stable rating."
+    ],
+    "negatives": [
+      "Massive grid and renewable transition capex driving Fitch's Sep-26 outlook shift from Positive to Stable (projected ~3.9x FFO leverage).",
+      "Legacy coal generation assets awaiting state carve-out (NABE) resolution or phase-out costs.",
+      "Upcoming Jul-27 EUR 500m Eurobond maturity (XS1577960203) to be refinanced at higher coupon."
+    ],
+    "background": "Listed on the Warsaw Stock Exchange with 30.06% Polish State Treasury ownership, TAURON is Poland's largest electricity distributor and a major power generator and supplier.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Revenue PLN 26bn (+3%), Reported EBITDA +10% YoY",
+        "impact": "Distribution segment growth offset weaker renewable wind/hydro yields."
+      },
+      {
+        "date": "Sep 2026",
+        "driver": "Fitch Affirms 'BBB-', Revises Outlook to Stable (from Positive)",
+        "impact": "Reflected rising 2026-2029 grid capex lifting FFO net leverage toward 3.9x."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 audited WSE report & Jul-27 EUR 500m refinancing launch",
+        "credit_impact": "Expected EUR green bond or KPO drawdown"
+      },
+      {
+        "date": "05-Jul-27",
+        "event": "TAURON EUR 500m 2.375% Eurobond maturity (XS1577960203)",
+        "credit_impact": "Near-term Eurobond redemption"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Leverage & Capex",
+      "management_target": "Maintain Net Debt/EBITDA below 3.5x covenant ceiling",
+      "current_runrate": "9M26 ~2.06x (Fitch FFO path ~3.9x)",
+      "tracking_status": "On Track",
+      "variance_analysis": "KPO concessional loans mitigate interest burden",
+      "last_guided_source": "TAURON 9M26 & Fitch Sep-26",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.tauron.pl/en/investor-relations",
+    "days_to_earnings": 116
+  },
+  "management_questions": [
+    {
+      "question": "What is the funding plan for the Jul-27 EUR 500m Eurobond (XS1577960203) — new EUR green bond or BGK KPO loans?",
+      "focus_area": "Refinancing",
+      "relevance": "2027 EUR supply"
+    },
+    {
+      "question": "What is the updated status of coal asset ring-fencing / state capacity mechanism beyond 2028?",
+      "focus_area": "Coal Transition",
+      "relevance": "ESG & rating ceiling"
+    },
+    {
+      "question": "How much additional KPO low-cost grid funding is locked in for 2027–2028?",
+      "focus_area": "Liquidity & Interest",
+      "relevance": "Capex funding"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "tauron",
+      "sector": "Utilities",
+      "topic": "Filings & Credit Assessment",
+      "source": "TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26",
+      "note": "TAURON is Poland's second-largest electric utility (30% state-owned), generating PLN 34.4bn FY25 revenue and +10% YoY 9M26 EBITDA growth anchored by regulated power distribution. While current net leverage is low (~2.06x), Fitch revised its 'BBB-' outlook from Positive to Stable in Sep-26 as grid and renewables capex lifts projected FFO net leverage toward ~3.9x."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26)",
+      "source": "TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26",
+      "summary": "TAURON is Poland's second-largest electric utility (30% state-owned), generating PLN 34.4bn FY25 revenue and +10% YoY 9M26 EBITDA growth anchored by regulated power distribution. While current net leverage is low (~2.06x), Fitch revised its 'BBB-' outlook from Positive to Stable in Sep-26 as grid and renewables capex lifts projected FFO net leverage toward ~3.9x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.7,
+      "ebitda": 6470.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

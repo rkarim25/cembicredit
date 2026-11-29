@@ -1,0 +1,254 @@
+{
+  "metadata": {
+    "id": "anb",
+    "name": "Arab National Bank",
+    "ticker": "ANB",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "ANB Sukuk $750m 6.50% Perp AT1 (XS3482759688)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Arab_National_Bank_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-8198-8460-cde60efc650e",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arab_National_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "SAR",
+    "provenance": "ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "ANB FY24 Tadawul Annual Report",
+      "assets": 248840.0,
+      "loans": 169490.0,
+      "deposits": 182220.0,
+      "equity": 38650.0,
+      "net_profit": 4967.0,
+      "observations": "FY24 assets SAR 248.84bn; loans SAR 169.49bn; deposits SAR 182.22bn; shareholders' equity SAR 38.65bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "ANB FY25 Tadawul Annual Report",
+      "assets": 281380.0,
+      "loans": 195300.0,
+      "deposits": 209290.0,
+      "equity": 41720.0,
+      "net_profit": 5116.0,
+      "observations": "FY25 assets SAR 281.38bn (+13.1% YoY); loans SAR 195.30bn (+15.2%); deposits SAR 209.29bn (+14.9%); net profit SAR 5.12bn (+3.0%)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "ANB 9M 2026 Tadawul Filing (Oct-26)",
+      "assets": 302520.0,
+      "loans": 209170.0,
+      "deposits": 217530.0,
+      "equity": 42090.0,
+      "net_profit": 4130.0,
+      "revenue": 7880.0,
+      "nii": 6520.0,
+      "observations": "9M26 net profit SAR 4.13bn (+4.1% YoY); operating income SAR 7.88bn (+5.6%); NII SAR 6.52bn (+6.9%); assets SAR 302.52bn (+7.9% YoY); loans SAR 209.17bn (+9.3%); deposits SAR 217.53bn (+3.2%)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ANB Sukuk $750m 6.50% Perp AT1",
+      "instrument_type": "Additional Tier 1 Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "6.500%",
+      "maturity": "Perpetual",
+      "seniority": "Junior Subordinated AT1",
+      "governing_law": "English Law",
+      "observation": "XS3482759688"
+    },
+    {
+      "tranche_name": "ANB $750m Perp AT1 Sustainable Sukuk",
+      "instrument_type": "Additional Tier 1 Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "Fix-to-Float",
+      "maturity": "Perpetual",
+      "seniority": "Junior Subordinated AT1",
+      "governing_law": "English Law",
+      "observation": "XS3170935608"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031_plus": 1500.0,
+    "total_outstanding_usd_m": 1500.0,
+    "source": "ANB Tadawul & Sukuk Disclosures"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Neutral / Arab Bank-Affiliated Top-Tier Saudi Corporate Lender (A-/A-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Arab National Bank (40% owned by Arab Bank plc) surpassed SAR 302.5bn assets at 9M26 with SAR 4.13bn net profit (+4.1% YoY) and healthy 96.2% loan-to-deposit balance. Rated 'A-' Stable by Fitch and S&P, ANB uses dual $750m AT1 sukuks to support Vision 2030 corporate loan expansion while maintaining strong CET1/CAR headroom."
+    },
+    "positives": [
+      "Balanced SAR 209.2bn loan book against SAR 217.5bn deposits (96.2% LDR, tighter than several Saudi peers).",
+      "Consistent earnings compounding (9M26 net profit SAR 4.13bn, +4.1% YoY; NII +6.9% YoY).",
+      "40% strategic stake by Arab Bank plc plus SAMA D-SIB regulatory oversight and 'A-' Stable ratings."
+    ],
+    "negatives": [
+      "9M26 loan growth (+9.3%) exceeded deposit growth (+3.2%), gradually compressing excess liquidity.",
+      "Exposure to Saudi giga-project corporate credit cycle and time-deposit funding cost shifts.",
+      "USD DCM presence concentrated in deeply subordinated AT1 perpetual sukuk ($1.5bn)."
+    ],
+    "background": "Listed on Tadawul and 40%-owned by Jordan's Arab Bank plc, ANB is a major Saudi commercial bank (>SAR 300bn assets) serving corporate, treasury, and retail clients across the Kingdom.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: Assets Cross SAR 302.5bn, Net Profit SAR 4.13bn (+4.1%)",
+        "impact": "Sustained NII expansion (+6.9%) offset tighter deposit competition."
+      },
+      {
+        "date": "2026",
+        "driver": "$750m 6.50% AT1 Capital Sukuk Issuance (XS3482759688)",
+        "impact": "Reinforced Tier 1 regulatory cushion for Vision 2030 corporate lending."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Tadawul audited financial statements & SAMA CAR print",
+        "credit_impact": "Confirms year-end LDR and Stage 3 coverage"
+      },
+      {
+        "date": "2030/2031",
+        "event": "First call windows on dual $750m AT1 sukuk tranches",
+        "credit_impact": "Key reset/extension risk watch"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Loan & Deposit Growth Balance",
+      "management_target": "Mid-to-high single-digit loan growth funded via core deposits",
+      "current_runrate": "9M26 Loans +9.3% YoY, Deposits +3.2% YoY",
+      "tracking_status": "On Track",
+      "variance_analysis": "LDR at 96.2% remains comfortable relative to SAMA ceilings",
+      "last_guided_source": "ANB 9M26 Tadawul Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.anb.com.sa/investor-relations",
+    "days_to_earnings": 68
+  },
+  "management_questions": [
+    {
+      "question": "With 9M26 loan growth (+9.3%) outpacing deposits (+3.2%), how will ANB fund 2027 corporate demand without eroding NIM?",
+      "focus_area": "Funding & NIM",
+      "relevance": "Core spread compression risk"
+    },
+    {
+      "question": "What is ANB's exact Pillar 1 + Pillar 2 CET1 buffer above the AT1 distribution restriction trigger?",
+      "focus_area": "AT1 Coupon Safety",
+      "relevance": "XS3482759688 / XS3170935608"
+    },
+    {
+      "question": "Does management plan senior unsecured USD EMTN/sukuk diversification alongside AT1 issuance?",
+      "focus_area": "Capital Structure",
+      "relevance": "Senior vs subordinated supply"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "anb",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings",
+      "note": "Arab National Bank (40% owned by Arab Bank plc) surpassed SAR 302.5bn assets at 9M26 with SAR 4.13bn net profit (+4.1% YoY) and healthy 96.2% loan-to-deposit balance. Rated 'A-' Stable by Fitch and S&P, ANB uses dual $750m AT1 sukuks to support Vision 2030 corporate loan expansion while maintaining strong CET1/CAR headroom."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings)",
+      "source": "ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings",
+      "summary": "Arab National Bank (40% owned by Arab Bank plc) surpassed SAR 302.5bn assets at 9M26 with SAR 4.13bn net profit (+4.1% YoY) and healthy 96.2% loan-to-deposit balance. Rated 'A-' Stable by Fitch and S&P, ANB uses dual $750m AT1 sukuks to support Vision 2030 corporate loan expansion while maintaining strong CET1/CAR headroom."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Saudi Central Bank (SAMA))",
+      "covenant_threshold": "min 10.5% (+ D-SIB surcharge)",
+      "actual_current": "~19.8% (Post-AT1 Filings)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 7.0% (+ D-SIB surcharge)",
+      "actual_current": "~16.2% (Filings)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">145% (SAMA Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 15.0%-25.0% eligible capital",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under Saudi Central Bank (SAMA) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ANB AT1 Sustainable Sukuk Programme & SAMA Repo Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Saudi Central Bank (SAMA) prudential liquidity compliance."
+  }
+}

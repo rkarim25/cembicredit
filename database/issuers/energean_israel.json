@@ -16,7 +16,7 @@
     "model_file": "Energean_Israel_Finance_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c68169a7b5d2ca7ebff89f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energean_Israel_Finance_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from Energean plc FY25 Annual Report & Energean Israel Senior Secured Filings; quotes await [BBG]"
@@ -84,7 +84,7 @@
     "source": "Energean Israel Finance Senior Secured Notes curve (IL0011736738 Mar-28, IL0011736811 Mar-31; additional 2033 tranche sits in project perimeter)."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Neutral / High-Margin Ring-Fenced Israeli Gas Notes vs Geopolitical Risk",
       "target_price": null,
@@ -172,6 +172,12 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-11-29",
+      "title": "Parent Energean plc 9M26 EBITDAX +7% YoY to $888m",
+      "source": "Energean 9M26 Trading Update (Nov-26)",
+      "summary": "Parent Energean plc reported 9M26 revenue $1.31bn (+2% YoY), adj. EBITDAX $888m (+7% YoY), and net profit $317m (+54% YoY) on strong Israel production and 10% lower opex ahead of Katlan capex."
+    },
+    {
       "date": "2026-11-27",
       "title": "Initiation \u2014 Karish Senior Secured Notes & FY25 Results",
       "source": "Energean FY25 Annual Report",
@@ -196,6 +202,19 @@
       "date": "2026-11-28",
       "period_name": "2026-11-28",
       "timestamp": "2026-11-28T05:13:19.476197",
+      "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1160.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
       "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
       "price": null,
       "ytm": null,

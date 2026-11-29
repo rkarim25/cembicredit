@@ -326,6 +326,19 @@
       "ebitda": 684.0,
       "fcf": null,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB Neg (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.08,
+      "ebitda": 684.0,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
   "annotations": [

@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "id": "sib",
+    "name": "Sharjah Islamic Bank PJSC",
+    "ticker": "SIB",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "SIB $500m 4.600% Senior Sukuk Nov-30 (XS3220972478)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Sharjah_Islamic_Bank_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-819a-b096-e0853d03ca0f",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sharjah_Islamic_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "AED",
+    "provenance": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "SIB FY24 Annual Report",
+      "assets": 79200.0,
+      "loans": 38100.0,
+      "deposits": 51800.0,
+      "cet1_pct": 12.4,
+      "observations": "FY24 assets AED 79.2bn; Islamic financing AED 38.1bn; customer deposits AED 51.8bn; CET1 12.4%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "SIB FY25 ADX Financial Statements",
+      "assets": 90300.0,
+      "loans": 45600.0,
+      "deposits": 55700.0,
+      "car_pct": 16.17,
+      "cet1_pct": 13.0,
+      "observations": "FY25 assets AED 90.3bn (+14.0% YoY); Islamic financing AED 45.6bn (+19.6%); deposits AED 55.7bn (+7.6%); CAR 16.17%, CET1 13.0%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "SIB 9M 2026 ADX Filing (Oct-26)",
+      "assets": 99700.0,
+      "loans": 54100.0,
+      "deposits": 60400.0,
+      "net_profit": 1210.0,
+      "revenue": 2100.0,
+      "car_pct": 19.37,
+      "npl_pct": 3.2,
+      "observations": "9M26 net profit AED 1.21bn (+9.0% YoY); operating income AED 2.1bn (+13.6%); assets AED 99.7bn (+10.4% YTD); financing AED 54.1bn (+18.9%); deposits AED 60.4bn; CAR surged to 19.37% post-capital raise; NPF 3.2% w/ 108% coverage."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "SIB Sukuk $500m 4.600% Nov-30",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "4.600%",
+      "maturity": "2030-11-12",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3220972478"
+    },
+    {
+      "tranche_name": "SIB Sukuk $500m 5.200% Feb-30",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.200%",
+      "maturity": "2030-02-26",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3005539153"
+    },
+    {
+      "tranche_name": "SIB Sukuk $500m 5.250% Jul-29",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.250%",
+      "maturity": "2029-07-03",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2801337283"
+    },
+    {
+      "tranche_name": "SIB $500m Perp AT1 Sukuk",
+      "instrument_type": "Additional Tier 1 Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "Fix-to-Float",
+      "maturity": "Perpetual",
+      "seniority": "Junior Subordinated AT1",
+      "governing_law": "English Law",
+      "observation": "XS3039166791"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 500.0,
+    "2030": 1000.0,
+    "2031_plus": 500.0,
+    "total_outstanding_usd_m": 2000.0,
+    "source": "SIB ADX & Nasdaq Dubai Disclosures"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight / High-Growth Sharjah-Backed Islamic Bank (BBB+ / A- Neg)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+    },
+    "positives": [
+      "CAR strengthened sharply to 19.37% at 9M26 (up from 16.17% FY25) following capital-raising actions.",
+      "Strong NPF compression down to 3.2% with 108% provisioning coverage and healthy 89.6% financing-to-deposit ratio.",
+      "Strategic Government of Sharjah backing (~34%+ combined Sharjah/KFH links) and deep UAE sukuk curve."
+    ],
+    "negatives": [
+      "S&P 'A-' carries a Negative outlook tied to rapid financing growth (+18.9% YTD in 9M26) testing risk-adjusted capital.",
+      "Substantial single-emirate Sharjah government & real-estate exposure (lower fiscal headroom than Abu Dhabi).",
+      "Heavy 2029–2030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
+    ],
+    "background": "Headquartered in Sharjah and listed on ADX, SIB is a leading UAE Shari'ah-compliant bank offering retail, corporate, and investment banking with $2.0bn in active international sukuk including senior and AT1 tranches.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%",
+        "impact": "Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%."
+      },
+      {
+        "date": "2026",
+        "driver": "Rapid Balance Sheet Expansion Toward AED 100bn Milestone",
+        "impact": "Total assets hit AED 99.7bn on 18.9% Islamic financing expansion."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 audited ADX results & S&P RAC review",
+        "credit_impact": "Potential outlook stabilization if RAC holds above threshold"
+      },
+      {
+        "date": "03-Jul-29",
+        "event": "SIB $500m 5.25% Senior Sukuk maturity (XS2801337283)",
+        "credit_impact": "Next senior benchmark maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy & Asset Quality",
+      "management_target": "Sustain CAR >17% & NPF <3.5%",
+      "current_runrate": "9M26 CAR 19.37%, NPF 3.2%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Rights issue and retention boosted capital buffer well ahead of growth",
+      "last_guided_source": "SIB 9M26 ADX Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.sib.ae/en/investor-relations",
+    "days_to_earnings": 68
+  },
+  "management_questions": [
+    {
+      "question": "Does the 19.37% CAR at 9M26 lift S&P's risk-adjusted capital ratio comfortably above the 10% threshold to remove the Negative outlook?",
+      "focus_area": "Ratings & Capital",
+      "relevance": "A- rating preservation"
+    },
+    {
+      "question": "What share of the +18.9% financing surge in 9M26 went to Government of Sharjah GREs vs private UAE real estate?",
+      "focus_area": "Asset Concentration",
+      "relevance": "Sectoral risk"
+    },
+    {
+      "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029–2030 sukuk cluster?",
+      "focus_area": "Refinancing",
+      "relevance": "Supply cadence"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "sib",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
+      "note": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings)",
+      "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
+      "summary": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (Central Bank of the UAE (CBUAE))",
+      "covenant_threshold": "min 13.0% (incl. 2.5% CCB)",
+      "actual_current": "19.37% (9M26)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% (incl. 2.5% CCB)",
+      "actual_current": "13.0% (FY25, strengthened in 9M26)",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">140% (CBUAE Compliant)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% Tier 1",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under Central Bank of the UAE (CBUAE) prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SIB Sukuk Programme & CBUAE Islamic Liquidity Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of the UAE (CBUAE) prudential liquidity compliance."
+  }
+}

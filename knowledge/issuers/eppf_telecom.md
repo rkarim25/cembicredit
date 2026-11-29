@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/eppf_telecom.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 28-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 29-Nov-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB Stable (Fitch / S&P) / Baa2 (Moody's).
 

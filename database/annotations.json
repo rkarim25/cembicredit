@@ -359,6 +359,13 @@
     "note": "Fitch affirmed BB / Negative Outlook in Nov-26 on 9M26 -15% Turkish beer volumes and ~4.7x projected YE26 gross leverage."
   },
   {
+    "issuer_id": "anb",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings",
+    "note": "Arab National Bank (40% owned by Arab Bank plc) surpassed SAR 302.5bn assets at 9M26 with SAR 4.13bn net profit (+4.1% YoY) and healthy 96.2% loan-to-deposit balance. Rated 'A-' Stable by Fitch and S&P, ANB uses dual $750m AT1 sukuks to support Vision 2030 corporate loan expansion while maintaining strong CET1/CAR headroom."
+  },
+  {
     "issuer_id": "anglogold",
     "sector": "Materials",
     "topic": "Q326 NI $787m & $879m Net Cash",
@@ -461,6 +468,13 @@
     "topic": "S&P Downgrade to B & Dec-26 Covenant Waivers",
     "source": "S&P Global / Arçelik 9M26 (Late-26)",
     "note": "S&P downgraded Arçelik to B; 9M26 sales TRY 435.3bn, net loss TRY 5.77bn, fin expenses TRY 36.3bn; pursuing Dec-26 covenant waivers."
+  },
+  {
+    "issuer_id": "ardshinbank",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings",
+    "note": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurobond ($2.1bn book) anchor credit against regional geopolitical tail risk."
   },
   {
     "issuer_id": "asg",
@@ -650,11 +664,25 @@
     "note": "Proved plus probable commercial reserves provide a durable 12-18 year production life, underpinning long-dated senior paper."
   },
   {
+    "issuer_id": "bbk",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings",
+    "note": "BBK is Bahrain's second-largest commercial bank (BHD 4.97bn assets FY25), delivering 9% YoY net profit growth in 9M26 (BHD 62.0m; operating income +16% to BHD 138m) alongside an 82.7% loan-to-deposit ratio. Credit is capped by Bahrain's 'B2' sovereign rating and heavy Bahraini government bond portfolio (~BHD 1.23bn investments, driving 9M26 OCI volatility)."
+  },
+  {
     "issuer_id": "bgeo",
     "sector": "Banks",
     "topic": "9M26 Capital & Growth",
     "source": "Lion Finance 9M26 RNS",
     "note": "9M26 net profit GEL 1,865.7m (+18.6% YoY), ROAE 27.2%, BoG CET1 18.1% (+260bp over 15.5% req), Ameriabank CET1 14.0%."
+  },
+  {
+    "issuer_id": "bidvest",
+    "sector": "Industrials",
+    "topic": "Filings & Credit Assessment",
+    "source": "Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports",
+    "note": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/European/Australian hard-currency hygiene & facilities cash flows with a clean $500m 6.20% Sep-32 Eurobond."
   },
   {
     "issuer_id": "binghatti",
@@ -693,6 +721,13 @@
     "topic": "Feb-27 $500m Sukuk Cash Payoff",
     "source": "Binghatti 9M 2026 Release",
     "note": "9M26 net profit surged 65% YoY to AED 4.4bn; announced full repayment of Feb-2027 $500m sukuk from internal cash."
+  },
+  {
+    "issuer_id": "boad",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus",
+    "note": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn 15yr Oct-40 deal underscored deep institutional demand despite regional Sahel sovereign noise."
   },
   {
     "issuer_id": "borouge",
@@ -1049,6 +1084,13 @@
     "note": "FY25 assets KZT 7.67tn (+36%), equity KZT 1.13tn, NPAT KZT 111.4bn, 1Q26 impaired loans 6% (Stage 2 18%). Moody's Baa1 / Fitch BBB / S&P BBB."
   },
   {
+    "issuer_id": "denizbank",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "DenizBank FY24/FY25 Annual Reports & 9M 2026 BRSA Filings",
+    "note": "DenizBank (wholly owned by Emirates NBD, rated A+/A1) grew assets past TRY 2.60trn at 9M26 with TRY 46.7bn net profit (+15% YoY), 26.2% RoAE, and 149.6% LCR. Fitch upgraded VR to 'bb-' in Mar-26 alongside IDR 'BB-'. Watch lower 14.0% CAR (12.1% T1) and 4.4% NPL ratio (65% Stage 3 coverage) after +34% YTD loan expansion."
+  },
+  {
     "issuer_id": "dewa",
     "sector": "Utilities",
     "topic": "9M26 Record Results (AED 13.43bn EBITDA, AED 14.59bn CFO)",
@@ -1106,6 +1148,13 @@
     "topic": "Q3/9M26 Results & Tranche",
     "source": "IDB Q326 Filing / Bondblox (Nov-26)",
     "note": "9M26 NPAT NIS 3.04bn (13.4% adj ROE), assets ~NIS 483.5bn, NPL 0.64% (189% cov), CET1 10.32%, CAR 13.12%, LCR 121.6%. $800m 5.375% Jan 2028 senior notes (IL0011920878)."
+  },
+  {
+    "issuer_id": "doha_bank",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "Doha Bank FY24/FY25 Annual Reports & 9M 2026 QSE Filings",
+    "note": "Doha Bank is Qatar's fifth-largest conventional bank (QAR 125.3bn assets at 9M26), anchored by strong Qatari sovereign support ('A' Fitch / 'A3' Moody's) and 18.94% CAR. However, 9M26 net profit slipped 8.7% YoY to QAR 681m while +16.1% loan growth outpaced -2.1% deposit contraction (LDR ~141%), keeping reliance on $2.0bn+ EMTN wholesale funding elevated."
   },
   {
     "issuer_id": "dp_world",
@@ -1376,6 +1425,13 @@
     "topic": "Strategic Sovereign Resource Moat",
     "source": "Credit Rating Agency Memo",
     "note": "Controls world-class mineral or petrochemical reserves essential to the domestic economy, ensuring sovereign backstop support in stress scenarios."
+  },
+  {
+    "issuer_id": "equity_group",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings",
+    "note": "Equity Group is East/Central Africa's largest commercial banking franchise (KES 2.15trn assets at 9M26; >55% outside Kenya across DRC, Uganda, Tanzania, Rwanda). 9M26 PAT jumped 32% YoY to KES 71.5bn while NPLs improved sharply from 12.1% to 9.3% (71% coverage) and deposits (KES 1.58trn) provide a low 63.9% LDR."
   },
   {
     "issuer_id": "erdemir",
@@ -1906,6 +1962,13 @@
     "note": "FY25 revenue $7.15bn, Adj EBITDA $1.49bn; Q326 $1.91bn / $402m; FY26 guidance $1.4bn-$1.6bn; IL0028103310 & IL0012431792."
   },
   {
+    "issuer_id": "iec",
+    "sector": "Utilities",
+    "topic": "Filings & Credit Assessment",
+    "source": "IEC FY24/FY25 BOD Reports, H1 2026 Filings & S&P Review",
+    "note": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027–2028 USD maturities drive steady issuance."
+  },
+  {
     "issuer_id": "ihs",
     "sector": "Technology",
     "topic": "Q326 Results: Net Leverage Cut to 1.8x (from 3.3x)",
@@ -1949,6 +2012,13 @@
     "topic": "FY26 Surge (EBITDA ZAR 43.6bn, Net Cash ZAR 22.0bn)",
     "source": "Implats FY26 Report (2026)",
     "note": "FY26 rev ZAR 135.1bn (+58%), EBITDA ZAR 43.6bn, HEPS ZAR 22.9bn, adjusted net cash ZAR 22.0bn."
+  },
+  {
+    "issuer_id": "inpost",
+    "sector": "Industrials",
+    "topic": "Filings & Credit Assessment",
+    "source": "InPost FY24/FY25 Annual Reports & H1 2026 Filings",
+    "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
   },
   {
     "issuer_id": "ipoteka",
@@ -2467,6 +2537,13 @@
     "note": "$500m Perp NC5.5 AT1 priced at 6.25% (tightened 50-62.5bp from IPT on $2.1bn orderbook)."
   },
   {
+    "issuer_id": "mbank",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings",
+    "note": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Green MREL issuance (Sep-30, Mar-32, May-33) underpin strong IG credit momentum."
+  },
+  {
     "issuer_id": "mersin_port",
     "sector": "Infrastructure",
     "topic": "Fitch BB- Positive & $600m 8.25% Nov-28 Bond (XS2696793012)",
@@ -2734,6 +2811,13 @@
     "note": "Scheduled Q3/9M 2026 financial release and management call for November 30, 2026."
   },
   {
+    "issuer_id": "oetc",
+    "sector": "Utilities",
+    "topic": "Filings & Credit Assessment",
+    "source": "OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures",
+    "note": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024–2028 grid expansion while keeping net debt/equity at 1.64x (H126)."
+  },
+  {
     "issuer_id": "omantel",
     "sector": "Technology",
     "topic": "FY25 EBITDA OMR 1.16bn & H126 +73.5% Profit",
@@ -2921,6 +3005,13 @@
     "note": "FY25 NPAT PLN 7.02bn, assets PLN 337.9bn; Q3-26 TCR 20.2%; €500m Tier 2 XS3238272572 & XS3438593926."
   },
   {
+    "issuer_id": "petkim",
+    "sector": "Materials",
+    "topic": "Filings & Credit Assessment",
+    "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
+    "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+  },
+  {
     "issuer_id": "petra_diamonds",
     "sector": "Materials",
     "topic": "Nov-26 CEO Resignation & Cullinan Strategic Review",
@@ -3060,6 +3151,13 @@
     "note": "9M26 assets QAR 235.5bn, financing QAR 160.7bn, deposits QAR 145.0bn, net profit QAR 3,525m, CAR 23.6%, NPL 1.51%."
   },
   {
+    "issuer_id": "qiib",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "QIIB FY24/FY25 Annual Reports & 9M 2026 QSE Filings",
+    "note": "QIIB combines sector-leading cost efficiency (18.7% CIR at 9M26), fortress capitalization (22.4% CAR, ~16% TCE/RWA), and ~214% NPL coverage with 'A' Fitch / 'A2' Moody's Stable ratings. Steady 9M26 profit (QAR 1.115bn, +1.5% YoY) and balanced deposit funding (QAR 43.2bn vs QAR 44.1bn financing) make its Senior Sukuk curve a low-beta GCC quality anchor."
+  },
+  {
     "issuer_id": "qnb",
     "sector": "Banks",
     "topic": "9M26 Results: $402bn Assets & 19.7% CAR",
@@ -3098,6 +3196,13 @@
     "note": "9M26 NP QAR 13.3bn (+4%; QAR 16.4bn pre-IAS 29), Assets QAR 1.464tn ($402bn), NPL 2.7% (97% coverage), CAR 19.7%."
   },
   {
+    "issuer_id": "qnb_tr",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
+    "note": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+  },
+  {
     "issuer_id": "rajhi",
     "sector": "Banks",
     "topic": "9M26 Results: 23.6% CAR & +16.7% Financing Income",
@@ -3134,6 +3239,13 @@
     "topic": "Record Q3 & 22.2% CIR",
     "source": "Al Rajhi Q3/9M 2026 Filing",
     "note": "Record Q326 NP SAR 7.11bn (+12% YoY), 9M SAR 20.87bn (+13.3%), ROE 23.3%, CIR 22.2%, Assets SAR 1.08tn."
+  },
+  {
+    "issuer_id": "redefine",
+    "sector": "Real Estate",
+    "topic": "Filings & Credit Assessment",
+    "source": "Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings",
+    "note": "Redefine Properties closed FY26 (31-Aug-26) with ZAR 11.30bn revenue (+2.6%), 77.0% NOP margin, +7.5% distributable income growth (ZAR 3.9bn), and ZAR 7.3bn cash plus undrawn liquidity. Crucially, SA REIT LTV improved 180 bps to 38.8% (portfolio ZAR 102.1bn), strengthening Moody's 'Ba2' Stable cushion despite structural subordination to property-level secured debt."
   },
   {
     "issuer_id": "riyad",
@@ -3406,6 +3518,13 @@
     "note": "Mobil Producing Nigeria Unlimited (MPNU) acquisition lifted scale >135 kboepd; refinanced 2026s with $650m 9.125% 2030s at 0.53x net leverage."
   },
   {
+    "issuer_id": "sib",
+    "sector": "Banks",
+    "topic": "Filings & Capital Adequacy",
+    "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
+    "note": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+  },
+  {
     "issuer_id": "sibanye",
     "sector": "Materials",
     "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
@@ -3669,6 +3788,13 @@
     "note": "9M26 rev SAR 60.10bn (+3.7%), op profit SAR 11.28bn (+4.1%), NI SAR 10.92bn, cash dividends SAR 8.2bn."
   },
   {
+    "issuer_id": "tabreed",
+    "sector": "Utilities",
+    "topic": "Filings & Credit Assessment",
+    "source": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings",
+    "note": "Tabreed is the UAE's premier district cooling operator (1.59m RT connected capacity, +15% YoY), backed by Mubadala and ENGIE. Fixed capacity-charge concessions delivered 50.0% EBITDA margins (AED 955m) and 92% CFO conversion (AED 882m) in 9M26. Leverage stepped up to 4.6x (AED 5.8bn net debt) following the AED 1.2bn PAL Cooling acquisition, with rapid organic deleveraging expected."
+  },
+  {
     "issuer_id": "taqa",
     "sector": "Utilities",
     "topic": "FY25 & H126 ADX Filings Upgrade",
@@ -3705,6 +3831,13 @@
     "topic": "H1 2026 Results",
     "source": "TAQA H1 2026 ADX Filing",
     "note": "H126 rev AED 27.5bn, EBITDA AED 11.0bn (+7.7% YoY), net income AED 4.1bn."
+  },
+  {
+    "issuer_id": "tauron",
+    "sector": "Utilities",
+    "topic": "Filings & Credit Assessment",
+    "source": "TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26",
+    "note": "TAURON is Poland's second-largest electric utility (30% state-owned), generating PLN 34.4bn FY25 revenue and +10% YoY 9M26 EBITDA growth anchored by regulated power distribution. While current net leverage is low (~2.06x), Fitch revised its 'BBB-' outlook from Positive to Stable in Sep-26 as grid and renewables capex lifts projected FFO net leverage toward ~3.9x."
   },
   {
     "issuer_id": "tbc",

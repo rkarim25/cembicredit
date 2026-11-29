@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "id": "petkim",
+    "name": "Petkim Petrokimya Holding A.Ş.",
+    "ticker": "PETKM",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Materials",
+    "type": "corporate",
+    "rating": "CCC (Fitch, Affirmed Sep-26)",
+    "tier": "High Yield",
+    "benchmark_bond": "SOCAR-Backed Petrochemical Producer (Legacy XS1747548532 Matured)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Petkim_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-81fd-a984-cb71a2554e08",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petkim_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "TRY",
+    "provenance": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Petkim FY24 KAP Statements",
+      "revenue": 77380.8,
+      "calculated_ebitda": -1242.5,
+      "reported_ebitda": -1242.5,
+      "ebitda": -1242.5,
+      "ebitda_margin_pct": -1.6,
+      "cash": 10250.0,
+      "gross_debt": 51000.0,
+      "net_debt": 40750.0,
+      "net_leverage": 15.0,
+      "interest_coverage": 0.5,
+      "observations": "FY24 revenue TRY 77.38bn; gross loss -TRY 1.24bn amid global petrochemical oversupply; cash TRY 10.25bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Petkim FY25 KAP Statements",
+      "revenue": 89075.6,
+      "calculated_ebitda": -1500.0,
+      "reported_ebitda": -1500.0,
+      "ebitda": -1500.0,
+      "ebitda_margin_pct": -1.7,
+      "cash": 9420.0,
+      "gross_debt": 50320.0,
+      "net_debt": 40900.0,
+      "net_leverage": 15.0,
+      "interest_coverage": 0.4,
+      "observations": "FY25 revenue TRY 89.08bn; gross loss -TRY 3.08bn; cash TRY 9.42bn; net financial debt ~TRY 40.9bn; Fitch downgraded to CCC late 2025."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Petkim 9M 2026 KAP Filing & Fitch Sep-26",
+      "revenue": 100941.3,
+      "calculated_ebitda": 3500.0,
+      "reported_ebitda": 3500.0,
+      "ebitda": 3500.0,
+      "ebitda_margin_pct": 3.5,
+      "cash": 6230.0,
+      "gross_debt": 55030.0,
+      "net_debt": 48800.0,
+      "net_leverage": 12.6,
+      "interest_coverage": 0.9,
+      "observations": "9M26 rev TRY 100.94bn; gross profit turned positive TRY 3.33bn (Q2 spread spike), operating loss -TRY 6.29bn; net debt ~TRY 48.8bn; cash TRY 6.23bn; Fitch affirmed 'CCC' predicting FY26 EBITDA ~$100m & 12.6x avg net leverage."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Short-Term Working Capital & Bank Facilities (~65% ST Debt)",
+      "instrument_type": "Bank & Working Capital Debt",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1050.0,
+      "coupon": "Floating / Market",
+      "maturity": "2026-2027",
+      "seniority": "Senior Unsecured / Bank",
+      "governing_law": "Turkish Law"
+    },
+    {
+      "tranche_name": "Long-Term Bank & SOCAR Intercompany Loans",
+      "instrument_type": "Term Loans / Parent Facilities",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 550.0,
+      "coupon": "Negotiated",
+      "maturity": "2027-2029",
+      "seniority": "Senior / Subordinated Parent",
+      "governing_law": "Turkish Law"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 350.0,
+    "2027": 700.0,
+    "2028": 300.0,
+    "2029": 250.0,
+    "2030": 0.0,
+    "2031_plus": 0.0,
+    "total_outstanding_usd_m": 1600.0,
+    "source": "Petkim KAP & Fitch Sep-26"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 45.0,
+    "base_case_px": 75.0,
+    "recovery_floor_pct": 45.0,
+    "recovery_base_pct": 75.0,
+    "implied_stress_ev_multiple": "6.0x Normalized Mid-Cycle EBITDA",
+    "restructuring_framework": "Turkish Concordat / SOCAR Parent Support Restructuring",
+    "thesis": "Integrated Aliaga petrochemical complex adjacent to SOCAR's STAR Refinery. Standalone credit distressed (CCC, ~12.6x net leverage, 65% ST debt), leaving recovery heavily tied to parent SOCAR (BBB-) liquidity injections and STAR equity stake value."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Turkish bank loan maintenance tests reliant on SOCAR rollovers/waivers",
+    "restricted_payments_covenant": "Suspended amid operating losses",
+    "change_of_control_put": "SOCAR Türkiye controlling ownership",
+    "negative_pledge": "Standard Turkish commercial loan negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Petkim Short-Term Turkish Bank & SOCAR Liquidity Facilities",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 450.0,
+    "undrawn_available_usd_m": 150.0,
+    "drawn_margin": "Market TRY/USD Rates",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2027-06-30",
+    "syndicate_banks": "Turkish Commercial Banks & SOCAR Group",
+    "rcf_financial_covenants": "Reliant on short-term rollovers & SOCAR ad-hoc support"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Underweight / Distressed 'CCC' Standalone Relying on SOCAR Rollovers",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+    },
+    "positives": [
+      "Controlling ownership by SOCAR (BBB- Stable) with operational integration to neighboring STAR Refinery.",
+      "Monopoly domestic Turkish petrochemical footprint (Aliaga complex + modernized 40k DWT Pier-2).",
+      "Temporary Q226 ethylene-naphtha spread spike lifted 9M26 gross profit back to +TRY 3.33bn."
+    ],
+    "negatives": [
+      "Fitch 'CCC' rating: structural Asian/European petrochemical oversupply keeps standalone FCF negative and leverage ~12.6x.",
+      "Heavy short-term debt maturity wall (~65% of financial debt short-term) with declining cash (TRY 6.23bn mid-26).",
+      "High TRY/USD financing costs drove 9M26 operating loss of -TRY 6.29bn."
+    ],
+    "background": "Listed on BIST and controlled by SOCAR Türkiye, Petkim operates 15 petrochemical plants in Aliaga, Izmir, producing ethylene, polyethylene, PVC, and aromatics integrated with STAR Refinery.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Revenue TRY 100.94bn, Gross Profit +TRY 3.33bn, Operating Loss -TRY 6.29bn",
+        "impact": "Q2 margin bounce faded in Q3, preserving elevated leverage and cash burn."
+      },
+      {
+        "date": "Sep 2026",
+        "driver": "Fitch Affirms Petkim at 'CCC' Citing 12.6x Leverage & ST Refinancing Wall",
+        "impact": "Highlighted dependence on SOCAR ad-hoc support for 2026-2027 debt service."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 KAP audited results & 2027 ST debt rollover update",
+        "credit_impact": "Critical liquidity and SOCAR support check"
+      },
+      {
+        "date": "2027",
+        "event": "FID evaluation on SOCAR-Petkim $5bn-$7bn Aliaga expansion",
+        "credit_impact": "Watch for ring-fencing vs balance sheet burden"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "EBITDA & Liquidity",
+      "management_target": "Improve operational cash flow via STAR synergies",
+      "current_runrate": "Fitch FY26E EBITDA ~$100m, ~12.6x leverage",
+      "tracking_status": "Behind",
+      "variance_analysis": "Prolonged petrochemical cycle trough delays deleveraging",
+      "last_guided_source": "Fitch Sep-26 & KAP 9M26",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.petkim.com.tr/en/investor-relations",
+    "days_to_earnings": 96
+  },
+  "management_questions": [
+    {
+      "question": "What formal credit lines or equity/subordinated loan commitments has SOCAR provided for 2027 maturities?",
+      "focus_area": "Parent Support",
+      "relevance": "CCC liquidity runway"
+    },
+    {
+      "question": "What portion of Petkim's ~65% short-term debt consists of trade finance vs uncommitted bank overdrafts?",
+      "focus_area": "Refinancing Wall",
+      "relevance": "Rollover risk"
+    },
+    {
+      "question": "How has STAR Refinery feedstock pricing adjusted under 2026 spreads?",
+      "focus_area": "Gross Margin",
+      "relevance": "EBITDA floor"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "petkim",
+      "sector": "Materials",
+      "topic": "Filings & Credit Assessment",
+      "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
+      "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review)",
+      "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
+      "summary": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "CCC (Fitch, Affirmed Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.0,
+      "ebitda": -1242.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

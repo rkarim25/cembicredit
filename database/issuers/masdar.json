@@ -16,10 +16,10 @@
     "model_file": "Masdar_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681abbf11d6d8606acc77",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Masdar_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "model_type": "corp",
     "financials_currency": "AED",
-    "provenance": "financials built 27-Nov-26 from Masdar FY24/FY25 Audited Financial Statements & GMTN Green/Blue Bond Filings; quotes await [BBG]"
+    "provenance": "financials rebuilt 29-Nov-26 from Masdar FY24/FY25 Annual Reports & H1 2026 Interim Statements; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -49,6 +49,15 @@
       "observations": {
         "notes": "FY25 revenue AED 3.70bn (+9.1% YoY), net income AED 355.9m (total comprehensive income AED 2.3bn), finance costs rose to AED 1.4bn; S&P cites 5.0x-6.0x deconsolidated debt/EBITDA peak during Terra-Gen & GEK TERNA M&A."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Masdar H1 2026 Interim Financial Disclosures",
+      "revenue": 3426.0,
+      "net_profit": 323.8,
+      "observations": "H126 revenue doubled YoY to AED 3,426m (vs AED 1,730m H125); gross profit AED 1,137m; net profit AED 323.8m; expanded RCF and GMTN funding in 2026."
     }
   ],
   "capital_structure_tranches": [
@@ -107,7 +116,7 @@
     "source": "Masdar $6bn GMTN Programme public green/blue bond tranches (XS3074432959, XS3538133664, XS2651619285, XS3074435978) + syndicated RCF."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Neutral / AA- Sovereign-Backed Abu Dhabi Renewables Flagship",
       "target_price": null,
@@ -195,6 +204,12 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-11-29",
+      "title": "H1 2026 Interim Revenue Doubles YoY to AED 3.43bn",
+      "source": "Masdar H126 Disclosures (2026)",
+      "summary": "H126 revenue reached AED 3,426m (+98% YoY) with gross profit AED 1,137m and profit AED 323.8m, backed by AA- Fitch/S&P ratings and expanded RCF/GMTN liquidity."
+    },
+    {
       "date": "2026-11-27",
       "title": "Initiation \u2014 AA- GMTN Curve & Oct-26 Blue Bond",
       "source": "Masdar FY25 Statements / GMTN",
@@ -219,6 +234,19 @@
       "date": "2026-11-28",
       "period_name": "2026-11-28",
       "timestamp": "2026-11-28T05:13:19.476197",
+      "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
       "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

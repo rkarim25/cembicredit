@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "id": "boad",
+    "name": "West African Development Bank (BOAD)",
+    "ticker": "BOAD",
+    "country": "Pan-Africa (Togo)",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "BOAD EUR 1.0bn 6.250% Oct-40 (XS3192371865)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "BOAD_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-816d-a861-c5907e603b84",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BOAD_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "XOF",
+    "provenance": "BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "XOF",
+      "source": "BOAD FY24 Annual Report",
+      "assets": 3893480.0,
+      "loans": 3000000.0,
+      "equity": 1389970.0,
+      "net_profit": 39400.0,
+      "observations": "FY24 assets XOF 3,893.48bn (~EUR 5.94bn at 655.957 peg); equity 35.7% of assets (~XOF 1,390bn); debt/equity 177.4% (vs 300% statutory limit); net income XOF 39.4bn (EUR 60.1m); approved financing XOF 942.9bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "XOF",
+      "source": "BOAD Oct-25 EUR 1bn Issuance & MDB Disclosures",
+      "assets": 4550000.0,
+      "equity": 1440000.0,
+      "net_profit": 42000.0,
+      "observations": "Oct-25 issued landmark EUR 1.0bn 15yr Eurobond (6.25% Oct-40, EUR 2.7bn book), expanding long-term MDB balance sheet."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BOAD EUR 1.0bn 6.250% Oct-40",
+      "instrument_type": "Senior Unsecured MDB Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 1080.0,
+      "coupon": "6.250%",
+      "maturity": "2040-10-14",
+      "seniority": "Senior Unsecured (PCS)",
+      "governing_law": "English Law",
+      "observation": "XS3192371865"
+    },
+    {
+      "tranche_name": "BOAD 8.200% Feb-55 Hybrid/Long Bond",
+      "instrument_type": "Subordinated / Long-Dated MDB",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "8.200%",
+      "maturity": "2055-02-13",
+      "seniority": "Subordinated / Hybrid",
+      "governing_law": "English Law",
+      "observation": "XS3000457666"
+    },
+    {
+      "tranche_name": "BOAD EUR 750m 2.750% Jan-33",
+      "instrument_type": "Senior Unsecured MDB Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "2.750%",
+      "maturity": "2033-01-22",
+      "seniority": "Senior Unsecured (PCS)",
+      "governing_law": "English Law",
+      "observation": "XS2288824969"
+    },
+    {
+      "tranche_name": "BOAD $850m 4.700% Oct-31",
+      "instrument_type": "Senior Unsecured MDB Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 850.0,
+      "coupon": "4.700%",
+      "maturity": "2031-10-22",
+      "seniority": "Senior Unsecured (PCS)",
+      "governing_law": "English Law",
+      "observation": "XS2063540038"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031_plus": 3240.0,
+    "total_outstanding_usd_m": 3240.0,
+    "source": "BOAD Eurobond Disclosures"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight IG / Preferred-Creditor WAEMU Multilateral Development Bank (Baa1/BBB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn 15yr Oct-40 deal underscored deep institutional demand despite regional Sahel sovereign noise."
+    },
+    "positives": [
+      "Preferred Creditor Status (PCS) across 8 WAEMU states plus non-regional Class B shareholders (France, Germany, EIB, AfDB, China, India, Morocco).",
+      "Fortress capitalization: 35.7% equity/assets and 177.4% debt-to-equity (well below 300% statutory cap).",
+      "CFA franc peg to EUR eliminates EUR/XOF FX mismatch on EUR 1.75bn+ Eurobonds; zero maturities until Oct-31."
+    ],
+    "negatives": [
+      "Exposure to WAEMU sovereign/public borrowers including Sahel members (Mali, Burkina Faso, Niger) and Senegal fiscal noise.",
+      "Lower standalone rating headroom if multiple WAEMU members experience sovereign debt distress.",
+      "Long-duration 2040/2055 curve carries elevated interest-rate duration sensitivity."
+    ],
+    "background": "Headquartered in Lomé (Togo), BOAD is the common multilateral development finance institution of the West African Economic and Monetary Union (WAEMU), backed by BCEAO and international shareholders.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2025",
+        "driver": "Landmark EUR 1.0bn 15-Year 6.25% Oct-40 Eurobond (EUR 2.7bn Book)",
+        "impact": "Longest EUR MDB benchmark out of Africa, locking in long-term infrastructure funding."
+      },
+      {
+        "date": "2026",
+        "driver": "DJOLIBA Strategic Plan Capital & PCS Execution",
+        "impact": "Sustained Baa1/BBB IG status despite regional Sahel geopolitical challenges."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Jun-27",
+        "event": "BOAD FY25/FY26 audited annual report & Fitch sovereign-linked review",
+        "credit_impact": "Monitors WAEMU arrears and leverage vs 300% cap"
+      },
+      {
+        "date": "22-Oct-31",
+        "event": "BOAD $850m 4.70% Senior Eurobond maturity (XS2063540038)",
+        "credit_impact": "First benchmark Eurobond redemption"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Statutory Debt/Equity Ceiling",
+      "management_target": "<300% statutory debt-to-equity limit",
+      "current_runrate": "177.4% (FY24)",
+      "tracking_status": "Beating",
+      "variance_analysis": ">120 pts headroom below statutory gearing limit",
+      "last_guided_source": "BOAD FY24 Annual Report",
+      "last_verified_period": "2024A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-06-30",
+    "period_reporting": "FY 2025/2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.boad.org/en/investor-relations/",
+    "days_to_earnings": 213
+  },
+  "management_questions": [
+    {
+      "question": "What is the exact status of loan servicing from Niger, Mali, and Burkina Faso sovereign/public projects?",
+      "focus_area": "Asset Quality & PCS",
+      "relevance": "WAEMU political risk"
+    },
+    {
+      "question": "How has the Oct-25 EUR 1bn issue moved debt/equity toward the 300% statutory ceiling?",
+      "focus_area": "Leverage Headroom",
+      "relevance": "IG rating stability"
+    },
+    {
+      "question": "What portion of approved callable capital comes from A/AA-rated Class B non-regional shareholders?",
+      "focus_area": "Shareholder Support",
+      "relevance": "Moody's Baa1 anchor"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "boad",
+      "sector": "Banks",
+      "topic": "Filings & Capital Adequacy",
+      "source": "BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus",
+      "note": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn 15yr Oct-40 deal underscored deep institutional demand despite regional Sahel sovereign noise."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus)",
+      "source": "BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus",
+      "summary": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn 15yr Oct-40 deal underscored deep institutional demand despite regional Sahel sovereign noise."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (BCEAO / WAEMU Banking Commission)",
+      "covenant_threshold": "min 11.5% (Basel II/III WAEMU)",
+      "actual_current": "35.7% Equity/Assets (FY24)",
+      "headroom": "Maintains solid buffer above domestic supervisory minimums",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 8.5% CET1",
+      "actual_current": "177.4% Debt/Equity vs 300% Cap",
+      "headroom": "Adequate loss-absorbing CET1 buffer above AT1/T2 triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">200% (MDB Treasury HQLA)",
+      "headroom": "Strong HQLA and deposit funding liquidity cushion",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% regulatory capital",
+      "actual_current": "Compliant",
+      "headroom": "Regulated under BCEAO / WAEMU Banking Commission prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "BOAD Sovereign Callable Capital, BCEAO Window & DFI Funding Lines",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per EMTN / Syndicated / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International & Regional Interbank / DFI Lenders",
+    "rcf_financial_covenants": "CAR, CET1, LCR and BCEAO / WAEMU Banking Commission prudential liquidity compliance."
+  }
+}

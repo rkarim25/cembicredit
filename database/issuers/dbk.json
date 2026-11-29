@@ -246,6 +246,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
   "management_guidance_tracker": [
@@ -275,5 +288,47 @@
       "source": "financials built 24-Nov-26 from DBK FY2024/FY2025 KASE audited IFRS statements & 1Q26 Fitch review; quotes await [BBG] capture",
       "summary": "FY25 assets KZT 7.67tn (+36%), equity KZT 1.13tn, NPAT KZT 111.4bn, 1Q26 impaired loans 6% (Stage 2 18%). Moody's Baa1 / Fitch BBB / S&P BBB."
     }
-  ]
+  ],
+  "covenant_analysis": {
+    "capital_adequacy_covenant": {
+      "covenant_type": "Total Capital Adequacy Ratio (ARDFM Kazakhstan)",
+      "covenant_threshold": "min 10.5% (+ D-SIB / conservation)",
+      "actual_current": "~22.0% (FY25)",
+      "headroom": "Maintains solid regulatory capital buffer above supervisory minimum",
+      "status": "Compliant (Filings)"
+    },
+    "cet1_ratio_covenant": {
+      "covenant_type": "Common Equity Tier 1 (CET1) / Tier 1 Ratio",
+      "covenant_threshold": "min 7.5% CET1 (+ buffers)",
+      "actual_current": "~19.5% (Tier 1)",
+      "headroom": "Adequate loss-absorbing CET1 headroom above AT1/T2 PONV triggers",
+      "status": "Compliant (Filings)"
+    },
+    "liquidity_coverage_covenant": {
+      "covenant_type": "Liquidity Coverage Ratio (LCR)",
+      "covenant_threshold": "min 100.0%",
+      "actual_current": ">200% (Policy HQLA)",
+      "headroom": "Substantial HQLA & core deposit funding liquidity surplus",
+      "status": "Compliant"
+    },
+    "large_exposure_limit": {
+      "covenant_type": "Single Obligor / Large Exposure Limit",
+      "covenant_threshold": "max 25.0% equity",
+      "actual_current": "Compliant",
+      "headroom": "Monitored under ARDFM Kazakhstan prudential concentration limits",
+      "status": "Compliant"
+    },
+    "cross_default_threshold": "Standard EMTN / AT1 / Tier 2 statutory PONV & resolution terms."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$1.2B Multilateral, Chinese Policy & Syndicated Facilities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "Per Syndicated / IFI / Central Bank Repo Docs",
+    "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
+    "maturity": "Revolving / Multi-year",
+    "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
+    "rcf_financial_covenants": "CAR, CET1, LCR and ARDFM Kazakhstan prudential compliance."
+  }
 }

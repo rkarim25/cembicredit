@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-29",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1036,6 +1036,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "CCC- (Fitch, late-25) / Caa3 (Moody's) | Renewables CC",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1163,9 +1176,15 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-29"
   },
   "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "DTEK Advances Flexible Grid & GE Vernova Gas-Turbine Decentralization",
+      "source": "DTEK Corporate Releases (Nov-26)",
+      "summary": "DTEK Energy continues managing wartime asset repairs alongside strategic decentralization partnerships (GE Vernova gas-turbine flexible generation toward 2030-2031) under tight liquidity constraints."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 DTEK Energy",

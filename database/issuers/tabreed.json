@@ -1,0 +1,255 @@
+{
+  "metadata": {
+    "id": "tabreed",
+    "name": "National Central Cooling Co. PJSC (Tabreed)",
+    "ticker": "TABREED",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Utilities",
+    "type": "corporate",
+    "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "Tabreed $700m 5.279% Green Sukuk Mar-30 (XS3013061489)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Tabreed_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-814d-8f4d-da92a9c023b9",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tabreed_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "AED",
+    "provenance": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Tabreed FY24 Audited DFM Statements",
+      "revenue": 2434.0,
+      "calculated_ebitda": 1252.0,
+      "reported_ebitda": 1252.0,
+      "ebitda": 1252.0,
+      "ebitda_margin_pct": 51.4,
+      "cfo": 1189.0,
+      "capex": 257.0,
+      "fcf": 970.0,
+      "cash": 1000.0,
+      "gross_debt": 5600.0,
+      "net_debt": 4600.0,
+      "net_leverage": 3.67,
+      "interest_coverage": 4.2,
+      "observations": "FY24 rev AED 2,434m; EBITDA AED 1,252m (51.4% margin); FCF AED 970m; net debt AED 4.6bn (repurchased $207m sukuk)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Tabreed FY25 Audited DFM Statements",
+      "revenue": 2456.0,
+      "calculated_ebitda": 1268.0,
+      "reported_ebitda": 1268.0,
+      "ebitda": 1268.0,
+      "ebitda_margin_pct": 51.6,
+      "cfo": 1273.0,
+      "capex": 1601.0,
+      "fcf": -328.0,
+      "cash": 900.0,
+      "gross_debt": 6730.0,
+      "net_debt": 5830.0,
+      "net_leverage": 4.6,
+      "interest_coverage": 3.8,
+      "observations": "FY25 rev AED 2,456m; EBITDA AED 1,268m (51.6% margin); FCF -AED 328m after AED 1.2bn PAL Cooling acquisition; net debt/EBITDA 4.6x."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Tabreed 9M 2026 DFM Filing (Nov-26)",
+      "revenue": 1910.0,
+      "calculated_ebitda": 955.0,
+      "reported_ebitda": 955.0,
+      "ebitda": 955.0,
+      "ebitda_margin_pct": 50.0,
+      "cfo": 882.0,
+      "net_debt": 5800.0,
+      "net_leverage": 4.6,
+      "observations": "9M26 rev AED 1,910m (+3% YoY); EBITDA AED 955m (50% margin); CFO AED 882m (+20% YoY, 92% cash conversion); connected capacity 1.59m RT (+15%); net debt ~AED 5.8bn (4.6x)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Tabreed $700m 5.279% Green Sukuk Mar-30",
+      "instrument_type": "Senior Unsecured Green Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 700.0,
+      "coupon": "5.279%",
+      "maturity": "2030-03-05",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3013061489"
+    },
+    {
+      "tranche_name": "Tabreed $500m 2.500% Senior Bond Oct-27",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "2.500%",
+      "maturity": "2027-10-21",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Senior conventional notes"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 500.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 700.0,
+    "2031_plus": 0.0,
+    "total_outstanding_usd_m": 1200.0,
+    "source": "Tabreed Debt Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "8.0x EV/EBITDA",
+    "restructuring_framework": "UAE Federal Bankruptcy / Infrastructure Concession Protection",
+    "thesis": "Investment-grade contracted district cooling utility with 50%+ EBITDA margins, ~92% CFO conversion, and long-dated concessions (25-30yr) backed by Mubadala (~42%) and ENGIE (~40%) sponsorship; par recovery in stress."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "IG negative pledge & cross-default; RCF net leverage & interest cover tests",
+    "restricted_payments_covenant": "Balanced dividend payout subject to IG financial policy",
+    "change_of_control_put": "101% CoC put if Mubadala/ENGIE ownership drops below threshold",
+    "negative_pledge": "Standard pari passu negative pledge across Sukuk & Eurobond EMTN"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Tabreed Green Revolving Credit Facility",
+    "total_committed_capacity_usd_m": 300.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 300.0,
+    "drawn_margin": "SOFR + 110 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "UAE & International Relationship Banks",
+    "rcf_financial_covenants": "Compliant at 4.6x net leverage"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight IG Infrastructure / 50%+ Margin Mubadala & ENGIE-Backed Utility (BBB/Baa3)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Tabreed is the UAE's premier district cooling operator (1.59m RT connected capacity, +15% YoY), backed by Mubadala and ENGIE. Fixed capacity-charge concessions delivered 50.0% EBITDA margins (AED 955m) and 92% CFO conversion (AED 882m) in 9M26. Leverage stepped up to 4.6x (AED 5.8bn net debt) following the AED 1.2bn PAL Cooling acquisition, with rapid organic deleveraging expected."
+    },
+    "positives": [
+      "Highly predictable 50%+ EBITDA margins (AED 1,268m FY25) anchored by long-term CPI-linked take-or-pay capacity charges.",
+      "Strong blue-chip sponsors (Mubadala ~42% and ENGIE ~40%) supporting BBB (Fitch) / Baa3 (Moody's) Stable ratings.",
+      "92% operating cash conversion (9M26 CFO AED 882m, +20% YoY) underpins deleveraging post-PAL Cooling acquisition."
+    ],
+    "negatives": [
+      "Net leverage jumped from 3.7x (FY24) to 4.6x (FY25/9M26) to fund the AED 1.2bn PAL Cooling buyout and Palm Jebel Ali capex.",
+      "$500m 2.50% Oct-27 bond refinancing will reprice higher than its legacy 2.50% coupon.",
+      "High summer UAE cooling demand concentration and customer concentration in Abu Dhabi/Dubai real estate."
+    ],
+    "background": "Listed on DFM and headquartered in Abu Dhabi, Tabreed owns and operates 90+ district cooling plants across UAE, Saudi Arabia, Oman, Bahrain, Egypt, and India.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%",
+        "impact": "Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x."
+      },
+      {
+        "date": "Feb 2025",
+        "driver": "$700m 5.279% Green Sukuk Mar-30 (XS3013061489)",
+        "impact": "Refinanced 2025 sukuk wall and locked in 5yr green funding."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 DFM audited earnings & deleveraging trajectory vs 4.6x",
+        "credit_impact": "Confirms post-PAL Cooling FCF inflection"
+      },
+      {
+        "date": "21-Oct-27",
+        "event": "Tabreed $500m 2.50% Senior Bond maturity",
+        "credit_impact": "2027 refinancing watch"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Connected Capacity & Leverage",
+      "management_target": "Delever toward <4.0x while scaling Palm Jebel Ali & PAL Cooling",
+      "current_runrate": "9M26 4.6x net debt/EBITDA, 92% CFO conversion",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong cash conversion offsetting growth capex",
+      "last_guided_source": "Tabreed 9M26 Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.tabreed.ae/investor-relations/",
+    "days_to_earnings": 78
+  },
+  "management_questions": [
+    {
+      "question": "What is the expected timeline to bring Net Debt/EBITDA back below 4.0x following the PAL Cooling acquisition?",
+      "focus_area": "Deleveraging",
+      "relevance": "BBB/Baa3 rating headroom"
+    },
+    {
+      "question": "What total capex commitment is required across 2027–2028 for the Palm Jebel Ali concession?",
+      "focus_area": "FCF & Capex",
+      "relevance": "Refinancing needs"
+    },
+    {
+      "question": "Will the Oct-27 $500m bond be refinanced via Green Sukuk or bank term facilities?",
+      "focus_area": "Refinancing Plan",
+      "relevance": "2027 supply"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "tabreed",
+      "sector": "Utilities",
+      "topic": "Filings & Credit Assessment",
+      "source": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings",
+      "note": "Tabreed is the UAE's premier district cooling operator (1.59m RT connected capacity, +15% YoY), backed by Mubadala and ENGIE. Fixed capacity-charge concessions delivered 50.0% EBITDA margins (AED 955m) and 92% CFO conversion (AED 882m) in 9M26. Leverage stepped up to 4.6x (AED 5.8bn net debt) following the AED 1.2bn PAL Cooling acquisition, with rapid organic deleveraging expected."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings)",
+      "source": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings",
+      "summary": "Tabreed is the UAE's premier district cooling operator (1.59m RT connected capacity, +15% YoY), backed by Mubadala and ENGIE. Fixed capacity-charge concessions delivered 50.0% EBITDA margins (AED 955m) and 92% CFO conversion (AED 882m) in 9M26. Leverage stepped up to 4.6x (AED 5.8bn net debt) following the AED 1.2bn PAL Cooling acquisition, with rapid organic deleveraging expected."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.67,
+      "ebitda": 1252.0,
+      "fcf": 970.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

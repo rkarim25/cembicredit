@@ -16,7 +16,7 @@
     "model_file": "Fidelity_Bank_Nigeria_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Fidelity_Bank_Nigeria_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "model_type": "bank",
     "financials_currency": "NGN",
     "provenance": "Fidelity Bank Plc FY25 Audited NGX Financial Statements & Oct-26 Eurobond Redemption Filing, read 28-Nov-26"
@@ -70,7 +70,7 @@
     "source": "Post-28-Oct-26 full redemption of $400m 7.625% Eurobond from internal liquidity & sinking fund; domestic NGN bond curve remains."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-29",
     "verdict": {
       "stance": "Constructive / Post-Eurobond Redemption Nigerian Tier-1.5 Lender (B/B-)",
       "target_price": null,
@@ -158,6 +158,12 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-11-29",
+      "title": "CBN Approval Delay on H126 Filing; N500bn+ Capital Milestone Met",
+      "source": "NGX / Fidelity Bank (Nov-26)",
+      "summary": "Fidelity received regulatory timeline extensions for audited H126 NGX filings pending final CBN sign-off, having already surpassed the N500bn eligible capital threshold (~16.1% CAR)."
+    },
+    {
       "date": "2026-11-28",
       "title": "Initiation \u2014 FY25 NGX Audited & Oct-26 Eurobond Redemption",
       "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements & Oct-26 Eurobond Redemption Filing, read 28-Nov-26",
@@ -169,6 +175,19 @@
       "date": "2026-11-28",
       "period_name": "2026-11-28",
       "timestamp": "2026-11-28T05:13:19.476197",
+      "rating": "B Stable (Fitch) / B- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
       "rating": "B Stable (Fitch) / B- Stable (S&P)",
       "price": null,
       "ytm": null,

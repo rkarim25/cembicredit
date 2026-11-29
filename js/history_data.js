@@ -1,6 +1,6 @@
 // CEMBI Credit Master Platform - Cumulative Historical Snapshots Time Series
-// Last Snapshot Recorded: 2026-11-28 (2026-11-28T05:13:19.476197)
-// Total Issuers: 196
+// Last Snapshot Recorded: 2026-11-29 (2026-11-29T05:11:39.783213)
+// Total Issuers: 215
 
 window.CREDIT_HISTORY_DATA = {
   "ACWA": {
@@ -690,6 +690,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Baa2 / BBB",
+        "price": 96.5,
+        "ytm": 6.45,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Baa2 / BBB",
         "price": 96.5,
         "ytm": 6.45,
@@ -1396,6 +1409,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A1 / A",
+        "price": 99.8,
+        "ytm": 5.05,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -2086,6 +2112,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+        "price": 98.0,
+        "ytm": 9.25,
+        "spread_bp": 485,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
         "price": 98.0,
         "ytm": 9.25,
@@ -2792,6 +2831,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 79.5,
         "fcf": -33.9,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B- Positive (Fitch, Oct-26) / B3",
+        "price": 103.24,
+        "ytm": 9.26,
+        "spread_bp": 452,
+        "net_leverage": 6.08,
+        "ebitda": 79.5,
+        "fcf": -33.9,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -3482,6 +3534,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": 100.2,
+        "ytm": 6.45,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- (Fitch) / Ba3 (Moody's)",
         "price": 100.2,
         "ytm": 6.45,
@@ -4188,6 +4253,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- / Baa2",
+        "price": 100.1,
+        "ytm": 5.25,
+        "spread_bp": 105,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -4878,6 +4956,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ / B1",
+        "price": 99.66,
+        "ytm": 8.13,
+        "spread_bp": 329,
+        "net_leverage": 5.3,
+        "ebitda": 584.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ / B1",
         "price": 99.66,
         "ytm": 8.13,
@@ -5584,6 +5675,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 212.5,
         "fcf": -52.2,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "CCC- (S&P, Nov-26) / C (Fitch, Nov-26)",
+        "price": 89.0,
+        "ytm": 12.15,
+        "spread_bp": 780,
+        "net_leverage": 3.47,
+        "ebitda": 212.5,
+        "fcf": -52.2,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -6274,6 +6378,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B Stable (Fitch, 2026)",
+        "price": 96.5,
+        "ytm": 8.95,
+        "spread_bp": 455,
+        "net_leverage": 4.2,
+        "ebitda": 4940.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B Stable (Fitch, 2026)",
         "price": 96.5,
         "ytm": 8.95,
@@ -6980,6 +7097,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4099.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B+ / Ba3",
+        "price": 98.5,
+        "ytm": 8.45,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": 4099.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -7670,6 +7800,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B Stable (Fitch, 2026) / B+",
+        "price": 101.8,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": 385.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B Stable (Fitch, 2026) / B+",
         "price": 101.8,
         "ytm": 6.85,
@@ -8376,6 +8519,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B+ / B",
+        "price": 101.5,
+        "ytm": 8.85,
+        "spread_bp": 480,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -9066,6 +9222,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- / BBB",
+        "price": 97.2,
+        "ytm": 5.35,
+        "spread_bp": 130,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- / BBB",
         "price": 97.2,
         "ytm": 5.35,
@@ -9772,6 +9941,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- / A3",
+        "price": 99.8,
+        "ytm": 4.95,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -10462,6 +10644,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
+        "price": 101.0,
+        "ytm": 7.25,
+        "spread_bp": 320,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
         "price": 101.0,
         "ytm": 7.25,
@@ -11168,6 +11363,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Unrated / Sovereign-Capped (Nigeria B / B3 / B)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -11858,6 +12066,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
         "price": null,
         "ytm": null,
@@ -12564,6 +12785,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / Ba3 / B+",
+        "price": 99.5,
+        "ytm": 8.15,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -13254,6 +13488,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A3 / A",
+        "price": 99.7,
+        "ytm": 5.1,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A3 / A",
         "price": 99.7,
         "ytm": 5.1,
@@ -13960,6 +14207,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5450.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+        "price": 98,
+        "ytm": 5.35,
+        "spread_bp": 120,
+        "net_leverage": 4.1,
+        "ebitda": 5450.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -14650,6 +14910,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "CCC- (Fitch, late-25) / Caa3 (Moody's) | Renewables CC",
+        "price": 68.5,
+        "ytm": 18.5,
+        "spread_bp": 1410,
+        "net_leverage": null,
+        "ebitda": 520.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "CCC- (Fitch, late-25) / Caa3 (Moody's) | Renewables CC",
         "price": 68.5,
         "ytm": 18.5,
@@ -15356,6 +15629,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5217.8,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ / Baa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.51,
+        "ebitda": 5217.8,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -16046,6 +16332,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Local",
+        "price": 97.5,
+        "ytm": 10.5,
+        "spread_bp": 610,
+        "net_leverage": 0.49,
+        "ebitda": 350.0,
+        "fcf": -98.1,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Local",
         "price": 97.5,
         "ytm": 10.5,
@@ -16752,6 +17051,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 / A+",
+        "price": 100.25,
+        "ytm": 4.9,
+        "spread_bp": 70,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -17442,6 +17754,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+        "price": 98.2,
+        "ytm": 5.55,
+        "spread_bp": 150,
+        "net_leverage": null,
+        "ebitda": 1270.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
         "price": 98.2,
         "ytm": 5.55,
@@ -18148,6 +18473,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B1",
+        "price": 98.5,
+        "ytm": 7.95,
+        "spread_bp": 355,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -18838,6 +19176,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
+        "price": 99.0,
+        "ytm": 8.5,
+        "spread_bp": 445,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
         "price": 99.0,
         "ytm": 8.5,
@@ -19544,6 +19895,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Aa3 / AA-",
+        "price": 100.5,
+        "ytm": 4.85,
+        "spread_bp": 65,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -20234,6 +20598,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba2 / BB-",
+        "price": 98.8,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 87.5,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba2 / BB-",
         "price": 98.8,
         "ytm": 6.75,
@@ -20940,6 +21317,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B1",
+        "price": 99.8,
+        "ytm": 6.55,
+        "spread_bp": 195,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -21630,6 +22020,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+        "price": 98.2,
+        "ytm": 9.1,
+        "spread_bp": 470,
+        "net_leverage": 3.1,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
         "price": 98.2,
         "ytm": 9.1,
@@ -22336,6 +22739,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- / Baa3",
+        "price": 100.2,
+        "ytm": 6.05,
+        "spread_bp": 200,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -23026,6 +23442,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B / B3",
+        "price": 98.1,
+        "ytm": 7.35,
+        "spread_bp": 275,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B / B3",
         "price": 98.1,
         "ytm": 7.35,
@@ -23732,6 +24161,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa1 / BBB-",
+        "price": 99.0,
+        "ytm": 6.2,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -24422,6 +24864,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B / B2",
+        "price": 94.25,
+        "ytm": 8.75,
+        "spread_bp": 440,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B / B2",
         "price": 94.25,
         "ytm": 8.75,
@@ -25128,6 +25583,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5503.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- (Fitch / Sovereign Floor)",
+        "price": 99.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": -0.85,
+        "ebitda": 5503.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -25818,6 +26286,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ / B2",
+        "price": 91.5,
+        "ytm": 10.25,
+        "spread_bp": 590,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ / B2",
         "price": 91.5,
         "ytm": 10.25,
@@ -26524,6 +27005,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 225,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -27214,6 +27708,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (Fitch & S&P, 2026)",
+        "price": 98.5,
+        "ytm": 9.1,
+        "spread_bp": 505,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (Fitch & S&P, 2026)",
         "price": 98.5,
         "ytm": 9.1,
@@ -27920,6 +28427,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 / A",
+        "price": 99.2,
+        "ytm": 5.2,
+        "spread_bp": 115,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -28610,6 +29130,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
+        "price": 88.5,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": 0.58,
+        "ebitda": 2001000.0,
+        "fcf": 1199000.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
         "price": 88.5,
         "ytm": 6.75,
@@ -29316,6 +29849,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB / BB+",
+        "price": 98.5,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -30006,6 +30552,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B- / B3",
+        "price": 89.5,
+        "ytm": 10.45,
+        "spread_bp": 610,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B- / B3",
         "price": 89.5,
         "ytm": 10.45,
@@ -30712,6 +31271,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3176.5,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B+ Stable (Fitch, 2026)",
+        "price": 98.8,
+        "ytm": 8.25,
+        "spread_bp": 385,
+        "net_leverage": 2.2,
+        "ebitda": 3176.5,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -31402,6 +31974,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+        "price": 98.5,
+        "ytm": 7.85,
+        "spread_bp": 345,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
         "price": 98.5,
         "ytm": 7.85,
@@ -32108,6 +32693,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 149.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
+        "price": 98.2,
+        "ytm": 8.75,
+        "spread_bp": 435,
+        "net_leverage": 2.13,
+        "ebitda": 149.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -32798,6 +33396,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B- Stable (Fitch, May-26) / Caa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B- Stable (Fitch, May-26) / Caa1",
         "price": null,
         "ytm": null,
@@ -33504,6 +34115,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB / BBB",
+        "price": 98.0,
+        "ytm": 5.65,
+        "spread_bp": 160,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -34194,6 +34818,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "CCC+ (S&P) / Caa3 (Moody's) / CCC- (Fitch)",
+        "price": 93.27,
+        "ytm": 14.98,
+        "spread_bp": 1022,
+        "net_leverage": 1.32,
+        "ebitda": 1009.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "CCC+ (S&P) / Caa3 (Moody's) / CCC- (Fitch)",
         "price": 93.27,
         "ytm": 14.98,
@@ -34900,6 +35537,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "CCC (Fitch, 2026) / Caa2",
+        "price": 82.5,
+        "ytm": 13.1,
+        "spread_bp": 875,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -35590,6 +36240,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB-",
+        "price": 98.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB-",
         "price": 98.0,
         "ytm": 5.5,
@@ -36296,6 +36959,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 60095.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+        "price": 99.4,
+        "ytm": 6.9,
+        "spread_bp": 285,
+        "net_leverage": 0.7,
+        "ebitda": 60095.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -36986,6 +37662,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- / Baa3",
+        "price": 99.5,
+        "ytm": 6.45,
+        "spread_bp": 155,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- / Baa3",
         "price": 99.5,
         "ytm": 6.45,
@@ -37692,6 +38381,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
+        "price": 97.8,
+        "ytm": 5,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -38382,6 +39084,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- Stable (S&P / Fitch)",
+        "price": 99.5,
+        "ytm": 5.9,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": 1100.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- Stable (S&P / Fitch)",
         "price": 99.5,
         "ytm": 5.9,
@@ -39088,6 +39803,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ / A3",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -39778,6 +40506,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+        "price": 103.5,
+        "ytm": 7.65,
+        "spread_bp": 360,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
         "price": 103.5,
         "ytm": 7.65,
@@ -40484,6 +41225,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 10878.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB Stable (Fitch, Sep-26) / Baa1 Stable (Moody's, Jul-26)",
+        "price": 99.2,
+        "ytm": 5.3,
+        "spread_bp": 125,
+        "net_leverage": 0.34,
+        "ebitda": 10878.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -41174,6 +41928,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+        "price": 97.2,
+        "ytm": 5.95,
+        "spread_bp": 190,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
         "price": 97.2,
         "ytm": 5.95,
@@ -41880,6 +42647,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Aa3 / A+",
+        "price": 99.5,
+        "ytm": 5.0,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -42570,6 +43350,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A1 / A-",
+        "price": 100.8,
+        "ytm": 4.75,
+        "spread_bp": 55,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A1 / A-",
         "price": 100.8,
         "ytm": 4.75,
@@ -43276,6 +44069,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 / A",
+        "price": 99.6,
+        "ytm": 5.15,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -43966,6 +44772,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- Stable (Fitch)",
+        "price": 98.5,
+        "ytm": 5.75,
+        "spread_bp": 170,
+        "net_leverage": null,
+        "ebitda": 4243.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- Stable (Fitch)",
         "price": 98.5,
         "ytm": 5.75,
@@ -44672,6 +45491,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A1 / A+",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -45362,6 +46194,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B / B2 Implied (Unrated Publicly)",
+        "price": 97.5,
+        "ytm": 10.4,
+        "spread_bp": 600,
+        "net_leverage": null,
+        "ebitda": 1010.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B / B2 Implied (Unrated Publicly)",
         "price": 97.5,
         "ytm": 10.4,
@@ -46068,6 +46913,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 60012.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+        "price": 98.4,
+        "ytm": 7.85,
+        "spread_bp": 365,
+        "net_leverage": 1.23,
+        "ebitda": 60012.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -46758,6 +47616,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A1 / A",
+        "price": 99.2,
+        "ytm": 5.15,
+        "spread_bp": 110,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A1 / A",
         "price": 99.2,
         "ytm": 5.15,
@@ -47464,6 +48335,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 245,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -48154,6 +49038,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A1 / A-",
+        "price": 100.1,
+        "ytm": 4.95,
+        "spread_bp": 75,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A1 / A-",
         "price": 100.1,
         "ytm": 4.95,
@@ -48860,6 +49757,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
+        "price": 102.0,
+        "ytm": 7.95,
+        "spread_bp": 390,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -49550,6 +50460,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B- / B3 (Angola Sovereign Cap)",
+        "price": 97.2,
+        "ytm": 9.15,
+        "spread_bp": 475,
+        "net_leverage": null,
+        "ebitda": 3400.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B- / B3 (Angola Sovereign Cap)",
         "price": 97.2,
         "ytm": 9.15,
@@ -50256,6 +51179,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
+        "price": 98.0,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -50946,6 +51882,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A1 / A+",
+        "price": 97.5,
+        "ytm": 4.85,
+        "spread_bp": 80,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A1 / A+",
         "price": 97.5,
         "ytm": 4.85,
@@ -51652,6 +52601,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Aa3 / AA-",
+        "price": 98.5,
+        "ytm": 4.9,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -52342,6 +53304,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
+        "price": 98.0,
+        "ytm": 9.85,
+        "spread_bp": 550,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
         "price": 98.0,
         "ytm": 9.85,
@@ -53048,6 +54023,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / BB-",
+        "price": 99.2,
+        "ytm": 7.45,
+        "spread_bp": 340,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -53738,6 +54726,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB / BB-",
+        "price": 99.8,
+        "ytm": 7.15,
+        "spread_bp": 310,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB / BB-",
         "price": 99.8,
         "ytm": 7.15,
@@ -54444,6 +55445,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1008.1,
         "fcf": 141.8,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "CCC+ / CCC+ / Caa2",
+        "price": 97.0,
+        "ytm": 16.5,
+        "spread_bp": 1180,
+        "net_leverage": 1.41,
+        "ebitda": 1008.1,
+        "fcf": 141.8,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -55134,6 +56148,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB / BB-",
+        "price": 99.5,
+        "ytm": 7.2,
+        "spread_bp": 315,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB / BB-",
         "price": 99.5,
         "ytm": 7.2,
@@ -55840,6 +56867,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB / BB-",
+        "price": 96.8,
+        "ytm": 6.95,
+        "spread_bp": 290,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -56530,6 +57570,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (Fitch, 2026) / B1",
+        "price": 99.8,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (Fitch, 2026) / B1",
         "price": 99.8,
         "ytm": 6.75,
@@ -57236,6 +58289,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "RD / D (Selective Default, 2026)",
+        "price": 64.0,
+        "ytm": 19.25,
+        "spread_bp": 1485,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -57926,6 +58992,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- / B1",
+        "price": 99.2,
+        "ytm": 6.95,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- / B1",
         "price": 99.2,
         "ytm": 6.95,
@@ -58632,6 +59711,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B1",
+        "price": 99.4,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -59322,6 +60414,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Caa1 Neg (Moody's) / B- RWN (Fitch)",
+        "price": 63.5,
+        "ytm": 27.2,
+        "spread_bp": 2250,
+        "net_leverage": 3.62,
+        "ebitda": 15958.0,
+        "fcf": -4991.7,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Caa1 Neg (Moody's) / B- RWN (Fitch)",
         "price": 63.5,
         "ytm": 27.2,
@@ -60375,6 +61480,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5759.0,
         "fcf": -2330.0,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+        "price": 51.8,
+        "ytm": 19.8,
+        "spread_bp": 1580,
+        "net_leverage": 10.2,
+        "ebitda": 5759.0,
+        "fcf": -2330.0,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -60909,6 +62027,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ Stable (Fitch, May-26)",
+        "price": 105.0,
+        "ytm": 8.6,
+        "spread_bp": 391,
+        "net_leverage": null,
+        "ebitda": 212.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ Stable (Fitch, May-26)",
         "price": 105.0,
         "ytm": 8.6,
@@ -61459,6 +62590,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 240.5,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B+ (S&P)",
+        "price": 99.5,
+        "ytm": 7.85,
+        "spread_bp": 420,
+        "net_leverage": null,
+        "ebitda": 240.5,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -61850,6 +62994,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- (S&P) / BB (Fitch)",
+        "price": 87.0,
+        "ytm": 16.0,
+        "spread_bp": 1120,
+        "net_leverage": 4.69,
+        "ebitda": 322.9,
+        "fcf": -189.2,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- (S&P) / BB (Fitch)",
         "price": 87.0,
         "ytm": 16.0,
@@ -62257,6 +63414,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 521.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 521.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -62362,6 +63532,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB / Ba2",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB / Ba2",
         "price": null,
         "ytm": null,
@@ -62483,6 +63666,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2477.3,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa1 / BBB+",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.8,
+        "ebitda": 2477.3,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -62588,6 +63784,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Neg (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.08,
+        "ebitda": 684.0,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Neg (Fitch)",
         "price": null,
         "ytm": null,
@@ -62709,6 +63918,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 539.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B / B2 / B",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.66,
+        "ebitda": 539.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -62814,6 +64036,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB (Fitch)",
         "price": null,
         "ytm": null,
@@ -62935,6 +64170,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4600.0,
         "fcf": 2068.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa3 / BBB- / BBB-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.11,
+        "ebitda": 4600.0,
+        "fcf": 2068.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63027,6 +64275,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba2 / BB- / AAA(zaf)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba2 / BB- / AAA(zaf)",
         "price": null,
         "ytm": null,
@@ -63135,6 +64396,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B (Fitch) / AA-(nga)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63227,6 +64501,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -63335,6 +64622,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63427,6 +64727,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
         "price": null,
         "ytm": null,
@@ -63535,6 +64848,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63614,6 +64940,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A+ (Fitch) / BBB+ (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A+ (Fitch) / BBB+ (CI)",
         "price": null,
         "ytm": null,
@@ -63709,6 +65048,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63788,6 +65140,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -63883,6 +65248,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -63962,6 +65340,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
         "price": null,
         "ytm": null,
@@ -64057,6 +65448,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64136,6 +65540,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
         "price": null,
         "ytm": null,
@@ -64231,6 +65648,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -64318,6 +65748,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64384,6 +65827,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -64466,6 +65922,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -64532,6 +66001,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B Stable (Fitch) / B (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B Stable (Fitch) / B (S&P)",
         "price": null,
         "ytm": null,
@@ -64614,6 +66096,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (S&P, Jun-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64680,6 +66175,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
         "price": null,
         "ytm": null,
@@ -64762,6 +66270,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4561.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 4561.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64828,6 +66349,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
         "price": null,
         "ytm": null,
@@ -64910,6 +66444,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64976,6 +66523,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8700.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -65058,6 +66618,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -65124,6 +66697,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -65206,6 +66792,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 16154000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.57,
+        "ebitda": 16154000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65259,6 +66858,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -65328,6 +66940,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65381,6 +67006,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "AA- (Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "AA- (Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -65450,6 +67088,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa2 (Moody's) / BBB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65503,6 +67154,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Negative (Fitch, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Negative (Fitch, Nov-26)",
         "price": null,
         "ytm": null,
@@ -65572,6 +67236,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2747.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.21,
+        "ebitda": 2747.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65625,6 +67302,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B Negative (S&P, Nov-26) / B+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 26000.0,
+        "fcf": -11400.0,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B Negative (S&P, Nov-26) / B+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -65694,6 +67384,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65747,6 +67450,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Restructured (Jul-26) / CCC",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Restructured (Jul-26) / CCC",
         "price": null,
         "ytm": null,
@@ -65816,6 +67532,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -65869,6 +67598,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba1 (Moody's) / BB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -65938,6 +67680,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Lagging"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
       }
     ]
   },
@@ -65991,6 +67746,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
         "price": null,
         "ytm": null,
@@ -66060,6 +67828,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 (Moody's) / A- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66113,6 +67894,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Aa3 (Moody's) / A+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.2,
+        "ebitda": 232600.0,
+        "fcf": 85300.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Aa3 (Moody's) / A+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -66182,6 +67976,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1950.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Ba3 (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1950.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -66235,6 +68042,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": -500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "CCC (Fitch upgrade from RD, Nov-26)",
         "price": null,
         "ytm": null,
@@ -66304,6 +68124,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66344,6 +68177,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -66400,6 +68246,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 8650.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8650.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66440,6 +68299,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Stable (S&P, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Stable (S&P, Oct-26)",
         "price": null,
         "ytm": null,
@@ -66496,6 +68368,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66536,6 +68421,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -66592,6 +68490,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A Stable (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66632,6 +68543,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -66688,6 +68612,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66728,6 +68665,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B- Stable (S&P, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B- Stable (S&P, Nov-26)",
         "price": null,
         "ytm": null,
@@ -66784,6 +68734,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66824,6 +68787,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB+ Stable (Fitch, 2026)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.5,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB+ Stable (Fitch, 2026)",
         "price": null,
         "ytm": null,
@@ -66880,6 +68856,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB / Ba2 (Implied, Net Cash)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -66920,6 +68909,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.0,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- Positive (Fitch) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -66976,6 +68978,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 825000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 825000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67016,6 +69031,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A- (S&P) / BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A- (S&P) / BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -67072,6 +69100,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB (S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67112,6 +69153,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
         "price": null,
         "ytm": null,
@@ -67168,6 +69222,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch) / BB Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67195,6 +69262,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "AA- (Implied ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.7,
+        "ebitda": 3860.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "AA- (Implied ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -67238,6 +69318,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A3 (Moody's) / AAA (China Chengxin)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67265,6 +69358,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.17,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
         "price": null,
         "ytm": null,
@@ -67308,6 +69414,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67335,6 +69454,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A- (S&P/Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A- (S&P/Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -67378,6 +69510,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1272.7,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1272.7,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67405,6 +69550,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- (S&P) / BBB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.95,
+        "ebitda": 8500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- (S&P) / BBB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -67448,6 +69606,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1330.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / Ba3 (S&P / Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 1330.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67475,6 +69646,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1160.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
         "price": null,
         "ytm": null,
@@ -67518,6 +69702,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB (S&P) / BBB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67545,6 +69742,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB- (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB- (S&P/Fitch)",
         "price": null,
         "ytm": null,
@@ -67588,6 +69798,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67615,6 +69838,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -67658,6 +69894,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67685,6 +69934,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A1 (Moody's) / A (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A1 (Moody's) / A (Fitch)",
         "price": null,
         "ytm": null,
@@ -67728,6 +69990,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- (Fitch) / B1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67755,6 +70030,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "CCC / CCC+ (S&P / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 12220.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "CCC / CCC+ (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -67798,6 +70086,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- / B+ (Fitch / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67812,6 +70113,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
         "price": null,
         "ytm": null,
@@ -67842,6 +70156,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -67856,6 +70183,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -67886,6 +70226,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67900,6 +70253,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
         "price": null,
         "ytm": null,
@@ -67930,6 +70296,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "NR (Dubai State-Owned)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -67944,6 +70323,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -67974,6 +70366,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B Stable (Fitch) / B- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -67988,6 +70393,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "Ba2 Positive (Moody's) / Aaa(za)",
         "price": null,
         "ytm": null,
@@ -68018,6 +70436,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -68032,6 +70463,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -68062,6 +70506,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 115000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 115000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -68076,6 +70533,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "AA- Sr Sec / A+ Sub (Fitch)",
         "price": null,
         "ytm": null,
@@ -68106,6 +70576,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -68120,6 +70603,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -68150,6 +70646,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 226241.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 226241.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -68164,6 +70673,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2026-11-28",
         "period_name": "2026-11-28",
         "timestamp": "2026-11-28T05:13:19.476197",
+        "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
         "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
         "price": null,
         "ytm": null,
@@ -68192,6 +70714,437 @@ window.CREDIT_HISTORY_DATA = {
         "spread_bp": null,
         "net_leverage": null,
         "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "ANB": {
+    "ticker": "ANB",
+    "name": "Arab National Bank",
+    "sector": "Banks",
+    "country": "Saudi Arabia",
+    "benchmark_bond": "ANB Sukuk $750m 6.50% Perp AT1 (XS3482759688)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "ARDSHIN": {
+    "ticker": "ARDSHIN",
+    "name": "Ardshinbank CJSC",
+    "sector": "Banks",
+    "country": "Armenia",
+    "benchmark_bond": "Ardshinbank $600m 6.600% Jan-31 (XS3239201414)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "BBK": {
+    "ticker": "BBK",
+    "name": "Bank of Bahrain and Kuwait B.S.C.",
+    "sector": "Banks",
+    "country": "Bahrain",
+    "benchmark_bond": "BBK $500m 6.875% Senior Unsecured EMTN Jun-29 (XS2834924867)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "BVT": {
+    "ticker": "BVT",
+    "name": "The Bidvest Group Limited",
+    "sector": "Industrials",
+    "country": "South Africa",
+    "benchmark_bond": "Bidvest UK $500m 6.200% Sep-32 (XS3179720167)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "BOAD": {
+    "ticker": "BOAD",
+    "name": "West African Development Bank (BOAD)",
+    "sector": "Banks",
+    "country": "Pan-Africa (Togo)",
+    "benchmark_bond": "BOAD EUR 1.0bn 6.250% Oct-40 (XS3192371865)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "DENIZ": {
+    "ticker": "DENIZ",
+    "name": "DenizBank A.\u015e.",
+    "sector": "Banks",
+    "country": "Turkey",
+    "benchmark_bond": "DenizBank 6.500% Nov-29 EMTN (XS2948447086)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- Stable (Fitch, VR bb-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "DHBK": {
+    "ticker": "DHBK",
+    "name": "Doha Bank Q.P.S.C.",
+    "sector": "Banks",
+    "country": "Qatar",
+    "benchmark_bond": "Doha Finance $500m 6.250% Oct-31 (XS3401886752)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A (Fitch) / A3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "EQTY": {
+    "ticker": "EQTY",
+    "name": "Equity Group Holdings Plc",
+    "sector": "Banks",
+    "country": "Kenya",
+    "benchmark_bond": "Equity Group DFI Tier 2 & Multilateral Facilities",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "IEC": {
+    "ticker": "IEC",
+    "name": "Israel Electric Corporation Ltd.",
+    "sector": "Utilities",
+    "country": "Israel",
+    "benchmark_bond": "IEC $500m 5.633% Jan-38 (IL0012349887)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.36,
+        "ebitda": 5500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "INPOST": {
+    "ticker": "INPOST",
+    "name": "InPost S.A.",
+    "sector": "Industrials",
+    "country": "Poland",
+    "benchmark_bond": "InPost EUR 850m 4.000% Apr-31 (XS3176794595)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB+ Stable (Fitch) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.9,
+        "ebitda": 3600.0,
+        "fcf": 1000.0,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "MBK": {
+    "ticker": "MBK",
+    "name": "mBank S.A.",
+    "sector": "Banks",
+    "country": "Poland",
+    "benchmark_bond": "mBank EUR 500m Green Senior Non-Preferred Sep-30 (XS2907137736)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "OETC": {
+    "ticker": "OETC",
+    "name": "Oman Electricity Transmission Company SAOC",
+    "sector": "Utilities",
+    "country": "Oman",
+    "benchmark_bond": "OETC $750m 4.662% Green Sukuk Oct-30 (XS3199474852)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.26,
+        "ebitda": 143.2,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "PETKM": {
+    "ticker": "PETKM",
+    "name": "Petkim Petrokimya Holding A.\u015e.",
+    "sector": "Materials",
+    "country": "Turkey",
+    "benchmark_bond": "SOCAR-Backed Petrochemical Producer (Legacy XS1747548532 Matured)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "CCC (Fitch, Affirmed Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 15.0,
+        "ebitda": -1242.5,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "QIIK": {
+    "ticker": "QIIK",
+    "name": "Qatar International Islamic Bank (QIIB)",
+    "sector": "Banks",
+    "country": "Qatar",
+    "benchmark_bond": "QIIB $500m 5.908% Senior Sukuk Dec-31 (XS3581812289)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "QNBTR": {
+    "ticker": "QNBTR",
+    "name": "QNB Bank A.\u015e. (QNB T\u00fcrkiye)",
+    "sector": "Banks",
+    "country": "Turkey",
+    "benchmark_bond": "QNB T\u00fcrkiye $500m 7.250% Senior May-29 (XS2798098310)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "RDF": {
+    "ticker": "RDF",
+    "name": "Redefine Properties Limited",
+    "sector": "Real Estate",
+    "country": "South Africa",
+    "benchmark_bond": "Redefine DMTN Senior Unsecured Notes (ZAG000190075)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "Ba2 Stable (Moody's) / Aa2.za",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "SIB": {
+    "ticker": "SIB",
+    "name": "Sharjah Islamic Bank PJSC",
+    "sector": "Banks",
+    "country": "UAE",
+    "benchmark_bond": "SIB $500m 4.600% Senior Sukuk Nov-30 (XS3220972478)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "TABREED": {
+    "ticker": "TABREED",
+    "name": "National Central Cooling Co. PJSC (Tabreed)",
+    "sector": "Utilities",
+    "country": "UAE",
+    "benchmark_bond": "Tabreed $700m 5.279% Green Sukuk Mar-30 (XS3013061489)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.67,
+        "ebitda": 1252.0,
+        "fcf": 970.0,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "TPE": {
+    "ticker": "TPE",
+    "name": "TAURON Polska Energia S.A.",
+    "sector": "Utilities",
+    "country": "Poland",
+    "benchmark_bond": "TAURON EUR 500m 2.375% Jul-27 (XS1577960203)",
+    "snapshots": [
+      {
+        "date": "2026-11-29",
+        "period_name": "2026-11-29",
+        "timestamp": "2026-11-29T05:11:39.783213",
+        "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.7,
+        "ebitda": 6470.0,
         "fcf": null,
         "guidance_status": "On Track"
       }

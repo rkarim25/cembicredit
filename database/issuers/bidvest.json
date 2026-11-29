@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "id": "bidvest",
+    "name": "The Bidvest Group Limited",
+    "ticker": "BVT",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Industrials",
+    "type": "corporate",
+    "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "Bidvest UK $500m 6.200% Sep-32 (XS3179720167)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bidvest_Credit_Model.xlsx",
+    "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bidvest_Credit_Model.xlsx",
+    "last_updated": "2026-11-29",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports, read 2026-11-29; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Bidvest FY25 JSE Annual Report (Jun-25)",
+      "revenue": 126610.0,
+      "calculated_ebitda": 13900.0,
+      "reported_ebitda": 13900.0,
+      "ebitda": 13900.0,
+      "ebitda_margin_pct": 11.0,
+      "cfo": 14700.0,
+      "net_debt": 30580.0,
+      "net_leverage": 2.2,
+      "interest_coverage": 5.5,
+      "observations": "FY25 (ended Jun-25) revenue ZAR 126.61bn; EBITDA ZAR 13.9bn; CFO ZAR 14.7bn; net debt/EBITDA 2.2x."
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Bidvest FY26 JSE Audited Report (Ended 30-Jun-26)",
+      "revenue": 130320.0,
+      "calculated_ebitda": 14900.0,
+      "reported_ebitda": 14900.0,
+      "ebitda": 14900.0,
+      "ebitda_margin_pct": 11.4,
+      "cfo": 17200.0,
+      "gross_debt": 41780.0,
+      "net_debt": 28310.0,
+      "net_leverage": 1.9,
+      "interest_coverage": 6.2,
+      "observations": "FY26 (ended Jun-26) revenue ZAR 130.32bn; trading profit +8.4% to ZAR 13.1bn; LTM EBITDA ZAR 14.9bn; CFO surged to ZAR 17.2bn; total debt ZAR 41.78bn; net debt/EBITDA dropped to 1.9x."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bidvest Group (UK) $500m 6.200% Sep-32",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.200%",
+      "maturity": "2032-09-17",
+      "seniority": "Senior Unsecured (Parent Gtd)",
+      "governing_law": "English Law",
+      "observation": "XS3179720167 (RegS) / US088932AA63 (144A)"
+    },
+    {
+      "tranche_name": "Bidvestco ZAR DMTN & Bank Facilities",
+      "instrument_type": "Domestic MTN & Term Loans",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 1820.0,
+      "coupon": "JIBAR / Fixed",
+      "maturity": "2027-2031",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 450.0,
+    "2028": 450.0,
+    "2029": 400.0,
+    "2030": 370.0,
+    "2031_plus": 500.0,
+    "total_outstanding_usd_m": 2320.0,
+    "source": "Bidvest FY26 Results & Eurobond Docs"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "5.5x EV/EBITDA",
+    "restructuring_framework": "SA Business Rescue / UK Scheme",
+    "thesis": "Highly diversified, asset-light services, freight, and distribution conglomerate generating ZAR 17.2bn CFO at just 1.9x net leverage; parent-guaranteed senior unsecured 2032 Eurobonds enjoy >3x enterprise value coverage."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank/DMTN Net Debt/EBITDA ceiling <=3.0x (actual 1.9x FY26) & min ICR >=3.5x",
+    "restricted_payments_covenant": "Disciplined dividend policy funded from surplus FCF",
+    "change_of_control_put": "101% CoC put on $500m Sep-32 notes",
+    "negative_pledge": "Standard senior unsecured negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bidvest Multi-Currency ZAR/GBP/USD Revolving Credit Facilities",
+    "total_committed_capacity_usd_m": 900.0,
+    "drawn_amount_usd_m": 180.0,
+    "undrawn_available_usd_m": 720.0,
+    "drawn_margin": "SOFR/SONIA/JIBAR + 130 bps",
+    "undrawn_commitment_fee": "45 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "International & SA Banks",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=3.0x (1.9x FY26)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-29",
+    "verdict": {
+      "stance": "Overweight / High-Cash-Conversion Diversified SA & International Services Leader (BB/Ba2 Pos)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/European/Australian hard-currency hygiene & facilities cash flows with a clean $500m 6.20% Sep-32 Eurobond."
+    },
+    "positives": [
+      "Deleveraging to 1.9x net debt/EBITDA (from 2.2x) backed by ZAR 17.2bn CFO in FY26.",
+      "Expanding international hard-currency earnings (UK, Ireland, Australia, Europe) diversifying beyond South Africa.",
+      "Clean USD debt profile following late-2025 tender/refinancing into $500m 6.20% Sep-32 notes (XS3179720167) and Moody's Positive outlook."
+    ],
+    "negatives": [
+      "Ratings constrained near South African sovereign band (BB / Ba2 Pos) despite international diversification.",
+      "Bolt-on M&A appetite in UK/Europe could temporarily push leverage back above 2.0x.",
+      "South African freight/port logistics exposure tied to Transnet volume recovery."
+    ],
+    "background": "Listed on JSE (BVT), The Bidvest Group is a leading South African industrial, services, trading, and freight conglomerate with expanding international facilities management and hygiene operations.",
+    "recent_drivers": [
+      {
+        "date": "Sep 2026",
+        "driver": "FY26 Results (Jun-26): CFO ZAR 17.2bn, Trading Profit +8.4%, Leverage Down to 1.9x",
+        "impact": "Strong working capital release and resilient service margins accelerated deleveraging."
+      },
+      {
+        "date": "Late 2025/2026",
+        "driver": "Liability Management & $500m 6.20% Sep-32 Eurobond (XS3179720167)",
+        "impact": "Eliminated near-term USD refinancing overhang."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "H1 FY27 interim results (period ending Dec-26)",
+        "credit_impact": "Monitors M&A cadence and 1.9x leverage maintenance"
+      },
+      {
+        "date": "17-Sep-32",
+        "event": "Bidvest UK $500m 6.20% Senior Eurobond maturity (XS3179720167)",
+        "credit_impact": "Sole USD benchmark bond"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Leverage & Cash Conversion",
+      "management_target": "Maintain Net Debt/EBITDA <2.2x",
+      "current_runrate": "1.9x at FY26",
+      "tracking_status": "Beating",
+      "variance_analysis": "ZAR 17.2bn CFO outpaced capex and dividends",
+      "last_guided_source": "Bidvest FY26 Report",
+      "last_verified_period": "FY26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-02",
+    "period_reporting": "H1 FY27",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.bidvest.co.za/investor-relations.php",
+    "days_to_earnings": 93
+  },
+  "management_questions": [
+    {
+      "question": "What percentage of FY26 EBITDA is now generated outside South Africa in GBP/EUR/AUD?",
+      "focus_area": "Hard-Currency Mix",
+      "relevance": "Sovereign ceiling decoupling"
+    },
+    {
+      "question": "What is the M&A pipeline for FY27 and upper leverage tolerance?",
+      "focus_area": "Capital Allocation",
+      "relevance": "Ba2 Positive upgrade trigger"
+    },
+    {
+      "question": "How is Bidvest Freight adapting to private-sector rail/port concessions in South Africa?",
+      "focus_area": "Freight Segment",
+      "relevance": "Domestic margin growth"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "bidvest",
+      "sector": "Industrials",
+      "topic": "Filings & Credit Assessment",
+      "source": "Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports",
+      "note": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/European/Australian hard-currency hygiene & facilities cash flows with a clean $500m 6.20% Sep-32 Eurobond."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-29",
+      "title": "Initial Filings Build (Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports)",
+      "source": "Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports",
+      "summary": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/European/Australian hard-currency hygiene & facilities cash flows with a clean $500m 6.20% Sep-32 Eurobond."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}
