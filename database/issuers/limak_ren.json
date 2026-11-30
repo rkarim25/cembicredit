@@ -1011,6 +1011,19 @@
       "ebitda": 149.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
+      "price": 98.2,
+      "ytm": 8.75,
+      "spread_bp": 435,
+      "net_leverage": 2.13,
+      "ebitda": 149.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [

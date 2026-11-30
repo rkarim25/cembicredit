@@ -154,15 +154,15 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027–2028 USD maturities drive steady issuance."
+      "summary": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027\u20132028 USD maturities drive steady issuance."
     },
     "positives": [
       "99.85% State of Israel ownership with S&P assessing 'very high' likelihood of extraordinary sovereign support (BBB+ Stable).",
-      "New 3-year Electricity Authority tariff mechanism (2026–2028) and lower gas-vs-coal fuel mix lifted FY25 EBITDA to ILS 7.7bn.",
+      "New 3-year Electricity Authority tariff mechanism (2026\u20132028) and lower gas-vs-coal fuel mix lifted FY25 EBITDA to ILS 7.7bn.",
       "Deep market access demonstrated by Jan-26 $500m 2038 USD bond and Apr-26 ILS 3.0bn domestic CPI-linked issuance."
     ],
     "negatives": [
-      "Elevated ILS 7bn–8bn annual capex (grid upgrades, smart meters, coal-to-gas conversion) limits FCF deleveraging.",
+      "Elevated ILS 7bn\u20138bn annual capex (grid upgrades, smart meters, coal-to-gas conversion) limits FCF deleveraging.",
       "Geopolitical security exposure and Moody's 'Baa2' Negative sovereign-linked outlook.",
       "$1.6bn USD bond maturities across Dec-27 ($600m) and Aug-28 ($1.0bn)."
     ],
@@ -218,7 +218,7 @@
       "relevance": "USD supply"
     },
     {
-      "question": "How effectively does the 2026–2028 tariff framework pass through geopolitical/security capex?",
+      "question": "How effectively does the 2026\u20132028 tariff framework pass through geopolitical/security capex?",
       "focus_area": "Tariff Recovery",
       "relevance": "EBITDA stability"
     },
@@ -234,7 +234,7 @@
       "sector": "Utilities",
       "topic": "Filings & Credit Assessment",
       "source": "IEC FY24/FY25 BOD Reports, H1 2026 Filings & S&P Review",
-      "note": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027–2028 USD maturities drive steady issuance."
+      "note": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027\u20132028 USD maturities drive steady issuance."
     }
   ],
   "historical_notes": [
@@ -242,7 +242,7 @@
       "date": "2026-11-29",
       "title": "Initial Filings Build (IEC FY24/FY25 BOD Reports, H1 2026 Filings & S&P Review)",
       "source": "IEC FY24/FY25 BOD Reports, H1 2026 Filings & S&P Review",
-      "summary": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027–2028 USD maturities drive steady issuance."
+      "summary": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027\u20132028 USD maturities drive steady issuance."
     }
   ],
   "market_history": [
@@ -250,6 +250,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.36,
+      "ebitda": 5500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
       "price": null,
       "ytm": null,

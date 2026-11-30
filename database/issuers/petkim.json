@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "petkim",
-    "name": "Petkim Petrokimya Holding A.Ş.",
+    "name": "Petkim Petrokimya Holding A.\u015e.",
     "ticker": "PETKM",
     "country": "Turkey",
     "region": "Turkey",
@@ -118,7 +118,7 @@
   "covenant_analysis": {
     "debt_incurrence_covenant": "Turkish bank loan maintenance tests reliant on SOCAR rollovers/waivers",
     "restricted_payments_covenant": "Suspended amid operating losses",
-    "change_of_control_put": "SOCAR Türkiye controlling ownership",
+    "change_of_control_put": "SOCAR T\u00fcrkiye controlling ownership",
     "negative_pledge": "Standard Turkish commercial loan negative pledge"
   },
   "rcf_facility_liquidity": {
@@ -152,7 +152,7 @@
       "Heavy short-term debt maturity wall (~65% of financial debt short-term) with declining cash (TRY 6.23bn mid-26).",
       "High TRY/USD financing costs drove 9M26 operating loss of -TRY 6.29bn."
     ],
-    "background": "Listed on BIST and controlled by SOCAR Türkiye, Petkim operates 15 petrochemical plants in Aliaga, Izmir, producing ethylene, polyethylene, PVC, and aromatics integrated with STAR Refinery.",
+    "background": "Listed on BIST and controlled by SOCAR T\u00fcrkiye, Petkim operates 15 petrochemical plants in Aliaga, Izmir, producing ethylene, polyethylene, PVC, and aromatics integrated with STAR Refinery.",
     "recent_drivers": [
       {
         "date": "Nov 2026",
@@ -236,6 +236,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "CCC (Fitch, Affirmed Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.0,
+      "ebitda": -1242.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "CCC (Fitch, Affirmed Sep-26)",
       "price": null,
       "ytm": null,

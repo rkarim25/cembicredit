@@ -100,7 +100,7 @@
     "thesis": "Natural monopoly high-voltage national electricity transmission operator in Oman (51% Nama/OIA state-owned, 49% State Grid of China). Regulated RAB earnings, OMR 225m equity support, and Fitch 'BBB-' IG status ensure full senior recovery."
   },
   "covenant_analysis": {
-    "debt_incurrence_covenant": "Max Net Debt / Equity covenant 2.33x-3.00x (actual 1.64x at H126 vs 1.42x FY25 — compliant)",
+    "debt_incurrence_covenant": "Max Net Debt / Equity covenant 2.33x-3.00x (actual 1.64x at H126 vs 1.42x FY25 \u2014 compliant)",
     "restricted_payments_covenant": "Dividends trimmed to 50%-55% during Rabt capex cycle",
     "change_of_control_put": "State ownership CoC put protection",
     "negative_pledge": "Standard GRE pari passu negative pledge"
@@ -124,19 +124,19 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024–2028 grid expansion while keeping net debt/equity at 1.64x (H126)."
+      "summary": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024\u20132028 grid expansion while keeping net debt/equity at 1.64x (H126)."
     },
     "positives": [
       "Upgraded to Investment Grade 'BBB-' Stable by Fitch, supported by Omani sovereign/OIA and State Grid of China ownership.",
-      "Shareholder equity injections (OMR 225m across 2025–2026) and dividend restraint (50-55%) cushion heavy Rabt capex.",
+      "Shareholder equity injections (OMR 225m across 2025\u20132026) and dividend restraint (50-55%) cushion heavy Rabt capex.",
       "Natural monopoly regulated RAB framework under Price Control 6 (PC6) with compliant 1.64x net debt/equity at H126."
     ],
     "negatives": [
-      "Heavy negative FCF during 2024–2028 OMR 840m capex cycle keeps FFO net leverage elevated (~6.0x-6.4x).",
+      "Heavy negative FCF during 2024\u20132028 OMR 840m capex cycle keeps FFO net leverage elevated (~6.0x-6.4x).",
       "Concentrated bullet maturity cluster in Oct-30 ($750m Green Sukuk) and Feb-31 ($600m Eurobond).",
       "Regulatory reset sensitivity under Oman's Authority for Public Services Regulation (APSR)."
     ],
-    "background": "Oman Electricity Transmission Company SAOC owns and operates Oman's national 132kV–400kV electricity transmission grid, 51% owned by state-held Nama Holding and 49% by State Grid International Development (SGID).",
+    "background": "Oman Electricity Transmission Company SAOC owns and operates Oman's national 132kV\u2013400kV electricity transmission grid, 51% owned by state-held Nama Holding and 49% by State Grid International Development (SGID).",
     "recent_drivers": [
       {
         "date": "2026",
@@ -204,7 +204,7 @@
       "sector": "Utilities",
       "topic": "Filings & Credit Assessment",
       "source": "OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures",
-      "note": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024–2028 grid expansion while keeping net debt/equity at 1.64x (H126)."
+      "note": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024\u20132028 grid expansion while keeping net debt/equity at 1.64x (H126)."
     }
   ],
   "historical_notes": [
@@ -212,7 +212,7 @@
       "date": "2026-11-29",
       "title": "Initial Filings Build (OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures)",
       "source": "OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures",
-      "summary": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024–2028 grid expansion while keeping net debt/equity at 1.64x (H126)."
+      "summary": "OETC holds Oman's sole high-voltage transmission licence under Nama Holding (51% OIA, 49% State Grid of China), earning regulated RAB returns (FY25 EBITDA OMR 162.1m). Upgraded to IG 'BBB-' Stable by Fitch alongside OMR 225m shareholder equity injections and 50-55% dividend cut to fund its OMR 840m 2024\u20132028 grid expansion while keeping net debt/equity at 1.64x (H126)."
     }
   ],
   "market_history": [
@@ -220,6 +220,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.26,
+      "ebitda": 143.2,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "BBB- Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -236,6 +236,12 @@
     "note": "Contracted multi-year revenue backlog exceeding 6-8x annual revenues guarantees high earnings visibility and predictable debt service capacity."
   },
   {
+    "sector": "Industrials",
+    "topic": "Fleet Expansion & 1.89x Leverage",
+    "source": "Air Astana 9M26 LSE/KASE",
+    "note": "9M26 revenue $1,293m (+17.9% YoY), EBITDAR $247.3m, Net Debt/EBITDAR 1.89x."
+  },
+  {
     "issuer_id": "air_global",
     "sector": "Consumer",
     "topic": "Nasdaq Listing, $425m 2031 Notes & 9M26 Results",
@@ -260,6 +266,12 @@
     "topic": "Deleveraging & Balance Sheet Headroom",
     "source": "Desk Credit Profile",
     "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
+  },
+  {
+    "sector": "TMT",
+    "topic": "Deleveraging & Margin Expansion",
+    "source": "Airtel Africa H1 FY27 LSE",
+    "note": "H127 revenue $3.82bn at 50.3% margin; ex-lease leverage down to 0.5x (1.8x total)."
   },
   {
     "issuer_id": "akbank",
@@ -515,6 +527,12 @@
     "note": "FY24 assets MAD 726.5bn, NBI MAD 34.5bn, NPAT MAD 11.7bn, CIR 36.1%, RoaTE 22.5%; S&P BB+ Stable."
   },
   {
+    "sector": "TMT",
+    "topic": "9M26 Cash Build & 2027 Maturity",
+    "source": "Axian 9M26 Release",
+    "note": "Cash rose to $294.6m (from $153.8m YE25) and net leverage fell to 2.1x ahead of Feb-27 maturity."
+  },
+  {
     "issuer_id": "aydem",
     "sector": "Utilities",
     "topic": "FY25 Audited Results & Fitch Outlook Revised to Stable",
@@ -671,6 +689,12 @@
     "note": "BBK is Bahrain's second-largest commercial bank (BHD 4.97bn assets FY25), delivering 9% YoY net profit growth in 9M26 (BHD 62.0m; operating income +16% to BHD 138m) alongside an 82.7% loan-to-deposit ratio. Credit is capped by Bahrain's 'B2' sovereign rating and heavy Bahraini government bond portfolio (~BHD 1.23bn investments, driving 9M26 OCI volatility)."
   },
   {
+    "sector": "Banks",
+    "topic": "24% Moroccan Deposit Share",
+    "source": "BCP FY25/H126 Filings",
+    "note": "Issued 11x-oversubscribed MAD 1.2bn perp subordinated bond; H126 deposits +9% YoY."
+  },
+  {
     "issuer_id": "bgeo",
     "sector": "Banks",
     "topic": "9M26 Capital & Growth",
@@ -803,6 +827,12 @@
     "note": "9M26 assets KWD 9.4bn, deposits KWD 5.5bn (+6%), loans KWD 5.1bn (+8%), NPAT KWD 22m (Turkey IAS 29 drag), CoR 50bp. $500m 2.75% T2 Dec-31 (XS2265369491) & $500m 5.7492% Perp AT1 (XS2019231823)."
   },
   {
+    "sector": "Banks",
+    "topic": "AT1 Refinancing & Capital",
+    "source": "CBD 9M26 DFM Filing",
+    "note": "Jul-26 $600m 6.625% AT1 lifted Tier 1 to 14.39% and CAR to 15.53% (CET1 12.71%)."
+  },
+  {
     "issuer_id": "cbq",
     "sector": "Banks",
     "topic": "9M26 Results (CAR 18.9%, CET1 12.8%, NPL 5.8%)",
@@ -846,6 +876,12 @@
     "topic": "Q326 Volume vs Margin Divergence",
     "source": "CCI Q3 2026 Release",
     "note": "Q326 volume +8.3% YoY (516m unit cases) while TAS 29 EBITDA declined 17.1% YoY to TRY 12.6bn."
+  },
+  {
+    "sector": "Real Estate",
+    "topic": "2026 Sukuk Wall Cleared",
+    "source": "Cenomi / Fitch 2026",
+    "note": "Completed final $268.6m redemption of Oct-26 $875m sukuk via $500m USD + SAR 2.05bn Nov-31 sukuk."
   },
   {
     "issuer_id": "cez",
@@ -1082,6 +1118,12 @@
     "topic": "FY25 Audited Results & 1Q26 Asset Quality",
     "source": "DBK KASE / Fitch / S&P (2026)",
     "note": "FY25 assets KZT 7.67tn (+36%), equity KZT 1.13tn, NPAT KZT 111.4bn, 1Q26 impaired loans 6% (Stage 2 18%). Moody's Baa1 / Fitch BBB / S&P BBB."
+  },
+  {
+    "sector": "Banks",
+    "topic": "SA Infrastructure DFI Outperformance",
+    "source": "DBSA FY26 Annual Report",
+    "note": "FY26 net profit rose 47% to ZAR 7.8bn with 20.3% cost-to-income and clean audit."
   },
   {
     "issuer_id": "denizbank",
@@ -1361,6 +1403,12 @@
     "note": "9M26 YTD Adj EBITDA $2.25bn (+38% YoY), cash $849m vs gross debt $586m ($263m net cash); USG3R41AAB20."
   },
   {
+    "sector": "Utilities",
+    "topic": "9M26 EBITDA Surge & ORLEN Backing",
+    "source": "Energa 9M26 WSE Filing",
+    "note": "9M26 EBITDA +25% YoY to PLN 3.9bn; FY25 net debt PLN 14.51bn (2.86x)."
+  },
+  {
     "issuer_id": "energean_israel",
     "sector": "Energy",
     "topic": "FY25 EBITDAX $1.12bn & 2026 Israel Operational Interruptions",
@@ -1553,6 +1601,12 @@
     "topic": "9M26 CET1 14.0% & NPL 2.1%",
     "source": "FAB Q3/9M 2026 Release",
     "note": "9M26 NP AED 16.46bn (+3% YoY), Assets AED 1.47tn (+7% YTD), NPL improved to 2.1% (vs 2.6%), CET1 14.0%."
+  },
+  {
+    "sector": "Banks",
+    "topic": "Top-5 Israeli Bank Completion",
+    "source": "FIBI 9M26 TASE Filing",
+    "note": "Public credit +21.9% YoY to ILS 172.4bn; customer assets ILS 1.26tn; PAT ILS 1.57bn."
   },
   {
     "issuer_id": "fidelity_ng",
@@ -2007,6 +2061,12 @@
     "note": "Q326 Adj EBITDA $282.7m (+8.1% YoY) despite LatAm/Rwanda exits; consolidated net leverage plummeted to 1.8x (vs 3.3x Q325)."
   },
   {
+    "sector": "Banks",
+    "topic": "9M26 Growth & Asset Quality",
+    "source": "I&M 9M26 NSE Filing",
+    "note": "9M26 CAR ~22%, LDR 62.6%, gross NPL down to 7.6% (net NPL 2.3%)."
+  },
+  {
     "issuer_id": "implats",
     "sector": "Materials",
     "topic": "FY26 Surge (EBITDA ZAR 43.6bn, Net Cash ZAR 22.0bn)",
@@ -2109,6 +2169,12 @@
     "topic": "FY25 & 9M26 Filings",
     "source": "Kaspi KASE / Nasdaq (Nov-26)",
     "note": "FY25 assets KZT 11.08tn, equity KZT 2.60tn, NPAT KZT 1,068bn. 9M26 rev KZT 3.31tn, NPAT KZT 791.8bn, OCF KZT 1.24tn, gross NPLs KZT 533.4bn (74% cov). Fitch BBB- / Moody's Baa3."
+  },
+  {
+    "sector": "Banks",
+    "topic": "9M26 NPL Turnaround",
+    "source": "KCB 9M26 NSE Filing",
+    "note": "9M26 PAT KES 58.6bn; gross NPLs dropped 17% YoY from 15.4% at YE25."
   },
   {
     "issuer_id": "kegoc",
@@ -2232,6 +2298,12 @@
     "note": "HoldCo standalone net cash stood at $963m as of 30-Sep-26 while 9M attributable net profit rose 203% YoY to TRY 56.37bn."
   },
   {
+    "sector": "Banks",
+    "topic": "Q326 Capital & Covered Bonds",
+    "source": "KB 9M26 Release",
+    "note": "Signed EUR 200m 10NC5 Tier 2 loan with SocGen (Sep-26) and issued EUR 2.0bn covered bonds (Q326)."
+  },
+  {
     "issuer_id": "kosmos",
     "sector": "Energy",
     "topic": "Q326 Production 69.2 kboepd & $570m Liquidity",
@@ -2282,6 +2354,12 @@
     "topic": "9M26 $500m+ Debt Cut",
     "source": "Kosmos Energy Q3/9M 2026 Release",
     "note": "9M26 EBITDAX ~$800m (~2x YoY); net debt slashed >$500m YTD to $2.47bn (target <$2.4bn YE26)."
+  },
+  {
+    "sector": "Banks",
+    "topic": "KFH Parentage & Capital Buffer",
+    "source": "Kuveyt Türk 9M26 / Fitch",
+    "note": "62.24% KFH ownership; 9M26 CAR 17.86% / CET1 ~17.8% (incl. BRSA participation RW rules)."
   },
   {
     "issuer_id": "leumi",
@@ -2537,6 +2615,12 @@
     "note": "$500m Perp NC5.5 AT1 priced at 6.25% (tightened 50-62.5bp from IPT on $2.1bn orderbook)."
   },
   {
+    "sector": "Banks",
+    "topic": "Nov-26 Sukuk & Capital Fortress",
+    "source": "Al Rayan Nov-26 Release",
+    "note": "Settled $500m 5.875% Nov-31 sukuk (>$2bn book) on 19-Nov-26; 9M26 CAR 25.6% / LCR 157.2%."
+  },
+  {
     "issuer_id": "mbank",
     "sector": "Banks",
     "topic": "Filings & Capital Adequacy",
@@ -2752,6 +2836,12 @@
     "note": "9M26 NPAT KWD 481.7m (+3.1%), assets KWD 46.9bn, CET1 12.8%, CAR 15.9%, NPL 1.29% (236% cov)."
   },
   {
+    "sector": "Banks",
+    "topic": "AT1 & CET1 Buffer",
+    "source": "NBO 9M26 & Fitch",
+    "note": "CET1 ~11.2% (~170 bps above CBO 9.5% min); OMR 283m AT1 supports total equity OMR 928m."
+  },
+  {
     "issuer_id": "nbu_uzb",
     "sector": "Banks",
     "topic": "Mid-26 S&P/Fitch BB Stable & Balance Sheet Scale",
@@ -2823,6 +2913,12 @@
     "topic": "FY25 EBITDA OMR 1.16bn & H126 +73.5% Profit",
     "source": "Omantel MSX Filings (2026)",
     "note": "FY25 rev OMR 3,413.1m, EBITDA OMR 1,155.4m, NPAT OMR 371m; H126 NPAT OMR 292.8m (+73.5%)."
+  },
+  {
+    "sector": "Energy",
+    "topic": "Neptun Deep & Fortress Balance Sheet",
+    "source": "OMV Petrom BVB Filings",
+    "note": "FY25 EBITDA RON 6.48bn; Q126 EBITDA RON 2.39bn; OMV Group leverage 14% (<30% ceiling)."
   },
   {
     "issuer_id": "ooredoo",
@@ -3241,6 +3337,12 @@
     "note": "Record Q326 NP SAR 7.11bn (+12% YoY), 9M SAR 20.87bn (+13.3%), ROE 23.3%, CIR 22.2%, Assets SAR 1.08tn."
   },
   {
+    "sector": "Banks",
+    "topic": "Full Capital Stack & Jun-26 Issuance",
+    "source": "RAKBANK 9M26 & EMTN",
+    "note": "Issued $600m 5Y senior on Jun 30, 2026; maintains 18.4% CAR and 14.2% CET1."
+  },
+  {
     "issuer_id": "redefine",
     "sector": "Real Estate",
     "topic": "Filings & Credit Assessment",
@@ -3360,6 +3462,12 @@
     "topic": "Strategic Sovereign Resource Moat",
     "source": "Credit Rating Agency Memo",
     "note": "Controls world-class mineral or petrochemical reserves essential to the domestic economy, ensuring sovereign backstop support in stress scenarios."
+  },
+  {
+    "sector": "Banks",
+    "topic": "LDR Improvement & CAR",
+    "source": "SAIB 9M26 Filing",
+    "note": "Deposit growth (+14.8% YoY) reduced LDR to ~98.6%; CAR 19.4% / Tier 1 18.7%."
   },
   {
     "issuer_id": "sampa",
@@ -3530,6 +3638,12 @@
     "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
     "source": "Sibanye-Stillwater / OrePulse (Nov-26)",
     "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m)."
+  },
+  {
+    "sector": "TMT",
+    "topic": "2030 Refinancing & Margin Profile",
+    "source": "Silknet / Fitch",
+    "note": "$400m 7.500% 2030 bond retired 2027 notes; 62-64% EBITDA margins keep net leverage <2.5x."
   },
   {
     "issuer_id": "sisecam",
@@ -3838,6 +3952,12 @@
     "topic": "Filings & Credit Assessment",
     "source": "TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26",
     "note": "TAURON is Poland's second-largest electric utility (30% state-owned), generating PLN 34.4bn FY25 revenue and +10% YoY 9M26 EBITDA growth anchored by regulated power distribution. While current net leverage is low (~2.06x), Fitch revised its 'BBB-' outlook from Positive to Stable in Sep-26 as grid and renewables capex lifts projected FFO net leverage toward ~3.9x."
+  },
+  {
+    "sector": "Industrials",
+    "topic": "Hard-Currency Airport Concessions",
+    "source": "TAV 9M26 KAP Filing",
+    "note": "FY25 FCF EUR 223m cut net debt to EUR 1.62bn (2.89x); 9M26 EBITDA EUR 502m (+7% YoY)."
   },
   {
     "issuer_id": "tbc",

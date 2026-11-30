@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "id": "air_astana",
+    "name": "Air Astana Group (Air Astana JSC)",
+    "ticker": "AIRA",
+    "country": "Kazakhstan",
+    "region": "Central Asia",
+    "sector": "Industrials",
+    "type": "corporate",
+    "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+    "tier": "BB",
+    "benchmark_bond": "Air Astana Aircraft Leases & 1.89x Net Debt/EBITDAR Profile",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Air_Astana_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-811e-93e6-f8b8355db263",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Air_Astana_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Air Astana FY25 Audited LSE/KASE Report",
+      "net_leverage": 1.3,
+      "observations": "YE25 Net Debt/EBITDAR ~1.3x prior to 2026 fleet expansion."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Air Astana 9M 2026 LSE/KASE Results (Nov-26)",
+      "revenue": 1293.0,
+      "calculated_ebitda": 247.3,
+      "reported_ebitda": 247.3,
+      "ebitda": 247.3,
+      "ebitda_margin_pct": 19.1,
+      "net_leverage": 1.89,
+      "observations": "9M26 revenue & other income $1,293m (+17.9% YoY; Q3 $529.1m +20.6%); EBITDAR $247.3m (-5.7% YoY); 9M26 net loss -$2.7m (Q3 net profit +$18.5m); fleet 63-65 aircraft; Net Debt/EBITDAR 1.89x (below <3.0x ceiling)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Air Astana Aircraft Operating & Finance Lease Liabilities",
+      "instrument_type": "Aircraft Lease Liabilities",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "Fixed/Floating",
+      "maturity": "2032-12-31",
+      "seniority": "Secured by Aircraft",
+      "governing_law": "English / Irish Law",
+      "observation": "63-65 Airbus/Boeing fleet expansion; Net Debt/EBITDAR 1.89x"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 80.0,
+    "2027": 120.0,
+    "2028": 130.0,
+    "2029": 140.0,
+    "2030_plus": 180.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "Air Astana 9M26 LSE/KASE Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 70.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 70.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "4.5x-5.5x Aviation EBITDAR",
+    "restructuring_framework": "Kazakhstan / Cape Town Convention Aircraft Leases",
+    "thesis": "Kazakhstan's national flag carrier (41% Samruk-Kazyna, 17% BAE Systems) reporting in USD with 1.89x Net Debt/EBITDAR (well below <3.0x limit) and +17.9% YoY 9M26 revenue growth."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Management & lease covenant ceiling Net Debt/EBITDAR <3.0x (actual 1.89x)",
+    "restricted_payments_covenant": "Dividend capacity linked to leverage <2.5x and cash cushion",
+    "negative_pledge": "Aircraft-specific Cape Town Convention lease security"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Air Astana Working Capital & Aircraft Pre-Delivery Payment Lines",
+    "total_committed_capacity_usd_m": 200.0,
+    "drawn_amount_usd_m": 40.0,
+    "undrawn_available_usd_m": 160.0,
+    "drawn_margin": "SOFR + 250 bps",
+    "undrawn_commitment_fee": "60 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "International Aviation & Kazakh Banks",
+    "rcf_financial_covenants": "Net Debt/EBITDAR <3.0x (actual 1.89x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Neutral / Low-Leverage Central Asian Flag Carrier (1.89x EBITDAR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Air Astana (listed in London & Astana; 41% Samruk-Kazyna, 17% BAE Systems) grew 9M26 revenues +17.9% YoY to $1,293m across its 63-65 aircraft fleet (incl. FlyArystan LCC). While cost inflation trimmed 9M26 EBITDAR -5.7% to $247.3m (net loss -$2.7m), Net Debt/EBITDAR remains conservative at 1.89x vs its <3.0x ceiling."
+    },
+    "positives": [
+      "Conservative 1.89x Net Debt/EBITDAR well below <3.0x ceiling.",
+      "41% Samruk-Kazyna (sovereign wealth fund) and 17% BAE Systems strategic shareholding.",
+      "+17.9% YoY 9M26 revenue growth ($1,293m; Q3 +20.6%) with dual full-service + FlyArystan LCC dominance."
+    ],
+    "negatives": [
+      "Cost inflation and Pratt & Whitney GTF engine maintenance compressed 9M26 EBITDAR -5.7% YoY.",
+      "Rapid fleet growth lifting lease leverage from ~1.3x (YE25) to 1.89x (9M26).",
+      "No public USD Eurobond (aircraft lease financed)."
+    ],
+    "background": "Dual-listed on LSE and KASE/AIX, Air Astana is Kazakhstan's flag carrier operating full-service Air Astana and low-cost FlyArystan across Central Asia, Europe, and Asia.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x",
+        "impact": "Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited LSE/KASE Annual Report",
+        "credit_impact": "Checks winter seasonality, Pratt & Whitney compensation, and 2027 fleet capex."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Fleet & Leverage Ceiling",
+      "management_target": "Net Debt/EBITDAR <3.0x",
+      "current_runrate": "9M26 1.89x (EBITDAR $247.3m)",
+      "tracking_status": "On Track",
+      "variance_analysis": "Q3 RASK recovery lifted standalone Q3 PAT to $18.5m",
+      "last_guided_source": "Air Astana 9M26 Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-14",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://ir.airastana.com/",
+    "days_to_earnings": 104
+  },
+  "management_questions": [
+    {
+      "question": "Update on Pratt & Whitney GTF engine compensation and 2027 aircraft delivery capex.",
+      "focus_area": "Cost & Fleet",
+      "relevance": "EBITDAR margin recovery"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Air Astana Group (9M26 $1.29bn Rev & 1.89x Leverage)",
+      "source": "Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Air Astana to CEMBI Central Asia universe: 9M26 rev $1,293m (+17.9%), EBITDAR $247.3m, Net Debt/EBITDAR 1.89x (<3.0x limit)."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Industrials",
+      "topic": "Fleet Expansion & 1.89x Leverage",
+      "source": "Air Astana 9M26 LSE/KASE",
+      "note": "9M26 revenue $1,293m (+17.9% YoY), EBITDAR $247.3m, Net Debt/EBITDAR 1.89x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

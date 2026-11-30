@@ -1,0 +1,181 @@
+{
+  "metadata": {
+    "id": "im_group",
+    "name": "I&M Group PLC",
+    "ticker": "IMH",
+    "country": "Kenya",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B / B- (Capped by Kenya Sovereign)",
+    "tier": "B",
+    "benchmark_bond": "I&M Group DFI Subordinated & Senior Funding Lines",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "IM_Group_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-813a-9564-e1717ecbf4a7",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/IM_Group_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KES",
+    "provenance": "I&M Group H125, H126 & Q3/9M 2026 NSE Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KES",
+      "source": "I&M Group HY25 / FY25 NSE Filings",
+      "assets": 589000.0,
+      "car_pct": 20.0,
+      "npl_pct": 10.4,
+      "observations": "HY25 assets KES 589bn; CAR ~20%; gross NPL ~10.4%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KES",
+      "source": "I&M Group Q3/9M 2026 NSE Results (Nov-26)",
+      "assets": 806950.0,
+      "loans": 356870.0,
+      "deposits": 570270.0,
+      "net_profit": 15780.0,
+      "npl_pct": 7.6,
+      "car_pct": 22.0,
+      "observations": "9M26 assets crossed KES 806.95bn (+26% YoY); net loans KES 356.87bn (+18.2%); deposits KES 570.27bn (+25.1%); PAT KES 15.78bn (+24.5% YoY); gross NPL improved to 7.6% (vs 10.4%); CAR ~22%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "I&M Group DFI Tier 2 & Senior Credit Lines (IFC/DEG/FMO)",
+      "instrument_type": "DFI Subordinated & Term Debt",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 180.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2030-12-31",
+      "seniority": "Tier 2 / Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Long-term European/IFC DFI funding supporting 22% CAR"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 40.0,
+    "2028": 40.0,
+    "2029": 50.0,
+    "2030_plus": 50.0,
+    "total_outstanding_usd_m": 180.0,
+    "source": "I&M Group NSE & DFI Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBK minimum Core Capital 10.5%; strong buffer within ~22% Total CAR",
+    "total_car_floor": "CBK minimum CAR 14.5%; I&M ~22% (+750 bps buffer)",
+    "liquidity_ratios": "LDR ~62.6% at 9M26 (KES 356.9bn loans vs KES 570.3bn deposits)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBK Liquidity & DFI Trade/SME Credit Facilities",
+    "total_committed_capacity_usd_m": 350.0,
+    "drawn_amount_usd_m": 180.0,
+    "undrawn_available_usd_m": 170.0,
+    "drawn_margin": "SOFR + 310 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "IFC, DEG, FMO & East African DFI Partners",
+    "rcf_financial_covenants": "CBK CAR >14.5%"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive / High-CAR East African Corporate Bank (22% CAR, 7.6% NPL)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "I&M Group (KES 807bn assets at 9M26, +26% YoY) is one of Kenya's best-capitalized regional banks (~22% CAR, ~63% LDR). 9M26 PAT jumped +24.5% YoY to KES 15.78bn while gross NPLs fell sharply from 10.4% to 7.6% (net NPL 2.3%), backed by East African DFI partners and Mauritius/Rwanda/Tanzania subsidiaries."
+    },
+    "positives": [
+      "Superior ~22% CAR (+750 bps above CBK min) and conservative ~62.6% loan-to-deposit ratio.",
+      "Sharp asset quality improvement: gross NPL fell to 7.6% (from 10.4%) with net NPL at 2.3%.",
+      "+24.5% YoY 9M26 PAT growth (KES 15.78bn) and +25.1% deposit expansion."
+    ],
+    "negatives": [
+      "Kenyan sovereign debt & macro ceiling.",
+      "No public USD Eurobond (DFI-funded).",
+      "Corporate/SME credit exposure across Kenya, Tanzania, Rwanda, and Uganda."
+    ],
+    "background": "Nairobi-headquartered regional banking group listed on NSE with operations across Kenya, Rwanda, Tanzania, Uganda, and a JV in Mauritius (Bank One).",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Assets KES 807bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%",
+        "impact": "Exceptional balance sheet growth with falling credit risk."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited NSE Results",
+        "credit_impact": "Confirms full-year CAR, NPL coverage, and Bank One Mauritius contribution."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Asset Quality & Capital",
+      "management_target": "CAR >18%, gross NPL <8%",
+      "current_runrate": "9M26 CAR ~22%, NPL 7.6%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Deposits +25.1% YoY outpaced +18.2% loan growth",
+      "last_guided_source": "I&M 9M26 NSE Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.imbankgroup.com/investor-relations/",
+    "days_to_earnings": 115
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 Kenyan vs regional subsidiary (Rwanda/Tanzania/Uganda) ROE and NPL split.",
+      "focus_area": "Regional Diversification",
+      "relevance": "Earnings resilience"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: I&M Group PLC (9M26 KES 807bn Assets, 22% CAR, 7.6% NPL)",
+      "source": "I&M Group H125, H126 & Q3/9M 2026 NSE Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added I&M Group to CEMBI Africa bank universe: 9M26 assets KES 806.95bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%, CAR ~22%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "9M26 Growth & Asset Quality",
+      "source": "I&M 9M26 NSE Filing",
+      "note": "9M26 CAR ~22%, LDR 62.6%, gross NPL down to 7.6% (net NPL 2.3%)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B / B- (Capped by Kenya Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

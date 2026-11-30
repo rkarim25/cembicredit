@@ -97,7 +97,7 @@
     ],
     "negatives": [
       "Elevated single-country Armenian macroeconomic and regional geopolitical sensitivity.",
-      "Potential normalization of exceptional 2022–2025 Russia-relocation FX/fee windfall revenues.",
+      "Potential normalization of exceptional 2022\u20132025 Russia-relocation FX/fee windfall revenues.",
       "High asset growth (loans +48% from FY24 to 9M26) requires seasoning discipline."
     ],
     "background": "Ardshinbank CJSC is Armenia's largest bank by assets, loans, and equity, serving corporate, SME, retail, and treasury segments after integrating HSBC Bank Armenia.",
@@ -184,6 +184,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
       "price": null,
       "ytm": null,

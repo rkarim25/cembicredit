@@ -1,0 +1,219 @@
+{
+  "metadata": {
+    "id": "nbo",
+    "name": "National Bank of Oman S.A.O.G.",
+    "ticker": "NBO",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+    "tier": "BB",
+    "benchmark_bond": "NBO $450m 6.625% Perp AT1 (XS3215636435)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "NBO_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81a9-b15d-e43335197a3b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBO_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "OMR",
+    "provenance": "NBO FY24 Annual Report, Nov-25 AT1 Prospectus & 9M 2026 MSX Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "NBO FY24 Audited MSX Annual Report",
+      "assets": 5240.0,
+      "loans": 3925.0,
+      "deposits": 4127.0,
+      "net_profit": 61.5,
+      "car_pct": 17.1,
+      "observations": "FY24 assets OMR 5.24bn ($13.62bn); net loans $10.20bn; deposits OMR 4.13bn ($10.72bn); CAR 17.1%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "NBO FY25 MSX Filing & Nov-25 AT1 Disclosure",
+      "assets": 5650.0,
+      "cet1_pct": 11.2,
+      "equity": 870.0,
+      "observations": "Issued $450m (OMR 173m) 6.625% AT1 in Nov-25 (XS3215636435) and redeemed prior AT1; CET1 ~11.2% (~170 bps above CBO 9.5% min)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "NBO 9M 2026 MSX Financial Results (Oct-26)",
+      "assets": 6072.0,
+      "deposits": 4459.0,
+      "net_profit": 57.58,
+      "equity": 928.0,
+      "observations": "9M26 net profit OMR 57.58m (+11.2% YoY vs OMR 51.77m); assets OMR 6,072m (+12.9% YoY); deposits OMR 4,459m (+9.5% YoY); equity OMR 928m (incl. OMR 283m AT1)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "NBO $450m 6.625% Perp AT1 (1st Call Nov-30)",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "6.625%",
+      "maturity": "2030-11-19",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "English Law",
+      "observation": "XS3215636435; issued Nov-25"
+    },
+    {
+      "tranche_name": "NBO Domestic & Bilateral Syndicated Term Funding",
+      "instrument_type": "Senior Funding & Sukuk/GDB Repo",
+      "currency": "OMR",
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "Floating",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Omani Law",
+      "observation": "Local wholesale & CB Oman repo"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 400.0,
+    "2029": 0.0,
+    "2030": 450.0,
+    "2031_plus": 0.0,
+    "total_outstanding_usd_m": 850.0,
+    "source": "NBO AT1 Prospectus & MSX Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBO minimum CET1 9.5% (including CCB); NBO actual ~11.2% (+170 bps buffer)",
+    "total_car_floor": "CBO minimum CAR 13.5%; NBO ~17.1%",
+    "at1_loss_absorption": "Non-viability / CET1 trigger write-down & discretionary non-cumulative coupon cancellation (XS3215636435)",
+    "liquidity_ratios": "CBO LCR/NSFR compliant with OMR 4.46bn deposit base"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBO Repo / Interbank Liquidity & Syndicated Lines",
+    "total_committed_capacity_usd_m": 1100.0,
+    "drawn_amount_usd_m": 400.0,
+    "undrawn_available_usd_m": 700.0,
+    "drawn_margin": "CBO / SOFR + 115 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Central Bank of Oman & GCC Correspondent Banks",
+    "rcf_financial_covenants": "CBO Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive / Rising-Star Omani Bank Beneficiary (Ba1/BB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "National Bank of Oman (OMR 6.07bn assets at 9M26) is Oman's second-largest bank, delivering +11.2% YoY 9M26 net profit growth (OMR 57.58m) under its PRIME strategy. Backed by Commercial Bank of Qatar (~34.9% stake) and Omani sovereign upgrade momentum, the Nov-25 $450m 6.625% AT1 (XS3215636435) anchors its capital stack with ~170 bps CET1 headroom."
+    },
+    "positives": [
+      "Strong 9M26 earnings momentum (+11.2% YoY PAT to OMR 57.58m) and +12.9% YoY asset growth to OMR 6.07bn.",
+      "Oman sovereign fiscal deleveraging & rising-star trajectory supporting bank operating environment.",
+      "34.9% strategic ownership by Commercial Bank of Qatar plus Omani state entities (OIA/pension funds)."
+    ],
+    "negatives": [
+      "Narrower CET1 buffer (~11.2% vs 9.5% CBO minimum) relative to larger GCC peers.",
+      "High reliance on concentrated Omani GRE and sovereign-linked corporate lending.",
+      "Perpetual AT1 (XS3215636435) subject to discretionary coupon deferral and non-viability write-down."
+    ],
+    "background": "Founded in 1973 and listed on the Muscat Stock Exchange, NBO is Oman's oldest private commercial bank with retail, corporate, and Islamic (Muzn) banking operations.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: PAT OMR 57.58m (+11.2% YoY), Assets OMR 6.07bn",
+        "impact": "Strong balance sheet expansion (+12.9% YoY) funded by +9.5% deposit growth."
+      },
+      {
+        "date": "Nov 2025",
+        "driver": "$450m 6.625% AT1 Issuance (XS3215636435)",
+        "impact": "Refinanced legacy AT1 and locked in perpetual call structure to Nov-2030."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited MSX Annual Report",
+        "credit_impact": "Confirms full-year CET1, NPL ratio, and dividend payout."
+      },
+      {
+        "date": "19-Nov-30",
+        "event": "First Call Date on $450m 6.625% AT1 (XS3215636435)",
+        "credit_impact": "Key AT1 reset/call milestone"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "PRIME Strategy Growth & Capital",
+      "management_target": "CET1 >11% with double-digit earnings growth",
+      "current_runrate": "9M26 PAT +11.2% YoY; CET1 ~11.2%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Healthy OMR 4.46bn deposit growth supporting loans",
+      "last_guided_source": "NBO 9M26 MSX Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.nbo.om/en/Pages/Investor-Relations.aspx",
+    "days_to_earnings": 77
+  },
+  "management_questions": [
+    {
+      "question": "What is the 9M26 CET1 and Stage 3 NPL ratio following +12.9% asset growth?",
+      "focus_area": "Capital & Asset Quality",
+      "relevance": "Buffers above 9.5% min"
+    },
+    {
+      "question": "Detail wholesale vs retail deposit mix in the OMR 4.46bn base.",
+      "focus_area": "Funding",
+      "relevance": "Deposit stickiness"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: National Bank of Oman (FY24-9M26 & $450m AT1)",
+      "source": "NBO FY24 Annual Report, Nov-25 AT1 Prospectus & 9M 2026 MSX Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added NBO to CEMBI CEEMEA bank universe: 9M26 PAT OMR 57.58m (+11.2%), assets OMR 6.07bn, $450m 6.625% AT1 (XS3215636435)."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "AT1 & CET1 Buffer",
+      "source": "NBO 9M26 & Fitch",
+      "note": "CET1 ~11.2% (~170 bps above CBO 9.5% min); OMR 283m AT1 supports total equity OMR 928m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

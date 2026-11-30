@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "id": "cenomi",
+    "name": "Cenomi Centers (Arabian Centres Company)",
+    "ticker": "CENOMI",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Real Estate",
+    "type": "corporate",
+    "rating": "BB Stable (Fitch, 2026) / Ba3",
+    "tier": "BB",
+    "benchmark_bond": "Cenomi $600m 9.500% Mar-29 Sukuk (XS2756519232)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Cenomi_Centers_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81ca-a02c-eb5137bd5f48",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Cenomi_Centers_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "SAR",
+    "provenance": "Cenomi Centers FY24/FY25 Tadawul Reports, 9M26 Results & Fitch 2026 Review, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Cenomi FY24 Audited Tadawul Report",
+      "revenue": 2340.0,
+      "calculated_ebitda": 1399.0,
+      "reported_ebitda": 1399.0,
+      "ebitda": 1399.0,
+      "ebitda_margin_pct": 59.8,
+      "net_debt": 5950.0,
+      "observations": "FY24 rental & op revenue SAR 2.34bn; EBITDA SAR 1,399m (59.8% margin); net debt ex-leases ~SAR 5.95bn (LTV ~44%)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Cenomi FY25 Audited Tadawul & Sukuk Refinancing Filings",
+      "revenue": 2300.0,
+      "observations": "Core like-for-like rental growth +5.5% offset Mall of Dhahran phase handover; issued $500m international + SAR 2.05bn Nov-31 local sukuk to pre-fund Oct-26 wall."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "Cenomi Centers 9M 2026 Tadawul Filing (Nov-26)",
+      "revenue": 1760.0,
+      "observations": "9M26 revenue SAR 1.76bn (+1.9% YoY); net profit SAR 993.1m (vs SAR 1.19bn in 9M25 boosted by insurance gain); fully redeemed Oct-26 $875m sukuk; Fitch revised outlook to Stable (BB)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Cenomi $600m 9.500% Mar-29 Senior Sukuk",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "9.500%",
+      "maturity": "2029-03-06",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2756519232"
+    },
+    {
+      "tranche_name": "Cenomi $500m International Sukuk (Late-25 Issue)",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "8.750%",
+      "maturity": "2030-11-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Proceeds redeemed remaining 2026 USD sukuk"
+    },
+    {
+      "tranche_name": "Cenomi SAR 2.05bn 8.50% Nov-31 Local Sukuk",
+      "instrument_type": "Senior Domestic Sukuk",
+      "currency": "SAR",
+      "amount_outstanding_usd_m": 547.0,
+      "coupon": "8.500%",
+      "maturity": "2031-11-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Saudi Law",
+      "observation": "Refinanced legacy SAR bank/sukuk maturities"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 600.0,
+    "2030": 500.0,
+    "2031_plus": 547.0,
+    "total_outstanding_usd_m": 1647.0,
+    "source": "Cenomi Tadawul & Sukuk Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 72.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 72.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "7.5x-8.5x Mall Portfolio NOI",
+    "restructuring_framework": "Saudi Bankruptcy Law / Asset-Backed Real Estate Portfolio",
+    "thesis": "Largest Saudi mall owner-operator with ~22 malls and flagship Westfield Riyadh/Jeddah rollouts; full 2026 sukuk redemption eliminated near-term default risk and underpins par recovery across unencumbered mall NOI."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Sukuk incurrence LTV / Net Debt-to-Asset <=60% and Fixed Charge Coverage >=2.0x",
+    "restricted_payments_covenant": "Dividend basket subject to leverage & FFO covenants during Westfield capex cycle",
+    "change_of_control_put": "101% CoC put on international USD sukuk",
+    "negative_pledge": "Negative pledge with permitted secured project-debt baskets (XS2756519232)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Saudi Murabaha Revolving & Project Construction Facilities",
+    "total_committed_capacity_usd_m": 850.0,
+    "drawn_amount_usd_m": 350.0,
+    "undrawn_available_usd_m": 500.0,
+    "drawn_margin": "SAIBOR + 210 bps",
+    "undrawn_commitment_fee": "40 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "Saudi & GCC Murabaha Syndicate",
+    "rcf_financial_covenants": "Consolidated LTV <=60% & DSCR >=1.25x"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive HY Carry / De-Risked 2026 Maturity Wall (BB Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Cenomi Centers is Saudi Arabia's largest mall operator (SAR 1.76bn 9M26 revenue, +1.9% YoY; ~60% EBITDA margin). Full redemption of its Oct-26 $875m sukuk via a $500m international + SAR 2.05bn Nov-31 local sukuk prompted Fitch to stabilize its 'BB' rating outlook in 2026, shifting focus to deleveraging as Westfield Riyadh & Jeddah open."
+    },
+    "positives": [
+      "Oct-26 $875m sukuk maturity fully redeemed; no major USD sukuk maturity until Mar-29 (XS2756519232).",
+      "High ~60% EBITDA margin and dominant Saudi prime retail mall footprint (~93%+ occupancy).",
+      "Upcoming Westfield Riyadh and Westfield Jeddah flagship openings driving 2027 EBITDA inflection."
+    ],
+    "negatives": [
+      "Elevated development-cycle leverage (~9.5x-12.9x incl. IFRS 16 leases) during flagship buildout.",
+      "Tenant concentration in related-party Fawaz Alhokair / Cenomi Retail (~20% GLA).",
+      "High 8.5%-9.5% coupon burden until EBITDA ramps up and non-core land sales settle."
+    ],
+    "background": "Listed on Tadawul, Cenomi Centers owns and operates 22 commercial malls across Saudi Arabia totaling ~1.3m+ sqm GLA, expanding with Westfield-branded flagship destinations.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Revenue SAR 1.76bn (+1.9%), PAT SAR 993.1m",
+        "impact": "Steady core rental growth post-Mall of Dhahran handover."
+      },
+      {
+        "date": "Mid-2026",
+        "driver": "Full Oct-26 Sukuk Redemption & Fitch Outlook to Stable (BB)",
+        "impact": "Eliminated near-term refinancing wall; cleared path to Mar-29."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited Report & Westfield Leasing/Capex Update",
+        "credit_impact": "Tests post-capex FCF inflection and net leverage decline."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Flagship Openings & Deleveraging",
+      "management_target": "Westfield Jeddah/Riyadh 2026-27 ramp & LTV reduction",
+      "current_runrate": "Oct-26 sukuk retired; 9M26 rev +1.9%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Fitch stabilized BB outlook post-refinancing",
+      "last_guided_source": "Cenomi 9M26 & Fitch",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://centers.cenomi.com/en/investor-relations",
+    "days_to_earnings": 105
+  },
+  "management_questions": [
+    {
+      "question": "Quantify incremental 2027 EBITDA from Westfield Riyadh & Jeddah openings and peak capex drop-off.",
+      "focus_area": "FCF Inflection",
+      "relevance": "Deleveraging speed"
+    },
+    {
+      "question": "Update on Cenomi Retail receivables / related-party rent collections.",
+      "focus_area": "Governance & Counterparty",
+      "relevance": "Cash conversion"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Cenomi Centers (9M26, Oct-26 Sukuk Redemption & BB Stable)",
+      "source": "Cenomi Centers FY24/FY25 Tadawul Reports, 9M26 Results & Fitch 2026 Review, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Cenomi Centers to CEMBI CEEMEA universe: 9M26 rev SAR 1.76bn, Oct-26 $875m sukuk fully redeemed, Fitch BB Stable, $600m 9.5% Mar-29 sukuk (XS2756519232)."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Real Estate",
+      "topic": "2026 Sukuk Wall Cleared",
+      "source": "Cenomi / Fitch 2026",
+      "note": "Completed final $268.6m redemption of Oct-26 $875m sukuk via $500m USD + SAR 2.05bn Nov-31 sukuk."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch, 2026) / Ba3",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1399.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "id": "tav",
+    "name": "TAV Havalimanları Holding A.Ş. (TAV Airports)",
+    "ticker": "TAVHL",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Industrials",
+    "type": "corporate",
+    "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+    "tier": "BB",
+    "benchmark_bond": "TAV EUR 1.62bn Net Debt / Project & Corporate Facilities",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "TAV_Airports_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81a6-b458-c57e0875fa4a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TAV_Airports_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "TAV Airports FY24 Audited Annual Report",
+      "revenue": 1660.0,
+      "calculated_ebitda": 489.4,
+      "reported_ebitda": 489.4,
+      "ebitda": 489.4,
+      "ebitda_margin_pct": 29.5,
+      "net_debt": 1720.0,
+      "net_leverage": 3.52,
+      "observations": "FY24 revenue EUR 1.66bn (+27% YoY); EBITDA EUR 489.4m (+27%); net debt EUR 1.72bn (3.52x)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "TAV Airports FY25 Audited Annual Report",
+      "revenue": 1823.0,
+      "calculated_ebitda": 560.0,
+      "reported_ebitda": 560.0,
+      "ebitda": 560.0,
+      "ebitda_margin_pct": 30.7,
+      "fcf": 223.0,
+      "net_debt": 1620.0,
+      "net_leverage": 2.89,
+      "observations": "FY25 revenue EUR 1.823bn (+10%); EBITDA EUR 560m (+14%); FCF EUR 223m (+44%); net debt fell 6% to EUR 1.62bn (2.89x)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "TAV Airports 9M 2026 KAP Results (Oct-26)",
+      "revenue": 1461.0,
+      "calculated_ebitda": 502.0,
+      "reported_ebitda": 502.0,
+      "ebitda": 502.0,
+      "ebitda_margin_pct": 34.4,
+      "observations": "9M26 revenue EUR 1,461m (+5% YoY); EBITDA EUR 502m (+7% YoY); net profit doubled to EUR 173m; duty-free spend/pax EUR 10.00 (+21% YoY)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "TAV Airport Concession Non-Recourse Project Finance Facilities",
+      "instrument_type": "Secured Project Finance Debt",
+      "currency": "EUR/USD",
+      "amount_outstanding_usd_m": 1850.0,
+      "coupon": "EURIBOR/SOFR + margin",
+      "maturity": "2032-12-31",
+      "seniority": "OpCo Project Secured",
+      "governing_law": "English / Local Law",
+      "observation": "Almaty, Antalya JV, Ankara & Madinah project facilities"
+    },
+    {
+      "tranche_name": "TAV HoldCo Syndicated & Groupe ADP Shareholder Credit Lines",
+      "instrument_type": "Senior HoldCo Debt",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "EURIBOR + margin",
+      "maturity": "2029-06-30",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "governing_law": "English Law",
+      "observation": "46.12% owned by Groupe ADP (A-/A)"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 300.0,
+    "2028": 400.0,
+    "2029": 600.0,
+    "2030_plus": 1000.0,
+    "total_outstanding_usd_m": 2450.0,
+    "source": "TAV Airports FY25/9M26 Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "8.0x-9.0x Hard-Currency Airport Concession EBITDA",
+    "restructuring_framework": "Turkish / International Project Concession Ring-Fencing",
+    "thesis": "Hard-currency EUR/USD aviation & duty-free concession operator backed 46.1% by Groupe ADP; 2.89x net leverage and EUR 223m FCF provide strong coverage despite concession capex cycles."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "OpCo project DSCR >=1.15x-1.25x & HoldCo Net Debt/EBITDA <=4.0x (actual 2.89x)",
+    "restricted_payments_covenant": "Project cash-sweep / DSCR lock-up tests at Antalya/Almaty OpCos",
+    "change_of_control_put": "Groupe ADP ownership maintenance clauses",
+    "negative_pledge": "OpCo asset ring-fencing; HoldCo negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "TAV HoldCo Committed EUR Facilities & Groupe ADP Backstop",
+    "total_committed_capacity_usd_m": 750.0,
+    "drawn_amount_usd_m": 250.0,
+    "undrawn_available_usd_m": 500.0,
+    "drawn_margin": "EURIBOR + 190 bps",
+    "undrawn_commitment_fee": "45 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "EBRD, IFC & European Bank Syndicate",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=4.0x (actual 2.89x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight / Hard-Currency EUR Aviation Hub Backed by Groupe ADP",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "TAV Airports (46.12% Groupe ADP owned) reports in EUR with hard-currency international passenger & duty-free revenues across Turkey, Kazakhstan (Almaty), and Georgia. FY25 FCF jumped +44% to EUR 223m cutting net leverage to 2.89x, and 9M26 EBITDA rose +7% YoY to EUR 502m (34.4% margin) on Antalya commercial expansion."
+    },
+    "positives": [
+      "EUR-denominated hard-currency cash flows insulating credit from TRY depreciation.",
+      "46.12% strategic parentage by France's Groupe ADP plus long-dated Antalya (2051) & Almaty concessions.",
+      "Rapid deleveraging from 3.52x (FY24) to 2.89x (FY25) with EUR 223m FCF."
+    ],
+    "negatives": [
+      "Structural subordination of HoldCo debt behind non-recourse OpCo project finance facilities.",
+      "Heavy expansion capex cycles across Ankara, Antalya, and Almaty terminals.",
+      "Geopolitical tourism sensitivity in Eastern Med and Caucasus corridors."
+    ],
+    "background": "Listed on Borsa Istanbul and 46.12% owned by Groupe ADP, TAV operates 15+ airports across 8 countries serving 113m passengers in FY25.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: Revenue EUR 1,461m (+5%), EBITDA EUR 502m (+7%)",
+        "impact": "Net profit doubled to EUR 173m; duty-free spend/pax +21% to EUR 10.00."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Annual Report & 2027 Traffic Guidance",
+        "credit_impact": "Confirms ~EUR 597m FY26E EBITDA target and net debt trajectory."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY26 EBITDA & Deleveraging",
+      "management_target": "FY26E EBITDA ~EUR 597m; Net Debt/EBITDA <3.0x",
+      "current_runrate": "9M26 EBITDA EUR 502m (+7% YoY)",
+      "tracking_status": "On Track",
+      "variance_analysis": "Antalya & Almaty commercial ramp offsetting wage inflation",
+      "last_guided_source": "TAV 9M26 KAP Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://ir.tav.aero/en/",
+    "days_to_earnings": 80
+  },
+  "management_questions": [
+    {
+      "question": "Detail post-Antalya capex FCF conversion and dividend distribution policy for 2027.",
+      "focus_area": "FCF & HoldCo Cash",
+      "relevance": "HoldCo debt service"
+    },
+    {
+      "question": "Status of Georgia (Tbilisi/Batumi) concession extension negotiations.",
+      "focus_area": "Concession Life",
+      "relevance": "Asset durability"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: TAV Airports (FY24-9M26 EUR Results & 2.89x Leverage)",
+      "source": "TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added TAV Airports to CEMBI CEEMEA universe: 9M26 rev EUR 1.46bn, EBITDA EUR 502m (+7%), FY25 net leverage 2.89x, Groupe ADP 46.1% backed."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Industrials",
+      "topic": "Hard-Currency Airport Concessions",
+      "source": "TAV 9M26 KAP Filing",
+      "note": "FY25 FCF EUR 223m cut net debt to EUR 1.62bn (2.89x); 9M26 EBITDA EUR 502m (+7% YoY)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.52,
+      "ebitda": 489.4,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

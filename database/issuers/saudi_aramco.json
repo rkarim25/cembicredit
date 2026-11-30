@@ -16,7 +16,7 @@
     "model_file": "Saudi_Aramco_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8124-ae10-c81b1a3bf939",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Saudi_Aramco_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-30",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Saudi Aramco FY24/FY25 Annual Reports & Q3/9M 2026 IFRS Results (Tadawul / IR, Nov-26); quotes await [BBG]",
@@ -60,13 +60,12 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "Saudi Aramco Q3 & 9M 2026 Unaudited Financial Results (Nov-26), read 25-Nov-26",
+      "source": "Saudi Aramco 9M 2026 Tadawul Earnings Release (Nov-26)",
       "revenue": 404230.0,
-      "capex": 35780.0,
+      "capex": 35790.0,
       "net_profit": 101070.0,
-      "observations": {
-        "notes": "9M26 rev SAR 1,515.88bn ($404.23bn, +20.8% YoY), NI SAR 379.02bn ($101.07bn, +36% YoY), adj NI $98.38bn, capex $35.78bn, gearing 5.5% (down from 6.2% Jun-26). Q326 CFO $38.7bn, Q3 FCF $28.2bn."
-      }
+      "observations": "9M26 rev $404.23bn (SAR 1,515.88bn, +20.8% YoY); NI $101.07bn (SAR 379.02bn, +36% YoY); 9M26 capex $35.79bn; 9M26 FCF $59.10bn (Q326 FCF $28.2bn / OCF $38.7bn).",
+      "fcf": 59100.0
     }
   ],
   "capital_structure_tranches": [
@@ -129,7 +128,7 @@
     "source": "Reported 2025/2026 USD bond & sukuk benchmark tranches (excluding legacy 2019/2020/2024 GMTN tranches & lease/project debt)."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-30",
     "verdict": {
       "stance": "Neutral / Sovereign-Anchored Ultra-Low-Cost Energy Giant (Aa3 / A+)",
       "target_price": null,
@@ -297,6 +296,19 @@
       "ebitda": 232600.0,
       "fcf": 85300.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Aa3 (Moody's) / A+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.2,
+      "ebitda": 232600.0,
+      "fcf": 85300.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -309,6 +321,13 @@
     "thesis": "9M26 revenue jumped 20.8% YoY to $404.2bn and reported NI rose 36% to $101.1bn (Q3 FCF $28.2bn, downstream EBIT +234% YoY) on stronger refining margins and affiliate gains, pulling gearing down to 5.5%. Sovereign dividend commitments ($21.9bn Q3 base dividend) and Vision 2030 strategic outlays (e.g. $2.6bn HUMAIN AI stake) plus Strait of Hormuz export routing risks anchor credit spreads near the Saudi sovereign. Structural recovery anchored by Saudi Arabia energy asset perimeter and ARAMCO 4.75% Jun 2030 ($1.5B, XS3084344863) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "9M26/Q326 Financial Depth Enrichment (9M26)",
+      "source": "Saudi Aramco 9M 2026 Tadawul Earnings Release (Nov-26)",
+      "status": "Current Living View",
+      "summary": "9M26 rev $404.23bn (SAR 1,515.88bn, +20.8% YoY); NI $101.07bn (SAR 379.02bn, +36% YoY); 9M26 capex $35.79bn; 9M26 FCF $59.10bn (Q326 FCF $28.2bn / OCF $38.7bn)."
+    },
     {
       "date": "2026-11-28",
       "title": "Late-Nov 26 Saudi Exchange Filing \u2014 Limited DMTT Tax Impact",

@@ -1,0 +1,214 @@
+{
+  "metadata": {
+    "id": "saib",
+    "name": "The Saudi Investment Bank (SAIB)",
+    "ticker": "SAIB",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "SAIB $500m+ AT1 / EMTN Sukuk Programme",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "SAIB_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81fc-bd8c-c92cfd33c820",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SAIB_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "SAR",
+    "provenance": "SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "SAIB FY24 Audited Tadawul Annual Report",
+      "assets": 151600.0,
+      "loans": 101100.0,
+      "deposits": 98000.0,
+      "net_profit": 1956.6,
+      "car_pct": 19.71,
+      "cet1_pct": 14.19,
+      "observations": "FY24 net profit SAR 1,956.6m; CAR 19.71%, Tier 1 19.09%, CET1 14.19%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "SAIB FY25 Audited Tadawul Annual Report",
+      "assets": 172700.0,
+      "loans": 112100.0,
+      "deposits": 109600.0,
+      "net_profit": 2431.0,
+      "car_pct": 19.3,
+      "observations": "FY25 assets SAR 172.7bn (+10% YoY); loans SAR 112.1bn (+13%); deposits SAR 109.6bn (+17%); net profit SAR 2,431m (+24% YoY); CAR 19.3%, Tier 1 18.8%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "SAIB 9M 2026 Tadawul Filing (Oct-26)",
+      "assets": 189930.0,
+      "loans": 119040.0,
+      "deposits": 120760.0,
+      "revenue": 3210.0,
+      "nii": 2710.0,
+      "net_profit": 1550.0,
+      "car_pct": 19.4,
+      "observations": "9M26 assets SAR 189.93bn (+8.5% YoY); loans SAR 119.04bn (+7.65%); deposits SAR 120.76bn (+14.84%); net profit SAR 1.55bn (+2% YoY); CAR ~19.4%, Tier 1 ~18.7%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "SAIB Tier 1 Sukuk / Capital Securities",
+      "instrument_type": "Additional Tier 1 Sukuk",
+      "currency": "SAR/USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "Variable",
+      "maturity": "Perpetual",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "Saudi / English Law",
+      "observation": "Supports 18.7% Tier 1 vs ~14% CET1"
+    },
+    {
+      "tranche_name": "SAIB EMTN & Bilateral Term Facilities",
+      "instrument_type": "Senior Unsecured EMTN / Term",
+      "currency": "USD/SAR",
+      "amount_outstanding_usd_m": 1200.0,
+      "coupon": "SOFR/SAIBOR + margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Saudi Law",
+      "observation": "Wholesale funding complementing SAR 120.8bn deposits"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 300.0,
+    "2028": 400.0,
+    "2029": 500.0,
+    "2030_plus": 750.0,
+    "total_outstanding_usd_m": 1950.0,
+    "source": "SAIB Tadawul & EMTN Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "SAMA minimum CET1 + CCB + D-SIB buffer (~10.5%); SAIB ~14.2% CET1",
+    "total_car_floor": "SAMA minimum CAR 10.5%; SAIB 19.4% (+890 bps headroom)",
+    "at1_loss_absorption": "SAMA Basel III PONV write-down / non-cumulative profit distribution",
+    "liquidity_ratios": "LDR improved to ~98.6% at 9M26 (+14.8% YoY deposit growth)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SAMA Liquidity Facility & Interbank Repo Lines",
+    "total_committed_capacity_usd_m": 3000.0,
+    "drawn_amount_usd_m": 1200.0,
+    "undrawn_available_usd_m": 1800.0,
+    "drawn_margin": "SAIBOR/SOFR + 85 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "SAMA & GCC Correspondent Syndicate",
+    "rcf_financial_covenants": "SAMA Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive IG / Vision 2030 Corporate Bank with 19.4% CAR (A-/A3)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "The Saudi Investment Bank (SAR 189.9bn assets at 9M26) has accelerated deposit gathering (+14.84% YoY to SAR 120.8bn) to bring LDR below 100%, while maintaining a fortress 19.4% CAR and 18.7% Tier 1 ratio. Backed by GOSI/PIF state-linked shareholders and Saudi sovereign 'A-'/'A3' support."
+    },
+    "positives": [
+      "Strong 19.4% CAR and 18.7% Tier 1 capital adequacy well above SAMA minimums.",
+      "Deposit growth (+14.8% YoY) outpaced loan growth (+7.7% YoY) in 9M26, tightening LDR below 99%.",
+      "Institutional state-linked shareholding (GOSI, etc.) and Vision 2030 corporate credit demand."
+    ],
+    "negatives": [
+      "Smaller retail CASA franchise than SNB/Al Rajhi, raising funding cost sensitivity.",
+      "High corporate/real estate sector concentration in Saudi credit book.",
+      "High Tier 1 vs CET1 gap (~450 bps) reflects substantial AT1 capital stack."
+    ],
+    "background": "Founded in 1976 and listed on Tadawul, SAIB is a mid-sized Saudi commercial bank focused on corporate banking, institutional treasury, and digital retail.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY",
+        "impact": "Deposit inflow improved funding profile alongside SAR 189.9bn asset base."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Tadawul Report",
+        "credit_impact": "Confirms full-year CET1, cost of risk, and Vision 2030 loan growth."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & Deposit Funding",
+      "management_target": "CAR >18%, LDR <100%",
+      "current_runrate": "CAR 19.4%, LDR ~98.6% at 9M26",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong deposit mobilization eased liquidity pressure",
+      "last_guided_source": "SAIB 9M26 Tadawul Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.saib.com.sa/en/investor-relations",
+    "days_to_earnings": 80
+  },
+  "management_questions": [
+    {
+      "question": "Detail CASA share within the +14.8% YoY deposit surge at 9M26.",
+      "focus_area": "Funding Cost",
+      "relevance": "NIM stability"
+    },
+    {
+      "question": "What is the standalone 9M26 CET1 ratio excluding AT1?",
+      "focus_area": "Capital Quality",
+      "relevance": "Loss-absorption buffer"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: The Saudi Investment Bank (FY24-9M26)",
+      "source": "SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added SAIB to CEMBI CEEMEA bank universe: 9M26 assets SAR 189.93bn, deposits SAR 120.76bn (+14.8%), PAT SAR 1.55bn, CAR 19.4%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "LDR Improvement & CAR",
+      "source": "SAIB 9M26 Filing",
+      "note": "Deposit growth (+14.8% YoY) reduced LDR to ~98.6%; CAR 19.4% / Tier 1 18.7%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

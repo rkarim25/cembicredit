@@ -148,7 +148,7 @@
   },
   "management_questions": [
     {
-      "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 — recoveries or rapid loan denominator growth?",
+      "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 \u2014 recoveries or rapid loan denominator growth?",
       "focus_area": "Asset Quality",
       "relevance": "Credit quality sustainability"
     },
@@ -185,6 +185,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -120,7 +120,7 @@
       "Lower standalone rating headroom if multiple WAEMU members experience sovereign debt distress.",
       "Long-duration 2040/2055 curve carries elevated interest-rate duration sensitivity."
     ],
-    "background": "Headquartered in Lomé (Togo), BOAD is the common multilateral development finance institution of the West African Economic and Monetary Union (WAEMU), backed by BCEAO and international shareholders.",
+    "background": "Headquartered in Lom\u00e9 (Togo), BOAD is the common multilateral development finance institution of the West African Economic and Monetary Union (WAEMU), backed by BCEAO and international shareholders.",
     "recent_drivers": [
       {
         "date": "Oct 2025",
@@ -204,6 +204,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
       "price": null,
       "ytm": null,

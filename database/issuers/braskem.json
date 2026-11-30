@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -1675,10 +1675,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1704,6 +1717,11 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      {
+        "date": "24 Nov 2026",
+        "driver": "Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt",
+        "impact": "Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders."
+      },
       {
         "date": "Nov 2026",
         "driver": "Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing",
@@ -1756,6 +1774,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Late-Nov-26 Restructuring Terms: $2.25bn Rights Offering ($1.3bn Petrobras Backstop) & $3.6bn D2E",
+      "source": "Official Filings & Late-Nov-26 Market Disclosures",
+      "status": "Current Living View",
+      "summary": "23-24 Nov 2026 agreement in principle ($4.9bn-$10.9bn claims) includes $2.25bn equity rights offering ($1.3bn Petrobras/stakeholder backstop), up to $3.6bn debt-to-equity conversion, and 10.5% secured takeback debt with no maturities before 2031."
+    },
     {
       "date": "2026-11-29",
       "title": "Updated ~$11bn Out-of-Court Proposal Raises Principal Write-Off Risk",

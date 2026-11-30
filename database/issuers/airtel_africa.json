@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "id": "airtel_africa",
+    "name": "Airtel Africa plc",
+    "ticker": "AAF",
+    "country": "Pan-Africa",
+    "region": "Africa",
+    "sector": "TMT",
+    "type": "corporate",
+    "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+    "tier": "BB",
+    "benchmark_bond": "Airtel Africa Group Bank/DFI Facilities & Lease-Adjusted 0.5x Leverage",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Airtel_Africa_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81f6-82b2-c383915eadf0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Airtel_Africa_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "Airtel Africa FY25/FY26 Annual Reports (Mar-YE) & H1 2027 Results (Sep-26), read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Airtel Africa FY25 Audited Annual Report (YE Mar-25)",
+      "calculated_ebitda": 2304.0,
+      "reported_ebitda": 2304.0,
+      "ebitda": 2304.0,
+      "net_leverage": 2.3,
+      "observations": "FY25 (YE Mar-25) underlying EBITDA $2,304m; net debt/EBITDA 2.3x (1.0x lease-adjusted)."
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Airtel Africa FY26 Audited Annual Report (YE Mar-26)",
+      "revenue": 6415.0,
+      "calculated_ebitda": 3162.0,
+      "reported_ebitda": 3162.0,
+      "ebitda": 3162.0,
+      "ebitda_margin_pct": 49.3,
+      "net_debt": 1370.0,
+      "net_leverage": 1.8,
+      "observations": "FY26 (YE Mar-26) rev $6,415m (+29.5%); underlying EBITDA $3,162m (+37.2%, 49.3% margin); PAT $813m; net leverage 1.8x (0.5x ex-leases; net debt ex-leases $1.37bn)."
+    },
+    {
+      "period": "H127",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Airtel Africa H1 FY27 Results (6M ended Sep-26)",
+      "revenue": 3823.0,
+      "ebitda_margin_pct": 50.3,
+      "observations": "H1 FY27 (ended Sep-26) rev $3,823m; underlying EBITDA margin expanded to 50.3% (50.4% in Q2); mobile money users hit 60.9m."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Airtel Africa OpCo Local Currency & HoldCo DFI/Bank Debt",
+      "instrument_type": "Senior Bank & DFI Facilities",
+      "currency": "USD/NGN/KES",
+      "amount_outstanding_usd_m": 1900.0,
+      "coupon": "Variable",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured / OpCo",
+      "governing_law": "English / Local Law",
+      "observation": "Shifted HoldCo USD debt into local OpCo currencies; ex-lease net debt ~$1.37bn"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 400.0,
+    "2028": 450.0,
+    "2029": 450.0,
+    "2030_plus": 400.0,
+    "total_outstanding_usd_m": 1900.0,
+    "source": "Airtel Africa FY26/H127 LSE Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "5.0x-6.0x Pan-African Telecom & Mobile Money EBITDA",
+    "restructuring_framework": "UK Scheme / English Law",
+    "thesis": "FTSE 100 telecom & Airtel Money powerhouse across 14 African markets with 0.5x lease-adjusted leverage, >50% EBITDA margins, and $2.2bn+ operating FCF."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank/DFI Net Debt/EBITDA <=3.0x (actual 1.8x total / 0.5x ex-leases)",
+    "restricted_payments_covenant": "Progressive dividend & buyback policy subject to leverage <2.0x",
+    "negative_pledge": "Standard bank/DFI negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Airtel Africa Revolving Credit & DFI (IFC) Facilities",
+    "total_committed_capacity_usd_m": 1250.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 950.0,
+    "drawn_margin": "SOFR + 225 bps",
+    "undrawn_commitment_fee": "50 bps",
+    "maturity": "2029-03-31",
+    "syndicate_banks": "International Syndicate & IFC",
+    "rcf_financial_covenants": "Net Leverage <=3.0x (actual 1.8x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight / Low-Leverage African Telecom & Fintech Leader (0.5x Ex-Lease)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Airtel Africa (FTSE 100, Bharti Airtel backed) operates across 14 African countries with 60.9m Airtel Money users. Following Nigerian Naira stabilization and tariff hikes, FY26 EBITDA jumped +37.2% to $3.16bn and H1 FY27 (Sep-26) reached $3.82bn revenue at a 50.3% EBITDA margin, compressing ex-lease leverage to just 0.5x."
+    },
+    "positives": [
+      "Ultra-low 0.5x ex-lease leverage (1.8x incl. tower leases) and >50% EBITDA margin.",
+      "High-growth Airtel Money fintech ecosystem (60.9m users) slated for potential value-unlock IPO.",
+      "Active localization of debt into local OpCo currencies reducing HoldCo FX mismatch."
+    ],
+    "negatives": [
+      "Nigeria (largest market) FX liquidity and Naira depreciation sensitivity.",
+      "Tower lease liability burden (gap between 0.5x ex-lease and 1.8x total leverage).",
+      "No active public USD Eurobond benchmark (funded via bank/DFI lines after retiring prior $505m notes)."
+    ],
+    "background": "FTSE 100 listed telecommunications and mobile money operator across 14 sub-Saharan African countries (Nigeria, East Africa, Francophone Africa), majority-owned by Bharti Airtel.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "H1 FY27 (Sep-26): Revenue $3,823m, 50.3% Underlying EBITDA Margin",
+        "impact": "Continued margin expansion and Airtel Money growth (60.9m users)."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Jan-27",
+        "event": "9M FY27 Trading Update & Airtel Money IPO Update",
+        "credit_impact": "Potential fintech monetization catalyst."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Leverage & Margin",
+      "management_target": "Maintain >49% EBITDA margin and local-currency debt mix",
+      "current_runrate": "H127 50.3% margin; 0.5x ex-lease lev",
+      "tracking_status": "Beating",
+      "variance_analysis": "Nigeria tariff & data growth accelerating USD EBITDA",
+      "last_guided_source": "Airtel Africa H127 LSE Release",
+      "last_verified_period": "H127"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-01-29",
+    "period_reporting": "9M FY27",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://airtel.africa/investors",
+    "days_to_earnings": 60
+  },
+  "management_questions": [
+    {
+      "question": "Updated timeline and proceeds use for Airtel Money minority IPO?",
+      "focus_area": "Capital Structure",
+      "relevance": "Debt paydown vs shareholder returns"
+    },
+    {
+      "question": "Share of total debt now denominated in local currencies vs USD?",
+      "focus_area": "FX Localization",
+      "relevance": "Devaluation resilience"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Airtel Africa plc (FY26 $3.16bn EBITDA & H1 FY27 50.3% Margin)",
+      "source": "Airtel Africa FY25/FY26 Annual Reports (Mar-YE) & H1 2027 Results (Sep-26), read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Airtel Africa to CEMBI Africa universe: FY26 rev $6.42bn, EBITDA $3.16bn, H127 rev $3.82bn (50.3% margin), ex-lease net leverage 0.5x."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "TMT",
+      "topic": "Deleveraging & Margin Expansion",
+      "source": "Airtel Africa H1 FY27 LSE",
+      "note": "H127 revenue $3.82bn at 50.3% margin; ex-lease leverage down to 0.5x (1.8x total)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

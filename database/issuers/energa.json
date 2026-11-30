@@ -1,0 +1,216 @@
+{
+  "metadata": {
+    "id": "energa",
+    "name": "Energa S.A. (ORLEN Group)",
+    "ticker": "ENG",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corporate",
+    "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "Energa Finance AB EUR 1.0bn EMTN Programme",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Energa_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81e7-99eb-f880eebabbd7",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energa_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "Energa FY24/FY25 WSE Reports & 9M 2026 Financial Results, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Energa FY24 WSE Annual Report",
+      "net_leverage": 3.1,
+      "observations": "FY24 Net Debt/EBITDA 3.1x."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Energa FY25 Audited WSE Annual Report",
+      "revenue": 21140.0,
+      "gross_debt": 17120.0,
+      "net_debt": 14510.0,
+      "net_leverage": 2.86,
+      "observations": "FY25 revenue PLN 21.14bn; gross financial liabilities PLN 17.12bn; net debt PLN 14.51bn; net debt/EBITDA improved to 2.86x."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "Energa 9M 2026 WSE Financial Report (Nov-26)",
+      "revenue": 16590.0,
+      "calculated_ebitda": 3900.0,
+      "reported_ebitda": 3900.0,
+      "ebitda": 3900.0,
+      "ebitda_margin_pct": 23.5,
+      "observations": "9M26 revenue PLN 16.59bn (+4.1% YoY); EBITDA PLN 3.90bn (+25% YoY); net profit PLN 1.89bn (+61% YoY); RES output +31% YoY; capex +8% YoY."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Energa Finance AB Guaranteed EMTN / Eurobonds",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "Fixed",
+      "maturity": "2027-03-07",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Guaranteed by Energa SA up to Dec-2033; Luxembourg listed"
+    },
+    {
+      "tranche_name": "Energa Domestic Bonds, EIB/BGK KPO & ORLEN Intercompany Loans",
+      "instrument_type": "Senior Domestic & Intercompany Debt",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 3600.0,
+      "coupon": "WIBOR + margin",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Polish Law",
+      "observation": "Total FY25 gross financial liabilities PLN 17.12bn"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 850.0,
+    "2028": 600.0,
+    "2029": 700.0,
+    "2030": 600.0,
+    "2031_plus": 1300.0,
+    "total_outstanding_usd_m": 4250.0,
+    "source": "Energa FY25/9M26 WSE Filings"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 78.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 78.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Regulated Polish Distribution Grid (RAB)",
+    "restructuring_framework": "Polish Insolvency / ORLEN State-Controlled Group Support",
+    "thesis": "Majority-owned subsidiary of PKN ORLEN (A3/BBB+) anchored by regulated northern Poland electricity distribution network and +25% YoY 9M26 EBITDA expansion."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank & EIB facility Net Debt/EBITDA <=3.5x-4.0x (actual 2.86x)",
+    "restricted_payments_covenant": "Earnings retained for distribution grid & CCGT/RES capex",
+    "change_of_control_put": "ORLEN Group / Polish Treasury control protection",
+    "negative_pledge": "EMTN guarantee negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ORLEN Group Cash Pool, EIB/BGK KPO Grid Loans & Bank Lines",
+    "total_committed_capacity_usd_m": 1800.0,
+    "drawn_amount_usd_m": 500.0,
+    "undrawn_available_usd_m": 1300.0,
+    "drawn_margin": "WIBOR + 95 bps",
+    "undrawn_commitment_fee": "30 bps",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "PKN ORLEN, EIB, BGK & Polish Syndicate",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=3.5x (actual 2.86x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight IG / Regulated Grid + ORLEN Parentage (BBB+/Baa1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Energa S.A. (ORLEN Group subsidiary) operates northern Poland's regulated electricity distribution grid and growing renewables/CCGT generation. 9M26 EBITDA surged +25% YoY to PLN 3.9bn (PAT +61% to PLN 1.89bn) following FY25 deleveraging from 3.1x to 2.86x, supported by ORLEN Group treasury backing."
+    },
+    "positives": [
+      "+25% YoY 9M26 EBITDA surge to PLN 3.9bn driven by regulated distribution and +31% RES generation.",
+      "Strong parentage from PKN ORLEN (A3/BBB+) providing intercompany funding and treasury anchor.",
+      "Deleveraging from 3.1x (FY24) to 2.86x (FY25) with concessional KPO/EIB grid loans."
+    ],
+    "negatives": [
+      "Elevated grid modernization & CCGT gas-turbine capex (+8% YoY in 9M26).",
+      "Polish electricity tariff regulation and coal legacy exposure.",
+      "Substantial debt held at intercompany/domestic Polish bank level."
+    ],
+    "background": "Headquartered in Gdańsk and controlled by PKN ORLEN, Energa is one of Poland's four largest utility groups covering regulated distribution, generation, and retail.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Revenue PLN 16.59bn (+4%), EBITDA PLN 3.9bn (+25%), PAT +61%",
+        "impact": "Strong distribution & renewables earnings expanded cash flow buffer."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited WSE Report & 2027 Refinancing Update",
+        "credit_impact": "Confirms post-capex net leverage trajectory."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Grid & Renewables Capex / Leverage",
+      "management_target": "Net Debt/EBITDA <3.2x through grid capex cycle",
+      "current_runrate": "FY25 2.86x; 9M26 EBITDA +25% YoY",
+      "tracking_status": "Beating",
+      "variance_analysis": "Stronger EBITDA offset +8% capex growth",
+      "last_guided_source": "Energa 9M26 WSE Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://ir.energa.pl/en",
+    "days_to_earnings": 110
+  },
+  "management_questions": [
+    {
+      "question": "Refinancing mix for 2027 EMTN/domestic maturities — ORLEN intercompany vs KPO/green bonds?",
+      "focus_area": "Funding Mix",
+      "relevance": "Public bond supply"
+    },
+    {
+      "question": "Detail 2027 distribution WACC regulatory tariff reset expectations.",
+      "focus_area": "Regulatory Cash Flow",
+      "relevance": "EBITDA stability"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Energa S.A. (FY24-9M26 & ORLEN Group Utility)",
+      "source": "Energa FY24/FY25 WSE Reports & 9M 2026 Financial Results, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Energa to CEMBI/CEE universe: 9M26 rev PLN 16.59bn, EBITDA PLN 3.9bn (+25%), PAT PLN 1.89bn (+61%), FY25 net leverage 2.86x."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Utilities",
+      "topic": "9M26 EBITDA Surge & ORLEN Backing",
+      "source": "Energa 9M26 WSE Filing",
+      "note": "9M26 EBITDA +25% YoY to PLN 3.9bn; FY25 net debt PLN 14.51bn (2.86x)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.1,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

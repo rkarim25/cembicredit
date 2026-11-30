@@ -1,0 +1,201 @@
+{
+  "metadata": {
+    "id": "bcp_morocco",
+    "name": "Banque Centrale Populaire (BCP Group)",
+    "ticker": "BCP",
+    "country": "Morocco",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
+    "tier": "BB",
+    "benchmark_bond": "BCP MAD 1.2bn Perp Subordinated & Domestic/Sub-Saharan Funding",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "BCP_Morocco_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8187-9109-f0f8b2bc3fb7",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BCP_Morocco_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "MAD",
+    "provenance": "BCP Group FY25 Audited Casablanca Report & H1 2026 Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "BCP FY24 Audited Casablanca Annual Report",
+      "deposits": 388900.0,
+      "net_profit": 4950.0,
+      "observations": "FY24 deposits ~MAD 388.9bn; net profit ~MAD 4.95bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "BCP FY25 Audited Casablanca Annual Report",
+      "deposits": 411900.0,
+      "revenue": 27000.0,
+      "net_profit": 5600.0,
+      "observations": "FY25 NBI MAD 27.0bn (+5.4% YoY, $2.7bn); net profit MAD 5.6bn (+13.2% YoY, cost of risk -13.5%); deposits MAD 411.9bn (~24% Moroccan market share)."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "MAD",
+      "source": "BCP H1 2026 Casablanca Filing (Sep-26)",
+      "revenue": 13500.0,
+      "observations": "H126 NBI MAD 13.5bn (-3.2% YoY vs high trading base); deposits +9% YoY, loans +5.7% YoY; issued 11x-oversubscribed MAD 1.2bn perp subordinated bond."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BCP MAD 1.2bn Perpetual Subordinated Bond",
+      "instrument_type": "Perpetual Subordinated (AT1/Tier 1)",
+      "currency": "MAD",
+      "amount_outstanding_usd_m": 120.0,
+      "coupon": "Moroccan BDT + spread",
+      "maturity": "Perpetual",
+      "seniority": "Subordinated Perpetual",
+      "governing_law": "Moroccan Law",
+      "observation": "11x oversubscribed domestic issuance"
+    },
+    {
+      "tranche_name": "BCP Domestic CDs, Tier 2 & Sub-Saharan DFI Lines",
+      "instrument_type": "Subordinated & Wholesale Debt",
+      "currency": "MAD/EUR",
+      "amount_outstanding_usd_m": 900.0,
+      "coupon": "Variable",
+      "maturity": "2030-12-31",
+      "seniority": "Senior / Tier 2",
+      "governing_law": "Moroccan / French Law",
+      "observation": "Supports domestic & Banque Atlantique WAEMU operations"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 200.0,
+    "2028": 200.0,
+    "2029": 200.0,
+    "2030_plus": 320.0,
+    "total_outstanding_usd_m": 1020.0,
+    "source": "BCP Casablanca Bourse & AMMC Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "Bank Al-Maghrib minimum CET1 8.5% / Tier 1 9.5%",
+    "total_car_floor": "Bank Al-Maghrib minimum CAR 12.0%",
+    "liquidity_ratios": "24% Moroccan domestic deposit market share anchored by cooperative regional banks"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bank Al-Maghrib Liquidity & European/DFI Trade Lines",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 1200.0,
+    "drawn_margin": "EURIBOR + 165 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Bank Al-Maghrib, Proparco, EIB & European Banks",
+    "rcf_financial_covenants": "BAM Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive / Anchored Moroccan Cooperative Banking Pillar (Ba1/BB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Banque Centrale Populaire (MAD 411.9bn FY25 deposits; ~24% domestic market share) is Morocco's second-largest banking group, combining a sticky domestic diaspora/retail cooperative deposit franchise with Banque Atlantique sub-Saharan operations. FY25 net profit jumped +13.2% to MAD 5.6bn and H126 deposits grew +9% YoY."
+    },
+    "positives": [
+      "Dominant ~24% Moroccan deposit market share anchored by sticky MRE (diaspora) retail remittances.",
+      "Strong FY25 earnings (+13.2% to MAD 5.6bn) and -13.5% drop in cost of risk.",
+      "Cooperative structure and sovereign-aligned Moroccan banking system stability (Ba1/BB+)."
+    ],
+    "negatives": [
+      "Sub-Saharan Africa (Banque Atlantique) credit & sovereign risk exposure.",
+      "H126 NBI softened -3.2% YoY against high 2025 trading base.",
+      "Limited USD Eurobond curve (primarily MAD domestic capital market issuer)."
+    ],
+    "background": "Listed on Casablanca Stock Exchange, BCP operates a unique cooperative banking model in Morocco alongside Banque Atlantique across WAEMU/CEMAC West Africa.",
+    "recent_drivers": [
+      {
+        "date": "Sep 2026",
+        "driver": "H126 Results: Deposits +9% YoY, Loans +5.7% YoY, NBI MAD 13.5bn",
+        "impact": "Strong commercial deposit inflow plus 11x-covered MAD 1.2bn perp bond."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited Casablanca Report",
+        "credit_impact": "Confirms full-year Tier 1 / CAR ratio and WAEMU asset quality."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Deposit Franchise & Cost of Risk",
+      "management_target": "Sustain >23% deposit share & disciplined CoR",
+      "current_runrate": "H126 deposits +9% YoY; FY25 CoR -13.5%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong MRE inflows offsetting lower trading income",
+      "last_guided_source": "BCP H126 Release",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.groupebcp.com/en/investors",
+    "days_to_earnings": 110
+  },
+  "management_questions": [
+    {
+      "question": "Confirm H126 consolidated CAR and CET1 ratios under Bank Al-Maghrib rules.",
+      "focus_area": "Capital Buffers",
+      "relevance": "Loss absorption"
+    },
+    {
+      "question": "Detail Banque Atlantique WAEMU credit quality and sovereign exposure.",
+      "focus_area": "Africa Risk",
+      "relevance": "Regional asset quality"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Banque Centrale Populaire (FY25-H126 & MAD 1.2bn Perp)",
+      "source": "BCP Group FY25 Audited Casablanca Report & H1 2026 Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added BCP Morocco to CEMBI Africa bank universe: FY25 NBI MAD 27bn, PAT MAD 5.6bn (+13.2%), deposits MAD 411.9bn, H126 deposits +9%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "24% Moroccan Deposit Share",
+      "source": "BCP FY25/H126 Filings",
+      "note": "Issued 11x-oversubscribed MAD 1.2bn perp subordinated bond; H126 deposits +9% YoY."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

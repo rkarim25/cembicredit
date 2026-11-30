@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "id": "dbsa",
+    "name": "Development Bank of Southern Africa (DBSA)",
+    "ticker": "DBSA",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+    "tier": "BB",
+    "benchmark_bond": "DBSA JSE Listed DMTN Infrastructure Bonds & DFI Lines",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "DBSA_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81f1-9f04-ddcadf94cc73",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DBSA_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "ZAR",
+    "provenance": "DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "DBSA FY25 Audited Annual Report (YE Mar-25)",
+      "net_profit": 5300.0,
+      "cir_pct": 22.0,
+      "observations": "FY25 (YE Mar-25) net profit ZAR 5.3bn; sustainable earnings ZAR 5.1bn; cost-to-income ratio 22.0%."
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "DBSA FY26 Audited Annual Report (YE Mar-26)",
+      "net_profit": 7800.0,
+      "cir_pct": 20.3,
+      "observations": "FY26 (YE Mar-26) net profit jumped +47% YoY to ZAR 7.8bn (sustainable earnings ZAR 7.4bn); total assets grew +7.8% YoY; cost-to-income improved to 20.3%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "DBSA JSE Listed Domestic Medium Term Note (DMTN) Bonds",
+      "instrument_type": "Senior Unsecured DMTN",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 2200.0,
+      "coupon": "Fixed / JIBAR-linked",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "Issued on JSE Debt Market; 100% South African Government owned"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 250.0,
+    "2027": 350.0,
+    "2028": 400.0,
+    "2029": 400.0,
+    "2030_plus": 800.0,
+    "total_outstanding_usd_m": 2200.0,
+    "source": "DBSA FY26 Annual Report & JSE Debt Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "DBSA Act statutory leverage & capital preservation framework (no retail SARB CAR)",
+    "total_car_floor": "100% South African National Treasury ownership with callable capital backstop",
+    "liquidity_ratios": "Ultra-low 20.3% cost-to-income ratio & clean FY26 audit"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "DBSA International DFI (KfW/AFD/EIB) & JSE Liquidity Lines",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 600.0,
+    "undrawn_available_usd_m": 900.0,
+    "drawn_margin": "SOFR/JIBAR + 145 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2031-03-31",
+    "syndicate_banks": "KfW, AFD, EIB, NDB & SA Banks",
+    "rcf_financial_covenants": "DBSA Act debt-to-equity & clean audit governance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Constructive / Sovereign-Backed SA Infrastructure DFI (+47% FY26 Profit)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% owned by the South African Government under the DBSA Act, DBSA is Southern Africa's premier infrastructure DFI. Unlike Eskom or Transnet, DBSA posted a clean audit and +47% YoY net profit surge to ZAR 7.8bn in FY26 (YE Mar-26) with a best-in-class 20.3% cost-to-income ratio."
+    },
+    "positives": [
+      "100% South African Government ownership and callable capital backing.",
+      "Strong earnings (+47% YoY FY26 net profit to ZAR 7.8bn) and 20.3% cost-to-income efficiency.",
+      "Clean external audits and strong DFI funding partnerships (KfW, AFD, EIB, NDB)."
+    ],
+    "negatives": [
+      "Concentrated exposure to South African municipal and SOE infrastructure credit risk.",
+      "Credit rating constrained by South Africa sovereign (Ba2/BB-).",
+      "Funded in ZAR DMTNs and DFI lines rather than public USD Eurobonds."
+    ],
+    "background": "Established in 1983 and 100% state-owned under the DBSA Act, DBSA finances energy, water, transport, and municipal infrastructure across South Africa and SADC.",
+    "recent_drivers": [
+      {
+        "date": "2026",
+        "driver": "FY26 Audited Results: PAT ZAR 7.8bn (+47% YoY), Assets +7.8%, CIR 20.3%",
+        "impact": "Best profitability & efficiency print among SA state financial entities."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Jul-27",
+        "event": "FY 2027 Audited Annual Report (YE Mar-27)",
+        "credit_impact": "Confirms municipal NPL provisioning and infrastructure disbursement pace."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Infrastructure Disbursements & Efficiency",
+      "management_target": "CIR <23% and clean audit",
+      "current_runrate": "FY26 CIR 20.3%, PAT ZAR 7.8bn",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong sustainable earnings ZAR 7.4bn",
+      "last_guided_source": "DBSA FY26 Annual Report",
+      "last_verified_period": "FY26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-07-31",
+    "period_reporting": "FY 2027",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.dbsa.org/about-us/investor-relations",
+    "days_to_earnings": 243
+  },
+  "management_questions": [
+    {
+      "question": "Detail Stage 3 NPL ratio on South African municipal and SOE loan exposures.",
+      "focus_area": "Asset Quality",
+      "relevance": "Impairment sensitivity"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Development Bank of Southern Africa (FY26 ZAR 7.8bn PAT)",
+      "source": "DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added DBSA to CEMBI Africa universe: 100% SA state-owned DFI, FY26 PAT ZAR 7.8bn (+47% YoY), assets +7.8%, CIR 20.3%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "SA Infrastructure DFI Outperformance",
+      "source": "DBSA FY26 Annual Report",
+      "note": "FY26 net profit rose 47% to ZAR 7.8bn with 20.3% cost-to-income and clean audit."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

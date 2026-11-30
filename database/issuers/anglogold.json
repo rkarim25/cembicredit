@@ -16,7 +16,7 @@
     "model_file": "AngloGold_Ashanti_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-816e-97c8-f51a85d14f86",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AngloGold_Ashanti_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-11-30",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from AngloGold Ashanti FY24/FY25 SEC 20-F & Q3 2026 Financial Results (Nov-26); quotes await [BBG]",
@@ -58,11 +58,14 @@
       "period": "Q326",
       "is_audited": false,
       "currency": "USD",
-      "source": "AngloGold Ashanti Q3 2026 Financial Results (Nov-26), read 25-Nov-26",
+      "source": "AngloGold Ashanti Q3 2026 NYSE/SEC Filing (Nov-26)",
       "net_profit": 787.0,
-      "observations": {
-        "notes": "Q326 net income $787m on $4,239/oz realized gold price, maintaining net cash balance sheet and reaffirmed FY26 production guidance."
-      }
+      "observations": "Q326 EBITDA $1,568m (+12% YoY); FCF $722m; net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m).",
+      "calculated_ebitda": 1568.0,
+      "reported_ebitda": 1568.0,
+      "ebitda": 1568.0,
+      "fcf": 722.0,
+      "net_debt": -1256.0
     }
   ],
   "capital_structure_tranches": [
@@ -125,7 +128,7 @@
     "source": "SEC-registered USD senior notes curve (2028, 2030, 2040)."
   },
   "credit_view": {
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-11-30",
     "verdict": {
       "stance": "Overweight / Net-Cash Global Gold Producer Generating Windfall FCF (Baa3 / BB+)",
       "target_price": null,
@@ -276,6 +279,19 @@
       "ebitda": 2747.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.21,
+      "ebitda": 2747.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -288,6 +304,13 @@
     "thesis": "Record gold prices ($4,239/oz realized in Q326) drove $787m Q3 net income after FY25 adj EBITDA hit $6.29bn (+129% YoY) and flipped the balance sheet to $879m net cash (-0.14x). Strong rising-star trajectory at S&P/Fitch (BB+ vs Moody's Baa3) with no bond maturities until Nov-2028. Structural recovery anchored by South Africa materials asset perimeter and AU 3.75% Oct 2030 (US03512TAE10) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "9M26/Q326 Financial Depth Enrichment (Q326)",
+      "source": "AngloGold Ashanti Q3 2026 NYSE/SEC Filing (Nov-26)",
+      "status": "Current Living View",
+      "summary": "Q326 EBITDA $1,568m (+12% YoY); FCF $722m; net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m)."
+    },
     {
       "date": "2026-11-25",
       "title": "AngloGold Ashanti \u2014 Verified Filings & Credit Profile",

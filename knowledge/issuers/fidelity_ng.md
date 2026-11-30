@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/fidelity_ng.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch) / B- Stable (S&P).
 

@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "id": "fibi",
+    "name": "The First International Bank of Israel Ltd. (FIBI)",
+    "ticker": "FIBI",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "FIBI Domestic Tier 2 / Capital Notes & NIS 172bn Credit Book",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "FIBI_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8178-a17d-e0e231ce67df",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/FIBI_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "ILS",
+    "provenance": "FIBI 9M 2026 TASE Financial Statements & Investor Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ILS",
+      "source": "FIBI 9M25 / FY25 TASE Filings",
+      "net_profit": 2300.0,
+      "cet1_pct": 10.9,
+      "observations": "9M25 PAT ILS 1,748m; CET1 ratio historically ~10.9%+ well above Bank of Israel requirements."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "ILS",
+      "source": "FIBI 9M 2026 TASE Financial Results (Nov-26)",
+      "loans": 172400.0,
+      "net_profit": 1570.0,
+      "observations": "9M26 public credit jumped +21.9% YoY to ILS 172.4bn; customer assets under custody/management ILS 1.26tn (+16.9% YoY); 9M26 PAT ILS 1,570m (-10.1% YoY on rate cuts & special bank tax levy); Q326 PAT ILS 581m."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "FIBI Domestic ILS Subordinated Tier 2 Notes (CoCo)",
+      "instrument_type": "Tier 2 Subordinated CoCo",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "CPI-linked / Fixed",
+      "maturity": "2032-12-31",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "Israeli Law",
+      "observation": "Tel Aviv Stock Exchange listed subordinated notes"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 150.0,
+    "2030_plus": 250.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "FIBI TASE Capital Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "Bank of Israel minimum CET1 9.2%; FIBI ~10.9%+ (~170 bps buffer)",
+    "total_car_floor": "Bank of Israel minimum CAR 12.5%",
+    "liquidity_ratios": "Strong retail & capital-markets deposit base (ILS 1.26tn customer assets)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bank of Israel Standing Repo & Interbank Credit Lines",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 1800.0,
+    "drawn_margin": "BOI + 60 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Bank of Israel & International Correspondent Banks",
+    "rcf_financial_covenants": "BOI Basel III compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Neutral IG / Conservative Israeli Wealth & Commercial Bank (A/A2)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Completing coverage of Israel's top-five banking groups, FIBI manages ILS 1.26tn in customer assets (+16.9% YoY) and expanded public credit +21.9% YoY to ILS 172.4bn at 9M26. While 9M26 net income eased -10.1% to ILS 1.57bn on rate cuts and the special Israeli bank tax levy, conservative underwriting and >10.9% CET1 preserve high IG quality."
+    },
+    "positives": [
+      "Strong wealth/capital-markets franchise (ILS 1.26tn customer assets) generating resilient fee income.",
+      "+21.9% YoY loan growth to ILS 172.4bn with historically low NPL ratios among Israeli peers.",
+      "Solid Bank of Israel supervision and ~10.9%+ CET1 buffer."
+    ],
+    "negatives": [
+      "Special Israeli government bank tax ('Smotrich tax') and rate cuts compressed 9M26 PAT -10.1% YoY.",
+      "Domestic Israeli geopolitical and macro exposure.",
+      "Funding/bonds primarily ILS domestic rather than USD Eurobonds."
+    ],
+    "background": "Israel's fifth-largest banking group, listed on TASE and controlled by the Bino-Liberman group, specializing in capital markets, private banking, and commercial lending.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Credit ILS 172.4bn (+21.9%), PAT ILS 1.57bn (-10.1%)",
+        "impact": "Strong volume expansion partially offset rate cuts and special bank levy."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited TASE Results",
+        "credit_impact": "Confirms full-year CET1 and special bank levy impact."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Credit Growth & Capital",
+      "management_target": "CET1 >10.5% with disciplined credit growth",
+      "current_runrate": "9M26 credit +21.9% YoY; Q3 PAT ILS 581m",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong capital markets custody flows",
+      "last_guided_source": "FIBI 9M26 TASE Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.fibi.co.il/en/investor-relations",
+    "days_to_earnings": 100
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 CET1 and Total CAR ratios after +21.9% RWA/credit expansion.",
+      "focus_area": "Capital Buffers",
+      "relevance": "Dividend payout headroom"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: First International Bank of Israel (9M26 Credit ILS 172.4bn)",
+      "source": "FIBI 9M 2026 TASE Financial Statements & Investor Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added FIBI to CEMBI Middle East bank universe (completing top-5 Israeli banks): 9M26 credit ILS 172.4bn (+21.9%), customer assets ILS 1.26tn, PAT ILS 1.57bn."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "Top-5 Israeli Bank Completion",
+      "source": "FIBI 9M26 TASE Filing",
+      "note": "Public credit +21.9% YoY to ILS 172.4bn; customer assets ILS 1.26tn; PAT ILS 1.57bn."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

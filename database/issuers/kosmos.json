@@ -16,7 +16,7 @@
     "model_file": "Kosmos_Energy_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kosmos_Energy_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-11-30",
     "cognitive_credit_id": "kosmos",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/kosmos/description",
     "model_type": "corp",
@@ -1073,6 +1073,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B- / B3",
+      "price": 89.5,
+      "ytm": 10.45,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1203,6 +1216,11 @@
       "ownership_governance": "NYSE & LSE listed (KOS)."
     },
     "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "Q326 Earnings: $410m Rev, $35m Adj. NI, >$500m YTD Debt Reduction",
+        "impact": "Strong liquidity and Apr-33 RBL extension shift focus to 2028 bond refi."
+      },
       "Q3/9M26: Q3 production averaged 69.2 kboepd (+6% YoY, +17% ex-EG) on $410m Q3 revenue; liquidity ~$570m and net debt cut >$500m YTD to $2.47bn alongside $1.2bn RBL extension to Apr-33.",
       "Nov-26: Amended & extended $1.2bn RBL facility from Dec-2029 to April 2033; 9M26 EBITDAX ~$800m, net debt cut >$500m YTD to $2.47bn.",
       "Q3/9M 2026 Results: 9M EBITDAX ~$800m (nearly 2x YoY), net debt cut >$500m YTD to $2.47bn (vs $2.98bn start of year), targeting <$2.4bn by YE26."
@@ -1219,9 +1237,16 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Kosmos Energy."
       }
     ],
-    "last_updated": "2026-11-28"
+    "last_updated": "2026-11-30"
   },
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Q326 Results Reconciliation: $410m Rev, $35m Adj. NI & >$500m YTD Net Debt Cut",
+      "source": "Official Filings & Late-Nov-26 Market Disclosures",
+      "status": "Current Living View",
+      "summary": "Kosmos Q326 (2-Nov-26): $410m revenue, $35m adj. net income (-$43m GAAP net loss on hedges), 69.2 kboepd, >$500m YTD net debt reduction; $1.2bn RBL extended to Apr-33 ahead of 2028 bond maturities."
+    },
     {
       "date": "2026-11-28",
       "title": "Q326 Liquidity (~$570m) & Production (69.2 kboepd) Reconciliation",

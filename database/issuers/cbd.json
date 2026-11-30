@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "id": "cbd",
+    "name": "Commercial Bank of Dubai PSC (CBD)",
+    "ticker": "CBD",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "CBD $500m 5.319% Jun-28 (XS2633553933)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "CBD_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8110-9e6a-ea3daede1be7",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CBD_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "AED",
+    "provenance": "CBD FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "CBD FY24 Audited DFM Annual Report",
+      "assets": 140000.0,
+      "loans": 93040.0,
+      "deposits": 97600.0,
+      "net_profit": 3030.0,
+      "observations": "FY24 assets AED 140.0bn (+12% YoY); net loans AED 93.04bn; deposits AED 97.6bn; PAT AED 3,030m (+14.3% YoY)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "CBD FY25 Audited DFM Annual Report",
+      "assets": 160300.0,
+      "loans": 101000.0,
+      "deposits": 111400.0,
+      "net_profit": 3500.0,
+      "observations": "FY25 assets AED 160.3bn (+14.4% YoY); net loans AED 101.0bn; deposits AED 111.4bn; PAT AED 3.50bn (+15.5% YoY)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "CBD 9M 2026 DFM Results (Oct-26)",
+      "assets": 167900.0,
+      "net_profit": 2948.0,
+      "car_pct": 15.53,
+      "cet1_pct": 12.71,
+      "roe_pct": 21.0,
+      "observations": "9M26 assets AED 167.9bn; pre-tax profit AED 2,948m (+4.1% YoY); ROE >21%; CET1 12.71%, Tier 1 14.39%, CAR 15.53%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "CBD $500m 5.319% Jun-28 Senior EMTN",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.319%",
+      "maturity": "2028-06-14",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2633553933"
+    },
+    {
+      "tranche_name": "CBD $600m 6.625% Perp NC6 AT1 (Jul-26 Issue)",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "6.625%",
+      "maturity": "2032-07-15",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "English Law",
+      "observation": "Issued Jul-26 to refinance prior $600m 6.00% AT1"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 500.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031_plus": 600.0,
+    "total_outstanding_usd_m": 1100.0,
+    "source": "CBD EMTN & AT1 Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBUAE minimum CET1 8.5% (incl. CCB); CBD 12.71% (+421 bps buffer)",
+    "total_car_floor": "CBUAE minimum CAR 13.0%; CBD 15.53% (+253 bps buffer)",
+    "at1_loss_absorption": "Non-viability CET1 trigger & discretionary non-cumulative coupon on $600m Jul-26 AT1",
+    "negative_pledge": "Standard EMTN negative pledge (XS2633553933)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBUAE Liquidity Window & Bilateral Syndicated Term Lines",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 500.0,
+    "undrawn_available_usd_m": 1500.0,
+    "drawn_margin": "SOFR + 95 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-06-14",
+    "syndicate_banks": "CBUAE & Regional/International Syndicate",
+    "rcf_financial_covenants": "CBUAE Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight Senior / Neutral AT1 — High-ROE Dubai Bank (A-/Baa1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Commercial Bank of Dubai (AED 167.9bn assets at 9M26) delivers >21% ROE with record 9M26 pre-tax profit of AED 2,948m (+4.1% YoY). Backed by ~20% Investment Corporation of Dubai (ICD) ownership, CBD successfully rolled its $600m AT1 at 6.625% in Jul-26, maintaining 12.71% CET1 and 15.53% CAR."
+    },
+    "positives": [
+      "Consistently superior profitability (>21% ROE; 9M26 PBT AED 2,948m) driven by Dubai economic boom.",
+      "Successful Jul-26 $600m 6.625% AT1 refinancing preserving capital structure and market access.",
+      "20% Investment Corporation of Dubai ownership and 'A-' Fitch rating."
+    ],
+    "negatives": [
+      "Narrower CAR headroom (15.53% vs 13.0% CBUAE min) than larger Abu Dhabi peers due to rapid loan growth.",
+      "Dubai commercial real estate and GRE borrower concentration.",
+      "Rate cut cycle may gradually compress net interest margins from peak levels."
+    ],
+    "background": "Established in 1969 and listed on DFM, CBD is a top-tier Dubai corporate and commercial bank with 20% ownership by the Investment Corporation of Dubai.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 Results: Record PBT AED 2,948m (+4.1% YoY), Assets AED 167.9bn",
+        "impact": "Maintained >21% ROE and 15.53% CAR."
+      },
+      {
+        "date": "Jul 2026",
+        "driver": "$600m 6.625% NC6 AT1 Issuance",
+        "impact": "Smoothly refinanced 2020 $600m AT1 without CET1 dilution."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited DFM Results",
+        "credit_impact": "Confirms full-year NPL ratio and CET1 trajectory."
+      },
+      {
+        "date": "14-Jun-28",
+        "event": "CBD $500m 5.319% EMTN Maturity (XS2633553933)",
+        "credit_impact": "Next senior USD benchmark maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "ROE & Capital Adequacy",
+      "management_target": "ROE >18%, CET1 >12%",
+      "current_runrate": "9M26 ROE >21%, CET1 12.71%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong Dubai non-oil GDP supporting fee & lending income",
+      "last_guided_source": "CBD 9M26 DFM Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.cbd.ae/about-us/investor-relations",
+    "days_to_earnings": 67
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 Stage 3 NPL and real estate exposure trends.",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit cycle discipline"
+    },
+    {
+      "question": "Plans for refinancing the Jun-28 $500m senior bond?",
+      "focus_area": "Wholesale Funding",
+      "relevance": "EMTN curve"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Commercial Bank of Dubai (FY24-9M26 & Jul-26 AT1)",
+      "source": "CBD FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added CBD to CEMBI CEEMEA bank universe: 9M26 PBT AED 2.95bn, assets AED 167.9bn, CET1 12.71%, $500m Jun-28 EMTN (XS2633553933) + $600m Jul-26 AT1."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "AT1 Refinancing & Capital",
+      "source": "CBD 9M26 DFM Filing",
+      "note": "Jul-26 $600m 6.625% AT1 lifted Tier 1 to 14.39% and CAR to 15.53% (CET1 12.71%)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

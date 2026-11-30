@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "id": "kuveyt_turk",
+    "name": "Kuveyt Türk Katılım Bankası A.Ş.",
+    "ticker": "KUVEYT",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B+ Positive (Fitch) / Ba3",
+    "tier": "BB",
+    "benchmark_bond": "Kuveyt Türk Tier 2 / Senior USD Sukuk Curve (KT21 / KTVK)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Kuveyt_Turk_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8169-b9aa-caabc9317c89",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kuveyt_Turk_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "TRY",
+    "provenance": "Kuveyt Türk FY24/FY25 Audited KAP Statements & 9M 2026 Results, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Kuveyt Türk FY24 Audited KAP Filing",
+      "assets": 902850.0,
+      "deposits": 604400.0,
+      "observations": "FY24 consolidated assets TRY 902.85bn; participation funds collected TRY 604.4bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Kuveyt Türk FY25 Audited KAP Annual Report",
+      "assets": 1452060.0,
+      "loans": 691000.0,
+      "deposits": 934510.0,
+      "net_profit": 46700.0,
+      "equity": 136400.0,
+      "observations": "FY25 assets TRY 1,452.06bn (+61%); funds extended TRY 691bn (+51%); funds collected TRY 934.51bn; net profit TRY 46.7bn (+26% YoY); equity TRY 136.4bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Kuveyt Türk 9M 2026 KAP Financial Results (Nov-26)",
+      "assets": 1760000.0,
+      "loans": 846000.0,
+      "net_profit": 43000.0,
+      "car_pct": 17.86,
+      "cet1_pct": 17.8,
+      "observations": "9M26 consolidated assets TRY 1.76tn; funds extended TRY 846bn (+36%); 9M26 net profit TRY 43.0bn (+26% YoY); CAR 17.86% (vs 12% min), CET1 17.8%-19.3%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Kuveyt Türk Subordinated Tier 2 / Sustainable Sukuk",
+      "instrument_type": "Tier 2 USD Sukuk (KT21 T2 Co)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 350.0,
+      "coupon": "Variable / Fixed Reset",
+      "maturity": "2031-12-16",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "English Law",
+      "observation": "Issued via KT21 T2 Company Limited"
+    },
+    {
+      "tranche_name": "Kuveyt Türk Domestic Lease Certificates (TRDKTVK)",
+      "instrument_type": "Senior Domestic TRY Sukuk",
+      "currency": "TRY",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "TLREFK-linked",
+      "maturity": "2027-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish Law",
+      "observation": "Issued via KT Kira Sertifikaları VKŞ (e.g. TRDKTVK23015)"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 450.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031_plus": 350.0,
+    "total_outstanding_usd_m": 800.0,
+    "source": "Kuveyt Türk KAP & Sukuk Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "BRSA minimum CET1 7.0%; Kuveyt Türk reported CET1 ~17.8% (assisted by 50% participation profit-share risk-weight rule)",
+    "total_car_floor": "BRSA minimum CAR 12.0%; Kuveyt Türk 17.86% (+586 bps buffer)",
+    "parent_support": "62.24% owned by Kuwait Finance House (KFH, rated A/A2)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBRT FX/TRY Liquidity & GCC Islamic Murabaha Syndications",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 450.0,
+    "undrawn_available_usd_m": 1050.0,
+    "drawn_margin": "SOFR + 165 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2027-12-31",
+    "syndicate_banks": "KFH & GCC Islamic Syndicate",
+    "rcf_financial_covenants": "BRSA CAR/FX Liquidity compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight / KFH-Owned Top Turkish Participation Bank (B+ Pos)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Kuveyt Türk (TRY 1.76tn assets at 9M26) is Turkey's largest participation bank, generating TRY 43bn 9M26 net profit (+26% YoY) with a 17.86% CAR. Majority ownership by Kuwait Finance House (62.24%, rated A/A2) and Turkey's participation banking risk-weight framework provide superior capital resilience and Gulf liquidity access."
+    },
+    "positives": [
+      "62.24% majority ownership by Kuwait Finance House (KFH) providing institutional governance and Gulf funding backstop.",
+      "Strong 17.86% CAR / ~17.8% CET1 and +26% YoY 9M26 profit growth (TRY 43bn).",
+      "Granular retail/SME participation deposit franchise (~TRY 935bn+ funds collected)."
+    ],
+    "negatives": [
+      "Turkish macro, FX depreciation, and elevated policy rate environment.",
+      "Participation bank CAR ratios benefit from BRSA 50% risk-weight relief on profit-sharing funded assets.",
+      "SME & commercial financing exposure to Turkish disinflation slowdown."
+    ],
+    "background": "Founded in 1989 and 62.24% owned by Kuwait Finance House (with 18.7% Vakıflar General Directorate), Kuveyt Türk is Turkey's largest Islamic participation bank.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Assets TRY 1.76tn, PAT TRY 43.0bn (+26% YoY)",
+        "impact": "Financing grew 36% to TRY 846bn while holding CAR at 17.86%."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited BRSA/KAP Results",
+        "credit_impact": "Confirms Stage 3 NPLs and unadjusted CET1 ratio."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & Participation Growth",
+      "management_target": "CAR >16%, disciplined ROE",
+      "current_runrate": "9M26 CAR 17.86%, PAT +26% YoY",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong deposit & sukuk franchise",
+      "last_guided_source": "Kuveyt Türk 9M26 KAP",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.kuveytturk.com.tr/en/about-us/investor-relations",
+    "days_to_earnings": 82
+  },
+  "management_questions": [
+    {
+      "question": "What is unadjusted CET1 excluding BRSA regulatory forbearances and profit-share risk-weight relief?",
+      "focus_area": "Capital Quality",
+      "relevance": "True loss-absorption capacity"
+    },
+    {
+      "question": "Detail FX deposit share and maturity profile of Murabaha wholesale lines.",
+      "focus_area": "FX Liquidity",
+      "relevance": "External funding"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Kuveyt Türk Katılım Bankası (FY24-9M26)",
+      "source": "Kuveyt Türk FY24/FY25 Audited KAP Statements & 9M 2026 Results, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Kuveyt Türk to CEMBI CEEMEA bank universe: 9M26 assets TRY 1.76tn, PAT TRY 43bn (+26%), CAR 17.86%, KFH 62.24% owned."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "KFH Parentage & Capital Buffer",
+      "source": "Kuveyt Türk 9M26 / Fitch",
+      "note": "62.24% KFH ownership; 9M26 CAR 17.86% / CET1 ~17.8% (incl. BRSA participation RW rules)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ Positive (Fitch) / Ba3",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

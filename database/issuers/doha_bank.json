@@ -128,7 +128,7 @@
     "positives": [
       "Very high likelihood of Qatari sovereign support (QIA/state entities ~17%+ stake; Fitch 'A' / Moody's 'A3' Stable).",
       "Solid capitalization with total CAR at 18.94% and CET1 ~13.3% providing loss absorption.",
-      "Diversified active EMTN curve ($2.0bn across 2029–2031 maturities) preserving international market access."
+      "Diversified active EMTN curve ($2.0bn across 2029\u20132031 maturities) preserving international market access."
     ],
     "negatives": [
       "Elevated loan-to-deposit ratio (~141% at 9M26) after +16.1% YoY loan expansion against -2.1% deposit decline.",
@@ -219,6 +219,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "A (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "A (Fitch) / A3 Stable (Moody's)",
       "price": null,
       "ytm": null,

@@ -1,0 +1,202 @@
+{
+  "metadata": {
+    "id": "omv_petrom",
+    "name": "OMV Petrom S.A.",
+    "ticker": "SNP",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Energy",
+    "type": "corporate",
+    "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+    "tier": "Investment Grade",
+    "benchmark_bond": "OMV Petrom Net Cash / OMV Group Treasury Framework",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "OMV_Petrom_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8148-a825-ea85a5c06bdf",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OMV_Petrom_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "RON",
+    "provenance": "OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "OMV Petrom FY24 Audited BVB Annual Report",
+      "revenue": 35880.0,
+      "observations": "FY24 sales revenues RON 35.88bn; Clean CCS Operating Result RON 11,175m; net income RON 3,634m; OMV Group leverage ratio 12%."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "OMV Petrom FY25 Audited BVB Annual Report",
+      "revenue": 36592.0,
+      "calculated_ebitda": 6480.0,
+      "reported_ebitda": 6480.0,
+      "ebitda": 6480.0,
+      "ebitda_margin_pct": 17.7,
+      "observations": "FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn."
+    },
+    {
+      "period": "Q126",
+      "is_audited": false,
+      "currency": "RON",
+      "source": "OMV Petrom 2026 BVB Interim Filings",
+      "calculated_ebitda": 2390.0,
+      "reported_ebitda": 2390.0,
+      "ebitda": 2390.0,
+      "observations": "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "OMV Petrom Lease Liabilities & EIB/Project Facilities",
+      "instrument_type": "Senior Leases & Project Credit",
+      "currency": "EUR/RON",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "Fixed/Floating",
+      "maturity": "2030-12-31",
+      "seniority": "Senior Unsecured / Leases",
+      "governing_law": "Romanian / English Law",
+      "observation": "Conservative balance sheet under OMV Group (<30% leverage target)"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 80.0,
+    "2027": 100.0,
+    "2028": 120.0,
+    "2029": 150.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "OMV Petrom FY25 BVB Annual Report"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "4.5x-5.5x Integrated Black Sea Energy EBITDA",
+    "restructuring_framework": "Romanian / EU Corporate Insolvency",
+    "thesis": "Southeastern Europe's largest integrated energy producer (51.2% OMV AG, 20.7% Romanian State) with ultra-low leverage and strategic Neptun Deep offshore Black Sea gas project."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "OMV Group financial policy target: leverage ratio <30% (actual 12%-14%)",
+    "restricted_payments_covenant": "Discretionary dividend subject to Neptun Deep capex funding",
+    "negative_pledge": "Standard EIB/corporate facility negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "OMV Group Treasury Liquidity & EIB Transition Lines",
+    "total_committed_capacity_usd_m": 1200.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 1050.0,
+    "drawn_margin": "EURIBOR + 85 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2030-06-30",
+    "syndicate_banks": "OMV AG Treasury, EIB & European Banks",
+    "rcf_financial_covenants": "Group leverage <30%"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight IG / Low-Leverage Black Sea Gas Champion (OMV Group)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "OMV Petrom is Romania's largest integrated oil, gas, and power company (51.2% owned by OMV AG, 20.7% Romanian State). Generates ~RON 6.5bn+ annual EBITDA with minimal financial debt (14% group leverage ratio) while advancing the strategic Neptun Deep offshore Black Sea gas project."
+    },
+    "positives": [
+      "Ultra-conservative balance sheet (<15% leverage ratio) and strong OMV AG (A3/A-) parentage.",
+      "Strategic Neptun Deep Black Sea offshore gas development transforming regional energy security.",
+      "20.7% Romanian State stake and dominant domestic refining/retail footprint."
+    ],
+    "negatives": [
+      "Heavy multi-year Neptun Deep & green transition capex cycle.",
+      "Exposure to Romanian solidarity/windfall energy taxes and regulated gas/power caps.",
+      "Limited standalone USD Eurobond liquidity (funded via OMV Group & internal cash)."
+    ],
+    "background": "Listed on Bucharest Stock Exchange (BVB: SNP), OMV Petrom is Southeastern Europe's largest integrated energy group across E&P, Refining & Marketing, and Gas & Power.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY",
+        "impact": "Strong petroleum & electricity volumes sustaining capex self-funding."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited BVB Report & Neptun Deep First-Gas Timeline",
+        "credit_impact": "Updates 2027 capex peak and dividend distribution."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Leverage & Neptun Deep Capex",
+      "management_target": "Leverage <30%; Neptun Deep on-schedule 2027",
+      "current_runrate": "Group leverage ~14%; Q126 EBITDA RON 2.39bn",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong operating cash flows funding capex",
+      "last_guided_source": "OMV Petrom BVB Filings",
+      "last_verified_period": "2026"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.omvpetrom.com/en/investors",
+    "days_to_earnings": 67
+  },
+  "management_questions": [
+    {
+      "question": "Confirm Neptun Deep 2027 first-gas budget and remaining capex commitment.",
+      "focus_area": "Capex & FCF",
+      "relevance": "Free cash flow inflection"
+    },
+    {
+      "question": "Sensitivity to Romanian energy sector fiscal/tax changes in 2027 budget.",
+      "focus_area": "Fiscal Risk",
+      "relevance": "EBITDA conversion"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: OMV Petrom S.A. (FY24-2026 BVB Results)",
+      "source": "OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added OMV Petrom to CEMBI/CEE universe: FY25 rev RON 36.59bn, EBITDA RON 6.48bn, Q126 EBITDA RON 2.39bn, OMV Group leverage 14%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Energy",
+      "topic": "Neptun Deep & Fortress Balance Sheet",
+      "source": "OMV Petrom BVB Filings",
+      "note": "FY25 EBITDA RON 6.48bn; Q126 EBITDA RON 2.39bn; OMV Group leverage 14% (<30% ceiling)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

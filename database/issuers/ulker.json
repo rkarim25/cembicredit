@@ -16,7 +16,7 @@
     "model_file": "Ulker_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8190-bac9-f15ec344e1de",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ulker_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-30",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "financials built 26-Nov-26 from \u00dclker FY2025 Audited & 9M 2026 KAP Statements + Fitch/S&P BB Reviews; quotes await [BBG]",
@@ -41,12 +41,14 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "\u00dclker 9M 2026 Unaudited KAP Financial Statements (Nov-26), read 26-Nov-26",
+      "source": "\u00dclker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
       "revenue": 95700.0,
       "net_leverage": 1.45,
-      "observations": {
-        "notes": "9M26 reported IAS 29 rev TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn; Q3 TRY 32.5bn). Covenant net debt/EBITDA moved to 1.45x on dividend payouts & debt service (~71% LT / 29% ST debt). Fitch BB Stable supported by offshore hard-currency cash."
-      }
+      "observations": "9M26 reported IAS 29 revenue TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn); 9M26 EBITDA TRY 11.1bn (11.6% margin) amid cocoa cost & pricing pressures.",
+      "calculated_ebitda": 11100.0,
+      "reported_ebitda": 11100.0,
+      "ebitda": 11100.0,
+      "ebitda_margin_pct": 11.6
     }
   ],
   "capital_structure_tranches": [
@@ -78,7 +80,7 @@
     "source": "\u00dclker 9M26 KAP (~71% LT incl. $550m Jul-31 XS2855391533, 29% ST)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-11-30",
     "verdict": {
       "stance": "Overweight / Low-Leverage Turkish Consumer Defensive with Offshore FX Cash (BB)",
       "target_price": null,
@@ -216,9 +218,29 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch) / BB Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "9M26/Q326 Financial Depth Enrichment (9M26)",
+      "source": "\u00dclker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "status": "Current Living View",
+      "summary": "9M26 reported IAS 29 revenue TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn); 9M26 EBITDA TRY 11.1bn (11.6% margin) amid cocoa cost & pricing pressures."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 \u00dclker Bisk\u00fcvi Sanayi A.\u015e.",

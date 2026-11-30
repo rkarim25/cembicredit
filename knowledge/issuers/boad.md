@@ -4,7 +4,7 @@ _Page created 29-Nov-26 from `database/issuers/boad.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR).
 

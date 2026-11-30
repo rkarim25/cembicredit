@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "id": "axian",
+    "name": "Axian Telecom",
+    "ticker": "AXIAN",
+    "country": "Pan-Africa",
+    "region": "Africa",
+    "sector": "TMT",
+    "type": "corporate",
+    "rating": "B+ Stable (S&P / Fitch)",
+    "tier": "B",
+    "benchmark_bond": "Axian $600m 7.250% 2030 Senior Notes (XS3107112503)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Axian_Telecom_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-81c3-95e7-c00698496a2e",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Axian_Telecom_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "Axian Telecom FY24/FY25 Audited Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Axian Telecom FY24 Audited IFRS & S&P/Fitch Review",
+      "revenue": 1400.0,
+      "calculated_ebitda": 629.0,
+      "reported_ebitda": 629.0,
+      "ebitda": 629.0,
+      "ebitda_margin_pct": 44.9,
+      "net_leverage": 2.25,
+      "observations": "FY24 revenue ~$1.40bn; Adj. EBITDA $629m (44.9% margin); net leverage 2.2x-2.3x."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Axian Telecom 9M25/FY25 Disclosures",
+      "revenue": 1620.0,
+      "calculated_ebitda": 690.0,
+      "reported_ebitda": 690.0,
+      "ebitda": 690.0,
+      "ebitda_margin_pct": 42.6,
+      "cash": 153.8,
+      "net_debt": 1600.0,
+      "net_leverage": 2.3,
+      "observations": "9M25 rev $1,224m / Adj. EBITDA $522m; YE25 cash $153.8m; adj. net debt ~$1.6bn (2.3x); issued $600m 7.250% 2030 notes (XS3107112503)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Axian Telecom 9M 2026 Financial Results (Nov-26)",
+      "revenue": 1505.0,
+      "calculated_ebitda": 626.0,
+      "reported_ebitda": 626.0,
+      "ebitda": 626.0,
+      "ebitda_margin_pct": 41.6,
+      "cash": 294.6,
+      "net_leverage": 2.1,
+      "observations": "9M26 rev $1,505m (+23% YoY); Adj. EBITDA $626m (+20% YoY; Q3 $227m); cash surged to $294.6m (from $153.8m YE25); net debt/Adj. EBITDA improved to 2.1x."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Axian Telecom $600m 7.250% 2030 Senior Notes",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "7.250%",
+      "maturity": "2030-07-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3107112503"
+    },
+    {
+      "tranche_name": "Axian Telecom $420m 7.375% Feb-27 Senior Notes",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 420.0,
+      "coupon": "7.375%",
+      "maturity": "2027-02-16",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2445185916; partial refi/cash build underway"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 420.0,
+    "2028": 150.0,
+    "2029": 150.0,
+    "2030": 600.0,
+    "2031_plus": 150.0,
+    "total_outstanding_usd_m": 1470.0,
+    "source": "Axian Telecom 9M26 & Eurobond Disclosures"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 72.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 72.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "4.5x-5.5x Pan-African Mobile/Fintech EBITDA",
+    "restructuring_framework": "Mauritius / English Law Senior Notes",
+    "thesis": "Fast-growing Pan-African telecom & mobile money challenger across Tanzania, Madagascar, Togo, Senegal, and DRC; 2.1x net leverage and $294.6m cash cushion anchor B+ Stable rating."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Eurobond Consolidated Net Leverage incurrence <=3.5x-3.75x (actual 2.1x)",
+    "restricted_payments_covenant": "HY builder basket & leverage cap",
+    "change_of_control_put": "101% CoC put on 2027 & 2030 notes",
+    "negative_pledge": "Negative pledge with local OpCo debt baskets"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Axian Group Revolving Credit & DFI (IFC/Proparco) Lines",
+    "total_committed_capacity_usd_m": 250.0,
+    "drawn_amount_usd_m": 50.0,
+    "undrawn_available_usd_m": 200.0,
+    "drawn_margin": "SOFR + 350 bps",
+    "undrawn_commitment_fee": "85 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "DFI & International Bank Syndicate",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=3.5x (actual 2.1x)"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight HY / Fast-Deleveraging African Telecom & Fintech (B+ Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Axian Telecom (9M26 rev $1.505bn +23% YoY; Adj. EBITDA $626m +20% YoY) is scaling rapidly across 8+ African markets via Yas/Mixx mobile and fintech platforms. Net leverage compressed to 2.1x at 9M26 while cash nearly doubled to $294.6m (largely USD/EUR), positioning it well for its Feb-27 $420m bond maturity (XS2445185916)."
+    },
+    "positives": [
+      "+23% YoY revenue and +20% YoY Adj. EBITDA growth in 9M26 with >41% margin.",
+      "Deleveraging to 2.1x net debt/EBITDA alongside $294.6m cash (up from $153.8m YE25).",
+      "Proven CEMBI HY market access ($600m 7.250% 2030 notes, XS3107112503; B+ S&P/Fitch)."
+    ],
+    "negatives": [
+      "Upcoming Feb-27 $420m 7.375% bond maturity (XS2445185916) requires execution/cash deployment.",
+      "Frontier African FX convertibility & sovereign risk across Madagascar, Tanzania, Togo, Senegal.",
+      "Structural subordination to OpCo bank/DFI debt and tower lease liabilities."
+    ],
+    "background": "Pan-African telecommunications and digital services group operating in Tanzania, Madagascar, Togo, Senegal, Comoros, Uganda, Kenya, and DRC under the Yas / Mixx brands.",
+    "recent_drivers": [
+      {
+        "date": "Nov 2026",
+        "driver": "9M26 Results: Rev $1,505m (+23%), Adj. EBITDA $626m (+20%), Lev 2.1x",
+        "impact": "Cash nearly doubled to $294.6m (USD/EUR heavy) strengthening 2027 liquidity."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "16-Feb-27",
+        "event": "Axian $420m 7.375% Senior Notes Maturity (XS2445185916)",
+        "credit_impact": "Key near-term redemption / tap test"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Deleveraging & Mobile Money",
+      "management_target": "Net leverage ~2.0x-2.3x",
+      "current_runrate": "9M26 2.1x; cash $294.6m",
+      "tracking_status": "Beating",
+      "variance_analysis": "Strong Q3 EBITDA ($227m) & hard-currency cash build",
+      "last_guided_source": "Axian 9M26 Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-30",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.axian-telecom.com/investors/",
+    "days_to_earnings": 120
+  },
+  "management_questions": [
+    {
+      "question": "Confirm funding mix (cash vs RCF/tap) for the remaining Feb-27 $420m notes (XS2445185916).",
+      "focus_area": "Refinancing",
+      "relevance": "Immediate Feb-27 maturity"
+    },
+    {
+      "question": "Detail USD/EUR cash repatriation timeline from Tanzania and Madagascar OpCos.",
+      "focus_area": "Cash Upstream",
+      "relevance": "HoldCo debt service"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: Axian Telecom (9M26 $626m EBITDA, 2.1x Lev & 2027/2030 Notes)",
+      "source": "Axian Telecom FY24/FY25 Audited Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added Axian Telecom to CEMBI CEEMEA universe: 9M26 rev $1,505m (+23%), Adj. EBITDA $626m (+20%), cash $294.6m, net lev 2.1x; $420m Feb-27 & $600m 2030 notes."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "TMT",
+      "topic": "9M26 Cash Build & 2027 Maturity",
+      "source": "Axian 9M26 Release",
+      "note": "Cash rose to $294.6m (from $153.8m YE25) and net leverage fell to 2.1x ahead of Feb-27 maturity."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ Stable (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.25,
+      "ebitda": 629.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

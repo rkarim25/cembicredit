@@ -16,7 +16,7 @@
     "model_file": "Petra_Diamonds_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petra_Diamonds_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Petra Diamonds FY25/FY26 Reports, S&P SD Action (Jul-26) & Nov-26 LSE Suspension; quotes await [BBG]",
@@ -80,7 +80,7 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-11-30",
     "verdict": {
       "stance": "Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline",
       "target_price": null,
@@ -105,6 +105,11 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
+      {
+        "date": "25 Nov 2026",
+        "driver": "CEO Resignation Notice & $20m Offtake / 12M Lender Forbearance",
+        "impact": "Buys runway for strategic review amidst ~$348m net debt and FCA trading suspension."
+      },
       "Nov-26: CEO Vivek Gadodia resigned to focus exclusively on the strategic review (including potential Cullinan mine sale) alongside $20m Cullinan advance-payment offtake, 12m lender extension, and LSE share suspension.",
       "Nov-26: LSE shares suspended on delayed FY26 accounts; CEO resigned; secured $20m Cullinan offtake & 12m senior extension.",
       "Nov-26: LSE trading suspended on delayed FY26 audit; Jun-26 net debt $322m; Finsch in business rescue.",
@@ -247,6 +252,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -259,6 +277,13 @@
     "thesis": "In Nov-26 Petra Diamonds' LSE shares were suspended after delaying FY26 audited accounts and its CEO resigned amid Finsch business rescue proceedings. Liquidity was temporarily patched by a $20m Cullinan diamond advance-payment offtake and a 12-month senior lender extension ahead of the Jan-27 deferred interest deadline. Structural recovery anchored by South Africa materials asset perimeter and PDL 10.5%/11.5% 2L Notes Mar 2030 ($228M, XS2289895927) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Nov-26 Distressed Governance & Liquidity Update: FCA Suspension, CEO Exit & $20m Offtake",
+      "source": "Official Filings & Late-Nov-26 Market Disclosures",
+      "status": "Current Living View",
+      "summary": "2-Nov-26 FCA suspended LSE trading (missed FY26 report deadline); 25-Nov-26 CEO Vivek Gadodia gave resignation notice; secured $20m Cullinan advance offtake + 12m senior secured debt forbearance (~$348m net debt; Finsch business rescue)."
+    },
     {
       "date": "2026-11-29",
       "title": "CEO Vivek Gadodia Resigns Amid Strategic Review & Lender Standstill",

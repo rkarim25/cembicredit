@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "id": "rakbank",
+    "name": "National Bank of Ras Al-Khaimah PSC (RAKBANK)",
+    "ticker": "RAKBANK",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "RAKBANK $600m 5.375% Jul-29 (XS2765600262)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "RAKBANK_Credit_Model.xlsx",
+    "notion_id": "4281d0ad-68c6-8134-abd1-cca9b9fee6e4",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/RAKBANK_Credit_Model.xlsx",
+    "last_updated": "2026-11-30",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "AED",
+    "provenance": "RAKBANK FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-30; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "RAKBANK FY24 Audited ADX Report",
+      "assets": 88300.0,
+      "loans": 50300.0,
+      "deposits": 59600.0,
+      "net_profit": 2100.0,
+      "observations": "FY24 assets AED 88.3bn; gross loans AED 50.3bn (+19.2%); deposits AED 59.6bn (+18.4%); PAT AED 2.1bn (+16%)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "RAKBANK FY25 Audited ADX Report",
+      "assets": 105000.0,
+      "loans": 56000.0,
+      "deposits": 70500.0,
+      "net_profit": 2600.0,
+      "observations": "FY25 assets AED 105.0bn (+19% YoY); gross loans AED 56.0bn (+11.7%); deposits AED 70.5bn (+18%); PAT AED 2.6bn (+26%)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "RAKBANK 9M 2026 ADX Results (Oct-26)",
+      "net_profit": 2500.0,
+      "car_pct": 18.4,
+      "cet1_pct": 14.2,
+      "observations": "9M26 PAT AED 2.5bn (+21.3% YoY, incl. AED 473m merchant acquiring sale gain); CAR 18.4% (Q126 CET1 14.2%)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "RAKBANK $600m 5.375% Jul-29 Senior EMTN",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "5.375%",
+      "maturity": "2029-07-25",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2765600262"
+    },
+    {
+      "tranche_name": "RAKBANK $600m Senior EMTN due Jun-31 (Jun-26 Issue)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "Fixed",
+      "maturity": "2031-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Issued Jun 30, 2026 under $2bn EMTN"
+    },
+    {
+      "tranche_name": "RAKBANK $250m 5.8732% Dec-34 Tier 2",
+      "instrument_type": "Tier 2 Subordinated",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 250.0,
+      "coupon": "5.8732%",
+      "maturity": "2034-12-10",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "English Law",
+      "observation": "XS2630917107"
+    },
+    {
+      "tranche_name": "RAKBANK $300m 6.625% Perp NC6 AT1 (Jul-25 Issue)",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.625%",
+      "maturity": "2031-07-15",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "English Law",
+      "observation": "XS3088653988"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 600.0,
+    "2030": 0.0,
+    "2031_plus": 1150.0,
+    "total_outstanding_usd_m": 1750.0,
+    "source": "RAKBANK $2bn EMTN & Capital Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBUAE minimum CET1 8.5%; RAKBANK 14.2% (+570 bps headroom)",
+    "total_car_floor": "CBUAE minimum CAR 13.0%; RAKBANK 18.4% (+540 bps buffer)",
+    "at1_loss_absorption": "Non-viability CET1 trigger & discretionary coupon on $300m AT1 (XS3088653988)",
+    "negative_pledge": "Standard EMTN negative pledge (XS2765600262)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBUAE Liquidity Window & $2bn EMTN Programme",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 1200.0,
+    "undrawn_available_usd_m": 800.0,
+    "drawn_margin": "SOFR + 110 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2031-06-30",
+    "syndicate_banks": "CBUAE & International Dealers",
+    "rcf_financial_covenants": "CBUAE Basel III compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-11-30",
+    "verdict": {
+      "stance": "Overweight / High-Capitalized UAE Retail & SME Bank (BBB+/Baa1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "RAKBANK (AED 105bn+ assets, 52.8% Government of Ras Al Khaimah owned) delivered AED 2.5bn 9M26 PAT (+21.3% YoY) alongside an 18.4% CAR. Reopened Middle East FIG bond supply on 30-Jun-26 with a $600m 5Y senior bond, complementing its $600m Jul-29 senior (XS2765600262), $250m Tier 2 (XS2630917107), and $300m AT1 (XS3088653988)."
+    },
+    "positives": [
+      "Exceptional 18.4% CAR and ~14.2% CET1 providing over 540 bps buffer above CBUAE minimums.",
+      "Full capital stack curve (Senior, Tier 2, AT1) with proven Jun-26 primary market access.",
+      "52.8% Government of Ras Al Khaimah ownership and strong SME/retail CASA deposit base."
+    ],
+    "negatives": [
+      "Higher unsecured retail & SME lending mix implies greater cyclicality in cost of risk.",
+      "9M26 earnings boosted by AED 473m one-off merchant acquiring sale gain.",
+      "Smaller scale than Tier-1 Abu Dhabi/Dubai champions (FAB, ENBD)."
+    ],
+    "background": "Founded in 1976 and 52.8% owned by the Government of Ras Al Khaimah, RAKBANK is a leading UAE retail, SME, and wholesale bank listed on ADX.",
+    "recent_drivers": [
+      {
+        "date": "Oct 2026",
+        "driver": "9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%",
+        "impact": "Core earnings plus AED 473m divestment gain boosted capital."
+      },
+      {
+        "date": "Jun 2026",
+        "driver": "$600m 5Y Senior Bond Placement",
+        "impact": "First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31."
+      }
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited ADX Report",
+        "credit_impact": "Confirms core underlying ROE ex-one-off gain and Stage 3 NPLs."
+      },
+      {
+        "date": "25-Jul-29",
+        "event": "RAKBANK $600m 5.375% Senior Maturity (XS2765600262)",
+        "credit_impact": "First senior USD benchmark maturity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & Deposit Funding",
+      "management_target": "CAR >16%, self-funded deposit growth",
+      "current_runrate": "9M26 CAR 18.4%",
+      "tracking_status": "Beating",
+      "variance_analysis": "Capital strengthened via divestment & retained profits",
+      "last_guided_source": "RAKBANK 9M26 ADX Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.rakbank.ae/en/investor-relations",
+    "days_to_earnings": 67
+  },
+  "management_questions": [
+    {
+      "question": "What is normalized 2027 cost of risk guidance for SME & retail portfolios?",
+      "focus_area": "Asset Quality",
+      "relevance": "SME credit sensitivity"
+    },
+    {
+      "question": "Use of proceeds from the AED 473m merchant acquiring sale — capital retention or dividend?",
+      "focus_area": "Capital Allocation",
+      "relevance": "CET1 buffer"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-11-30",
+      "title": "Initial Coverage: RAKBANK (FY24-9M26 & Full Senior/T2/AT1 Curve)",
+      "source": "RAKBANK FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-30; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Added RAKBANK to CEMBI CEEMEA bank universe: 9M26 PAT AED 2.5bn (+21.3%), CAR 18.4%, $1.75bn USD curve across Senior/T2/AT1."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "Full Capital Stack & Jun-26 Issuance",
+      "source": "RAKBANK 9M26 & EMTN",
+      "note": "Issued $600m 5Y senior on Jun 30, 2026; maintains 18.4% CAR and 14.2% CET1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/aldar.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ALDAR 5.25% 2029: price 100.1, YTM 5.25%, spread 105bp (as of 2026-11-24).
+- ALDAR 5.25% 2029: price 100.1, YTM 5.25%, spread 105bp (as of 2026-11-30).
 - Rating as recorded: BBB- / Baa2.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

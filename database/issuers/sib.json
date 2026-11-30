@@ -134,7 +134,7 @@
     "negatives": [
       "S&P 'A-' carries a Negative outlook tied to rapid financing growth (+18.9% YTD in 9M26) testing risk-adjusted capital.",
       "Substantial single-emirate Sharjah government & real-estate exposure (lower fiscal headroom than Abu Dhabi).",
-      "Heavy 2029–2030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
+      "Heavy 2029\u20132030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
     ],
     "background": "Headquartered in Sharjah and listed on ADX, SIB is a leading UAE Shari'ah-compliant bank offering retail, corporate, and investment banking with $2.0bn in active international sukuk including senior and AT1 tranches.",
     "recent_drivers": [
@@ -193,7 +193,7 @@
       "relevance": "Sectoral risk"
     },
     {
-      "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029–2030 sukuk cluster?",
+      "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029\u20132030 sukuk cluster?",
       "focus_area": "Refinancing",
       "relevance": "Supply cadence"
     }
@@ -220,6 +220,19 @@
       "date": "2026-11-29",
       "period_name": "2026-11-29",
       "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
       "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
       "price": null,
       "ytm": null,
