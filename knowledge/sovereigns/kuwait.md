@@ -8,15 +8,15 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 0 % | 2026-06 | IMF CPI database |
+| CPI y/y | 2.19 % | 2026-07 | IMF CPI database |
 | Policy rate | 3.5 % | 2026-10 | BIS |
-| Real policy rate | 3.5 % | derived |  |
+| Real policy rate | 1.31 % | derived |  |
 | Gross reserves | 32.69 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | -26.6 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | -26.7 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
 | Import cover | 8.4 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 32.54 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | 18.8 % GDP | 2025-Q2 to 2026-Q1 (four-quarter sum USD 32.5bn over repo nominal GDP; derived) | IMF BOP via repo data record; derived against IMF WEO nomina |
-| Terms of trade, 12m change | 28.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 7.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 2.9 % GDP | FY24/25 | Search summary on public debt law |
 | Fiscal balance | -18.5 % GDP | FY26/27 draft budget (KD 9.8bn / $31.9bn deficit over repo nominal GDP USD 172.9bn; derived) | Arab News, Kuwait Times, TradeArabia (Feb-26); derived again |
 | Real GDP growth | -0.6 % | 2026E | IMF WEO |

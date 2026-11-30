@@ -14,7 +14,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 4.25 months | 2015 | World Bank WDI |
 | Current account | -4.3 % GDP | 2026E | IMF WEO |
 | REER z-score (10y) | -0.18 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | 22.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 5.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 70 % GDP | latest (approximate) | Fitch Ratings Sovereign Rating Action on Gabon |
 | Fiscal balance | -10 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 2.7 % | 2026E | IMF WEO |

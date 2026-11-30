@@ -17,7 +17,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Current account, last 4Q | 10.06 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | 10.1 % GDP | 2026E | IMF WEO |
 | REER z-score (10y) | 2.01 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | 3.3 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 45 % GDP | Jun-26 | Ministry of Finance 2026 Mid-Year Budget Review via GNA |
 | Fiscal balance | -0.4 % GDP | H1-26 | Ministry of Finance 2026 Mid-Year Budget Review via GNA (com |
 | Real GDP growth | 6 % | Q2-26 | Press quoting GSS |

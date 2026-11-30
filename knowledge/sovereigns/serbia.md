@@ -17,8 +17,8 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 6.2 months | Aug-26 | National Bank of Serbia (goods and services imports) |
 | Current account, last 4Q | -4.15 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -4.1 % GDP | 2026E | National Bank of Serbia / IMF |
-| REER z-score (10y) | 1.31 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -1.4 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | 1.22 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -0.6 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 43.3 % GDP | Aug-26 | Public Debt Administration (javnidug.gov.rs) |
 | Fiscal balance | -3.25 % GDP | 2026 target (midpoint of 3.0-3.5% of GDP range) | Ministry of Finance |
 | Real GDP growth | 3.8 % | Q2-26 YoY | Statistical Office of the Republic of Serbia |

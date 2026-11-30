@@ -12,13 +12,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 7.25 % | Sep-26 | SARB repo rate, 25bp hike (Briefly) |
 | Real policy rate | 2.9 % | derived |  |
 | Gross reserves | 75.48 USD bn | Sep-26 | IMF |
-| Reserves, 12m change | 8.2 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | 4.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 72.78 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 5.8 months | Sep-26 | SARB (tied to the $63.5B headline reserve definition) |
 | Current account, last 4Q | -1.32 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -1.6 % GDP | last four quarters | SARB (approximate figure, as cited in the adjudicated docume |
-| REER z-score (10y) | 1.04 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -0.9 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | 0.85 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -0.3 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 78.2 % GDP | FY26/27 | National Treasury MTBPS via IOL, EWN (press summaries) |
 | Fiscal balance | -3.9 % GDP | FY26/27 | National Treasury MTBPS via IOL, EWN (press summaries) |
 | Primary balance | 1.7 % GDP | FY26/27 | National Treasury MTBPS via IOL, EWN (press summaries); a Bo |

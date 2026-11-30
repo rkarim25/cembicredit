@@ -8,13 +8,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 4.06 % | 2026-07 | IMF CPI database |
+| CPI y/y | 3.97 % | 2026-10 | IMF CPI database |
 | Gross reserves | 6.39 USD bn | 2025-12 | IMF International Liquidity |
 | Reserves, 12m change | 45.9 % | derived | gross reserves incl. gold, 2024-12 to 2025-12 (IMF Internati |
 | Import cover | 5.75 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 3.02 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 6.3 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -0.8 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 21.9 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -2.5 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 6 % | 2026E | IMF WEO |

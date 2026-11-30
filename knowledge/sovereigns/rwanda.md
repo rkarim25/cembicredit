@@ -17,7 +17,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 4 months | 2026 | Gemini in adjudicated document, unverified, no URL |
 | Current account, last 4Q | -1.98 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -15 % GDP | 2026E | Reported near 15% of GDP deficit, Gemini in adjudicated docu |
-| Terms of trade, 12m change | -0 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 0.2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 77.5 % GDP | 2026E | Fitch |
 | Fiscal balance | -4.8 % GDP | FY2025/26 | IMF release as reported by Gemini in adjudicated document, u |
 | External debt | 63 % GDP | Not stated | Fitch as reported by Gemini in adjudicated document, no URL |

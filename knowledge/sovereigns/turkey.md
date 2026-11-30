@@ -12,13 +12,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 36 % | Oct-26 | TCMB one-week repo rate, MPC decision via Hürriyet Daily New |
 | Real policy rate | 12.11 % | derived |  |
 | Gross reserves | 162.2 USD bn | 23-Oct-26 | TCMB weekly data via Turkish press |
-| Reserves, 12m change | -7.8 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
-| Reserves net of 1y drains | 137.11 USD bn | 2026-08 | IMF reserve template |
+| Reserves, 12m change | -13.9 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves net of 1y drains | 105.93 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 5.13 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -38.89 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -2.7 % GDP | 2026 projection (range -2.6 to -2.8, midpoint) | TCMB, Jul-26 |
-| REER z-score (10y) | 0.35 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | 0.51 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -0.6 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 29.5 % GDP | Q2-26 | HMB |
 | Fiscal balance | -5.2 % GDP | 2026E | HMB, FY26 deficit tracking |
 | External debt | 31.8 % GDP | 30-Jun-26 | HMB (Treasury and Finance Ministry) |

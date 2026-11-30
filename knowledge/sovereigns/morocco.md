@@ -17,8 +17,8 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 5.5 months | 2026E | Bank Al-Maghrib (prospective imports of goods and services) |
 | Current account, last 4Q | -5.83 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -3.1 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | -2.86 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -3.2 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | -3.73 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 67.2 % GDP | 2025 | Ministry of Economy and Finance |
 | Fiscal balance | -3.5 % GDP | 2025 | Ministry of Economy and Finance (central government budget d |
 | Real GDP growth | 4.9 % | 2026E | IMF WEO |

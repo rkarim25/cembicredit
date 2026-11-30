@@ -8,13 +8,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 3.81 % | 2026-09 | IMF CPI database |
+| CPI y/y | 6.24 % | 2026-10 | IMF CPI database |
 | Gross reserves | 80.6 USD bn | Jul-26 | Central Bank of Iraq, Monthly Statistical Bulletin |
 | Reserves, 12m change | -13.5 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
 | Import cover | 9.6 months | Jul-26 | Central Bank of Iraq / IMF |
 | Current account, last 4Q | 4.76 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
 | Current account | -5.3 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | 16.7 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 4.2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 53.9 % GDP | 2025 | IMF / Ministry of Finance |
 | Fiscal balance | -4.2 % GDP | 2024 | IMF Article IV |
 | Real GDP growth | -6.8 % | 2026E | IMF Article IV projection |

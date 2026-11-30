@@ -17,7 +17,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Current account, last 4Q | 17.49 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 6.4 % GDP | 2026F | Fitch via Nairametrics |
 | REER z-score (10y) | -0.46 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | 4.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 32.3 % GDP | 30-Jun-26 | DMO Public Debt Stock |
 | Fiscal balance | -4.4 % GDP | 2026E | IMF WEO |
 | External debt | 14.4 % GDP | Jun-26 | DMO Nigeria Public Debt Stock as at 30-Jun-26; IMF WEO (comp |

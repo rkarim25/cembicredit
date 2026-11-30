@@ -12,7 +12,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 3 % | Sep-26 | BCEAO |
 | Real policy rate | 1.8 % | derived |  |
 | Current account | -6.2 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -2.4 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 132 % GDP | 2024 | Cour des Comptes / IMF (via knowledge page) |
 | Fiscal balance | -6.7 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 6.8 % | 2026E | ANSD / IMF WEO |

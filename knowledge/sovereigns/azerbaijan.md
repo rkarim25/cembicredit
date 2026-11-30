@@ -16,7 +16,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 50 months | mid-2026; floor ('more than 50 months'), merchandise imports, on strategic FX assets (SOFAZ + CBAR), not CBAR reserves alone | SOFAZ / CBAR |
 | Current account, last 4Q | 5.9 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 10.5 % GDP | H1 2026 (approx., vs annualised GDP) | Central Bank of Azerbaijan |
-| Terms of trade, 12m change | 14.4 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 3.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 18.4 % GDP | 01-Jun-26 | Ministry of Finance |
 | Fiscal balance | 1.8 % GDP | 2026E | IMF WEO |
 | External debt | 8.3 % GDP | 01-Jun-26 | Ministry of Finance |

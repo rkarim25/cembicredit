@@ -12,10 +12,10 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 8.75 % | 07-Oct-26 | CBK MPC press release (CBR held, fourth consecutive hold) |
 | Real policy rate | 1.99 % | derived |  |
 | Gross reserves | 14.7 USD bn | 07-Oct-26 | Central Bank of Kenya |
-| Reserves, 12m change | 28.3 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
+| Reserves, 12m change | 29.1 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
 | Import cover | 4.63 months | 2025 | World Bank WDI |
 | Current account | -4.1 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -2.9 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1.2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 68.5 % GDP | Jun-26 | National Treasury |
 | Fiscal balance | -5.5 % GDP | FY2026/27 budget (Ksh1.14tn deficit; earlier press Ksh1.16tn) | TechTrendsKE (press) |
 | Real GDP growth | 4.9 % | 2026F | S&P forecast as reported in press (tier 3, undated) |

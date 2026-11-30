@@ -17,7 +17,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 7.5 months | Sep-26 (reported as over 7.5 months) | Central Bank of Egypt (07-Oct-26) |
 | Current account, last 4Q | -16.76 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | -4.2 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -0.7 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -0.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 81.8 % GDP | Jun-26 | Moody's via press (Daba Finance) |
 | Fiscal balance | -12.1 % GDP | 2026E | IMF WEO (overall deficit; S&P overall deficit 5.8%, perimete |
 | Primary balance | 4.9 % GDP | FY25/26 | Moody's and S&P via press (MoF budgeted 4.0%) |

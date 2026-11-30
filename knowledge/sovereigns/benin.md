@@ -10,7 +10,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 |---|---:|---|---|
 | CPI y/y | 1.25 % | Aug-26 | BCEAO / INSAE |
 | Current account | -5.5 % GDP | 2025 | IMF |
-| Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 54 % GDP | latest per IMF 25-Feb-26 | IMF |
 | Fiscal balance | -2.8 % GDP | 2025 | Ministry of Economy and Finance / IMF |
 | Primary balance | -0.6 % GDP | 2025 | IMF |

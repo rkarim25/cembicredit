@@ -14,7 +14,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 3.95 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -2.07 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -19.4 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -1.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -0.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 63.5 % GDP | 2025 | Adjudicated document 'Montenegro sovereign credit' (Low to M |
 | Fiscal balance | -4 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 2.8 % | 2026E | IMF WEO |

@@ -12,13 +12,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 6.75 % | Sep-26 | Central Bank of Armenia, refinancing rate decision |
 | Real policy rate | 2.45 % | derived |  |
 | Gross reserves | 6.5 USD bn | Sep-26 | Central Bank of Armenia |
-| Reserves, 12m change | 55.3 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | 58.9 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 3.83 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 5 months | Sep-26 | Central Bank of Armenia (reported as more than 5 months) |
 | Current account, last 4Q | -2.74 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -9.8 % GDP | Q2-26 | Armstat, Balance of Payments Q2 2026 |
 | REER z-score (10y) | 1.37 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 50.6 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.4 % GDP | 2026 (tracking) | Ministry of Finance, State Budget Execution |
 | Real GDP growth | 5.25 % | 2026E | IMF |

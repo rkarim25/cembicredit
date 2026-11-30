@@ -13,7 +13,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Reserves, 12m change | 9.2 % | derived | gross reserves incl. gold, 2024-03 to 2025-03 (IMF Internati |
 | Import cover | 5 months | Dec-24 | Central Bank of Oman (stated as over 5 months of merchandise |
 | Current account | 2.5 % GDP | 2025 | Central Bank of Oman / IMF |
-| Terms of trade, 12m change | 15.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 4.9 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 34.7 % GDP | 2025 | Ministry of Finance |
 | Fiscal balance | 0.6 % GDP | 2025 | Ministry of Finance |
 | Real GDP growth | 2.1 % | 2024 | National Centre for Statistics and Information |

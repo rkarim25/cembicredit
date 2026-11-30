@@ -14,7 +14,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 13.6 months | 2023 | World Bank WDI |
 | Current account, last 4Q | -9.16 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
 | Current account | -22.5 % GDP | 2025E | IMF WEO |
-| Terms of trade, 12m change | -4.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -1.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 139.4 % GDP | 2025E | IMF WEO |
 | Fiscal balance | 3.3 % GDP | 2025E | IMF WEO |
 | Real GDP growth | 4 % | 2025E | IMF WEO |

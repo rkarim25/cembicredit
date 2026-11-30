@@ -12,13 +12,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 4.25 % | Sep-26 | NBRNM |
 | Real policy rate | 1.68 % | derived |  |
 | Gross reserves | 5.51 USD bn | Aug-26 | NBRNM |
-| Reserves, 12m change | 3 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | 3.9 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 4.46 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 4.2 months | Aug-26 | NBRNM |
 | Current account, last 4Q | -0.99 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -5 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 1.38 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -2.6 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | 1.15 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 55.2 % GDP | Q1-26 | Ministry of Finance |
 | Fiscal balance | -4.2 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 3.1 % | 2026E | IMF WEO |

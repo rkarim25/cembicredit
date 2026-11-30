@@ -9,16 +9,16 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 1.54 % | 2026-09 | IMF CPI database |
-| Policy rate | 5.5 % | 2026-09 | BIS |
+| Policy rate | 5.5 % | 2026-10 | BIS |
 | Real policy rate | 3.96 % | derived |  |
-| Gross reserves | 70.5 USD bn | 2026-09 | IMF International Liquidity |
-| Reserves, 12m change | 25.8 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
-| Reserves net of 1y drains | 66.95 USD bn | 2026-08 | IMF reserve template |
+| Gross reserves | 55.57 USD bn | 2026-10 | IMF International Liquidity |
+| Reserves, 12m change | 33.3 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves net of 1y drains | 60.39 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 3.5 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 2.37 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -0.4 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 2.06 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | 1.81 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | -0.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 77.9 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -5.5 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 1.7 % | 2026E | IMF WEO |
@@ -26,7 +26,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Bank NPL ratio | 2.42 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 21.18 % | 2026-Q2 | IMF FSI |
 
-Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
+Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 
 [Dashboard](https://rkarim25.github.io/cembicredit/sovereigns.html#hungary) · [Data record](https://rkarim25.github.io/cembicredit/database/sovereigns/hungary.json) · [Model workbook](https://rkarim25.github.io/cembicredit/models/sovereigns/Hungary_Sovereign_Model.xlsx)
 <!-- auto-data-end -->

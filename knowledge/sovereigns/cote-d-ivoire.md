@@ -13,7 +13,7 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Real policy rate | 1.8 % | derived |  |
 | Current account | -1.1 % GDP | 2026E | IMF WEO (data record) |
 | REER z-score (10y) | 0.47 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | -7.3 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -2.3 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 55.1 % GDP | 2026E | IMF / Ministry of Finance, Jun-26 |
 | Fiscal balance | -3.8 % GDP | 2026 (budgeted) | IMF / Ministry of Finance, Jun-26 |
 | Real GDP growth | 6 % | 2026E | IMF, Jun-26 |

@@ -17,14 +17,14 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 15.6 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -21.82 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -1.6 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | -0.68 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | 15.9 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| REER z-score (10y) | -0.11 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| Terms of trade, 12m change | 4.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 32.1 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.5 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 3.1 % | 2026E | IMF WEO |
 | Nominal GDP | 1,389 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 1.04 % | 2025-Q4 | IMF FSI |
-| Bank capital ratio | 20.46 % | 2025-Q4 | IMF FSI |
+| Bank NPL ratio | 1 % | 2026-Q2 | IMF FSI |
+| Bank capital ratio | 20.92 % | 2026-Q2 | IMF FSI |
 
 Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

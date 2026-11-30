@@ -10,11 +10,10 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 |---|---:|---|---|
 | CPI y/y | 2.05 % | Dec-25 | IMF CPI database via repo data record |
 | Gross reserves | 259.7 USD bn | Jul-26 | IMF International Liquidity via repo data record |
-| Reserves, 12m change | -0.8 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
+| Reserves, 12m change | -2.2 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
 | Import cover | 5.2 months | 2025 | World Bank WDI via repo data record |
 | Current account | 11.4 % GDP | 2026E | IMF WEO via repo data record |
-| REER z-score (10y) | 0.1 sd | derived | latest 2026-09 vs trailing 120-month mean (BIS real broad EE |
-| Terms of trade, 12m change | 13.2 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 4.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 31.4 % GDP | 2026E | IMF WEO via repo data record |
 | Fiscal balance | 4.9 % GDP | 2026E | IMF WEO via repo data record |
 | Real GDP growth | 3.1 % | 2026E | IMF WEO via repo data record |

@@ -8,16 +8,16 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 2.73 % | 2026-09 | IMF CPI database |
+| CPI y/y | 2.94 % | 2026-10 | IMF CPI database |
 | Policy rate | 6 % | Sep-26 | Central Bank of Jordan (discount rate) |
-| Real policy rate | 3.27 % | derived |  |
+| Real policy rate | 3.06 % | derived |  |
 | Gross reserves | 28.5 USD bn | Sep-26 | Central Bank of Jordan |
-| Reserves, 12m change | 17.8 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
-| Reserves net of 1y drains | 23 USD bn | 2026-08 | IMF reserve template |
+| Reserves, 12m change | 13.3 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves net of 1y drains | 23.47 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 9.2 months | Sep-26 | Central Bank of Jordan (prospective goods and services impor |
 | Current account, last 4Q | -3.07 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
 | Current account | -6.2 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -6.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -2.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 83.6 % GDP | 2025 | IMF Country Report / Ministry of Finance |
 | Fiscal balance | -5.2 % GDP | 2024 | Ministry of Finance (central government) |
 | Primary balance | -2.8 % GDP | 2024 | Ministry of Finance (central government) |

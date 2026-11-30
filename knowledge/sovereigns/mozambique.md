@@ -16,13 +16,13 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Import cover | 6.5 months | Aug-26 | Banco de Moçambique (excluding megaprojects imports) |
 | Current account, last 4Q | -2.95 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | -43 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -0.1 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 0.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 94 % GDP |  | Adjudicated document view, run 2026-10-08_1751 |
 | Fiscal balance | -6.5 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 0.5 % | 2026E | IMF WEO |
 | Nominal GDP | 23.27 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 6 % | 2026-Q1 | IMF FSI |
-| Bank capital ratio | 27.68 % | 2026-Q1 | IMF FSI |
+| Bank NPL ratio | 6.92 % | 2026-Q2 | IMF FSI |
+| Bank capital ratio | 28.1 % | 2026-Q2 | IMF FSI |
 
 Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, reserves_ex_gold_usd_bn.
 

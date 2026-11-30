@@ -8,16 +8,16 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 3.35 % | 2026-08 | IMF CPI database |
+| CPI y/y | 3.15 % | 2026-10 | IMF CPI database |
 | Policy rate | 2.5 % | 2025-10 | IMF MFS interest rates |
-| Real policy rate | -0.85 % | derived |  |
-| Gross reserves | 9.76 USD bn | 2026-08 | IMF International Liquidity |
-| Reserves, 12m change | 17.9 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
+| Real policy rate | -0.65 % | derived |  |
+| Gross reserves | 9.71 USD bn | 2026-09 | IMF International Liquidity |
+| Reserves, 12m change | 13.6 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
 | Reserves net of 1y drains | 8.39 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 7.2 months | 2025 | World Bank via database/sovereigns/albania.json |
 | Current account, last 4Q | 0.07 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -2.8 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | -0.2 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | -0.2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 51.5 % GDP | 2026E | IMF WEO via database/sovereigns/albania.json (vintage not st |
 | Fiscal balance | -2 % GDP | 2026E | IMF WEO |
 | External debt | 39.7 % GDP | 2024 | World Bank via database/sovereigns/albania.json |

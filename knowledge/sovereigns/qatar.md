@@ -12,11 +12,11 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 4.35 % | Aug-26 | IMF MFS |
 | Real policy rate | 3.62 % | derived |  |
 | Gross reserves | 61.1 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | 10.4 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
+| Reserves, 12m change | 11.4 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Import cover | 7.45 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 28.52 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | 11 % GDP | 2026E | IMF WEO (repo data) |
-| Terms of trade, 12m change | 14.7 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 15.9 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 43.3 % GDP | 2026E | IMF WEO (repo data) |
 | Fiscal balance | -3.4 % GDP | 2026E | IMF WEO (repo data) |
 | Real GDP growth | -8.6 % | 2026E | IMF WEO (repo data) |

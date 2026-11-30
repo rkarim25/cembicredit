@@ -12,18 +12,18 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 | Policy rate | 16.75 % | Jul-26 | NBK base rate decision (ING; Interfax 24-Jul-26) |
 | Real policy rate | 7.51 % | derived |  |
 | Gross reserves | 70.57 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | 15.7 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | 6.4 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 64.66 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 7.39 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -7.12 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -1 % GDP | 2026E | IMF WEO |
-| Terms of trade, 12m change | 11.5 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 24.9 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -1.3 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 4.6 % | 2026E | IMF WEO |
 | Nominal GDP | 360.46 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 3.63 % | 2025-Q4 | IMF FSI |
-| Bank capital ratio | 20.77 % | 2025-Q4 | IMF FSI |
+| Bank NPL ratio | 4.12 % | 2026-Q2 | IMF FSI |
+| Bank capital ratio | 20.52 % | 2026-Q2 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, predetermined_drains_usd_bn, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

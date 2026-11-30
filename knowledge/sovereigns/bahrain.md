@@ -8,14 +8,14 @@ _Auto data snapshot, 30-Nov-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 2.93 % | 2026-08 | IMF CPI database |
+| CPI y/y | 3.15 % | 2026-09 | IMF CPI database |
 | Gross reserves | 3.08 USD bn | 2026-08 | IMF International Liquidity |
 | Reserves, 12m change | -29.4 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
 | Import cover | 2 months | 2025 | Central Bank of Bahrain / IMF (approx. two months of prospec |
 | Current account, last 4Q | 2.28 USD bn | 2024-Q1 to 2024-Q4 | IMF BOP |
 | Current account | 3.9 % GDP | 2026E | IMF WEO |
 | REER z-score (10y) | -1.54 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
-| Terms of trade, 12m change | 5.3 % | derived | commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net  |
+| Terms of trade, 12m change | 1.6 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 134 % GDP | 2024 | IMF 2025 Article IV consultation |
 | Fiscal balance | -10.8 % GDP | 2025E | IMF 2025 Article IV consultation (document range 10.8-11.0%  |
 | Real GDP growth | -0.5 % | 2026E | IMF WEO |
