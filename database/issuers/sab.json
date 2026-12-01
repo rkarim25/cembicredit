@@ -128,6 +128,23 @@
         "event": "SAMA Capital & Vision 2030 Credit Review",
         "impact": "Monitors AT1/Tier 2 issuance pipeline."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide Q3/9M26 CET1, Total CAR, Stage 3 NPL and LDR ratios following 15% loan expansion.",
+        "focus_area": "Capital & Liquidity",
+        "relevance": "Assesses AT1/USD senior issuance needs."
+      },
+      {
+        "question": "Detail CASA mix and marginal SAR wholesale deposit funding spreads.",
+        "focus_area": "NIM & Funding",
+        "relevance": "Tracks Saudi banking system liquidity tightness."
+      },
+      {
+        "question": "Update Stage 2 migration in giga-project contracting exposures.",
+        "focus_area": "Asset Quality",
+        "relevance": "Monitors credit cost trajectory."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -214,6 +231,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
       "price": null,
       "ytm": null,

@@ -142,6 +142,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (S&P, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
@@ -301,7 +314,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Quantify working capital release expected in Q4 2026 / Q1 2027 following Strait of Hormuz supply-chain rerouting.",
+        "focus_area": "Working Capital",
+        "relevance": "Drove Sep-26 leverage tick-up to 2.6x."
+      },
+      {
+        "question": "Confirm net cash proceeds retained post-SPAC closing vs transaction expenses and OOKA investment ramp.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Monitors sponsor/equity payout discipline."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "debt_maturities": {
     "2026": 0.0,

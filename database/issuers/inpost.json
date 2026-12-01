@@ -136,29 +136,44 @@
       "UK & Ireland segment transformation/integration costs (Yodel/Menzies) compressing consolidated margins vs Poland.",
       "Private equity / consortium ownership dynamics could create event risk around leverage targets."
     ],
-    "background": "Headquartered in Luxembourg with core operations in Poland, UK, France, Italy, and Iberia, InPost operates Europe's largest automated parcel machine network (>68,000 lockers).",
+    "background": {
+      "business_overview": "Headquartered in Luxembourg with core operations in Poland, UK, France, Italy, and Iberia, InPost operates Europe's largest automated parcel machine network (>68,000 lockers).",
+      "asset_perimeter": "Poland / Industrials operations (InPost EUR 850m 4.000% Apr-31 (XS3176794595)).",
+      "ownership_governance": "Rated BB+ Stable (Fitch) / BB (S&P); disclosures sourced from InPost FY24/FY25 Annual Reports & H1 2026 Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "2026",
-        "driver": "H126 Scaling: >68,000 APMs, 2.5x Net Leverage, Elevated Capex",
-        "impact": "Q126 rev +31% YoY while PLN 864m H1 capex and UK transformation weighed on short-term FCF."
-      },
-      {
-        "date": "Sep 2025",
-        "driver": "EUR 850m 4.00% Apr-31 Senior Notes Refinanced EUR 490m 2027 Notes",
-        "impact": "Extended debt maturity profile and simplified capital structure."
-      }
+      "2026 \u2014 H126 Scaling: >68,000 APMs, 2.5x Net Leverage, Elevated Capex: Q126 rev +31% YoY while PLN 864m H1 capex and UK transformation weighed on short-term FCF.",
+      "Sep 2025 \u2014 EUR 850m 4.00% Apr-31 Senior Notes Refinanced EUR 490m 2027 Notes: Extended debt maturity profile and simplified capital structure."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 annual report & UK EBITDA break-even milestone check",
-        "credit_impact": "Key catalyst for Fitch BBB- upgrade trajectory"
+        "credit_impact": "Key catalyst for Fitch BBB- upgrade trajectory",
+        "impact": "Key catalyst for Fitch BBB- upgrade trajectory"
       },
       {
         "date": "01-Apr-31",
         "event": "InPost EUR 850m 4.00% Senior Notes maturity (XS3176794595)",
-        "credit_impact": "Main benchmark bond maturity"
+        "credit_impact": "Main benchmark bond maturity",
+        "impact": "Main benchmark bond maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "When will UK & Ireland operations reach sustained positive EBITDA and FCF post-Yodel integration?",
+        "focus_area": "UK Turnaround",
+        "relevance": "Consolidated margin expansion"
+      },
+      {
+        "question": "What is the 2027 capex envelope once the 68,000+ APM rollout matures?",
+        "focus_area": "FCF Inflection",
+        "relevance": "Deleveraging pace"
+      },
+      {
+        "question": "Are any consortium/sponsor stake transactions under review that could alter leverage policy?",
+        "focus_area": "Event Risk",
+        "relevance": "BB+ rating stability"
       }
     ]
   },
@@ -233,6 +248,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB+ Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 3600.0,
+      "fcf": 1000.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB+ Stable (Fitch) / BB (S&P)",
       "price": null,
       "ytm": null,

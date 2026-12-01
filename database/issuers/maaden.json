@@ -166,6 +166,25 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Saudi Arabian Mining Co. (Ma'aden)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify 2027-2028 total expansion capex (Phosphate 3 & 4) and funding split between operating cash flow, loans, and sukuk.",
+        "focus_area": "Capex & Funding",
+        "relevance": "Determines IG debt issuance supply and leverage trajectory.",
+        "conviction_trigger": "Net leverage staying <=2.0x through capex peak."
+      },
+      {
+        "question": "Assess sulfur cost pass-through and phosphate logistics normalization into Q4-26/2027.",
+        "focus_area": "Margins",
+        "relevance": "Explains whether Q3's -24% EBITDA drop is temporary.",
+        "conviction_trigger": "EBITDA margin recovery >35%."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -333,6 +352,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa1 / BBB+",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.8,
+      "ebitda": 2477.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa1 / BBB+",
       "price": null,
       "ytm": null,

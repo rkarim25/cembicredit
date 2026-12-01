@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "id": "adnoc_ls",
+    "name": "ADNOC Logistics & Services plc (ADNOC L&S)",
+    "ticker": "ADNOCLS",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Industrials",
+    "type": "corporate",
+    "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+    "tier": "AA",
+    "benchmark_bond": "ADNOC L&S Maritime Lease & Corporate Facilities (0.04x Net Leverage)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ADNOC_LS_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8159-a1f0-d36350a7f214",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADNOC_LS_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "ADNOC L&S FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "ADNOC L&S FY25 Audited ADX Annual Report",
+      "revenue": 5016.0,
+      "calculated_ebitda": 1515.0,
+      "reported_ebitda": 1515.0,
+      "ebitda": 1515.0,
+      "ebitda_margin_pct": 30.2,
+      "net_debt": 694.0,
+      "net_leverage": 0.46,
+      "net_profit": 863.0,
+      "observations": "FY25 rev $5,016m (+41% YoY post-Navig8), EBITDA $1,515m (+32% YoY, 30.2% margin), PAT $863m (+14%); net debt $694m (0.46x)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "ADNOC L&S 9M 2026 ADX Financial Results",
+      "revenue": 6957.0,
+      "calculated_ebitda": 2563.0,
+      "reported_ebitda": 2563.0,
+      "ebitda": 2563.0,
+      "ebitda_margin_pct": 36.8,
+      "net_debt": 131.0,
+      "net_leverage": 0.04,
+      "net_profit": 2060.0,
+      "observations": "9M26 rev +82% YoY to $6,957m (Shipping $5.09bn, +217% on elevated charter rates); EBITDA +128% YoY to $2,563m (36.8% margin); PAT +227% to $2,060m; net debt fell to $131m (0.04x vs 0.46x FY25)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ADNOC L&S Fleet Financing & Navig8 Assumed Vessel Debt",
+      "instrument_type": "Senior Unsecured & Ship Finance",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1200.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2031-12-31",
+      "seniority": "Senior / Vessel Finance",
+      "governing_law": "English / UAE Law",
+      "observation": "Minimal net debt ($131m at 9M26) vs $2.56bn 9M26 EBITDA"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 200.0,
+    "2028": 250.0,
+    "2029": 250.0,
+    "2030_plus": 400.0,
+    "total_outstanding_usd_m": 1200.0,
+    "source": "ADNOC L&S ADX Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Management medium-term Net Debt/EBITDA target 2.0x-2.5x (9M26 actual 0.04x)",
+    "restricted_payments_covenant": "Progressive dividend targeting >=5% annual DPS growth through 2030",
+    "change_of_control_put": "ADNOC majority sovereign parent maintenance",
+    "negative_pledge": "Standard maritime & corporate facility negative pledges"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ADNOC L&S Corporate & Fleet Expansion Facilities",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 1200.0,
+    "drawn_margin": "SOFR + 95 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "FAB, ADCB & International Maritime Banks",
+    "rcf_financial_covenants": "Net Leverage <=3.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / Near-Zero Leverage ADNOC Maritime Champion (0.04x Net Debt/EBITDA)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "ADNOC L&S (ADNOC majority owned) posted explosive 9M26 results: revenue +82% YoY to $6,957m, EBITDA +128% YoY to $2,563m (36.8% margin), and net profit +227% to $2,060m on Shipping/Navig8 strength. Surging cash flow slashed net debt from $694m (0.46x FY25) to $131m (0.04x), providing vast headroom for its $7bn capex plan through 2030."
+    },
+    "positives": [
+      "Near-zero net leverage of 0.04x ($131m net debt) against $2.56bn 9M26 EBITDA.",
+      "Captive long-term ADNOC integrated logistics contracts anchoring base-load cash flow.",
+      "Massive earnings surge (+128% 9M26 EBITDA) funding $7bn fleet expansion organically."
+    ],
+    "negatives": [
+      "High Shipping cyclicality (9M26 shipping rev +217% on elevated spot/charter rates) if tanker markets normalize.",
+      "Up to $7.0bn capex commitment through 2030 could lift net leverage toward 2.0x-2.5x target.",
+      "Regional Strait of Hormuz / Red Sea shipping disruption & insurance cost volatility."
+    ],
+    "background": {
+      "business_overview": "Integrated energy maritime logistics, shipping (tankers, LNG, dry bulk), and offshore services platform.",
+      "asset_perimeter": "Global fleet expanded by Navig8 acquisition + ADNOC offshore integrated logistics bases.",
+      "ownership_governance": "Majority owned by ADNOC Group (Government of Abu Dhabi); listed on ADX (MSCI EM member)."
+    },
+    "recent_drivers": [
+      "9M26 ADX Results: Rev $6.96bn (+82%), EBITDA $2.56bn (+128%), PAT $2.06bn (+227%); Net Debt cut to $131m (0.04x)."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited ADX Results",
+        "impact": "Tests ~$4bn full-year profit upgrade & 2027 charter coverage."
+      },
+      {
+        "date": "2027",
+        "event": "Fleet Capex & Potential Inaugural DCM Sukuk/Bond",
+        "impact": "Monitors move toward 2.0x-2.5x target leverage."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down contracted vs spot charter exposure in 9M26 $5.09bn Shipping revenue.",
+        "focus_area": "Earnings Cyclicality",
+        "relevance": "Rate normalization sensitivity"
+      },
+      {
+        "question": "Detail 2027-2028 capex phasing within the $7.0bn 2030 investment pipeline.",
+        "focus_area": "Capex & Leverage",
+        "relevance": "Path to 2.0x-2.5x target"
+      },
+      {
+        "question": "Assess Hormuz/Middle East conflict insurance and routing cost impacts in Q3/Q4 2026.",
+        "focus_area": "Geopolitics",
+        "relevance": "Operating margins"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Medium-Term Capex & Leverage",
+      "management_target": "Up to $7.0bn capex by 2030; 2.0x-2.5x net leverage; >=5% DPS growth",
+      "current_runrate": "9M26 EBITDA $2.56bn; net leverage 0.04x",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "Elevated tanker/shipping rates accelerating cash build",
+      "last_guided_source": "ADNOC L&S 9M26 ADX",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.adnocls.ae/investors",
+    "days_to_earnings": 76
+  },
+  "management_questions": [
+    {
+      "question": "Break down contracted vs spot charter exposure in 9M26 $5.09bn Shipping revenue.",
+      "focus_area": "Earnings Cyclicality",
+      "relevance": "Rate normalization sensitivity"
+    },
+    {
+      "question": "Detail 2027-2028 capex phasing within the $7.0bn 2030 investment pipeline.",
+      "focus_area": "Capex & Leverage",
+      "relevance": "Path to 2.0x-2.5x target"
+    },
+    {
+      "question": "Assess Hormuz/Middle East conflict insurance and routing cost impacts in Q3/Q4 2026.",
+      "focus_area": "Geopolitics",
+      "relevance": "Operating margins"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: ADNOC Logistics & Services plc (ADNOC L&S) (9M26 EBITDA +128% & 0.04x Leverage)",
+      "source": "ADNOC L&S FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev $6.96bn (+82%), EBITDA $2.56bn (+128%), net debt slashed to $131m (0.04x vs 0.46x FY25) ahead of $7bn 2030 capex plan."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Industrials",
+      "topic": "9M26 EBITDA +128% & 0.04x Leverage",
+      "source": "ADNOC L&S 9M26 ADX",
+      "note": "9M26 rev $6.96bn (+82%), EBITDA $2.56bn (+128%), net debt slashed to $131m (0.04x vs 0.46x FY25) ahead of $7bn 2030 capex plan."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "7.0x-8.0x Integrated Maritime & ADNOC Logistics EBITDA",
+    "restructuring_framework": "Abu Dhabi / ADGM Law (ADNOC Parent Strategic Infrastructure)",
+    "thesis": "ADNOC's captive maritime & energy logistics arm with $2,563m 9M26 EBITDA (+128% YoY) and near-zero 0.04x net leverage ($131m net debt)."
+  }
+}

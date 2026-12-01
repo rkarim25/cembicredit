@@ -127,6 +127,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Israel Discount Bank Ltd.."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm path to rebuilding CET1 above 10.75% while sustaining 40% dividend payout and +12.7% YTD corporate loan growth.",
+        "focus_area": "Capital Adequacy",
+        "relevance": "Narrower ~111bp CET1 buffer over 9.21% regulatory floor."
+      },
+      {
+        "question": "Outline refinancing plan for the $800m 5.375% Jan 2028 senior notes (IL0011920878) across USD vs EUR/covered formats.",
+        "focus_area": "Funding",
+        "relevance": "Approaching 14 months to maturity."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -251,6 +268,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
       "price": null,
       "ytm": null,

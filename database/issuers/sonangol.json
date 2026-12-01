@@ -1057,6 +1057,19 @@
       "ebitda": 3400.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- / B3 (Angola Sovereign Cap)",
+      "price": 97.2,
+      "ytm": 9.15,
+      "spread_bp": 475,
+      "net_leverage": null,
+      "ebitda": 3400.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1202,7 +1215,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Sonangol EP."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Quantify 9M26 total gross/net debt expansion and sovereign fuel-import receivable arrears.",
+        "focus_area": "Debt & Quasi-Fiscal",
+        "relevance": "9M26 Angolan budget reports flagged rising external debt.",
+        "conviction_trigger": "Net leverage <1.8x."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "id": "nbb",
+    "name": "National Bank of Bahrain B.S.C. (NBB)",
+    "ticker": "NBB",
+    "country": "Bahrain",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+    "tier": "B",
+    "benchmark_bond": "NBB Domestic & Regional Wholesale / Interbank Funding",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "National_Bank_of_Bahrain_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-810f-9f4c-db09d37e36ee",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/National_Bank_of_Bahrain_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "BHD",
+    "provenance": "NBB FY25 Audited Bahrain Bourse Annual Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "NBB FY24/FY25 Bahrain Bourse Comparatives",
+      "assets": 5505.0,
+      "net_profit": 81.8,
+      "observations": "FY24 assets ~BHD 5.51bn, attrib. net profit ~BHD 81.8m."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "NBB FY25 Audited Bahrain Bourse Annual Report",
+      "assets": 6276.0,
+      "net_profit": 85.1,
+      "observations": "FY25 record attrib. net profit BHD 85.1m ($225.7m, +4% YoY); total assets +14% YoY to BHD 6.276bn ($16.6bn+); 35% cash dividend."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "BHD",
+      "source": "NBB H1 2026 Bahrain Bourse Interim Results",
+      "net_profit": 43.1,
+      "observations": "H126 attrib. net profit BHD 43.1m (Q226 core PAT +16% YoY to BHD 22.5m; H125 included BHD 7.7m one-off real estate gain)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "NBB Wholesale Repo & Term Interbank Funding",
+      "instrument_type": "Senior Unsecured & Repo Funding",
+      "currency": "BHD/USD",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "Floating",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Bahrain Law",
+      "observation": "Primarily deposit-funded domestic anchor bank"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 200.0,
+    "2028": 350.0,
+    "2029": 0.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "NBB Bahrain Bourse Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBB Basel III minimum CET1 9.0% incl. CCB & DSIB",
+    "total_car_floor": "CBB Basel III minimum CAR 12.5%+ (NBB well above regulatory floors)",
+    "at1_loss_absorption": "N/A — primarily equity & deposit funded",
+    "liquidity_ratios": "CBB LCR & NSFR compliant well above 100% thresholds"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Central Bank of Bahrain Repo & Correspondent Liquidity Lines",
+    "total_committed_capacity_usd_m": 900.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 700.0,
+    "drawn_margin": "CBB / SOFR + 130 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Central Bank of Bahrain & GCC Correspondents",
+    "rcf_financial_covenants": "CBB Basel III LCR/NSFR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / Bahrain Flagship Domestic Bank Anchored by Mumtalakat",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "National Bank of Bahrain (BHD 6.28bn assets at FY25, +14% YoY) is Bahrain's flagship commercial bank alongside BBK and Bank ABC. FY25 net profit hit a record BHD 85.1m (+4% YoY) and Q226 core profit grew +16% YoY (BHD 22.5m), though credit profile remains tied to Bahrain sovereign debt and CBB liquidity support."
+    },
+    "positives": [
+      "Flagship Bahraini deposit franchise and 14% asset growth to BHD 6.28bn ($16.6bn+).",
+      "Resilient core earnings (FY25 record BHD 85.1m; Q226 core PAT +16% YoY to BHD 22.5m).",
+      "Majority ownership by Mumtalakat / SIO anchoring systemic government support."
+    ],
+    "negatives": [
+      "Heavy domestic sovereign bond/T-bill holdings tying credit profile directly to Bahrain sovereign risk (B+/B2).",
+      "High 35% cash dividend payout limiting organic capital accretion pace.",
+      "Sovereign fiscal deficit & CBB 2026 deferral frameworks creating margin/liquidity sensitivity."
+    ],
+    "background": {
+      "business_overview": "Bahrain's premier domestic commercial bank (plus majority stake in Bahrain Islamic Bank).",
+      "asset_perimeter": "BHD 6.28bn consolidated assets across retail, corporate, treasury, and Islamic banking.",
+      "ownership_governance": "Listed on Bahrain Bourse; Bahrain Mumtalakat Holding Company (~44%+) & SIO anchor ownership."
+    },
+    "recent_drivers": [
+      "H1 2026 Bahrain Bourse Filing: Q226 core net profit +16% YoY to BHD 22.5m (H126 PAT BHD 43.1m excl. H125 BHD 7.7m property gain)."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Bahrain Bourse Report",
+        "impact": "Tests core NII growth and sovereign securities concentration."
+      },
+      {
+        "date": "2027",
+        "event": "Bahrain Sovereign Fiscal & GCC Aid Milestones",
+        "impact": "Drives domestic banking liquidity and sovereign spread."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide exact H126/9M26 Basel III CAR, CET1, and Stage 3 NPL ratios.",
+        "focus_area": "Capital & Asset Quality",
+        "relevance": "Pillar III transparency"
+      },
+      {
+        "question": "Quantify Bahrain sovereign securities exposure as % of total assets and equity.",
+        "focus_area": "Sovereign Nexus",
+        "relevance": "Rating ceiling"
+      },
+      {
+        "question": "Assess impact of CBB mid-2026 liquidity/deferral measures on NIM.",
+        "focus_area": "Margins",
+        "relevance": "Earnings durability"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Core Earnings & Liquidity",
+      "management_target": "LCR/NSFR >100% with steady dividend payout",
+      "current_runrate": "Q226 core PAT +16% YoY; FY25 assets +14%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Core momentum masked by prior-year real estate gain",
+      "last_guided_source": "NBB H126 Bourse Filing",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.nbbonline.com/investor-relations",
+    "days_to_earnings": 76
+  },
+  "management_questions": [
+    {
+      "question": "Provide exact H126/9M26 Basel III CAR, CET1, and Stage 3 NPL ratios.",
+      "focus_area": "Capital & Asset Quality",
+      "relevance": "Pillar III transparency"
+    },
+    {
+      "question": "Quantify Bahrain sovereign securities exposure as % of total assets and equity.",
+      "focus_area": "Sovereign Nexus",
+      "relevance": "Rating ceiling"
+    },
+    {
+      "question": "Assess impact of CBB mid-2026 liquidity/deferral measures on NIM.",
+      "focus_area": "Margins",
+      "relevance": "Earnings durability"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: National Bank of Bahrain B.S.C. (NBB) (Bahrain Anchor Bank & Q226 +16% Core PAT)",
+      "source": "NBB FY25 Audited Bahrain Bourse Annual Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 record PAT BHD 85.1m, assets +14% to BHD 6.28bn; Q226 core PAT +16% YoY (BHD 22.5m); Mumtalakat-backed."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "Bahrain Anchor Bank & Q226 +16% Core PAT",
+      "source": "NBB FY25 / H126 Bahrain Bourse",
+      "note": "FY25 record PAT BHD 85.1m, assets +14% to BHD 6.28bn; Q226 core PAT +16% YoY (BHD 22.5m); Mumtalakat-backed."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

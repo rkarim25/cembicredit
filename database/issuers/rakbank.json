@@ -148,29 +148,44 @@
       "9M26 earnings boosted by AED 473m one-off merchant acquiring sale gain.",
       "Smaller scale than Tier-1 Abu Dhabi/Dubai champions (FAB, ENBD)."
     ],
-    "background": "Founded in 1976 and 52.8% owned by the Government of Ras Al Khaimah, RAKBANK is a leading UAE retail, SME, and wholesale bank listed on ADX.",
+    "background": {
+      "business_overview": "Founded in 1976 and 52.8% owned by the Government of Ras Al Khaimah, RAKBANK is a leading UAE retail, SME, and wholesale bank listed on ADX.",
+      "asset_perimeter": "UAE / Banks operations (RAKBANK $600m 5.375% Jul-29 (XS2765600262)).",
+      "ownership_governance": "Rated BBB+ Stable (Fitch) / Baa1 Stable (Moody's); disclosures sourced from RAKBANK FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%",
-        "impact": "Core earnings plus AED 473m divestment gain boosted capital."
-      },
-      {
-        "date": "Jun 2026",
-        "driver": "$600m 5Y Senior Bond Placement",
-        "impact": "First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31."
-      }
+      "Oct 2026 \u2014 9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%: Core earnings plus AED 473m divestment gain boosted capital.",
+      "Jun 2026 \u2014 $600m 5Y Senior Bond Placement: First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Audited ADX Report",
-        "credit_impact": "Confirms core underlying ROE ex-one-off gain and Stage 3 NPLs."
+        "credit_impact": "Confirms core underlying ROE ex-one-off gain and Stage 3 NPLs.",
+        "impact": "Confirms core underlying ROE ex-one-off gain and Stage 3 NPLs."
       },
       {
         "date": "25-Jul-29",
         "event": "RAKBANK $600m 5.375% Senior Maturity (XS2765600262)",
-        "credit_impact": "First senior USD benchmark maturity"
+        "credit_impact": "First senior USD benchmark maturity",
+        "impact": "First senior USD benchmark maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is normalized 2027 cost of risk guidance for SME & retail portfolios?",
+        "focus_area": "Asset Quality",
+        "relevance": "SME credit sensitivity"
+      },
+      {
+        "question": "Use of proceeds from the AED 473m merchant acquiring sale \u2014 capital retention or dividend?",
+        "focus_area": "Capital Allocation",
+        "relevance": "CET1 buffer"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for National Bank of Ras Al-Khaimah PSC (RAKBANK).",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
       }
     ]
   },
@@ -200,9 +215,14 @@
       "relevance": "SME credit sensitivity"
     },
     {
-      "question": "Use of proceeds from the AED 473m merchant acquiring sale — capital retention or dividend?",
+      "question": "Use of proceeds from the AED 473m merchant acquiring sale \u2014 capital retention or dividend?",
       "focus_area": "Capital Allocation",
       "relevance": "CET1 buffer"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for National Bank of Ras Al-Khaimah PSC (RAKBANK).",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
     }
   ],
   "historical_notes": [
@@ -227,6 +247,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
       "price": null,
       "ytm": null,

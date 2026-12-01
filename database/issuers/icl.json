@@ -127,6 +127,23 @@
         "event": "Israeli Dead Sea Concession Post-2030 Draft Terms",
         "impact": "Major long-term credit catalyst for 2036/2038 bonds."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Update negotiations with the Israeli Ministry of Finance on the 2030 Dead Sea concession renewal and asset valuation.",
+        "focus_area": "Concession Cliff",
+        "relevance": "Directly impacts 2036/2038 maturities."
+      },
+      {
+        "question": "Confirm 2027 growth capex allocation between Battery Materials (LFP) and core minerals.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Drives FCF conversion."
+      },
+      {
+        "question": "Quantify Red Sea freight surcharges and bromine demand recovery in industrial electronics.",
+        "focus_area": "Margins",
+        "relevance": "Key specialty margin driver."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -239,6 +256,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- (S&P) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- (S&P) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

@@ -132,19 +132,43 @@
       "High corporate/real estate sector concentration in Saudi credit book.",
       "High Tier 1 vs CET1 gap (~450 bps) reflects substantial AT1 capital stack."
     ],
-    "background": "Founded in 1976 and listed on Tadawul, SAIB is a mid-sized Saudi commercial bank focused on corporate banking, institutional treasury, and digital retail.",
+    "background": {
+      "business_overview": "Founded in 1976 and listed on Tadawul, SAIB is a mid-sized Saudi commercial bank focused on corporate banking, institutional treasury, and digital retail.",
+      "asset_perimeter": "Saudi Arabia / Banks operations (SAIB $500m+ AT1 / EMTN Sukuk Programme).",
+      "ownership_governance": "Rated A- Stable (Fitch) / A3 Stable (Moody's); disclosures sourced from SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY",
-        "impact": "Deposit inflow improved funding profile alongside SAR 189.9bn asset base."
-      }
+      "Oct 2026 \u2014 9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY: Deposit inflow improved funding profile alongside SAR 189.9bn asset base."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Audited Tadawul Report",
-        "credit_impact": "Confirms full-year CET1, cost of risk, and Vision 2030 loan growth."
+        "credit_impact": "Confirms full-year CET1, cost of risk, and Vision 2030 loan growth.",
+        "impact": "Confirms full-year CET1, cost of risk, and Vision 2030 loan growth."
+      },
+      {
+        "date": "2027-02-18",
+        "event": "The Saudi Investment Bank (SAIB) FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail CASA share within the +14.8% YoY deposit surge at 9M26.",
+        "focus_area": "Funding Cost",
+        "relevance": "NIM stability"
+      },
+      {
+        "question": "What is the standalone 9M26 CET1 ratio excluding AT1?",
+        "focus_area": "Capital Quality",
+        "relevance": "Loss-absorption buffer"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for The Saudi Investment Bank (SAIB).",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
       }
     ]
   },
@@ -177,6 +201,11 @@
       "question": "What is the standalone 9M26 CET1 ratio excluding AT1?",
       "focus_area": "Capital Quality",
       "relevance": "Loss-absorption buffer"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for The Saudi Investment Bank (SAIB).",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
     }
   ],
   "historical_notes": [
@@ -201,6 +230,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
       "price": null,
       "ytm": null,

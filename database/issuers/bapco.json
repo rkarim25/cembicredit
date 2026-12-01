@@ -1093,6 +1093,19 @@
       "ebitda": 385.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch, 2026) / B+",
+      "price": 101.8,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": null,
+      "ebitda": 385.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "commodity_drivers": {
@@ -1239,7 +1252,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Bapco Energies (nogaholding)."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Confirm Sitra refinery (BMP) steady-state utilization and incremental EBITDA uplift in 2026.",
+        "focus_area": "Operations",
+        "relevance": "Core driver of standalone deleveraging."
+      },
+      {
+        "question": "Outline pre-funding plan for the October 2027 7.50% senior notes.",
+        "focus_area": "Refinancing",
+        "relevance": "Approaching 12-month window in Oct-26."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

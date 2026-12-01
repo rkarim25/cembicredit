@@ -1075,6 +1075,19 @@
       "ebitda": 5450.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+      "price": 98,
+      "ytm": 5.35,
+      "spread_bp": 120,
+      "net_leverage": 4.1,
+      "ebitda": 5450.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1203,6 +1216,25 @@
         "date": "Ongoing",
         "event": "Regional Shipping / Red Sea & Gulf Maritime Security",
         "impact": "Determines timing of Jebel Ali container volume normalization."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Report Q3/Q4-26 Jebel Ali TEU recovery and exact flexibility to defer the ~$3.0bn capex plan if throughput lags.",
+        "focus_area": "Capex & Throughput",
+        "relevance": "0.3x headroom under 4.0x policy cap leaves minimal room for capex rigidity.",
+        "conviction_trigger": "Capex flexibility >=$0.8bn or rapid Jebel Ali rebound."
+      },
+      {
+        "question": "Confirm RCF expiry, covenant thresholds, and use of supply chain finance / reverse factoring.",
+        "focus_area": "Liquidity & Debt",
+        "relevance": "Ensures no hidden off-balance-sheet working capital debt.",
+        "conviction_trigger": "Full RCF availability and transparent SCF disclosure."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

@@ -111,6 +111,23 @@
         "event": "FY 2026 Annual Review",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Dubai Holding."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide consolidated group EBITDA, gross debt, and cash balances alongside standalone HoldCo debt-service coverage.",
+        "focus_area": "Financial Disclosure",
+        "relevance": "Private HoldCo reporting limits direct consolidated leverage visibility."
+      },
+      {
+        "question": "Outline upcoming 2027-2028 USD/AED bond or Sukuk refinancing plans.",
+        "focus_area": "Funding & Liquidity",
+        "relevance": "Tracks primary market supply."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -228,6 +245,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
       "price": null,
       "ytm": null,

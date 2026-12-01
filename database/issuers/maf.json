@@ -1052,6 +1052,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB / BBB",
+      "price": 98.0,
+      "ytm": 5.65,
+      "spread_bp": 160,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1179,7 +1192,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Majid Al Futtaim (MAF)."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Update on Mall of the Emirates expansion capex and Carrefour regional margin trends.",
+        "focus_area": "Operations & Capex",
+        "relevance": "Malls drive >70% of EBITDA.",
+        "conviction_trigger": "Properties EBITDA >+8% YoY and Net Debt/EBITDA <3.0x."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

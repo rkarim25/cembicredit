@@ -138,6 +138,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Kuwait Projects Company (Holding) K.S.C.P. (KIPCO)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm HoldCo cash balance post-$354m Oct-26 bond repayment vs funding plan for the $500m 23-Feb-2027 maturity (XS1567906059).",
+        "focus_area": "Near-Term Maturity",
+        "relevance": "Feb-27 bullet is 3 months away."
+      },
+      {
+        "question": "Detail HoldCo cash dividend upstreamed YTD 2026 vs annual HoldCo cash interest + opex burn.",
+        "focus_area": "HoldCo Cash Coverage",
+        "relevance": "Tests structural interest coverage."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -262,6 +279,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
       "price": null,
       "ytm": null,

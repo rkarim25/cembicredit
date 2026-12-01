@@ -1063,6 +1063,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+      "price": 98.0,
+      "ytm": 9.25,
+      "spread_bp": 485,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1191,7 +1204,24 @@
         "impact": "Tracks real WACC realization vs FX/inflation path."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Confirm exact FX hedge coverage on the $500m 9.50% 2031 Eurobond coupons and principal.",
+        "focus_area": "FX & Liquidity",
+        "relevance": "TRY revenues vs USD debt service."
+      },
+      {
+        "question": "What is the 2026-2030 cumulative RAB capex envelope approved by EMRA and expected annual FCF burn?",
+        "focus_area": "Capex & RAB",
+        "relevance": "Determines deleveraging pace."
+      },
+      {
+        "question": "Detail restricted-payment and intercompany lending covenants toward Aydem Holding.",
+        "focus_area": "Covenant Protection",
+        "relevance": "Ring-fencing from group entities."
+      }
+    ]
   },
   "historical_notes": [
     {

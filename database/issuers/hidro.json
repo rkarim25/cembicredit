@@ -1074,6 +1074,19 @@
       "ebitda": 5503.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- (Fitch / Sovereign Floor)",
+      "price": 99.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": -0.85,
+      "ebitda": 5503.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1201,7 +1214,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Hidroelectrica."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Quantify Q4 2026 hydrology recovery and impact of third-party electricity purchases on retail margins.",
+        "focus_area": "Hydrology & Margins",
+        "relevance": "Q3 drought cut quarterly net profit 26% YoY."
+      },
+      {
+        "question": "Confirm 2027 capex and any external debt plans for solar/storage M&A.",
+        "focus_area": "Capex & Debt",
+        "relevance": "Currently largely self-funded."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

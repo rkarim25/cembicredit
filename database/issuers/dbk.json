@@ -16,7 +16,7 @@
     "model_file": "DBK_Kazakhstan_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8167-a1b1-fecc03071f0a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DBK_Kazakhstan_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-01",
     "model_type": "bank",
     "financials_currency": "KZT",
     "provenance": "financials built 24-Nov-26 from DBK FY2024/FY2025 KASE audited IFRS statements & 1Q26 Fitch review; quotes await [BBG] capture"
@@ -48,6 +48,17 @@
       "observations": {
         "notes": "FY25 assets jumped +36% YoY to KZT 7.67tn (~47% loan/financing growth), equity KZT 1.13tn, NPAT KZT 111.43bn (ROE 9.82%, ROA 1.45%). Impaired exposures fell to 6% by 1Q26 (73% reserve coverage; Stage 2 ~18%)."
       }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KZT",
+      "source": "Development Bank of Kazakhstan 9M 2026 KASE Financial Indicators (as of 01-Oct-26)",
+      "assets": 8563412.0,
+      "equity": 1287230.0,
+      "net_profit": 80482.0,
+      "roe_pct": 6.25,
+      "observations": "9M26 (01-Oct-26 KASE): Total assets KZT 8,563.4bn (vs KZT 8,084.4bn H126), liabilities KZT 7,276.2bn, equity KZT 1,287.2bn, 9M26 net income KZT 80.48bn (ROA 0.94%, ROE 6.25%)."
     }
   ],
   "capital_structure_tranches": [
@@ -106,7 +117,7 @@
     "source": "Primary international USD/KZT Eurobonds ($900m Apr-30 XS3032932645, $500m 2031, KZT 100bn Apr-27 XS2800066370); excludes 2025-26 KZT 300bn/230bn local-currency Eurobonds."
   },
   "credit_view": {
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Constructive / Sovereign-Equalized Kazakhstan Policy Lender (Baa1/BBB/BBB)",
       "target_price": null,
@@ -131,6 +142,7 @@
       "ownership_governance": "100% state-owned via Baiterek NMH; KASE/LSE-listed debt."
     },
     "recent_drivers": [
+      "9M 2026 KASE Filing (01-Oct-26): Total assets scaled to KZT 8.56trn (vs KZT 8.08trn H126), equity KZT 1.29trn, 9M26 net income KZT 80.5bn (ROE 6.25%).",
       "Mid-26: S&P upgraded Kazakhstan sovereign to BBB -> DBK aligned; DBK placed KZT 230bn 3Y Eurobond.",
       "Apr-26 (FY25 Audited): Assets KZT 7.67tn, equity KZT 1.13tn, NPAT KZT 111.4bn; 1Q26 impaired loans down to 6%."
     ],
@@ -144,6 +156,23 @@
         "date": "2027-04-30",
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Development Bank of Kazakhstan (DBK)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down the 18% Stage 2 exposure concentration and expected provisioning trajectory in 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Key standalone risk flagged by Fitch."
+      },
+      {
+        "question": "Confirm planned USD vs KZT/Dim Sum Eurobond issuance mix for 2027.",
+        "focus_area": "Funding",
+        "relevance": "Monitors FX asset-liability matching."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
       }
     ]
   },
@@ -272,6 +301,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
   "management_guidance_tracker": [
@@ -295,6 +337,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "9M 2026 KASE Financial Filing: Assets KZT 8.56trn & Net Profit KZT 80.5bn",
+      "source": "DBK 9M26 KASE Filing (01-Oct-26)",
+      "status": "Current Living View",
+      "summary": "Assets reached KZT 8,563.4bn, equity KZT 1,287.2bn, and 9M26 net profit KZT 80.48bn (ROA 0.94%, ROE 6.25%)."
+    },
     {
       "date": "2026-11-24",
       "title": "Development Bank of Kazakhstan (DBK) \u2014 Verified Filings & Credit Profile",

@@ -16,10 +16,10 @@
     "model_file": "Energean_Israel_Finance_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c68169a7b5d2ca7ebff89f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energean_Israel_Finance_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "financials_currency": "USD",
-    "provenance": "financials built 27-Nov-26 from Energean plc FY25 Annual Report & Energean Israel Senior Secured Filings; quotes await [BBG]"
+    "provenance": "financials built from Energean Israel FY24/FY25 & 9M 2026 Standalone Interim Filings (19-Nov-26); quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -48,6 +48,18 @@
       "observations": {
         "notes": "FY25 group revenue $1.77bn (sales $1.72bn), Adjusted EBITDAX $1,117m, net loss -$258m (Cassiopea impairment), net debt $3.26bn (2.9x EBITDAX); weighted avg maturity 6 yrs."
       }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Energean Israel Limited 9M 2026 Standalone Interim Financial Statements (19-Nov-26)",
+      "revenue": 914.0,
+      "cash": 91.2,
+      "gross_debt": 2760.0,
+      "net_debt": 2668.8,
+      "net_profit": 261.6,
+      "observations": "Standalone 9M26 rev $914.0m (Gas $567.7m / ~3.72 bcm; Liquids $348.6m post-2nd oil train start-up); operating profit $451.5m; net profit $261.6m (+27% YoY); total borrowings $2,760m (incl. $1,979m SSNs), cash $91.2m. Parent Group 9M26 Adj. EBITDAX $888m (+7% YoY), Net Debt $3,345m (~2.8x)."
     }
   ],
   "capital_structure_tranches": [
@@ -84,7 +96,7 @@
     "source": "Energean Israel Finance Senior Secured Notes curve (IL0011736738 Mar-28, IL0011736811 Mar-31; additional 2033 tranche sits in project perimeter)."
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Neutral / High-Margin Ring-Fenced Israeli Gas Notes vs Geopolitical Risk",
       "target_price": null,
@@ -109,6 +121,7 @@
       "ownership_governance": "100% subsidiary of Energean plc (LSE: ENOG)."
     },
     "recent_drivers": [
+      "19-Nov-26 9M26 Standalone Filings: Rev $914.0m (liquids $348.6m on 2nd oil train), Operating Profit $451.5m, Net Profit $261.6m, Borrowings $2.76bn, Cash $91.2m.",
       "2026: Experienced temporary Israeli Ministry-directed production suspension during early-2026 hostilities before resuming.",
       "FY25: Group revenue $1.77bn, Adj EBITDAX $1.12bn, net debt $3.26bn (2.9x)."
     ],
@@ -122,6 +135,23 @@
         "date": "2027-03-30",
         "event": "1-Year Window to Mar-2028 $625m Bullet Maturity",
         "impact": "Triggers refinancing / liability management timing."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail Mar-2028 $625m senior secured note refinancing plan and DSRA cash balance.",
+        "focus_area": "Refinancing Wall",
+        "relevance": "16 months to Mar-28 maturity."
+      },
+      {
+        "question": "Quantify revenue loss and business-interruption insurance recovery from early-2026 Israeli suspensions.",
+        "focus_area": "Geopolitical / Ops",
+        "relevance": "Tests 2026 DSCR cushion."
+      },
+      {
+        "question": "Confirm Katlan development capex budget and cash sweep restrictions out of the Israel ring-fence.",
+        "focus_area": "Ring-Fence Mechanics",
+        "relevance": "Protects bondholder collateral."
       }
     ]
   },
@@ -171,6 +201,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "9M 2026 Standalone Interim Results (19-Nov-26): $914m Rev & $451.5m Op. Profit",
+      "source": "Energean Israel 9M26 RNS Filings (19-Nov-26)",
+      "status": "Current Living View",
+      "summary": "9M26 standalone revenue $914.0m, net profit $261.6m (+27% YoY), borrowings $2.76bn (incl. $1.979bn SSNs), cash $91.2m; Group 9M26 EBITDAX $888m."
+    },
     {
       "date": "2026-11-29",
       "title": "Parent Energean plc 9M26 EBITDAX +7% YoY to $888m",
@@ -228,6 +265,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1160.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
       "price": null,
       "ytm": null,

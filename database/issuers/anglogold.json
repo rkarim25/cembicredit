@@ -167,6 +167,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for AngloGold Ashanti."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm Sukari integration synergies and 2027 dividend vs M&A capital allocation.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Tests whether net cash buffer is preserved for IG ratings."
+      },
+      {
+        "question": "Update Ghana/Tanzania fiscal stability and cash repatriation status.",
+        "focus_area": "Jurisdiction Risk",
+        "relevance": "African cash trapping check."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -284,6 +301,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.21,
+      "ebitda": 2747.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
       "price": null,
       "ytm": null,

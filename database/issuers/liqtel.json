@@ -1053,6 +1053,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- Stable (Fitch, May-26) / Caa1",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1205,6 +1218,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Liquid Telecom."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Provide post-refinancing pro-forma annual cash interest burden and hard-currency (USD/ZAR) vs frontier-FX EBITDA split.",
+        "focus_area": "Interest Coverage & FX",
+        "relevance": "10.75% coupon + floating term debt raises cash interest.",
+        "conviction_trigger": "EBITDA/Cash Interest >2.2x."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   }
 }

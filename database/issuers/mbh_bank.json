@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "id": "mbh_bank",
+    "name": "MBH Bank Nyrt.",
+    "ticker": "MBHBANK",
+    "country": "Hungary",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+    "tier": "BBB",
+    "benchmark_bond": "MBH Bank EUR 750m 5.25% Jan-30 MREL & EUR 500m Jul-26 Senior",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "MBH_Bank_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81e8-87e4-dbeab575370b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MBH_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "HUF",
+    "provenance": "MBH Bank FY25 Audited BSE Report & 3Q/9M 2026 Disclosures, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "MBH Bank FY25 Audited BSE Annual Report",
+      "assets": 12890000.0,
+      "cet1_pct": 18.6,
+      "car_pct": 22.6,
+      "observations": "FY25 total assets ~HUF 12.89trn (~EUR 32-33bn), CET1 ~18.6%, CAR ~22.6%; issued EUR 750m 5.25% MREL (Jan-25) & EUR 200m Tier 2 (May-25)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "HUF",
+      "source": "MBH Bank 3Q/9M 2026 BSE Financial Report (Nov-26)",
+      "assets": 13040000.0,
+      "nii": 312500.0,
+      "npl_pct": 3.8,
+      "cet1_pct": 18.6,
+      "car_pct": 20.8,
+      "observations": "3Q26 total assets HUF 13.04trn (+6.2% YoY), 9M26 gross operating income HUF 425.7bn (+3.5% YoY), NII HUF 312.5bn; CET1 18.6%, CAR 20.8%, NPL 3.8%; issued two EUR 500m Senior Preferred MREL bonds in Feb-26 & Jul-26."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "MBH Bank EUR 750m 5.250% Senior Preferred MREL due Jan-30",
+      "instrument_type": "Senior Preferred MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "5.250%",
+      "maturity": "2030-01-29",
+      "seniority": "Senior Preferred",
+      "governing_law": "English / Hungarian Law",
+      "observation": "5NC4 callable Jan-29; fix-to-float"
+    },
+    {
+      "tranche_name": "MBH Bank EUR 500m Feb-26 & EUR 500m Jul-26 Senior Preferred MREL",
+      "instrument_type": "Senior Preferred MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 1080.0,
+      "coupon": "Fixed",
+      "maturity": "2031-07-31",
+      "seniority": "Senior Preferred",
+      "governing_law": "English Law",
+      "observation": "Issued under EUR 2.5bn EMTN programme"
+    },
+    {
+      "tranche_name": "MBH Bank EUR 200m Subordinated Tier 2 (May-25)",
+      "instrument_type": "Tier 2 Subordinated",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 216.0,
+      "coupon": "Fixed Reset",
+      "maturity": "2035-05-31",
+      "seniority": "Subordinated (Tier 2)",
+      "governing_law": "English Law",
+      "observation": "Issued May 2025"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 810.0,
+    "2031_plus": 1296.0,
+    "total_outstanding_usd_m": 2106.0,
+    "source": "MBH Bank EUR 2.5bn EMTN & 3Q26 Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "MNB SREP CET1 ~10.5% (MBH actual 18.6% at 3Q26)",
+    "total_car_floor": "MNB SREP TCR ~14.5% (MBH actual 20.8% at 3Q26)",
+    "at1_loss_absorption": "EU BRRD MREL bail-in hierarchy (Senior Preferred above Tier 2) & EUR 200m T2 PONV",
+    "liquidity_ratios": "MNB LCR/NSFR & EU MREL targets met via EUR 1.95bn+ EMTN issuances"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "MNB Central Bank Repo & Eurosystem Interbank Lines",
+    "total_committed_capacity_usd_m": 2500.0,
+    "drawn_amount_usd_m": 500.0,
+    "undrawn_available_usd_m": 2000.0,
+    "drawn_margin": "MNB / EURIBOR + 90 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "MNB & European Clearing Banks",
+    "rcf_financial_covenants": "MNB CAR & EU MREL compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / Hungary #2 Bank With Strong 18.6% CET1 Facing Windfall Tax Drag",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "MBH Bank is Hungary's #2 lender (>16% market share, HUF 13.04trn assets at 3Q26) formed from the MKB/Takarék/Budapest Bank merger. Capital is very strong (18.6% CET1, 20.8% CAR) and MREL targets are well covered after EUR 1.95bn in 2025-26 EUR issuances, though Hungarian windfall/extra-profit taxes and 3.8% NPLs cap ROE (7.5-12.7%)."
+    },
+    "positives": [
+      "Strong capital cushions (18.6% CET1, 20.8% CAR at 3Q26) well above MNB SREP floors.",
+      "Market access proven with EUR 1.75bn Senior Preferred MREL & EUR 200m T2 issued across 2025-26.",
+      "#2 Hungarian banking scale (>16% share, HUF 13.04trn assets) with 9M26 gross op. income +3.5%."
+    ],
+    "negatives": [
+      "Hungarian banking sector windfall/extra-profit taxes & rate caps compressing NII and ROE (7.5%-12.7%).",
+      "NPL ratio at 3.8% (up from 3.6% earlier in 2026) higher than CEE leader OTP/BCR.",
+      "Political/governance ties and rapid post-merger IT/credit integration scrutiny."
+    ],
+    "background": {
+      "business_overview": "Hungary's second-largest universal bank across retail, corporate, agri, and leasing.",
+      "asset_perimeter": "HUF 13.04trn consolidated assets (~EUR 33bn) and >16% Hungarian market share.",
+      "ownership_governance": "Listed on Budapest Stock Exchange (BSE); Hungarian state (~20%+) & private consortium ownership."
+    },
+    "recent_drivers": [
+      "3Q/9M26 BSE Results: Assets HUF 13.04trn (+6.2% YoY), CET1 18.6%, CAR 20.8%, NPL 3.8%; EUR 1bn MREL issued Feb/Jul-26."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited BSE Results",
+        "impact": "Quantifies full-year Hungarian windfall tax drag & 3.8% NPL evolution."
+      },
+      {
+        "date": "29-Jan-29",
+        "event": "First Call on EUR 750m 5.25% MREL Bond",
+        "impact": "Benchmark 2030 Senior Preferred reset/call."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 Hungarian banking extra-profit tax charge and 2027 fiscal outlook.",
+        "focus_area": "Fiscal Drag",
+        "relevance": "Net ROE compression"
+      },
+      {
+        "question": "Explain NPL drift to 3.8% in 3Q26 across SME, agro, and commercial books.",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost outlook"
+      },
+      {
+        "question": "Confirm 2027 remaining MREL/EMTN EUR issuance requirements under the EUR 2.5bn programme.",
+        "focus_area": "Supply",
+        "relevance": "Spread performance"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & MREL Compliance",
+      "management_target": "CET1 >16%, CAR >19%, full MREL compliance",
+      "current_runrate": "3Q26 CET1 18.6%, CAR 20.8%",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "EUR 1.75bn MREL issuance completed in 2025-26",
+      "last_guided_source": "MBH Bank 3Q26 BSE",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "10:00 Budapest",
+    "ir_webcast_url": "https://www.mbhbank.com/investor-relations",
+    "days_to_earnings": 99
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 Hungarian banking extra-profit tax charge and 2027 fiscal outlook.",
+      "focus_area": "Fiscal Drag",
+      "relevance": "Net ROE compression"
+    },
+    {
+      "question": "Explain NPL drift to 3.8% in 3Q26 across SME, agro, and commercial books.",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit cost outlook"
+    },
+    {
+      "question": "Confirm 2027 remaining MREL/EMTN EUR issuance requirements under the EUR 2.5bn programme.",
+      "focus_area": "Supply",
+      "relevance": "Spread performance"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: MBH Bank Nyrt. (18.6% CET1 & EUR 1.95bn EMTN Issuances)",
+      "source": "MBH Bank FY25 Audited BSE Report & 3Q/9M 2026 Disclosures, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "3Q26 assets HUF 13.04trn (+6.2%), CET1 18.6%, CAR 20.8%, NPL 3.8%; issued EUR 750m Jan-30 & 2x EUR 500m MREL + EUR 200m T2."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "18.6% CET1 & EUR 1.95bn EMTN Issuances",
+      "source": "MBH Bank 3Q26 BSE",
+      "note": "3Q26 assets HUF 13.04trn (+6.2%), CET1 18.6%, CAR 20.8%, NPL 3.8%; issued EUR 750m Jan-30 & 2x EUR 500m MREL + EUR 200m T2."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

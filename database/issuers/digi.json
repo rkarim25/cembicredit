@@ -122,6 +122,23 @@
         "event": "Spanish Fiber / Mobile Monetization Milestone",
         "impact": "Evaluates Spain EBITDA scale vs Portugal burn."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide 2027 consolidated capex guidance and timeline to positive consolidated FCF.",
+        "focus_area": "Capex Inflection",
+        "relevance": "Core trigger for BB+ upgrade."
+      },
+      {
+        "question": "Break down 9M26 EBITDA between Romania, Spain, and Portugal drag.",
+        "focus_area": "Segment Profitability",
+        "relevance": "Isolates core cash flow."
+      },
+      {
+        "question": "Update potential Spanish fiber/unit monetization options.",
+        "focus_area": "Deleveraging",
+        "relevance": "Upside catalyst for 2031 bonds."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -208,6 +225,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
       "price": null,
       "ytm": null,

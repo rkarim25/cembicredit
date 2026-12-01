@@ -1019,6 +1019,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "price": 97.2,
+      "ytm": 5.95,
+      "spread_bp": 190,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1147,7 +1160,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for QazaqGaz (KazTransGas)."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Confirm 2026-2027 capex phasing and state/DFI co-funding on the ~$2bn BBS2 pipeline.",
+        "focus_area": "Capex & Leverage",
+        "relevance": "Primary driver of 2026 leverage peak."
+      },
+      {
+        "question": "Update domestic gas tariff reform progress toward cost-recovery levels.",
+        "focus_area": "Tariffs",
+        "relevance": "Key to lifting SACP above 'bb'."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

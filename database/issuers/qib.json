@@ -129,6 +129,23 @@
         "event": "Q1 2027 Results & Wholesale Sukuk Pipeline",
         "impact": "Monitors potential USD sukuk issuance to fund 16% loan growth."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Explain the 9M26 gap between +16.1% financing growth and +1.6% deposit growth and wholesale sukuk plans for 2027.",
+        "focus_area": "Funding & LDR",
+        "relevance": "Financing-to-deposit ratio moved >110%."
+      },
+      {
+        "question": "Detail Stage 2 real estate contracting exposures and ECL coverage trends.",
+        "focus_area": "Asset Quality",
+        "relevance": "Key Qatar domestic risk."
+      },
+      {
+        "question": "Confirm dividend payout ratio vs organic capital buffer post-QCB rule changes.",
+        "focus_area": "Capital",
+        "relevance": "Sustains 23.6% CAR."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -228,6 +245,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A1 (Moody's) / A (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A1 (Moody's) / A (Fitch)",
       "price": null,
       "ytm": null,

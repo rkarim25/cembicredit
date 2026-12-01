@@ -1,0 +1,233 @@
+{
+  "metadata": {
+    "id": "sohar_int",
+    "name": "Sohar International Bank S.A.O.G.",
+    "ticker": "BKSB",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB+ Stable (Fitch)",
+    "tier": "BB",
+    "benchmark_bond": "Sohar International OMR 200m 6.75% Perp AT1 (MSX)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Sohar_International_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8103-83a4-d2a5119ab619",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sohar_International_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "OMR",
+    "provenance": "Sohar International FY25 & 9M 2026 MSX Filings + Fitch BB+ Review, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Sohar International FY24/9M25 MSX Comparatives",
+      "assets": 7500.0,
+      "net_profit": 90.0,
+      "observations": "Post-HSBC Oman merger scale-up."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Sohar International FY25 MSX & Fitch BB+ Review",
+      "assets": 8324.0,
+      "cet1_pct": 13.5,
+      "net_profit": 100.1,
+      "observations": "FY25 PAT ~$260m (~OMR 100.1m), CET1 13.5% at YE25."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "Sohar International 9M 2026 MSX Filing (Oct-26)",
+      "assets": 10208.0,
+      "loans": 7189.0,
+      "equity": 1126.0,
+      "net_profit": 77.6,
+      "cet1_pct": 12.1,
+      "observations": "9M26 assets surged +23% YoY to OMR 10.21bn; net loans +42% YoY to OMR 7.19bn; equity +23% to OMR 1.13bn (post-rights issue); operating income +24% to OMR 224.3m; PAT +10% to OMR 77.6m; CET1 adjusted to 12.1% on rapid asset growth."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Sohar International OMR 200m 6.75% Perpetual AT1 Bond",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "OMR",
+      "amount_outstanding_usd_m": 520.0,
+      "coupon": "6.750%",
+      "maturity": "2030-12-31",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "Omani Law",
+      "observation": "Listed on Muscat Stock Exchange"
+    },
+    {
+      "tranche_name": "Sohar International IFC & Syndicated Sustainable Funding",
+      "instrument_type": "Senior Unsecured Term Debt",
+      "currency": "USD/OMR",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2029-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Omani Law",
+      "observation": "Climate finance & regional syndicated lines"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 250.0,
+    "2030_plus": 520.0,
+    "total_outstanding_usd_m": 1020.0,
+    "source": "Sohar International MSX & Fitch"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBO minimum CET1 9.5% (Sohar actual 12.1% mid-26, down from 13.5% YE25 on +42% loan growth)",
+    "total_car_floor": "CBO minimum CAR 13.5%",
+    "at1_loss_absorption": "OMR 200m 6.75% AT1 subject to CBO PONV & discretionary coupon cancellation",
+    "liquidity_ratios": "CBO LCR/NSFR compliant; rights issue bolstered equity to OMR 1.126bn"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBO Repo & Regional Interbank Credit Lines",
+    "total_committed_capacity_usd_m": 1000.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 700.0,
+    "drawn_margin": "CBO / SOFR + 125 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "CBO, IFC & GCC Interbank Partners",
+    "rcf_financial_covenants": "CBO Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / High-Growth Omani #2 Bank Balancing +42% Loan Expansion With CET1",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Sohar International (Fitch BB+ Stable) surpassed OMR 10.21bn in assets at 9M26 (+23% YoY) on +42% net loan growth (OMR 7.19bn) and +24% operating income (OMR 224.3m), lifting 9M26 PAT +10% to OMR 77.6m. Rights-issue equity reached OMR 1.13bn, though rapid RWA growth pulled CET1 from 13.5% (YE25) to 12.1%."
+    },
+    "positives": [
+      "Rapid scale gain to OMR 10.21bn assets (+23% YoY) and +24% operating income post-HSBC Oman merger.",
+      "Supportive shareholders funding a rights issue lifting equity +23% to OMR 1.13bn.",
+      "Oman sovereign IG trajectory and IFC partnership supporting sustainable funding."
+    ],
+    "negatives": [
+      "Aggressive +42% YoY net loan expansion diluted CET1 from 13.5% (YE25) to 12.1% (mid-26).",
+      "Seasoning risk on newly originated corporate and cross-border GCC loans.",
+      "Deposit competition in Oman could pressure funding costs if loan growth outpaces deposits."
+    ],
+    "background": {
+      "business_overview": "Oman's second-largest bank following HSBC Bank Oman merger.",
+      "asset_perimeter": "OMR 10.21bn assets, OMR 7.19bn net loans across corporate, retail, wealth, and Islamic banking.",
+      "ownership_governance": "Listed on Muscat Stock Exchange (BKSB) with OIA/state pension & private institutional holders."
+    },
+    "recent_drivers": [
+      "9M26 MSX Results: Assets +23% to OMR 10.21bn, net loans +42% to OMR 7.19bn, PAT +10% to OMR 77.6m; CET1 12.1%."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited MSX Annual Report",
+        "impact": "Tests CET1 stabilization above 12% and deposit-to-loan funding balance."
+      },
+      {
+        "date": "2027",
+        "event": "Potential USD Senior EMTN / Sukuk Debut",
+        "impact": "Would diversify funding after crossing OMR 10bn asset mark."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Explain drivers of +42% YoY net loan growth (OMR 7.19bn) and sector/country breakdown.",
+        "focus_area": "Loan Growth Risk",
+        "relevance": "Underwriting discipline"
+      },
+      {
+        "question": "What is the target CET1 floor after dipping from 13.5% to 12.1% mid-26?",
+        "focus_area": "Capital Buffers",
+        "relevance": "AT1 coupon/call headroom"
+      },
+      {
+        "question": "Detail 9M26 customer deposit growth and LDR vs OMR 7.19bn loan book.",
+        "focus_area": "Liquidity",
+        "relevance": "Wholesale funding reliance"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "RWA Growth vs CET1 Preservation",
+      "management_target": "CET1 >12% & double-digit earnings growth",
+      "current_runrate": "9M26 PAT +10% YoY; CET1 12.1%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Rights issue offset +42% loan growth",
+      "last_guided_source": "Sohar 9M26 MSX / Fitch",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.soharinternational.com/investor-relations",
+    "days_to_earnings": 79
+  },
+  "management_questions": [
+    {
+      "question": "Explain drivers of +42% YoY net loan growth (OMR 7.19bn) and sector/country breakdown.",
+      "focus_area": "Loan Growth Risk",
+      "relevance": "Underwriting discipline"
+    },
+    {
+      "question": "What is the target CET1 floor after dipping from 13.5% to 12.1% mid-26?",
+      "focus_area": "Capital Buffers",
+      "relevance": "AT1 coupon/call headroom"
+    },
+    {
+      "question": "Detail 9M26 customer deposit growth and LDR vs OMR 7.19bn loan book.",
+      "focus_area": "Liquidity",
+      "relevance": "Wholesale funding reliance"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Sohar International Bank S.A.O.G. (OMR 10.2bn Assets & +42% Loan Surge)",
+      "source": "Sohar International FY25 & 9M 2026 MSX Filings + Fitch BB+ Review, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 assets +23% to OMR 10.21bn, loans +42% to OMR 7.19bn, PAT OMR 77.6m (+10%), CET1 12.1% (vs 13.5% YE25)."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "OMR 10.2bn Assets & +42% Loan Surge",
+      "source": "Sohar 9M26 MSX / Fitch",
+      "note": "9M26 assets +23% to OMR 10.21bn, loans +42% to OMR 7.19bn, PAT OMR 77.6m (+10%), CET1 12.1% (vs 13.5% YE25)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

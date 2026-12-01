@@ -116,6 +116,23 @@
         "event": "FY 2026",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Georgia Capital PLC."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline capital allocation between share buybacks and any new OpCo/HoldCo debt issuance now that HoldCo gross debt is zero.",
+        "focus_area": "Capital Allocation",
+        "relevance": "SLB fully retired in Aug-26."
+      },
+      {
+        "question": "Detail dividend expectations from Lion Finance Group and private pharmacy/healthcare assets in 2027.",
+        "focus_area": "Cash Flow",
+        "relevance": "Drives negative NCC sustainability."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -242,6 +259,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (S&P, Jun-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Stable (S&P, Jun-26)",
       "price": null,
       "ytm": null,

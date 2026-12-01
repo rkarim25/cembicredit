@@ -134,24 +134,44 @@
       "9M26 net profit slipped to QAR 978m on margin compression, lower fees, and global minimum tax.",
       "Real estate and contracting concentration within legacy portfolio."
     ],
-    "background": "One of Qatar's largest Islamic banks (following its 2021 merger with Al Khalij Commercial Bank), listed on QSE and operating under Masraf Al Rayan / Al Rayan Bank brand.",
+    "background": {
+      "business_overview": "One of Qatar's largest Islamic banks (following its 2021 merger with Al Khalij Commercial Bank), listed on QSE and operating under Masraf Al Rayan / Al Rayan Bank brand.",
+      "asset_perimeter": "Qatar / Banks operations (Al Rayan $500m 5.875% Nov-31 Senior Sukuk).",
+      "ownership_governance": "Rated A1 Stable (Moody's) / A Stable (Fitch); disclosures sourced from Masraf Al Rayan FY25 QSE Report, 9M 2026 Results & Nov-26 Sukuk Settlement, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "Settled $500m 5.875% 5Y Senior Sukuk (19-Nov-26)",
-        "impact": ">$2bn orderbook allowed tightening to 5.966% re-offer yield."
-      },
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Assets QAR 184.4bn, CAR 25.6%, NPF 5.08%",
-        "impact": "Deposits +8% YoY improved LDR below 95% despite softer PAT."
-      }
+      "Nov 2026 \u2014 Settled $500m 5.875% 5Y Senior Sukuk (19-Nov-26): >$2bn orderbook allowed tightening to 5.966% re-offer yield.",
+      "Oct 2026 \u2014 9M26 Results: Assets QAR 184.4bn, CAR 25.6%, NPF 5.08%: Deposits +8% YoY improved LDR below 95% despite softer PAT."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Audited QSE Report",
-        "credit_impact": "Checks NPF workout progress and global minimum tax run-rate."
+        "credit_impact": "Checks NPF workout progress and global minimum tax run-rate.",
+        "impact": "Checks NPF workout progress and global minimum tax run-rate."
+      },
+      {
+        "date": "2027-02-10",
+        "event": "Masraf Al Rayan Q.P.S.C. (Al Rayan Bank) FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Path to reducing NPF ratio from 5.08% toward <3.5% peer average?",
+        "focus_area": "Asset Quality",
+        "relevance": "Provisioning drag"
+      },
+      {
+        "question": "Effective tax rate impact of Pillar Two global minimum tax in 2026\u20132027?",
+        "focus_area": "Profitability",
+        "relevance": "Capital generation"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for Masraf Al Rayan Q.P.S.C. (Al Rayan Bank).",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
       }
     ]
   },
@@ -181,9 +201,14 @@
       "relevance": "Provisioning drag"
     },
     {
-      "question": "Effective tax rate impact of Pillar Two global minimum tax in 2026–2027?",
+      "question": "Effective tax rate impact of Pillar Two global minimum tax in 2026\u20132027?",
       "focus_area": "Profitability",
       "relevance": "Capital generation"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for Masraf Al Rayan Q.P.S.C. (Al Rayan Bank).",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
     }
   ],
   "historical_notes": [
@@ -208,6 +233,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
       "price": null,
       "ytm": null,

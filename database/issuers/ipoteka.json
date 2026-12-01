@@ -135,6 +135,23 @@
         "event": "UZS 1.37trn 20.5% Bond Maturity (XS2808393370)",
         "impact": "Tests local-currency Vienna MTF rollover demand."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Update Stage 3 NPL coverage and remaining legacy state-directed corporate workouts.",
+        "focus_area": "Asset Quality",
+        "relevance": "Key trigger for Fitch BB+ upgrade."
+      },
+      {
+        "question": "Detail refinancing plan for Apr-27 UZS 1.37trn (XS2808393370) notes.",
+        "focus_area": "LCY Refinancing",
+        "relevance": "Near-term liquidity milestone."
+      },
+      {
+        "question": "Confirm OTP Group parent support mechanics vs sovereign rating ceiling.",
+        "focus_area": "Ratings",
+        "relevance": "Determines Positive outlook conversion."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -221,6 +238,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
       "price": null,
       "ytm": null,

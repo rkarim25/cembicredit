@@ -138,6 +138,25 @@
         "event": "Georgia Sovereign Rating & EU/Political Developments",
         "impact": "Directly anchors BGEO's BB rating and 9.50% AT1 spread."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Assess 2027 loan growth moderation vs maintaining the 260bp BoG CET1 buffer above the 15.5% NBG requirement.",
+        "focus_area": "Capital",
+        "relevance": "24.6% loan growth consumes CET1 unless organic ROE remains >25%.",
+        "conviction_trigger": "CET1 buffer >=200bp."
+      },
+      {
+        "question": "Confirm USD FX liquidity ratio and deposit dollarization split across Bank of Georgia and Ameriabank.",
+        "focus_area": "Liquidity",
+        "relevance": "High dollarization is a structural sovereign risk in Georgia/Armenia.",
+        "conviction_trigger": "FX LCR >120%."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -298,6 +317,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB / Ba2",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB / Ba2",
       "price": null,
       "ytm": null,

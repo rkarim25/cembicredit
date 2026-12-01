@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "id": "kazakhtelecom",
+    "name": "Kazakhtelecom JSC",
+    "ticker": "KZTK",
+    "country": "Kazakhstan",
+    "region": "Central Asia",
+    "sector": "TMT",
+    "type": "corporate",
+    "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+    "tier": "BBB",
+    "benchmark_bond": "Kazakhtelecom KZT & CNY Network Capex Facilities / Domestic Bonds",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Kazakhtelecom_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8138-8f45-ed8c7136bebb",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kazakhtelecom_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "KZT",
+    "provenance": "Kazakhtelecom FY25 Audited KASE Financial Statements & Fitch BBB- Review (2026), read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Kazakhtelecom FY24 Audited KASE Report",
+      "revenue": 497800.0,
+      "net_profit": 77200.0,
+      "observations": "FY24 consolidated service revenue KZT 497.8bn; net profit KZT 77.2bn prior to Tele2-Altel (MTS) divestment."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Kazakhtelecom FY25 Audited KASE Report & Fitch BBB- Review",
+      "revenue": 587200.0,
+      "calculated_ebitda": 182900.0,
+      "reported_ebitda": 182900.0,
+      "ebitda": 182900.0,
+      "ebitda_margin_pct": 31.1,
+      "cash": 128000.0,
+      "gross_debt": 525000.0,
+      "net_debt": 396000.0,
+      "net_leverage": 2.17,
+      "net_profit": 146960.0,
+      "observations": "FY25 consolidated service rev KZT 587.2bn (KASE sales KZT 568.2bn); EBITDA KZT 182.9bn (31.1% margin); net profit KZT 146.96bn; gross debt KZT 525bn, cash KZT 128bn, net debt KZT 396bn (~2.17x); Fitch projects 2.2x-2.6x net leverage in 2026-29 on 5G/rural fiber capex & special dividends."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Kazakhtelecom CNY & Foreign-Currency Network Equipment Loans",
+      "instrument_type": "Senior Unsecured Term Loans",
+      "currency": "CNY/USD",
+      "amount_outstanding_usd_m": 550.0,
+      "coupon": "Fixed / LPR + margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Kazakh / International Law",
+      "observation": "5G & rural broadband capex facilities"
+    },
+    {
+      "tranche_name": "Kazakhtelecom KZT Domestic Bonds & Bilateral Bank Debt",
+      "instrument_type": "Senior Unsecured Bonds & Loans",
+      "currency": "KZT",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "TONIA / Fixed KZT",
+      "maturity": "2028-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Kazakhstan Law",
+      "observation": "Total FY25 gross debt ~KZT 525bn"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 120.0,
+    "2027": 210.0,
+    "2028": 280.0,
+    "2029": 250.0,
+    "2030_plus": 190.0,
+    "total_outstanding_usd_m": 1050.0,
+    "source": "Kazakhtelecom FY25 KASE Filings & Fitch"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Net Debt/EBITDA comfortably below 3.0x internal/bank threshold (FY25 ~2.17x; Fitch 2.2x-2.6x path)",
+    "restricted_payments_covenant": "Dividend payouts linked to MTS sale proceeds & FCF headroom",
+    "change_of_control_put": "Samruk-Kazyna sovereign majority control clause",
+    "negative_pledge": "Standard senior unsecured pari passu negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Kazakhtelecom Committed KZT & Multilateral Capex Credit Lines",
+    "total_committed_capacity_usd_m": 450.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 300.0,
+    "drawn_margin": "TONIA / SOFR + 180 bps",
+    "undrawn_commitment_fee": "40 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Halyk Bank, DBK & Chinese Policy/Commercial Banks",
+    "rcf_financial_covenants": "Net Leverage <=3.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / BBB- State-Backed Telecom Incumbent Navigating 5G Capex Cycle",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Kazakhtelecom (Fitch BBB- Stable, Samruk-Kazyna backed) grew FY25 consolidated service revenue to KZT 587.2bn with KZT 182.9bn EBITDA (31.1% margin) and KZT 396bn net debt (~2.17x). Fitch expects leverage to drift to 2.2x-2.6x over 2026-29 on rural fiber, 5G/AI data center capex, and special dividend distributions."
+    },
+    "positives": [
+      "Dominant fixed-line and mobile (Kcell) market share in Kazakhstan with 31.1% EBITDA margin.",
+      "Samruk-Kazyna sovereign majority backing anchoring BBB- Stable Fitch investment-grade rating.",
+      "FY25 net profit nearly doubled to KZT 146.96bn with KZT 128bn cash buffer."
+    ],
+    "negatives": [
+      "Rising capex intensity (5G, rural fiber, AI data centers) pushing Fitch-projected net leverage toward 2.2x-2.6x.",
+      "Growing CNY/FX loan exposure creating unhedged currency mismatch against KZT revenues.",
+      "Elevated dividend payouts distributing historical Tele2-Altel (MTS) disposal proceeds."
+    ],
+    "background": {
+      "business_overview": "Kazakhstan's national fixed-line, broadband, and mobile (Kcell) telecom operator.",
+      "asset_perimeter": "FY25 total assets KZT 1,404.7bn across nationwide fiber backbone, data centers, and Kcell mobile network.",
+      "ownership_governance": "Majority state-owned via Sovereign Wealth Fund Samruk-Kazyna; listed on KASE."
+    },
+    "recent_drivers": [
+      "FY25 Audited KASE: Service rev KZT 587.2bn (+18%), EBITDA KZT 182.9bn, Net Profit KZT 146.96bn, Net Debt KZT 396bn (~2.17x)."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited IFRS Results",
+        "impact": "Tests FCF burn from 5G/data center capex and CNY debt mix."
+      },
+      {
+        "date": "Jun-27",
+        "event": "Annual Dividend & Capex Guidance",
+        "impact": "Clarifies distribution pace of residual MTS sale cash."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail FX split (CNY/USD vs KZT) in KZT 525bn gross debt and hedging coverage.",
+        "focus_area": "FX Mismatch",
+        "relevance": "KZT depreciation sensitivity"
+      },
+      {
+        "question": "Quantify 2026-2027 committed capex for rural internet and AI data centers.",
+        "focus_area": "FCF Burn",
+        "relevance": "Leverage path to 2.6x"
+      },
+      {
+        "question": "Confirm dividend payout policy following Tele2-Altel disposal.",
+        "focus_area": "Shareholder Leakage",
+        "relevance": "Cash retention"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "EBITDA Margin & Leverage Trajectory",
+      "management_target": "32% EBITDA margin by 2028; 2.2x-2.6x net leverage",
+      "current_runrate": "FY25 31.1% margin; 2.17x net leverage",
+      "tracking_status": "On Track",
+      "variance_analysis": "5G/fiber capex funded via CNY & KZT lines",
+      "last_guided_source": "Fitch BBB- Review / FY25 KASE",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://telecom.kz/en/pages/investors",
+    "days_to_earnings": 109
+  },
+  "management_questions": [
+    {
+      "question": "Detail FX split (CNY/USD vs KZT) in KZT 525bn gross debt and hedging coverage.",
+      "focus_area": "FX Mismatch",
+      "relevance": "KZT depreciation sensitivity"
+    },
+    {
+      "question": "Quantify 2026-2027 committed capex for rural internet and AI data centers.",
+      "focus_area": "FCF Burn",
+      "relevance": "Leverage path to 2.6x"
+    },
+    {
+      "question": "Confirm dividend payout policy following Tele2-Altel disposal.",
+      "focus_area": "Shareholder Leakage",
+      "relevance": "Cash retention"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Kazakhtelecom JSC (Post-MTS Capex & CNY Debt Shift)",
+      "source": "Kazakhtelecom FY25 Audited KASE Financial Statements & Fitch BBB- Review (2026), read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 net debt KZT 396bn (2.17x); Fitch projects 2.2x-2.6x on 5G/AI capex & dividends with increased CNY debt share."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "TMT",
+      "topic": "Post-MTS Capex & CNY Debt Shift",
+      "source": "Kazakhtelecom FY25 KASE / Fitch",
+      "note": "FY25 net debt KZT 396bn (2.17x); Fitch projects 2.2x-2.6x on 5G/AI capex & dividends with increased CNY debt share."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "5.5x-6.5x Sovereign-Backed Fixed/Mobile Telecom EBITDA",
+    "restructuring_framework": "Kazakhstan Corporate Law / Samruk-Kazyna State Ownership",
+    "thesis": "Samruk-Kazyna controlled national telecom incumbent (BBB- Stable Fitch) with KZT 182.9bn EBITDA and 2.17x net leverage post-MTS disposal."
+  }
+}

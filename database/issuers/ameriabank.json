@@ -134,6 +134,23 @@
         "event": "Fitch/Moody's Armenia Sovereign & Bank Review",
         "impact": "Fitch Armenia BB- Positive outlook supports upside."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify non-resident deposit share and sensitivity to Russian remittance flows.",
+        "focus_area": "Deposit Stability",
+        "relevance": "Tests post-boom funding durability."
+      },
+      {
+        "question": "Detail FX lending share and CBA reserve requirement impacts on NIM.",
+        "focus_area": "Dollarization & NIM",
+        "relevance": "Key driver of ROE sustainability."
+      },
+      {
+        "question": "Confirm 2027 upstream dividend capacity to Lion Finance Group vs CBA 16.75% CAR minimum.",
+        "focus_area": "Capital Headroom",
+        "relevance": "Determines AT1 coupon cushion."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -220,6 +237,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

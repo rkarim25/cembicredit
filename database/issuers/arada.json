@@ -16,7 +16,7 @@
     "model_file": "Arada_Credit_Model.xlsx",
     "notion_id": "3e01d0ad68c6819c9db2e3117db89214",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arada_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "fcf_2024a": -185.0,
     "net_leverage_2024a": 2.74,
@@ -47,6 +47,14 @@
       "observations": {
         "notes": "FY25 audited statements filed on Nasdaq Dubai Apr-26; development pipeline >AED 185bn ($50bn) across Sharjah, Dubai, UK, Australia, KSA. Oct-26 priced $400m 5Y Sukuk at 8.875% (>2x oversubscribed) + capped tender offer."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Arada Developments H1 2026 Interim Disclosures & Fitch Liquidity Review",
+      "cash": 2300.0,
+      "observations": "30-Jun-26 H126 unrestricted cash AED 2.3bn (excl. AED 1.3bn restricted escrow); issued $400m 8.875% senior unsecured sukuk in late 2026 to manage 2027 maturity."
     }
   ],
   "supplementary_data": {
@@ -1020,6 +1028,19 @@
       "ebitda": 584.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / B1",
+      "price": 99.66,
+      "ytm": 8.13,
+      "spread_bp": 329,
+      "net_leverage": 5.3,
+      "ebitda": 584.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1109,6 +1130,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-01",
+      "title": "H1 2026 Liquidity Check: AED 2.3bn Unrestricted Cash + $400m Sukuk",
+      "source": "Arada H126 Interim & Fitch Review",
+      "status": "Current Living View",
+      "summary": "Unrestricted cash AED 2.3bn at end-Jun-26 (plus AED 1.3bn escrow) ahead of late-2026 $400m 8.875% sukuk execution."
+    },
+    {
       "date": "2026-11-22",
       "title": "Oct-26 DCM Milestone: $400m 8.875% 5Y Sukuk & $180m 2027 Tender Offer",
       "source": "Arada Sukuk Release (Oct-26)",
@@ -1157,6 +1185,7 @@
       "ownership_governance": "Private JV of Basma Group & KBW Investments; LSE/Nasdaq Dubai sukuk issuer."
     },
     "recent_drivers": [
+      "H1 2026 Liquidity & Late-26 Sukuk: Unrestricted cash AED 2.3bn at 30-Jun-26 (excl. AED 1.3bn escrow) supplemented by $400m 8.875% sukuk refinancing 2027 wall.",
       "Oct-26: Priced $400m 5Y Sukuk at 8.875% (>2x covered) for tender offer; pipeline >AED 185bn ($50bn).",
       "Late Oct-26 Issuance & Tender: Priced $400m 5Y senior unsecured sukuk at 8.875% (>$700m orders) alongside $180m tender offer for 2027 sukuk."
     ],
@@ -1172,6 +1201,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Arada Developments."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-01",
+    "management_questions": [
+      {
+        "question": "Confirm final take-up on the $180m 2027 sukuk tender and pro-forma unrestricted cash coverage for the stub.",
+        "focus_area": "Refinancing",
+        "relevance": "Eliminates residual 2027 maturity overhang.",
+        "conviction_trigger": "Remaining 2027 stub <1.0x unrestricted cash."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   }
 }

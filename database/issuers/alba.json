@@ -119,6 +119,23 @@
         "event": "Line 7 / Replacement Smelter Feasibility FID Decision",
         "impact": "Determines medium-term capex and potential Eurobond/sukuk debut."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify volume and cost impact of the 2026 temporary reduction line curtailments and restoration timeline.",
+        "focus_area": "Operations",
+        "relevance": "9M26 release flagged temporary curtailments."
+      },
+      {
+        "question": "Confirm Line 7 FID capital budget, financing mix (ECA vs DCM sukuk), and leverage ceiling.",
+        "focus_area": "Capex Cycle",
+        "relevance": "Primary re-leveraging risk."
+      },
+      {
+        "question": "Detail Bahrain domestic gas price step-ups and alumina hedging coverage for 2027.",
+        "focus_area": "Margin Stability",
+        "relevance": "Protects EBITDA floor."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -218,6 +235,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.17,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
       "price": null,
       "ytm": null,

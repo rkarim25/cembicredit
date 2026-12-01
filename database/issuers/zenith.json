@@ -117,6 +117,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Zenith Bank Plc."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm stage-2 restructured loan share in the ~56% FCY corporate loan book post-CBN forbearance exit.",
+        "focus_area": "FCY Asset Quality",
+        "relevance": "Primary credit risk highlighted by Moody's."
+      },
+      {
+        "question": "Outline appetite for returning to USD Eurobond markets in 2027 to term out trade finance lines.",
+        "focus_area": "Funding",
+        "relevance": "Zero public USD bonds currently outstanding."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -241,6 +258,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
       "price": null,
       "ytm": null,

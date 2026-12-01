@@ -111,19 +111,43 @@
       "Rapid fleet growth lifting lease leverage from ~1.3x (YE25) to 1.89x (9M26).",
       "No public USD Eurobond (aircraft lease financed)."
     ],
-    "background": "Dual-listed on LSE and KASE/AIX, Air Astana is Kazakhstan's flag carrier operating full-service Air Astana and low-cost FlyArystan across Central Asia, Europe, and Asia.",
+    "background": {
+      "business_overview": "Dual-listed on LSE and KASE/AIX, Air Astana is Kazakhstan's flag carrier operating full-service Air Astana and low-cost FlyArystan across Central Asia, Europe, and Asia.",
+      "asset_perimeter": "Kazakhstan / Industrials operations (Air Astana Aircraft Leases & 1.89x Net Debt/EBITDAR Profile).",
+      "ownership_governance": "Rated BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%); disclosures sourced from Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x",
-        "impact": "Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet."
-      }
+      "Nov 2026 \u2014 9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x: Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 Audited LSE/KASE Annual Report",
-        "credit_impact": "Checks winter seasonality, Pratt & Whitney compensation, and 2027 fleet capex."
+        "credit_impact": "Checks winter seasonality, Pratt & Whitney compensation, and 2027 fleet capex.",
+        "impact": "Checks winter seasonality, Pratt & Whitney compensation, and 2027 fleet capex."
+      },
+      {
+        "date": "2027-03-14",
+        "event": "Air Astana Group (Air Astana JSC) FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Update on Pratt & Whitney GTF engine compensation and 2027 aircraft delivery capex.",
+        "focus_area": "Cost & Fleet",
+        "relevance": "EBITDAR margin recovery"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Air Astana Group (Air Astana JSC).",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
+      },
+      {
+        "question": "Confirm RCF availability, covenant headroom, and refinancing plans for 2027-2028 maturities.",
+        "focus_area": "Liquidity & Maturities",
+        "relevance": "Maturity wall"
       }
     ]
   },
@@ -151,6 +175,16 @@
       "question": "Update on Pratt & Whitney GTF engine compensation and 2027 aircraft delivery capex.",
       "focus_area": "Cost & Fleet",
       "relevance": "EBITDAR margin recovery"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Air Astana Group (Air Astana JSC).",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
+    },
+    {
+      "question": "Confirm RCF availability, covenant headroom, and refinancing plans for 2027-2028 maturities.",
+      "focus_area": "Liquidity & Maturities",
+      "relevance": "Maturity wall"
     }
   ],
   "historical_notes": [
@@ -175,6 +209,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
       "price": null,
       "ytm": null,

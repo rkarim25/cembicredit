@@ -135,29 +135,44 @@
       "Higher wholesale funding sensitivity and tighter net interest margins weighed on 9M26 net profit (-8.7% YoY).",
       "Historical asset quality legacy in contracting/real estate exposures relative to QNB and QIB."
     ],
-    "background": "Founded in 1979 and listed on the Qatar Stock Exchange, Doha Bank operates corporate, retail, and treasury banking across Qatar with overseas branches in UAE, Kuwait, and India, using Doha Finance Ltd for USD EMTN issuance.",
+    "background": {
+      "business_overview": "Founded in 1979 and listed on the Qatar Stock Exchange, Doha Bank operates corporate, retail, and treasury banking across Qatar with overseas branches in UAE, Kuwait, and India, using Doha Finance Ltd for USD EMTN issuance.",
+      "asset_perimeter": "Qatar / Banks operations (Doha Finance $500m 6.250% Oct-31 (XS3401886752)).",
+      "ownership_governance": "Rated A (Fitch) / A3 Stable (Moody's); disclosures sourced from Doha Bank FY24/FY25 Annual Reports & 9M 2026 QSE Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Net Profit QAR 681m (-8.7% YoY), Loans +16.1% YoY",
-        "impact": "Strong asset/loan expansion (QAR 73.4bn) offset by deposit contraction (QAR 52.2bn) and margin compression."
-      },
-      {
-        "date": "Oct 2026",
-        "driver": "Oct-31 $500m 6.250% Senior EMTN (XS3401886752)",
-        "impact": "Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls."
-      }
+      "Oct 2026 \u2014 9M26 Results: Net Profit QAR 681m (-8.7% YoY), Loans +16.1% YoY: Strong asset/loan expansion (QAR 73.4bn) offset by deposit contraction (QAR 52.2bn) and margin compression.",
+      "Oct 2026 \u2014 Oct-31 $500m 6.250% Senior EMTN (XS3401886752): Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 audited annual report & NPL coverage release",
-        "credit_impact": "Key check on LDR stabilization and provisioning"
+        "credit_impact": "Key check on LDR stabilization and provisioning",
+        "impact": "Key check on LDR stabilization and provisioning"
       },
       {
         "date": "12-Mar-29",
         "event": "Doha Finance $500m 5.25% EMTN maturity (XS2776001880)",
-        "credit_impact": "First major benchmark USD redemption"
+        "credit_impact": "First major benchmark USD redemption",
+        "impact": "First major benchmark USD redemption"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What drove the 2.1% YoY deposit decline in 9M26 alongside 16.1% loan growth, and how will LDR be brought back toward QCB guidance?",
+        "focus_area": "Funding & Liquidity",
+        "relevance": "Wholesale funding dependence"
+      },
+      {
+        "question": "What is the current Stage 2 + Stage 3 NPL and real estate restructuring coverage ratio at 9M26?",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost trajectory"
+      },
+      {
+        "question": "What are the plans for further EMTN issuance vs domestic QAR deposit mobilization in 2027?",
+        "focus_area": "DCM Pipeline",
+        "relevance": "Senior spread technicals"
       }
     ]
   },
@@ -232,6 +247,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A (Fitch) / A3 Stable (Moody's)",
       "price": null,
       "ytm": null,

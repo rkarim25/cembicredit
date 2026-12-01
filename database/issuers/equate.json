@@ -16,7 +16,7 @@
     "model_file": "EQUATE_Petrochemical_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8109-be89-c0eec007f727",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EQUATE_Petrochemical_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -51,6 +51,15 @@
       "observations": {
         "notes": "FY25 rev $3,802m, EBITDA fell 23.3% YoY to $974m, NI $368m amid trough global EG/PE spreads despite full utilization. Moody's affirmed Baa2 in Nov-26 with Outlook revised to Negative."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "EQUATE Group H1 2026 Financial Results",
+      "revenue": 1557.0,
+      "net_profit": 21.0,
+      "observations": "H126 sales fell 17.6% YoY to $1,557m (vs $1,889m H125) on weak petrochemical margins; net profit $21m while distributing $368m dividends to JV parents (PIC/Dow)."
     }
   ],
   "supplementary_data": {
@@ -1055,6 +1064,19 @@
       "ebitda": 1270.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+      "price": 98.2,
+      "ytm": 5.55,
+      "spread_bp": 150,
+      "net_leverage": null,
+      "ebitda": 1270.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1185,6 +1207,7 @@
       "ownership_governance": "Strategic JV of KPC (state) and Dow; $2bn EQUATE Sukuk SPC & EMTN programs."
     },
     "recent_drivers": [
+      "H1 2026 Results: Revenue dropped to $1,557m (vs $1,889m H125) & Net Profit compressed to $21m amid petrochemical trough while paying $368m dividends.",
       "Nov-26: Moody's affirmed Baa2 rating and revised Outlook to Negative from Stable on weak petrochemical margins and leverage pressure.",
       "Nov-26: $1.25bn 4.25% senior unsecured notes (XS1513739760) reached Nov 2026 maturity."
     ],
@@ -1200,9 +1223,33 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for EQUATE Petrochemical."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-12-01",
+    "management_questions": [
+      {
+        "question": "Confirm funding mix used to settle the Nov-2026 $1.25bn 4.25% notes (cash vs RCF vs new issuance).",
+        "focus_area": "Refinancing & Liquidity",
+        "relevance": "Largest single maturity wall in capital structure."
+      },
+      {
+        "question": "What MEG/PE spread assumptions are required to return Net Debt/EBITDA inside Moody's Baa2 tolerance?",
+        "focus_area": "Leverage & Ratings",
+        "relevance": "Nov-26 Negative Outlook creates fallen-angel/downgrade watch."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "H1 2026 Results: Trough Margins ($21m Net Profit) Despite $368m Dividend Payout",
+      "source": "EQUATE Group H1 2026 Disclosure",
+      "status": "Current Living View",
+      "summary": "H126 revenue $1,557m (-17.6% YoY), net profit $21m, dividends $368m \u2014 explains Moody's Negative outlook on Baa2 rating."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 EQUATE Petrochemical",

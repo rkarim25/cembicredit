@@ -136,6 +136,25 @@
         "event": "AT1 Call / Refinancing Strategy",
         "impact": "Determines future Access USD supply and subordinated pricing."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm post-forbearance Stage 2 and Stage 3 NPL ratios as of 3Q26 following the sharp 73.5% drop in provisioning.",
+        "focus_area": "Asset Quality",
+        "relevance": "Fitch flagged post-forbearance credit migration as a key sector risk.",
+        "conviction_trigger": "Stage 3 NPL <4.5% with >100% coverage."
+      },
+      {
+        "question": "Update on CAR trajectory vs the 15% regulatory minimum and FX liquidity coverage post Sep-26 $500m bond payoff.",
+        "focus_area": "Capital & Liquidity",
+        "relevance": "Essential for AT1 coupon and call confidence.",
+        "conviction_trigger": "CAR >18.5%."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_questions": [
@@ -299,6 +318,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B (Fitch) / AA-(nga)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B (Fitch) / AA-(nga)",
       "price": null,
       "ytm": null,

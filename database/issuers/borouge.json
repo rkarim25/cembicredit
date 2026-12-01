@@ -118,6 +118,23 @@
         "event": "FY2026 Combined Audited Results",
         "impact": "Tests synergy capture and post-merger net leverage."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail size and timing of the planned equity raise alongside inaugural USD/EUR GMTN tranches.",
+        "focus_area": "Deleveraging",
+        "relevance": "Essential to reduce ~3.9x leverage toward A- target."
+      },
+      {
+        "question": "Provide standalone 2027 capex and synergy realization targets across Borouge, Borealis, and Nova.",
+        "focus_area": "FCF & Synergies",
+        "relevance": "Drives organic deleveraging."
+      },
+      {
+        "question": "Confirm dividend policy floor during bridge-takeout period.",
+        "focus_area": "Financial Policy",
+        "relevance": "Tests FCF retention for debt reduction."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -204,6 +221,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

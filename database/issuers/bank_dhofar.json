@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "id": "bank_dhofar",
+    "name": "Bank Dhofar S.A.O.G.",
+    "ticker": "BKDB",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+    "tier": "BB",
+    "benchmark_bond": "Bank Dhofar OMR 115.5m 6.75% Perp AT1 (MSX)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_Dhofar_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8119-a3b8-f6633fc84d3c",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Dhofar_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "OMR",
+    "provenance": "Bank Dhofar FY25 Audited Report & 9M 2026 MSX Filings, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Bank Dhofar FY24 Audited MSX Annual Report",
+      "net_profit": 43.61,
+      "observations": "FY24 net profit OMR 43.61m."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Bank Dhofar FY25 Audited MSX Report",
+      "net_profit": 51.05,
+      "observations": "FY25 net profit rose +17.1% YoY to OMR 51.05m."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "Bank Dhofar 9M 2026 MSX Results",
+      "assets": 6080.0,
+      "net_profit": 38.85,
+      "car_pct": 16.72,
+      "cet1_pct": 11.19,
+      "observations": "9M26 net profit after tax OMR 38.85m (+7.86% YoY vs OMR 36.02m 9M25); total assets ~OMR 6.08bn; mid-26 CAR 16.72%, CET1 11.19% (vs 13.5%/9.5% CBO mins)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank Dhofar OMR 115.5m 6.75% Perpetual AT1 Bond",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "OMR",
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.750%",
+      "maturity": "2099-12-31",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "Omani Law",
+      "observation": "Listed on Muscat Stock Exchange; backed by Omani SWF/pension funds"
+    },
+    {
+      "tranche_name": "Bank Dhofar Senior Wholesale & Dhofar Islamic Sukuk Lines",
+      "instrument_type": "Senior Unsecured / Sukuk",
+      "currency": "OMR/USD",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "Floating / Sukuk",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Omani / English Law",
+      "observation": "Domestic funding & Sukuk Al Musharaka"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 200.0,
+    "2030_plus": 300.0,
+    "total_outstanding_usd_m": 750.0,
+    "source": "Bank Dhofar MSX Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBO minimum CET1 9.5% (Bank Dhofar actual 11.19%, +169 bps buffer)",
+    "total_car_floor": "CBO minimum CAR 13.5% (Bank Dhofar actual 16.72%, +322 bps buffer)",
+    "at1_loss_absorption": "OMR 115.5m 6.75% AT1 subject to CBO PONV & discretionary coupon cancellation",
+    "liquidity_ratios": "CBO LCR/NSFR compliant"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBO Repo & GCC Interbank Syndicated Funding Lines",
+    "total_committed_capacity_usd_m": 800.0,
+    "drawn_amount_usd_m": 250.0,
+    "undrawn_available_usd_m": 550.0,
+    "drawn_margin": "CBO / SOFR + 120 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Central Bank of Oman & Regional Syndicate",
+    "rcf_financial_covenants": "CBO CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / Steady Omani Tier-2 Bank Beneficiary of Sovereign Upgrade",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank Dhofar (OMR 6.08bn assets) delivered +17.1% FY25 profit growth (OMR 51.05m) and +7.9% YoY 9M26 PAT (OMR 38.85m), supported by Oman's sovereign upgrades to IG (Moody's Baa3 / Fitch BBB-). Mid-26 CAR stands at 16.72% (CET1 11.19%) reinforced by its OMR 115.5m 6.75% AT1."
+    },
+    "positives": [
+      "Consistent earnings growth (FY25 +17.1%, 9M26 +7.9% YoY) across conventional and Dhofar Islamic banking.",
+      "Solid 16.72% CAR (+322 bps above CBO 13.5% minimum) and 11.19% CET1.",
+      "Oman sovereign IG upgrade (Baa3/BBB-) lowering system funding risk."
+    ],
+    "negatives": [
+      "Domestic Omani credit concentration with sovereign/GRE and real estate exposure.",
+      "Tighter CET1 headroom (11.19% vs 9.5% min) compared with larger GCC peers.",
+      "Competitive margin pressure from larger merged domestic rivals (Bank Muscat, Sohar International)."
+    ],
+    "background": {
+      "business_overview": "Major Omani commercial bank with conventional and Dhofar Islamic banking franchises.",
+      "asset_perimeter": "OMR 6.08bn balance sheet across Oman retail, corporate, and project finance.",
+      "ownership_governance": "Listed on Muscat Stock Exchange (BKDB) with Omani institutional & sovereign-linked backing."
+    },
+    "recent_drivers": [
+      "9M26 MSX Results: Net profit OMR 38.85m (+7.86% YoY), assets ~OMR 6.08bn, CAR 16.72%, CET1 11.19%."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited MSX Annual Report",
+        "impact": "Confirms full-year Stage 3 NPLs and CET1 retention."
+      },
+      {
+        "date": "2027",
+        "event": "Dhofar Islamic Sukuk Programme Utilization",
+        "impact": "Tracks funding diversification."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 9M26 Stage 3 NPL ratio and provisioning coverage across Omani real estate exposures.",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost trajectory"
+      },
+      {
+        "question": "Provide details on Dhofar Islamic Sukuk Al Musharaka issuance pipeline.",
+        "focus_area": "Funding Mix",
+        "relevance": "Wholesale diversification"
+      },
+      {
+        "question": "Clarify first call date and reset spread on OMR 115.5m 6.75% AT1.",
+        "focus_area": "AT1 Buffer",
+        "relevance": "Capital stack"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy & Profitability",
+      "management_target": "CAR >16%, CET1 >11% with steady ROE growth",
+      "current_runrate": "9M26 PAT +7.9% YoY; CAR 16.72% / CET1 11.19%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Bolstered by OMR 115.5m AT1",
+      "last_guided_source": "Bank Dhofar 9M26 MSX",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.bankdhofar.com/investor-relations/",
+    "days_to_earnings": 79
+  },
+  "management_questions": [
+    {
+      "question": "Confirm 9M26 Stage 3 NPL ratio and provisioning coverage across Omani real estate exposures.",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit cost trajectory"
+    },
+    {
+      "question": "Provide details on Dhofar Islamic Sukuk Al Musharaka issuance pipeline.",
+      "focus_area": "Funding Mix",
+      "relevance": "Wholesale diversification"
+    },
+    {
+      "question": "Clarify first call date and reset spread on OMR 115.5m 6.75% AT1.",
+      "focus_area": "AT1 Buffer",
+      "relevance": "Capital stack"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Bank Dhofar S.A.O.G. (9M26 Profit +7.9% & 16.72% CAR)",
+      "source": "Bank Dhofar FY25 Audited Report & 9M 2026 MSX Filings, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 PAT OMR 38.85m (+7.86% YoY), assets OMR 6.08bn, CAR 16.72%, CET1 11.19% after OMR 115.5m 6.75% AT1."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "9M26 Profit +7.9% & 16.72% CAR",
+      "source": "Bank Dhofar 9M26 MSX",
+      "note": "9M26 PAT OMR 38.85m (+7.86% YoY), assets OMR 6.08bn, CAR 16.72%, CET1 11.19% after OMR 115.5m 6.75% AT1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

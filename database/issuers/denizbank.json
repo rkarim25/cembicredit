@@ -99,29 +99,44 @@
       "NPL ratio at 4.4% with 65% Stage 3 provisioning coverage leaves thinner reserve buffer than Akbank/Garanti.",
       "Reliance on private placements and DPR securitizations rather than deep liquid USD benchmark curve."
     ],
-    "background": "Ranked among Turkey's top 10 banks and owned by Dubai's Emirates NBD since 2019, DenizBank holds strong franchises in agriculture, SME, tourism, and corporate banking.",
+    "background": {
+      "business_overview": "Ranked among Turkey's top 10 banks and owned by Dubai's Emirates NBD since 2019, DenizBank holds strong franchises in agriculture, SME, tourism, and corporate banking.",
+      "asset_perimeter": "Turkey / Banks operations (DenizBank 6.500% Nov-29 EMTN (XS2948447086)).",
+      "ownership_governance": "Rated BB- Stable (Fitch, VR bb-); disclosures sourced from DenizBank FY24/FY25 Annual Reports & 9M 2026 BRSA Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Assets >TRY 2.6trn, Net Profit TRY 46.7bn (+15% YoY)",
-        "impact": "Strong loan/deposit momentum (+34%/+27% YTD) and 149.6% LCR."
-      },
-      {
-        "date": "Mar 2026",
-        "driver": "Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-')",
-        "impact": "Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity."
-      }
+      "Nov 2026 \u2014 9M26 Results: Assets >TRY 2.6trn, Net Profit TRY 46.7bn (+15% YoY): Strong loan/deposit momentum (+34%/+27% YTD) and 149.6% LCR.",
+      "Mar 2026 \u2014 Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-'): Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 audited BRSA results & capital buffer rebuild check",
-        "credit_impact": "Monitors CAR cushion above 12% regulatory target"
+        "credit_impact": "Monitors CAR cushion above 12% regulatory target",
+        "impact": "Monitors CAR cushion above 12% regulatory target"
       },
       {
         "date": "29-Nov-29",
         "event": "DenizBank 6.50% EMTN maturity (XS2948447086)",
-        "credit_impact": "Key EMTN redemption"
+        "credit_impact": "Key EMTN redemption",
+        "impact": "Key EMTN redemption"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "With CAR at 14.0% and +34% YTD loan growth, does Emirates NBD plan a Tier 2 or CET1 injection in 2027?",
+        "focus_area": "Capital Headroom",
+        "relevance": "Solvency buffer"
+      },
+      {
+        "question": "Why is Stage 3 NPL coverage at 65% vs 75%-85% at Turkish peer banks?",
+        "focus_area": "Provisioning",
+        "relevance": "Collateral vs reserve adequacy"
+      },
+      {
+        "question": "What is the FX share of the TRY 1.50trn cash loan book?",
+        "focus_area": "FX Credit Risk",
+        "relevance": "Borrower FX mismatch"
       }
     ]
   },
@@ -196,6 +211,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- Stable (Fitch, VR bb-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- Stable (Fitch, VR bb-)",
       "price": null,
       "ytm": null,

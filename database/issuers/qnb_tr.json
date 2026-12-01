@@ -113,29 +113,44 @@
       "115.7% loan-to-deposit ratio (TRY 1,359bn loans vs TRY 1,175bn deposits) relying on money market & institutional lines.",
       "15.4% BRSA CAR sits closer to BDDK thresholds than domestic state/tier-1 peers."
     ],
-    "background": "Formerly Finansbank and acquired by Qatar National Bank in 2016, QNB T\u00fcrkiye is one of Turkey's largest private commercial banks across corporate, SME, retail, and digital (Enpara) banking.",
+    "background": {
+      "business_overview": "Formerly Finansbank and acquired by Qatar National Bank in 2016, QNB T\u00fcrkiye is one of Turkey's largest private commercial banks across corporate, SME, retail, and digital (Enpara) banking.",
+      "asset_perimeter": "Turkey / Banks operations (QNB T\u00fcrkiye $500m 7.250% Senior May-29 (XS2798098310)).",
+      "ownership_governance": "Rated BB- Stable (Fitch); disclosures sourced from QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn",
-        "impact": "Strong core earnings growth absorbed tight TRY liquidity conditions."
-      },
-      {
-        "date": "2026",
-        "driver": "Enpara Operational Spin-off / Digital Banking Scaling",
-        "impact": "Sustains low-cost retail acquisition alongside corporate FX franchise."
-      }
+      "Oct 2026 \u2014 9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn: Strong core earnings growth absorbed tight TRY liquidity conditions.",
+      "2026 \u2014 Enpara Operational Spin-off / Digital Banking Scaling: Sustains low-cost retail acquisition alongside corporate FX franchise."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 BRSA audited consolidated results & CBRT rate-cut NIM tailwind",
-        "credit_impact": "Margin expansion expected as policy rates normalize"
+        "credit_impact": "Margin expansion expected as policy rates normalize",
+        "impact": "Margin expansion expected as policy rates normalize"
       },
       {
         "date": "21-May-29",
         "event": "QNBTR $500m 7.25% Senior Eurobond maturity (XS2798098310)",
-        "credit_impact": "Benchmark senior bullet"
+        "credit_impact": "Benchmark senior bullet",
+        "impact": "Benchmark senior bullet"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is QNB T\u00fcrkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
+        "focus_area": "Capital Quality",
+        "relevance": "BDDK forbearance phase-out"
+      },
+      {
+        "question": "How much parent funding from QNB Qatar sits within the TRY 374bn institutional borrowings?",
+        "focus_area": "Parent Support",
+        "relevance": "FX liquidity resilience"
+      },
+      {
+        "question": "What is the 9M26 Stage 3 NPL and Stage 2 migration trend in SME/credit card books?",
+        "focus_area": "Asset Quality",
+        "relevance": "Cost of risk"
       }
     ]
   },
@@ -210,6 +225,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- Stable (Fitch)",
       "price": null,
       "ytm": null,

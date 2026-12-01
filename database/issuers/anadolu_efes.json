@@ -125,6 +125,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Anadolu Efes."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide Beer Group standalone net debt and cash balance excluding CCI consolidated cash.",
+        "focus_area": "Ring-Fencing & Subordination",
+        "relevance": "HoldCo bondholders rely on Beer Group cash and CCI dividends rather than direct CCI cash."
+      },
+      {
+        "question": "Detail 2027 capex cuts and working capital plans to reverse negative FCF ahead of Jun-28 bond maturity.",
+        "focus_area": "Refinancing",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -242,6 +259,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Negative (Fitch, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Negative (Fitch, Nov-26)",
       "price": null,
       "ytm": null,

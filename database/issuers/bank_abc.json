@@ -121,6 +121,23 @@
         "event": "S&P Annual Bahrain Wholesale Bank Review",
         "impact": "Monitors CAR >16% and Stage 3 NPLs."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm Banco ABC Brasil and Bank ABC Egypt dividend upstreaming capacity and FX translation impact.",
+        "focus_area": "Geographic Mix",
+        "relevance": "Key drivers of HoldCo cash."
+      },
+      {
+        "question": "Detail Stage 3 NPL breakdown and sovereign bond holdings in Egypt/Tunisia.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests ECL buffer adequacy."
+      },
+      {
+        "question": "Outline 2027 GMTN senior and AT1 call/refinancing plans.",
+        "focus_area": "Funding",
+        "relevance": "Drives spread supply."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -207,6 +224,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- Stable (S&P)",
       "price": null,
       "ytm": null,

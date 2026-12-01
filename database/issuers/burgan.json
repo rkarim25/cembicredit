@@ -128,6 +128,23 @@
         "event": "FY2026 Audited Results & Turkey IAS 29 Impact",
         "impact": "Tracks headline earnings recovery and KIPCO dividend upstreaming."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm economics and CBK approval status for calling vs resetting the $500m 2.75% Tier 2 (XS2265369491) at its 5Y reset.",
+        "focus_area": "Call Risk",
+        "relevance": "2.75% coupon vs H15T5Y + margin reset spread."
+      },
+      {
+        "question": "Quantify Turkey IAS 29 net monetary loss in 9M26 vs core Kuwait operating profit.",
+        "focus_area": "Earnings Quality",
+        "relevance": "Explains 9M26 PAT drop from KWD 32m to 22m."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -252,6 +269,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A+ (Fitch) / BBB+ (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A+ (Fitch) / BBB+ (CI)",
       "price": null,
       "ytm": null,

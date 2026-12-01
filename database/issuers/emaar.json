@@ -1092,6 +1092,19 @@
       "ebitda": 5217.8,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ / Baa1",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.51,
+      "ebitda": 5217.8,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1220,6 +1233,32 @@
         "date": "Quarterly",
         "event": "Dubai Residential Price & Off-Plan Presales Prints",
         "impact": "Tests backlog cancellation/instalment collection resilience after Aug-26 price softening."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down the AED 51.2bn ($13.94bn) cash balance between Emaar Properties HoldCo unrestricted cash and Emaar Development RERA escrow accounts.",
+        "focus_area": "Liquidity & Ring-Fencing",
+        "relevance": "Determines true unencumbered cash available at the sukuk guarantor level.",
+        "conviction_trigger": "Confirmation >AED 15bn unrestricted HoldCo cash."
+      },
+      {
+        "question": "What share of the AED 158.8bn backlog has already been collected in cash vs future milestone instalments, and what are current cancellation rates?",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests off-plan counterparty durability if Dubai prices soften further.",
+        "conviction_trigger": "Cancellation rates <2% and >50% cash collected."
+      },
+      {
+        "question": "With Series 3 ($750m) repaid in Sep-26, is any new sukuk issuance planned for 2027-28 or will debt continue running off?",
+        "focus_area": "Refinancing",
+        "relevance": "Signals supply technicals for Series 4 (2029) and Series 5 (2031).",
+        "conviction_trigger": "No net new supply keeps spreads tight."
+      },
+      {
+        "question": "Please clarify the strategic rationale and credit impact of the planned Emaar Development structure/AED 4.4bn special dividend.",
+        "focus_area": "Governance",
+        "relevance": "Ensures HoldCo sukuk holders do not face cash leakage without asset backing.",
+        "conviction_trigger": "Maintained net cash at HoldCo post-dividend."
       }
     ]
   },

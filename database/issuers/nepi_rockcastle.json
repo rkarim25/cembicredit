@@ -1,0 +1,235 @@
+{
+  "metadata": {
+    "id": "nepi_rockcastle",
+    "name": "NEPI Rockcastle N.V.",
+    "ticker": "NRP",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Real Estate",
+    "type": "corporate",
+    "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
+    "tier": "BBB",
+    "benchmark_bond": "NEPI Rockcastle EUR 500m 4.75% 2031 Green Bond (EUR 4bn EMTN)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "NEPI_Rockcastle_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81e6-ae90-e05bd3b5e359",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NEPI_Rockcastle_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "NEPI Rockcastle FY25 Audited Annual Report, 9M 2026 Update & Fitch/S&P Reviews, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "NEPI Rockcastle FY25 Audited Annual Report & Fitch",
+      "revenue": 618.0,
+      "calculated_ebitda": 570.0,
+      "reported_ebitda": 570.0,
+      "ebitda": 570.0,
+      "ebitda_margin_pct": 92.2,
+      "net_debt": 2679.0,
+      "net_leverage": 4.7,
+      "observations": "FY25 NOI EUR 618m (+11.2% YoY), distributable earnings EUR 441m; portfolio EUR 8.2bn+, LTV 32.8%, Net Debt/EBITDA 4.7x; 87% unencumbered assets."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "NEPI Rockcastle 9M 2026 Operational & Financial Update",
+      "revenue": 479.8,
+      "net_leverage": 4.8,
+      "observations": "9M26 NOI EUR 479.8m; occupancy >98%; LTV 32.1%-32.4% (<35% threshold); Net Debt/EBITDA 4.7x-4.9x; priced EUR 500m 4.75% 2031 green bond (>5x oversubscribed at EUR 2.7bn+ orderbook)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "NEPI Rockcastle EUR 500m 4.750% Senior Unsecured Green Bond due 2031",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "4.750%",
+      "maturity": "2031-11-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Dutch Law",
+      "observation": "Issued under EUR 4bn EMTN programme (>5x oversubscribed)"
+    },
+    {
+      "tranche_name": "NEPI Rockcastle Senior Unsecured EMTN Notes (2027-2030 Series)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 2400.0,
+      "coupon": "1.750%-4.250%",
+      "maturity": "2029-10-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "87% unencumbered income-producing asset pool"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 540.0,
+    "2028": 540.0,
+    "2029": 650.0,
+    "2030": 520.0,
+    "2031_plus": 540.0,
+    "total_outstanding_usd_m": 2940.0,
+    "source": "NEPI Rockcastle EMTN & 9M26 Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "EMTN Solvency <=60% LTV (actual 32.1%-32.8%), Unencumbered Assets >=150% unsecured debt (87% unencumbered), ICR >=2.0x",
+    "restricted_payments_covenant": "Board policy LTV <35% ceiling",
+    "change_of_control_put": "101% CoC put on rating downgrade",
+    "negative_pledge": "Strict EMTN negative pledge & secured debt cap"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NEPI Rockcastle Committed EUR Sustainability-Linked RCFs",
+    "total_committed_capacity_usd_m": 750.0,
+    "drawn_amount_usd_m": 100.0,
+    "undrawn_available_usd_m": 650.0,
+    "drawn_margin": "EURIBOR + 135 bps",
+    "undrawn_commitment_fee": "40 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "ING, Erste, Raiffeisen, UniCredit & Citi",
+    "rcf_financial_covenants": "LTV <=55%, ICR >=2.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / Premier CEE Retail REIT With 32.4% LTV & 87% Unencumbered Pool (BBB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "NEPI Rockcastle (BBB+ / Baa2) owns CEE's premier EUR 8.2bn+ shopping center portfolio across Poland, Romania, Hungary, and Bulgaria (>98% occupancy). 9M26 NOI reached EUR 479.8m (following EUR 618m FY25, +11.2% YoY) with LTV at 32.1%-32.4% (<35% cap), Net Debt/EBITDA at 4.7x-4.9x, and 87% unencumbered assets."
+    },
+    "positives": [
+      "Defensive 32.1%-32.4% LTV (below 35% policy cap) and 87% unencumbered prime retail assets.",
+      ">98% portfolio occupancy with inflation-indexed rents driving 9M26 NOI to EUR 479.8m.",
+      "Proven EUR bond access (EUR 500m 4.75% 2031 green bond >5x oversubscribed)."
+    ],
+    "negatives": [
+      "Geographic expansion into Western Europe (Spain) and greenfield development capex.",
+      "Refinancing of low-coupon legacy 2027-2029 EUR bonds at ~4.5%-4.75% resets lifting interest expense.",
+      "High CEE consumer discretionary & retail tenant concentration in Romania and Poland."
+    ],
+    "background": {
+      "business_overview": "CEE's largest listed retail real estate owner, developer, and operator.",
+      "asset_perimeter": "EUR 8.2bn+ dominant regional malls across Romania, Poland, Hungary, Bulgaria, and Western Europe.",
+      "ownership_governance": "Dutch N.V. listed on JSE, Euronext Amsterdam, and A2X."
+    },
+    "recent_drivers": [
+      "9M26 Update & Green Bond: 9M26 NOI EUR 479.8m, LTV 32.1-32.4%, >98% occupancy; priced EUR 500m 4.75% 2031 green bond (5x book)."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Annual Results",
+        "impact": "Confirms full-year NOI, portfolio revaluation yield, and LTV."
+      },
+      {
+        "date": "2027",
+        "event": "2027 EMTN Refinancing & Spain Acquisition Integration",
+        "impact": "Monitors LTV staying below 35% ceiling."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail like-for-like tenant sales growth and OCR sustainability across Romania and Poland in 9M26.",
+        "focus_area": "Tenant Health",
+        "relevance": "Rent reversion power"
+      },
+      {
+        "question": "Quantify total committed development & solar capex and Spanish M&A pipeline for 2027.",
+        "focus_area": "Capex vs LTV",
+        "relevance": "<35% LTV guardrail"
+      },
+      {
+        "question": "Track average cost of debt progression as legacy 1.75%-2.0% bonds roll into ~4.75%.",
+        "focus_area": "ICR Headroom",
+        "relevance": "FFO coverage"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "LTV Ceiling & Occupancy",
+      "management_target": "LTV <35%, occupancy >97%",
+      "current_runrate": "9M26 LTV 32.1%-32.4%, occupancy >98%, Net Debt/EBITDA 4.7x-4.9x",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong rent indexation & EUR 500m green bond",
+      "last_guided_source": "NEPI 9M26 / Fitch",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-23",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "10:00 CET",
+    "ir_webcast_url": "https://nepirockcastle.com/investors/",
+    "days_to_earnings": 84
+  },
+  "management_questions": [
+    {
+      "question": "Detail like-for-like tenant sales growth and OCR sustainability across Romania and Poland in 9M26.",
+      "focus_area": "Tenant Health",
+      "relevance": "Rent reversion power"
+    },
+    {
+      "question": "Quantify total committed development & solar capex and Spanish M&A pipeline for 2027.",
+      "focus_area": "Capex vs LTV",
+      "relevance": "<35% LTV guardrail"
+    },
+    {
+      "question": "Track average cost of debt progression as legacy 1.75%-2.0% bonds roll into ~4.75%.",
+      "focus_area": "ICR Headroom",
+      "relevance": "FFO coverage"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: NEPI Rockcastle N.V. (32.4% LTV & EUR 500m 4.75% Green Bond)",
+      "source": "NEPI Rockcastle FY25 Audited Annual Report, 9M 2026 Update & Fitch/S&P Reviews, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Portfolio EUR 8.2bn+, 9M26 NOI EUR 479.8m, LTV 32.1-32.4%, Net Debt/EBITDA 4.7x-4.9x, 87% unencumbered; EUR 500m 4.75% 2031 green bond."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Real Estate",
+      "topic": "32.4% LTV & EUR 500m 4.75% Green Bond",
+      "source": "NEPI 9M26 / Fitch / S&P",
+      "note": "Portfolio EUR 8.2bn+, 9M26 NOI EUR 479.8m, LTV 32.1-32.4%, Net Debt/EBITDA 4.7x-4.9x, 87% unencumbered; EUR 500m 4.75% 2031 green bond."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "11.0x-13.0x Prime CEE Retail NOI / 60% Portfolio Value",
+    "restructuring_framework": "Dutch / EU Insolvency Framework",
+    "thesis": "CEE's largest prime shopping center REIT (EUR 8.2bn+ portfolio, >98% occupancy) with conservative 32.1-32.8% LTV, 4.7x Net Debt/EBITDA, and 87% unencumbered assets."
+  }
+}

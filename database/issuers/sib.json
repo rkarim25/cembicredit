@@ -136,29 +136,44 @@
       "Substantial single-emirate Sharjah government & real-estate exposure (lower fiscal headroom than Abu Dhabi).",
       "Heavy 2029\u20132030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
     ],
-    "background": "Headquartered in Sharjah and listed on ADX, SIB is a leading UAE Shari'ah-compliant bank offering retail, corporate, and investment banking with $2.0bn in active international sukuk including senior and AT1 tranches.",
+    "background": {
+      "business_overview": "Headquartered in Sharjah and listed on ADX, SIB is a leading UAE Shari'ah-compliant bank offering retail, corporate, and investment banking with $2.0bn in active international sukuk including senior and AT1 tranches.",
+      "asset_perimeter": "UAE / Banks operations (SIB $500m 4.600% Senior Sukuk Nov-30 (XS3220972478)).",
+      "ownership_governance": "Rated BBB+ Stable (Fitch) / A- Negative (S&P); disclosures sourced from Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%",
-        "impact": "Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%."
-      },
-      {
-        "date": "2026",
-        "driver": "Rapid Balance Sheet Expansion Toward AED 100bn Milestone",
-        "impact": "Total assets hit AED 99.7bn on 18.9% Islamic financing expansion."
-      }
+      "Oct 2026 \u2014 9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%: Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%.",
+      "2026 \u2014 Rapid Balance Sheet Expansion Toward AED 100bn Milestone: Total assets hit AED 99.7bn on 18.9% Islamic financing expansion."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 audited ADX results & S&P RAC review",
-        "credit_impact": "Potential outlook stabilization if RAC holds above threshold"
+        "credit_impact": "Potential outlook stabilization if RAC holds above threshold",
+        "impact": "Potential outlook stabilization if RAC holds above threshold"
       },
       {
         "date": "03-Jul-29",
         "event": "SIB $500m 5.25% Senior Sukuk maturity (XS2801337283)",
-        "credit_impact": "Next senior benchmark maturity"
+        "credit_impact": "Next senior benchmark maturity",
+        "impact": "Next senior benchmark maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Does the 19.37% CAR at 9M26 lift S&P's risk-adjusted capital ratio comfortably above the 10% threshold to remove the Negative outlook?",
+        "focus_area": "Ratings & Capital",
+        "relevance": "A- rating preservation"
+      },
+      {
+        "question": "What share of the +18.9% financing surge in 9M26 went to Government of Sharjah GREs vs private UAE real estate?",
+        "focus_area": "Asset Concentration",
+        "relevance": "Sectoral risk"
+      },
+      {
+        "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029\u20132030 sukuk cluster?",
+        "focus_area": "Refinancing",
+        "relevance": "Supply cadence"
       }
     ]
   },
@@ -233,6 +248,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
       "price": null,
       "ytm": null,

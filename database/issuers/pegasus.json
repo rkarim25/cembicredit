@@ -1050,6 +1050,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+      "price": 103.5,
+      "ytm": 7.65,
+      "spread_bp": 360,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1178,6 +1191,25 @@
         "date": "Ongoing",
         "event": "Middle East Route Resumption & Fuel Normalization",
         "impact": "Key driver for Fitch's 6.2x -> 3.8x 2027E deleveraging path."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Disclose 2027 jet fuel hedge percentage/strike and timeline for full Middle East route resumption.",
+        "focus_area": "Fuel & Network",
+        "relevance": "Jet fuel spike drove the 520bp Q3 margin drop.",
+        "conviction_trigger": ">50% hedged at favorable cracks restores 2027 EBITDA."
+      },
+      {
+        "question": "Confirm remaining balance of 9.25% 2026 notes post-tender, RCF covenant headroom, and offshore USD/EUR cash split.",
+        "focus_area": "Liquidity",
+        "relevance": "Ensures no hidden liquidity ring-fencing after 9M net loss.",
+        "conviction_trigger": "Full maturity ladder & >EUR 800m offshore cash."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

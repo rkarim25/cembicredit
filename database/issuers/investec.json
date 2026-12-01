@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "id": "investec",
+    "name": "Investec Group (Investec Ltd / Investec plc)",
+    "ticker": "INVP",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
+    "tier": "BBB",
+    "benchmark_bond": "Investec Senior & Subordinated GBP/ZAR EMTN Notes",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Investec_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81e1-82b8-dda4d297a88b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Investec_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "GBP",
+    "provenance": "Investec FY26 (31-Mar-26) Audited LSE/JSE Annual Report, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "GBP",
+      "source": "Investec FY25 (31-Mar-25) LSE/JSE Comparatives",
+      "nii": 2189.0,
+      "ppop": 920.0,
+      "observations": "FY25 revenue £2,189m, adjusted operating profit £920m; core credit loss ratio 38 bps."
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "GBP",
+      "source": "Investec FY26 (31-Mar-26) Audited LSE/JSE Results",
+      "nii": 2281.0,
+      "loans": 35500.0,
+      "deposits": 44700.0,
+      "ppop": 1075.2,
+      "ldr_pct": 79.4,
+      "cet1_pct": 13.6,
+      "observations": "FY26 (Mar-26) revenue £2,281m (+4.2% YoY), pre-provision adj. op. profit £1,075.2m, adj. op. profit £951m (+3.4%); net core loans £35.5bn, customer deposits £44.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Investec plc / Ltd Senior Unsecured & Tier 2 Subordinated EMTNs",
+      "instrument_type": "Senior & Tier 2 EMTN",
+      "currency": "GBP/ZAR/USD",
+      "amount_outstanding_usd_m": 2200.0,
+      "coupon": "Fixed / SONIA / JIBAR",
+      "maturity": "2030-12-31",
+      "seniority": "Senior / Tier 2",
+      "governing_law": "English / South African Law",
+      "observation": "Backed by £44.7bn deposit base (79% LDR)"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 300.0,
+    "2027": 450.0,
+    "2028": 500.0,
+    "2029": 450.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 2200.0,
+    "source": "Investec FY26 LSE/JSE Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "SARB & PRA minimums (~8.5-9.5%); Investec CET1 13.6% (SA Ltd) / 13.0% (UK plc)",
+    "total_car_floor": "SARB/PRA TCR minimums; substantial Tier 2 & AT1 headroom",
+    "at1_loss_absorption": "Dual-jurisdiction SARB/PRA PONV & CET1 triggers on AT1/Tier 2",
+    "liquidity_ratios": "79.4% LDR; LCR/NSFR comfortably >130%"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SARB / BoE Central Bank Liquidity & Wholesale Committed Lines",
+    "total_committed_capacity_usd_m": 3000.0,
+    "drawn_amount_usd_m": 600.0,
+    "undrawn_available_usd_m": 2400.0,
+    "drawn_margin": "SONIA / Repo + 85 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "Bank of England, SARB & Global Clearing Banks",
+    "rcf_financial_covenants": "PRA & SARB capital/liquidity ratios"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / High-Quality Dual-Listed SA/UK Specialist Bank (13.6% CET1, 36 bps CLR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Investec (dual-listed LSE/JSE) delivered resilient FY26 (Mar-26) results: revenue +4.2% to £2,281m, pre-provision operating profit £1,075.2m, and adjusted operating profit +3.4% to £951m. A 79.4% LDR (£44.7bn deposits vs £35.5bn loans), benign 36 bps credit loss ratio, and 13.0%-13.6% CET1 ratios make it one of South Africa's highest-quality bank credits."
+    },
+    "positives": [
+      "Geographic & currency diversification splitting earnings between UK (Investec plc) and South Africa (Investec Ltd).",
+      "Benign 36 bps credit loss ratio (down from 38 bps) and conservative 79.4% loan-to-deposit ratio.",
+      "Strong CET1 buffers (13.6% SA AIRB / 13.0% UK Standardised) even after £110m buybacks."
+    ],
+    "negatives": [
+      "UK & South African middle-market commercial real estate & private client sensitivity to rate cuts.",
+      "Dual-listed ring-fenced structure separating UK plc and SA Ltd capital pools.",
+      "Ongoing capital returns (buybacks/dividends) moderating excess CET1 build."
+    ],
+    "background": {
+      "business_overview": "Anglo-South African specialist banking and wealth & investment group.",
+      "asset_perimeter": "£35.5bn net core loans and £44.7bn customer deposits across UK/Europe and Southern Africa.",
+      "ownership_governance": "Dual-listed DLC structure on LSE and JSE (Investec plc & Investec Ltd)."
+    },
+    "recent_drivers": [
+      "FY26 Audited Results (Mar-26): Revenue £2,281m (+4.2%), Adj. Op. Profit £951m (+3.4%), CLR 36 bps, CET1 13.6% Ltd / 13.0% plc."
+    ],
+    "catalysts": [
+      {
+        "date": "Nov-26",
+        "event": "H1 FY27 Interim Results (30-Sep-26)",
+        "impact": "Tracks H1 NIM resilience amidst BoE and SARB rate cycles."
+      },
+      {
+        "date": "May-27",
+        "event": "FY 2027 Audited Results",
+        "impact": "Full-year CLR (target 25-45 bps) & buyback cadence."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail UK motor finance / CRE commercial property staging and CLR sensitivity.",
+        "focus_area": "UK Credit Book",
+        "relevance": "CLR 25-45 bps range"
+      },
+      {
+        "question": "Split FY26 operating profit and deposit base between Investec plc (UK) and Investec Ltd (SA).",
+        "focus_area": "Ring-Fencing",
+        "relevance": "Holding company cash flow"
+      },
+      {
+        "question": "Outline 2027 senior & subordinated EMTN issuance plans.",
+        "focus_area": "Wholesale Funding",
+        "relevance": "Debt rollover"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Through-the-Cycle CLR & Capital",
+      "management_target": "CLR 25-45 bps; CET1 >12.0%",
+      "current_runrate": "FY26 CLR 36 bps; CET1 13.6% Ltd / 13.0% plc",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong credit discipline across UK & SA",
+      "last_guided_source": "Investec FY26 LSE/JSE",
+      "last_verified_period": "2026A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-05-20",
+    "period_reporting": "FY 2027",
+    "confirmation_status": "Estimated",
+    "call_time": "09:00 London",
+    "ir_webcast_url": "https://www.investec.com/en_za/welcome-to-investec/about-us/investor-relations.html",
+    "days_to_earnings": 170
+  },
+  "management_questions": [
+    {
+      "question": "Detail UK motor finance / CRE commercial property staging and CLR sensitivity.",
+      "focus_area": "UK Credit Book",
+      "relevance": "CLR 25-45 bps range"
+    },
+    {
+      "question": "Split FY26 operating profit and deposit base between Investec plc (UK) and Investec Ltd (SA).",
+      "focus_area": "Ring-Fencing",
+      "relevance": "Holding company cash flow"
+    },
+    {
+      "question": "Outline 2027 senior & subordinated EMTN issuance plans.",
+      "focus_area": "Wholesale Funding",
+      "relevance": "Debt rollover"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Investec Group (Investec Ltd / Investec plc) (FY26 £951m Profit & 13.6%/13.0% CET1)",
+      "source": "Investec FY26 (31-Mar-26) Audited LSE/JSE Annual Report, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY26 rev £2,281m (+4.2%), adj. op. profit £951m (+3.4%), loans £35.5bn, deposits £44.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "FY26 £951m Profit & 13.6%/13.0% CET1",
+      "source": "Investec FY26 LSE/JSE",
+      "note": "FY26 rev £2,281m (+4.2%), adj. op. profit £951m (+3.4%), loans £35.5bn, deposits £44.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

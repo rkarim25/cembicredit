@@ -99,19 +99,43 @@
       "Domestic Israeli geopolitical and macro exposure.",
       "Funding/bonds primarily ILS domestic rather than USD Eurobonds."
     ],
-    "background": "Israel's fifth-largest banking group, listed on TASE and controlled by the Bino-Liberman group, specializing in capital markets, private banking, and commercial lending.",
+    "background": {
+      "business_overview": "Israel's fifth-largest banking group, listed on TASE and controlled by the Bino-Liberman group, specializing in capital markets, private banking, and commercial lending.",
+      "asset_perimeter": "Israel / Banks operations (FIBI Domestic Tier 2 / Capital Notes & NIS 172bn Credit Book).",
+      "ownership_governance": "Rated A / A2 (Israel's 5th-Largest Banking Group); disclosures sourced from FIBI 9M 2026 TASE Financial Statements & Investor Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Credit ILS 172.4bn (+21.9%), PAT ILS 1.57bn (-10.1%)",
-        "impact": "Strong volume expansion partially offset rate cuts and special bank levy."
-      }
+      "Nov 2026 \u2014 9M26 Results: Credit ILS 172.4bn (+21.9%), PAT ILS 1.57bn (-10.1%): Strong volume expansion partially offset rate cuts and special bank levy."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 Audited TASE Results",
-        "credit_impact": "Confirms full-year CET1 and special bank levy impact."
+        "credit_impact": "Confirms full-year CET1 and special bank levy impact.",
+        "impact": "Confirms full-year CET1 and special bank levy impact."
+      },
+      {
+        "date": "2027-03-10",
+        "event": "The First International Bank of Israel Ltd. (FIBI) FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 CET1 and Total CAR ratios after +21.9% RWA/credit expansion.",
+        "focus_area": "Capital Buffers",
+        "relevance": "Dividend payout headroom"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for The First International Bank of Israel Ltd. (FIBI).",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
+      },
+      {
+        "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+        "focus_area": "Funding & Capital",
+        "relevance": "Refinancing & CET1 buffer"
       }
     ]
   },
@@ -139,6 +163,16 @@
       "question": "Detail 9M26 CET1 and Total CAR ratios after +21.9% RWA/credit expansion.",
       "focus_area": "Capital Buffers",
       "relevance": "Dividend payout headroom"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for The First International Bank of Israel Ltd. (FIBI).",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
+    },
+    {
+      "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+      "focus_area": "Funding & Capital",
+      "relevance": "Refinancing & CET1 buffer"
     }
   ],
   "historical_notes": [
@@ -163,6 +197,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
       "price": null,
       "ytm": null,

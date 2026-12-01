@@ -1067,6 +1067,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
+      "price": 98.0,
+      "ytm": 9.85,
+      "spread_bp": 550,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1212,7 +1225,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Tharisa plc."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Detail exact escrow release conditions and total remaining capex to first ore at Karo Platinum.",
+        "focus_area": "Project Execution",
+        "relevance": "Determines whether $300m bond fully funds Karo."
+      },
+      {
+        "question": "Provide multi-year capex profile for the Tharisa South Africa underground transition.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Tests standalone FCF coverage of 11% coupon."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

@@ -110,6 +110,23 @@
         "event": "1-Year Window to Jun-2028 $500m Eurobond",
         "impact": "Triggers refinancing preparation."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2026-2027 maintenance capex floor now that the mainline modernization project is complete.",
+        "focus_area": "FCF Inflection",
+        "relevance": "Drives deleveraging before Jun-28 maturity."
+      },
+      {
+        "question": "Detail Middle Corridor container & oil transit volume split and tariff indexation in USD vs GEL.",
+        "focus_area": "FX & Volumes",
+        "relevance": "Matches $500m USD debt service."
+      },
+      {
+        "question": "Outline Jun-2028 $500m Eurobond refinancing plan (green tap vs DFI/IFI loans).",
+        "focus_area": "Refinancing",
+        "relevance": "Jun-28 bullet approaches mid-2027."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -209,6 +226,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- (S&P/Fitch)",
       "price": null,
       "ytm": null,

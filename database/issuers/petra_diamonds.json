@@ -16,7 +16,7 @@
     "model_file": "Petra_Diamonds_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petra_Diamonds_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Petra Diamonds FY25/FY26 Reports, S&P SD Action (Jul-26) & Nov-26 LSE Suspension; quotes await [BBG]",
@@ -49,6 +49,15 @@
       "observations": {
         "notes": "FY26 (ended Jun-26) rev ~$206m, net debt climbed to $322m (from $284m at Dec-25 / H126 EBITDA $26m). Finsch mine placed in business rescue; S&P cut to SD in Jul-26 on interest deferral to Jan-27; LSE shares suspended Nov-26 over audit delay."
       }
+    },
+    {
+      "period": "Q1_FY27",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Petra Diamonds Q1 FY27 (30-Sep-26) Operational & Liquidity Update (Nov-26)",
+      "cash": 7.0,
+      "net_debt": 348.0,
+      "observations": "At 30-Sep-26 consolidated net debt reached $348m with unrestricted cash down to $7m and RCFs fully drawn; CEO Vivek Gadodia resigned late Nov-26 amid FCA suspension & Cullinan strategic review."
     }
   ],
   "capital_structure_tranches": [
@@ -80,7 +89,7 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline",
       "target_price": null,
@@ -105,11 +114,8 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
-      {
-        "date": "25 Nov 2026",
-        "driver": "CEO Resignation Notice & $20m Offtake / 12M Lender Forbearance",
-        "impact": "Buys runway for strategic review amidst ~$348m net debt and FCA trading suspension."
-      },
+      "Late-Nov-26 Liquidity Crisis: 30-Sep-26 net debt reached $348m with unrestricted cash at $7m and RCFs fully drawn; CEO Vivek Gadodia stepped down amid strategic review & Cullinan offtake talks.",
+      "25 Nov 2026 \u2014 CEO Resignation Notice & $20m Offtake / 12M Lender Forbearance: Buys runway for strategic review amidst ~$348m net debt and FCA trading suspension.",
       "Nov-26: CEO Vivek Gadodia resigned to focus exclusively on the strategic review (including potential Cullinan mine sale) alongside $20m Cullinan advance-payment offtake, 12m lender extension, and LSE share suspension.",
       "Nov-26: LSE shares suspended on delayed FY26 accounts; CEO resigned; secured $20m Cullinan offtake & 12m senior extension.",
       "Nov-26: LSE trading suspended on delayed FY26 audit; Jun-26 net debt $322m; Finsch in business rescue.",
@@ -125,6 +131,23 @@
         "date": "2027-01-15",
         "event": "FY 2026 Audited (Delayed)",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Petra Diamonds."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Clarify Jan-2027 deferred interest cure plan, RCF lender standstill terms, and Finsch business rescue ring-fencing.",
+        "focus_area": "Restructuring & Liquidity",
+        "relevance": "Immediate binary trigger for 2L noteholders."
+      },
+      {
+        "question": "Confirm expected release date for audited FY2026 accounts and going-concern qualification.",
+        "focus_area": "Governance & Audit",
+        "relevance": "Required to lift Nov-26 LSE suspension."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },
@@ -265,6 +288,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -278,10 +314,17 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-01",
+      "title": "Q1 FY27 Liquidity Crunch: $348m Net Debt, $7m Cash & CEO Exit",
+      "source": "Petra Diamonds / Miningmx / IDEX (Late-Nov 2026)",
+      "status": "Current Living View",
+      "summary": "Consolidated net debt hit $348m at 30-Sep-26 against $7m unrestricted cash and fully drawn RCFs; CEO Vivek Gadodia resigned in late Nov-26 during strategic review."
+    },
+    {
       "date": "2026-11-30",
       "title": "Nov-26 Distressed Governance & Liquidity Update: FCA Suspension, CEO Exit & $20m Offtake",
       "source": "Official Filings & Late-Nov-26 Market Disclosures",
-      "status": "Current Living View",
+      "status": "Archived / Previous Note Run: 2026-11-30",
       "summary": "2-Nov-26 FCA suspended LSE trading (missed FY26 report deadline); 25-Nov-26 CEO Vivek Gadodia gave resignation notice; secured $20m Cullinan advance offtake + 12m senior secured debt forbearance (~$348m net debt; Finsch business rescue)."
     },
     {

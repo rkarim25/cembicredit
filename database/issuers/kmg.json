@@ -1074,6 +1074,19 @@
       "ebitda": 2001000.0,
       "fcf": 1199000.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
+      "price": 88.5,
+      "ytm": 6.75,
+      "spread_bp": 270,
+      "net_leverage": 0.58,
+      "ebitda": 2001000.0,
+      "fcf": 1199000.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1220,6 +1233,25 @@
         "date": "Ongoing",
         "event": "CPC Pipeline Throughput Stability",
         "impact": "Single largest operational swing factor for Kazakh export volumes."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm tenor, coupon, liquidity, and net-debt treatment of the Samruk-Kazyna coupon bonds purchased in 1H26.",
+        "focus_area": "Parent Exposure",
+        "relevance": "Clarifies whether KZT 983bn net debt reflects illiquid parent funding.",
+        "conviction_trigger": "Liquid marketability and no further parent cash drain."
+      },
+      {
+        "question": "Update H2-26/2027 production guidance post-CPC disruption and expected 2027 Tengizchevroil dividends.",
+        "focus_area": "Cash Flow & Volumes",
+        "relevance": "Tests FCF resilience at $70-75 Brent.",
+        "conviction_trigger": "Full recovery to >=96mt and higher TCO distributions."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

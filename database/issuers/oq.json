@@ -1071,6 +1071,19 @@
       "ebitda": 1100.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P / Fitch)",
+      "price": 99.5,
+      "ytm": 5.9,
+      "spread_bp": 185,
+      "net_leverage": null,
+      "ebitda": 1100.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1217,7 +1230,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for OQ SAOC."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Confirm Duqm Refinery (OQ8) standalone cash generation and any parent support/guarantee obligations in 2026.",
+        "focus_area": "JV Risk",
+        "relevance": "Key off-balance-sheet / contingent liability focus."
+      },
+      {
+        "question": "Provide latest parent/consolidated net leverage vs the 2.0x-2.5x financial policy ceiling.",
+        "focus_area": "Leverage",
+        "relevance": "Anchors standalone credit profile beneath BBB- sovereign uplift."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

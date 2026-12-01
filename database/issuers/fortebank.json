@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "id": "fortebank",
+    "name": "ForteBank JSC",
+    "ticker": "ASBN",
+    "country": "Kazakhstan",
+    "region": "Central Asia",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+    "tier": "BB",
+    "benchmark_bond": "ForteBank $400m 7.75% Feb-30 Senior (XS2985300156) & $400m 9.75% AT1",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ForteBank_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81e6-a2ba-e4a969c00512",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ForteBank_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KZT",
+    "provenance": "ForteBank FY25 Audited Report, 2025 Bond Prospectuses & Fitch BB Review (2026), read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "ForteBank FY24 Audited IFRS Report",
+      "assets": 4094000.0,
+      "net_profit": 160300.0,
+      "observations": "FY24 net profit KZT 160.3bn; pre-Home Credit Bank acquisition baseline."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "ForteBank FY25 Audited Report & Fitch BB Review",
+      "assets": 6100000.0,
+      "nii": 313900.0,
+      "net_profit": 191000.0,
+      "equity": 775000.0,
+      "roe_pct": 32.9,
+      "npl_pct": 4.7,
+      "car_pct": 21.4,
+      "cet1_pct": 15.5,
+      "observations": "FY25 assets +49% YoY to KZT 6.1trn (Home Credit Bank KZ acquisition); NII KZT 313.9bn (+19.5%); record PAT KZT 191.0bn (ROE 32.9%); NPL 4.7% (86-90% coverage); Tier 1 ~15.5%, CAR k2 ~21.4%; retained 100% FY25 profit + KZT 46.1bn 2026 capital injection."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ForteBank $400m 7.750% Senior Eurobond due Feb-30",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "7.750%",
+      "maturity": "2030-02-03",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS2985300156 (Reg S) / US34955XAB73 (144A)"
+    },
+    {
+      "tranche_name": "ForteBank $400m 9.750% Perpetual Subordinated AT1",
+      "instrument_type": "Additional Tier 1 Perpetual",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "9.750%",
+      "maturity": "2099-12-31",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "English Law",
+      "observation": "XS3218687625; listed AIX & Vienna MTF"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 400.0,
+    "2031_plus": 400.0,
+    "total_outstanding_usd_m": 800.0,
+    "source": "ForteBank AIX / Vienna MTF Bond Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "NBK minimum k1-1/Tier 1 >=7.5%/8.5% (ForteBank actual Tier 1 ~15.5%)",
+    "total_car_floor": "NBK minimum k2 CAR 12.0% (ForteBank actual 21.4%-23.7%)",
+    "at1_loss_absorption": "XS3218687625 PONV & CET1 trigger write-down with discretionary non-cumulative coupons",
+    "liquidity_ratios": "NBK LCR/NSFR compliant; ~10% KZ banking market share"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBK Repo & International Correspondent Liquidity Lines",
+    "total_committed_capacity_usd_m": 900.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 700.0,
+    "drawn_margin": "NBK Base / SOFR + 175 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "National Bank of Kazakhstan & International Correspondents",
+    "rcf_financial_covenants": "NBK k1/k2 capital compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Constructive / High-ROE Kazakh Consolidator With Strong Capital Buffers (BB/Ba1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "ForteBank (Fitch BB Stable / Moody's Ba1) scaled assets +49% YoY to KZT 6.1trn (~10% KZ market share) via organic growth and acquiring Home Credit Bank Kazakhstan, delivering record FY25 PAT of KZT 191.0bn (32.9% ROE). Retaining 100% of FY25 earnings plus a KZT 46.1bn equity raise and $400m 9.75% AT1 (XS3218687625) underpin a 21.4% CAR."
+    },
+    "positives": [
+      "Exceptional FY25 profitability (PAT KZT 191.0bn, ROE 32.9%) and 100% earnings retention + KZT 46.1bn equity raise.",
+      "Strong capital ratios (CAR k2 21.4%+, Tier 1 ~15.5%) bolstered by $400m AT1 issuance.",
+      "Expanded retail/digital scale post-Home Credit Bank acquisition (~10% KZ deposit/loan share)."
+    ],
+    "negatives": [
+      "Integration execution and higher retail unsecured credit risk from Home Credit Bank portfolio.",
+      "NPLs at 4.7% (though 86-90% provisioned) exposed to Kazakhstan retail rate sensitivity.",
+      "USD funding obligations ($800m across 2030 senior & perp AT1) requiring FX hedging discipline."
+    ],
+    "background": {
+      "business_overview": "Top-tier Kazakhstan universal commercial & retail bank (~10% system share).",
+      "asset_perimeter": "KZT 6.1trn assets across corporate, SME, and retail/consumer (incl. Home Credit Bank Kazakhstan).",
+      "ownership_governance": "Privately controlled (Bulat Utemuratov majority shareholder); listed on KASE/AIX."
+    },
+    "recent_drivers": [
+      "FY25 Results & 2026 Capital Actions: Assets KZT 6.1trn (+49%), PAT KZT 191bn (32.9% ROE), 100% earnings retained + KZT 46.1bn share issue."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited Consolidated IFRS Results",
+        "impact": "First full-year consolidation of Home Credit Bank KZ & post-merger CoR."
+      },
+      {
+        "date": "03-Feb-30",
+        "event": "$400m 7.75% Senior Eurobond Maturity (XS2985300156)",
+        "impact": "Primary international senior debt maturity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail cost of risk and NPL migration on the acquired Home Credit Bank consumer book in 2026.",
+        "focus_area": "Integration Credit Risk",
+        "relevance": "Provisioning drag"
+      },
+      {
+        "question": "Confirm first call date and reset spread terms on $400m 9.75% AT1 (XS3218687625).",
+        "focus_area": "AT1 Structure",
+        "relevance": "Call economics"
+      },
+      {
+        "question": "Quantify net open USD position against $800m international senior & AT1 bonds.",
+        "focus_area": "FX Hedging",
+        "relevance": "Tenge volatility"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Merger Capital & Integration",
+      "management_target": "CAR >18%, ROE >25% post-Home Credit integration",
+      "current_runrate": "FY25 CAR 21.4%, ROE 32.9%",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "Full FY25 profit retention + KZT 46.1bn equity boost",
+      "last_guided_source": "ForteBank 2026 Disclosures",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://forte.kz/en/investors",
+    "days_to_earnings": 104
+  },
+  "management_questions": [
+    {
+      "question": "Detail cost of risk and NPL migration on the acquired Home Credit Bank consumer book in 2026.",
+      "focus_area": "Integration Credit Risk",
+      "relevance": "Provisioning drag"
+    },
+    {
+      "question": "Confirm first call date and reset spread terms on $400m 9.75% AT1 (XS3218687625).",
+      "focus_area": "AT1 Structure",
+      "relevance": "Call economics"
+    },
+    {
+      "question": "Quantify net open USD position against $800m international senior & AT1 bonds.",
+      "focus_area": "FX Hedging",
+      "relevance": "Tenge volatility"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: ForteBank JSC (Home Credit M&A & $800m Eurobonds)",
+      "source": "ForteBank FY25 Audited Report, 2025 Bond Prospectuses & Fitch BB Review (2026), read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Assets +49% to KZT 6.1trn, ROE 32.9%, CAR 21.4% after retaining 100% FY25 profit + KZT 46.1bn capital raise; $400m 7.75% 2030 & $400m 9.75% AT1."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "Home Credit M&A & $800m Eurobonds",
+      "source": "ForteBank FY25 / AIX / Fitch",
+      "note": "Assets +49% to KZT 6.1trn, ROE 32.9%, CAR 21.4% after retaining 100% FY25 profit + KZT 46.1bn capital raise; $400m 7.75% 2030 & $400m 9.75% AT1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

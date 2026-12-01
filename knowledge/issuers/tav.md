@@ -4,7 +4,7 @@ _Page created 30-Nov-26 from `database/issuers/tav.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ / Baa3 (Groupe ADP Subsidiary).
 

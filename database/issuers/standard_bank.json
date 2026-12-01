@@ -1066,6 +1066,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
+      "price": 98.0,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1193,7 +1206,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Standard Bank Group."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Confirm Africa Regions percentage contribution to H1 2026 headline earnings and FX repatriation backlog.",
+        "focus_area": "Regional Risk",
+        "relevance": "Key source of earnings growth and FX risk."
+      },
+      {
+        "question": "Indicate appetite for USD Tier 2 / senior EMTN issuance under the updated $4bn programme.",
+        "focus_area": "Debt Supply",
+        "relevance": "Direct driver of secondary curve technicals."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
+    ]
   },
   "historical_notes": [
     {

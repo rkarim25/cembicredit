@@ -361,7 +361,11 @@
       "Subordinated Senior Unsecured Position: Bondholders ($300M AVIASG 2029) are senior unsecured, subordinated to \u20ac420M of leases and \u20ac252M of secured bank debt.",
       "Industry Overhang & Geopolitical Shock: Sensitivity to Middle East airspace disruption and high aviation fuel costs, evidenced by the bond's drop to 75pt earlier this year."
     ],
-    "background": "Avia Solutions Group (ASG) PLC is the world's largest ACMI (Aircraft, Crew, Maintenance, Insurance) provider, headquartered in Dublin and led by Gediminas Ziemelis. In addition to ACMI passenger and cargo wet-leasing, ASG is a market leader in MRO aircraft maintenance (FL Technics) and ground handling (BGS).",
+    "background": {
+      "business_overview": "Avia Solutions Group (ASG) PLC is the world's largest ACMI (Aircraft, Crew, Maintenance, Insurance) provider, headquartered in Dublin and led by Gediminas Ziemelis. In addition to ACMI passenger and cargo wet-leasing, ASG is a market leader in MRO aircraft maintenance (FL Technics) and ground handling (BGS).",
+      "asset_perimeter": "Ireland / Transportation operations (AVIASG 9.750% 2029 (US00217AAB26 / XS2815876920)).",
+      "ownership_governance": "Rated BB- (S&P) / BB (Fitch); disclosures sourced from financials reconciled to the Cognitive Credit workbook (EUR)."
+    },
     "recent_drivers": "AVIASG 29s experienced high volatility in 2026, dropping from ~95pt in Feb to ~75pt during Middle East escalation, before rebounding to ~87pt (~16% yield) on summer demand recovery, fleet lease reductions, and \u20ac48M asset disposals boosting cash to \u20ac168M.",
     "catalysts": [
       "Completion of ACMI Fleet Rightsizing (YE2026): Fleet reaches ~95 aircraft, cutting monthly lease payments below \u20ac10M and arresting segment EBITDA-L burn.",
@@ -1491,6 +1495,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- (S&P) / BB (Fitch)",
+      "price": 87.0,
+      "ytm": 16.0,
+      "spread_bp": 1120,
+      "net_leverage": 4.69,
+      "ebitda": 322.9,
+      "fcf": -189.2,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- (S&P) / BB (Fitch)",
       "price": 87.0,
       "ytm": 16.0,

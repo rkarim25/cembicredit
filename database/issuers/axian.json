@@ -145,19 +145,43 @@
       "Frontier African FX convertibility & sovereign risk across Madagascar, Tanzania, Togo, Senegal.",
       "Structural subordination to OpCo bank/DFI debt and tower lease liabilities."
     ],
-    "background": "Pan-African telecommunications and digital services group operating in Tanzania, Madagascar, Togo, Senegal, Comoros, Uganda, Kenya, and DRC under the Yas / Mixx brands.",
+    "background": {
+      "business_overview": "Pan-African telecommunications and digital services group operating in Tanzania, Madagascar, Togo, Senegal, Comoros, Uganda, Kenya, and DRC under the Yas / Mixx brands.",
+      "asset_perimeter": "Pan-Africa / TMT operations (Axian $600m 7.250% 2030 Senior Notes (XS3107112503)).",
+      "ownership_governance": "Rated B+ Stable (S&P / Fitch); disclosures sourced from Axian Telecom FY24/FY25 Audited Reports & 9M 2026 Results, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Rev $1,505m (+23%), Adj. EBITDA $626m (+20%), Lev 2.1x",
-        "impact": "Cash nearly doubled to $294.6m (USD/EUR heavy) strengthening 2027 liquidity."
-      }
+      "Nov 2026 \u2014 9M26 Results: Rev $1,505m (+23%), Adj. EBITDA $626m (+20%), Lev 2.1x: Cash nearly doubled to $294.6m (USD/EUR heavy) strengthening 2027 liquidity."
     ],
     "catalysts": [
       {
         "date": "16-Feb-27",
         "event": "Axian $420m 7.375% Senior Notes Maturity (XS2445185916)",
-        "credit_impact": "Key near-term redemption / tap test"
+        "credit_impact": "Key near-term redemption / tap test",
+        "impact": "Key near-term redemption / tap test"
+      },
+      {
+        "date": "2027-03-30",
+        "event": "Axian Telecom FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm funding mix (cash vs RCF/tap) for the remaining Feb-27 $420m notes (XS2445185916).",
+        "focus_area": "Refinancing",
+        "relevance": "Immediate Feb-27 maturity"
+      },
+      {
+        "question": "Detail USD/EUR cash repatriation timeline from Tanzania and Madagascar OpCos.",
+        "focus_area": "Cash Upstream",
+        "relevance": "HoldCo debt service"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Axian Telecom.",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
       }
     ]
   },
@@ -190,6 +214,11 @@
       "question": "Detail USD/EUR cash repatriation timeline from Tanzania and Madagascar OpCos.",
       "focus_area": "Cash Upstream",
       "relevance": "HoldCo debt service"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Axian Telecom.",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
     }
   ],
   "historical_notes": [
@@ -214,6 +243,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B+ Stable (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.25,
+      "ebitda": 629.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B+ Stable (S&P / Fitch)",
       "price": null,
       "ytm": null,

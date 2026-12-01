@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "id": "enerjisa",
+    "name": "Enerjisa Enerji A.Ş.",
+    "ticker": "ENJSA",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Utilities",
+    "type": "corporate",
+    "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
+    "tier": "BB",
+    "benchmark_bond": "Enerjisa Local & DFI/EBRD Distribution Capex Facilities (1.1x Leverage)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Enerjisa_Enerji_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81d6-8380-c11b87b5c111",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Enerjisa_Enerji_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "TRY",
+    "provenance": "Enerjisa Enerji FY25 Audited KAP & 9M 2026 Results, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Enerjisa FY25 Audited KAP Report",
+      "calculated_ebitda": 58000.0,
+      "reported_ebitda": 58000.0,
+      "ebitda": 58000.0,
+      "net_leverage": 1.1,
+      "net_profit": 9500.0,
+      "observations": "FY25 operational earnings TRY 58bn (+8% YoY real), underlying net income TRY 9.5bn (+73% YoY real), RAB +42% to ~TRY 84bn, Net Debt/LTM Op. Earnings 1.1x; 5th Reg Period WACC raised from 12.30% to 13.49%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Enerjisa 9M 2026 KAP Financial Results",
+      "calculated_ebitda": 62100.0,
+      "reported_ebitda": 62100.0,
+      "ebitda": 62100.0,
+      "net_profit": 11600.0,
+      "net_leverage": 1.1,
+      "observations": "9M26 real operational earnings +12% YoY to TRY 62.1bn, underlying net income +58% YoY to TRY 11.6bn, tracking upper end of FY26 TRY 80-85bn guidance."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Enerjisa EBRD / DFI & Turkish TLREF Distribution Facilities",
+      "instrument_type": "Senior Unsecured Term Debt & Bonds",
+      "currency": "TRY/EUR",
+      "amount_outstanding_usd_m": 1850.0,
+      "coupon": "TLREF / Fixed TRY",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish Law",
+      "observation": "Low 1.1x Net Debt/Op. Earnings backed by TRY 84bn RAB"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 350.0,
+    "2027": 450.0,
+    "2028": 450.0,
+    "2029": 400.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 1850.0,
+    "source": "Enerjisa FY25/9M26 KAP Filings"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank/DFI Net Debt/Op. Earnings <3.0x (actual 1.1x)",
+    "restricted_payments_covenant": "Dividend payout aligned with FCF after regulated grid capex",
+    "change_of_control_put": "Sabancı Holding & E.ON SE joint control provisions",
+    "negative_pledge": "Senior unsecured pari passu negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Enerjisa Committed TRY & EBRD Liquidity Lines",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 400.0,
+    "drawn_margin": "TLREF + 175 bps",
+    "undrawn_commitment_fee": "40 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "EBRD, IFC & Turkish Tier-1 Banks",
+    "rcf_financial_covenants": "Net Leverage <=3.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / Defensive Turkish Regulated Utility JV (1.1x Leverage, 13.49% WACC)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Enerjisa Enerji (40% Sabancı / 40% E.ON) is Turkey's #1 electricity distributor and retailer (TRY 84bn RAB). Under the 5th Regulatory Period (WACC lifted to 13.49%), 9M26 real operational earnings jumped +12% YoY to TRY 62.1bn and underlying net income surged +58% to TRY 11.6bn while holding leverage at just 1.1x."
+    },
+    "positives": [
+      "Regulated monopoly distribution cash flows with 13.49% real WACC and +42% RAB growth to TRY 84bn.",
+      "Conservative 1.1x Net Debt/Operational Earnings despite heavy grid modernization capex.",
+      "Blue-chip 40%/40% joint sponsorship from Sabancı Holding and Germany's E.ON SE."
+    ],
+    "negatives": [
+      "High Turkish interest rates lifting working capital financing costs on short-term TRY debt.",
+      "Regulatory timing lag between capex deployment and EMRA tariff true-up collections.",
+      "Mostly domestic TRY debt market funding (limited USD Eurobond liquidity)."
+    ],
+    "background": {
+      "business_overview": "Turkey's largest electricity distribution (Başkent, Ayedaş, Toroslar) & retail supply company.",
+      "asset_perimeter": "TRY 84bn Regulated Asset Base serving >22m people + Eşarj EV charging network.",
+      "ownership_governance": "40% Sabancı Holding, 40% E.ON SE, 20% free float on BIST (ENJSA)."
+    },
+    "recent_drivers": [
+      "9M26 KAP Results: Operational earnings TRY 62.1bn (+12% real), UNI TRY 11.6bn (+58% real), tracking top end of TRY 80-85bn guidance at 1.1x leverage."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited KAP Results & 2027 Guidance",
+        "impact": "Confirms upper-end TRY 80-85bn operational earnings & RAB >TRY 100bn."
+      },
+      {
+        "date": "2027",
+        "event": "5th Regulatory Period Grid Capex & Potential EUR/USD Bond Debut",
+        "impact": "Monitors international debt capital markets diversification."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 free cash flow after regulated grid capex and working capital true-ups.",
+        "focus_area": "FCF & Tariff Lag",
+        "relevance": "Debt funding needs"
+      },
+      {
+        "question": "Confirm average maturity and fixed/floating mix of short-term TRY debt.",
+        "focus_area": "Rate Sensitivity",
+        "relevance": "Interest expense trajectory"
+      },
+      {
+        "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabancı/E.ON sponsorship.",
+        "focus_area": "DCM Supply",
+        "relevance": "CEMBI eligibility"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY26 Operational Earnings & Leverage",
+      "management_target": "FY26 Op. Earnings TRY 80-85bn; Net Debt/Op. Earnings ~1.1x-1.5x",
+      "current_runrate": "9M26 TRY 62.1bn (+12% YoY); 1.1x leverage",
+      "tracking_status": "On Track",
+      "variance_analysis": "5th Reg Period 13.49% WACC boost",
+      "last_guided_source": "Enerjisa 9M26 KAP",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-03",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "17:30 Istanbul",
+    "ir_webcast_url": "https://www.enerjisainvestorrelations.com/en/",
+    "days_to_earnings": 92
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 free cash flow after regulated grid capex and working capital true-ups.",
+      "focus_area": "FCF & Tariff Lag",
+      "relevance": "Debt funding needs"
+    },
+    {
+      "question": "Confirm average maturity and fixed/floating mix of short-term TRY debt.",
+      "focus_area": "Rate Sensitivity",
+      "relevance": "Interest expense trajectory"
+    },
+    {
+      "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabancı/E.ON sponsorship.",
+      "focus_area": "DCM Supply",
+      "relevance": "CEMBI eligibility"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Enerjisa Enerji A.Ş. (9M26 Op. Earnings +12% & 1.1x Leverage)",
+      "source": "Enerjisa Enerji FY25 Audited KAP & 9M 2026 Results, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Utilities",
+      "topic": "9M26 Op. Earnings +12% & 1.1x Leverage",
+      "source": "Enerjisa FY25/9M26 KAP",
+      "note": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 80.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "1.0x Regulated Asset Base (TRY 84bn RAB)",
+    "restructuring_framework": "Turkish EMRA Regulated Electricity Distribution Framework",
+    "thesis": "Turkey's premier regulated power distribution & retail utility (Sabancı/E.ON 40%/40% JV) with TRY 84bn RAB, 13.49% real WACC, and ultra-low 1.1x leverage."
+  }
+}

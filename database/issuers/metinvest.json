@@ -1077,6 +1077,19 @@
       "ebitda": 1009.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC+ (S&P) / Caa3 (Moody's) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.32,
+      "ebitda": 1009.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1317,11 +1330,7 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "17-Nov-26 Coupon Paid; Oct-27 & Oct-29 Next Maturity Milestones",
-        "impact": "Wartime cash generation & working capital discipline preserved post-Apr-26 redemption."
-      },
+      "Nov 2026 \u2014 17-Nov-26 Coupon Paid; Oct-27 & Oct-29 Next Maturity Milestones: Wartime cash generation & working capital discipline preserved post-Apr-26 redemption.",
       "17-Nov-26: Paid scheduled coupon on 2029 Eurobonds on time, maintaining spotless wartime debt-service record after Apr-26 $428m redemption.",
       "Apr 2026: Full cash redemption of $428m 2026 notes; S&P upgraded to CCC+.",
       "Aug-Sep 2026: Multiple strikes idled Zaporizhstal JV and hit Kametstal; force majeure declared; 9M26 tax payments down 6% YoY.",
@@ -1337,6 +1346,25 @@
         "date": "Mar 2027",
         "event": "FY2026 Audited Financials & Year-End Cash Split",
         "impact": "Confirms offshore hard-currency cash available for 2027 debt service."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Disclose 30-Sep-26 cash split between offshore hard-currency accounts and Ukrainian accounts, plus undrawn RCF.",
+        "focus_area": "Liquidity & Upstream",
+        "relevance": "Determines cash genuinely available to service Oct-27 Eurobonds.",
+        "conviction_trigger": ">$150m offshore unrestricted cash."
+      },
+      {
+        "question": "Provide Zaporizhstal & Kametstal restart schedule, repair capex, and war-risk insurance recoveries.",
+        "focus_area": "Operations",
+        "relevance": "Restoring steel output is key to rebuilding H1-27 EBITDA.",
+        "conviction_trigger": "Confirmed restart timeline and modest repair capex."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   }

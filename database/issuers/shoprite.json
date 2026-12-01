@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "id": "shoprite",
+    "name": "Shoprite Holdings Limited",
+    "ticker": "SHP",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Consumer",
+    "type": "corporate",
+    "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
+    "tier": "BB",
+    "benchmark_bond": "Shoprite ZAR Domestic Facilities & Lease Liabilities (~20% D/E)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Shoprite_Holdings_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-810b-8789-e603d775fd7d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Shoprite_Holdings_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Shoprite FY26 (52w ended 28-Jun-26) Audited JSE Annual Report, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Shoprite FY25/FY26 JSE Comparatives",
+      "revenue": 256600.0,
+      "calculated_ebitda": 23955.0,
+      "reported_ebitda": 23955.0,
+      "ebitda": 23955.0,
+      "ebitda_margin_pct": 9.3,
+      "observations": "FY25 continuing revenue ~R256.6bn, EBITDA ~R23.96bn."
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Shoprite FY26 (28-Jun-26) Audited JSE Report",
+      "revenue": 274800.0,
+      "calculated_ebitda": 25800.0,
+      "reported_ebitda": 25800.0,
+      "ebitda": 25800.0,
+      "ebitda_margin_pct": 9.4,
+      "interest_coverage": 3.3,
+      "observations": "FY26 (28-Jun-26): continuing rev +7.1% YoY to R274.8bn (merchandise sales R270.8bn), gross margin 24.5%, trading profit R16.2bn (+8.4%, 6.0% margin), EBITDA R25.8bn (+7.7% YoY, 9.4% margin), ROIC 19.8%, D/E ~19.9%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Shoprite ZAR Revolving & Term Bank Facilities",
+      "instrument_type": "Senior Unsecured Bank Debt",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "JIBAR + margin",
+      "maturity": "2029-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "Low debt/equity ~19.9% excluding IFRS 16 store leases"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 50.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 150.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 450.0,
+    "source": "Shoprite FY26 JSE Annual Report"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank Net Debt/EBITDA <2.5x (actual <1.0x ex-leases)",
+    "restricted_payments_covenant": "Dividend cover policy (~1.75x DHEPS cover)",
+    "change_of_control_put": "Standard JSE bilateral bank CoC clauses",
+    "negative_pledge": "Senior unsecured negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Shoprite Committed ZAR Working Capital & Expansion RCFs",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 450.0,
+    "drawn_margin": "JIBAR + 125 bps",
+    "undrawn_commitment_fee": "30 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "Standard Bank, FirstRand, Absa, Nedbank",
+    "rcf_financial_covenants": "Net Leverage <=2.5x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / Defensive South African Grocery Leader (R25.8bn EBITDA, 19.8% ROIC)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Shoprite Holdings (JSE: SHP) is Africa's largest food retailer, generating R274.8bn continuing revenue (+7.1% YoY) and R25.8bn EBITDA (+7.7% YoY) in FY26 (ended 28-Jun-26) despite food deflation. A 19.8% ROIC, 24.5% gross margin, and conservative ~20% debt/equity ratio make it a defensive EM consumer credit benchmark."
+    },
+    "positives": [
+      "Defensive staple food market leadership in South Africa (Shoprite, Checkers, Checkers Sixty60) with +7.1% FY26 revenue.",
+      "Expanding profitability: FY26 gross margin 24.5%, trading profit +8.4% to R16.2bn, EBITDA R25.8bn, ROIC 19.8%.",
+      "Conservative balance sheet (~19.9% D/E, 3.3x+ coverage) with zero reliance on distressed offshore debt."
+    ],
+    "negatives": [
+      "South African food deflation & constrained lower-income consumer disposable income.",
+      "Substantial IFRS 16 store lease obligations across >3,000 retail outlets.",
+      "Historical exit/FX volatility in non-RSA African markets."
+    ],
+    "background": {
+      "business_overview": "Africa's largest supermarket retailer operating Shoprite, Checkers, Usave, and Sixty60 digital delivery.",
+      "asset_perimeter": "R130bn+ total assets across South Africa (~80%+ sales) and neighboring Southern African markets.",
+      "ownership_governance": "JSE blue-chip listed company with institutional investor base."
+    },
+    "recent_drivers": [
+      "FY26 Audited Results (Jun-26): Continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), ROIC 19.8%, DPS +11.8% to 873c."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "H1 FY27 Interim Results (26w ended Dec-26)",
+        "impact": "Monitors festive trading volumes & Checkers Sixty60 margin expansion."
+      },
+      {
+        "date": "Sep-27",
+        "event": "FY 2027 Audited Annual Results",
+        "impact": "Tracks ROIC & capex discipline."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide exact IFRS 16 lease liabilities vs bank debt in FY26 total debt.",
+        "focus_area": "Leverage Composition",
+        "relevance": "Lease-adjusted leverage"
+      },
+      {
+        "question": "Detail Checkers Sixty60 profitability and FY27 supply-chain capex budget.",
+        "focus_area": "Capex & Margins",
+        "relevance": "FCF conversion"
+      },
+      {
+        "question": "Assess competitive response from Pick n Pay / Woolworths in RSA grocery.",
+        "focus_area": "Market Share",
+        "relevance": "Margin durability"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Margin & ROIC Discipline",
+      "management_target": "Trading margin ~6.0%, ROIC >18%, dividend cover maintained",
+      "current_runrate": "FY26 trading margin 6.0%, ROIC 19.8%, EBITDA R25.8bn",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "Supply chain & Sixty60 scale driving gross margin to 24.5%",
+      "last_guided_source": "Shoprite FY26 JSE",
+      "last_verified_period": "2026A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-04",
+    "period_reporting": "H1 FY27",
+    "confirmation_status": "Estimated",
+    "call_time": "09:00 Johannesburg",
+    "ir_webcast_url": "https://www.shopriteholdings.co.za/investors.html",
+    "days_to_earnings": 93
+  },
+  "management_questions": [
+    {
+      "question": "Provide exact IFRS 16 lease liabilities vs bank debt in FY26 total debt.",
+      "focus_area": "Leverage Composition",
+      "relevance": "Lease-adjusted leverage"
+    },
+    {
+      "question": "Detail Checkers Sixty60 profitability and FY27 supply-chain capex budget.",
+      "focus_area": "Capex & Margins",
+      "relevance": "FCF conversion"
+    },
+    {
+      "question": "Assess competitive response from Pick n Pay / Woolworths in RSA grocery.",
+      "focus_area": "Market Share",
+      "relevance": "Margin durability"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Shoprite Holdings Limited (FY26 R25.8bn EBITDA & 19.8% ROIC)",
+      "source": "Shoprite FY26 (52w ended 28-Jun-26) Audited JSE Annual Report, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY26 (Jun-26) continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), trading margin 6.0%, ROIC 19.8%, D/E ~19.9%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Consumer",
+      "topic": "FY26 R25.8bn EBITDA & 19.8% ROIC",
+      "source": "Shoprite FY26 JSE",
+      "note": "FY26 (Jun-26) continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), trading margin 6.0%, ROIC 19.8%, D/E ~19.9%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "7.0x-8.0x Defensive Grocery Retail EBITDA",
+    "restructuring_framework": "South African Companies Act (JSE Blue-Chip)",
+    "thesis": "Africa's largest grocery retailer (R274.8bn revenue, R25.8bn EBITDA, 19.8% ROIC) with ~20% D/E and dominant RSA supermarket moat (Checkers/Shoprite)."
+  }
+}

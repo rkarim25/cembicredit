@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/arada.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ARADA 8.875% Oct 2031 Sukuk ($400M): price 99.66, YTM 8.13%, spread 329bp (as of 2026-11-26).
+- ARADA 8.875% Oct 2031 Sukuk ($400M): price 99.66, YTM 8.13%, spread 329bp (as of 2026-12-01).
 - Rating as recorded: B+ / B1.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

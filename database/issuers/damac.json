@@ -16,7 +16,7 @@
     "model_file": "Damac_Properties_Credit_Model.xlsx",
     "notion_id": "3e01d0ad68c68194b911c9627e4c0595",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Damac_Properties_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "fcf_2024a": -134.1,
     "net_leverage_2024a": 0.29,
@@ -1070,6 +1070,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
+      "price": 101.0,
+      "ytm": 7.25,
+      "spread_bp": 320,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1182,6 +1195,7 @@
       "ownership_governance": "100% privately controlled by Hussain Sajwani following delisting from DFM; regular USD sukuk issuer."
     },
     "recent_drivers": [
+      "H1 2026 Operational Update: Ranked #1 in Dubai primary off-plan sales with AED 15.6bn volume across 5,706 units (44%+ off-plan villa share); S&P adj. Debt/EBITDA <1.5x.",
       "S&P upgraded DAMAC to BB+ on $20bn backlog, ~$4.15bn FY25 rev, ~$1.25bn EBITDA, <1.5x leverage.",
       "Jan-26: Issued $600m 3.5-year 6.125% RegS Murabaha sukuk (Alpha Star Holding X) and redeemed $400m early-2026 sukuk.",
       "2026: Moody's Ba1 Stable and S&P BB+ supported by multi-billion AED Dubai backlog."
@@ -1198,9 +1212,33 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Damac Properties."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-12-01",
+    "management_questions": [
+      {
+        "question": "Confirm 2026 YTD Dubai pre-sales vs 2025 record levels and cancellation/collection rates.",
+        "focus_area": "Sales & Backlog",
+        "relevance": "Tests Dubai cycle durability."
+      },
+      {
+        "question": "Detail capital commitments to non-core ventures (e.g. EDGNEX data centers) outside the restricted sukuk group.",
+        "focus_area": "Ring-Fencing",
+        "relevance": "Key IG upgrade gating factor for Moody's/S&P."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "H1 2026 Sales Pulse: AED 15.6bn Dubai Off-Plan Sales & <1.5x Leverage",
+      "source": "DAMAC H126 Disclosures / S&P",
+      "status": "Current Living View",
+      "summary": "H126 off-plan sales reached AED 15.6bn (5,706 units), underwriting multi-billion revenue backlog and <1.5x S&P-adjusted leverage."
+    },
     {
       "date": "2026-11-23",
       "title": "Jan-26 $600m 6.125% Sukuk & Ba1/BB+ Review",

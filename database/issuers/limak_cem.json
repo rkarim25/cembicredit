@@ -1011,6 +1011,19 @@
       "ebitda": 3176.5,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ Stable (Fitch, 2026)",
+      "price": 98.8,
+      "ytm": 8.25,
+      "spread_bp": 385,
+      "net_leverage": 2.2,
+      "ebitda": 3176.5,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1138,7 +1151,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Limak Cement."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Confirm 2026 clinker capacity utilization and export share vs domestic reconstruction volumes.",
+        "focus_area": "Operations",
+        "relevance": "Tests FX revenue natural hedge."
+      },
+      {
+        "question": "Provide details on 2026-2027 decarbonization capex and SLB KPI step-up triggers.",
+        "focus_area": "Capex & ESG",
+        "relevance": "Coupon step-up and FCF sensitivity."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

@@ -135,29 +135,44 @@
       "South African commercial office vacancy headwinds and high JIBAR/EURIBOR interest expense.",
       "Predominantly domestic ZAR DMTN funding rather than liquid USD Eurobonds."
     ],
-    "background": "Listed on the JSE (RDF), Redefine Properties is one of South Africa's largest diversified REITs managing ZAR 102.1bn of retail, office, industrial, and logistics assets across South Africa and Poland (EPP).",
+    "background": {
+      "business_overview": "Listed on the JSE (RDF), Redefine Properties is one of South Africa's largest diversified REITs managing ZAR 102.1bn of retail, office, industrial, and logistics assets across South Africa and Poland (EPP).",
+      "asset_perimeter": "South Africa / Real Estate operations (Redefine DMTN Senior Unsecured Notes (ZAG000190075)).",
+      "ownership_governance": "Rated Ba2 Stable (Moody's) / Aa2.za; disclosures sourced from Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%",
-        "impact": "Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics."
-      },
-      {
-        "date": "2026",
-        "driver": "South Africa Sovereign Improvement & Rate Easing Cycle",
-        "impact": "Gradual tailwind to property cap rates and domestic interest coverage."
-      }
+      "Nov 2026 \u2014 FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%: Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics.",
+      "2026 \u2014 South Africa Sovereign Improvement & Rate Easing Cycle: Gradual tailwind to property cap rates and domestic interest coverage."
     ],
     "catalysts": [
       {
         "date": "May-27",
         "event": "H1 FY27 interim results (period ending Feb-27)",
-        "credit_impact": "Tracks SA office reversions and LTV <38%"
+        "credit_impact": "Tracks SA office reversions and LTV <38%",
+        "impact": "Tracks SA office reversions and LTV <38%"
       },
       {
         "date": "Sep-27",
         "event": "DMTN ZAG000190075 maturity & 2027 bank refinancings",
-        "credit_impact": "Routine ZAR DMTN rollover"
+        "credit_impact": "Routine ZAR DMTN rollover",
+        "impact": "Routine ZAR DMTN rollover"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What percentage of the ZAR 102.1bn property portfolio remains unencumbered to support senior unsecured DMTN holders?",
+        "focus_area": "Structural Subordination",
+        "relevance": "Unsecured recovery"
+      },
+      {
+        "question": "How are Polish EPP retail yields and EUR debt hedging performing heading into FY27?",
+        "focus_area": "Poland / EPP",
+        "relevance": "Hard-currency cash flow"
+      },
+      {
+        "question": "What is the weighted-average cost of debt and hedge ratio across ZAR and EUR debt?",
+        "focus_area": "Interest Coverage",
+        "relevance": "Distributable cash"
       }
     ]
   },
@@ -232,6 +247,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba2 Stable (Moody's) / Aa2.za",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba2 Stable (Moody's) / Aa2.za",
       "price": null,
       "ytm": null,

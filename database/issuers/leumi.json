@@ -175,6 +175,25 @@
         "event": "$500m 5.125% Senior Bond Maturity",
         "impact": "Routine senior refinancing / liquidity test."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm target CET1 operating floor above the Bank of Israel requirement given 12.7% YTD corporate loan growth and 50% payout.",
+        "focus_area": "Capital",
+        "relevance": "CET1 at 11.38% leaves moderate headroom above regulatory minimums.",
+        "conviction_trigger": "CET1 sustained >=11.25%."
+      },
+      {
+        "question": "Detail commercial real estate and infrastructure portfolio staging in the +20.5% YTD corporate book.",
+        "focus_area": "Asset Quality",
+        "relevance": "Primary source of potential post-war cyclical NPL migration.",
+        "conviction_trigger": "NPL ratio <0.75%."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_questions": [
@@ -338,6 +357,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
       "price": null,
       "ytm": null,

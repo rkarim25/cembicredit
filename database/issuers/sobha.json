@@ -1080,6 +1080,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
+      "price": 102.0,
+      "ytm": 7.95,
+      "spread_bp": 390,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1207,7 +1220,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Sobha Realty."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Detail total term-loan facilities drawn in 2026 that triggered S&P's Negative Outlook and expected peak gross debt.",
+        "focus_area": "Leverage & Ratings",
+        "relevance": "Explains Moody's Ba2 upgrade vs S&P BB Negative divergence."
+      },
+      {
+        "question": "Confirm 2026 YTD cash collections and construction spend across Sobha Hartland II and Siniya Island.",
+        "focus_area": "FCF & Liquidity",
+        "relevance": "Measures self-funding capacity."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

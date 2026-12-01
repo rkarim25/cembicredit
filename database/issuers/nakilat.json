@@ -129,6 +129,23 @@
         "event": "QatarEnergy North Field LNG Carrier Charter Milestones",
         "impact": "Adds contracted EBITDA capacity."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027-2029 newbuild vessel delivery capex schedule and committed ECA/bank funding.",
+        "focus_area": "Capex & Funding",
+        "relevance": "Gauges consolidated leverage peak."
+      },
+      {
+        "question": "Detail Nakilat Inc. ring-fenced DSCR headroom on the 2033 senior and subordinated bonds.",
+        "focus_area": "Covenants",
+        "relevance": "Protects bondholders."
+      },
+      {
+        "question": "Verify war-risk insurance pass-through provisions in QatarEnergy time charters.",
+        "focus_area": "Geopolitics",
+        "relevance": "Red Sea / Hormuz routing sensitivity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -215,6 +232,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "AA- Sr Sec / A+ Sub (Fitch)",
       "price": null,
       "ytm": null,

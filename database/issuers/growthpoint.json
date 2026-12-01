@@ -105,6 +105,23 @@
         "event": "Moody's Ba1 Potential Upgrade Review",
         "impact": "Contingent on SA sovereign trajectory and LTV <38%."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm SA office vs logistics rental reversions and FY27 capital recycling disposal targets.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests SA portfolio stabilization."
+      },
+      {
+        "question": "Detail ZAR vs AUD/EUR unencumbered asset coverage and DMTN 2027 refinancing maturity wall.",
+        "focus_area": "Liquidity & Security",
+        "relevance": "Protects senior unsecured DMTN holders."
+      },
+      {
+        "question": "Indicate any plans to tap USD/EUR Eurobond markets vs domestic DMTN/bank funding.",
+        "focus_area": "Funding Mix",
+        "relevance": "Gauges CEMBI supply."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -191,6 +208,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba2 Positive (Moody's) / Aaa(za)",
       "price": null,
       "ytm": null,

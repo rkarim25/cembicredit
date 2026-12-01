@@ -1572,6 +1572,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC- (S&P, Nov-26) / C (Fitch, Nov-26)",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1758,21 +1771,9 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
-      {
-        "date": "29 Nov 2026",
-        "driver": "Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring",
-        "impact": "Creditors tightened covenant ring-fencing ahead of S&P distressed/default review."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026)",
-        "impact": "Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026)",
-        "impact": "Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative."
-      },
+      "29 Nov 2026 \u2014 Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
+      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
+      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
       "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD).",
       "Nov-26: Launched consent solicitation to defer ~$44m coupons to Mar-27 after missing payment; S&P cut to CCC-, Fitch to C.",
       "Nov 2026: S&P downgraded Aragvi to B- with Negative outlook citing weakened cash flow, ~$165M EBITDA vs ~$148M financing charges, and covenant waivers.",
@@ -1783,12 +1784,34 @@
       {
         "date": "30-Nov-26",
         "event": "Grace period & consent solicitation voting deadline on EUR 450m 2029 / $300m 2031 notes (~$44m coupon deferral)",
-        "credit_impact": "Critical binary default/deferral event"
+        "credit_impact": "Critical binary default/deferral event",
+        "impact": "Critical binary default/deferral event"
       },
       {
         "date": "Late Feb-27",
         "event": "Revised deferred coupon payment deadline under emergency creditor package",
-        "credit_impact": "Tests working capital release post-harvest"
+        "credit_impact": "Tests working capital release post-harvest",
+        "impact": "Tests working capital release post-harvest"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm formal bank approval of covenant test waivers and binding commitment on extending the $247M PXF to June 2027.",
+        "focus_area": "Liquidity & Banks",
+        "relevance": "Any PXF non-renewal freezes grain origination and threatens bond coupons.",
+        "conviction_trigger": "Executed PXF extension + $400M RCF term sheet."
+      },
+      {
+        "question": "Provide exact breakdown of the ~$148M fixed financing charges and cash vs non-cash components, plus the ~$19M litigation provision.",
+        "focus_area": "Cash Coverage",
+        "relevance": "Tests whether operating cash flow covers 11.125% 2029 coupons organically.",
+        "conviction_trigger": "Cash interest coverage >1.5x after WC release."
+      },
+      {
+        "question": "Confirm unencumbered inventory vs inventory pledged to PXF trade lenders.",
+        "focus_area": "Collateral & Subordination",
+        "relevance": "Measures asset coverage left for unsecured 2029 bondholders.",
+        "conviction_trigger": "Clear inventory/terminal valuation floor."
       }
     ]
   },

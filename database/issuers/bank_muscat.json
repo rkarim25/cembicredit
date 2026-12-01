@@ -126,6 +126,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Bank Muscat S.A.O.G.."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide exact 9M26 CET1 and Stage 3 NPL ratios.",
+        "focus_area": "Capital & Asset Quality",
+        "relevance": "Completes prudential benchmarking vs GCC IG peers."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -230,6 +247,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

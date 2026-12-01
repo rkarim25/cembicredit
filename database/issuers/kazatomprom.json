@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "id": "kazatomprom",
+    "name": "NAC Kazatomprom JSC",
+    "ticker": "KAP",
+    "country": "Kazakhstan",
+    "region": "Central Asia",
+    "sector": "Materials",
+    "type": "corporate",
+    "rating": "BBB Stable (Fitch)",
+    "tier": "BBB",
+    "benchmark_bond": "Kazatomprom $100m Bond Repaid Mid-26 (Net Cash Balance Sheet)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Kazatomprom_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8187-99e1-d45d13b17de8",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kazatomprom_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "KZT",
+    "provenance": "Kazatomprom FY25 Audited LSE/KASE Annual Report & Fitch BBB Review (2026), read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Kazatomprom FY24 Audited Annual Report",
+      "revenue": 1813000.0,
+      "observations": "FY24 consolidated revenue KZT 1,813bn (~1% above FY25 on higher EUP deliveries)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Kazatomprom FY25 Audited Annual Report (LSE/KASE)",
+      "revenue": 1803000.0,
+      "calculated_ebitda": 1133000.0,
+      "reported_ebitda": 1133000.0,
+      "ebitda": 1133000.0,
+      "ebitda_margin_pct": 62.8,
+      "cash": 347000.0,
+      "gross_debt": 203000.0,
+      "net_debt": -144000.0,
+      "net_leverage": -0.13,
+      "net_profit": 545000.0,
+      "observations": "FY25 rev KZT 1,803bn (~$3.45bn), Adj. EBITDA KZT 1,133bn (~$2.17bn, 62.8% margin), attrib. net profit KZT 545bn ($1.09bn); cash KZT 347-360bn vs total debt KZT 203-207bn (net cash KZT 139-157bn); repaid $100m bond mid-2026; strict <1.0x net leverage policy."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Kazatomprom KZT & USD Bilateral Working Capital / JV Debt",
+      "instrument_type": "Senior Unsecured Loans & Leases",
+      "currency": "USD/KZT",
+      "amount_outstanding_usd_m": 390.0,
+      "coupon": "SOFR / Fixed",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Kazakh / English Law",
+      "observation": "FY25 total debt KZT 203bn; $100m bond repaid mid-26"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 80.0,
+    "2028": 70.0,
+    "2029": 70.0,
+    "2030_plus": 70.0,
+    "total_outstanding_usd_m": 390.0,
+    "source": "Kazatomprom FY25 Annual Report"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Management financial policy target Net Debt / Adj. EBITDA <1.0x (FY25 actual -0.13x net cash)",
+    "restricted_payments_covenant": "Dividend payout tied to FCF and net cash cushion",
+    "change_of_control_put": "Samruk-Kazyna sovereign majority control",
+    "negative_pledge": "Standard senior unsecured pari passu"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Kazatomprom Uncommitted & Bilateral Trade Finance Facilities",
+    "total_committed_capacity_usd_m": 500.0,
+    "drawn_amount_usd_m": 100.0,
+    "undrawn_available_usd_m": 400.0,
+    "drawn_margin": "SOFR + 135 bps",
+    "undrawn_commitment_fee": "30 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "International & Kazakh Relationship Banks",
+    "rcf_financial_covenants": "Net Leverage <1.0x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight (Defensive IG Quasi) / Net Cash Global Uranium Leader (BBB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "NAC Kazatomprom (Fitch BBB Stable, 75% Samruk-Kazyna) is the world's largest lowest-cost ISR uranium producer, posting FY25 Adj. EBITDA of KZT 1,133bn (~$2.17bn, 62.8% margin) and KZT 144bn net cash (KZT 347bn cash vs KZT 203bn debt). Mid-2026 $100m bond repayment leaves minimal debt ahead of tiered Mineral Extraction Tax (MET) headwinds."
+    },
+    "positives": [
+      "Fortress net cash balance sheet (KZT 347bn+ cash vs KZT 203bn debt) and <1.0x net leverage ceiling.",
+      "Tier-1 lowest-quartile ISR production cost structure generating ~63% Adj. EBITDA margin.",
+      "USD-linked uranium sales providing natural FX hedge and sovereign strategic backing (75% Samruk-Kazyna)."
+    ],
+    "negatives": [
+      "Tiered Mineral Extraction Tax (MET) escalation in Kazakhstan pressuring unit costs from 2026.",
+      "Sulfuric acid supply bottlenecks and logistics transit reliance (Trans-Caspian / Northern routes).",
+      "Substantial annual dividend upstreaming to Samruk-Kazyna limiting net cash build."
+    ],
+    "background": {
+      "business_overview": "World's #1 natural uranium producer (~20%+ global supply) using low-cost in-situ recovery (ISR).",
+      "asset_perimeter": "Portfolio of 14+ operating uranium JVs with Cameco, Orano, Rosatom, CGN across Kazakhstan.",
+      "ownership_governance": "75% owned by Samruk-Kazyna; dual-listed on LSE and AIX."
+    },
+    "recent_drivers": [
+      "FY25 Audited & Mid-26 Debt Paydown: Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 139-157bn; $100m bond repaid mid-26."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited Annual Report",
+        "impact": "Quantifies 2026 tiered MET tax impact & realized U3O8 pricing."
+      },
+      {
+        "date": "Q2-27",
+        "event": "2027 Production & Sulfuric Acid Supply Guidance",
+        "impact": "Confirms subsoil use volume flexibility."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify full-year 2026 EBITDA margin compression from Kazakhstan's tiered Mineral Extraction Tax.",
+        "focus_area": "Fiscal Regime",
+        "relevance": "Unit cost inflation"
+      },
+      {
+        "question": "Detail sulfuric acid plant construction timeline and JV capex commitments for 2027.",
+        "focus_area": "Capex & Supply Chain",
+        "relevance": "Production bottlenecks"
+      },
+      {
+        "question": "Confirm dividend payout formula relative to 2026 FCF.",
+        "focus_area": "Shareholder Distributions",
+        "relevance": "Net cash retention"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Balance Sheet Guardrail",
+      "management_target": "Net Debt / Adj. EBITDA <1.0x",
+      "current_runrate": "FY25 Net Cash (-0.13x)",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "Cash >KZT 347bn covers all debt",
+      "last_guided_source": "Kazatomprom FY25 LSE Report",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.kazatomprom.kz/en/investors",
+    "days_to_earnings": 107
+  },
+  "management_questions": [
+    {
+      "question": "Quantify full-year 2026 EBITDA margin compression from Kazakhstan's tiered Mineral Extraction Tax.",
+      "focus_area": "Fiscal Regime",
+      "relevance": "Unit cost inflation"
+    },
+    {
+      "question": "Detail sulfuric acid plant construction timeline and JV capex commitments for 2027.",
+      "focus_area": "Capex & Supply Chain",
+      "relevance": "Production bottlenecks"
+    },
+    {
+      "question": "Confirm dividend payout formula relative to 2026 FCF.",
+      "focus_area": "Shareholder Distributions",
+      "relevance": "Net cash retention"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: NAC Kazatomprom JSC (Net Cash Fortress & Tiered MET)",
+      "source": "Kazatomprom FY25 Audited LSE/KASE Annual Report & Fitch BBB Review (2026), read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 144bn, $100m bond repaid mid-26; watch 2026 tiered MET tax cost."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Materials",
+      "topic": "Net Cash Fortress & Tiered MET",
+      "source": "Kazatomprom FY25 / Fitch",
+      "note": "FY25 Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 144bn, $100m bond repaid mid-26; watch 2026 tiered MET tax cost."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "6.0x-7.0x Low-Cost ISR Uranium EBITDA",
+    "restructuring_framework": "Kazakhstan Corporate Law / Samruk-Kazyna State Strategic Asset",
+    "thesis": "World's largest low-cost ISR uranium producer (BBB Stable Fitch) operating in a net cash position (KZT 144bn net cash, 62.8% EBITDA margin)."
+  }
+}

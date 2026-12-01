@@ -1068,6 +1068,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB / BB-",
+      "price": 96.8,
+      "ytm": 6.95,
+      "spread_bp": 290,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1195,7 +1208,26 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Turkcell \u0130leti\u015fim."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Quantify 5G spectrum & rollout capex phasing across 2027-2028 vs maintaining net leverage below 0.75x.",
+        "focus_area": "5G Capex",
+        "relevance": "Key driver of incremental debt issuance.",
+        "conviction_trigger": "Net leverage <0.8x post 5G."
+      },
+      {
+        "question": "Confirm FX liquidity coverage against the 2028 Eurobond maturity.",
+        "focus_area": "Liquidity",
+        "relevance": "Sovereign FX risk mitigation.",
+        "conviction_trigger": "Hard-currency cash >1.5x 2028 debt service."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

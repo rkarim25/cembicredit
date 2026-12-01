@@ -15,12 +15,12 @@
     "spread_bp": 420,
     "model_file": "Golar_LNG_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-8104-ab60-c609ed22a0d9",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
     "ebitda_backlog_usd_b": 17.0,
     "financials_currency": "USD",
-    "provenance": "financials rebuilt 26-Nov-26 from Golar LNG FY2024 & FY2025 Audited Form 20-F Filings + 2026 Bond Disclosures"
+    "provenance": "financials rebuilt from Golar LNG FY24/FY25 SEC 20-F & Q3 2026 Earnings Release (18-Nov-26); quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -53,6 +53,21 @@
       "observations": {
         "notes": "FY25 operating rev $393.5m (+51% YoY), Adj EBITDA $264.6m, NI $65.7m, cash ~$1.2bn, contractual debt $2.73bn, net debt ~$1.53bn. Issued $500m 7.50% Oct-30 (USG4023LAD31) & Dec-31 (USG4023LAE14) senior notes."
       }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26)",
+      "revenue": 83.7,
+      "calculated_ebitda": 55.8,
+      "reported_ebitda": 55.8,
+      "ebitda": 55.8,
+      "ebitda_margin_pct": 66.7,
+      "cash": 710.6,
+      "gross_debt": 2657.9,
+      "net_debt": 1947.3,
+      "observations": "Q326 rev $83.7m (-32% YoY) & Adj. EBITDA $55.8m as FLNG Hilli completed Cameroon contract 27-Jul-26 for Argentina redeployment; 30-Sep-26 cash $710.6m, contractual debt $2,657.9m; post-Q3 $487m net proceeds from Oct-26 7.5% senior notes, $600m undrawn FLNG Esperanza RCF & ~$472m net liquidity from Hilli S&LB upsize (Dec-26) -> ~$2.27bn total liquidity."
     }
   ],
   "capital_structure_pf": {
@@ -636,9 +651,28 @@
       "ebitda": 240.5,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ (S&P)",
+      "price": 99.5,
+      "ytm": 7.85,
+      "spread_bp": 420,
+      "net_leverage": null,
+      "ebitda": 240.5,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
+    {
+      "sector": "Energy",
+      "topic": "Q326 Transition & $2.27bn Liquidity",
+      "source": "Golar LNG Q326 (18-Nov-26)",
+      "note": "Total available liquidity reaches ~$2.27bn pro forma for Oct-26 7.5% notes ($487m net), $600m Esperanza RCF, and Dec-26 Hilli S&LB upsize to $960m ($472m net)."
+    },
     {
       "issuer_id": "golar",
       "sector": "Energy",
@@ -869,6 +903,7 @@
       "ownership_governance": "NASDAQ-listed (GLNG); institutional shareholder base; active senior unsecured & Nordic/US bond issuer."
     },
     "recent_drivers": [
+      "18-Nov-26 Q326 Results: Adj. EBITDA $55.8m during Hilli Cameroon-to-Argentina transition; post-Q3 Oct-26 7.5% notes ($487m net), $600m RCF & $472m Hilli S&LB upsize lift total liquidity to ~$2.27bn.",
       "Q3/9M 2026: 9M rev $351.8m, 9M Adj. EBITDA $288.8m (Q3 $55.8m during Hilli repositioning); cash $711m pre-Oct-26 bond.",
       "Oct/Nov-26: Issued $500m 7.50% Dec-2031 unsecured notes, $600m Esperanza RCF, and amended Hilli leaseback to $960m due Jun 2038."
     ],
@@ -884,7 +919,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Golar LNG Limited."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-12-01",
+    "management_questions": [
+      {
+        "question": "Confirm total parent-level cash vs restricted SPV cash post-Oct-26 $500m bond and Dec-26 Hilli upsize closing.",
+        "focus_area": "Structural Subordination",
+        "relevance": "Unsecured notes sit above asset-level FLNG secured debt."
+      },
+      {
+        "question": "Provide updated timeline & remaining yard capex for Hilli Argentina modification and MK II conversion.",
+        "focus_area": "Capex",
+        "relevance": "Defines trough EBITDA and peak net leverage."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "debt_maturities": {
     "2026": 0.0,
@@ -896,6 +948,13 @@
     "source": "Golar Q3 2026 debt schedule: $300m 2029, $500m 2030 + $575m 2030 conv, $500m Dec-2031, $801m (70% of $1,144m) Gimi 2032, up to $960m Hilli Jun-2038 (excludes undrawn $600m Esperanza RCF)."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Q3 2026 Results & Liquidity Expansion to ~$2.27bn",
+      "source": "Golar LNG Q326 Release (18-Nov-26)",
+      "status": "Current Living View",
+      "summary": "Q326 Adj. EBITDA $55.8m, 30-Sep-26 cash $710.6m / debt $2,657.9m; Oct-26 $487m 7.5% notes + $600m RCF + Dec-26 Hilli S&LB upsize ($472m net) build ~$2.27bn liquidity."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 Golar LNG Limited",

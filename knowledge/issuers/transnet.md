@@ -4,7 +4,7 @@ _Page created 24-Nov-26 from `database/issuers/transnet.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba3 (Moody's).
 

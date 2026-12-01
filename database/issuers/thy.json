@@ -1055,6 +1055,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- / BB-",
+      "price": 99.2,
+      "ytm": 7.45,
+      "spread_bp": 340,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1182,7 +1195,26 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Turkish Airlines (THY)."
       }
     ],
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-11-24",
+    "management_questions": [
+      {
+        "question": "Detail 2027-2028 aircraft delivery capex schedule and EETC/JOLCO vs unsecured Eurobond funding mix.",
+        "focus_area": "Capex & Leverage",
+        "relevance": "$4.6bn 9M26 capex pushed leverage up 0.6x to 2.2x.",
+        "conviction_trigger": "2027 capex moderated below $5.5bn."
+      },
+      {
+        "question": "Quantify jet fuel hedging coverage for H1 2027 and non-fuel CASK inflation trajectory.",
+        "focus_area": "Margins",
+        "relevance": "6.2pp 9M EBITDAR margin compression.",
+        "conviction_trigger": "EBITDAR margin >21%."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

@@ -138,6 +138,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for National Bank of Kuwait (NBK)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Assess capital generation vs RWA growth to stabilize CAR back above 16.5% post-9M26 loan surge.",
+        "focus_area": "Capital Adequacy",
+        "relevance": "CAR dipped from 17.0% to 15.9% during 9M26."
+      },
+      {
+        "question": "Comment on Kuwait sovereign debt-law implementation impact on domestic liquidity and NIMs.",
+        "focus_area": "NIM & Funding",
+        "relevance": "Affects wholesale vs deposit funding mix."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -264,6 +281,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
       "price": null,
       "ytm": null,

@@ -121,6 +121,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Attijariwafa Bank S.A.."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Publish FY25/9M26 consolidated CET1, NPL ratio, and any plans for a debut USD Eurobond.",
+        "focus_area": "Capital & DCM",
+        "relevance": "Monitors potential new Moroccan bank CEMBI supply."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -225,6 +242,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB+ Stable (S&P / Moody's / Fitch)",
       "price": null,
       "ytm": null,

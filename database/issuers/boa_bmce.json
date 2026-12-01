@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "id": "boa_bmce",
+    "name": "BANK OF AFRICA — BMCE Group",
+    "ticker": "BOA",
+    "country": "Morocco",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
+    "tier": "BB",
+    "benchmark_bond": "Bank of Africa Green & Subordinated Domestic/Cross-Border Debt",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_of_Africa_BMCE_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81c3-bba6-f845c94aaf6a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_of_Africa_BMCE_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "MAD",
+    "provenance": "Bank of Africa FY25 Audited CSE Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "Bank of Africa FY24/FY25 Comparatives",
+      "assets": 423600.0,
+      "net_profit": 3420.0,
+      "observations": "FY24 assets ~MAD 423.6bn, group share PAT ~MAD 3.42bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "Bank of Africa FY25 Audited IFRS Report (CSE / IR)",
+      "assets": 438000.0,
+      "loans": 233000.0,
+      "deposits": 275000.0,
+      "equity": 32000.0,
+      "net_profit": 3800.0,
+      "observations": "FY25 assets MAD 438bn (+3.4%), customer loans MAD 233bn (+5%), deposits MAD 275bn (+7%), NBI MAD 20.3bn (+9%), Group Share PAT MAD 3.8bn (+11%), equity MAD 32bn, NPL coverage 69.5%."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "MAD",
+      "source": "Bank of Africa H1 2026 Interim Disclosures",
+      "loans": 157000.0,
+      "observations": "H126 parent BOA S.A. NBI MAD 5.3bn (-3% vs high H125 market-ops base); BOA S.A. customer loans +5.6% to MAD 157bn."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank of Africa Subordinated & Green Bond Issuances",
+      "instrument_type": "Subordinated / Green Bonds",
+      "currency": "MAD/EUR",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "Fixed / BDT + margin",
+      "maturity": "2030-12-31",
+      "seniority": "Senior & Subordinated",
+      "governing_law": "Moroccan / English Law",
+      "observation": "Casablanca & pan-African institutional funding"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 150.0,
+    "2028": 150.0,
+    "2029": 150.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 750.0,
+    "source": "Bank of Africa FY25 CSE Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "Bank Al-Maghrib Basel III minimum Tier 1 9.0% / CET1 8.0%",
+    "total_car_floor": "Bank Al-Maghrib minimum CAR 12.0%",
+    "at1_loss_absorption": "Moroccan banking resolution & Tier 2 subordination clauses",
+    "liquidity_ratios": "BAM LCR/NSFR compliant; 69.5% consolidated NPL coverage"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bank Al-Maghrib Repo & Pan-African DFI Credit Lines",
+    "total_committed_capacity_usd_m": 1000.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 700.0,
+    "drawn_margin": "BAM / EURIBOR + 150 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Bank Al-Maghrib, EIB, Proparco & AfDB",
+    "rcf_financial_covenants": "BAM CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / Diversified Moroccan & Pan-African Bank (41% Sub-Saharan PAT)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank of Africa — BMCE Group (MAD 438bn assets, MAD 275bn deposits at FY25) is Morocco's third-largest bank and operates across 30+ countries via BOA Group (~41% of Group net income). FY25 NBI rose +9% to MAD 20.3bn and Group PAT climbed +11% to MAD 3.8bn with NPL coverage lifting to 69.5%."
+    },
+    "positives": [
+      "Strong FY25 earnings momentum (NBI +9% to MAD 20.3bn; Group PAT +11% to MAD 3.8bn).",
+      "Deposit-led funding profile (MAD 275bn deposits vs MAD 233bn loans = ~85% LDR).",
+      "Geographic diversification across Morocco, WAEMU, East Africa, and Europe."
+    ],
+    "negatives": [
+      "41% earnings contribution from higher-risk Sub-Saharan African jurisdictions (FX & sovereign risk).",
+      "Moderate 69.5% consolidated NPL coverage compared with >85% at top GCC peers.",
+      "Equity capital ratio (MAD 32bn equity / MAD 438bn assets = 7.3% simple leverage) requires Pillar III CAR watch."
+    ],
+    "background": {
+      "business_overview": "Pan-African universal banking group anchored in Morocco with presence in 30+ countries.",
+      "asset_perimeter": "MAD 438bn assets across Moroccan retail/corporate (BOA S.A.) and Sub-Saharan BOA subsidiaries.",
+      "ownership_governance": "Listed on Casablanca Stock Exchange; anchored by O Capital Group (Benjelloun) & Moroccan institutions."
+    },
+    "recent_drivers": [
+      "FY25 & H126 CSE Filings: FY25 assets MAD 438bn, Group PAT +11% to MAD 3.8bn, NPL cov 69.5%; H126 BOA S.A. loans +5.6% to MAD 157bn."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited CSE Annual Report & Pillar III",
+        "impact": "Confirms consolidated Basel III CAR, NPL ratio, and BOA Africa earnings."
+      },
+      {
+        "date": "2027",
+        "event": "Morocco 2030 World Cup Infrastructure Capex Lending",
+        "impact": "Supports domestic corporate loan growth."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Disclose exact consolidated Basel III CET1, Tier 1, and CAR ratios per Pillar III.",
+        "focus_area": "Capitalization",
+        "relevance": "Loss-absorption headroom"
+      },
+      {
+        "question": "Break down consolidated NPL ratio and cost of risk between Morocco and Sub-Saharan Africa.",
+        "focus_area": "Asset Quality",
+        "relevance": "Provisioning adequacy"
+      },
+      {
+        "question": "Detail hard-currency / USD Eurobond issuance plans for 2027.",
+        "focus_area": "Capital Markets",
+        "relevance": "CEMBI supply"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Earnings & Asset Quality",
+      "management_target": "Double-digit PAT growth & rising NPL coverage >70%",
+      "current_runrate": "FY25 PAT +11% YoY; coverage 69.5%",
+      "tracking_status": "On Track",
+      "variance_analysis": "BOA Sub-Saharan franchise contributing ~41% PAT",
+      "last_guided_source": "BOA FY25 CSE Report",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.ir-bankofafrica.ma/",
+    "days_to_earnings": 109
+  },
+  "management_questions": [
+    {
+      "question": "Disclose exact consolidated Basel III CET1, Tier 1, and CAR ratios per Pillar III.",
+      "focus_area": "Capitalization",
+      "relevance": "Loss-absorption headroom"
+    },
+    {
+      "question": "Break down consolidated NPL ratio and cost of risk between Morocco and Sub-Saharan Africa.",
+      "focus_area": "Asset Quality",
+      "relevance": "Provisioning adequacy"
+    },
+    {
+      "question": "Detail hard-currency / USD Eurobond issuance plans for 2027.",
+      "focus_area": "Capital Markets",
+      "relevance": "CEMBI supply"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: BANK OF AFRICA — BMCE Group (FY25 PAT +11% & MAD 438bn Assets)",
+      "source": "Bank of Africa FY25 Audited CSE Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 assets MAD 438bn, NBI MAD 20.3bn (+9%), PAT MAD 3.8bn (+11%), coverage 69.5%; H126 parent loans +5.6% to MAD 157bn."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "FY25 PAT +11% & MAD 438bn Assets",
+      "source": "BOA FY25 CSE / H126 Filings",
+      "note": "FY25 assets MAD 438bn, NBI MAD 20.3bn (+9%), PAT MAD 3.8bn (+11%), coverage 69.5%; H126 parent loans +5.6% to MAD 157bn."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

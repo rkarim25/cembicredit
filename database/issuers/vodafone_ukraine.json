@@ -125,6 +125,23 @@
         "event": "Eurobond Final Maturity Date ($280m, XS2114201622)",
         "impact": "Binary repayment vs consent execution event."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm NBU FX permission status for offshore principal payment vs launching a second consent solicitation ahead of Feb 11, 2027.",
+        "focus_area": "Feb-27 Maturity",
+        "relevance": "Maturity is <75 days away."
+      },
+      {
+        "question": "Break down the exact USD/EUR offshore cash held outside Ukraine within the $262m total cash balance.",
+        "focus_area": "Offshore Liquidity",
+        "relevance": "Determines non-NBU-gated debt service capacity."
+      },
+      {
+        "question": "Quantify 2026-2027 battery/generator energy-resilience capex requirements.",
+        "focus_area": "Capex",
+        "relevance": "Protects network uptime."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -224,6 +241,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

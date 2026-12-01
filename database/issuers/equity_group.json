@@ -101,29 +101,44 @@
       "Operating and political/FX risk across frontier markets including eastern DRC.",
       "Primarily DFI-funded externally rather than liquid public USD Eurobonds."
     ],
-    "background": "Listed on the Nairobi Securities Exchange, Equity Group Holdings operates banking and insurance subsidiaries across Kenya, DRC, Uganda, Tanzania, Rwanda, and South Sudan.",
+    "background": {
+      "business_overview": "Listed on the Nairobi Securities Exchange, Equity Group Holdings operates banking and insurance subsidiaries across Kenya, DRC, Uganda, Tanzania, Rwanda, and South Sudan.",
+      "asset_perimeter": "Kenya / Banks operations (Equity Group DFI Tier 2 & Multilateral Facilities).",
+      "ownership_governance": "Rated B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch); disclosures sourced from Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Assets Pass KES 2.15trn, PAT +32% YoY to KES 71.5bn, NPL 9.3%",
-        "impact": "Strong regional subsidiary growth and NPL compression lifted earnings and capital generation."
-      },
-      {
-        "date": "2026",
-        "driver": "Moody's Upgrade of Top Kenyan Banks to B3 Stable (from Caa1)",
-        "impact": "Tracked Kenya's improved external buffers and reduced near-term sovereign default risk."
-      }
+      "Nov 2026 \u2014 9M26 Results: Assets Pass KES 2.15trn, PAT +32% YoY to KES 71.5bn, NPL 9.3%: Strong regional subsidiary growth and NPL compression lifted earnings and capital generation.",
+      "2026 \u2014 Moody's Upgrade of Top Kenyan Banks to B3 Stable (from Caa1): Tracked Kenya's improved external buffers and reduced near-term sovereign default risk."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 audited NSE results & CBK core capital compliance review",
-        "credit_impact": "Confirms full-year >KES 90bn PAT run-rate"
+        "credit_impact": "Confirms full-year >KES 90bn PAT run-rate",
+        "impact": "Confirms full-year >KES 90bn PAT run-rate"
       },
       {
         "date": "2027",
         "event": "Potential inaugural public USD Eurobond / sustainability bond watch",
-        "credit_impact": "Would establish liquid CEMBI benchmark"
+        "credit_impact": "Would establish liquid CEMBI benchmark",
+        "impact": "Would establish liquid CEMBI benchmark"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 \u2014 recoveries or rapid loan denominator growth?",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit quality sustainability"
+      },
+      {
+        "question": "How is Equity BCDC (DRC) performing on FX liquidity and operational continuity?",
+        "focus_area": "DRC Exposure",
+        "relevance": "Key regional profit engine"
+      },
+      {
+        "question": "Does Equity Group plan to tap public USD Eurobond markets or remain DFI-funded?",
+        "focus_area": "Funding Strategy",
+        "relevance": "CEMBI inclusion watch"
       }
     ]
   },
@@ -198,6 +213,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
       "price": null,
       "ytm": null,

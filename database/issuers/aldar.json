@@ -1064,6 +1064,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- / Baa2",
+      "price": 100.1,
+      "ytm": 5.25,
+      "spread_bp": 105,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1191,7 +1204,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Aldar Properties."
       }
     ],
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-11-30",
+    "management_questions": [
+      {
+        "question": "Detail 2027 capex/land acquisition commitments vs AED 18.3bn free cash and recurring investment-property EBITDA target.",
+        "focus_area": "Liquidity & Capex",
+        "relevance": "Tests free-cash retention during expansion.",
+        "conviction_trigger": "Aldar Investment Net Debt/EBITDA <3.5x."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

@@ -1057,6 +1057,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A1 / A",
+      "price": 99.2,
+      "ytm": 5.15,
+      "spread_bp": 110,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1184,7 +1197,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Saudi Electricity Company (SEC)."
       }
     ],
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-11-24",
+    "management_questions": [
+      {
+        "question": "Detail 2027 RAB growth, capex envelope, and planned USD sukuk supply.",
+        "focus_area": "Capex & Supply",
+        "relevance": "Primary driver of spreads vs Saudi sovereign.",
+        "conviction_trigger": "Regulated WACC >=7% and clear sukuk calendar."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

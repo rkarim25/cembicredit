@@ -99,19 +99,43 @@
       "Credit rating constrained by South Africa sovereign (Ba2/BB-).",
       "Funded in ZAR DMTNs and DFI lines rather than public USD Eurobonds."
     ],
-    "background": "Established in 1983 and 100% state-owned under the DBSA Act, DBSA finances energy, water, transport, and municipal infrastructure across South Africa and SADC.",
+    "background": {
+      "business_overview": "Established in 1983 and 100% state-owned under the DBSA Act, DBSA finances energy, water, transport, and municipal infrastructure across South Africa and SADC.",
+      "asset_perimeter": "South Africa / Banks operations (DBSA JSE Listed DMTN Infrastructure Bonds & DFI Lines).",
+      "ownership_governance": "Rated Ba2 / BB- (Aligned with South Africa Sovereign); disclosures sourced from DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "2026",
-        "driver": "FY26 Audited Results: PAT ZAR 7.8bn (+47% YoY), Assets +7.8%, CIR 20.3%",
-        "impact": "Best profitability & efficiency print among SA state financial entities."
-      }
+      "2026 \u2014 FY26 Audited Results: PAT ZAR 7.8bn (+47% YoY), Assets +7.8%, CIR 20.3%: Best profitability & efficiency print among SA state financial entities."
     ],
     "catalysts": [
       {
         "date": "Jul-27",
         "event": "FY 2027 Audited Annual Report (YE Mar-27)",
-        "credit_impact": "Confirms municipal NPL provisioning and infrastructure disbursement pace."
+        "credit_impact": "Confirms municipal NPL provisioning and infrastructure disbursement pace.",
+        "impact": "Confirms municipal NPL provisioning and infrastructure disbursement pace."
+      },
+      {
+        "date": "2027-07-31",
+        "event": "Development Bank of Southern Africa (DBSA) FY 2027 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail Stage 3 NPL ratio on South African municipal and SOE loan exposures.",
+        "focus_area": "Asset Quality",
+        "relevance": "Impairment sensitivity"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for Development Bank of Southern Africa (DBSA).",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
+      },
+      {
+        "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+        "focus_area": "Funding & Capital",
+        "relevance": "Refinancing & CET1 buffer"
       }
     ]
   },
@@ -139,6 +163,16 @@
       "question": "Detail Stage 3 NPL ratio on South African municipal and SOE loan exposures.",
       "focus_area": "Asset Quality",
       "relevance": "Impairment sensitivity"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for Development Bank of Southern Africa (DBSA).",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
+    },
+    {
+      "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+      "focus_area": "Funding & Capital",
+      "relevance": "Refinancing & CET1 buffer"
     }
   ],
   "historical_notes": [
@@ -163,6 +197,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
       "price": null,
       "ytm": null,

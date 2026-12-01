@@ -121,6 +121,23 @@
         "event": "Jun-2027 $600m Senior Secured Bullet Maturity",
         "impact": "Key project-finance redemption milestone."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail exact cash balance inside the Leviathan Bond Principal Reserve Fund ahead of the $600m Jun-27 maturity.",
+        "focus_area": "Maturity Wall",
+        "relevance": "Jun-27 is 7 months away."
+      },
+      {
+        "question": "Confirm timing and funding split for Leviathan Phase 1B expansion capex.",
+        "focus_area": "Capex",
+        "relevance": "Affects post-2027 FCF sweep."
+      },
+      {
+        "question": "Assess Egyptian export receivables collection performance in 2026.",
+        "focus_area": "Counterparty Risk",
+        "relevance": "Egypt is a core export buyer."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -220,6 +237,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB (Fitch) / Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB (Fitch) / Ba3 (Moody's)",
       "price": null,
       "ytm": null,

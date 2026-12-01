@@ -138,29 +138,44 @@
       "Legacy coal generation assets awaiting state carve-out (NABE) resolution or phase-out costs.",
       "Upcoming Jul-27 EUR 500m Eurobond maturity (XS1577960203) to be refinanced at higher coupon."
     ],
-    "background": "Listed on the Warsaw Stock Exchange with 30.06% Polish State Treasury ownership, TAURON is Poland's largest electricity distributor and a major power generator and supplier.",
+    "background": {
+      "business_overview": "Listed on the Warsaw Stock Exchange with 30.06% Polish State Treasury ownership, TAURON is Poland's largest electricity distributor and a major power generator and supplier.",
+      "asset_perimeter": "Poland / Utilities operations (TAURON EUR 500m 2.375% Jul-27 (XS1577960203)).",
+      "ownership_governance": "Rated BBB- Stable (Fitch) / A(pol) Stable; disclosures sourced from TAURON FY24/FY25 Annual Reports, 9M 2026 WSE Filings & Fitch Sep-26, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Revenue PLN 26bn (+3%), Reported EBITDA +10% YoY",
-        "impact": "Distribution segment growth offset weaker renewable wind/hydro yields."
-      },
-      {
-        "date": "Sep 2026",
-        "driver": "Fitch Affirms 'BBB-', Revises Outlook to Stable (from Positive)",
-        "impact": "Reflected rising 2026-2029 grid capex lifting FFO net leverage toward 3.9x."
-      }
+      "Nov 2026 \u2014 9M26 Results: Revenue PLN 26bn (+3%), Reported EBITDA +10% YoY: Distribution segment growth offset weaker renewable wind/hydro yields.",
+      "Sep 2026 \u2014 Fitch Affirms 'BBB-', Revises Outlook to Stable (from Positive): Reflected rising 2026-2029 grid capex lifting FFO net leverage toward 3.9x."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 audited WSE report & Jul-27 EUR 500m refinancing launch",
-        "credit_impact": "Expected EUR green bond or KPO drawdown"
+        "credit_impact": "Expected EUR green bond or KPO drawdown",
+        "impact": "Expected EUR green bond or KPO drawdown"
       },
       {
         "date": "05-Jul-27",
         "event": "TAURON EUR 500m 2.375% Eurobond maturity (XS1577960203)",
-        "credit_impact": "Near-term Eurobond redemption"
+        "credit_impact": "Near-term Eurobond redemption",
+        "impact": "Near-term Eurobond redemption"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the funding plan for the Jul-27 EUR 500m Eurobond (XS1577960203) \u2014 new EUR green bond or BGK KPO loans?",
+        "focus_area": "Refinancing",
+        "relevance": "2027 EUR supply"
+      },
+      {
+        "question": "What is the updated status of coal asset ring-fencing / state capacity mechanism beyond 2028?",
+        "focus_area": "Coal Transition",
+        "relevance": "ESG & rating ceiling"
+      },
+      {
+        "question": "How much additional KPO low-cost grid funding is locked in for 2027\u20132028?",
+        "focus_area": "Liquidity & Interest",
+        "relevance": "Capex funding"
       }
     ]
   },
@@ -235,6 +250,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.7,
+      "ebitda": 6470.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- Stable (Fitch) / A(pol) Stable",
       "price": null,
       "ytm": null,

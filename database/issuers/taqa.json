@@ -1060,6 +1060,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Aa3 / AA-",
+      "price": 98.5,
+      "ytm": 4.9,
+      "spread_bp": 85,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1187,7 +1200,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Abu Dhabi National Energy (TAQA)."
       }
     ],
-    "last_updated": "2026-11-24"
+    "last_updated": "2026-11-24",
+    "management_questions": [
+      {
+        "question": "Detail 2027-2030 grid + Masdar capex funding mix vs target net leverage ceiling.",
+        "focus_area": "Capex",
+        "relevance": "Drives green bond supply.",
+        "conviction_trigger": "Net leverage <2.25x."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

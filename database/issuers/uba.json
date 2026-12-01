@@ -119,6 +119,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for United Bank for Africa Plc."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm peak Stage 3 NPL ratio (~8.1%) post-CBN forbearance exit and expected 2027 cost of risk.",
+        "focus_area": "Asset Quality",
+        "relevance": "9M26 provisions jumped nearly 5x YoY to NGN 272bn."
+      },
+      {
+        "question": "Indicate plans for a new USD Eurobond under the $1.5bn GMTN after redeeming the $300m Nov-26 bond.",
+        "focus_area": "DCM Supply",
+        "relevance": "Key CEMBI Nigeria bank issuance watch."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_questions": [
@@ -243,6 +260,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
       "price": null,
       "ytm": null,

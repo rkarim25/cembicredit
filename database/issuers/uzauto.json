@@ -112,6 +112,23 @@
         "event": "XS3187746097 Semi-Annual 7.375% Coupon",
         "impact": "Routine coupon servicing."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Assess market share and margin impact from Chinese EV imports and Uzbekistan WTO accession talks.",
+        "focus_area": "Competitive Moat",
+        "relevance": "Tests durability of 8.7% EBITDA margin."
+      },
+      {
+        "question": "Confirm GM licensing renewal terms and local content localization capex.",
+        "focus_area": "Licensing & Capex",
+        "relevance": "Key strategic dependency."
+      },
+      {
+        "question": "Detail unrestricted cash and dividend payout policy to Uzavtosanoat.",
+        "focus_area": "Cash Leakage",
+        "relevance": "Tracks liquidity buffer."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -198,6 +215,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
       "price": null,
       "ytm": null,

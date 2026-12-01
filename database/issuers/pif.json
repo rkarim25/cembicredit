@@ -133,6 +133,23 @@
         "event": "FY 2026 Annual Report",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Public Investment Fund (PIF)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide a breakdown of standalone HoldCo debt vs consolidated portfolio-company debt within SAR 725.3bn borrowings.",
+        "focus_area": "Structural Subordination",
+        "relevance": "Separates PIF direct senior unsecured claim from opco leverage."
+      },
+      {
+        "question": "Detail 2026-2030 domestic capital deployment pacing and any giga-project scope recalibrations.",
+        "focus_area": "Issuance Supply",
+        "relevance": "Drives annual Eurobond/Sukuk issuance budget."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -257,6 +274,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "SQB_Uzbekistan_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8129-9d46-ca8b11a3fb27",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SQB_Uzbekistan_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-01",
     "model_type": "bank",
     "financials_currency": "UZS",
     "provenance": "financials rebuilt 25-Nov-26 from SQB FY2024/FY2025 Audited Reports & 2026 S&P/Fitch Reviews"
@@ -46,6 +46,16 @@
       "observations": {
         "notes": "Assets >UZS 102tn (~11% system share), net loans >UZS 87.5tn, deposits >UZS 54tn, FY25 NPAT UZS 1.88tn (#2 in sector). Issued $300m perp AT1 in Oct-25 lifting Total CAR to ~19% (Tier 1 ~14.7%). Stage 3 loans & OREO 9.1% YE25; S&P revised outlook to Negative (Jul-26)."
       }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "UZS",
+      "source": "SQB (Uzpromstroybank) 9M 2026 Financial Disclosures (UzDaily / sqb.uz)",
+      "assets": 104200000.0,
+      "equity": 13000000.0,
+      "net_profit": 1207000.0,
+      "observations": "9M26 assets UZS 104.2trn (+9.5% YoY), total capital UZS 13.0trn (+14.7% YoY), total income UZS 20.0trn (+51.7% YoY), net profit UZS 1,207bn (-12.9% YoY; Q3 PAT UZS 101.9bn on elevated provisions)."
     }
   ],
   "capital_structure_tranches": [
@@ -105,7 +115,7 @@
     "source": "LSE-listed USD notes: $179m Jul-27 (XS2855478496), $400m 8.95% Jul-29 (XS2849506402), $300m Perp AT1 (XS3200158478)."
   },
   "credit_view": {
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Neutral / High-Carry Uzbek State Bank Under Asset Cleanup (BB / BB- Neg)",
       "target_price": null,
@@ -130,6 +140,7 @@
       "ownership_governance": "Majority state-owned (Ministry of Economy & Finance / UFRD); IFC/EBRD transformation engagement."
     },
     "recent_drivers": [
+      "9M 2026 Disclosures: Assets UZS 104.2trn (+9.5% YoY), Capital UZS 13.0trn (+14.7%), Income +51.7% YoY to UZS 20trn, but 9M PAT -12.9% to UZS 1,207bn on Q3 provisioning spike.",
       "FY25 & 2026: YE25 assets hit UZS 102tn (~$8.5bn) and NI UZS 1.88-1.9tn (+$300m Oct-25 AT1); S&P BB- Negative mid-26 on Stage 3 cleanup.",
       "Jul-26: S&P affirmed BB- and revised outlook to Negative on Stage 3 cleanup (9.1% YE25) and privatization execution risk.",
       "Mar-26: Fitch affirmed BB Stable (VR b); Oct-25 $300m perp AT1 lifted CAR to ~19%."
@@ -144,6 +155,23 @@
         "date": "2027-03-31",
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for SQB (Uzpromstroybank)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail legacy SOE NPL workout timeline and peak Stage 3 guidance (9.1% vs 12% S&P sensitivity).",
+        "focus_area": "Asset Quality",
+        "relevance": "Triggered S&P Negative outlook in Jul-26."
+      },
+      {
+        "question": "Update privatization timeline and impact on sovereign support assumptions beyond 2027.",
+        "focus_area": "Ownership & Support",
+        "relevance": "Determines Fitch/S&P rating uplift."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
       }
     ]
   },
@@ -279,6 +307,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
   "management_guidance_tracker": [
@@ -302,6 +343,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "9M 2026 Financial Update: Assets UZS 104.2trn; Q3 Provisioning Compression",
+      "source": "SQB 9M26 Disclosures",
+      "status": "Current Living View",
+      "summary": "9M26 assets UZS 104.2trn (+9.5%), equity/capital UZS 13.0trn (+14.7%), net profit UZS 1,207bn (-12.9% YoY due to Q326 provisioning)."
+    },
     {
       "date": "2026-11-25",
       "title": "SQB (Uzpromstroybank) \u2014 Verified Filings & Credit Profile",

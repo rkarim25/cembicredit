@@ -114,6 +114,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Joint Stock Company Kaspi.kz."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 2027 capital injection and breakeven timeline for Hepsiburada / Hepsi Bank in T\u00fcrkiye.",
+        "focus_area": "M&A Execution",
+        "relevance": "Flattened 9M26 consolidated NPAT growth."
+      },
+      {
+        "question": "Confirm consumer loan Stage 3 formation rate driving KZT 533.4bn gross NPLs at 74% coverage.",
+        "focus_area": "Asset Quality",
+        "relevance": "Monitors credit quality under high NBK base rates."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -238,6 +255,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- (Fitch) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

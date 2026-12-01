@@ -136,6 +136,25 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Mashreqbank PSC."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide breakdown of the +33% YoY loan growth (AED 190.6bn) by UAE GREs, real estate, and international books (Egypt/Turkey).",
+        "focus_area": "Asset Quality & Growth",
+        "relevance": "Fastest growth among major UAE banks.",
+        "conviction_trigger": "UAE/GRE share >70% and NPL <1.0%."
+      },
+      {
+        "question": "Detail CET1 ratio vs Total CAR (16.7%) post the Q3/Feb-26 capital and senior issuances.",
+        "focus_area": "Capital",
+        "relevance": "Buffer above CBUAE DSIB/min requirements for AT1 coupon safety.",
+        "conviction_trigger": "CET1 >13.0%."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -299,6 +318,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
       "price": null,
       "ytm": null,

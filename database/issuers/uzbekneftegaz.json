@@ -138,6 +138,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for JSC Uzbekneftegaz (UNG)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm post-2026 state dividend policy now that the 2025-26 exemption window concludes.",
+        "focus_area": "State Support",
+        "relevance": "Key driver of FCF retention."
+      },
+      {
+        "question": "Detail Uzbekistan GTL utilization rate and FY26\u201327 upstream reserve-replacement capex.",
+        "focus_area": "Operations",
+        "relevance": "Natural gas decline curve management."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -264,6 +281,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.57,
+      "ebitda": 16154000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
       "price": null,
       "ytm": null,

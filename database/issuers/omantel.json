@@ -127,6 +127,23 @@
         "event": "FY 2026 Preliminary",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Omantel (Oman Telecommunications)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down standalone Oman domestic EBITDA vs Zain consolidated dividends upstreamed for Oztel Sukuk service.",
+        "focus_area": "Cash Upstreaming",
+        "relevance": "Separates consolidated accounting earnings from HoldCo cash."
+      },
+      {
+        "question": "Quantify Sudan IAS 29 and FX headwinds embedded in 2026 consolidated net profit.",
+        "focus_area": "Earnings Quality",
+        "relevance": "Clarifies recurring cash vs non-cash hyperinflation noise."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -244,6 +261,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba1 (Moody's) / BB+ (Fitch)",
       "price": null,
       "ytm": null,

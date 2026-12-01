@@ -124,19 +124,43 @@
       "Tower lease liability burden (gap between 0.5x ex-lease and 1.8x total leverage).",
       "No active public USD Eurobond benchmark (funded via bank/DFI lines after retiring prior $505m notes)."
     ],
-    "background": "FTSE 100 listed telecommunications and mobile money operator across 14 sub-Saharan African countries (Nigeria, East Africa, Francophone Africa), majority-owned by Bharti Airtel.",
+    "background": {
+      "business_overview": "FTSE 100 listed telecommunications and mobile money operator across 14 sub-Saharan African countries (Nigeria, East Africa, Francophone Africa), majority-owned by Bharti Airtel.",
+      "asset_perimeter": "Pan-Africa / TMT operations (Airtel Africa Group Bank/DFI Facilities & Lease-Adjusted 0.5x Leverage).",
+      "ownership_governance": "Rated BBB- / Ba1 (Strong IG-Adjacent Profile); disclosures sourced from Airtel Africa FY25/FY26 Annual Reports (Mar-YE) & H1 2027 Results (Sep-26), read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "H1 FY27 (Sep-26): Revenue $3,823m, 50.3% Underlying EBITDA Margin",
-        "impact": "Continued margin expansion and Airtel Money growth (60.9m users)."
-      }
+      "Oct 2026 \u2014 H1 FY27 (Sep-26): Revenue $3,823m, 50.3% Underlying EBITDA Margin: Continued margin expansion and Airtel Money growth (60.9m users)."
     ],
     "catalysts": [
       {
         "date": "Jan-27",
         "event": "9M FY27 Trading Update & Airtel Money IPO Update",
-        "credit_impact": "Potential fintech monetization catalyst."
+        "credit_impact": "Potential fintech monetization catalyst.",
+        "impact": "Potential fintech monetization catalyst."
+      },
+      {
+        "date": "2027-01-29",
+        "event": "Airtel Africa plc 9M FY27 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Updated timeline and proceeds use for Airtel Money minority IPO?",
+        "focus_area": "Capital Structure",
+        "relevance": "Debt paydown vs shareholder returns"
+      },
+      {
+        "question": "Share of total debt now denominated in local currencies vs USD?",
+        "focus_area": "FX Localization",
+        "relevance": "Devaluation resilience"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Airtel Africa plc.",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
       }
     ]
   },
@@ -169,6 +193,11 @@
       "question": "Share of total debt now denominated in local currencies vs USD?",
       "focus_area": "FX Localization",
       "relevance": "Devaluation resilience"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Airtel Africa plc.",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
     }
   ],
   "historical_notes": [
@@ -193,6 +222,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
       "price": null,
       "ytm": null,

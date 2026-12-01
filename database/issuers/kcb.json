@@ -108,19 +108,43 @@
       "High Kenyan sovereign debt exposure capping credit rating at B-/B3.",
       "No liquid USD Eurobond benchmark (DFI Tier 2 funded)."
     ],
-    "background": "Headquartered in Nairobi and listed on the NSE, KCB Group is East Africa's largest banking group with operations in Kenya, DRC, Tanzania, Rwanda, Uganda, Burundi, and South Sudan.",
+    "background": {
+      "business_overview": "Headquartered in Nairobi and listed on the NSE, KCB Group is East Africa's largest banking group with operations in Kenya, DRC, Tanzania, Rwanda, Uganda, Burundi, and South Sudan.",
+      "asset_perimeter": "Kenya / Banks operations (KCB $100m BII Tier 2 Facility & East African Wholesale Funding).",
+      "ownership_governance": "Rated B3 / B- (Capped by Kenya Sovereign); disclosures sourced from KCB Group FY25 Annual Report, H126 & 9M 2026 NSE Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: PAT KES 58.6bn, Gross NPLs -17% YoY",
-        "impact": "Asset quality inflection and falling Kenyan yields boosted earnings."
-      }
+      "Nov 2026 \u2014 9M26 Results: PAT KES 58.6bn, Gross NPLs -17% YoY: Asset quality inflection and falling Kenyan yields boosted earnings."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 Audited NSE Results",
-        "credit_impact": "Confirms full-year gross NPL ratio drop and DRC subsidiary ROE."
+        "credit_impact": "Confirms full-year gross NPL ratio drop and DRC subsidiary ROE.",
+        "impact": "Confirms full-year gross NPL ratio drop and DRC subsidiary ROE."
+      },
+      {
+        "date": "2027-03-20",
+        "event": "KCB Group PLC FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 9M26 consolidated Total CAR and Core Capital buffer above CBK 14.5%/10.5% minimums.",
+        "focus_area": "Capital Buffers",
+        "relevance": "Dividend vs retention"
+      },
+      {
+        "question": "Breakdown of 17% NPL reduction between write-offs vs cash recoveries.",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost sustainability"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for KCB Group PLC.",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
       }
     ]
   },
@@ -153,6 +177,11 @@
       "question": "Breakdown of 17% NPL reduction between write-offs vs cash recoveries.",
       "focus_area": "Asset Quality",
       "relevance": "Credit cost sustainability"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for KCB Group PLC.",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
     }
   ],
   "historical_notes": [
@@ -177,6 +206,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B3 / B- (Capped by Kenya Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B3 / B- (Capped by Kenya Sovereign)",
       "price": null,
       "ytm": null,

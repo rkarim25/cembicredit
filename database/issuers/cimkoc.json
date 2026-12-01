@@ -787,6 +787,19 @@
       "ebitda": 212.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ Stable (Fitch, May-26)",
+      "price": 105.0,
+      "ytm": 8.6,
+      "spread_bp": 391,
+      "net_leverage": null,
+      "ebitda": 212.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "commodity_drivers": {
@@ -905,7 +918,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for \u00c7imko \u00c7imento."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "What is the expected 2027 volume trajectory as post-earthquake reconstruction transitions to normalized demand?",
+        "focus_area": "Demand & Margins",
+        "relevance": "Key driver of EBITDA sustainability."
+      },
+      {
+        "question": "Detail dividend/intercompany upstream policy to Sanko Holding.",
+        "focus_area": "Governance",
+        "relevance": "Cash leakage vs deleveraging."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

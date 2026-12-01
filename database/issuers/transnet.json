@@ -121,6 +121,23 @@
         "event": "$1.0bn 8.25% Eurobond Maturity (XS2582981952)",
         "impact": "Will test National Treasury guarantee utilization or Eurobond rollover."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm exact guarantee allocation earmarked for the $1.0bn Feb-2028 Eurobond vs domestic ZAR maturities.",
+        "focus_area": "State Guarantees",
+        "relevance": "Feb-28 bond is 15 months out."
+      },
+      {
+        "question": "Detail rail freight tonnage run-rate and gearing headroom below the 50% bank covenant limit.",
+        "focus_area": "Covenants & Ops",
+        "relevance": "FY26 gearing at 49.5% leaves 50bp buffer."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -254,6 +271,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Ba3 (Moody's)",
       "price": null,
       "ytm": null,

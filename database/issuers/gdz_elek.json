@@ -1052,6 +1052,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+      "price": 98.2,
+      "ytm": 9.1,
+      "spread_bp": 470,
+      "net_leverage": 3.1,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1179,7 +1192,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for GDZ Elektrik."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "What proportion of the $500m USD Eurobond principal/interest is hedged through maturity?",
+        "focus_area": "FX Hedging",
+        "relevance": "TRY tariff vs USD debt exposure."
+      },
+      {
+        "question": "Confirm 2026-2030 capex run-rate vs EMRA reimbursement schedule.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Fitch flags constrained FCF from heavy grid spend."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

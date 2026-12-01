@@ -118,6 +118,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Commercial International Bank (Egypt) S.A.E.."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify NIM sensitivity per 100bp of CBE policy rate cuts given high CASA mix and T-bill rollover.",
+        "focus_area": "NIM Trajectory",
+        "relevance": "CBE easing cycle affects sovereign yield income."
+      },
+      {
+        "question": "Confirm FCY liquidity coverage ratio and appetite for public USD senior/Tier 2 Eurobond issuance.",
+        "focus_area": "FCY Funding",
+        "relevance": "Potential CEMBI Egypt benchmark entrant."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      }
     ]
   },
   "management_questions": [
@@ -242,6 +259,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B Stable (Fitch)",
       "price": null,
       "ytm": null,

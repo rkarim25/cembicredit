@@ -120,19 +120,43 @@
       "Exposure to Romanian solidarity/windfall energy taxes and regulated gas/power caps.",
       "Limited standalone USD Eurobond liquidity (funded via OMV Group & internal cash)."
     ],
-    "background": "Listed on Bucharest Stock Exchange (BVB: SNP), OMV Petrom is Southeastern Europe's largest integrated energy group across E&P, Refining & Marketing, and Gas & Power.",
+    "background": {
+      "business_overview": "Listed on Bucharest Stock Exchange (BVB: SNP), OMV Petrom is Southeastern Europe's largest integrated energy group across E&P, Refining & Marketing, and Gas & Power.",
+      "asset_perimeter": "Romania / Energy operations (OMV Petrom Net Cash / OMV Group Treasury Framework).",
+      "ownership_governance": "Rated A3 / A- (Aligned with OMV Group) / Romania BBB-; disclosures sourced from OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY",
-        "impact": "Strong petroleum & electricity volumes sustaining capex self-funding."
-      }
+      "Nov 2026 \u2014 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Audited BVB Report & Neptun Deep First-Gas Timeline",
-        "credit_impact": "Updates 2027 capex peak and dividend distribution."
+        "credit_impact": "Updates 2027 capex peak and dividend distribution.",
+        "impact": "Updates 2027 capex peak and dividend distribution."
+      },
+      {
+        "date": "2027-02-05",
+        "event": "OMV Petrom S.A. FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm Neptun Deep 2027 first-gas budget and remaining capex commitment.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Free cash flow inflection"
+      },
+      {
+        "question": "Sensitivity to Romanian energy sector fiscal/tax changes in 2027 budget.",
+        "focus_area": "Fiscal Risk",
+        "relevance": "EBITDA conversion"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for OMV Petrom S.A..",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
       }
     ]
   },
@@ -165,6 +189,11 @@
       "question": "Sensitivity to Romanian energy sector fiscal/tax changes in 2027 budget.",
       "focus_area": "Fiscal Risk",
       "relevance": "EBITDA conversion"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for OMV Petrom S.A..",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
     }
   ],
   "historical_notes": [
@@ -189,6 +218,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
       "price": null,
       "ytm": null,

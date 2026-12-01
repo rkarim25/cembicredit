@@ -134,6 +134,23 @@
         "event": "Unsecured Bond Refinancing Window for MAF Bridge/Debt",
         "impact": "Potential USD benchmark EMTN issuance."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down MAF acquisition debt structure (bridge vs permanent unsecured term debt) and 2027-2028 maturity wall.",
+        "focus_area": "Refinancing",
+        "relevance": "Net debt rose +$6.5bn in 9M26."
+      },
+      {
+        "question": "Confirm ICD equity injection or dividend suspension policy to keep Net Debt/Equity below 2.75x.",
+        "focus_area": "Leverage Discipline",
+        "relevance": "Key for Baa2/BBB rating stability."
+      },
+      {
+        "question": "Update lessee concentration and Russian/sanctioned fleet insurance recovery status.",
+        "focus_area": "Asset Quality",
+        "relevance": "Drives exceptional items."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -233,6 +250,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1272.7,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
       "price": null,
       "ytm": null,

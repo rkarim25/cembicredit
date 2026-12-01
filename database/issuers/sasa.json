@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "id": "sasa",
+    "name": "SASA Polyester Sanayi A.Ş.",
+    "ticker": "SASA",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Materials",
+    "type": "corporate",
+    "rating": "B- Stable (Fitch / S&P)",
+    "tier": "B",
+    "benchmark_bond": "SASA EUR 299.1m (orig. EUR 415m) 4.75% Jan-31 Convertible (XS3243825851)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "SASA_Polyester_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-810a-bdb0-d07af35546c4",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SASA_Polyester_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "TRY",
+    "provenance": "SASA FY25 Audited KAP IAS 29 Statements, Jan-26 Convertible Bond & 9M26 Deleveraging Disclosures, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "SASA FY25 Audited KAP IAS 29 Report",
+      "revenue": 53119.0,
+      "calculated_ebitda": 7463.0,
+      "reported_ebitda": 7463.0,
+      "ebitda": 7463.0,
+      "ebitda_margin_pct": 14.0,
+      "net_debt": 120900.0,
+      "net_leverage": 16.2,
+      "net_profit": -21986.0,
+      "observations": "FY25 IAS 29 rev TRY 53.12bn (-16% YoY real), EBITDA TRY 7.46bn (14.0% margin), net loss TRY -21.99bn on FX/interest & capex; peak net leverage 16.2x."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "SASA 9M 2026 KAP & Investor Disclosures (Fitch/S&P B-)",
+      "net_debt": 132300.0,
+      "net_leverage": 8.7,
+      "observations": "9M26 net debt TRY 132.3bn, but LTM EBITDA recovery post-PTA/polymerization ramp & EUR 115.9m Mar-26 convertible equity conversion cut Net Debt/EBITDA from 16.2x to ~8.7x; EUR 415m 4.75% Jan-31 convertible issued Jan-26 (EUR 299.1m active after Mar-26 conversion)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "SASA EUR 299.1m 4.750% Senior Unsecured Convertible due Jan-31",
+      "instrument_type": "Senior Unsecured Convertible Bond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 323.0,
+      "coupon": "4.750%",
+      "maturity": "2031-01-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "XS3243825851; EUR 415m issued Jan-26, EUR 115.9m converted Mar-26"
+    },
+    {
+      "tranche_name": "SASA ECA & Syndicated Project Term Loans (Adana PTA/Polymer)",
+      "instrument_type": "Secured / ECA Project Debt",
+      "currency": "EUR/USD/TRY",
+      "amount_outstanding_usd_m": 3200.0,
+      "coupon": "EURIBOR / SOFR + margin",
+      "maturity": "2030-12-31",
+      "seniority": "Secured / Project Loans",
+      "governing_law": "Turkish / English Law",
+      "observation": "Total net debt ~TRY 132.3bn at 9M26"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 300.0,
+    "2027": 650.0,
+    "2028": 750.0,
+    "2029": 750.0,
+    "2030": 750.0,
+    "2031_plus": 323.0,
+    "total_outstanding_usd_m": 3523.0,
+    "source": "SASA KAP & Jan-26 Convertible Prospectus"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank/ECA project DSCR and leverage step-downs as Adana PTA plant ramps",
+    "restricted_payments_covenant": "Dividend restrictions during deleveraging phase",
+    "change_of_control_put": "Erdemoğlu Holding majority ownership & convertible CoC adjustments",
+    "negative_pledge": "Senior unsecured convertible negative pledge (subordinated to ECA-secured assets)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SASA Turkish & International Working Capital Lines",
+    "total_committed_capacity_usd_m": 500.0,
+    "drawn_amount_usd_m": 320.0,
+    "undrawn_available_usd_m": 180.0,
+    "drawn_margin": "EURIBOR / TLREF + 325 bps",
+    "undrawn_commitment_fee": "50 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Turkish Tier-1 Banks & European ECAs",
+    "rcf_financial_covenants": "Project DSCR & Leverage step-downs"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / High-Beta Turkish Capex-to-Cash Inflection Play (B- Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "SASA Polyester (Fitch/S&P B- Stable) is exiting a massive Adana PTA/polymerization capex cycle that pushed FY25 net leverage to 16.2x (TRY 7.46bn EBITDA, TRY -21.99bn net loss). In 2026, SASA issued a EUR 415m 4.75% Jan-31 convertible (XS3243825851, with EUR 115.9m converting to equity in Mar-26), while LTM EBITDA recovery cut 9M26 Net Debt/EBITDA to ~8.7x."
+    },
+    "positives": [
+      "Deleveraging inflection underway: Net Debt/EBITDA fell from 16.2x (FY25) to ~8.7x (9M26) as PTA capacity ramps.",
+      "EUR 115.9m Mar-26 convertible bond equity conversion directly reduced debt (EUR 299.1m remaining).",
+      "Domestic Turkish PTA import-substitution moat backed by anti-dumping tariffs & Erdemoğlu support."
+    ],
+    "negatives": [
+      "Still-elevated TRY 132.3bn net debt (~8.7x leverage) vulnerable to global polyester margin troughs.",
+      "Heavy EUR/USD ECA debt burden requiring sustained PTA ramp-up and FCF generation.",
+      "Senior unsecured convertible structurally subordinated behind secured ECA/project bank loans."
+    ],
+    "background": {
+      "business_overview": "Turkey's leading producer of polyester staple fibers, filament yarn, PET resin, and PTA.",
+      "asset_perimeter": "Integrated Adana petrochemical complex (new PTA & polymerization lines) + Yumurtalık port site.",
+      "ownership_governance": "Listed on BIST (SASA); majority controlled by Erdemoğlu Holding."
+    },
+    "recent_drivers": [
+      "2026 Inflection: Issued EUR 415m 4.75% 2031 convertible (EUR 115.9m converted Mar-26); 9M26 Net Debt/EBITDA cut to ~8.7x (from 16.2x FY25)."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY 2026 Audited KAP IAS 29 Results",
+        "impact": "Verifies full-year PTA EBITDA contribution and FCF inflection."
+      },
+      {
+        "date": "15-Jan-31",
+        "event": "EUR 299.1m 4.75% Convertible Maturity (XS3243825851)",
+        "impact": "Key convertible/equity-linked maturity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 PTA plant utilization rate and standalone quarterly EBITDA run-rate.",
+        "focus_area": "Operational Ramp",
+        "relevance": "Deleveraging speed"
+      },
+      {
+        "question": "Provide 2027-2028 ECA & bank debt amortization schedule vs projected FCF.",
+        "focus_area": "Maturity Wall",
+        "relevance": "Refinancing risk"
+      },
+      {
+        "question": "Clarify remaining convertible trigger prices on EUR 299.1m XS3243825851.",
+        "focus_area": "Equity Conversion",
+        "relevance": "Further debt reduction"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-PTA Deleveraging",
+      "management_target": "Step down Net Debt/EBITDA toward <5.0x via PTA ramp & equity conversions",
+      "current_runrate": "9M26 ~8.7x (down from 16.2x FY25)",
+      "tracking_status": "On Track",
+      "variance_analysis": "EUR 115.9m Mar-26 bond conversion + PTA margin ramp",
+      "last_guided_source": "SASA 9M26 / Fitch B-",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "18:00 Istanbul",
+    "ir_webcast_url": "https://www.sasa.com.tr/en/investor-relations",
+    "days_to_earnings": 99
+  },
+  "management_questions": [
+    {
+      "question": "Detail 9M26 PTA plant utilization rate and standalone quarterly EBITDA run-rate.",
+      "focus_area": "Operational Ramp",
+      "relevance": "Deleveraging speed"
+    },
+    {
+      "question": "Provide 2027-2028 ECA & bank debt amortization schedule vs projected FCF.",
+      "focus_area": "Maturity Wall",
+      "relevance": "Refinancing risk"
+    },
+    {
+      "question": "Clarify remaining convertible trigger prices on EUR 299.1m XS3243825851.",
+      "focus_area": "Equity Conversion",
+      "relevance": "Further debt reduction"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: SASA Polyester Sanayi A.Ş. (Deleveraging 16.2x->8.7x & EUR Convertible)",
+      "source": "SASA FY25 Audited KAP IAS 29 Statements, Jan-26 Convertible Bond & 9M26 Deleveraging Disclosures, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 lev 16.2x fell to ~8.7x at 9M26 (net debt TRY 132.3bn); issued EUR 415m 4.75% Jan-31 conv (XS3243825851, EUR 115.9m converted Mar-26)."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Materials",
+      "topic": "Deleveraging 16.2x->8.7x & EUR Convertible",
+      "source": "SASA FY25/9M26 KAP / Fitch",
+      "note": "FY25 lev 16.2x fell to ~8.7x at 9M26 (net debt TRY 132.3bn); issued EUR 415m 4.75% Jan-31 conv (XS3243825851, EUR 115.9m converted Mar-26)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- Stable (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 50.0,
+    "base_case_px": 85.0,
+    "recovery_floor_pct": 50.0,
+    "recovery_base_pct": 85.0,
+    "implied_stress_ev_multiple": "6.5x-7.5x Normalized Integrated PTA/Polyester EBITDA",
+    "restructuring_framework": "Turkish Concordat / ECA & Bank Restructuring Precedent",
+    "thesis": "Turkey's largest polyester & PTA producer (B- Stable Fitch/S&P) transitioning past peak capex: net leverage dropped from 16.2x (FY25) to ~8.7x (9M26) aided by EUR 115.9m convertible equity conversion."
+  }
+}

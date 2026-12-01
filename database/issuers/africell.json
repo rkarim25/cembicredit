@@ -1187,6 +1187,19 @@
       "ebitda": 79.5,
       "fcf": -33.9,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- Positive (Fitch, Oct-26) / B3",
+      "price": 103.24,
+      "ytm": 9.26,
+      "spread_bp": 452,
+      "net_leverage": 6.08,
+      "ebitda": 79.5,
+      "fcf": -33.9,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1314,7 +1327,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Africell."
       }
     ],
-    "last_updated": "2026-11-23"
+    "last_updated": "2026-11-23",
+    "management_questions": [
+      {
+        "question": "Confirm Angola EBITDA breakeven/margin contribution and USD cash upstreaming efficiency in 9M 2026.",
+        "focus_area": "Angola Ramp & FX",
+        "relevance": "Primary driver of Fitch Positive Outlook."
+      },
+      {
+        "question": "Outline 2027 capex guidance following early-2026 $60m tap deployment.",
+        "focus_area": "FCF",
+        "relevance": "Tests sustainable FCF post-tap."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

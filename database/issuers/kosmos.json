@@ -1086,6 +1086,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- / B3",
+      "price": 89.5,
+      "ytm": 10.45,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1216,11 +1229,7 @@
       "ownership_governance": "NYSE & LSE listed (KOS)."
     },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "Q326 Earnings: $410m Rev, $35m Adj. NI, >$500m YTD Debt Reduction",
-        "impact": "Strong liquidity and Apr-33 RBL extension shift focus to 2028 bond refi."
-      },
+      "Nov 2026 \u2014 Q326 Earnings: $410m Rev, $35m Adj. NI, >$500m YTD Debt Reduction: Strong liquidity and Apr-33 RBL extension shift focus to 2028 bond refi.",
       "Q3/9M26: Q3 production averaged 69.2 kboepd (+6% YoY, +17% ex-EG) on $410m Q3 revenue; liquidity ~$570m and net debt cut >$500m YTD to $2.47bn alongside $1.2bn RBL extension to Apr-33.",
       "Nov-26: Amended & extended $1.2bn RBL facility from Dec-2029 to April 2033; 9M26 EBITDAX ~$800m, net debt cut >$500m YTD to $2.47bn.",
       "Q3/9M 2026 Results: 9M EBITDAX ~$800m (nearly 2x YoY), net debt cut >$500m YTD to $2.47bn (vs $2.98bn start of year), targeting <$2.4bn by YE26."
@@ -1237,7 +1246,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Kosmos Energy."
       }
     ],
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-11-30",
+    "management_questions": [
+      {
+        "question": "Detail 2027 FCF sweep allocation between RBL amortization and 2027/2028 senior note buybacks/calls.",
+        "focus_area": "Deleveraging",
+        "relevance": "2027 bond refi overhang vs $500m+ YTD debt reduction.",
+        "conviction_trigger": "Net debt <$2.2bn by H127."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

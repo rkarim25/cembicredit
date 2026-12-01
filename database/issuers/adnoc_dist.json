@@ -125,6 +125,23 @@
         "event": "Q1 2027 Operational & Egypt Integration Update",
         "impact": "Tracks non-fuel retail margin expansion."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Assess appetite for debut standalone USD sukuk/Eurobond issuance vs bank term loans given 0.59x leverage.",
+        "focus_area": "Funding Strategy",
+        "relevance": "Determines CEMBI BD index entry."
+      },
+      {
+        "question": "Quantify Egypt JV (TotalEnergies Marketing Egypt) EBITDA contribution and FX repatriation mechanics.",
+        "focus_area": "International Expansion",
+        "relevance": "Tests EGP exposure."
+      },
+      {
+        "question": "Outline 2027-2028 dividend policy vs growth capex for Saudi and EV charging rollouts.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Governs net debt floor."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -224,6 +241,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "AA- (Implied ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.7,
+      "ebitda": 3860.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "AA- (Implied ADNOC Group)",
       "price": null,
       "ytm": null,

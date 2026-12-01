@@ -110,6 +110,23 @@
         "event": "FY2026-27 Annual Report",
         "impact": "Updates cash pile, dividend to ICD, and Boeing/Airbus delivery capex."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm total gross lease + financial debt at 31-Mar-26 and H1 FY27 dividend distributions to ICD.",
+        "focus_area": "Leverage & Dividends",
+        "relevance": "Quantifies net cash buffer."
+      },
+      {
+        "question": "Detail Boeing 777X delivery delays and 2027-2029 fleet capex commitments.",
+        "focus_area": "Capex",
+        "relevance": "Drives FCF trajectory."
+      },
+      {
+        "question": "Indicate any plans for benchmark USD Sukuk or EETC issuance ahead of DWC expansion.",
+        "focus_area": "Supply",
+        "relevance": "Assesses primary market supply."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -196,6 +213,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "NR (Dubai State-Owned)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "NR (Dubai State-Owned)",
       "price": null,
       "ytm": null,

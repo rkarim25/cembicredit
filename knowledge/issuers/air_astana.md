@@ -4,7 +4,7 @@ _Page created 30-Nov-26 from `database/issuers/air_astana.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%).
 

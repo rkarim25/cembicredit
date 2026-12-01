@@ -96,29 +96,44 @@
       "Rapid 31.5% loan expansion in FY25 increases seasoning risk if regional growth slows.",
       "Smaller balance sheet scale relative to GCC A-rated peers."
     ],
-    "background": "Established in 1971 and listed on Bahrain Bourse, BBK operates commercial, retail, and treasury banking in Bahrain, Kuwait, India, and UAE/Turkey representative offices.",
+    "background": {
+      "business_overview": "Established in 1971 and listed on Bahrain Bourse, BBK operates commercial, retail, and treasury banking in Bahrain, Kuwait, India, and UAE/Turkey representative offices.",
+      "asset_perimeter": "Bahrain / Banks operations (BBK $500m 6.875% Senior Unsecured EMTN Jun-29 (XS2834924867)).",
+      "ownership_governance": "Rated B2 Stable (Moody's); disclosures sourced from BBK FY24/FY25 Annual Reports & 9M 2026 Bahrain Bourse Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Net Profit BHD 62m (+9%), Operating Income BHD 138m (+16%)",
-        "impact": "Core NII and fee growth drove earnings expansion even as securities MTM weighed on comprehensive income."
-      },
-      {
-        "date": "2026",
-        "driver": "Sustainability-Linked Conversion of $500m Club Facility",
-        "impact": "Maintained diversified international wholesale liquidity alongside XS2834924867."
-      }
+      "Nov 2026 \u2014 9M26 Results: Net Profit BHD 62m (+9%), Operating Income BHD 138m (+16%): Core NII and fee growth drove earnings expansion even as securities MTM weighed on comprehensive income.",
+      "2026 \u2014 Sustainability-Linked Conversion of $500m Club Facility: Maintained diversified international wholesale liquidity alongside XS2834924867."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 audited financial statements & CBB CAR disclosure",
-        "credit_impact": "Key check on OCI recovery and NPL ratio"
+        "credit_impact": "Key check on OCI recovery and NPL ratio",
+        "impact": "Key check on OCI recovery and NPL ratio"
       },
       {
         "date": "06-Jun-29",
         "event": "BBK $500m 6.875% Senior EMTN maturity (XS2834924867)",
-        "credit_impact": "Sole benchmark USD maturity"
+        "credit_impact": "Sole benchmark USD maturity",
+        "impact": "Sole benchmark USD maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What proportion of the BHD 1.23bn investment portfolio is held at FVOCI vs amortized cost, and how sensitive is CET1 to Bahrain sovereign spread widening?",
+        "focus_area": "Sovereign Nexus & OCI",
+        "relevance": "Capital sensitivity"
+      },
+      {
+        "question": "What are exact 9M26 NPL, Stage 2, and CAR percentages?",
+        "focus_area": "Asset Quality & Capital",
+        "relevance": "Loss-absorption headroom"
+      },
+      {
+        "question": "How is the Kuwait branch contributing to loan growth and FX funding?",
+        "focus_area": "Geographic Mix",
+        "relevance": "Diversification"
       }
     ]
   },
@@ -193,6 +208,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B2 Stable (Moody's)",
       "price": null,
       "ytm": null,

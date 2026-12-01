@@ -158,29 +158,44 @@
       "$500m 2.50% Oct-27 bond refinancing will reprice higher than its legacy 2.50% coupon.",
       "High summer UAE cooling demand concentration and customer concentration in Abu Dhabi/Dubai real estate."
     ],
-    "background": "Listed on DFM and headquartered in Abu Dhabi, Tabreed owns and operates 90+ district cooling plants across UAE, Saudi Arabia, Oman, Bahrain, Egypt, and India.",
+    "background": {
+      "business_overview": "Listed on DFM and headquartered in Abu Dhabi, Tabreed owns and operates 90+ district cooling plants across UAE, Saudi Arabia, Oman, Bahrain, Egypt, and India.",
+      "asset_perimeter": "UAE / Utilities operations (Tabreed $700m 5.279% Green Sukuk Mar-30 (XS3013061489)).",
+      "ownership_governance": "Rated BBB Stable (Fitch) / Baa3 Stable (Moody's); disclosures sourced from Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%",
-        "impact": "Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x."
-      },
-      {
-        "date": "Feb 2025",
-        "driver": "$700m 5.279% Green Sukuk Mar-30 (XS3013061489)",
-        "impact": "Refinanced 2025 sukuk wall and locked in 5yr green funding."
-      }
+      "Nov 2026 \u2014 9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%: Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x.",
+      "Feb 2025 \u2014 $700m 5.279% Green Sukuk Mar-30 (XS3013061489): Refinanced 2025 sukuk wall and locked in 5yr green funding."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 DFM audited earnings & deleveraging trajectory vs 4.6x",
-        "credit_impact": "Confirms post-PAL Cooling FCF inflection"
+        "credit_impact": "Confirms post-PAL Cooling FCF inflection",
+        "impact": "Confirms post-PAL Cooling FCF inflection"
       },
       {
         "date": "21-Oct-27",
         "event": "Tabreed $500m 2.50% Senior Bond maturity",
-        "credit_impact": "2027 refinancing watch"
+        "credit_impact": "2027 refinancing watch",
+        "impact": "2027 refinancing watch"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected timeline to bring Net Debt/EBITDA back below 4.0x following the PAL Cooling acquisition?",
+        "focus_area": "Deleveraging",
+        "relevance": "BBB/Baa3 rating headroom"
+      },
+      {
+        "question": "What total capex commitment is required across 2027\u20132028 for the Palm Jebel Ali concession?",
+        "focus_area": "FCF & Capex",
+        "relevance": "Refinancing needs"
+      },
+      {
+        "question": "Will the Oct-27 $500m bond be refinanced via Green Sukuk or bank term facilities?",
+        "focus_area": "Refinancing Plan",
+        "relevance": "2027 supply"
       }
     ]
   },
@@ -255,6 +270,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.67,
+      "ebitda": 1252.0,
+      "fcf": 970.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
       "price": null,
       "ytm": null,

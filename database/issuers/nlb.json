@@ -133,6 +133,23 @@
         "event": "S&P Potential Upgrade Review to A-",
         "impact": "Tracks bail-inable buffer build post-AT1."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm proforma Total CAR and CET1 post-17-Nov-26 \u20ac350m 7.40% AT1 issuance.",
+        "focus_area": "Capital Buffers",
+        "relevance": "Tests S&P ALAC upgrade threshold."
+      },
+      {
+        "question": "Detail NII sensitivity to ECB policy rate cuts across Slovenian vs Serbian books.",
+        "focus_area": "NIM",
+        "relevance": "Drives 2027 earnings."
+      },
+      {
+        "question": "Update M&A pipeline in Croatia / Western Balkans.",
+        "focus_area": "Capital Deployment",
+        "relevance": "Monitors CET1 buffer usage."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -219,6 +236,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
       "price": null,
       "ytm": null,

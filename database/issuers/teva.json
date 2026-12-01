@@ -182,6 +182,26 @@
         "event": "Potential High-Coupon 2029-2031 SLB Call / Tenders",
         "impact": "Further IG spread compression on lower coupon refinancing."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm FY26-27 cash opioid settlement outflows and working capital impact on achieving the 2.0x YE27 net leverage target.",
+        "focus_area": "Deleveraging",
+        "relevance": "Tests FCF allocation between debt reduction and pipeline capex.",
+        "conviction_trigger": "Annual FCF >$2.0bn post-settlements."
+      },
+      {
+        "question": "Detail post-Revlimid generic erosion curve vs Austedo/Ajovy/Uzedy/duvakitug growth bridge for 2027.",
+        "focus_area": "EBITDA Mix",
+        "relevance": "Sustained >30% EBITDA margin requires innovative growth outpacing generics.",
+        "conviction_trigger": "Innovative sales >$3.5bn run-rate."
+      },
+      {
+        "question": "Outline next liability management targets following the ~$4.9bn IG refinancing (e.g., 7.875% 2031 SLBs).",
+        "focus_area": "Capital Structure",
+        "relevance": "Drives coupon savings and curve flattening.",
+        "conviction_trigger": "Continued tender of high-coupon legacy HY notes."
+      }
     ]
   },
   "management_questions": [
@@ -343,6 +363,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa3 / BBB- / BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.11,
+      "ebitda": 4600.0,
+      "fcf": 2068.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa3 / BBB- / BBB-",
       "price": null,
       "ytm": null,

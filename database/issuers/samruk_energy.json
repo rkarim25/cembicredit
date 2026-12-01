@@ -109,6 +109,23 @@
         "event": "Kazakhstan 2027 Capacity Tariff Adjustment",
         "impact": "Supports EBITDA pass-through for capex."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide 2027-2029 consolidated capex schedule for Almaty CHP gasification and Ekibastuz expansion.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Determines peak leverage and bond supply."
+      },
+      {
+        "question": "Confirm expected tariff adjustments to cover higher fuel and debt-service costs.",
+        "focus_area": "Regulation",
+        "relevance": "Protects 'b+' standalone profile."
+      },
+      {
+        "question": "Detail currency split of debt and any planned USD Eurobond issuance.",
+        "focus_area": "FX & Supply",
+        "relevance": "Gauges FX mismatch."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -195,6 +212,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

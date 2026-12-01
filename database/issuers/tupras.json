@@ -1059,6 +1059,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB / BB-",
+      "price": 99.5,
+      "ytm": 7.2,
+      "spread_bp": 315,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1189,11 +1202,7 @@
       "ownership_governance": "Controlled by Ko\u00e7 Holding & Entek/partner; BIST-listed (TUPRS)."
     },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "Q326 EBITDA TRY 88.73bn & Margin Guidance Raised to $13-15/bbl",
-        "impact": "Strong crack spreads anchor net-cash fortress balance sheet."
-      },
+      "Nov 2026 \u2014 Q326 EBITDA TRY 88.73bn & Margin Guidance Raised to $13-15/bbl: Strong crack spreads anchor net-cash fortress balance sheet.",
       "9M26 (KAP): Revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 refining margin $36.3/bbl, net cash TRY 165.4bn, capex $532m.",
       "Early Nov-26 (Q3/9M 2026): 9M rev ~TL 1.17tn, 9M EBITDA TL 164bn (Q3 TL 88.7-90bn), 9M NI TL 121.3bn, NRM $23.0/bbl, net cash maintained; FY26 NRM guidance raised to $20-22/bbl."
     ],
@@ -1209,7 +1218,26 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcpra\u015f (Turkish Petroleum)."
       }
     ],
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-11-30",
+    "management_questions": [
+      {
+        "question": "Confirm dividend distribution vs retained net cash buffer ahead of 2027 Eurobond maturity ($700m 2027s/curve).",
+        "focus_area": "Liquidity & Payout",
+        "relevance": "High earnings often trigger large Ko\u00e7-group dividends.",
+        "conviction_trigger": "Net cash >$1bn post dividend."
+      },
+      {
+        "question": "Detail 2027 green hydrogen / SAF / Entek capex commitments beyond the ~$700m FY26 envelope.",
+        "focus_area": "Capex",
+        "relevance": "Long-term capital allocation.",
+        "conviction_trigger": "Annual capex <$1.0bn."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

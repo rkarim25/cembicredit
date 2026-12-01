@@ -149,6 +149,23 @@
         "event": "Q1 2027 Saudi Banking Liquidity & CoR Update",
         "impact": "Monitors SAIBOR deposit repricing."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide Q3/9M26 Basel III CET1 and Total CAR figures post-2026 AT1 and Tier 2 sukuk issuances.",
+        "focus_area": "Capital Buffers",
+        "relevance": "Tracks distance to AT1 MDA trigger."
+      },
+      {
+        "question": "Detail wholesale vs CASA deposit mix evolution and sensitivity to Fed/SAMA rate cuts.",
+        "focus_area": "NIM & Funding",
+        "relevance": "100% LDR heightens funding sensitivity."
+      },
+      {
+        "question": "Break down Vision 2030 giga-project contractor exposure within Stage 2 loans.",
+        "focus_area": "Asset Quality",
+        "relevance": "Key macro watch item."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -248,6 +265,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

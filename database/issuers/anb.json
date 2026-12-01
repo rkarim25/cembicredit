@@ -115,29 +115,44 @@
       "Exposure to Saudi giga-project corporate credit cycle and time-deposit funding cost shifts.",
       "USD DCM presence concentrated in deeply subordinated AT1 perpetual sukuk ($1.5bn)."
     ],
-    "background": "Listed on Tadawul and 40%-owned by Jordan's Arab Bank plc, ANB is a major Saudi commercial bank (>SAR 300bn assets) serving corporate, treasury, and retail clients across the Kingdom.",
+    "background": {
+      "business_overview": "Listed on Tadawul and 40%-owned by Jordan's Arab Bank plc, ANB is a major Saudi commercial bank (>SAR 300bn assets) serving corporate, treasury, and retail clients across the Kingdom.",
+      "asset_perimeter": "Saudi Arabia / Banks operations (ANB Sukuk $750m 6.50% Perp AT1 (XS3482759688)).",
+      "ownership_governance": "Rated A- Stable (Fitch) / A- Stable (S&P); disclosures sourced from ANB FY24/FY25 Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Assets Cross SAR 302.5bn, Net Profit SAR 4.13bn (+4.1%)",
-        "impact": "Sustained NII expansion (+6.9%) offset tighter deposit competition."
-      },
-      {
-        "date": "2026",
-        "driver": "$750m 6.50% AT1 Capital Sukuk Issuance (XS3482759688)",
-        "impact": "Reinforced Tier 1 regulatory cushion for Vision 2030 corporate lending."
-      }
+      "Oct 2026 \u2014 9M26 Results: Assets Cross SAR 302.5bn, Net Profit SAR 4.13bn (+4.1%): Sustained NII expansion (+6.9%) offset tighter deposit competition.",
+      "2026 \u2014 $750m 6.50% AT1 Capital Sukuk Issuance (XS3482759688): Reinforced Tier 1 regulatory cushion for Vision 2030 corporate lending."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Tadawul audited financial statements & SAMA CAR print",
-        "credit_impact": "Confirms year-end LDR and Stage 3 coverage"
+        "credit_impact": "Confirms year-end LDR and Stage 3 coverage",
+        "impact": "Confirms year-end LDR and Stage 3 coverage"
       },
       {
         "date": "2030/2031",
         "event": "First call windows on dual $750m AT1 sukuk tranches",
-        "credit_impact": "Key reset/extension risk watch"
+        "credit_impact": "Key reset/extension risk watch",
+        "impact": "Key reset/extension risk watch"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "With 9M26 loan growth (+9.3%) outpacing deposits (+3.2%), how will ANB fund 2027 corporate demand without eroding NIM?",
+        "focus_area": "Funding & NIM",
+        "relevance": "Core spread compression risk"
+      },
+      {
+        "question": "What is ANB's exact Pillar 1 + Pillar 2 CET1 buffer above the AT1 distribution restriction trigger?",
+        "focus_area": "AT1 Coupon Safety",
+        "relevance": "XS3482759688 / XS3170935608"
+      },
+      {
+        "question": "Does management plan senior unsecured USD EMTN/sukuk diversification alongside AT1 issuance?",
+        "focus_area": "Capital Structure",
+        "relevance": "Senior vs subordinated supply"
       }
     ]
   },
@@ -212,6 +227,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- Stable (Fitch) / A- Stable (S&P)",
       "price": null,
       "ytm": null,

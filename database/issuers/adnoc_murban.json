@@ -144,6 +144,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for ADNOC Murban."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027 GMTN/Sukuk issuance budget and target debt ceiling for ADNOC Murban.",
+        "focus_area": "Supply & Structure",
+        "relevance": "Assesses secondary curve supply pressure."
+      },
+      {
+        "question": "Detail Fujairah export pipeline capacity utilization vs Hormuz marine export routes.",
+        "focus_area": "Geopolitics",
+        "relevance": "Tests export continuity under regional tensions."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -268,6 +285,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
       "price": null,
       "ytm": null,

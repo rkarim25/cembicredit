@@ -1051,6 +1051,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- (Fitch) / Ba3 (Moody's)",
+      "price": 100.2,
+      "ytm": 6.45,
+      "spread_bp": 185,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1179,6 +1192,25 @@
         "date": "Semi-Annual",
         "event": "FX Syndicated Loan Rollover",
         "impact": "Roll rate >100% and pricing confirm offshore market access."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm net FX liquidity buffer in unencumbered nostro balances and 2026-27 syndication roll rate.",
+        "focus_area": "FX Liquidity",
+        "relevance": "Measures insulation against external market shocks.",
+        "conviction_trigger": ">100% syndication roll and comfortable FX LCR."
+      },
+      {
+        "question": "Detail Stage 2 migration, restructured loan share, and CET1 sensitivity to a 10% TRY depreciation.",
+        "focus_area": "Asset Quality & Capital",
+        "relevance": "Tests 11.2% CET1 resilience under FX/credit stress.",
+        "conviction_trigger": "<50bp CET1 impact per 10% TRY move."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
       }
     ]
   },

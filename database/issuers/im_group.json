@@ -104,19 +104,43 @@
       "No public USD Eurobond (DFI-funded).",
       "Corporate/SME credit exposure across Kenya, Tanzania, Rwanda, and Uganda."
     ],
-    "background": "Nairobi-headquartered regional banking group listed on NSE with operations across Kenya, Rwanda, Tanzania, Uganda, and a JV in Mauritius (Bank One).",
+    "background": {
+      "business_overview": "Nairobi-headquartered regional banking group listed on NSE with operations across Kenya, Rwanda, Tanzania, Uganda, and a JV in Mauritius (Bank One).",
+      "asset_perimeter": "Kenya / Banks operations (I&M Group DFI Subordinated & Senior Funding Lines).",
+      "ownership_governance": "Rated B / B- (Capped by Kenya Sovereign); disclosures sourced from I&M Group H125, H126 & Q3/9M 2026 NSE Filings, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Assets KES 807bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%",
-        "impact": "Exceptional balance sheet growth with falling credit risk."
-      }
+      "Nov 2026 \u2014 9M26 Results: Assets KES 807bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%: Exceptional balance sheet growth with falling credit risk."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 Audited NSE Results",
-        "credit_impact": "Confirms full-year CAR, NPL coverage, and Bank One Mauritius contribution."
+        "credit_impact": "Confirms full-year CAR, NPL coverage, and Bank One Mauritius contribution.",
+        "impact": "Confirms full-year CAR, NPL coverage, and Bank One Mauritius contribution."
+      },
+      {
+        "date": "2027-03-25",
+        "event": "I&M Group PLC FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 Kenyan vs regional subsidiary (Rwanda/Tanzania/Uganda) ROE and NPL split.",
+        "focus_area": "Regional Diversification",
+        "relevance": "Earnings resilience"
+      },
+      {
+        "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for I&M Group PLC.",
+        "focus_area": "Asset Quality",
+        "relevance": "Capital preservation"
+      },
+      {
+        "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+        "focus_area": "Funding & Capital",
+        "relevance": "Refinancing & CET1 buffer"
       }
     ]
   },
@@ -144,6 +168,16 @@
       "question": "Detail 9M26 Kenyan vs regional subsidiary (Rwanda/Tanzania/Uganda) ROE and NPL split.",
       "focus_area": "Regional Diversification",
       "relevance": "Earnings resilience"
+    },
+    {
+      "question": "Detail Stage 2/3 loan migration, NPL coverage, and cost of risk trajectory for I&M Group PLC.",
+      "focus_area": "Asset Quality",
+      "relevance": "Capital preservation"
+    },
+    {
+      "question": "Confirm wholesale vs retail deposit mix, LCR/NSFR headroom, and 2027 Eurobond/AT1 issuance plans.",
+      "focus_area": "Funding & Capital",
+      "relevance": "Refinancing & CET1 buffer"
     }
   ],
   "historical_notes": [
@@ -168,6 +202,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B / B- (Capped by Kenya Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B / B- (Capped by Kenya Sovereign)",
       "price": null,
       "ytm": null,

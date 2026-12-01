@@ -2836,6 +2836,7 @@ function renderGuidanceAndNews() {
               <span>🏢</span> Operational Perimeter &amp; Background
             </div>
             <div style="font-size:11.5px; color:var(--text-muted); line-height:1.5; display:flex; flex-direction:column; gap:6px;">
+              ${typeof bg === 'string' ? `<div>${escapeHtml(bg)}</div>` : ''}
               ${bg.business_overview ? `<div><strong style="color:#0f172a;">Overview:</strong> ${escapeHtml(bg.business_overview)}</div>` : ''}
               ${bg.asset_perimeter ? `<div><strong style="color:#0f172a;">Perimeter:</strong> ${escapeHtml(bg.asset_perimeter)}</div>` : ''}
               ${bg.ownership_governance ? `<div><strong style="color:#0f172a;">Governance:</strong> ${escapeHtml(bg.ownership_governance)}</div>` : ''}
@@ -2847,7 +2848,7 @@ function renderGuidanceAndNews() {
               <span>⚡</span> Recent Drivers &amp; Earnings Pulse
             </div>
             <ul style="margin:0; padding-left:18px; display:flex; flex-direction:column; gap:6px; font-size:11.5px; color:var(--text-muted); line-height:1.45;">
-              ${(Array.isArray(drivers) ? drivers : []).map(d => `<li>${escapeHtml(d)}</li>`).join('')}
+              ${(Array.isArray(drivers) ? drivers : []).map(d => `<li>${escapeHtml(typeof d === 'object' && d !== null ? [d.date, d.driver || d.title, d.impact || d.summary].filter(Boolean).join(' — ') : d)}</li>`).join('')}
             </ul>
           </div>
         </div>
@@ -2868,7 +2869,7 @@ function renderGuidanceAndNews() {
                     ${escapeHtml(c.event || 'Catalyst Event')}
                   </div>
                   <div style="font-size:10.5px; color:var(--text-dim); line-height:1.4;">
-                    ${escapeHtml(c.impact || '')}
+                    ${escapeHtml(c.impact || c.credit_impact || '')}
                   </div>
                 </div>
               `).join('')}

@@ -1080,6 +1080,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "RD / D (Selective Default, 2026)",
+      "price": 64.0,
+      "ytm": 19.25,
+      "spread_bp": 1485,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1208,7 +1221,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ukraine Rail (Ukrzaliznytsia)."
       }
     ],
-    "last_updated": "2026-11-29"
+    "last_updated": "2026-11-29",
+    "management_questions": [
+      {
+        "question": "Quantify annualized EBITDA uplift from the Aug-26 30% freight tariff hike and revised restructuring terms (coupon/haircut/security) for the $1.1bn LPNs.",
+        "focus_area": "Restructuring Terms",
+        "relevance": "Direct recovery determinant for bondholders.",
+        "conviction_trigger": "Par/low-haircut extension with cash step-up coupon >=6%."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
     {

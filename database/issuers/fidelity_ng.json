@@ -109,6 +109,23 @@
         "event": "FY2026 Audited NGX Results",
         "impact": "Tracks post-Eurobond FX liquidity and NIM normalization."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm completion status of private placement to meet CBN \u20a6500bn international bank capital floor.",
+        "focus_area": "Recapitalization",
+        "relevance": "Key S&P/Fitch rating anchor."
+      },
+      {
+        "question": "Detail post-Oct-26 FX liquidity buffer and any plans to re-enter USD Eurobond markets in 2027.",
+        "focus_area": "FX & Supply",
+        "relevance": "Determines potential new CEMBI supply."
+      },
+      {
+        "question": "Quantify Oil & Gas / Power loan restructuring share in Stage 2.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests durability of 2.4% NPL."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -201,6 +218,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "B Stable (Fitch) / B- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "B Stable (Fitch) / B- Stable (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -1688,10 +1688,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1717,21 +1730,10 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
-      {
-        "date": "24 Nov 2026",
-        "driver": "Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt",
-        "impact": "Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing",
-        "impact": "Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing",
-        "impact": "Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
-      },
+      "Late-Nov/Dec-26 Restructuring Execution: Braskem sought Brazil court extension to formalize 24-Nov $4.9bn deal ($1.3bn Petrobras-backed equity + up to $3.6bn D2E + 10.5% 2031+ takeback w/ PIK to Dec-28) alongside NY Chapter 15 recognition.",
+      "24 Nov 2026 \u2014 Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt: Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders.",
+      "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
+      "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
       "24-Nov-26: Formalized agreement in principle ($10.9bn+ claims, $4.9bn recap: $2.25bn rights issue with $1.3bn anchor backstop, up to $3.6bn D2E, >=2031 secured takeback debt at 10.5% weighted avg with PIK toggle through Dec-28); court extension sought.",
       "Late-Nov 2026: Non-binding out-of-court agreement in principle ($10.9bn+ claims; $2.25bn rights issue, $3.6bn D2E, 2031 takeback debt at 10.5%).",
       "Late-Nov 2026: Agreed $4.9bn out-of-court rescue deal ($1.3bn Petrobras/IG4 equity injection + $3.6bn creditor D/E swap), averting RJ bankruptcy ahead of deadline.",
@@ -1750,6 +1752,26 @@
         "date": "Q4 2026",
         "event": "Petrobras / Novonor Equity Commitment Resolution",
         "impact": "Determines new money size ($1.1B-$1.4B+) and post-reorg bondholder equity recovery split."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Following the 16-Nov-26 creditor rejection, what revised D2E conversion ratio, new-money backstop, and takeback paper terms are on the table before the late-Nov deadline?",
+        "focus_area": "Restructuring Terms",
+        "relevance": "Directly determines bondholder recovery relative to ~50-53c cash prices.",
+        "conviction_trigger": "Revised proposal securing >50% ad-hoc group lock-up."
+      },
+      {
+        "question": "How much unencumbered cash remains at Braskem HoldCo vs Braskem Idesa and foreign subsidiaries to fund operations if formal RJ is filed?",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Assesses DIP financing need vs operational continuity under RJ.",
+        "conviction_trigger": "Unencumbered liquidity >$1.0bn ex-Idesa."
+      },
+      {
+        "question": "What is the updated cash outflow schedule for Alagoas provisions over 2027-2029, and do they rank senior/pari in an RJ waterfall?",
+        "focus_area": "Liability Priority",
+        "relevance": "Alagoas claims directly dilute unsecured creditor recovery.",
+        "conviction_trigger": "Capped/ring-fenced settlement schedule."
       }
     ]
   },
@@ -1775,10 +1797,17 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-01",
+      "title": "Restructuring Formalization: Brazil Court Extension & NY Chapter 15 on $4.9bn Deal",
+      "source": "ION Analytics / PRNewswire / Court Filings (Late-Nov / Dec-26)",
+      "status": "Current Living View",
+      "summary": "Following 23-24 Nov agreement in principle ($1.3bn equity backstop + $3.6bn D2E + 10.5% 2031+ takeback w/ PIK toggle to Dec-28), Braskem is seeking Brazilian court time to finalize docs alongside NY Chapter 15."
+    },
+    {
       "date": "2026-11-30",
       "title": "Late-Nov-26 Restructuring Terms: $2.25bn Rights Offering ($1.3bn Petrobras Backstop) & $3.6bn D2E",
       "source": "Official Filings & Late-Nov-26 Market Disclosures",
-      "status": "Current Living View",
+      "status": "Archived / Previous Note Run: 2026-11-30",
       "summary": "23-24 Nov 2026 agreement in principle ($4.9bn-$10.9bn claims) includes $2.25bn equity rights offering ($1.3bn Petrobras/stakeholder backstop), up to $3.6bn debt-to-equity conversion, and 10.5% secured takeback debt with no maturities before 2031."
     },
     {

@@ -177,6 +177,12 @@
     "note": "9M26 rev $13.88bn, EBITDA $5.05bn, NI $3.08bn, net cash ~$1.16-$1.20bn."
   },
   {
+    "sector": "Industrials",
+    "topic": "9M26 EBITDA +128% & 0.04x Leverage",
+    "source": "ADNOC L&S 9M26 ADX",
+    "note": "9M26 rev $6.96bn (+82%), EBITDA $2.56bn (+128%), net debt slashed to $131m (0.04x vs 0.46x FY25) ahead of $7bn 2030 capex plan."
+  },
+  {
     "issuer_id": "adnoc_murban",
     "sector": "Energy",
     "topic": "Late-Nov 26 ADNOC Group & Borouge Intl Rating Update",
@@ -355,6 +361,12 @@
     "topic": "9M26 Results & 2026 USD AT1/T2 Sukuk Issuance",
     "source": "Alinma Tadawul / Cbonds (2026)",
     "note": "9M26 assets SAR 341.4bn, loans SAR 252.7bn, net profit SAR 4,862m; XS3277009877 T2 & XS3310388734 AT1."
+  },
+  {
+    "sector": "Consumer",
+    "topic": "SAR 18bn Capex & Dual USD Sukuks",
+    "source": "Almarai 9M26 / S&P",
+    "note": "9M26 rev +10% to SAR 18.22bn, PAT SAR 1.99bn, company net lev ~2.1x; S&P BBB- Stable on SAR 18bn 2024-28 capex; $1.25bn USD sukuks."
   },
   {
     "issuer_id": "ameriabank",
@@ -630,6 +642,12 @@
     "note": "9M26 profit $204m, operating income >$1.03bn, assets $48.5bn; Q326 CAR 16.7% (CET1 13.3%), NPL ~3.3%; S&P BBB- Stable."
   },
   {
+    "sector": "Banks",
+    "topic": "9M26 Profit +7.9% & 16.72% CAR",
+    "source": "Bank Dhofar 9M26 MSX",
+    "note": "9M26 PAT OMR 38.85m (+7.86% YoY), assets OMR 6.08bn, CAR 16.72%, CET1 11.19% after OMR 115.5m 6.75% AT1."
+  },
+  {
     "issuer_id": "bank_muscat",
     "sector": "Banks",
     "topic": "9M26 Results (NPAT OMR 209.2m, +9.2%) & XS3184474891",
@@ -695,6 +713,12 @@
     "note": "Issued 11x-oversubscribed MAD 1.2bn perp subordinated bond; H126 deposits +9% YoY."
   },
   {
+    "sector": "Banks",
+    "topic": "20.1% ROE, >24% TCR & Erste Support",
+    "source": "BCR FY25/9M26 / Fitch",
+    "note": "FY25 PAT EUR 631m (20.1% ROE, 36.5% CIR); 9M26 loans +10.9% YoY, PAT EUR 388m, NPL 2.8%, TCR >24%; Fitch BBB+ Neg."
+  },
+  {
     "issuer_id": "bgeo",
     "sector": "Banks",
     "topic": "9M26 Capital & Growth",
@@ -745,6 +769,12 @@
     "topic": "Feb-27 $500m Sukuk Cash Payoff",
     "source": "Binghatti 9M 2026 Release",
     "note": "9M26 net profit surged 65% YoY to AED 4.4bn; announced full repayment of Feb-2027 $500m sukuk from internal cash."
+  },
+  {
+    "sector": "Banks",
+    "topic": "FY25 PAT +11% & MAD 438bn Assets",
+    "source": "BOA FY25 CSE / H126 Filings",
+    "note": "FY25 assets MAD 438bn, NBI MAD 20.3bn (+9%), PAT MAD 3.8bn (+11%), coverage 69.5%; H126 parent loans +5.6% to MAD 157bn."
   },
   {
     "issuer_id": "boad",
@@ -1282,6 +1312,12 @@
     "note": "Manages >AED 500bn ($136bn) across 10 sectors (13.5% of Dubai GDP); core leasing REITs/TECOM running ~75% EBITDA margins."
   },
   {
+    "sector": "Banks",
+    "topic": "19.1% CAR & NPF Drop to 3.8%",
+    "source": "Dukhan Bank 9M26 QSE",
+    "note": "9M26 assets QAR 126.8bn, PAT QAR 1.192bn, CAR rose to 19.1% (vs 18.2% YE25) and NPF dropped to 3.8% (vs 4.2%)."
+  },
+  {
     "issuer_id": "ecobank",
     "sector": "Banks",
     "topic": "Nov-26 S&P B- Stable & 9M26 $736.9m PBT",
@@ -1416,6 +1452,12 @@
     "note": "FY25 group revenue $1.77bn, EBITDAX $1.12bn, net debt $3.26bn (2.9x); IL0011736738 & IL0011736811 senior secured notes."
   },
   {
+    "sector": "Utilities",
+    "topic": "9M26 Op. Earnings +12% & 1.1x Leverage",
+    "source": "Enerjisa FY25/9M26 KAP",
+    "note": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
+  },
+  {
     "issuer_id": "epif",
     "sector": "Utilities",
     "topic": "FY25 Audited Revenue €2,857m & Net Debt €2,551m",
@@ -1518,6 +1560,12 @@
     "topic": "Q326 $100/t Steel Recovery",
     "source": "Erdemir Q3/9M 2026 Release",
     "note": "Q3 EBITDA jumped 68% YoY to TRY 7,977m ($100/t vs $75/t Q2 & $68/t Q325); 9M EBITDA +70.2% YoY to TRY 22.35bn."
+  },
+  {
+    "sector": "Utilities",
+    "topic": "H1 FY27 Deleveraging & Arrears",
+    "source": "Eskom H1 FY27 (30-Nov-26)",
+    "note": "Gross debt fell to R312.9bn after R38bn ES26 redemption & R80bn Treasury loan-to-equity conversion, but municipal arrears climbed to R128.3bn (vs R105bn Sep-25)."
   },
   {
     "issuer_id": "eskom",
@@ -1661,6 +1709,12 @@
     "note": "FY25 rev $19.4bn ($11.5bn exports), 2026E gross leverage ~3.0x (Fitch BB+ Stable); $500m 7.125% Apr-29 XS2782775345."
   },
   {
+    "sector": "Banks",
+    "topic": "Home Credit M&A & $800m Eurobonds",
+    "source": "ForteBank FY25 / AIX / Fitch",
+    "note": "Assets +49% to KZT 6.1trn, ROE 32.9%, CAR 21.4% after retaining 100% FY25 profit + KZT 46.1bn capital raise; $400m 7.75% 2030 & $400m 9.75% AT1."
+  },
+  {
     "issuer_id": "garanti",
     "sector": "Banks",
     "topic": "9M26 BRSA Sector-Best 27.5% ROAE",
@@ -1758,6 +1812,12 @@
     "note": "H126 rev GEL 306.8m, 5M26 Adj EBITDA GEL 122.9m (+91% YoY), cash $150m Sep-26; XS2340149439 $500m Jun-28."
   },
   {
+    "sector": "Energy",
+    "topic": "Q326 Transition & $2.27bn Liquidity",
+    "source": "Golar LNG Q326 (18-Nov-26)",
+    "note": "Total available liquidity reaches ~$2.27bn pro forma for Oct-26 7.5% notes ($487m net), $600m Esperanza RCF, and Dec-26 Hilli S&LB upsize to $960m ($472m net)."
+  },
+  {
     "issuer_id": "golar",
     "sector": "Energy",
     "topic": "FY25 Audited 20-F ($393.5m Rev / $264.6m EBITDA) & 2030/31 Notes",
@@ -1827,6 +1887,12 @@
     "topic": "FY26 LTV 38.7%, EBITDA R8.75bn & GRT74 (Nov-26)",
     "source": "Growthpoint FY26 Audited Results (ended 30-Jun-26), Moody's Ba2 Pos & Nov-26 DMTN Filings, read 28-Nov-26",
     "note": "FY26 distributable income R5.2bn, EBITDA R8.75bn, LTV 38.7%; Moody's Ba2 Positive / Aaa(za); GRT74 ZAG000230426 listed Nov-26."
+  },
+  {
+    "sector": "Banks",
+    "topic": "9M26 PAT +9.1% & 1.2% NPL / 334% Cov",
+    "source": "Gulf Bank 9M26 / Fitch",
+    "note": "9M26 assets KWD 7.9bn, PAT KWD 41.9m (+9.1%), NPL 1.2% with 334% coverage, Tier 1 13.7%, CAR 15.7%."
   },
   {
     "issuer_id": "halkbank",
@@ -2081,6 +2147,12 @@
     "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
   },
   {
+    "sector": "Banks",
+    "topic": "FY26 £951m Profit & 13.6%/13.0% CET1",
+    "source": "Investec FY26 LSE/JSE",
+    "note": "FY26 rev £2,281m (+4.2%), adj. op. profit £951m (+3.4%), loans £35.5bn, deposits £44.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
+  },
+  {
     "issuer_id": "ipoteka",
     "sector": "Banks",
     "topic": "Sep-26 Fitch BB Positive & 9M26 Profit +56% YoY",
@@ -2169,6 +2241,18 @@
     "topic": "FY25 & 9M26 Filings",
     "source": "Kaspi KASE / Nasdaq (Nov-26)",
     "note": "FY25 assets KZT 11.08tn, equity KZT 2.60tn, NPAT KZT 1,068bn. 9M26 rev KZT 3.31tn, NPAT KZT 791.8bn, OCF KZT 1.24tn, gross NPLs KZT 533.4bn (74% cov). Fitch BBB- / Moody's Baa3."
+  },
+  {
+    "sector": "TMT",
+    "topic": "Post-MTS Capex & CNY Debt Shift",
+    "source": "Kazakhtelecom FY25 KASE / Fitch",
+    "note": "FY25 net debt KZT 396bn (2.17x); Fitch projects 2.2x-2.6x on 5G/AI capex & dividends with increased CNY debt share."
+  },
+  {
+    "sector": "Materials",
+    "topic": "Net Cash Fortress & Tiered MET",
+    "source": "Kazatomprom FY25 / Fitch",
+    "note": "FY25 Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 144bn, $100m bond repaid mid-26; watch 2026 tiered MET tax cost."
   },
   {
     "sector": "Banks",
@@ -2628,6 +2712,12 @@
     "note": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Green MREL issuance (Sep-30, Mar-32, May-33) underpin strong IG credit momentum."
   },
   {
+    "sector": "Banks",
+    "topic": "18.6% CET1 & EUR 1.95bn EMTN Issuances",
+    "source": "MBH Bank 3Q26 BSE",
+    "note": "3Q26 assets HUF 13.04trn (+6.2%), CET1 18.6%, CAR 20.8%, NPL 3.8%; issued EUR 750m Jan-30 & 2x EUR 500m MREL + EUR 200m T2."
+  },
+  {
     "issuer_id": "mersin_port",
     "sector": "Infrastructure",
     "topic": "Fitch BB- Positive & $600m 8.25% Nov-28 Bond (XS2696793012)",
@@ -2829,6 +2919,12 @@
     "note": "H126 rev $7.07bn (+50% YoY), Adj EBITDA $4.89bn (69.2% margin), net debt/EBITDA 0.3x. $1.5bn Eurobonds (2028/2030/2031); Fitch BB Positive (SCP bb+)."
   },
   {
+    "sector": "Banks",
+    "topic": "Bahrain Anchor Bank & Q226 +16% Core PAT",
+    "source": "NBB FY25 / H126 Bahrain Bourse",
+    "note": "FY25 record PAT BHD 85.1m, assets +14% to BHD 6.28bn; Q226 core PAT +16% YoY (BHD 22.5m); Mumtalakat-backed."
+  },
+  {
     "issuer_id": "nbk",
     "sector": "Banks",
     "topic": "9M26 Earnings & 1.29% NPL / 12.8% CET1",
@@ -2856,11 +2952,23 @@
     "note": "H126 assets ~R1.56tn, loans R1,010bn (+7%), deposits R1,250bn (+7%), CET1 12.6%, Stage 3 1.49% (vs 1.81%), CLR 95bp. Fitch affirmed BB Stable (Oct-26); Moody's Ba2 Stable / opco Baa3 Pos."
   },
   {
+    "sector": "Real Estate",
+    "topic": "32.4% LTV & EUR 500m 4.75% Green Bond",
+    "source": "NEPI 9M26 / Fitch / S&P",
+    "note": "Portfolio EUR 8.2bn+, 9M26 NOI EUR 479.8m, LTV 32.1-32.4%, Net Debt/EBITDA 4.7x-4.9x, 87% unencumbered; EUR 500m 4.75% 2031 green bond."
+  },
+  {
     "issuer_id": "nlb",
     "sector": "Banks",
     "topic": "17-Nov-26 €350m 7.40% AT1 (XS3565258764) & Moody's A2",
     "source": "NLB Group FY25 Annual Report, H126 LSE Release & Nov-26 €350m AT1 Filing, read 28-Nov-26",
     "note": "Nov-26 €350m 7.40% AT1 (XS3565258764); Moody's A2 (Mar-26), S&P BBB+ Pos (Jun-26); FY25 PAT €503.1m."
+  },
+  {
+    "sector": "Materials",
+    "topic": "9M26 Sulfur Margin Compression",
+    "source": "OCP 9M26 Release (30-Nov-26)",
+    "note": "9M26 EBITDA fell to MAD 15.2bn (18% margin vs 37% 9M25) due to peak-cost sulfur inventory (Q326 EBITDA MAD 1.9bn); management cut 9M26 capex by 14%."
   },
   {
     "issuer_id": "ocp",
@@ -3426,6 +3534,12 @@
     "note": "Proved plus probable commercial reserves provide a durable 12-18 year production life, underpinning long-dated senior paper."
   },
   {
+    "sector": "Industrials",
+    "topic": "$425m 8.5% Sustainable Notes & 4.4x Lev",
+    "source": "Rönesans / S&P / Fitch B+",
+    "note": "FY25 EUR rev +22%, adj. EBITDA TRY 36.3bn (~EUR 0.8bn), S&P lev 4.4x; $425m 8.50% Oct-29 notes (Fitch B+ RR4); EUR 170m residual equity spend."
+  },
+  {
     "issuer_id": "sab",
     "sector": "Banks",
     "topic": "FY25 Net Profit SAR 8.45bn & 9M26 NSCI SAR 8.89bn",
@@ -3529,6 +3643,12 @@
     "note": "EUR 400m 3.625% due Mar-28 (XS2310951103), EUR 300m 4.50% due Mar-32 (XS3017017990), USD 250m 7.50% due Jun-32 (XS0149581935); $707m liquidity ($165m cash + $542m RCF)."
   },
   {
+    "sector": "Materials",
+    "topic": "Deleveraging 16.2x->8.7x & EUR Convertible",
+    "source": "SASA FY25/9M26 KAP / Fitch",
+    "note": "FY25 lev 16.2x fell to ~8.7x at 9M26 (net debt TRY 132.3bn); issued EUR 415m 4.75% Jan-31 conv (XS3243825851, EUR 115.9m converted Mar-26)."
+  },
+  {
     "issuer_id": "sasol",
     "sector": "Energy",
     "topic": "S&P Outlook Revised to Stable (BB+)",
@@ -3624,6 +3744,12 @@
     "topic": "MPNU Integration & 2030 Refi",
     "source": "Seplat 9M26 Filing",
     "note": "Mobil Producing Nigeria Unlimited (MPNU) acquisition lifted scale >135 kboepd; refinanced 2026s with $650m 9.125% 2030s at 0.53x net leverage."
+  },
+  {
+    "sector": "Consumer",
+    "topic": "FY26 R25.8bn EBITDA & 19.8% ROIC",
+    "source": "Shoprite FY26 JSE",
+    "note": "FY26 (Jun-26) continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), trading margin 6.0%, ROIC 19.8%, D/E ~19.9%."
   },
   {
     "issuer_id": "sib",
@@ -3772,6 +3898,12 @@
     "topic": "FY25 Audited Results & Fitch SCP Upgrade",
     "source": "SOCAR FY25 IFRS / Fitch / Moody's (2026)",
     "note": "FY25 rev AZN 86.3bn, EBITDA AZN 10.9bn (+26% YoY), cash AZN 8.72bn (+AZN 6.26bn deposits) vs debt AZN 15.10bn. Moody's Baa3 / Fitch BBB- (SCP bb) / S&P BB Pos."
+  },
+  {
+    "sector": "Banks",
+    "topic": "OMR 10.2bn Assets & +42% Loan Surge",
+    "source": "Sohar 9M26 MSX / Fitch",
+    "note": "9M26 assets +23% to OMR 10.21bn, loans +42% to OMR 7.19bn, PAT OMR 77.6m (+10%), CET1 12.1% (vs 13.5% YE25)."
   },
   {
     "issuer_id": "sonangol",

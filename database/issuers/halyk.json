@@ -1061,6 +1061,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa1 / BBB-",
+      "price": 99.0,
+      "ytm": 6.2,
+      "spread_bp": 215,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1188,7 +1201,25 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Halyk Bank."
       }
     ],
-    "last_updated": "2026-11-25"
+    "last_updated": "2026-11-25",
+    "management_questions": [
+      {
+        "question": "Detail 9M26 ROE, NIM, Stage 3 NPLs, and 2027 dividend payout ratio vs maintaining >20% CAR.",
+        "focus_area": "Earnings & Capital",
+        "relevance": "Tomorrow's Nov-23 call updates all key bank KPIs.",
+        "conviction_trigger": "CAR >19% and NPL <2.5%."
+      },
+      {
+        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
+        "focus_area": "Asset Quality",
+        "relevance": "Core predictor of credit costs."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
+    ]
   },
   "historical_notes": [
     {

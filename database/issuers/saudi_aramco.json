@@ -168,6 +168,23 @@
         "event": "Q4 Dividend & Strategic M&A Closing (HUMAIN)",
         "impact": "Cash outflow check vs Q4 oil & refining margins."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify East-West Pipeline utilization and incremental export freight/insurance costs during 2026 regional disruptions.",
+        "focus_area": "Logistics & Geopolitics",
+        "relevance": "Hormuz disruption resilience underpins sovereign-tight spreads."
+      },
+      {
+        "question": "Outline 2027 capital expenditure and non-core AI/mineral JV funding budgets.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Determines whether FCF covers base dividends without incremental debt."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -301,6 +318,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Aa3 (Moody's) / A+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.2,
+      "ebitda": 232600.0,
+      "fcf": 85300.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Aa3 (Moody's) / A+ (Fitch)",
       "price": null,
       "ytm": null,

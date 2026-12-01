@@ -1,0 +1,215 @@
+{
+  "metadata": {
+    "id": "gulf_bank",
+    "name": "Gulf Bank K.S.C.P.",
+    "ticker": "GBK",
+    "country": "Kuwait",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A Stable (Fitch) / A3 (Moody's)",
+    "tier": "A",
+    "benchmark_bond": "Gulf Bank Senior & Tier 2 Kuwaiti Wholesale Funding",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Gulf_Bank_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8107-b819-e4451e5cdf12",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gulf_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KWD",
+    "provenance": "Gulf Bank FY25 Audited Report, 9M 2026 Boursa Kuwait Results & Fitch A Review, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Gulf Bank FY25 Audited Annual Report",
+      "assets": 7700.0,
+      "net_profit": 52.4,
+      "observations": "FY25 net profit KWD 52.4m; total assets ~KWD 7.7bn ($25.1bn)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KWD",
+      "source": "Gulf Bank 9M 2026 Boursa Kuwait Results (30-Sep-26)",
+      "assets": 7900.0,
+      "loans": 6300.0,
+      "deposits": 5800.0,
+      "equity": 860.0,
+      "net_profit": 41.9,
+      "npl_pct": 1.2,
+      "car_pct": 15.7,
+      "cet1_pct": 13.7,
+      "observations": "9M26 assets KWD 7.9bn (+2.4% YTD), net loans KWD 6.3bn (+7.0% YTD), deposits KWD 5.8bn, equity KWD 860m; operating income KWD 143.1m (+1.8%), PAT KWD 41.9m (+9.1% YoY); NPL 1.2% (334% coverage); Tier 1 13.7%, CAR 15.7%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Gulf Bank KWD Subordinated Tier 2 & Syndicated Senior Funding",
+      "instrument_type": "Tier 2 / Senior Unsecured",
+      "currency": "KWD/USD",
+      "amount_outstanding_usd_m": 850.0,
+      "coupon": "CBK + margin / Fixed",
+      "maturity": "2029-12-31",
+      "seniority": "Senior / Tier 2",
+      "governing_law": "Kuwaiti / English Law",
+      "observation": "Primarily funded by KWD 5.8bn customer deposits"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 200.0,
+    "2028": 250.0,
+    "2029": 300.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 850.0,
+    "source": "Gulf Bank 9M26 Boursa Kuwait Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CBK minimum Tier 1 11.5% incl. DSIB (Gulf Bank Tier 1 13.7% at Sep-26)",
+    "total_car_floor": "CBK minimum CAR 13.5%+ (Gulf Bank actual 15.7% at Sep-26)",
+    "at1_loss_absorption": "N/A (Basel III Tier 2 PONV triggers on subordinated debt)",
+    "liquidity_ratios": "CBK LCR/NSFR compliant; 334% NPL coverage"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBK Repo & GCC Syndicated Interbank Funding Lines",
+    "total_committed_capacity_usd_m": 1200.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 900.0,
+    "drawn_margin": "CBK / SOFR + 95 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Central Bank of Kuwait & Regional Syndicate",
+    "rcf_financial_covenants": "CBK Basel III CAR/LCR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Constructive / Clean Kuwaiti Bank With 1.2% NPL & 334% Coverage (A Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Gulf Bank (Fitch A Stable, VR bbb-) is a top-tier Kuwaiti commercial bank with KWD 7.9bn assets, KWD 6.3bn net loans (+7.0% YTD), and KWD 5.8bn deposits at 9M26. 9M26 net profit rose +9.1% YoY to KWD 41.9m while maintaining pristine 1.2% NPLs (334% coverage) and 15.7% CAR (Tier 1 13.7%)."
+    },
+    "positives": [
+      "Exceptional asset quality: 1.2% NPL ratio backed by 334% total provisioning coverage.",
+      "Strong 9M26 net profit growth (+9.1% YoY to KWD 41.9m) and +7.0% YTD loan expansion.",
+      "Fitch 'A' Stable rating backed by Kuwaiti sovereign support ('a' GSR)."
+    ],
+    "negatives": [
+      "Modest standalone profitability vs larger Kuwaiti peers (NBK, KFH) reflected in 'bbb-' VR.",
+      "Concentrated Kuwaiti domestic corporate & real estate exposure.",
+      "Potential capital/strategic shifts around Islamic banking conversion or regional M&A."
+    ],
+    "background": {
+      "business_overview": "Major Kuwaiti commercial bank serving consumer, corporate, and treasury clients.",
+      "asset_perimeter": "KWD 7.9bn assets, KWD 6.3bn loans, KWD 5.8bn deposits, KWD 860m equity.",
+      "ownership_governance": "Listed on Boursa Kuwait; regulated by Central Bank of Kuwait (CBK)."
+    },
+    "recent_drivers": [
+      "9M26 Boursa Kuwait Results: PAT KWD 41.9m (+9.1% YoY), loans +7.0% to KWD 6.3bn, NPL 1.2% (334% coverage), CAR 15.7%."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Boursa Kuwait Annual Report",
+        "impact": "Confirms full-year credit costs & any Sharia conversion roadmap."
+      },
+      {
+        "date": "2027",
+        "event": "Kuwait Public Debt Law / Mortgage Law Execution",
+        "impact": "Catalyst for Kuwaiti system loan & fee growth."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Update on strategic evaluation of Islamic banking conversion or peer merger.",
+        "focus_area": "Strategy",
+        "relevance": "Business model & capital"
+      },
+      {
+        "question": "Detail Stage 2 exposure and corporate vs consumer split in +7.0% YTD loan growth.",
+        "focus_area": "Asset Quality",
+        "relevance": "NPL stability"
+      },
+      {
+        "question": "Clarify wholesale/EMTN USD funding plans if Kuwait mortgage law passes.",
+        "focus_area": "Funding",
+        "relevance": "USD supply"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Asset Quality & Capital",
+      "management_target": "NPL <1.5%, CAR >15%, high-single-digit PAT growth",
+      "current_runrate": "9M26 PAT +9.1%, NPL 1.2%, CAR 15.7%",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "334% NPL coverage cushion",
+      "last_guided_source": "Gulf Bank 9M26 Boursa Kuwait",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-12",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.e-gulfbank.com/en/about-us/investor-relations",
+    "days_to_earnings": 73
+  },
+  "management_questions": [
+    {
+      "question": "Update on strategic evaluation of Islamic banking conversion or peer merger.",
+      "focus_area": "Strategy",
+      "relevance": "Business model & capital"
+    },
+    {
+      "question": "Detail Stage 2 exposure and corporate vs consumer split in +7.0% YTD loan growth.",
+      "focus_area": "Asset Quality",
+      "relevance": "NPL stability"
+    },
+    {
+      "question": "Clarify wholesale/EMTN USD funding plans if Kuwait mortgage law passes.",
+      "focus_area": "Funding",
+      "relevance": "USD supply"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Gulf Bank K.S.C.P. (9M26 PAT +9.1% & 1.2% NPL / 334% Cov)",
+      "source": "Gulf Bank FY25 Audited Report, 9M 2026 Boursa Kuwait Results & Fitch A Review, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 assets KWD 7.9bn, PAT KWD 41.9m (+9.1%), NPL 1.2% with 334% coverage, Tier 1 13.7%, CAR 15.7%."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "9M26 PAT +9.1% & 1.2% NPL / 334% Cov",
+      "source": "Gulf Bank 9M26 / Fitch",
+      "note": "9M26 assets KWD 7.9bn, PAT KWD 41.9m (+9.1%), NPL 1.2% with 334% coverage, Tier 1 13.7%, CAR 15.7%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A Stable (Fitch) / A3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

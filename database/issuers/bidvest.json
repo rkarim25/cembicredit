@@ -135,29 +135,44 @@
       "Bolt-on M&A appetite in UK/Europe could temporarily push leverage back above 2.0x.",
       "South African freight/port logistics exposure tied to Transnet volume recovery."
     ],
-    "background": "Listed on JSE (BVT), The Bidvest Group is a leading South African industrial, services, trading, and freight conglomerate with expanding international facilities management and hygiene operations.",
+    "background": {
+      "business_overview": "Listed on JSE (BVT), The Bidvest Group is a leading South African industrial, services, trading, and freight conglomerate with expanding international facilities management and hygiene operations.",
+      "asset_perimeter": "South Africa / Industrials operations (Bidvest UK $500m 6.200% Sep-32 (XS3179720167)).",
+      "ownership_governance": "Rated BB Stable (Fitch) / Ba2 Positive (Moody's); disclosures sourced from Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Sep 2026",
-        "driver": "FY26 Results (Jun-26): CFO ZAR 17.2bn, Trading Profit +8.4%, Leverage Down to 1.9x",
-        "impact": "Strong working capital release and resilient service margins accelerated deleveraging."
-      },
-      {
-        "date": "Late 2025/2026",
-        "driver": "Liability Management & $500m 6.20% Sep-32 Eurobond (XS3179720167)",
-        "impact": "Eliminated near-term USD refinancing overhang."
-      }
+      "Sep 2026 \u2014 FY26 Results (Jun-26): CFO ZAR 17.2bn, Trading Profit +8.4%, Leverage Down to 1.9x: Strong working capital release and resilient service margins accelerated deleveraging.",
+      "Late 2025/2026 \u2014 Liability Management & $500m 6.20% Sep-32 Eurobond (XS3179720167): Eliminated near-term USD refinancing overhang."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "H1 FY27 interim results (period ending Dec-26)",
-        "credit_impact": "Monitors M&A cadence and 1.9x leverage maintenance"
+        "credit_impact": "Monitors M&A cadence and 1.9x leverage maintenance",
+        "impact": "Monitors M&A cadence and 1.9x leverage maintenance"
       },
       {
         "date": "17-Sep-32",
         "event": "Bidvest UK $500m 6.20% Senior Eurobond maturity (XS3179720167)",
-        "credit_impact": "Sole USD benchmark bond"
+        "credit_impact": "Sole USD benchmark bond",
+        "impact": "Sole USD benchmark bond"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What percentage of FY26 EBITDA is now generated outside South Africa in GBP/EUR/AUD?",
+        "focus_area": "Hard-Currency Mix",
+        "relevance": "Sovereign ceiling decoupling"
+      },
+      {
+        "question": "What is the M&A pipeline for FY27 and upper leverage tolerance?",
+        "focus_area": "Capital Allocation",
+        "relevance": "Ba2 Positive upgrade trigger"
+      },
+      {
+        "question": "How is Bidvest Freight adapting to private-sector rail/port concessions in South Africa?",
+        "focus_area": "Freight Segment",
+        "relevance": "Domestic margin growth"
       }
     ]
   },
@@ -232,6 +247,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
       "price": null,
       "ytm": null,

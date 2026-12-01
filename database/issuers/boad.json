@@ -120,29 +120,44 @@
       "Lower standalone rating headroom if multiple WAEMU members experience sovereign debt distress.",
       "Long-duration 2040/2055 curve carries elevated interest-rate duration sensitivity."
     ],
-    "background": "Headquartered in Lom\u00e9 (Togo), BOAD is the common multilateral development finance institution of the West African Economic and Monetary Union (WAEMU), backed by BCEAO and international shareholders.",
+    "background": {
+      "business_overview": "Headquartered in Lom\u00e9 (Togo), BOAD is the common multilateral development finance institution of the West African Economic and Monetary Union (WAEMU), backed by BCEAO and international shareholders.",
+      "asset_perimeter": "Pan-Africa (Togo) / Banks operations (BOAD EUR 1.0bn 6.250% Oct-40 (XS3192371865)).",
+      "ownership_governance": "Rated Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR); disclosures sourced from BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2025",
-        "driver": "Landmark EUR 1.0bn 15-Year 6.25% Oct-40 Eurobond (EUR 2.7bn Book)",
-        "impact": "Longest EUR MDB benchmark out of Africa, locking in long-term infrastructure funding."
-      },
-      {
-        "date": "2026",
-        "driver": "DJOLIBA Strategic Plan Capital & PCS Execution",
-        "impact": "Sustained Baa1/BBB IG status despite regional Sahel geopolitical challenges."
-      }
+      "Oct 2025 \u2014 Landmark EUR 1.0bn 15-Year 6.25% Oct-40 Eurobond (EUR 2.7bn Book): Longest EUR MDB benchmark out of Africa, locking in long-term infrastructure funding.",
+      "2026 \u2014 DJOLIBA Strategic Plan Capital & PCS Execution: Sustained Baa1/BBB IG status despite regional Sahel geopolitical challenges."
     ],
     "catalysts": [
       {
         "date": "Jun-27",
         "event": "BOAD FY25/FY26 audited annual report & Fitch sovereign-linked review",
-        "credit_impact": "Monitors WAEMU arrears and leverage vs 300% cap"
+        "credit_impact": "Monitors WAEMU arrears and leverage vs 300% cap",
+        "impact": "Monitors WAEMU arrears and leverage vs 300% cap"
       },
       {
         "date": "22-Oct-31",
         "event": "BOAD $850m 4.70% Senior Eurobond maturity (XS2063540038)",
-        "credit_impact": "First benchmark Eurobond redemption"
+        "credit_impact": "First benchmark Eurobond redemption",
+        "impact": "First benchmark Eurobond redemption"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the exact status of loan servicing from Niger, Mali, and Burkina Faso sovereign/public projects?",
+        "focus_area": "Asset Quality & PCS",
+        "relevance": "WAEMU political risk"
+      },
+      {
+        "question": "How has the Oct-25 EUR 1bn issue moved debt/equity toward the 300% statutory ceiling?",
+        "focus_area": "Leverage Headroom",
+        "relevance": "IG rating stability"
+      },
+      {
+        "question": "What portion of approved callable capital comes from A/AA-rated Class B non-regional shareholders?",
+        "focus_area": "Shareholder Support",
+        "relevance": "Moody's Baa1 anchor"
       }
     ]
   },
@@ -217,6 +232,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
       "price": null,
       "ytm": null,

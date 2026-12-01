@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "id": "bcr",
+    "name": "Banca Comercială Română S.A. (BCR Group)",
+    "ticker": "BCR",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+    "tier": "BBB",
+    "benchmark_bond": "BCR Senior Preferred RON & EUR EMTN MREL Notes",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "BCR_Romania_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-8165-b1e7-f803f2a3095b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BCR_Romania_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "EUR",
+    "provenance": "BCR FY25 Audited Report, 9M 2026 BVB Results & Fitch BBB+ Review, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "BCR FY25 Audited Annual Report & Fitch Review",
+      "assets": 25940.0,
+      "net_profit": 631.0,
+      "cir_pct": 36.5,
+      "roe_pct": 20.1,
+      "npl_pct": 2.6,
+      "car_pct": 24.0,
+      "observations": "FY25 assets EUR 25.94bn (15.8% RO market share), PAT EUR 631m, ROE 20.1%, CIR 36.5%, NPL ~2.6%, TCR >24%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "BCR 9M 2026 Financial Results (BVB / IR)",
+      "net_profit": 388.0,
+      "npl_pct": 2.8,
+      "observations": "9M26 net profit RON 2,007m (EUR 388m, -18.6% YoY vs 9M25 one-off gain base); net customer loans +10.9% YoY; NPL ratio 2.8%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BCR RON 500m+ Senior Preferred MREL Bonds due 2028+",
+      "instrument_type": "Senior Preferred MREL",
+      "currency": "RON/EUR",
+      "amount_outstanding_usd_m": 1100.0,
+      "coupon": "Fixed RON / EUR",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Preferred",
+      "governing_law": "Romanian / Austrian Law",
+      "observation": "MREL funding alongside Erste Group parent support"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 250.0,
+    "2028": 400.0,
+    "2029": 200.0,
+    "2030_plus": 150.0,
+    "total_outstanding_usd_m": 1100.0,
+    "source": "BCR BVB & Fitch Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "NBR SREP CET1 ~10.5% (BCR TCR >24%)",
+    "total_car_floor": "NBR minimum TCR ~14.5% (BCR >24%)",
+    "at1_loss_absorption": "EU BRRD MREL bail-in & Erste Group extraordinary parental support",
+    "liquidity_ratios": "NBR LCR/NSFR >150%; low 2.8% NPL ratio"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBR Repo & Erste Group Parent Liquidity Backstop",
+    "total_committed_capacity_usd_m": 2500.0,
+    "drawn_amount_usd_m": 400.0,
+    "undrawn_available_usd_m": 2100.0,
+    "drawn_margin": "NBR / EURIBOR + 65 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2030-12-31",
+    "syndicate_banks": "Erste Group Bank AG & National Bank of Romania",
+    "rcf_financial_covenants": "NBR SREP & MREL compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Overweight / High-Efficiency Romanian #2 Bank Backed by Erste Group (BBB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "BCR (Fitch BBB+ Negative matching Romania sovereign, VR bbb-) is Romania's #2 bank (15.8% asset share, EUR 25.94bn assets) owned by Erste Group. FY25 posted EUR 631m PAT (20.1% ROE, 36.5% CIR), while 9M26 delivered +10.9% YoY net loan growth, EUR 388m PAT, 2.8% NPLs, and >24% TCR."
+    },
+    "positives": [
+      "Very high parental support from Erste Group Bank AG anchoring BBB+ rating (2 notches above VR).",
+      "Best-in-class operating efficiency (36.5% CIR, 20.1% ROE in FY25) powered by George digital banking.",
+      "Robust >24% Total Capital Ratio and clean 2.8% NPL ratio despite +10.9% YoY loan growth."
+    ],
+    "negatives": [
+      "Fitch Negative outlook mirroring Romania sovereign fiscal deficit & rating pressure.",
+      "Romanian bank turnover tax and sovereign bond holdings tying credit to Bucharest fiscal consolidation.",
+      "9M26 PAT down 18.6% YoY (EUR 388m) following 9M25 one-off operating gain."
+    ],
+    "background": {
+      "business_overview": "Romania's second-largest commercial bank across retail mortgages, SME, and corporate banking.",
+      "asset_perimeter": "EUR 25.94bn total assets (~15.8% system share) and leading digital retail base (George).",
+      "ownership_governance": "99.88% subsidiary of Austria's Erste Group Bank AG; bonds listed on BVB."
+    },
+    "recent_drivers": [
+      "9M26 BVB Results: Net loans +10.9% YoY, PAT RON 2.007bn (EUR 388m), NPL steady at 2.8%, TCR >24%."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Report (via Erste Group)",
+        "impact": "Confirms full-year Romanian bank tax impact & TCR."
+      },
+      {
+        "date": "2027",
+        "event": "Fitch Romania Sovereign Review",
+        "impact": "Direct trigger for BCR's BBB+ Negative outlook."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify 9M26 Romanian bank turnover tax impact and 2027 fiscal consolidation impact.",
+        "focus_area": "Regulatory Drag",
+        "relevance": "Net profit margin"
+      },
+      {
+        "question": "Detail Romanian sovereign bond holdings as % of BCR assets and equity.",
+        "focus_area": "Sovereign Nexus",
+        "relevance": "Fitch Negative outlook"
+      },
+      {
+        "question": "Outline 2027 MREL issuance plans across RON vs EUR markets.",
+        "focus_area": "Funding",
+        "relevance": "Bond supply"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Loan Growth & Asset Quality",
+      "management_target": "High-single/low-double-digit loan growth, NPL <3.0%, TCR >20%",
+      "current_runrate": "9M26 loans +10.9% YoY, NPL 2.8%, TCR >24%",
+      "tracking_status": "Exceeding",
+      "variance_analysis": "George digital origination driving market share",
+      "last_guided_source": "BCR 9M26 / Fitch",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "10:00 Bucharest",
+    "ir_webcast_url": "https://www.bcr.ro/en/investors",
+    "days_to_earnings": 87
+  },
+  "management_questions": [
+    {
+      "question": "Quantify 9M26 Romanian bank turnover tax impact and 2027 fiscal consolidation impact.",
+      "focus_area": "Regulatory Drag",
+      "relevance": "Net profit margin"
+    },
+    {
+      "question": "Detail Romanian sovereign bond holdings as % of BCR assets and equity.",
+      "focus_area": "Sovereign Nexus",
+      "relevance": "Fitch Negative outlook"
+    },
+    {
+      "question": "Outline 2027 MREL issuance plans across RON vs EUR markets.",
+      "focus_area": "Funding",
+      "relevance": "Bond supply"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Banca Comercială Română S.A. (BCR Group) (20.1% ROE, >24% TCR & Erste Support)",
+      "source": "BCR FY25 Audited Report, 9M 2026 BVB Results & Fitch BBB+ Review, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 PAT EUR 631m (20.1% ROE, 36.5% CIR); 9M26 loans +10.9% YoY, PAT EUR 388m, NPL 2.8%, TCR >24%; Fitch BBB+ Neg."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Banks",
+      "topic": "20.1% ROE, >24% TCR & Erste Support",
+      "source": "BCR FY25/9M26 / Fitch",
+      "note": "FY25 PAT EUR 631m (20.1% ROE, 36.5% CIR); 9M26 loans +10.9% YoY, PAT EUR 388m, NPL 2.8%, TCR >24%; Fitch BBB+ Neg."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

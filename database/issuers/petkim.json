@@ -152,29 +152,44 @@
       "Heavy short-term debt maturity wall (~65% of financial debt short-term) with declining cash (TRY 6.23bn mid-26).",
       "High TRY/USD financing costs drove 9M26 operating loss of -TRY 6.29bn."
     ],
-    "background": "Listed on BIST and controlled by SOCAR T\u00fcrkiye, Petkim operates 15 petrochemical plants in Aliaga, Izmir, producing ethylene, polyethylene, PVC, and aromatics integrated with STAR Refinery.",
+    "background": {
+      "business_overview": "Listed on BIST and controlled by SOCAR T\u00fcrkiye, Petkim operates 15 petrochemical plants in Aliaga, Izmir, producing ethylene, polyethylene, PVC, and aromatics integrated with STAR Refinery.",
+      "asset_perimeter": "Turkey / Materials operations (SOCAR-Backed Petrochemical Producer (Legacy XS1747548532 Matured)).",
+      "ownership_governance": "Rated CCC (Fitch, Affirmed Sep-26); disclosures sourced from Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Results: Revenue TRY 100.94bn, Gross Profit +TRY 3.33bn, Operating Loss -TRY 6.29bn",
-        "impact": "Q2 margin bounce faded in Q3, preserving elevated leverage and cash burn."
-      },
-      {
-        "date": "Sep 2026",
-        "driver": "Fitch Affirms Petkim at 'CCC' Citing 12.6x Leverage & ST Refinancing Wall",
-        "impact": "Highlighted dependence on SOCAR ad-hoc support for 2026-2027 debt service."
-      }
+      "Nov 2026 \u2014 9M26 Results: Revenue TRY 100.94bn, Gross Profit +TRY 3.33bn, Operating Loss -TRY 6.29bn: Q2 margin bounce faded in Q3, preserving elevated leverage and cash burn.",
+      "Sep 2026 \u2014 Fitch Affirms Petkim at 'CCC' Citing 12.6x Leverage & ST Refinancing Wall: Highlighted dependence on SOCAR ad-hoc support for 2026-2027 debt service."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 KAP audited results & 2027 ST debt rollover update",
-        "credit_impact": "Critical liquidity and SOCAR support check"
+        "credit_impact": "Critical liquidity and SOCAR support check",
+        "impact": "Critical liquidity and SOCAR support check"
       },
       {
         "date": "2027",
         "event": "FID evaluation on SOCAR-Petkim $5bn-$7bn Aliaga expansion",
-        "credit_impact": "Watch for ring-fencing vs balance sheet burden"
+        "credit_impact": "Watch for ring-fencing vs balance sheet burden",
+        "impact": "Watch for ring-fencing vs balance sheet burden"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What formal credit lines or equity/subordinated loan commitments has SOCAR provided for 2027 maturities?",
+        "focus_area": "Parent Support",
+        "relevance": "CCC liquidity runway"
+      },
+      {
+        "question": "What portion of Petkim's ~65% short-term debt consists of trade finance vs uncommitted bank overdrafts?",
+        "focus_area": "Refinancing Wall",
+        "relevance": "Rollover risk"
+      },
+      {
+        "question": "How has STAR Refinery feedstock pricing adjusted under 2026 spreads?",
+        "focus_area": "Gross Margin",
+        "relevance": "EBITDA floor"
       }
     ]
   },
@@ -249,6 +264,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "CCC (Fitch, Affirmed Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.0,
+      "ebitda": -1242.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "CCC (Fitch, Affirmed Sep-26)",
       "price": null,
       "ytm": null,

@@ -116,16 +116,8 @@
       "ownership_governance": "Samruk-Kazyna (~85%), minority public float listed on KASE/AIX."
     },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn",
-        "impact": "Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn",
-        "impact": "Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x."
-      },
+      "Nov 2026 \u2014 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
+      "Nov 2026 \u2014 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
       "Apr-26: S&P upgraded KEGOC to BBB- Stable (SACP bb+) on >45% FFO/debt visibility.",
       "FY25: Revenue KZT 397bn (~$736m), S&P Adj EBITDA KZT 152bn (38.3% margin)."
     ],
@@ -139,6 +131,23 @@
         "date": "2027-07-01",
         "event": "Annual Regulated Transmission Tariff Reset",
         "impact": "Underpins 2027-2028 EBITDA."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027-2029 Western/Southern grid expansion capex and whether USD Eurobond funding is contemplated.",
+        "focus_area": "Capex & Funding",
+        "relevance": "Tests external market supply."
+      },
+      {
+        "question": "Detail covenant headroom under the 3.0x-3.8x Debt/EBITDA bank/bond limits at peak capex.",
+        "focus_area": "Covenants",
+        "relevance": "Monitors maintenance covenant cushion."
+      },
+      {
+        "question": "Clarify Samruk-Kazyna dividend payout policy during peak investment years.",
+        "focus_area": "Dividends",
+        "relevance": "Protects internal FCF."
       }
     ]
   },
@@ -232,6 +241,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 115000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -120,6 +120,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for AD Ports Group."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 2027 committed capex and M&A pipeline post-CLI Brazil closing; confirm target Net Debt/EBITDA ceiling.",
+        "focus_area": "Deleveraging",
+        "relevance": "Key to maintaining standalone investment grade profile alongside ADQ support."
+      },
+      {
+        "question": "Quantify Q3/Q4 maritime disruption impact and rerouting surcharges across Red Sea and Gulf lanes.",
+        "focus_area": "Operations",
+        "relevance": "Tests sustainability of 24.6% EBITDA margin."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -237,6 +254,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "AA- (Fitch) / A1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "AA- (Fitch) / A1 (Moody's)",
       "price": null,
       "ytm": null,

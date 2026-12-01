@@ -1037,6 +1037,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1183,6 +1196,25 @@
         "date": "Ongoing",
         "event": "NNPC Naira-for-Crude Contract & Utilisation Rate",
         "impact": "Determines FX mismatch risk and reliance on imported crude."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm OM covenant restrictions on restricted payments, DIL loan repayments ($3.99bn), and ring-fencing from Lamu/expansion capex.",
+        "focus_area": "Covenants & Related Parties",
+        "relevance": "Prevents bondholder cash leakage to parent or greenfield projects.",
+        "conviction_trigger": "Strict RP basket and non-recourse expansion limits."
+      },
+      {
+        "question": "Provide 12-month contracted crude slate (NNPC domestic vs imported) and naira/USD payment split.",
+        "focus_area": "Feedstock & FX",
+        "relevance": "30-40% imported crude creates FX/working-capital vulnerability.",
+        "conviction_trigger": "Secured USD export offset or domestic supply >=80%."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

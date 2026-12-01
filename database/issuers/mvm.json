@@ -16,7 +16,7 @@
     "model_file": "MVM_Group_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ee-ae0d-f06569090fdf",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MVM_Group_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-01",
     "model_type": "corp",
     "financials_currency": "HUF",
     "provenance": "financials built 26-Nov-26 from MVM Group FY2024 Audited Annual Report, Moody's Nov-26 Baa2 Stable Action & Eurobond Filings; quotes await [BBG]",
@@ -45,6 +45,17 @@
       "observations": {
         "notes": "Expanded international gas/power portfolio (Shah Deniz stake, Romania acquisitions) targeting >25% ex-Hungary EBITDA while maintaining IG metrics."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "HUF",
+      "source": "MVM Group H1 2026 Interim Financial Results & Investor Presentation",
+      "calculated_ebitda": 519000.0,
+      "reported_ebitda": 519000.0,
+      "ebitda": 519000.0,
+      "net_leverage": 1.5,
+      "observations": "H126 EBITDA HUF 519bn (+9% YoY); net leverage conservative at 1.5x vs <4.5x loan covenant threshold."
     }
   ],
   "capital_structure_tranches": [
@@ -107,7 +118,7 @@
     "source": "MVM EUR & USD Eurobond schedule (Nov-27, Jun-28, Mar-31)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Overweight / Sovereign-Backed Hungarian Utility (Moody's Baa2 Stable Nov-26)",
       "target_price": null,
@@ -132,6 +143,7 @@
       "ownership_governance": "100% Hungarian State."
     },
     "recent_drivers": [
+      "H1 2026 Interim Results: EBITDA rose +9% YoY to HUF 519bn with conservative 1.5x Net Debt/EBITDA (well below 4.5x covenant).",
       "Nov-26: Moody's affirmed Baa2 and revised Outlook to Stable; FY24 NPAT HUF 323.9bn.",
       "2024A: FY24 profit after tax attributable to owners HUF 323.9bn (~\u20ac825m). In Nov-26 Moody's revised Outlook on Baa2 rating to Stable alongside BBB Fitch / BBB- S&P. FY24 consolidated revenue HUF 4,534bn (-10.7% YoY), EBITDA HUF 825bn (2nd highest in history), total liabilities fell to HUF 3,806bn (from HUF 5,088bn)."
     ],
@@ -145,6 +157,23 @@
         "date": "2027-04-30",
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for MVM Group (MVM Energetika Zrt.)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide FY25/H126 consolidated EBITDA and net debt figures plus Nov-27 \u20ac500m refinancing plan.",
+        "focus_area": "Financials & Refinancing",
+        "relevance": "Next benchmark maturity is Nov-27."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
       }
     ]
   },
@@ -258,9 +287,29 @@
       "ebitda": 825000.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 825000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "H1 2026 Interim Results: EBITDA +9% YoY to HUF 519bn, 1.5x Net Leverage",
+      "source": "MVM Group H1 2026 Investor Presentation",
+      "status": "Current Living View",
+      "summary": "H126 EBITDA HUF 519bn (+9% YoY) and net leverage 1.5x vs 4.5x bank covenant ceiling."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 MVM Group (MVM Energetika Zrt.)",

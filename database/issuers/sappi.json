@@ -184,6 +184,25 @@
         "event": "Fitch Rating Review vs 4.5x-5.0x Downgrade Trigger",
         "impact": "Downgrade to BB- / B+ risk if DWP prices and Somerset ramp disappoint."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm RCF net-leverage maintenance covenant thresholds and any waivers/amendments negotiated given 7.0x FY26 trailing leverage.",
+        "focus_area": "Covenants",
+        "relevance": "Critical liquidity safeguard for accessing the $542m undrawn RCF.",
+        "conviction_trigger": "Confirmed waiver or >1.5x covenant cushion."
+      },
+      {
+        "question": "Provide FY27 capex step-down post-Somerset PM2 completion and working-capital release targets to halt net debt growth.",
+        "focus_area": "FCF & Deleveraging",
+        "relevance": "Turning FCF positive is mandatory to stabilize BB rating.",
+        "conviction_trigger": "FY27 FCF >$150m and net debt <$1.9bn."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_questions": [
@@ -344,6 +363,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Neg (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.08,
+      "ebitda": 684.0,
+      "fcf": null,
+      "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Neg (Fitch)",
       "price": null,
       "ytm": null,

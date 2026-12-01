@@ -1006,6 +1006,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+      "price": 98.5,
+      "ytm": 7.85,
+      "spread_bp": 345,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1133,7 +1146,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for LimakPort \u0130skenderun."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "What is current DSCR headroom under the $370m Jul 2036 senior secured notes after H1 2026 margin compression?",
+        "focus_area": "Covenants & DSCR",
+        "relevance": "Triggers Negative Outlook risk."
+      },
+      {
+        "question": "Confirm remaining insurance proceeds vs cost-to-complete on the grain berth rebuild.",
+        "focus_area": "Liquidity & Capex",
+        "relevance": "Ensures no unfunded capex shortfall."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

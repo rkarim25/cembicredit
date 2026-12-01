@@ -108,6 +108,23 @@
         "event": "\u20ac500m 3.25% Eurobond Maturity (XS2238777374)",
         "impact": "Refinancing via refreshed EMTN programme."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide exact consolidated net debt and net leverage at 30-Jun-26 post-SBB and UPC Slovakia closings.",
+        "focus_area": "Leverage",
+        "relevance": "Verifies BBB headroom."
+      },
+      {
+        "question": "Confirm 2027 refinancing plans for the \u20ac500m Sep-27 Eurobond (XS2238777374) under the Mar-26 EMTN prospectus.",
+        "focus_area": "Refinancing",
+        "relevance": "Near-term EUR/USD supply."
+      },
+      {
+        "question": "Detail CETIN infrastructure capex normalization post-5G rollout.",
+        "focus_area": "FCF",
+        "relevance": "Lifts FCF conversion."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -194,6 +211,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
       "price": null,
       "ytm": null,

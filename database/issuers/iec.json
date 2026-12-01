@@ -166,29 +166,44 @@
       "Geopolitical security exposure and Moody's 'Baa2' Negative sovereign-linked outlook.",
       "$1.6bn USD bond maturities across Dec-27 ($600m) and Aug-28 ($1.0bn)."
     ],
-    "background": "Israel Electric Corporation is Israel's state-owned (99.85%) integrated electricity transmission, distribution, and baseload generation utility serving over 3 million households and industrial users.",
+    "background": {
+      "business_overview": "Israel Electric Corporation is Israel's state-owned (99.85%) integrated electricity transmission, distribution, and baseload generation utility serving over 3 million households and industrial users.",
+      "asset_perimeter": "Israel / Utilities operations (IEC $500m 5.633% Jan-38 (IL0012349887)).",
+      "ownership_governance": "Rated BBB+ Stable (S&P) / Baa2 Negative (Moody's); disclosures sourced from IEC FY24/FY25 BOD Reports, H1 2026 Filings & S&P Review, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "2026",
-        "driver": "Jan-26 $500m 5.633% 2038 USD Bond & Apr-26 ILS 3bn Domestic Bonds",
-        "impact": "Pre-funded ILS 7-8bn annual capex and smoothed debt duration."
-      },
-      {
-        "date": "2026",
-        "driver": "FY25 Adj. EBITDA Rebound to ILS 7.7bn & 3-Year Tariff Framework",
-        "impact": "Improved cost recovery and S&P outlook stabilization to Stable."
-      }
+      "2026 \u2014 Jan-26 $500m 5.633% 2038 USD Bond & Apr-26 ILS 3bn Domestic Bonds: Pre-funded ILS 7-8bn annual capex and smoothed debt duration.",
+      "2026 \u2014 FY25 Adj. EBITDA Rebound to ILS 7.7bn & 3-Year Tariff Framework: Improved cost recovery and S&P outlook stabilization to Stable."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 audited BOD report & Dec-27 $600m pre-funding watch",
-        "credit_impact": "Checks net leverage vs 5.2x ceiling"
+        "credit_impact": "Checks net leverage vs 5.2x ceiling",
+        "impact": "Checks net leverage vs 5.2x ceiling"
       },
       {
         "date": "15-Dec-27",
         "event": "IEC $600m 7.75% Senior Notes maturity (US46507WAB63)",
-        "credit_impact": "Next major USD maturity"
+        "credit_impact": "Next major USD maturity",
+        "impact": "Next major USD maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is IEC's pre-funding strategy for the Dec-27 $600m (US46507WAB63) and Aug-28 $1.0bn maturities?",
+        "focus_area": "Refinancing",
+        "relevance": "USD supply"
+      },
+      {
+        "question": "How effectively does the 2026\u20132028 tariff framework pass through geopolitical/security capex?",
+        "focus_area": "Tariff Recovery",
+        "relevance": "EBITDA stability"
+      },
+      {
+        "question": "How is real net debt/EBITDA tracking against the 5.2x board ceiling at end-2026?",
+        "focus_area": "Leverage Covenant",
+        "relevance": "Rating preservation"
       }
     ]
   },
@@ -263,6 +278,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.36,
+      "ebitda": 5500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
       "price": null,
       "ytm": null,

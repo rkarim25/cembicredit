@@ -112,6 +112,23 @@
         "event": "FY 2026 Operational Update",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Tengizchevroil (TCO)."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2026-2027 free cash flow distribution policy vs project debt amortization post-FGP.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Determines debt paydown pace."
+      },
+      {
+        "question": "Detail CPC export contingency routing capacity in case of Black Sea disruption.",
+        "focus_area": "Export Logistics",
+        "relevance": "Key sovereign/operational tail risk."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -216,6 +233,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
       "price": null,
       "ytm": null,

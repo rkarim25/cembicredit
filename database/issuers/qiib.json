@@ -102,29 +102,44 @@
       "Concentrated single-market Qatari real estate and public-sector borrower profile.",
       "Tight IG sukuk spreads offer limited capital appreciation versus higher-beta EM banks."
     ],
-    "background": "Established in 1990 and listed on the Qatar Stock Exchange, QIIB is Qatar's third-largest Islamic bank providing Shari'ah-compliant retail, corporate, and treasury banking under QCB supervision.",
+    "background": {
+      "business_overview": "Established in 1990 and listed on the Qatar Stock Exchange, QIIB is Qatar's third-largest Islamic bank providing Shari'ah-compliant retail, corporate, and treasury banking under QCB supervision.",
+      "asset_perimeter": "Qatar / Banks operations (QIIB $500m 5.908% Senior Sukuk Dec-31 (XS3581812289)).",
+      "ownership_governance": "Rated A Stable (Fitch) / A2 Stable (Moody's); disclosures sourced from QIIB FY24/FY25 Annual Reports & 9M 2026 QSE Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Net Profit QAR 1.115bn (+1.5%), CAR Lifted to 22.4%",
-        "impact": "Strong capital accretion and ultra-low 18.7% CIR offset modest margin moderation."
-      },
-      {
-        "date": "2026",
-        "driver": "Active $2bn Sukuk Programme & XS3581812289 Dec-31 Issuance",
-        "impact": "Long-dated 2031 senior sukuk anchors USD curve with negligible near-term maturity wall."
-      }
+      "Oct 2026 \u2014 9M26 Results: Net Profit QAR 1.115bn (+1.5%), CAR Lifted to 22.4%: Strong capital accretion and ultra-low 18.7% CIR offset modest margin moderation.",
+      "2026 \u2014 Active $2bn Sukuk Programme & XS3581812289 Dec-31 Issuance: Long-dated 2031 senior sukuk anchors USD curve with negligible near-term maturity wall."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 audited financial results & dividend declaration",
-        "credit_impact": "Confirms capital retention trajectory"
+        "credit_impact": "Confirms capital retention trajectory",
+        "impact": "Confirms capital retention trajectory"
       },
       {
         "date": "01-Dec-31",
         "event": "QIIB $500m 5.908% Senior Sukuk maturity (XS3581812289)",
-        "credit_impact": "Long-dated bullet maturity"
+        "credit_impact": "Long-dated bullet maturity",
+        "impact": "Long-dated bullet maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What drove the step-up in CAR to 22.4% at 9M26, and how much reflects RWA optimization vs profit retention?",
+        "focus_area": "Capitalization",
+        "relevance": "AT1/senior buffer comfort"
+      },
+      {
+        "question": "How is North Field LNG contractor demand influencing corporate Islamic financing margins into 2027?",
+        "focus_area": "Asset Growth & NIM",
+        "relevance": "Earnings sustainability"
+      },
+      {
+        "question": "Any plans to issue under the renewed $2bn Sukuk programme in H1 2027?",
+        "focus_area": "Supply & Technicals",
+        "relevance": "Curve supply risk"
       }
     ]
   },
@@ -199,6 +214,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
       "price": null,
       "ytm": null,

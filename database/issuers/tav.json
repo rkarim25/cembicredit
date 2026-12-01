@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "tav",
-    "name": "TAV Havalimanları Holding A.Ş. (TAV Airports)",
+    "name": "TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports)",
     "ticker": "TAVHL",
     "country": "Turkey",
     "region": "Turkey",
@@ -143,19 +143,43 @@
       "Heavy expansion capex cycles across Ankara, Antalya, and Almaty terminals.",
       "Geopolitical tourism sensitivity in Eastern Med and Caucasus corridors."
     ],
-    "background": "Listed on Borsa Istanbul and 46.12% owned by Groupe ADP, TAV operates 15+ airports across 8 countries serving 113m passengers in FY25.",
+    "background": {
+      "business_overview": "Listed on Borsa Istanbul and 46.12% owned by Groupe ADP, TAV operates 15+ airports across 8 countries serving 113m passengers in FY25.",
+      "asset_perimeter": "Turkey / Industrials operations (TAV EUR 1.62bn Net Debt / Project & Corporate Facilities).",
+      "ownership_governance": "Rated BB+ / Baa3 (Groupe ADP Subsidiary); disclosures sourced from TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "9M26 Results: Revenue EUR 1,461m (+5%), EBITDA EUR 502m (+7%)",
-        "impact": "Net profit doubled to EUR 173m; duty-free spend/pax +21% to EUR 10.00."
-      }
+      "Oct 2026 \u2014 9M26 Results: Revenue EUR 1,461m (+5%), EBITDA EUR 502m (+7%): Net profit doubled to EUR 173m; duty-free spend/pax +21% to EUR 10.00."
     ],
     "catalysts": [
       {
         "date": "Feb-27",
         "event": "FY 2026 Audited Annual Report & 2027 Traffic Guidance",
-        "credit_impact": "Confirms ~EUR 597m FY26E EBITDA target and net debt trajectory."
+        "credit_impact": "Confirms ~EUR 597m FY26E EBITDA target and net debt trajectory.",
+        "impact": "Confirms ~EUR 597m FY26E EBITDA target and net debt trajectory."
+      },
+      {
+        "date": "2027-02-18",
+        "event": "TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports) FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail post-Antalya capex FCF conversion and dividend distribution policy for 2027.",
+        "focus_area": "FCF & HoldCo Cash",
+        "relevance": "HoldCo debt service"
+      },
+      {
+        "question": "Status of Georgia (Tbilisi/Batumi) concession extension negotiations.",
+        "focus_area": "Concession Life",
+        "relevance": "Asset durability"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports).",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
       }
     ]
   },
@@ -188,6 +212,11 @@
       "question": "Status of Georgia (Tbilisi/Batumi) concession extension negotiations.",
       "focus_area": "Concession Life",
       "relevance": "Asset durability"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports).",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
     }
   ],
   "historical_notes": [
@@ -212,6 +241,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.52,
+      "ebitda": 489.4,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
       "price": null,
       "ytm": null,

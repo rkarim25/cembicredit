@@ -16,7 +16,7 @@
     "model_file": "Silknet_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-8104-aa48-c807aab294b3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Silknet_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "GEL",
     "provenance": "Silknet FY24 Audited IFRS, Q1/1H25 Reports & Sep-25 $400m 2030 Bond / Fitch BB- Review, read 2026-11-30; quotes await [BBG]"
@@ -48,6 +48,19 @@
       "ebitda_margin_pct": 62.3,
       "net_leverage": 2.3,
       "observations": "Q125 rev GEL 143.4m (+5% YoY), 62-64% EBITDA margin; Sep-25 issued $400m 7.500% 2030 notes refinancing Silknet 2027 Eurobonds; Fitch projects consolidated net leverage <2.5x."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "GEL",
+      "source": "JSC Silknet H1 2026 Financial Results (Telecompaper / IR)",
+      "revenue": 314.7,
+      "calculated_ebitda": 205.9,
+      "reported_ebitda": 205.9,
+      "ebitda": 205.9,
+      "ebitda_margin_pct": 65.4,
+      "net_profit": 112.8,
+      "observations": "H126 total rev GEL 314.7m (vs GEL 297.6m H125; mobile GEL 170.9m, broadband GEL 80.1m, pay-TV GEL 32.0m); Adj. EBITDA GEL 205.9m (65.4% margin vs GEL 193.0m H125); net profit GEL 112.8m."
     }
   ],
   "capital_structure_tranches": [
@@ -100,7 +113,7 @@
     "rcf_financial_covenants": "Net Debt/EBITDA <=3.0x"
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-01",
     "verdict": {
       "stance": "Overweight HY / High-Margin Georgian Telecom Duopoly (BB- Stable)",
       "target_price": null,
@@ -119,19 +132,44 @@
       "HoldCo migration risk (notes moved from Silknet OpCo to Silk Road Group Holding).",
       "Georgian domestic political volatility and small market size."
     ],
-    "background": "Georgia's largest integrated telecommunications provider (broadband, pay-TV, mobile), owned by Silk Road Group Holding LLC.",
+    "background": {
+      "business_overview": "Georgia's largest integrated telecommunications provider (broadband, pay-TV, mobile), owned by Silk Road Group Holding LLC.",
+      "asset_perimeter": "Georgia / TMT operations (Silk Road Group $400m 7.500% 2030 Senior Notes).",
+      "ownership_governance": "Rated BB- Stable (Fitch); disclosures sourced from Silknet FY24 Audited IFRS, Q1/1H25 Reports & Sep-25 $400m 2030 Bond / Fitch BB- Review, read 2026-11-30."
+    },
     "recent_drivers": [
-      {
-        "date": "Oct 2026",
-        "driver": "$400m 7.50% 2030 Bond Named CEE/CIS HY Deal of the Year",
-        "impact": "Reopened Georgian corporate Eurobond market and pushed maturity wall to 2030."
-      }
+      "H1 2026 Results: Revenue GEL 314.7m (+5.7% YoY), Adj. EBITDA GEL 205.9m (+6.7% YoY, 65.4% margin), Net Profit GEL 112.8m.",
+      "Oct 2026 \u2014 $400m 7.50% 2030 Bond Named CEE/CIS HY Deal of the Year: Reopened Georgian corporate Eurobond market and pushed maturity wall to 2030."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 Audited Silk Road Group / Silknet IFRS Report",
-        "credit_impact": "Verifies consolidated post-refinancing net leverage (<2.5x) and dividend distributions."
+        "credit_impact": "Verifies consolidated post-refinancing net leverage (<2.5x) and dividend distributions.",
+        "impact": "Verifies consolidated post-refinancing net leverage (<2.5x) and dividend distributions."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "Silknet JSC / Silk Road Group Holding FY 2026 Financial Release",
+        "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
+        "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail dividend leakage and capex allocation at Silk Road Group Holding level vs Silknet OpCo.",
+        "focus_area": "Ring-Fencing",
+        "relevance": "HoldCo cash flow"
+      },
+      {
+        "question": "Share of USD/EUR cash holdings vs GEL revenues for 2030 coupon hedging.",
+        "focus_area": "FX Hedging",
+        "relevance": "GEL/USD mismatch"
+      },
+      {
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Silknet JSC / Silk Road Group Holding.",
+        "focus_area": "FCF & EBITDA Quality",
+        "relevance": "Deleveraging capacity"
       }
     ]
   },
@@ -164,14 +202,26 @@
       "question": "Share of USD/EUR cash holdings vs GEL revenues for 2030 coupon hedging.",
       "focus_area": "FX Hedging",
       "relevance": "GEL/USD mismatch"
+    },
+    {
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for Silknet JSC / Silk Road Group Holding.",
+      "focus_area": "FCF & EBITDA Quality",
+      "relevance": "Deleveraging capacity"
     }
   ],
   "historical_notes": [
     {
+      "date": "2026-12-01",
+      "title": "H1 2026 Results: 65.4% EBITDA Margin (GEL 205.9m) on Mobile & Broadband Growth",
+      "source": "Silknet H126 Results",
+      "status": "Current Living View",
+      "summary": "H126 revenue GEL 314.7m (+5.7% YoY), Adj. EBITDA GEL 205.9m (+6.7% YoY), net profit GEL 112.8m."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: Silknet / Silk Road Group ($400m 7.5% 2030 Eurobond)",
       "source": "Silknet FY24 Audited IFRS, Q1/1H25 Reports & Sep-25 $400m 2030 Bond / Fitch BB- Review, read 2026-11-30; quotes await [BBG]",
-      "status": "Current Living View",
+      "status": "Archived / Previous Note Run: 2026-11-30",
       "summary": "Added Silknet to CEMBI CEEMEA universe: FY24 EBITDA GEL 370m (63.6% margin), $400m 7.500% 2030 Senior Notes (Fitch BB- Stable), <2.5x net leverage."
     }
   ],
@@ -188,6 +238,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.11,
+      "ebitda": 370.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- Stable (Fitch)",
       "price": null,
       "ytm": null,

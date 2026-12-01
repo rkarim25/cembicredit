@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "id": "almarai",
+    "name": "Almarai Company",
+    "ticker": "ALMARAI",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Consumer",
+    "type": "corporate",
+    "rating": "BBB- Stable (S&P)",
+    "tier": "BBB",
+    "benchmark_bond": "Almarai $750m 5.233% Jul-33 Sukuk & $500m 4.45% 2030 Sukuk",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Almarai_Credit_Model.xlsx",
+    "notion_id": "4291d0ad-68c6-81c1-a7cd-d925ea429ce3",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Almarai_Credit_Model.xlsx",
+    "last_updated": "2026-12-01",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "SAR",
+    "provenance": "Almarai FY25 Audited Tadawul Report, 9M 2026 Results & S&P BBB- Review, read 2026-12-01; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Almarai FY25 Audited Tadawul Annual Report & S&P",
+      "revenue": 22064.9,
+      "calculated_ebitda": 5391.0,
+      "reported_ebitda": 5391.0,
+      "ebitda": 5391.0,
+      "ebitda_margin_pct": 24.4,
+      "net_debt": 13370.0,
+      "net_leverage": 2.48,
+      "net_profit": 2460.0,
+      "observations": "FY25 sales SAR 22.06bn (+5% YoY), EBITDA SAR 5.39bn (24.4% margin), net profit SAR 2.46bn, company Net Debt/EBITDA 2.48x (S&P adj. ~2.9x) after SAR 1bn Pure Beverages acquisition."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "Almarai 9M 2026 Tadawul Financial Results (Oct-26)",
+      "revenue": 18220.0,
+      "net_profit": 1990.0,
+      "net_leverage": 2.12,
+      "observations": "9M26 rev +10% YoY to SAR 18.22bn ($4.86bn); net income stable at SAR 1.99bn (-0.3% YoY on feed/freight/energy costs); S&P projects 19-20% adj. EBITDA margin; company net leverage 2.07x-2.12x mid-26."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Almarai $750m 5.233% Senior Unsecured Sukuk due Jul-33",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "5.233%",
+      "maturity": "2033-07-25",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Benchmark 10Y GCC corporate sukuk"
+    },
+    {
+      "tranche_name": "Almarai $500m 4.450% Senior Unsecured Sukuk due 2030",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "4.450%",
+      "maturity": "2030-11-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Issued late 2025"
+    },
+    {
+      "tranche_name": "Almarai SAR Murabaha & Bilateral Bank Facilities",
+      "instrument_type": "Senior Unsecured Bank Debt",
+      "currency": "SAR",
+      "amount_outstanding_usd_m": 2315.0,
+      "coupon": "SAIBOR + margin",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Saudi Law",
+      "observation": "Supports SAR 18bn 2024-28 capex program"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 300.0,
+    "2027": 600.0,
+    "2028": 800.0,
+    "2029": 615.0,
+    "2030": 500.0,
+    "2031_plus": 750.0,
+    "total_outstanding_usd_m": 3565.0,
+    "source": "Almarai Tadawul & Sukuk Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Board/bank Net Debt/EBITDA comfort band <3.0x (FY25 2.48x; 9M26 ~2.1x); S&P FFO/Debt 25-30%",
+    "restricted_payments_covenant": "Sukuk pari passu & negative pledge; dividend balanced against SAR 18bn capex",
+    "change_of_control_put": "Standard Trust Certificate dissolution / change-of-control events",
+    "negative_pledge": "Senior unsecured Sukuk negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Almarai Committed SAR Islamic Murabaha Revolving Facilities",
+    "total_committed_capacity_usd_m": 1000.0,
+    "drawn_amount_usd_m": 350.0,
+    "undrawn_available_usd_m": 650.0,
+    "drawn_margin": "SAIBOR + 85 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "SNB, Al Rajhi, Riyad & Saudi Syndicate",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=3.25x"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-01",
+    "verdict": {
+      "stance": "Neutral / Defensive GCC Food Champion In Heavy SAR 18bn Capex Cycle (BBB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Almarai (S&P BBB- Stable) grew 9M26 revenue +10% YoY to SAR 18.22bn ($4.86bn) with flat SAR 1.99bn net income following FY25 EBITDA of SAR 5.39bn. Strong GCC staple pricing power balances a heavy SAR 18bn (2024-28) poultry/food capex program (S&P revised outlook to Stable on gradual debt accumulation; FFO/debt 25-30%)."
+    },
+    "positives": [
+      "Undisputed #1 GCC dairy, juice, and bakery franchise with +10% YoY 9M26 top-line growth.",
+      "Resilient ~20-24% EBITDA margins and SAR 5.39bn annual EBITDA scale.",
+      "Long-dated USD sukuk maturity wall ($500m 2030, $750m 2033) and deep Saudi bank liquidity."
+    ],
+    "negatives": [
+      "Heavy SAR 18bn 2024-2028 capex program compressing FCF and keeping S&P outlook at Stable (vs Positive).",
+      "Imported feed, freight, and Saudi energy/diesel cost inflation weighing on 9M26 net income (-0.3% YoY).",
+      "Substantial dividend distributions alongside M&A (SAR 1bn Pure Beverages) limiting deleveraging."
+    ],
+    "background": {
+      "business_overview": "GCC's largest vertically integrated food & beverage producer (dairy, poultry, bakery, water).",
+      "asset_perimeter": "Operations across KSA, UAE, Egypt, Jordan; expanded poultry & Pure Beverages water unit.",
+      "ownership_governance": "Listed on Tadawul; Savola Group (~34.5%) & PIF-linked Saudi entities as anchor shareholders."
+    },
+    "recent_drivers": [
+      "9M26 Tadawul Results: Revenue +10% YoY to SAR 18.22bn, PAT SAR 1.99bn (-0.3%), net leverage 2.07x-2.12x amid SAR 18bn capex."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY 2026 Audited Tadawul Results",
+        "impact": "Confirms full-year FCF burn vs SAR 18bn capex run-rate & S&P FFO/Debt (25-30%)."
+      },
+      {
+        "date": "25-Jul-33",
+        "event": "$750m 5.233% Sukuk Maturity",
+        "impact": "Long-dated benchmark USD corporate sukuk maturity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide 2026-2027 annual capex phasing within the SAR 18bn 2024-28 plan and FCF breakeven timing.",
+        "focus_area": "Capex & FCF",
+        "relevance": "S&P BBB- headroom"
+      },
+      {
+        "question": "Quantify 9M26 gross margin drag from energy, freight, and feed costs.",
+        "focus_area": "Margin Resilience",
+        "relevance": "EBITDA floor"
+      },
+      {
+        "question": "Assess Egyptian pound & regional FX exposure in non-GCC operations.",
+        "focus_area": "FX Exposure",
+        "relevance": "Earnings translation"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "2024-28 Capex & Margin Envelope",
+      "management_target": "SAR 18bn 5Y capex; 19-20% S&P adj. EBITDA margin; <3.0x leverage",
+      "current_runrate": "9M26 rev +10% YoY; leverage ~2.1x",
+      "tracking_status": "On Track",
+      "variance_analysis": "Feed/freight inflation offset by poultry & water volumes",
+      "last_guided_source": "Almarai 9M26 / S&P",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-01-22",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.almarai.com/en/corporate/investors",
+    "days_to_earnings": 52
+  },
+  "management_questions": [
+    {
+      "question": "Provide 2026-2027 annual capex phasing within the SAR 18bn 2024-28 plan and FCF breakeven timing.",
+      "focus_area": "Capex & FCF",
+      "relevance": "S&P BBB- headroom"
+    },
+    {
+      "question": "Quantify 9M26 gross margin drag from energy, freight, and feed costs.",
+      "focus_area": "Margin Resilience",
+      "relevance": "EBITDA floor"
+    },
+    {
+      "question": "Assess Egyptian pound & regional FX exposure in non-GCC operations.",
+      "focus_area": "FX Exposure",
+      "relevance": "Earnings translation"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "Initial Coverage: Almarai Company (SAR 18bn Capex & Dual USD Sukuks)",
+      "source": "Almarai FY25 Audited Tadawul Report, 9M 2026 Results & S&P BBB- Review, read 2026-12-01; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev +10% to SAR 18.22bn, PAT SAR 1.99bn, company net lev ~2.1x; S&P BBB- Stable on SAR 18bn 2024-28 capex; $1.25bn USD sukuks."
+    }
+  ],
+  "annotations": [
+    {
+      "sector": "Consumer",
+      "topic": "SAR 18bn Capex & Dual USD Sukuks",
+      "source": "Almarai 9M26 / S&P",
+      "note": "9M26 rev +10% to SAR 18.22bn, PAT SAR 1.99bn, company net lev ~2.1x; S&P BBB- Stable on SAR 18bn 2024-28 capex; $1.25bn USD sukuks."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 80.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "8.0x-9.0x GCC Staple Food & Dairy EBITDA",
+    "restructuring_framework": "Saudi Bankruptcy Law / Savola & PIF Institutional Anchor",
+    "thesis": "GCC's dominant dairy, bakery, and poultry champion (BBB- Stable S&P) with SAR 5.39bn FY25 EBITDA and 2.1x-2.5x net leverage funding SAR 18bn expansion."
+  }
+}

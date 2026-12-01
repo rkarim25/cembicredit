@@ -134,6 +134,23 @@
         "event": "Annual DFI & Syndicated Loan Rollover",
         "impact": "Validates continued multilateral appetite."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Update Stage 2 loan migration in renewable/energy project finance exposures under current TCMB rates.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests credit cost resilience."
+      },
+      {
+        "question": "Confirm 2027 DFI disbursement pipeline and senior vs AT1 call economics ahead of Mar-29 reset.",
+        "focus_area": "Capital & Funding",
+        "relevance": "Drives XS2778918834 convexity."
+      },
+      {
+        "question": "Quantify BRSA forbearance impact on reported ~19% CAR vs unadjusted CET1.",
+        "focus_area": "Capital Buffer",
+        "relevance": "Standard Turkish bank transparency check."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -233,6 +250,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- (Fitch) / B1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- (Fitch) / B1 (Moody's)",
       "price": null,
       "ytm": null,

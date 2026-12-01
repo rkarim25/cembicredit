@@ -125,6 +125,23 @@
         "event": "2030 Notes Call Schedule Window",
         "impact": "Monitors potential early call / liability management given net cash."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027 dividend & share buyback ceiling vs Assafou greenfield project capex.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Tests durability of net cash position."
+      },
+      {
+        "question": "Detail Burkina Faso VAT receivable collections and fiscal/royalty regime changes.",
+        "focus_area": "Jurisdiction Risk",
+        "relevance": "Primary West Africa credit risk."
+      },
+      {
+        "question": "Assess likelihood of calling or tendering the $500m 7.00% May-30 notes given $849m cash.",
+        "focus_area": "Bond Convexity",
+        "relevance": "Governs yield-to-call."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -224,6 +241,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- / Ba3 (S&P / Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 1330.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- / Ba3 (S&P / Moody's)",
       "price": null,
       "ytm": null,

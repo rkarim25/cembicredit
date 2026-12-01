@@ -100,29 +100,44 @@
       "Potential normalization of exceptional 2022\u20132025 Russia-relocation FX/fee windfall revenues.",
       "High asset growth (loans +48% from FY24 to 9M26) requires seasoning discipline."
     ],
-    "background": "Ardshinbank CJSC is Armenia's largest bank by assets, loans, and equity, serving corporate, SME, retail, and treasury segments after integrating HSBC Bank Armenia.",
+    "background": {
+      "business_overview": "Ardshinbank CJSC is Armenia's largest bank by assets, loans, and equity, serving corporate, SME, retail, and treasury segments after integrating HSBC Bank Armenia.",
+      "asset_perimeter": "Armenia / Banks operations (Ardshinbank $600m 6.600% Jan-31 (XS3239201414)).",
+      "ownership_governance": "Rated BB- Positive (Fitch) / Ba3 Positive (Moody's); disclosures sourced from Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings, read 2026-11-29."
+    },
     "recent_drivers": [
-      {
-        "date": "Jan 2026",
-        "driver": "Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book)",
-        "impact": "Deeply extended funding duration and diversified international investor base."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn",
-        "impact": "Continued core credit growth backed by AMD 325bn+ cash liquidity."
-      }
+      "Jan 2026 \u2014 Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book): Deeply extended funding duration and diversified international investor base.",
+      "Nov 2026 \u2014 9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn: Continued core credit growth backed by AMD 325bn+ cash liquidity."
     ],
     "catalysts": [
       {
         "date": "Mar-27",
         "event": "FY 2026 audited IFRS report & Fitch/Moody's Positive outlook review",
-        "credit_impact": "Potential BB/Ba2 upgrade trigger"
+        "credit_impact": "Potential BB/Ba2 upgrade trigger",
+        "impact": "Potential BB/Ba2 upgrade trigger"
       },
       {
         "date": "22-Jan-31",
         "event": "Ardshinbank $600m 6.60% Eurobond maturity (XS3239201414)",
-        "credit_impact": "Sole benchmark USD maturity"
+        "credit_impact": "Sole benchmark USD maturity",
+        "impact": "Sole benchmark USD maturity"
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What share of 9M26 net income and net fees still comes from non-resident FX and payment flows?",
+        "focus_area": "Earnings Normalization",
+        "relevance": "Sustainability of ROE"
+      },
+      {
+        "question": "How has HSBC Armenia integration performed on corporate asset quality and cost synergies?",
+        "focus_area": "Integration",
+        "relevance": "NPL and CIR trajectory"
+      },
+      {
+        "question": "What is the current Stage 3 NPL ratio and coverage at 9M26?",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit loss buffer"
       }
     ]
   },
@@ -197,6 +212,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
       "price": null,
       "ytm": null,

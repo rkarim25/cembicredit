@@ -1052,6 +1052,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A1 / A+",
+      "price": 98.8,
+      "ytm": 5.05,
+      "spread_bp": 100,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1198,6 +1211,25 @@
         "date": "H1 2027",
         "event": "Completion of AEQUITA / Mutares Disposals",
         "impact": "Confirms net proceeds and retained pension/decommissioning liabilities."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Reconcile gross debt, cash/short-term investments, and lease liabilities at 30-Sep-26 against the $0.81bn reported net debt figure.",
+        "focus_area": "Balance Sheet",
+        "relevance": "Resolves definition gap vs legacy repo gross/net debt.",
+        "conviction_trigger": "Full audited debt & lease reconciliation."
+      },
+      {
+        "question": "Confirm net proceeds and retained pension/decommissioning liabilities from the European petchem and ETP disposals, plus 2027 dividend policy.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Ensures disposals are net credit-positive and dividends align with FCF.",
+        "conviction_trigger": "Positive FCF post-dividends in 2027."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

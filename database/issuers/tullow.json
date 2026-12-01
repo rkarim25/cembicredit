@@ -1450,6 +1450,19 @@
       "ebitda": 1008.1,
       "fcf": 141.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC+ / CCC+ / Caa2",
+      "price": 97.0,
+      "ytm": 16.5,
+      "spread_bp": 1180,
+      "net_leverage": 1.41,
+      "ebitda": 1008.1,
+      "fcf": 141.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1668,13 +1681,13 @@
       "Refinancing Window Delayed: Trader-led PXF/RBL refinancing targeted for 2H26 is delayed into 2027 while tax terms are negotiated with Ghana Ministry of Finance.",
       "Working Capital Outflows in 1H26: 1H26 FCF was constrained to $4M due to $105M working capital drain (payables reduction) and $70M arrangement fees."
     ],
-    "background": "Tullow Oil plc is an independent oil & gas exploration and production company anchored on world-class offshore assets in Ghana (Jubilee and TEN fields). Following comprehensive capital structure restructuring and licence extensions to 2040, Tullow operates with 2P reserves of ~122mmboe and low lifting costs.",
+    "background": {
+      "business_overview": "Tullow Oil plc is an independent oil & gas exploration and production company anchored on world-class offshore assets in Ghana (Jubilee and TEN fields). Following comprehensive capital structure restructuring and licence extensions to 2040, Tullow operates with 2P reserves of ~122mmboe and low lifting costs.",
+      "asset_perimeter": "Ghana / Energy operations (TLWLN 10.250% 2028 (15.00% all-in)).",
+      "ownership_governance": "Rated CCC+ / CCC+ / Caa2; disclosures sourced from financials reconciled to the Cognitive Credit workbook (USD)."
+    },
     "recent_drivers": [
-      {
-        "date": "26 Nov 2026",
-        "driver": "Trading Statement: FY26 Production >42 kboepd Upper Guidance",
-        "impact": "Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing."
-      },
+      "26 Nov 2026 \u2014 Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
       "Late-Nov 26: Raised FY26 production guidance on strong Jubilee & TEN performance in Ghana, reinforcing $160m-$210m FY26 FCF guidance alongside the $387m Ghana ICC tax settlement.",
       "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing.",
       "Nov-26: Post-restructuring (maturities extended to Nov-28; S&P/Fitch lifted from D to CCC+), executed ~$48m open-market senior secured note paydown from crude cargo proceeds while Ghana $393m ICC tax award settlement remains key.",

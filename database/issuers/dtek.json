@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-01",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -49,6 +49,14 @@
       "observations": {
         "notes": "Fitch estimated FY25 DTEK Energy EBITDA ~$660m on higher peak-hour tariff caps. Separately, DTEK Renewables 1H26 rev jumped 92% YoY to $133m and EBITDA doubled to $104m (~78% margin), with \u20ac281m green bonds due Nov-27 rated CC due to NBU FX controls."
       }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "UAH",
+      "source": "DTEK Energy & DTEK Group H1 2026 Operational & Tax Disclosures",
+      "capex": 7200.0,
+      "observations": "H126 DTEK Energy capex UAH 7.2bn for TPP restoration & coal prep; paid UAH 10.6bn taxes (Group UAH 29.6bn / EUR 580m, +22% YoY). Sister DTEK Renewables H126 rev $133m (+92% YoY), EBITDA $104m (+116% YoY)."
     }
   ],
   "supplementary_data": {
@@ -1062,6 +1070,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC- (Fitch, late-25) / Caa3 (Moody's) | Renewables CC",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1174,6 +1195,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "H1 2026 Disclosures: DTEK Energy invested UAH 7.2bn in TPP repair & paid UAH 10.6bn taxes; DTEK Renewables H126 EBITDA jumped +116% YoY to $104m.",
       "H126: DTEK Renewables EBITDA doubled to $104m (78% margin) while DTEK Energy remained CCC-/CC amid thermal strikes.",
       "2026 Restructuring: DTEK Oil & Gas ($425m NGD Holdings) extended repayments to Dec-2029 at 9.875% coupon; DTEK Renewables affirmed at Fitch 'CC' ahead of \u20ac281m Nov-2027 green bond maturity."
     ],
@@ -1189,9 +1211,34 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
       }
     ],
-    "last_updated": "2026-11-29"
+    "last_updated": "2026-12-01",
+    "management_questions": [
+      {
+        "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
+        "focus_area": "Maturity Wall",
+        "relevance": "Fitch 'CC' flags imminent 2027 refi risk.",
+        "conviction_trigger": "Consensual extension or offshore reserve funding."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
+      }
+    ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-01",
+      "title": "H1 2026 Operational & Capex Update: UAH 7.2bn TPP Restoration",
+      "source": "DTEK Group H1 2026 Disclosures",
+      "status": "Current Living View",
+      "summary": "DTEK Energy spent UAH 7.2bn on thermal generation repairs in H126 and paid UAH 10.6bn taxes; DTEK Renewables H126 EBITDA surged 116% to $104m."
+    },
     {
       "date": "2026-11-29",
       "title": "DTEK Advances Flexible Grid & GE Vernova Gas-Turbine Decentralization",

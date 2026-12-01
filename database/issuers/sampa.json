@@ -1004,6 +1004,19 @@
       "ebitda": 1010.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B / B2 Implied (Unrated Publicly)",
+      "price": 97.5,
+      "ytm": 10.4,
+      "spread_bp": 600,
+      "net_leverage": null,
+      "ebitda": 1010.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1131,7 +1144,24 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Sampa Otomotiv."
       }
     ],
-    "last_updated": "2026-11-26"
+    "last_updated": "2026-11-26",
+    "management_questions": [
+      {
+        "question": "Confirm total capex remaining on the new manufacturing plant funded by the Jun-26 EUR 300m bond.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Determines timeline to positive FCF inflection."
+      },
+      {
+        "question": "Provide exact coupon and security/guarantor package on the EUR 300m Jun 2031 senior secured notes.",
+        "focus_area": "Documentation",
+        "relevance": "Confirms collateral coverage vs local Turkish bank debt."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      }
+    ]
   },
   "historical_notes": [
     {

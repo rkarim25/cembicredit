@@ -155,6 +155,23 @@
         "event": "S&P / Fitch Annual GRE Review",
         "impact": "Monitors deconsolidated leverage trajectory back below 5.0x."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide pro-forma consolidated EBITDA including full-year Terra-Gen, Terna Energy, and Saeta contributions.",
+        "focus_area": "M&A Integration",
+        "relevance": "Deconsolidated leverage sits near 5.0x-6.0x."
+      },
+      {
+        "question": "Detail parent shareholder equity injection commitments for the 100GW 2030 capex plan.",
+        "focus_area": "Sponsor Support",
+        "relevance": "Critical to hold AA- standalone credit profile."
+      },
+      {
+        "question": "Break down HoldCo senior GMTN debt vs project-level non-recourse debt.",
+        "focus_area": "Structural Subordination",
+        "relevance": "Quantifies HoldCo cash coverage."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -260,6 +277,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

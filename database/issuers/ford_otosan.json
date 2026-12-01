@@ -115,16 +115,8 @@
       "ownership_governance": "41% Ford Motor, 41% Ko\u00e7 Holding; BIST listed (FROTO)."
     },
     "recent_drivers": [
-      {
-        "date": "Nov 2026",
-        "driver": "9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn",
-        "impact": "Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash."
-      },
-      {
-        "date": "Nov 2026",
-        "driver": "9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn",
-        "impact": "Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash."
-      },
+      "Nov 2026 \u2014 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
+      "Nov 2026 \u2014 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
       "2026: Fitch affirmed BB+ Stable, projecting ~3.0x gross debt/EBITDA post-$137m Ko\u00e7 Finans acquisition.",
       "2024A: FY24 revenue TRY 778.8bn (TRY terms), net debt TRY 97.8bn, net debt/EBITDA ~2.5x."
     ],
@@ -138,6 +130,23 @@
         "date": "2027-02-18",
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ford Otomotiv Sanayi (Ford Otosan)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 9M26 EUR/TRY margin impact and peak net leverage trajectory into 2027.",
+        "focus_area": "FX & Capex",
+        "relevance": "Monitors BB+ rating headroom."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
+      },
+      {
+        "question": "Detail refinancing roadmap and liquidity coverage for upcoming 2027-2028 debt maturities.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Prevents rollover stress."
       }
     ]
   },
@@ -243,6 +252,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB+ Stable (Fitch, 2026)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.5,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB+ Stable (Fitch, 2026)",
       "price": null,
       "ytm": null,

@@ -109,6 +109,23 @@
         "event": "Fitch Annual SA Mining Review",
         "impact": "Tests <1.0x net leverage adherence during copper capex."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 2027-2028 Eva Copper development capex schedule and Wafi-Golpu permitting timeline.",
+        "focus_area": "Copper Capex",
+        "relevance": "Main driver of FCF deployment."
+      },
+      {
+        "question": "Confirm post-Sep-26 CB proforma gross debt and undrawn RCF headroom.",
+        "focus_area": "Liquidity",
+        "relevance": "Tracks <1.0x leverage guardrail."
+      },
+      {
+        "question": "Provide FY27 AISC guidance and Eskom tariff inflation assumptions.",
+        "focus_area": "Unit Costs",
+        "relevance": "Tests margin resilience if gold softens."
+      }
     ]
   },
   "management_guidance_tracker": [
@@ -195,6 +212,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "BB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "BB Stable (Fitch)",
       "price": null,
       "ytm": null,

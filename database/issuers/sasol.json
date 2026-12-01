@@ -1085,6 +1085,19 @@
       "ebitda": 60012.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+      "price": 98.4,
+      "ytm": 7.85,
+      "spread_bp": 365,
+      "net_leverage": 1.23,
+      "ebitda": 60012.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1232,6 +1245,25 @@
         "date": "H1 2027",
         "event": "Moody's / S&P Outlook Review Post-FY26 Print",
         "impact": "Stabilization to Stable outlook if Brent/Secunda volumes hold."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide FY27 FCF sensitivity to Brent/ZAR and expected reversal of FY26 working-capital build.",
+        "focus_area": "Cash Flow",
+        "relevance": "Determines timeline to reach <$3.0bn net debt.",
+        "conviction_trigger": "WC reversal >R5bn accelerates <$3.0bn milestone."
+      },
+      {
+        "question": "Confirm Natref outage duration, Prax capacity replacement, and lease-inclusive net debt reconciliation.",
+        "focus_area": "Operations & Debt",
+        "relevance": "Quantifies FY27 EBITDA and true adjusted leverage.",
+        "conviction_trigger": "Normalizing Natref runs without further impairment."
+      },
+      {
+        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
+        "focus_area": "FCF Waterfall",
+        "relevance": "Tests deleveraging capacity."
       }
     ]
   },

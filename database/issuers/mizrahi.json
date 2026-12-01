@@ -134,6 +134,23 @@
         "event": "FY 2026 Audited",
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Mizrahi Tefahot Bank Ltd.."
       }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm internal CET1 floor vs 10.10% Q326 print and whether 50% payout slows under +18% business loan growth.",
+        "focus_area": "Capital Buffer",
+        "relevance": "Tightest CET1 among top-3 Israeli banks."
+      },
+      {
+        "question": "Explain credit underwriting standards behind the +43.3% YoY surge in medium-business lending.",
+        "focus_area": "Asset Quality",
+        "relevance": "Rapid expansion beyond core residential mortgages."
+      },
+      {
+        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
+        "focus_area": "Capital & Supply",
+        "relevance": "Governs spread curve technicals."
+      }
     ]
   },
   "management_questions": [
@@ -258,6 +275,19 @@
       "date": "2026-11-30",
       "period_name": "2026-11-30",
       "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
       "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
       "price": null,
       "ytm": null,

@@ -4,7 +4,7 @@ _Page created 29-Nov-26 from `database/issuers/ardshinbank.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Nov-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- Positive (Fitch) / Ba3 Positive (Moody's).
 
