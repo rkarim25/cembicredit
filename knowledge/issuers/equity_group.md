@@ -4,7 +4,7 @@ _Page created 29-Nov-26 from `database/issuers/equity_group.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch).
 

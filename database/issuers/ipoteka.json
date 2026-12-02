@@ -122,7 +122,8 @@
     },
     "recent_drivers": [
       "Sep-26: Fitch affirmed Ipoteka Bank at BB and revised outlook to Positive (matching S&P BB- Positive).",
-      "9M26: Net profit ~UZS 1.93trn (+56% YoY), assets UZS 57.9trn (+16% YoY), Stage 3 NPL 3.2%."
+      "9M26: Net profit ~UZS 1.93trn (+56% YoY), assets UZS 57.9trn (+16% YoY), Stage 3 NPL 3.2%.",
+      "9M26 net profit UZS 1.8trn-2.07trn (~$151m+, +56% YoY), total assets UZS 57.9trn (+16% YoY), Stage 3 NPL improved toward 3.2%; Fitch/S&P Positive outlooks."
     ],
     "catalysts": [
       {
@@ -251,6 +252,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
       "price": null,
       "ytm": null,

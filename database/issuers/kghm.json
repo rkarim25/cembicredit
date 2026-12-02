@@ -1,0 +1,229 @@
+{
+  "metadata": {
+    "id": "kghm",
+    "name": "KGHM Polska Miedź S.A.",
+    "ticker": "KGHM",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
+    "tier": "BBB",
+    "benchmark_bond": "KGHM Domestic PLN Bonds & Revolving Syndicated Facilities (0.3x Net Lev)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "KGHM_Polska_Miedz_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-815e-be05-cf4223d9c6fd",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KGHM_Polska_Miedz_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "KGHM FY25 Audited WSE Annual Report",
+      "calculated_ebitda": 7161.0,
+      "reported_ebitda": 7161.0,
+      "ebitda": 7161.0,
+      "net_debt": 5424.0,
+      "net_leverage": 0.76,
+      "observations": "FY25 adj. EBITDA (excl. Sierra Gorda) PLN 7,161m, net debt PLN 5,424m, net leverage 0.76x (vs 0.81x FY24)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "KGHM 9M 2026 WSE Financial Statements",
+      "revenue": 36750.0,
+      "calculated_ebitda": 13200.0,
+      "reported_ebitda": 13200.0,
+      "ebitda": 13200.0,
+      "ebitda_margin_pct": 35.9,
+      "net_debt": 3765.0,
+      "net_leverage": 0.3,
+      "observations": "9M26 rev PLN 36.75bn (+42% YoY), adj. EBITDA PLN 13.2bn (Q326 PLN 3,996m, +71% YoY); net debt cut to PLN 3,765m (0.3x net leverage) on strong copper & silver prices."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "KGHM Unsecured Corporate Bank Loans & PLN Bond Series",
+      "instrument_type": "Senior Unsecured Bonds / Syndicate",
+      "currency": "PLN/USD",
+      "amount_outstanding_usd_m": 1500.0,
+      "coupon": "WIBOR / SOFR + margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Polish / English Law",
+      "observation": "Net debt cut to PLN 3,765m (0.3x net leverage) at 30-Sep-26"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 300.0,
+    "2028": 400.0,
+    "2029": 400.0,
+    "2030_plus": 300.0,
+    "total_outstanding_usd_m": 1500.0,
+    "source": "KGHM 9M26 WSE Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Syndicated facility net debt/EBITDA ceiling <=3.5x (9M26 actual 0.3x)",
+    "restricted_payments_covenant": "Conservative Polish State Treasury dividend calibration vs mining capex",
+    "change_of_control_put": "Polish State Treasury ~31.79% anchor ownership",
+    "negative_pledge": "Standard IG corporate negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "KGHM Multi-Currency Unsecured Revolving Credit Facility",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 250.0,
+    "undrawn_available_usd_m": 1250.0,
+    "drawn_margin": "SOFR / WIBOR + 110 bps",
+    "undrawn_commitment_fee": "30 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "PKO BP, Pekao, Santander PL, International Banks",
+    "rcf_financial_covenants": "Net Leverage <=3.5x"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Polish Restructuring Law",
+    "thesis": "0.3x net leverage and Tier-1 copper/silver reserve base provide overwhelming senior asset coverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Deleveraged Copper-Silver Producer (9M26 EBITDA PLN 13.2bn, 0.3x Net Lev)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "KGHM capitalized on buoyant copper and silver prices in 9M26, lifting revenue +42% YoY to PLN 36.75bn and adjusted EBITDA to PLN 13.2bn (Q3 +71% YoY to PLN 3,996m). Strong cash generation cut net debt to PLN 3,765m and net leverage to just 0.3x (from 0.76x FY25)."
+    },
+    "positives": [
+      "Deleveraged balance sheet at 0.3x net leverage (PLN 3,765m net debt vs PLN 13.2bn 9M26 EBITDA).",
+      "Top-tier global silver and European copper producer backed by Polish State Treasury (31.8%).",
+      "Massive liquidity buffer for mine shaft and renewable energy capex."
+    ],
+    "negatives": [
+      "Polish copper/silver mineral extraction tax burden compressing cash conversion.",
+      "High sustaining and deep-mining capex requirements in Polish deposits.",
+      "Cyclical sensitivity to global copper/silver prices and USD/PLN FX."
+    ],
+    "background": {
+      "business_overview": "Integrated European copper and global top-tier silver miner/smelter (Poland, Chile Sierra Gorda, North America).",
+      "asset_perimeter": "Three Polish underground copper mines, smelters, and 55% JV in Sierra Gorda (Chile).",
+      "ownership_governance": "Listed on WSE (KGH); 31.79% owned by the Polish State Treasury."
+    },
+    "recent_drivers": [
+      "9M26 WSE: Rev PLN 36.75bn (+42% YoY), adj. EBITDA PLN 13.2bn (Q326 PLN 3,996m, +71% YoY).",
+      "Deleveraging: Net debt cut from PLN 5,424m (0.76x FY25) to PLN 3,765m (0.3x at 30-Sep-26).",
+      "FY25 Audited: Adj. EBITDA PLN 7,161m, net debt PLN 5,424m (0.76x)."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited WSE Results & Mineral Tax Policy",
+        "impact": "Confirms full-year FCF, Sierra Gorda cash distributions, and capex."
+      },
+      {
+        "date": "2027",
+        "event": "Polish Copper/Silver Mineral Tax Reform & Sierra Gorda Distributions",
+        "impact": "Determines post-tax FCF conversion and sustaining capex headroom."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 2027–2028 Polish mine shaft & energy capex commitments vs mineral extraction tax.",
+        "focus_area": "FCF & Tax",
+        "relevance": "Cash conversion"
+      },
+      {
+        "question": "Confirm Sierra Gorda JV cash distributions and standalone liquidity at 9M26.",
+        "focus_area": "JV Cash Flows",
+        "relevance": "Deleveraging"
+      },
+      {
+        "question": "Clarify plans for potential international USD/EUR bond vs local PLN funding.",
+        "focus_area": "Debt Mix",
+        "relevance": "Maturities"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Production & Leverage",
+      "management_target": "Maintain net leverage <1.5x while funding Polish mine capex",
+      "current_runrate": "9M26 0.3x net leverage, adj EBITDA PLN 13.2bn",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Metal price rally accelerated deleveraging",
+      "last_guided_source": "KGHM 9M26 WSE",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "10:00 Warsaw",
+    "ir_webcast_url": "https://kghm.com/en/investors",
+    "days_to_earnings": 113
+  },
+  "management_questions": [
+    {
+      "question": "Detail 2027–2028 Polish mine shaft & energy capex commitments vs mineral extraction tax.",
+      "focus_area": "FCF & Tax",
+      "relevance": "Cash conversion"
+    },
+    {
+      "question": "Confirm Sierra Gorda JV cash distributions and standalone liquidity at 9M26.",
+      "focus_area": "JV Cash Flows",
+      "relevance": "Deleveraging"
+    },
+    {
+      "question": "Clarify plans for potential international USD/EUR bond vs local PLN funding.",
+      "focus_area": "Debt Mix",
+      "relevance": "Maturities"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: KGHM Polska Miedź (9M26 EBITDA PLN 13.2bn, 0.3x Net Leverage)",
+      "source": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev PLN 36.75bn (+42%), adj EBITDA PLN 13.2bn, net debt cut to PLN 3,765m (0.3x vs 0.76x FY25)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "kghm",
+      "sector": "Materials",
+      "topic": "9M26 EBITDA Surge & 0.3x Net Leverage",
+      "source": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02",
+      "note": "9M26 rev PLN 36.75bn (+42% YoY), adj. EBITDA PLN 13.2bn, net debt cut to PLN 3,765m (0.3x net leverage)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -114,7 +114,8 @@
     },
     "recent_drivers": [
       "Nov-26 (Q3/9M26): 9M NPAT NIS 3.04bn (11.8% ROE / 13.4% adj.), Q3 NPAT NIS 910m (NIS 1.04bn ex-merger charges), NPL 0.64%, CET1 10.32%, CAR 13.12%.",
-      "2026: Advancing Mercantile Bank restructuring (~NIS 250m run-rate savings); rating outlooks stabilized to Stable."
+      "2026: Advancing Mercantile Bank restructuring (~NIS 250m run-rate savings); rating outlooks stabilized to Stable.",
+      "9M26 net income NIS 3.04bn (ROE 11.8% reported / 13.4% ex-special taxes & Mercantile merger costs); Q326 NPAT NIS 910m (NIS 1.04bn adj.), Q3 NII NIS 2,436m. Assets ~NIS 483.5bn; loans +6.7% YTD (+12.7% corporate). NPL 0.64% (189% coverage), CoR 16bp, CET1 10.32% (vs 9.21% min), Total CAR 13.12%, LCR 121.6%, NSFR 110.4%"
     ],
     "catalysts": [
       {
@@ -281,6 +282,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
       "price": null,
       "ytm": null,

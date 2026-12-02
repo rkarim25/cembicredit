@@ -32,7 +32,8 @@
       "net_leverage": 4.9,
       "observations": {
         "notes": "FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x."
-      }
+      },
+      "calculated_ebitda": 67.0
     },
     {
       "period": "H126",
@@ -45,7 +46,8 @@
       "gross_debt": 1350.0,
       "observations": {
         "notes": "H126 revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA surged +91% YoY to GEL 122.9m (>40%-50% margin) post-late-2025 mainline modernization completion; cash ~$150m (~GEL 405m) as of Sep-26 against $500m Jun-28 Eurobond."
-      }
+      },
+      "calculated_ebitda": 150.0
     }
   ],
   "capital_structure_tranches": [
@@ -97,7 +99,8 @@
     },
     "recent_drivers": [
       "H126: Revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA +91% YoY to GEL 122.9m; Sep-26 cash ~$150m.",
-      "2025A: FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x."
+      "2025A: FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x.",
+      "H126 revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA surged +91% YoY to GEL 122.9m (>40%-50% margin) post-late-2025 mainline modernization completion; cash ~$150m (~GEL 405m) as of Sep-26 against $500m Jun-28 Eurobond."
     ],
     "catalysts": [
       {
@@ -239,6 +242,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- (S&P/Fitch)",
       "price": null,
       "ytm": null,

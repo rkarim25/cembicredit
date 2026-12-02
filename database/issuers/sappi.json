@@ -37,7 +37,8 @@
       "net_leverage": 2.08,
       "observations": {
         "ebitda": "FY24 Adj EBITDA $684m; Net Debt $1,422m (2.08x)."
-      }
+      },
+      "calculated_ebitda": 684.0
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_leverage": 3.83,
       "observations": {
         "ebitda": "FY25 Adj EBITDA fell to $501m; Net Debt rose to $1,920m (3.83x)."
-      }
+      },
+      "calculated_ebitda": 501.0
     },
     {
       "period": "2026A",
@@ -71,7 +73,8 @@
         "revenue": "FY26 revenue $5,277m (-3% YoY) amid weak European graphic paper and stronger ZAR.",
         "ebitda": "FY26 Adj EBITDA dropped 41% YoY to $294m (Q4 FY26 $99m vs Q3 $53m); FY26 net loss $747m incl. $319m impairments (Matane mill).",
         "net_leverage": "Net debt rose to $2,050m (7.0x trailing Adj EBITDA); total liquidity $707m ($165m cash + $542m undrawn RCF)."
-      }
+      },
+      "calculated_ebitda": 294.0
     }
   ],
   "capital_structure_tranches": [
@@ -171,7 +174,8 @@
     },
     "recent_drivers": [
       "06-Nov-26 (FY2026 Results): Revenue $5,277m (-3% YoY), Adj EBITDA $294m (-41% YoY), Net Loss $747m (incl. $319m impairments), Net Debt $2,050m (7.0x), Liquidity $707m.",
-      "Late 2026 Rating Action: Fitch revised BB IDR outlook to Negative (Senior Unsecured BB / RR4) on delayed deleveraging."
+      "Late 2026 Rating Action: Fitch revised BB IDR outlook to Negative (Senior Unsecured BB / RR4) on delayed deleveraging.",
+      "2026A: revenue: FY26 revenue $5,277m (-3% YoY) amid weak European graphic paper and stronger ZAR. ebitda: FY26 Adj EBITDA dropped 41% YoY to $294m (Q4 FY26 $99m vs Q3 $53m); FY26 net loss $747m incl. $319m impairments (Matane mill). net_leverage: Net debt rose to $2,050m (7.0x trailing Adj EBITDA); total liquidity $707"
     ],
     "catalysts": [
       {
@@ -376,6 +380,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Neg (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.08,
+      "ebitda": 684.0,
+      "fcf": null,
+      "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Neg (Fitch)",
       "price": null,
       "ytm": null,

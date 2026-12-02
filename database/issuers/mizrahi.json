@@ -121,7 +121,8 @@
     },
     "recent_drivers": [
       "Nov-26 (Q3/9M26): 9M NPAT NIS 4.032bn (adj. NIS 4.6bn), Q3 NPAT NIS 1.366bn, 17.2% Q3 adj ROE, 35.3% CIR, loans NIS 436bn (+11.4% YoY), deposits NIS 468bn (+11.1% YoY), NPL 0.82%, CET1 10.10%.",
-      "2025A: FY25 net profit ILS 5.63bn (+3.2% YoY), ROE 17.0%, loans ILS 400.5bn (+11.9%), deposits ILS 448.4bn (+14.0%), equity ILS 34.8bn (+11.1%), leverage ratio 5.88%."
+      "2025A: FY25 net profit ILS 5.63bn (+3.2% YoY), ROE 17.0%, loans ILS 400.5bn (+11.9%), deposits ILS 448.4bn (+14.0%), equity ILS 34.8bn (+11.1%), leverage ratio 5.88%.",
+      "9M26 net profit NIS 4,032m (adj. NIS 4.6bn ex-special bank tax & relief), Q3 NPAT NIS 1,366m (adj. NIS 1,570m), ROE 15.0% reported / 17.1% adj. (17.2% Q3 adj.), Q3 CIR 35.3%. Loans +11.4% YoY to NIS 436bn (business +18% YoY; >36% Israel mortgage share), Deposits +11.1% YoY to NIS 468bn, NPL 0.82%, CoR 6bp, CET1 10.10%."
     ],
     "catalysts": [
       {
@@ -288,6 +289,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
       "price": null,
       "ytm": null,

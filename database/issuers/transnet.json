@@ -36,7 +36,8 @@
       "net_profit": -1900.0,
       "observations": {
         "notes": "FY25 (Mar-25) revenue R82.7bn, EBITDA R30.68bn, net loss R1.9bn."
-      }
+      },
+      "calculated_ebitda": 30680.0
     },
     {
       "period": "FY26",
@@ -52,7 +53,8 @@
       "net_profit": 4600.0,
       "observations": {
         "notes": "FY26 (ended 31-Mar-26) revenue R88.6bn (+7.1%), EBITDA R30.9bn (34.8% margin), capex R23.3bn, net profit R4.6bn (aided by 49.999% Durban Pier 2 disposal gain to ICTSI), gearing 49.5% (<50% covenant), total debt ~R136bn+, backed by R51bn\u2013R99.6bn SA Govt guarantee framework."
-      }
+      },
+      "calculated_ebitda": 30900.0
     }
   ],
   "capital_structure_tranches": [
@@ -108,7 +110,8 @@
     },
     "recent_drivers": [
       "FY26 (Mar-26): Revenue R88.6bn (+7.1%), EBITDA R30.9bn, NPAT R4.6bn (Durban Pier 2 49.999% sale to ICTSI), capex R23.3bn, gearing 49.5%.",
-      "2025-26: SA government formalized R51bn guarantee facility & up to ~R99.6bn multi-year guarantee framework."
+      "2025-26: SA government formalized R51bn guarantee facility & up to ~R99.6bn multi-year guarantee framework.",
+      "FY26 (ended 31-Mar-26) revenue R88.6bn (+7.1%), EBITDA R30.9bn (34.8% margin), capex R23.3bn, net profit R4.6bn (aided by 49.999% Durban Pier 2 disposal gain to ICTSI), gearing 49.5% (<50% covenant), total debt ~R136bn+, backed by R51bn\u2013R99.6bn SA Govt guarantee framework."
     ],
     "catalysts": [
       {
@@ -284,6 +287,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba3 (Moody's)",
       "price": null,
       "ytm": null,

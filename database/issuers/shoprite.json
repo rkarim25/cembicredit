@@ -113,7 +113,9 @@
       "ownership_governance": "JSE blue-chip listed company with institutional investor base."
     },
     "recent_drivers": [
-      "FY26 Audited Results (Jun-26): Continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), ROIC 19.8%, DPS +11.8% to 873c."
+      "FY26 Audited Results (Jun-26): Continuing rev R274.8bn (+7.1%), EBITDA R25.8bn (+7.7%), ROIC 19.8%, DPS +11.8% to 873c.",
+      "2026A: FY26 (28-Jun-26): continuing rev +7.1% YoY to R274.8bn (merchandise sales R270.8bn), gross margin 24.5%, trading profit R16.2bn (+8.4%, 6.0% margin), EBITDA R25.8bn (+7.7% YoY, 9.4% margin), ROIC 19.8%, D/E ~19.9%.",
+      "2025A: FY25 continuing revenue ~R256.6bn, EBITDA ~R23.96bn."
     ],
     "catalysts": [
       {
@@ -203,6 +205,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
       "price": null,
       "ytm": null,

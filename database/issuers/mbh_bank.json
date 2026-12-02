@@ -115,7 +115,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "MBH Bank is Hungary's #2 lender (>16% market share, HUF 13.04trn assets at 3Q26) formed from the MKB/Takarék/Budapest Bank merger. Capital is very strong (18.6% CET1, 20.8% CAR) and MREL targets are well covered after EUR 1.95bn in 2025-26 EUR issuances, though Hungarian windfall/extra-profit taxes and 3.8% NPLs cap ROE (7.5-12.7%)."
+      "summary": "MBH Bank is Hungary's #2 lender (>16% market share, HUF 13.04trn assets at 3Q26) formed from the MKB/Takar\u00e9k/Budapest Bank merger. Capital is very strong (18.6% CET1, 20.8% CAR) and MREL targets are well covered after EUR 1.95bn in 2025-26 EUR issuances, though Hungarian windfall/extra-profit taxes and 3.8% NPLs cap ROE (7.5-12.7%)."
     },
     "positives": [
       "Strong capital cushions (18.6% CET1, 20.8% CAR at 3Q26) well above MNB SREP floors.",
@@ -133,7 +133,9 @@
       "ownership_governance": "Listed on Budapest Stock Exchange (BSE); Hungarian state (~20%+) & private consortium ownership."
     },
     "recent_drivers": [
-      "3Q/9M26 BSE Results: Assets HUF 13.04trn (+6.2% YoY), CET1 18.6%, CAR 20.8%, NPL 3.8%; EUR 1bn MREL issued Feb/Jul-26."
+      "3Q/9M26 BSE Results: Assets HUF 13.04trn (+6.2% YoY), CET1 18.6%, CAR 20.8%, NPL 3.8%; EUR 1bn MREL issued Feb/Jul-26.",
+      "9M26: 3Q26 total assets HUF 13.04trn (+6.2% YoY), 9M26 gross operating income HUF 425.7bn (+3.5% YoY), NII HUF 312.5bn; CET1 18.6%, CAR 20.8%, NPL 3.8%; issued two EUR 500m Senior Preferred MREL bonds in Feb-26 & Jul-26.",
+      "2025A: FY25 total assets ~HUF 12.89trn (~EUR 32-33bn), CET1 ~18.6%, CAR ~22.6%; issued EUR 750m 5.25% MREL (Jan-25) & EUR 200m Tier 2 (May-25)."
     ],
     "catalysts": [
       {
@@ -223,6 +225,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
       "price": null,
       "ytm": null,

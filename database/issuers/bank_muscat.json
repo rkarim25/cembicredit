@@ -113,7 +113,8 @@
     },
     "recent_drivers": [
       "9M26: NPAT OMR 209.2m (+9.2% YoY), assets OMR 16.0bn (+9.9%), impairments down 25%.",
-      "2025A: FY25 NPAT OMR 255.54m (+13.3% YoY), deposits >OMR 10.4bn, Basel III CAR 19.66%. Issued $750m 4.846% Oct-30 EMTN (XS3184474891)."
+      "2025A: FY25 NPAT OMR 255.54m (+13.3% YoY), deposits >OMR 10.4bn, Basel III CAR 19.66%. Issued $750m 4.846% Oct-30 EMTN (XS3184474891).",
+      "9M26 NPAT OMR 209.18m (+9.2% YoY vs OMR 191.57m), assets OMR 15.998bn (+9.9% YoY), net impairment charges fell 25% YoY to OMR 32.76m."
     ],
     "catalysts": [
       {
@@ -260,6 +261,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "id": "mumtalakat",
+    "name": "Bahrain Mumtalakat Holding Company",
+    "ticker": "MUMTALAKAT",
+    "country": "Bahrain",
+    "region": "GCC",
+    "sector": "Financials",
+    "type": "corp",
+    "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+    "tier": "B",
+    "benchmark_bond": "Mumtalakat Sukuk Holding $500m 4.10% Sukuk due Jan-2027 (XS2103157991)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bahrain_Mumtalakat_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8187-a15e-e2424cb32168",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bahrain_Mumtalakat_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "BHD",
+    "provenance": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "Mumtalakat FY24 Audited Annual Report",
+      "revenue": 2200.0,
+      "net_profit": 317.0,
+      "observations": "FY24 consolidated rev BHD 2.2bn, attributable PAT BHD 317m ($843m)."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "Mumtalakat FY25 Audited Annual Report",
+      "revenue": 2550.0,
+      "net_profit": 593.0,
+      "observations": "FY25 consolidated rev ~BHD 2.5-2.6bn (~$6.6bn; ~68% from Alba), record attributable PAT BHD 593m ($1.579bn) boosted by portfolio & McLaren fair value gains; consolidated debt ~15% of Bahrain GDP."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Mumtalakat Sukuk Holding $500m 4.100% Trust Certificates due Jan 2027 (XS2103157991)",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "4.100%",
+      "maturity": "2027-01-21",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Imminent Jan-2027 $500m maturity cliff; pari passu sovereign-linked GRE"
+    },
+    {
+      "tranche_name": "Mumtalakat Multi-Currency Sukuk Programme & Subsidiary Debt (Alba/Batelco)",
+      "instrument_type": "Senior Unsecured / OpCo Debt",
+      "currency": "USD/BHD",
+      "amount_outstanding_usd_m": 3000.0,
+      "coupon": "Floating / Fixed",
+      "maturity": "2029-12-31",
+      "seniority": "OpCo / HoldCo Debt",
+      "governing_law": "English / Bahraini Law",
+      "observation": "Consolidated debt ~15% of Bahrain GDP; Fitch 'virtually certain' state support"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 700.0,
+    "2028": 800.0,
+    "2029": 900.0,
+    "2030_plus": 1000.0,
+    "total_outstanding_usd_m": 3500.0,
+    "source": "Mumtalakat & Fitch Oct-26 Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "No standalone SCP assigned by Fitch due to inseparable sovereign link",
+    "restricted_payments_covenant": "Dividends calibrated to Bahrain fiscal needs and portfolio capex",
+    "change_of_control_put": "100% Kingdom of Bahrain sovereign ownership",
+    "negative_pledge": "Standard GRE Sukuk negative pledge & cross-default"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bahrain & GCC Sovereign-Linked Syndicated Credit Facilities",
+    "total_committed_capacity_usd_m": 1000.0,
+    "drawn_amount_usd_m": 350.0,
+    "undrawn_available_usd_m": 650.0,
+    "drawn_margin": "SOFR + 175 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "GCC & International Syndicate",
+    "rcf_financial_covenants": "Bahrain Sovereign Ownership Maintenance"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 70.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 70.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Bahrain Sovereign GRE Framework",
+    "thesis": "Rating equalized with Bahrain sovereign ('B' Stable) on 'virtually certain' state support plus listed stakes in Alba (69%) and Beyon/Batelco."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Neutral / Bahrain SWF Sovereign Proxy Facing Jan-27 $500m Sukuk Maturity (B Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Mumtalakat's 'B' Stable ratings (Fitch Oct-26 / S&P) are equalized with the Kingdom of Bahrain on 'virtually certain' sovereign support. While FY25 PAT surged to BHD 593m ($1.58bn) on Alba (~68% of rev) and McLaren gains, consolidated debt sits near 15% of GDP with a $500m 4.10% Sukuk maturing imminently on 21-Jan-27."
+    },
+    "positives": [
+      "Equalized with Bahrain sovereign ('B' Stable) with Fitch assessing extraordinary state support as 'virtually certain'.",
+      "Valuable dividend-paying stakes in Alba (~69%), Beyon/Batelco, and NBB.",
+      "Record FY25 attributable net profit of BHD 593m ($1.579bn)."
+    ],
+    "negatives": [
+      "Imminent $500m 4.10% Sukuk (XS2103157991) maturity on 21-Jan-2027.",
+      "Heavy consolidated debt burden (~15% of Bahrain GDP) and sovereign fiscal vulnerability.",
+      "Earnings concentration in aluminium commodity cycles (Alba ~68% of revenue) and fair value swings."
+    ],
+    "background": {
+      "business_overview": "Sovereign wealth fund of the Kingdom of Bahrain holding strategic industrial, telecom, financial, and motorsport assets.",
+      "asset_perimeter": "69.4% Alba, Batelco/Beyon, NBB, Gulf Air, McLaren Group.",
+      "ownership_governance": "100% owned by the Government of the Kingdom of Bahrain."
+    },
+    "recent_drivers": [
+      "Oct-26: Fitch affirmed IDR and multi-currency sukuk programme at 'B' Stable ('virtually certain' state support).",
+      "FY25 Audited: Revenue ~BHD 2.55bn (~$6.6bn), record PAT BHD 593m ($1.579bn vs BHD 317m FY24).",
+      "Catalyst Watch: $500m 4.10% Sukuk (XS2103157991) matures 21-Jan-2027."
+    ],
+    "catalysts": [
+      {
+        "date": "21-Jan-27",
+        "event": "$500m 4.10% Sukuk (XS2103157991) Maturity",
+        "impact": "Requires refinancing via new Sukuk tap, syndicated loan, or cash drawdown."
+      },
+      {
+        "date": "Jun-27",
+        "event": "FY2026 Audited Annual Report",
+        "impact": "Confirms HoldCo standalone debt vs consolidated leverage."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm refinancing plan and cash earmarking for the $500m 4.10% Sukuk maturing 21-Jan-2027.",
+        "focus_area": "Refinancing",
+        "relevance": "Near-term cliff"
+      },
+      {
+        "question": "Provide HoldCo standalone gross debt, cash, and dividend inflows excluding Alba consolidation.",
+        "focus_area": "Structural Subordination",
+        "relevance": "HoldCo liquidity"
+      },
+      {
+        "question": "Detail GCC sovereign support coordination and Bahrain fiscal transfer expectations.",
+        "focus_area": "Sovereign Link",
+        "relevance": "B rating anchor"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Portfolio Value & Debt Service",
+      "management_target": "Sustain Alba/Beyon dividends & refinance Jan-27 Sukuk",
+      "current_runrate": "FY25 PAT BHD 593m; Oct-26 Fitch B Stable affirmed",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong FY25 earnings ahead of Jan-27 wall",
+      "last_guided_source": "Mumtalakat FY25 / Fitch Oct-26",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-06-30",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 Manama",
+    "ir_webcast_url": "https://www.mumtalakat.bh/",
+    "days_to_earnings": 210
+  },
+  "management_questions": [
+    {
+      "question": "Confirm refinancing plan and cash earmarking for the $500m 4.10% Sukuk maturing 21-Jan-2027.",
+      "focus_area": "Refinancing",
+      "relevance": "Near-term cliff"
+    },
+    {
+      "question": "Provide HoldCo standalone gross debt, cash, and dividend inflows excluding Alba consolidation.",
+      "focus_area": "Structural Subordination",
+      "relevance": "HoldCo liquidity"
+    },
+    {
+      "question": "Detail GCC sovereign support coordination and Bahrain fiscal transfer expectations.",
+      "focus_area": "Sovereign Link",
+      "relevance": "B rating anchor"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Bahrain Mumtalakat (FY25 PAT BHD 593m, Fitch B Stable, Jan-27 $500m Cliff)",
+      "source": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 rev ~BHD 2.55bn, PAT BHD 593m; Fitch affirmed B Stable Oct-26; $500m 4.10% Sukuk due 21-Jan-27."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "mumtalakat",
+      "sector": "Financials",
+      "topic": "Oct-26 Fitch Affirmation & Jan-27 Sukuk",
+      "source": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02",
+      "note": "Fitch B Stable (Oct-26); FY25 PAT BHD 593m; $500m 4.10% Sukuk XS2103157991 matures 21-Jan-2027."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

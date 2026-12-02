@@ -106,7 +106,8 @@
     },
     "recent_drivers": [
       "9M26: Net profit $422m (+44.3% YoY) despite temporary potline curtailment & regional logistics friction; assets $7.66bn.",
-      "FY25: Net leverage halved from 1.17x to 0.52x on $581.6m net profit."
+      "FY25: Net leverage halved from 1.17x to 0.52x on $581.6m net profit.",
+      "9M26 net profit surged 44.3% YoY to $422m (BHD 158.7m) despite regional supply chain disruptions and temporary potline curtailments; total assets BHD 2.88bn ($7.66bn)."
     ],
     "catalysts": [
       {
@@ -248,6 +249,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.17,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
       "price": null,
       "ytm": null,

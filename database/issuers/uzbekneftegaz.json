@@ -38,7 +38,8 @@
       "net_leverage": 2.57,
       "observations": {
         "notes": "FY24 rev UZS 34,127bn (~$2.7bn), adj EBITDA UZS 16,154bn (~$1.3bn), NPAT UZS 5,122bn, gross debt UZS 42,774bn, net debt UZS 41,491bn (2.57x)."
-      }
+      },
+      "calculated_ebitda": 16154000.0
     },
     {
       "period": "LTM26",
@@ -53,7 +54,8 @@
       "net_leverage": 2.2,
       "observations": {
         "notes": "LTM mid-2026 revenue ~$3.0bn (+10% YoY), Adj EBITDA ~$1.5bn, net leverage improved to 2.2x (from ~3.1x) aided by 67% cumulative regulated gas tariff hikes in 2026, ~$1bn state support package, and 2025-26 dividend exemption. Fitch revised outlook to Positive (Nov-26) & upgraded SCP to b+."
-      }
+      },
+      "calculated_ebitda": 1500.0
     }
   ],
   "capital_structure_tranches": [
@@ -294,6 +296,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.57,
+      "ebitda": 16154000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
       "price": null,
       "ytm": null,

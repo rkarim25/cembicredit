@@ -96,7 +96,8 @@
     },
     "recent_drivers": [
       "FY26 (Jun-26): Revenue R99.24bn ($5.88bn, +34%), Adj FCF R17.1bn ($1.01bn, +54%), net debt $52m (0.02x).",
-      "Sep-26: Priced $500m guaranteed senior unsecured convertible bond due 2031; Fitch affirmed BB Stable."
+      "Sep-26: Priced $500m guaranteed senior unsecured convertible bond due 2031; Fitch affirmed BB Stable.",
+      "FY26: Record FY26 (ended Jun-26): Revenue R99.24bn ($5.88bn, +34% YoY), Adj FCF R17.1bn ($1.01bn, +54% YoY), cash $526.1m (~R8.8bn), total liquidity R17.1bn (~$1.04bn), net debt R852m ($52m), Net Debt/EBITDA 0.02x. Issued $500m 2031 convertible bond in Sep-26."
     ],
     "catalysts": [
       {
@@ -225,6 +226,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch)",
       "price": null,
       "ytm": null,

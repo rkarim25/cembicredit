@@ -117,7 +117,8 @@
     },
     "recent_drivers": [
       "9M26: Assets KWD 11.01bn (+7.9% YTD), NPAT KWD 82.2m (+5.4% YoY).",
-      "2025A: FY25 assets KWD 10.2bn (+9% YoY), NPAT KWD 100.5m (+4% YoY; PBT KWD 118m +17%), NPL ~0.9%."
+      "2025A: FY25 assets KWD 10.2bn (+9% YoY), NPAT KWD 100.5m (+4% YoY; PBT KWD 118m +17%), NPL ~0.9%.",
+      "9M26 consolidated NPAT KWD 82.2m (+5.4% YoY; parent KWD 80.7m), assets KWD 11.011bn (+7.9% YTD)."
     ],
     "catalysts": [
       {
@@ -264,6 +265,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A Stable (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A Stable (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

@@ -99,7 +99,8 @@
         "revenue": "FY2025 revenue AED 49.6bn ($13.5bn), +40% YoY on record Dubai handovers and AED 80.4bn property sales.",
         "ebitda": "FY2025 EBITDA AED 25.6bn ($7.0bn), +33% YoY; net profit before tax AED 25.7bn, PAT AED 17.6bn.",
         "net_leverage": "Net cash position of AED 43.5bn ($11.8bn); backlog reached AED 155bn ($42.1bn) at 31-Dec-25."
-      }
+      },
+      "calculated_ebitda": 6970.7
     },
     {
       "period": "9M26",
@@ -120,7 +121,8 @@
         "ebitda": "9M26 EBITDA AED 19.7bn ($5.4bn, +19% YoY, ~53% margin); 9M26 net profit AED 17.1bn (+17% YoY).",
         "fcf": "9M26 net operating cash flow AED 17.6bn ($4.8bn); board approved AED 4.4bn ($1.2bn) special dividend.",
         "net_leverage": "Gross loans & sukuk cut 22.3% YTD to AED 7.6bn ($2.07bn) following Sep-26 $750m sukuk repayment; cash AED 51.2bn ($13.94bn)."
-      }
+      },
+      "calculated_ebitda": 5364.2
     }
   ],
   "supplementary_data": {
@@ -1097,6 +1099,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ / Baa1",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.51,
+      "ebitda": 5217.8,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB+ / Baa1",
       "price": null,
       "ytm": null,

@@ -136,7 +136,9 @@
       "ownership_governance": "Listed on Tadawul; Savola Group (~34.5%) & PIF-linked Saudi entities as anchor shareholders."
     },
     "recent_drivers": [
-      "9M26 Tadawul Results: Revenue +10% YoY to SAR 18.22bn, PAT SAR 1.99bn (-0.3%), net leverage 2.07x-2.12x amid SAR 18bn capex."
+      "9M26 Tadawul Results: Revenue +10% YoY to SAR 18.22bn, PAT SAR 1.99bn (-0.3%), net leverage 2.07x-2.12x amid SAR 18bn capex.",
+      "9M26 rev +10% YoY to SAR 18.22bn ($4.86bn); net income stable at SAR 1.99bn (-0.3% YoY on feed/freight/energy costs); S&P projects 19-20% adj. EBITDA margin; company net leverage 2.07x-2.12x mid-26.",
+      "2025A: FY25 sales SAR 22.06bn (+5% YoY), EBITDA SAR 5.39bn (24.4% margin), net profit SAR 2.46bn, company Net Debt/EBITDA 2.48x (S&P adj. ~2.9x) after SAR 1bn Pure Beverages acquisition."
     ],
     "catalysts": [
       {
@@ -226,6 +228,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (S&P)",
       "price": null,
       "ytm": null,

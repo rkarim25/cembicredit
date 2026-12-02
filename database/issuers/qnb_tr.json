@@ -120,7 +120,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn: Strong core earnings growth absorbed tight TRY liquidity conditions.",
-      "2026 \u2014 Enpara Operational Spin-off / Digital Banking Scaling: Sustains low-cost retail acquisition alongside corporate FX franchise."
+      "2026 \u2014 Enpara Operational Spin-off / Digital Banking Scaling: Sustains low-cost retail acquisition alongside corporate FX franchise.",
+      "9M26 bank-only assets TRY 2,384bn; net loans TRY 1,359bn; deposits TRY 1,175bn; equity TRY 213.3bn; net profit TRY 43.7bn; RoAE 30.2%; CAR 15.4%."
     ],
     "catalysts": [
       {
@@ -238,6 +239,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Stable (Fitch)",
       "price": null,
       "ytm": null,

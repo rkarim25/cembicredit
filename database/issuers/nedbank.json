@@ -99,7 +99,8 @@
     },
     "recent_drivers": [
       "Oct-26: Fitch affirmed Nedbank Long-Term IDR at 'BB' Stable (VR 'bb', AAA(zaf)); Moody's maintains Nedbank Ltd Baa3 Positive.",
-      "H126: Loans ZAR 1,010bn (+7% YoY), Deposits ZAR 1,250bn (+7% YoY), CET1 12.6%, Stage 3 1.49%, CLR 95bp."
+      "H126: Loans ZAR 1,010bn (+7% YoY), Deposits ZAR 1,250bn (+7% YoY), CET1 12.6%, Stage 3 1.49%, CLR 95bp.",
+      "H126: H1 2026 assets ~ZAR 1.56tn, gross loans ~ZAR 1,010bn (+7% YoY), deposits ~ZAR 1,250bn (+7% YoY), CET1 12.6% (vs 13.1% H125), Stage 3 NPL ratio improved to 1.49% (vs 1.81% H125), CLR 95bp (vs 81bp H125; within 60-100bp target)."
     ],
     "catalysts": [
       {
@@ -266,6 +267,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
       "price": null,
       "ytm": null,

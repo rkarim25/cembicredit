@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "id": "taef_apicorp",
+    "name": "The Arab Energy Fund (TAEF / ex-APICORP)",
+    "ticker": "APICORP",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)",
+    "tier": "AA",
+    "benchmark_bond": "TAEF $500m 4.90% Senior Eurobond due 2030 (XS2914568121) / $1bn Sub Program",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "TAEF_APICORP_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-81ad-a1b3-d6a2972f2fe0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TAEF_APICORP_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "USD",
+    "provenance": "TAEF FY25 Audited & H1 2026 Financial Statements / Fitch & S&P Oct-26 Actions, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "TAEF FY25 Audited Annual Report",
+      "assets": 13400.0,
+      "equity": 3640.0,
+      "net_profit": 282.4,
+      "observations": "FY25 net income $282.4m (up from $265.7m FY24), total assets $13.4bn, shareholders' equity $3.64bn."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "TAEF H1 2026 Interim Results (ended 30-Jun-26)",
+      "assets": 14000.0,
+      "equity": 3800.0,
+      "ppop": 144.2,
+      "net_profit": 125.4,
+      "car_pct": 27.91,
+      "observations": "H126 operating profit $144.2m (+16% YoY), PAT $125.4m, assets $14.0bn, equity $3.8bn, CAR 27.91%; raised $1.35bn sukuk/bonds + $350m term debt; ~$6.9bn bonds/sukuk outstanding."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "TAEF 4.900% Senior Unsecured Eurobond due 2030 (XS2914568121)",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "4.900%",
+      "maturity": "2030-03-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Part of ~$6.9bn total outstanding bonds & sukuk"
+    },
+    {
+      "tranche_name": "TAEF $1.0bn Undated Junior Subordinated Reset Notes Program (Oct-26)",
+      "instrument_type": "Perpetual Junior Subordinated",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "Fixed Reset",
+      "maturity": "2099-12-31",
+      "seniority": "Junior Subordinated",
+      "governing_law": "English Law",
+      "observation": "Assigned Fitch 'A+' (100% equity content) & S&P 'A-' in Oct-26"
+    },
+    {
+      "tranche_name": "TAEF GMTN & Sukuk Program Stack (2027-2031)",
+      "instrument_type": "Senior Unsecured / Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 5150.0,
+      "coupon": "1.5%-5.5%",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Matured XS2294493544 (Feb-26) & XS2389123931 (Oct-26) cleanly repaid"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 1200.0,
+    "2028": 1500.0,
+    "2029": 1800.0,
+    "2030_plus": 2400.0,
+    "total_outstanding_usd_m": 6900.0,
+    "source": "TAEF H126 Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "Exceptional multilateral CAR of 27.91% at H126",
+    "total_car_floor": "Sovereign OAPEC member callable capital ($8.5bn+) & treaty preferred creditor status",
+    "at1_loss_absorption": "$1bn junior subordinated program rated A+ (Fitch, 100% equity content) / A- (S&P)",
+    "liquidity_ratios": "High-grade liquid treasury portfolio & $1.35bn H126 capital markets access"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "TAEF Multilateral Liquidity & Term Syndicated Facilities",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 350.0,
+    "undrawn_available_usd_m": 1150.0,
+    "drawn_margin": "SOFR + 60 bps",
+    "undrawn_commitment_fee": "15 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Global & GCC Tier-1 Syndicate",
+    "rcf_financial_covenants": "Multilateral charter leverage limits"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Aa2-AA+ Multilateral Energy Lender (27.91% CAR, $14bn Assets)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "The Arab Energy Fund (formerly APICORP) grew assets to $14.0bn and H126 operating profit +16% YoY to $144.2m ($125.4m PAT), backed by a fortress 27.91% CAR and $3.8bn equity. Launching a $1bn junior subordinated program (Fitch A+ / S&P A-) in Oct-26 further fortifies solvency against Fitch's May-26 Negative outlook on regional MENA risks."
+    },
+    "positives": [
+      "Fortress 27.91% CAR and $3.8bn equity backed by 10 OAPEC sovereign shareholders (Saudi/UAE/Kuwait largest).",
+      "Aa2 / AA+ / AA- multilateral credit ratings with strong capital markets access ($1.35bn H126 issuance).",
+      "Oct-26 $1bn hybrid program receiving 100% Fitch equity content."
+    ],
+    "negatives": [
+      "Fitch revised AA+ outlook to Negative in May-26 on regional Middle East geopolitical asset quality risks.",
+      "Energy transition and MENA sovereign/GRE concentration in loan book.",
+      "Reliance on wholesale debt ($6.9bn outstanding) rather than retail deposits."
+    ],
+    "background": {
+      "business_overview": "Pan-Arab multilateral energy financial institution (formerly APICORP) funding hydrocarbons and clean transition.",
+      "asset_perimeter": "$14.0bn balance sheet across project finance, corporate banking, treasury, and direct equity.",
+      "ownership_governance": "Treaty-established multilateral owned by 10 OAPEC member governments; headquartered in Riyadh."
+    },
+    "recent_drivers": [
+      "H126: Operating profit $144.2m (+16% YoY), PAT $125.4m, assets $14.0bn, equity $3.8bn, CAR 27.91%.",
+      "Oct-26: Fitch assigned 'A+' (100% equity content) & S&P 'A-' to new $1bn undated junior subordinated notes program.",
+      "May-26: Fitch affirmed 'AA+' but revised outlook to Negative on MENA geopolitical operating risks."
+    ],
+    "catalysts": [
+      {
+        "date": "1Q-27",
+        "event": "Inaugural Perpetual Junior Subordinated Hybrid Drawdown",
+        "impact": "Tests hybrid spread demand and bolsters Tier 1 buffer."
+      },
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited Annual Report & Fitch Review",
+        "impact": "Monitors regional NPL migration and AA+ outlook resolution."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail expected timing and size of inaugural issuance under the Oct-26 $1bn junior subordinated program.",
+        "focus_area": "Capital",
+        "relevance": "Hybrid supply"
+      },
+      {
+        "question": "Address Fitch's May-26 Negative outlook triggers regarding regional geopolitical exposures.",
+        "focus_area": "Asset Quality",
+        "relevance": "AA+ rating"
+      },
+      {
+        "question": "Provide Stage 2/3 loan share and callable capital coverage ratios at H126.",
+        "focus_area": "Solvency",
+        "relevance": "Credit cushion"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capitalization & Asset Deployment",
+      "management_target": "Sustain CAR >25% while scaling energy transition & corporate book",
+      "current_runrate": "H126 CAR 27.91%, Op Profit +16% YoY, Assets $14.0bn",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong operating income offsets regional headwinds",
+      "last_guided_source": "TAEF H126 Disclosures",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 Riyadh",
+    "ir_webcast_url": "https://www.taef.com/investor-relations/",
+    "days_to_earnings": 103
+  },
+  "management_questions": [
+    {
+      "question": "Detail expected timing and size of inaugural issuance under the Oct-26 $1bn junior subordinated program.",
+      "focus_area": "Capital",
+      "relevance": "Hybrid supply"
+    },
+    {
+      "question": "Address Fitch's May-26 Negative outlook triggers regarding regional geopolitical exposures.",
+      "focus_area": "Asset Quality",
+      "relevance": "AA+ rating"
+    },
+    {
+      "question": "Provide Stage 2/3 loan share and callable capital coverage ratios at H126.",
+      "focus_area": "Solvency",
+      "relevance": "Credit cushion"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: The Arab Energy Fund / APICORP (H126 CAR 27.91%, Oct-26 $1bn Hybrid Program)",
+      "source": "TAEF FY25 Audited & H1 2026 Financial Statements / Fitch & S&P Oct-26 Actions, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "H126 assets $14.0bn, CAR 27.91%, op profit +16% to $144.2m; Oct-26 $1bn sub program rated A+/A-."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "taef_apicorp",
+      "sector": "Banks",
+      "topic": "H126 27.91% CAR & Oct-26 Hybrid Program",
+      "source": "TAEF FY25 Audited & H1 2026 Financial Statements / Fitch & S&P Oct-26 Actions, read 2026-12-02",
+      "note": "Aa2 / AA+ Neg / AA-; H126 assets $14.0bn, CAR 27.91%, PAT $125.4m; Oct-26 $1bn junior sub program rated A+ / A-."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

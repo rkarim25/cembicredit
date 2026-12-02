@@ -30,7 +30,8 @@
       "ebitda": 500.0,
       "observations": {
         "notes": "FY24 Restricted Group sales volume ~5.1m mt, Adjusted EBITDA ~$495-$505m."
-      }
+      },
+      "calculated_ebitda": 500.0
     },
     {
       "period": "2025A",
@@ -42,7 +43,8 @@
       "net_leverage": 3.3,
       "observations": {
         "notes": "FY25 Restricted Group Adj EBITDA ~$505-$515m; Proforma Consolidated (incl. Genesis Alkali US acquisition) ~$705-$715m, Consolidated Net Debt ~$2.2-$2.3bn, Net Leverage ~3.3x."
-      }
+      },
+      "calculated_ebitda": 710.0
     },
     {
       "period": "2026E",
@@ -54,7 +56,8 @@
       "net_leverage": 4.4,
       "observations": {
         "notes": "FY26 guidance: Consolidated Adj EBITDA ~$540m (Restricted Group ~$410m) on cyclical soda ash trough pricing; projected YE26 Net Leverage ~4.4x Consolidated (~4.2x Restricted Group); liquidity $400m-$700m+ with EBRD & bridge facilities."
-      }
+      },
+      "calculated_ebitda": 540.0
     }
   ],
   "capital_structure_tranches": [
@@ -126,7 +129,8 @@
     },
     "recent_drivers": [
       "2026G: Management guided FY26 Adj EBITDA ~$540m consolidated (~$410m Restricted), YE26 leverage ~4.4x consolidated (~4.2x Restricted).",
-      "2025A: FY25 Restricted Group Adj EBITDA ~$505-$515m; Proforma Consolidated (incl. Genesis Alkali US acquisition) ~$705-$715m, Consolidated Net Debt ~$2.2-$2.3bn, Net Leverage ~3.3x."
+      "2025A: FY25 Restricted Group Adj EBITDA ~$505-$515m; Proforma Consolidated (incl. Genesis Alkali US acquisition) ~$705-$715m, Consolidated Net Debt ~$2.2-$2.3bn, Net Leverage ~3.3x.",
+      "2026E: FY26 guidance: Consolidated Adj EBITDA ~$540m (Restricted Group ~$410m) on cyclical soda ash trough pricing; projected YE26 Net Leverage ~4.4x Consolidated (~4.2x Restricted Group); liquidity $400m-$700m+ with EBRD & bridge facilities."
     ],
     "catalysts": [
       {
@@ -268,6 +272,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- / B+ (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- / B+ (Fitch / S&P)",
       "price": null,
       "ytm": null,

@@ -34,7 +34,8 @@
       "cash": 119.5,
       "observations": {
         "notes": "FY25 core product net revenue ~$400m, core adjusted EBITDA ~$159m (~40% margin), year-end cash $119.5m."
-      }
+      },
+      "calculated_ebitda": 159.0
     },
     {
       "period": "9M26",
@@ -51,7 +52,8 @@
       "net_debt": 386.1,
       "observations": {
         "notes": "9M26 rev $306.7m (+6.0% YoY; Q3 $99.8m +11.1% YoY), Adj EBITDA $102.7m (+2.3% YoY), GAAP net loss -$74.2m on SPAC transaction/SBC one-offs. Issued $425m 7.875% 2031 senior unsecured notes on 01-Oct-26; YE26E net leverage guided ~2.5x."
-      }
+      },
+      "calculated_ebitda": 102.7
     }
   ],
   "segment_performance": {
@@ -147,6 +149,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (S&P, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Stable (S&P, Oct-26)",
       "price": null,
       "ytm": null,

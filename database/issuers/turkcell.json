@@ -60,7 +60,8 @@
       "net_leverage": 0.31,
       "observations": {
         "notes": "Q326 real revenue TRY 82.0bn (+6.2% YoY), Q3 EBITDA TRY 36.24bn (+6.8% YoY, 44.2% margin); net debt rose to TRY 40.7bn (from TRY 18.5bn YE25) on 5G license outlays ($1.2bn component) while net leverage stayed conservative at 0.31x."
-      }
+      },
+      "calculated_ebitda": 36240.0
     }
   ],
   "supplementary_data": {
@@ -1081,6 +1082,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB / BB-",
+      "price": 96.8,
+      "ytm": 6.95,
+      "spread_bp": 290,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1194,7 +1208,8 @@
     },
     "recent_drivers": [
       "Q326 (Nov-26): Real rev TRY 82.0bn (+6.2%), EBITDA TRY 36.24bn (44.2% margin), net debt TRY 40.7bn (0.31x) post-5G license.",
-      "Q3/9M 2026 Results: 9M rev TRY 235.07bn (+5.8% real YoY), 9M EBITDA TRY 99.90bn (42.5% margin); Q3 rev TRY 82.04bn, Q3 EBITDA TRY 36.24bn (44.2%); net leverage 0.31x."
+      "Q3/9M 2026 Results: 9M rev TRY 235.07bn (+5.8% real YoY), 9M EBITDA TRY 99.90bn (42.5% margin); Q3 rev TRY 82.04bn, Q3 EBITDA TRY 36.24bn (44.2%); net leverage 0.31x.",
+      "9M26: Q326 real revenue TRY 82.0bn (+6.2% YoY), Q3 EBITDA TRY 36.24bn (+6.8% YoY, 44.2% margin); net debt rose to TRY 40.7bn (from TRY 18.5bn YE25) on 5G license outlays ($1.2bn component) while net leverage stayed conservative at 0.31x."
     ],
     "catalysts": [
       {

@@ -170,6 +170,13 @@
     "note": "9M26 revenue AED 35.01bn, EBITDA AED 4.10bn (+26.2% YoY), net profit AED 2.90bn, net leverage 0.59x."
   },
   {
+    "issuer_id": "adnoc_drilling",
+    "sector": "Energy",
+    "topic": "9M26 Results & ~1.0x Leverage",
+    "source": "ADNOC Drilling FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-02",
+    "note": "9M26 rev $3.71bn (+2%), EBITDA $1.66bn (44.7% margin), PAT $1.07bn; FY26 guidance ~$5.0bn rev / ~$1.45bn PAT."
+  },
+  {
     "issuer_id": "adnoc_gas",
     "sector": "Energy",
     "topic": "9M26 ADX Results ($5.05bn EBITDA, ~$1.18bn Net Cash)",
@@ -444,6 +451,13 @@
   {
     "issuer_id": "aragvi",
     "sector": "Consumer",
+    "topic": "Dec-26 Revised Consent (07-Dec Deadline)",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Revised consent trims deferral to Feb-27, enforces $1.342bn debt cap, subordinates shareholder loans, adds interest on deferred coupons & rolling 3m CFs; deadline 07-Dec-26."
+  },
+  {
+    "issuer_id": "aragvi",
+    "sector": "Consumer",
     "topic": "Nov-26 Consent Mechanics (30-Nov Deadline, 0.75% Fee)",
     "source": "Fitch (23-Nov-26) & S&P Global Ratings",
     "note": "Missed 20-Nov €450m coupon (10d grace to 30-Nov) + 26-Nov $300m coupon; defer ~$44m to Mar-27 w/ 0.75% fee; Fitch C / S&P CCC-."
@@ -478,6 +492,13 @@
     "topic": "Geographic Diversification",
     "source": "Investor Presentations",
     "note": "Multi-country presence mitigates single-market macroeconomic or political volatility."
+  },
+  {
+    "issuer_id": "arcelik",
+    "sector": "Industrials",
+    "topic": "Nov-26 Fitch B / CCC+ & S&P B / B- Downgrades",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Fitch cut IDR to B Neg & senior notes to CCC+ on prior-ranking opco debt; S&P cut IDR to B Neg & 2028 notes to B- on <1x ICR and negative FOCF."
   },
   {
     "issuer_id": "arcelik",
@@ -590,6 +611,13 @@
     "note": "9M26 rev TRY 12.10bn, net profit TRY 5.24bn (deferred tax boost); servicing $550m late-2025 green Eurobond ($27.16m coupon paid spring-26)."
   },
   {
+    "issuer_id": "azrieli",
+    "sector": "Real Estate",
+    "topic": "Q326 FFO +13% & 37% Net LTV",
+    "source": "Azrieli Group FY25 Audited & Q3 2026 TASE Filings, read 2026-12-02",
+    "note": "Q326 NOI NIS 653m, FFO NIS 472m (+13% YoY), gross debt NIS 30.6bn, net debt NIS 24.8bn (~37% LTV)."
+  },
+  {
     "issuer_id": "azule",
     "sector": "Energy",
     "topic": "FY25 Annual Report: $3.44B EBITDA & 0.84x Net Leverage",
@@ -640,6 +668,20 @@
     "topic": "9M26 Profit $204m, Assets $48.5bn & CAR 16.7%",
     "source": "Bank ABC FY25 Audited Financial Statements & Q3/9M 2026 Bahrain Bourse Filing, read 28-Nov-26",
     "note": "9M26 profit $204m, operating income >$1.03bn, assets $48.5bn; Q326 CAR 16.7% (CET1 13.3%), NPL ~3.3%; S&P BBB- Stable."
+  },
+  {
+    "issuer_id": "bank_aljazira",
+    "sector": "Banks",
+    "topic": "9M26 Results & AT1/T2 Call Management",
+    "source": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02",
+    "note": "9M26 PAT SAR 1,319.4m (+15.4%), CAR 19.3%, NPL 0.96%; called $500m AT1 Jun-26; Dec-26 T2 call watch."
+  },
+  {
+    "issuer_id": "bank_centercredit",
+    "sector": "Banks",
+    "topic": "9M26 NII +17.4% & IG Rising-Star Trajectory",
+    "source": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02",
+    "note": "Moody's Baa3 / S&P BB+ Pos; FY25 PAT KZT 268.3bn (31.6% ROE); 9M26 NII KZT 271.1bn (+17.4%)."
   },
   {
     "sector": "Banks",
@@ -719,6 +761,13 @@
     "note": "FY25 PAT EUR 631m (20.1% ROE, 36.5% CIR); 9M26 loans +10.9% YoY, PAT EUR 388m, NPL 2.8%, TCR >24%; Fitch BBB+ Neg."
   },
   {
+    "issuer_id": "beh_bulgaria",
+    "sector": "Utilities",
+    "topic": "Fitch BB+ Positive & IG Rising-Star Catalyst",
+    "source": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02",
+    "note": "Fitch BB+ Positive (SCP bb, +2 uplift to BBB- on sovereign upgrade) / Moody's Ba1 Stable; €800m Eurobond."
+  },
+  {
     "issuer_id": "bgeo",
     "sector": "Banks",
     "topic": "9M26 Capital & Growth",
@@ -796,6 +845,13 @@
     "topic": "9M26 Results (Assets KWD 11.01bn, NPAT KWD 82.2m)",
     "source": "Boubyan Boursa Kuwait Filing (Nov-26)",
     "note": "9M26 NPAT KWD 82.2m (+5.4%), assets KWD 11.011bn (+7.9% YTD), NPL ~0.9-1.0%."
+  },
+  {
+    "issuer_id": "braskem",
+    "sector": "Materials",
+    "topic": "08-Dec-26 NY Ch.15 Hearing & Opposition",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active."
   },
   {
     "issuer_id": "braskem",
@@ -914,6 +970,13 @@
     "note": "Completed final $268.6m redemption of Oct-26 $875m sukuk via $500m USD + SAR 2.05bn Nov-31 sukuk."
   },
   {
+    "issuer_id": "ceska_sporitelna",
+    "sector": "Banks",
+    "topic": "9M26 PAT +16.7% & EUR Covered Issuance",
+    "source": "Česká spořitelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02",
+    "note": "9M26 op profit CZK 28.2bn (+13.8%), PAT CZK 22.2bn (+16.7%); FY25 CAR 20.5%; active 2026 EUR covered bonds."
+  },
+  {
     "issuer_id": "cez",
     "sector": "Utilities",
     "topic": "9M26 Results: NPAT +24% Ex-Windfall Tax & 2.0x Leverage",
@@ -989,6 +1052,13 @@
     "topic": "Leverage & Relative Value",
     "source": "J.P. Morgan",
     "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following  post-period dividend and capex ramp. Net debt  against  cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
+  },
+  {
+    "issuer_id": "cpi_pg",
+    "sector": "Real Estate",
+    "topic": "9M26 Disposals & Unencumbered Drop to 43%",
+    "source": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02",
+    "note": "9M26 EBITDA €516m, net debt €8.8bn, ICR 2.2x, disposals €756m; H126 liquidity €1.6bn; unencumbered ratio down to 43%."
   },
   {
     "issuer_id": "dae",
@@ -1262,6 +1332,13 @@
   {
     "issuer_id": "dtek",
     "sector": "Utilities",
+    "topic": "DTEK O&G Dec-29 Extension & Energy/Ren Watch",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "DTEK O&G extended $425m to Dec-29 (9.875%); DTEK Energy CCC- ($753m Dec-27) & Renewables CC (€281m Nov-27) constrained by NBU FX rules."
+  },
+  {
+    "issuer_id": "dtek",
+    "sector": "Utilities",
     "topic": "FY24/FY25 DTEK Energy & 1H26 DTEK Renewables Verified",
     "source": "LSE / Fitch / Dragon Capital (2026)",
     "note": "DTEK Energy FY24 rev UAH 57.8bn, EBITDA ~$520m; FY25E ~$660m. DTEK Renewables 1H26 rev $133m (+92%), EBITDA $104m; €281m Nov-27 bond CC."
@@ -1332,6 +1409,13 @@
     "note": "FY25 revenue $14.77bn, equity $11.63bn post-$3.31bn shareholder loan conversion, <1x leverage; Jan-36 sukuk XS3037926865."
   },
   {
+    "issuer_id": "elbit_systems",
+    "sector": "Industrials",
+    "topic": "9M26 $636m FCF & $33bn Backlog",
+    "source": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02",
+    "note": "9M26 rev $6.73bn, CFO $862.5m, capex $226.2m, net cash $913m, record $33.0bn backlog (74% outside Israel)."
+  },
+  {
     "issuer_id": "emaar",
     "issuer_name": "Emaar Properties",
     "sector": "Real Estate",
@@ -1356,11 +1440,25 @@
     "note": "Land bank held at historical acquisition cost; revalued market appraisal provides substantial asset cushion (>3.0x net debt)."
   },
   {
+    "issuer_id": "emaar_dev",
+    "sector": "Real Estate",
+    "topic": "9M26 AED 11.4bn EBITDA & Backlog",
+    "source": "Emaar Development FY25 Audited & 9M 2026 DFM Financial Results, read 2026-12-02",
+    "note": "9M26 rev AED 22.2bn (+26%), EBITDA AED 11.4bn (52%), PAT AED 10.8bn; backlog AED 119.8bn ($32.6bn)."
+  },
+  {
     "issuer_id": "emirates",
     "sector": "Transportation",
     "topic": "Record FY25-26 EBITDA $11.2bn & Cash $16.2bn",
     "source": "The Emirates Group FY2025-26 Annual Report (ended 31-Mar-26, Filing), read 28-Nov-26",
     "note": "FY25-26 revenue AED 150.5bn ($41.0bn), EBITDA AED 41.1bn ($11.2bn), PAT AED 21.0bn ($5.7bn), cash AED 59.6bn ($16.2bn)."
+  },
+  {
+    "issuer_id": "emlak",
+    "sector": "Real Estate",
+    "topic": "9M26 KAP Rebuild (TRY 20.63bn Op Profit)",
+    "source": "Emlak Konut 9M26 KAP",
+    "note": "9M26 rev TRY 73.60bn, gross profit TRY 25.08bn, op profit TRY 20.63bn, PAT TRY 2.87bn, equity TRY 161.66bn."
   },
   {
     "issuer_id": "emlak",
@@ -1659,6 +1757,13 @@
   {
     "issuer_id": "fidelity_ng",
     "sector": "Banks",
+    "topic": "Nov-26 Agusto A Affirmation & Fitch B Pos",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Agusto & Co. affirmed domestic 'A' Stable on NGN 41.2bn bond late Nov-26; Fitch affirmed B Positive in Oct-26 post recapitalization."
+  },
+  {
+    "issuer_id": "fidelity_ng",
+    "sector": "Banks",
     "topic": "28-Oct-26 $400m Eurobond Paid & FY25 PAT ₦242.4bn",
     "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements & Oct-26 Eurobond Redemption Filing, read 28-Nov-26",
     "note": "FY25 PAT ₦242.4bn, assets ₦10.46trn, CAR 16.2%, NPL 2.4% (203.9% cov); redeemed $400m 7.625% Eurobond in full 28-Oct-26."
@@ -1810,6 +1915,20 @@
     "topic": "H126 EBITDA +91% Surge & $150m Cash Ahead of Jun-28 Bond",
     "source": "Georgian Railway / S&P (2026)",
     "note": "H126 rev GEL 306.8m, 5M26 Adj EBITDA GEL 122.9m (+91% YoY), cash $150m Sep-26; XS2340149439 $500m Jun-28."
+  },
+  {
+    "issuer_id": "gib",
+    "sector": "Banks",
+    "topic": "PIF Support, 17.7% CAR & 2029 EMTN",
+    "source": "GIB FY25 Audited & H1 2026 Financial Filings / Fitch Rating Action, read 2026-12-02",
+    "note": "97.2% Saudi PIF owned; Fitch A- (VR bbb-) / Moody's A2; H126 CAR 17.7%, NPL 1.7%; XS2821801201 5.75% Jun-29."
+  },
+  {
+    "issuer_id": "globalworth",
+    "sector": "Real Estate",
+    "topic": "Feb-26 Note Redemption & H126 Earnings",
+    "source": "Globalworth FY25 Audited & H1 2026 LSE Results / Fitch Affirmation, read 2026-12-02",
+    "note": "Fitch BBB- Stable / S&P BB; H126 debt cut €133.4m (incl. €125m 6.25% 2029 redemption), EPRA +35.6% to €24m."
   },
   {
     "sector": "Energy",
@@ -2236,6 +2355,13 @@
     "note": "Discretionary M&A and dividend distributions subordinated to maintain conservative balance sheet leverage targets (<2.0x net debt/EBITDA)."
   },
   {
+    "issuer_id": "kapitalbank_uzb",
+    "sector": "Banks",
+    "topic": "Nov-26 S&P BB Upgrade & Debut $100m Loan",
+    "source": "Kapitalbank S&P Nov-26 Upgrade (BB Stable) & 9M 2026 Disclosures, read 2026-12-02",
+    "note": "S&P upgraded to BB Stable Nov-26 (10.8% RAC, $93m 9M26 PAT); closed debut $100m ENBD syndicated loan."
+  },
+  {
     "issuer_id": "kaspi",
     "sector": "Technology",
     "topic": "FY25 & 9M26 Filings",
@@ -2304,6 +2430,13 @@
     "topic": "9M26 30.8% CIR Cost Synergies",
     "source": "KFH Q3/9M 2026 Release",
     "note": "9M26 attributable NP KD 523.4m (+6.2% YoY), net op income ~KD 1.0bn (+11.7%), opex -3.0%, CIR 30.8%."
+  },
+  {
+    "issuer_id": "kghm",
+    "sector": "Materials",
+    "topic": "9M26 EBITDA Surge & 0.3x Net Leverage",
+    "source": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02",
+    "note": "9M26 rev PLN 36.75bn (+42% YoY), adj. EBITDA PLN 13.2bn, net debt cut to PLN 3,765m (0.3x net leverage)."
   },
   {
     "issuer_id": "kipco",
@@ -2718,11 +2851,25 @@
     "note": "3Q26 assets HUF 13.04trn (+6.2%), CET1 18.6%, CAR 20.8%, NPL 3.8%; issued EUR 750m Jan-30 & 2x EUR 500m MREL + EUR 200m T2."
   },
   {
+    "issuer_id": "mcb_group",
+    "sector": "Banks",
+    "topic": "FY26 Audited 20.3% CAR & 2.0% NPL",
+    "source": "MCB Group FY25 & FY26 (ended 30-Jun-26) Audited Annual Reports, read 2026-12-02",
+    "note": "FY26 (Jun-26) assets MUR 1,283bn, PAT MUR 20,114m (+11.3%), CAR 20.3%, NPL 2.0% (-99 bps), LDR 59.1%."
+  },
+  {
     "issuer_id": "mersin_port",
     "sector": "Infrastructure",
     "topic": "Fitch BB- Positive & $600m 8.25% Nov-28 Bond (XS2696793012)",
     "source": "Fitch / S&P / Cbonds (2026)",
     "note": "60-70% EBITDA margins on unregulated USD tariffs; $600m 8.25% Nov-28 XS2696793012; Fitch BB- Pos / S&P B."
+  },
+  {
+    "issuer_id": "metinvest",
+    "sector": "Materials",
+    "topic": "S&P CCC+ / Fitch CCC- Post Apr-26 Payoff",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "S&P upgraded to CCC+ & Fitch affirmed CCC- (off RWN) following Apr-26 $427.6m redemption; focus on $322m Oct-27 & $500m Oct-29 notes."
   },
   {
     "issuer_id": "metinvest",
@@ -2792,6 +2939,13 @@
     "topic": "2026 Fitch CCC Upgrade",
     "source": "Fitch / LSE RNS (2026)",
     "note": "Fitch upgraded IDR to 'CCC' in 2026 after debt refinancing cleared near-term maturities; European expansion underpins covenant headroom."
+  },
+  {
+    "issuer_id": "migros_tr",
+    "sector": "Consumer",
+    "topic": "9M26 KAP Results & TRY 9.7bn FCF",
+    "source": "Migros Ticaret FY25 Audited & 9M 2026 KAP IAS 29 Financial Statements, read 2026-12-02",
+    "note": "9M26 IAS 29 rev TRY 398.01bn, EBITDA TRY 23.49bn (5.9%), FCF TRY 9.70bn, cash TRY 36.03bn vs debt+leases TRY 39.94bn."
   },
   {
     "issuer_id": "mizrahi",
@@ -2884,6 +3038,13 @@
     "note": "FY25 AUM AED 1,414bn (~$385bn), investments AED 143bn, borrowings AED 190.3bn (~$51.8bn). Fitch AA Stable (55/60 support score) / Moody's Aa2."
   },
   {
+    "issuer_id": "mumtalakat",
+    "sector": "Financials",
+    "topic": "Oct-26 Fitch Affirmation & Jan-27 Sukuk",
+    "source": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02",
+    "note": "Fitch B Stable (Oct-26); FY25 PAT BHD 593m; $500m 4.10% Sukuk XS2103157991 matures 21-Jan-2027."
+  },
+  {
     "issuer_id": "mvm",
     "sector": "Utilities",
     "topic": "Nov-26 Moody's Baa2 Stable & USD 2028/2031 Curve",
@@ -2963,6 +3124,13 @@
     "topic": "17-Nov-26 €350m 7.40% AT1 (XS3565258764) & Moody's A2",
     "source": "NLB Group FY25 Annual Report, H126 LSE Release & Nov-26 €350m AT1 Filing, read 28-Nov-26",
     "note": "Nov-26 €350m 7.40% AT1 (XS3565258764); Moody's A2 (Mar-26), S&P BBB+ Pos (Jun-26); FY25 PAT €503.1m."
+  },
+  {
+    "issuer_id": "ocp",
+    "sector": "Materials",
+    "topic": "Dec-26 Moody's Baa3 Confirmation / Fitch Exit",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Moody's confirmed Baa3 Stable heading into Dec-26 citing temporary sulfur shock; Fitch affirmed BB+ Stable and withdrew coverage in Nov-26."
   },
   {
     "sector": "Materials",
@@ -3629,6 +3797,13 @@
     "note": "FY25 revenue KZT 752.8bn, operating profit KZT 225.8bn, net profit KZT 154.8bn, net debt KZT 495.7bn; Moody's Baa2 / Fitch BB+."
   },
   {
+    "issuer_id": "santander_pl",
+    "sector": "Banks",
+    "topic": "9M26 Results & Erste Group Integration",
+    "source": "Santander Bank Polska FY25 Audited & 9M 2026 WSE Financial Filings, read 2026-12-02",
+    "note": "9M26 assets PLN 330.09bn, deposits PLN 252.36bn, PAT PLN 3.691bn, TCR 18.75%, LCR 187.3%; Erste 49% stake."
+  },
+  {
     "issuer_id": "sappi",
     "sector": "Materials",
     "topic": "FY26 7.0x Leverage Spike",
@@ -4041,6 +4216,13 @@
     "note": "Tabreed is the UAE's premier district cooling operator (1.59m RT connected capacity, +15% YoY), backed by Mubadala and ENGIE. Fixed capacity-charge concessions delivered 50.0% EBITDA margins (AED 955m) and 92% CFO conversion (AED 882m) in 9M26. Leverage stepped up to 4.6x (AED 5.8bn net debt) following the AED 1.2bn PAL Cooling acquisition, with rapid organic deleveraging expected."
   },
   {
+    "issuer_id": "taef_apicorp",
+    "sector": "Banks",
+    "topic": "H126 27.91% CAR & Oct-26 Hybrid Program",
+    "source": "TAEF FY25 Audited & H1 2026 Financial Statements / Fitch & S&P Oct-26 Actions, read 2026-12-02",
+    "note": "Aa2 / AA+ Neg / AA-; H126 assets $14.0bn, CAR 27.91%, PAT $125.4m; Oct-26 $1bn junior sub program rated A+ / A-."
+  },
+  {
     "issuer_id": "taqa",
     "sector": "Utilities",
     "topic": "FY25 & H126 ADX Filings Upgrade",
@@ -4260,6 +4442,13 @@
     "topic": "Q3 2026 Sub-1x Leverage",
     "source": "Türk Telekom Q3/9M 2026 Release",
     "note": "Q3 rev TRY 86.4bn (+11.9% YoY), Q3 EBITDA TRY 37.0bn (42.9% / 46% ex-IFRIC 12), Net Debt TRY 125.4bn (0.95x vs 1.00x Q2)."
+  },
+  {
+    "issuer_id": "tullow",
+    "sector": "Energy",
+    "topic": "Late-Nov-26 Production >42 kboepd Beat",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance."
   },
   {
     "issuer_id": "tullow",
@@ -4554,11 +4743,25 @@
     "note": "9M26 NI TRY 45.5bn (+8.5% YoY), total assets exceeded TRY 6.2tn (+24.8% YoY)."
   },
   {
+    "issuer_id": "vodacom",
+    "sector": "TMT",
+    "topic": "Safaricom Consolidation & H1 FY27 Results",
+    "source": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02",
+    "note": "H1 FY27 rev R102.5bn, EBITDA R42.7bn (41.6%), net debt R135.6bn (1.6x rep / 1.3x pro-forma) post Safaricom."
+  },
+  {
     "issuer_id": "vodafone_ukraine",
     "sector": "Technology",
     "topic": "H126 $262m Cash (0.9x Leverage) Ahead of Feb-27 Maturity",
     "source": "VF Ukraine / Fitch (2026)",
     "note": "FY25 rev UAH 27.8bn, OIBDA UAH 14.0bn; H126 cash $262m, net debt $294m (0.9x); ~$280m Feb-27 maturity (XS2114201622)."
+  },
+  {
+    "issuer_id": "warba_bank",
+    "sector": "Banks",
+    "topic": "9M26 Results & Oct-26 KD 80m AT1 Sukuk",
+    "source": "Warba Bank FY25 Audited & 9M 2026 Boursa Kuwait Filings, read 2026-12-02",
+    "note": "9M26 PAT KD 36.7m, assets KD 6.6bn, deposits +19% to KD 4.1bn; closed KD 80m 5.50% AT1 Sukuk Oct-26."
   },
   {
     "issuer_id": "wesoda",
@@ -4618,6 +4821,13 @@
     "topic": "9M26 Assets >TRY 10.1tn & Profit TRY 124.5bn",
     "source": "Ziraat Bank BRSA Release (Nov-26)",
     "note": "First Turkish bank >TRY 10.1tn assets; 9M26 NI TRY 124.5bn, cash loans TRY 5.5tn, NPL 2.0%."
+  },
+  {
+    "issuer_id": "zorlu",
+    "sector": "Utilities",
+    "topic": "01-Dec-26 Fitch RD -> CC Post-Consent",
+    "source": "Fitch / S&P / Filings (Dec-26)",
+    "note": "Fitch cut Zorlu to RD on 01-Dec-26 after 30-day grace expiry on $60.5m coupon, then upgraded to CC upon >95% bondholder deferral approval."
   },
   {
     "issuer_id": "zorlu",

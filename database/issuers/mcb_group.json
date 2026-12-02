@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "id": "mcb_group",
+    "name": "MCB Group Limited (Mauritius Commercial Bank)",
+    "ticker": "MCB",
+    "country": "Mauritius",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
+    "tier": "BBB",
+    "benchmark_bond": "MCB Limited USD Syndicated Term & Trade Finance Facilities (20.3% CAR)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "MCB_Group_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8138-b149-ebc65d620574",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MCB_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "MUR",
+    "provenance": "MCB Group FY25 & FY26 (ended 30-Jun-26) Audited Annual Reports, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "MUR",
+      "source": "MCB Group FY25 Audited Annual Report (30-Jun-25)",
+      "assets": 1007000.0,
+      "loans": 413000.0,
+      "deposits": 759000.0,
+      "net_profit": 18065.0,
+      "npl_pct": 2.9,
+      "observations": "FY25 (Jun-25) assets MUR 1,007bn, deposits MUR 759bn, attributable PAT MUR 18,065m."
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "MUR",
+      "source": "MCB Group FY26 Audited Annual Report (ended 30-Jun-26)",
+      "assets": 1283000.0,
+      "loans": 521000.0,
+      "deposits": 881000.0,
+      "net_profit": 20114.0,
+      "car_pct": 20.3,
+      "npl_pct": 2.0,
+      "ldr_pct": 59.1,
+      "observations": "FY26 (Jun-26) assets MUR 1,283bn (+27% YoY), net loans MUR 521bn, deposits MUR 881bn (+16%), attributable PAT MUR 20,114m (+11.3% YoY; PBT MUR 27,593m), CAR 20.3%, gross NPL cut 99 bps to 2.0%, LDR 59.1%."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "MCB Ltd USD Syndicated Dual-Tranche Term Loan & Trade Facilities",
+      "instrument_type": "Senior Unsecured Syndicated Loan",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1200.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Active African energy/commodity trade finance & syndicated loan borrower"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 400.0,
+    "2028": 400.0,
+    "2029": 200.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 1200.0,
+    "source": "MCB Group FY26 Annual Report"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "Bank of Mauritius D-SIB CAR 20.3% well above regulatory floor",
+    "total_car_floor": "20.3% CAR at Jun-26 providing deep loss-absorption headroom",
+    "at1_loss_absorption": "MUR 20.1bn annual profit retention supporting RWA growth",
+    "liquidity_ratios": "Ultra-liquid 59.1% loan-to-deposit ratio (MUR 881bn deposits vs MUR 521bn net loans)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Global Correspondent & DFI Trade Finance Lines",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 400.0,
+    "undrawn_available_usd_m": 1100.0,
+    "drawn_margin": "SOFR + 135 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Global & European Trade Banks",
+    "rcf_financial_covenants": "CAR >=14%, NPL <=5%"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Africa's Premier Trade-Finance & IG-Anchored Bank (20.3% CAR, 2.0% NPL, 59% LDR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "MCB Group (Mauritius' dominant D-SIB and premier sub-Saharan trade finance hub) delivered +11.3% FY26 net profit growth to MUR 20,114m as assets surged to MUR 1,283bn. Exceptional balance sheet metrics—20.3% CAR, 59.1% LDR, and a 99 bps drop in gross NPLs to 2.0%—make it a flagship African bank credit."
+    },
+    "positives": [
+      "Ultra-liquid 59.1% LDR (MUR 881bn deposits vs MUR 521bn net loans) and 20.3% CAR.",
+      "Gross NPL ratio slashed by 99 bps YoY to just 2.0% in FY26.",
+      "Dominant ~45% domestic Mauritian share plus lucrative short-tenor African commodity/energy trade finance."
+    ],
+    "negatives": [
+      "Exposure to sub-Saharan African sovereign and commodity-trader counterparty risks.",
+      "FX liquidity management across USD trade finance vs MUR domestic funding.",
+      "Mauritius sovereign rating ceiling constraints."
+    ],
+    "background": {
+      "business_overview": "Largest banking group in Mauritius and leading cross-border corporate/trade finance hub for Africa & Indian Ocean.",
+      "asset_perimeter": "MUR 1,283bn assets (bank level MUR 1,191bn) across Mauritius, Seychelles, Madagascar, Maldives, African trade.",
+      "ownership_governance": "Listed on Stock Exchange of Mauritius (MCBG); widely held institutional ownership; Bank of Mauritius regulated."
+    },
+    "recent_drivers": [
+      "FY26 Audited (Jun-26): Attributable PAT MUR 20,114m (+11.3% YoY), PBT MUR 27,593m, assets MUR 1,283bn, net loans MUR 521bn, deposits MUR 881bn.",
+      "Balance sheet & quality: FY26 CAR 20.3%, gross NPL down 99 bps YoY to 2.0%, LDR 59.1%.",
+      "FY25 Audited: Assets MUR 1,007bn, PAT MUR 18,065m."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "H1 FY27 Interim Results (period ending Dec-26)",
+        "impact": "Tracks African trade finance margins and USD liquidity."
+      },
+      {
+        "date": "2027",
+        "event": "USD Syndicated Term Loan Refinancing / Debut Eurobond Watch",
+        "impact": "Monitors potential Eurobond market entry."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail African energy & commodity trade finance book tenor, collateralization, and Stage 2 migration.",
+        "focus_area": "Trade Book",
+        "relevance": "Asset quality"
+      },
+      {
+        "question": "Confirm CET1 vs Tier 2 split inside the 20.3% FY26 CAR.",
+        "focus_area": "Capital",
+        "relevance": "Loss absorption"
+      },
+      {
+        "question": "Assess appetite for an inaugural USD Eurobond vs annual syndicated loan rollovers.",
+        "focus_area": "Funding",
+        "relevance": "CEMBI entry"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital & Asset Quality",
+      "management_target": "Maintain CAR >18%, NPL <2.5%, and double-digit profit growth",
+      "current_runrate": "FY26 PAT +11.3%, CAR 20.3%, NPL 2.0%",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "NPL cut 99 bps YoY",
+      "last_guided_source": "MCB FY26 Annual Report",
+      "last_verified_period": "FY26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-12",
+    "period_reporting": "H1 FY27",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 Port Louis",
+    "ir_webcast_url": "https://www.mcbgroup.com/en/investors/",
+    "days_to_earnings": 72
+  },
+  "management_questions": [
+    {
+      "question": "Detail African energy & commodity trade finance book tenor, collateralization, and Stage 2 migration.",
+      "focus_area": "Trade Book",
+      "relevance": "Asset quality"
+    },
+    {
+      "question": "Confirm CET1 vs Tier 2 split inside the 20.3% FY26 CAR.",
+      "focus_area": "Capital",
+      "relevance": "Loss absorption"
+    },
+    {
+      "question": "Assess appetite for an inaugural USD Eurobond vs annual syndicated loan rollovers.",
+      "focus_area": "Funding",
+      "relevance": "CEMBI entry"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: MCB Group (FY26 PAT +11.3%, 20.3% CAR, 2.0% NPL, 59% LDR)",
+      "source": "MCB Group FY25 & FY26 (ended 30-Jun-26) Audited Annual Reports, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY26 assets MUR 1,283bn, loans MUR 521bn, deposits MUR 881bn, PAT MUR 20,114m (+11.3%), CAR 20.3%, NPL 2.0%."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "mcb_group",
+      "sector": "Banks",
+      "topic": "FY26 Audited 20.3% CAR & 2.0% NPL",
+      "source": "MCB Group FY25 & FY26 (ended 30-Jun-26) Audited Annual Reports, read 2026-12-02",
+      "note": "FY26 (Jun-26) assets MUR 1,283bn, PAT MUR 20,114m (+11.3%), CAR 20.3%, NPL 2.0% (-99 bps), LDR 59.1%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -125,7 +125,8 @@
     },
     "recent_drivers": [
       "Oct/Nov-26: Repaid $354m Oct-2026 bond from internal liquidity; reported 9M26 consolidated revenue $3.83bn (+2.2% YoY).",
-      "2026: Fitch BB- Stable; Capital Intelligence BB+ Positive."
+      "2026: Fitch BB- Stable; Capital Intelligence BB+ Positive.",
+      "9M26 consolidated revenue $3.83bn (+2.2% YoY vs $3.79bn 9M25). Repaid $354m maturing bond in Oct-26 from internal cash without refinancing; next major bullet is $500m 4.50% due 23-Feb-2027 (XS1567906059)."
     ],
     "catalysts": [
       {
@@ -292,6 +293,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
       "price": null,
       "ytm": null,

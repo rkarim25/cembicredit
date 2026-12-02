@@ -132,7 +132,9 @@
       "ownership_governance": "Rated B+ Positive (Fitch) / Ba3; disclosures sourced from Kuveyt T\u00fcrk FY24/FY25 Audited KAP Statements & 9M 2026 Results, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M26 Results: Assets TRY 1.76tn, PAT TRY 43.0bn (+26% YoY): Financing grew 36% to TRY 846bn while holding CAR at 17.86%."
+      "Nov 2026 \u2014 9M26 Results: Assets TRY 1.76tn, PAT TRY 43.0bn (+26% YoY): Financing grew 36% to TRY 846bn while holding CAR at 17.86%.",
+      "9M26 consolidated assets TRY 1.76tn; funds extended TRY 846bn (+36%); 9M26 net profit TRY 43.0bn (+26% YoY); CAR 17.86% (vs 12% min), CET1 17.8%-19.3%.",
+      "2025A: FY25 assets TRY 1,452.06bn (+61%); funds extended TRY 691bn (+51%); funds collected TRY 934.51bn; net profit TRY 46.7bn (+26% YoY); equity TRY 136.4bn."
     ],
     "catalysts": [
       {
@@ -237,6 +239,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ Positive (Fitch) / Ba3",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ Positive (Fitch) / Ba3",
       "price": null,
       "ytm": null,

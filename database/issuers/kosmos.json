@@ -64,7 +64,8 @@
       "net_leverage": 2.32,
       "observations": {
         "notes": "9M26 rev ~$1,390m, EBITDAX ~$800m (nearly doubled YoY), capex $281m (Q1 $91m + Q2 $105m + Q3 $85m), cash $103.75m, net debt cut >$500m YTD to ~$2.47bn. Nov-26: extended $1.2bn RBL maturity from Dec-29 to Apr-2033."
-      }
+      },
+      "calculated_ebitda": 800.0
     }
   ],
   "supplementary_data": {
@@ -1091,6 +1092,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- / B3",
+      "price": 89.5,
+      "ytm": 10.45,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B- / B3",
       "price": 89.5,
       "ytm": 10.45,

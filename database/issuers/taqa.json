@@ -37,7 +37,8 @@
       "gross_debt": 65300.0,
       "observations": {
         "notes": "FY25 rev AED 54.8bn, EBITDA AED 20.7bn, FCF AED 6.6bn, gross debt AED 65.3bn."
-      }
+      },
+      "calculated_ebitda": 20700.0
     },
     {
       "period": "H126",
@@ -53,7 +54,8 @@
       "net_profit": 4100.0,
       "observations": {
         "notes": "H126 rev AED 27.5bn (-2.6% YoY), EBITDA AED 11.0bn (+7.7% YoY on regulated grid/power), NPAT AED 4.1bn (+9.7%), cash AED 8.99bn, capex AED 7.2bn (+38% YoY)."
-      }
+      },
+      "calculated_ebitda": 11000.0
     }
   ],
   "supplementary_data": {
@@ -1073,6 +1075,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Aa3 / AA-",
+      "price": 98.5,
+      "ytm": 4.9,
+      "spread_bp": 85,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1186,7 +1201,8 @@
     },
     "recent_drivers": [
       "H126 (ADX, Aug-26): EBITDA AED 11.0bn (+7.7%), NPAT AED 4.1bn (+9.7%), cash AED 8.99bn, capex AED 7.2bn (+38%).",
-      "H1 2026 Results: Revenue AED 27.5bn, EBITDA AED 11.0bn (+7.7% YoY), attributable net income AED 4.1bn."
+      "H1 2026 Results: Revenue AED 27.5bn, EBITDA AED 11.0bn (+7.7% YoY), attributable net income AED 4.1bn.",
+      "H126 rev AED 27.5bn (-2.6% YoY), EBITDA AED 11.0bn (+7.7% YoY on regulated grid/power), NPAT AED 4.1bn (+9.7%), cash AED 8.99bn, capex AED 7.2bn (+38% YoY)."
     ],
     "catalysts": [
       {

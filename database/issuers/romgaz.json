@@ -36,7 +36,8 @@
       "net_profit": 3206.0,
       "observations": {
         "notes": "FY24 rev RON 7,929.4m, EBITDA RON 4,243m, NPAT RON 3,206m; net cash."
-      }
+      },
+      "calculated_ebitda": 4243.0
     },
     {
       "period": "2025A",
@@ -51,7 +52,8 @@
       "net_profit": 3333.1,
       "observations": {
         "notes": "FY25 rev RON 8,025.6m, EBITDA RON 4,401m (54.8%), NPAT RON 3,333.1m, cash & equivalents RON 6,253m (net cash)."
-      }
+      },
+      "calculated_ebitda": 4401.0
     },
     {
       "period": "9M26",
@@ -66,7 +68,8 @@
       "assets": 27275.0,
       "observations": {
         "notes": "9M26 total income RON 6.36bn (-2.3% YoY), EBITDA RON 2.85bn (-14.1% YoY on lower regulated gas prices), NPAT RON 2.218bn (-8.9% YoY), assets RON 27.28bn, liabilities RON 8.75bn amid Neptun Deep capex."
-      }
+      },
+      "calculated_ebitda": 2850.0
     }
   ],
   "supplementary_data": {
@@ -1101,6 +1104,19 @@
       "ebitda": 4243.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB- Stable (Fitch)",
+      "price": 98.5,
+      "ytm": 5.75,
+      "spread_bp": 170,
+      "net_leverage": null,
+      "ebitda": 4243.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1232,7 +1248,8 @@
     },
     "recent_drivers": [
       "9M26 (BVB): Revenue RON 5,700.6m (-5.7% YoY), Net Profit RON 2,217.68m (-8.9% YoY); Q3 rev RON 1,817.6m (+1% YoY).",
-      "2024-2026: \u20ac500m 4.75% Oct-2029 Eurobond (XS2914558593) under \u20ac1.5bn EMTN funding Neptun Deep."
+      "2024-2026: \u20ac500m 4.75% Oct-2029 Eurobond (XS2914558593) under \u20ac1.5bn EMTN funding Neptun Deep.",
+      "9M26 total income RON 6.36bn (-2.3% YoY), EBITDA RON 2.85bn (-14.1% YoY on lower regulated gas prices), NPAT RON 2.218bn (-8.9% YoY), assets RON 27.28bn, liabilities RON 8.75bn amid Neptun Deep capex."
     ],
     "catalysts": [
       {

@@ -142,7 +142,8 @@
     },
     "recent_drivers": [
       "Sep 2026 \u2014 FY26 Results (Jun-26): CFO ZAR 17.2bn, Trading Profit +8.4%, Leverage Down to 1.9x: Strong working capital release and resilient service margins accelerated deleveraging.",
-      "Late 2025/2026 \u2014 Liability Management & $500m 6.20% Sep-32 Eurobond (XS3179720167): Eliminated near-term USD refinancing overhang."
+      "Late 2025/2026 \u2014 Liability Management & $500m 6.20% Sep-32 Eurobond (XS3179720167): Eliminated near-term USD refinancing overhang.",
+      "FY26 (ended Jun-26) revenue ZAR 130.32bn; trading profit +8.4% to ZAR 13.1bn; LTM EBITDA ZAR 14.9bn; CFO surged to ZAR 17.2bn; total debt ZAR 41.78bn; net debt/EBITDA dropped to 1.9x."
     ],
     "catalysts": [
       {
@@ -260,6 +261,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
       "price": null,
       "ytm": null,

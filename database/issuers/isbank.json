@@ -1071,6 +1071,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / B1",
+      "price": 99.5,
+      "ytm": 6.85,
+      "spread_bp": 225,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1184,7 +1197,8 @@
     },
     "recent_drivers": [
       "9M26 (BRSA): Assets TRY 5.30tn, NII TRY 111.4bn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5% & CAR 17.2% post-IRB transition.",
-      "Q3/9M 2026 Results: 9M net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2%)."
+      "Q3/9M 2026 Results: 9M net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2%).",
+      "9M26 assets TRY 5.299tn, loans TRY 2.720tn, deposits TRY 3.547tn, NII TRY 111.4bn (swap-adj TRY 78.3bn), NPAT TRY 40.4bn, ROE 12.3% (RoTE 14.8%), NPL 4.2%, CET1 13.5% & CAR 17.2% boosted by IRB transition."
     ],
     "catalysts": [
       {

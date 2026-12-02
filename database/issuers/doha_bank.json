@@ -142,7 +142,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: Net Profit QAR 681m (-8.7% YoY), Loans +16.1% YoY: Strong asset/loan expansion (QAR 73.4bn) offset by deposit contraction (QAR 52.2bn) and margin compression.",
-      "Oct 2026 \u2014 Oct-31 $500m 6.250% Senior EMTN (XS3401886752): Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls."
+      "Oct 2026 \u2014 Oct-31 $500m 6.250% Senior EMTN (XS3401886752): Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls.",
+      "9M26 net profit QAR 681m (-8.7% YoY vs QAR 745m); operating income QAR 2.1bn (+4.8% YoY); loans QAR 73.4bn (+16.1% YoY); deposits QAR 52.2bn (-2.1% YoY)."
     ],
     "catalysts": [
       {
@@ -260,6 +261,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A (Fitch) / A3 Stable (Moody's)",
       "price": null,
       "ytm": null,

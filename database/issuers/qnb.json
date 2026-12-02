@@ -1040,6 +1040,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Aa3 / A+",
+      "price": 99.5,
+      "ytm": 5.0,
+      "spread_bp": 95,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1153,7 +1166,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Assets QAR 1,464bn ($402bn), NII QAR 28.39bn, NPAT QAR 13.3bn (+4%), CAR 19.7%, NPL 2.7%.",
-      "9M 2026 Results: NP QAR 13.3-13.58bn (+4% YoY; QAR 16.4bn pre-IAS 29, +8%), Assets QAR 1.464tn ($402bn, +5%), NPL 2.7% (97% coverage), CAR 19.7%."
+      "9M 2026 Results: NP QAR 13.3-13.58bn (+4% YoY; QAR 16.4bn pre-IAS 29, +8%), Assets QAR 1.464tn ($402bn, +5%), NPL 2.7% (97% coverage), CAR 19.7%.",
+      "9M26 assets QAR 1,464bn (~$402bn), NII QAR 28.39bn (operating income QAR 36.0bn), NPAT QAR 13.3bn (+4% YoY; QAR 16.4bn pre-IAS 29), CAR 19.7%, NPL 2.7% (97% coverage)."
     ],
     "catalysts": [
       {

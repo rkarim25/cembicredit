@@ -1037,6 +1037,19 @@
       "ebitda": 149.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
+      "price": 98.2,
+      "ytm": 8.75,
+      "spread_bp": 435,
+      "net_leverage": 2.13,
+      "ebitda": 149.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1182,7 +1195,8 @@
     },
     "recent_drivers": [
       "Late-2026: Fitch adjusted Limak Yenilenebilir Enerji IDR to 'B+' Stable citing macro pressures, leverage metrics, and extensive hydro capex cycles.",
-      "Mid-2026 Issuance: Priced $525m 5.5NC2 green Eurobond ($1.25bn+ demand) refinancing ~80% of debt and funding \u0130ncir/Pervari hydro."
+      "Mid-2026 Issuance: Priced $525m 5.5NC2 green Eurobond ($1.25bn+ demand) refinancing ~80% of debt and funding \u0130ncir/Pervari hydro.",
+      "2025A: Annual revenue range ~$220-260m (~90% EBITDA from \u00c7etin & Alkumru HPPs with USD-linked YEKDEM tariffs). Issued $450m + $75m tap = $525m 9.625% Aug-30 Green Bond in Feb-25. Fitch downgraded to B+ Stable in Sep-26 as weak hydrology + front-loaded capex pushed FFO net leverage >5x. FY25 consolidated revenue $230m ("
     ],
     "catalysts": [
       {

@@ -118,7 +118,9 @@
       "ownership_governance": "Majority owned by ADNOC Group (Government of Abu Dhabi); listed on ADX (MSCI EM member)."
     },
     "recent_drivers": [
-      "9M26 ADX Results: Rev $6.96bn (+82%), EBITDA $2.56bn (+128%), PAT $2.06bn (+227%); Net Debt cut to $131m (0.04x)."
+      "9M26 ADX Results: Rev $6.96bn (+82%), EBITDA $2.56bn (+128%), PAT $2.06bn (+227%); Net Debt cut to $131m (0.04x).",
+      "9M26 rev +82% YoY to $6,957m (Shipping $5.09bn, +217% on elevated charter rates); EBITDA +128% YoY to $2,563m (36.8% margin); PAT +227% to $2,060m; net debt fell to $131m (0.04x vs 0.46x FY25).",
+      "2025A: FY25 rev $5,016m (+41% YoY post-Navig8), EBITDA $1,515m (+32% YoY, 30.2% margin), PAT $863m (+14%); net debt $694m (0.46x)."
     ],
     "catalysts": [
       {
@@ -208,6 +210,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
       "price": null,
       "ytm": null,

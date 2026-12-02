@@ -36,7 +36,8 @@
       "net_profit": 684.0,
       "observations": {
         "notes": "FY24 rev $3,814m, EBITDA $1,270m, net income after tax $684m."
-      }
+      },
+      "calculated_ebitda": 1270.0
     },
     {
       "period": "2025A",
@@ -50,7 +51,8 @@
       "net_profit": 368.0,
       "observations": {
         "notes": "FY25 rev $3,802m, EBITDA fell 23.3% YoY to $974m, NI $368m amid trough global EG/PE spreads despite full utilization. Moody's affirmed Baa2 in Nov-26 with Outlook revised to Negative."
-      }
+      },
+      "calculated_ebitda": 974.0
     },
     {
       "period": "H126",
@@ -1069,6 +1071,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+      "price": 98.2,
+      "ytm": 5.55,
+      "spread_bp": 150,
+      "net_leverage": null,
+      "ebitda": 1270.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
       "price": 98.2,
       "ytm": 5.55,

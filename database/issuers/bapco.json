@@ -34,7 +34,8 @@
         "notes": "FY24 net profit BHD 111m. FY24 revenue BHD 3.6bn (~$9.5bn), EBITDA margin ~10.7% (~BHD 385m), consolidated debt ~23% of Bahrain GDP."
       },
       "revenue": 3600.0,
-      "ebitda": 385.0
+      "ebitda": 385.0,
+      "calculated_ebitda": 385.0
     },
     {
       "period": "2025A",
@@ -1098,6 +1099,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch, 2026) / B+",
+      "price": 101.8,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": null,
+      "ebitda": 385.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch, 2026) / B+",
       "price": 101.8,
       "ytm": 6.85,

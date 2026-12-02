@@ -121,7 +121,8 @@
     },
     "recent_drivers": [
       "FY25: Net profit AMD 72.6bn (+21% YoY), assets AMD 2,335bn (+24%), loans AMD 1,672bn, ROE 25.0%, NPL 2.1%.",
-      "2026: Issued debut $100m perpetual AT1 capital notes, boosting Total CAR to 17.9%."
+      "2026: Issued debut $100m perpetual AT1 capital notes, boosting Total CAR to 17.9%.",
+      "H126: 2026: Placed debut $100m perpetual AT1 notes, lifting Total CAR to 17.9% (vs 16.75% CBA regulatory min incl. buffers) and Tier 1 ~14.8%."
     ],
     "catalysts": [
       {
@@ -250,6 +251,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

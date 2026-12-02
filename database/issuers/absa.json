@@ -119,7 +119,8 @@
     },
     "recent_drivers": [
       "H1 2026 Interim Results: Headline earnings R12.8bn (+8% YoY), revenue R58.8bn (+4% YoY), assets R2.28tn, CET1 12.8%, CAR 16.1%, ROE 15.0%.",
-      "Capital Markets & Rating: Fitch lifted national scale to AAA(zaf) mid-2026; issued $150m Tier 2 (Dec-25) and USD 6.625% Tier 2 due Jun-36."
+      "Capital Markets & Rating: Fitch lifted national scale to AAA(zaf) mid-2026; issued $150m Tier 2 (Dec-25) and USD 6.625% Tier 2 due Jun-36.",
+      "H126 headline earnings R12.8bn (+8% YoY), revenue R58.8bn (+4% YoY), assets R2,282.4bn, ROE 15.0%, CET1 12.8% (12.1% ex-unappropriated profits; above 11.0-12.5% target), Total CAR 16.1%."
     ],
     "catalysts": [
       {
@@ -327,6 +328,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba2 / BB- / AAA(zaf)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba2 / BB- / AAA(zaf)",
       "price": null,
       "ytm": null,

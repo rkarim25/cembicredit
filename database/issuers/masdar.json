@@ -142,7 +142,8 @@
     },
     "recent_drivers": [
       "Oct-26: Issued $600m inaugural 5-year Blue Bond (5.875% Oct-31, XS3538133664) under $6bn GMTN.",
-      "FY25: Revenue AED 3.7bn (+9.1% YoY); total comprehensive income AED 2.3bn on FX gains."
+      "FY25: Revenue AED 3.7bn (+9.1% YoY); total comprehensive income AED 2.3bn on FX gains.",
+      "H126 revenue doubled YoY to AED 3,426m (vs AED 1,730m H125); gross profit AED 1,137m; net profit AED 323.8m; expanded RCF and GMTN funding in 2026."
     ],
     "catalysts": [
       {
@@ -290,6 +291,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

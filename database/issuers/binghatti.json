@@ -52,7 +52,8 @@
       "interest_coverage": 7.4,
       "observations": {
         "notes": "9M26 rev AED 14.9bn ($4.1bn, +66% YoY), EBITDA AED 5.7bn ($1.6bn, +74% YoY, 38.3% margin), NPAT AED 4.4bn ($1.2bn, +65%). Borrowings AED 12.2bn ($3.3bn) fully covered by AED 12.4bn cash/escrow (7.4x interest coverage, 1.1x debt/equity); Feb-26 $500m 5Y Sukuk."
-      }
+      },
+      "calculated_ebitda": 5700.0
     }
   ],
   "supplementary_data": {
@@ -1087,6 +1088,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B+ / B",
+      "price": 101.5,
+      "ytm": 8.85,
+      "spread_bp": 480,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1200,7 +1214,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Rev AED 14.9bn (+66%), EBITDA AED 5.7bn (+74%), cash AED 12.4bn > debt AED 12.2bn (7.4x cov).",
-      "9M 2026 Results: Net profit jumped +65% YoY to AED 4.4bn; announced plan to fully repay maturing $500m Feb-2027 sukuk using internal cash."
+      "9M 2026 Results: Net profit jumped +65% YoY to AED 4.4bn; announced plan to fully repay maturing $500m Feb-2027 sukuk using internal cash.",
+      "9M26 rev AED 14.9bn ($4.1bn, +66% YoY), EBITDA AED 5.7bn ($1.6bn, +74% YoY, 38.3% margin), NPAT AED 4.4bn ($1.2bn, +65%). Borrowings AED 12.2bn ($3.3bn) fully covered by AED 12.4bn cash/escrow (7.4x interest coverage, 1.1x debt/equity); Feb-26 $500m 5Y Sukuk."
     ],
     "catalysts": [
       {

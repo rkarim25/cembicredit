@@ -1200,6 +1200,19 @@
       "ebitda": 79.5,
       "fcf": -33.9,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B- Positive (Fitch, Oct-26) / B3",
+      "price": 103.24,
+      "ytm": 9.26,
+      "spread_bp": 452,
+      "net_leverage": 6.08,
+      "ebitda": 79.5,
+      "fcf": -33.9,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1313,7 +1326,8 @@
     },
     "recent_drivers": [
       "Oct-26: Fitch revised Africell Global Holdings Outlook to Positive from Stable (affirmed B-), projecting <3.0x leverage.",
-      "Early-26: Closed $60m tap of 10.500% senior secured notes due 2029 (total $360m)."
+      "Early-26: Closed $60m tap of 10.500% senior secured notes due 2029 (total $360m).",
+      "Fitch Oct-26 Positive Outlook & $60m Tap: Fitch revised Outlook to Positive from Stable (affirmed B-) in Oct 2026 citing subscriber growth >16m, leverage trending <3.0x, and improving FCF; closed $60m tap on 10.50% 2029 notes."
     ],
     "catalysts": [
       {

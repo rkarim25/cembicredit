@@ -36,7 +36,8 @@
       "net_leverage": 2.2,
       "observations": {
         "notes": "Listed sub LMKDC FY24 rev TRY 8,131.8m, EBITDA TRY 3,176.5m (net cash ~TRY 1.4bn); consolidated Limak Cement group gross leverage ~2.2x per Fitch (Jul-24 $690m 9.75% Jul-29 Eurobond XS2862382541)."
-      }
+      },
+      "calculated_ebitda": 3176.5
     },
     {
       "period": "2025A",
@@ -49,7 +50,8 @@
       "ebitda_margin_pct": 35.3,
       "observations": {
         "notes": "LMKDC FY25 rev TRY 8,726.2m, EBITDA TRY 3,084.3m; Fitch affirmed consolidated Limak \u00c7imento B+ Stable (RR4 on XS2862382541), projecting gross leverage <3.5x post-$115m tap."
-      }
+      },
+      "calculated_ebitda": 3084.3
     }
   ],
   "supplementary_data": {
@@ -1024,6 +1026,19 @@
       "ebitda": 3176.5,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B+ Stable (Fitch, 2026)",
+      "price": 98.8,
+      "ytm": 8.25,
+      "spread_bp": 385,
+      "net_leverage": 2.2,
+      "ebitda": 3176.5,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1137,7 +1152,8 @@
     },
     "recent_drivers": [
       "Early 2026: Fitch affirmed Limak Cement at 'B+' Stable following updated corporate criteria review.",
-      "2026: Regular Q1-Q3 2026 TFRS disclosures and active sustainability-linked financing alignment."
+      "2026: Regular Q1-Q3 2026 TFRS disclosures and active sustainability-linked financing alignment.",
+      "2025A: LMKDC FY25 rev TRY 8,726.2m, EBITDA TRY 3,084.3m; Fitch affirmed consolidated Limak \u00c7imento B+ Stable (RR4 on XS2862382541), projecting gross leverage <3.5x post-$115m tap."
     ],
     "catalysts": [
       {

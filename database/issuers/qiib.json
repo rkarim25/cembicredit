@@ -109,7 +109,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: Net Profit QAR 1.115bn (+1.5%), CAR Lifted to 22.4%: Strong capital accretion and ultra-low 18.7% CIR offset modest margin moderation.",
-      "2026 \u2014 Active $2bn Sukuk Programme & XS3581812289 Dec-31 Issuance: Long-dated 2031 senior sukuk anchors USD curve with negligible near-term maturity wall."
+      "2026 \u2014 Active $2bn Sukuk Programme & XS3581812289 Dec-31 Issuance: Long-dated 2031 senior sukuk anchors USD curve with negligible near-term maturity wall.",
+      "9M26 net profit QAR 1,115m (+1.5% YoY); assets QAR 63.6bn (+5.0% YoY); financing QAR 44.1bn (+6.9%); deposits QAR 43.2bn (+2.0%); CIR 18.7%; CAR 22.4%."
     ],
     "catalysts": [
       {
@@ -227,6 +228,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
       "price": null,
       "ytm": null,

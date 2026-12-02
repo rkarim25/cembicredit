@@ -35,7 +35,8 @@
       "gross_debt": 2240.0,
       "observations": {
         "notes": "FY24 rev ~$5.97bn (R113.5bn), adj EBITDA ~$1.95bn, total debt ~$2.24bn."
-      }
+      },
+      "calculated_ebitda": 1950.0
     },
     {
       "period": "2025A",
@@ -51,7 +52,8 @@
       "net_leverage": 0.59,
       "observations": {
         "notes": "FY25 rev ~$7.3bn (R129.7bn), adj EBITDA ~$2.1bn (R37.8bn, +189% YoY), reported net debt/adj EBITDA 0.59x, cash ~$1.0bn."
-      }
+      },
+      "calculated_ebitda": 2100.0
     },
     {
       "period": "Q326",
@@ -62,7 +64,8 @@
       "reported_ebitda": 662.0,
       "observations": {
         "notes": "Q326 adj EBITDA R10.8bn ($662m, +9% YoY) on precious metals rally despite US PGM strike in Montana. Nov-26 announced early redemption of $500m 4.25% 2028 convertible bond to halve gross debt toward $1.1bn."
-      }
+      },
+      "calculated_ebitda": 662.0
     }
   ],
   "capital_structure_tranches": [
@@ -151,7 +154,8 @@
     },
     "recent_drivers": [
       "Nov-26: Announced early redemption of $500m 4.25% 2028 CB (XS2725834043) by late Dec-26; Q326 adj EBITDA $662m (+9% YoY).",
-      "2025A: FY25 rev ~$7.3bn (R129.7bn), adj EBITDA ~$2.1bn (R37.8bn, +189% YoY), reported net debt/adj EBITDA 0.59x, cash ~$1.0bn."
+      "2025A: FY25 rev ~$7.3bn (R129.7bn), adj EBITDA ~$2.1bn (R37.8bn, +189% YoY), reported net debt/adj EBITDA 0.59x, cash ~$1.0bn.",
+      "Q326 adj EBITDA R10.8bn ($662m, +9% YoY) on precious metals rally despite US PGM strike in Montana. Nov-26 announced early redemption of $500m 4.25% 2028 convertible bond to halve gross debt toward $1.1bn."
     ],
     "catalysts": [
       {
@@ -311,6 +315,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba3 (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

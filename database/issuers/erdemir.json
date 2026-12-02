@@ -49,7 +49,8 @@
       "net_leverage": 1.54,
       "observations": {
         "notes": "9M26 USD revenue $4.3bn (+12% YoY vs $3.84bn), EBITDA surged to $490m (11.4% margin vs 8.9% prior year), net debt $1,002m (1.54x net leverage, improved from 1.92x YE25)."
-      }
+      },
+      "calculated_ebitda": 490.0
     }
   ],
   "supplementary_data": {
@@ -1068,6 +1069,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / B1",
+      "price": 98.5,
+      "ytm": 7.95,
+      "spread_bp": 355,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1199,7 +1213,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Rev $4.3bn (+12%), EBITDA $490m (11.4% margin vs 8.9%), net debt $1,002m (1.54x).",
-      "Q3/9M 2026 Results: Q3 EBITDA TRY 7,977m (~$209m, +68% YoY, 11.2% margin, $100/t); 9M EBITDA TRY 22,350m (+70.2% YoY, 11.4% margin)."
+      "Q3/9M 2026 Results: Q3 EBITDA TRY 7,977m (~$209m, +68% YoY, 11.2% margin, $100/t); 9M EBITDA TRY 22,350m (+70.2% YoY, 11.4% margin).",
+      "9M26 USD revenue $4.3bn (+12% YoY vs $3.84bn), EBITDA surged to $490m (11.4% margin vs 8.9% prior year), net debt $1,002m (1.54x net leverage, improved from 1.92x YE25)."
     ],
     "catalysts": [
       {

@@ -46,7 +46,8 @@
       "net_debt": 149700.0,
       "observations": {
         "notes": "9M26 sales ~TRY 195bn (consolidated sub-segment ~TRY 398bn +4.1% YoY); Q3 segment EBITDA compressed to ~TRY 3.47bn; net debt climbed to TRY 149.7bn (from TRY 133bn YE25) on weak soda ash/flat glass pricing."
-      }
+      },
+      "calculated_ebitda": 3470.0
     }
   ],
   "supplementary_data": {
@@ -1065,6 +1066,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / B1",
+      "price": 99.5,
+      "ytm": 6.85,
+      "spread_bp": 245,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1178,7 +1192,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Net debt rose to TRY 149.7bn (vs TRY 133bn YE25) amid depressed Q3 glass/soda-ash EBITDA.",
-      "Q3/9M 2026 Results: 9M sales TRY 195,405m (-7.2% YoY), 9M EBITDA TRY 13,032m (-38.3% YoY, 6.7% margin), Q3 EBITDA TRY 3,466m (-61.2% YoY, 5.2% margin)."
+      "Q3/9M 2026 Results: 9M sales TRY 195,405m (-7.2% YoY), 9M EBITDA TRY 13,032m (-38.3% YoY, 6.7% margin), Q3 EBITDA TRY 3,466m (-61.2% YoY, 5.2% margin).",
+      "9M26 sales ~TRY 195bn (consolidated sub-segment ~TRY 398bn +4.1% YoY); Q3 segment EBITDA compressed to ~TRY 3.47bn; net debt climbed to TRY 149.7bn (from TRY 133bn YE25) on weak soda ash/flat glass pricing."
     ],
     "catalysts": [
       {

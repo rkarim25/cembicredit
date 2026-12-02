@@ -126,7 +126,9 @@
       "ownership_governance": "Rated A3 / A- (Aligned with OMV Group) / Romania BBB-; disclosures sourced from OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding."
+      "Nov 2026 \u2014 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding.",
+      "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes.",
+      "2025A: FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn."
     ],
     "catalysts": [
       {
@@ -231,6 +233,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
       "price": null,
       "ytm": null,

@@ -116,7 +116,8 @@
     },
     "recent_drivers": [
       "9M26: Assets QAR 235.5bn, financing +16.1% YTD to QAR 160.7bn, net profit QAR 3.53bn (+2% YoY), CAR 23.6%, NPL 1.51%.",
-      "2025A: FY25 assets QAR 221.1bn (+10.1% YoY), financing assets QAR 138.5bn, deposits QAR 142.7bn, net profit QAR 4,835m (+5.0%)."
+      "2025A: FY25 assets QAR 221.1bn (+10.1% YoY), financing assets QAR 138.5bn, deposits QAR 142.7bn, net profit QAR 4,835m (+5.0%).",
+      "9M26 assets QAR 235.5bn (+6.5% YTD), financing QAR 160.7bn (+16.1% YTD), deposits QAR 145.0bn, net financing income QAR 7.66bn, net profit QAR 3,525.2m (+2.0% YoY), CAR 23.6%, NPL 1.51% (95.1% coverage)."
     ],
     "catalysts": [
       {
@@ -258,6 +259,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A1 (Moody's) / A (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A1 (Moody's) / A (Fitch)",
       "price": null,
       "ytm": null,

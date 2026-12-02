@@ -130,7 +130,9 @@
       "ownership_governance": "Listed on Muscat Stock Exchange (BKSB) with OIA/state pension & private institutional holders."
     },
     "recent_drivers": [
-      "9M26 MSX Results: Assets +23% to OMR 10.21bn, net loans +42% to OMR 7.19bn, PAT +10% to OMR 77.6m; CET1 12.1%."
+      "9M26 MSX Results: Assets +23% to OMR 10.21bn, net loans +42% to OMR 7.19bn, PAT +10% to OMR 77.6m; CET1 12.1%.",
+      "9M26 assets surged +23% YoY to OMR 10.21bn; net loans +42% YoY to OMR 7.19bn; equity +23% to OMR 1.13bn (post-rights issue); operating income +24% to OMR 224.3m; PAT +10% to OMR 77.6m; CET1 adjusted to 12.1% on rapid asset growth.",
+      "2025A: FY25 PAT ~$260m (~OMR 100.1m), CET1 13.5% at YE25."
     ],
     "catalysts": [
       {
@@ -220,6 +222,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

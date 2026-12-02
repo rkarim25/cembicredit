@@ -64,7 +64,8 @@
       "net_leverage": 2.64,
       "observations": {
         "notes": "FY26 (ended Feb-26) rev $781.9m (+12.7% YoY), adj EBITDA $295.6m (+11.5%), net debt cut $91.3m to $781.1m (2.64x). Closed $660m refi in Apr-26 ($300m 10.75% 2031 Eurobond + ZAR/USD term loans + Cassava equity)."
-      }
+      },
+      "calculated_ebitda": 295.6
     }
   ],
   "supplementary_data": {
@@ -1066,6 +1067,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B- Stable (Fitch, May-26) / Caa1",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1204,7 +1218,8 @@
     },
     "recent_drivers": [
       "FY26 & Apr-26 Refi: Rev $781.9m (+12.7%), adj EBITDA $295.6m (+11.5%), net debt $781.1m (2.64x); $660m refi closed.",
-      "Apr/May 2026 Milestone: Closed $300m 10.750% Senior Secured Notes due 2031 + term loans + Cassava capital injection to retire $620m 5.50% 2026 notes; Fitch upgraded to B- Stable (May-26)."
+      "Apr/May 2026 Milestone: Closed $300m 10.750% Senior Secured Notes due 2031 + term loans + Cassava capital injection to retire $620m 5.50% 2026 notes; Fitch upgraded to B- Stable (May-26).",
+      "2026A: FY26 (ended Feb-26) rev $781.9m (+12.7% YoY), adj EBITDA $295.6m (+11.5%), net debt cut $91.3m to $781.1m (2.64x). Closed $660m refi in Apr-26 ($300m 10.75% 2031 Eurobond + ZAR/USD term loans + Cassava equity)."
     ],
     "catalysts": [
       {

@@ -92,7 +92,8 @@
     },
     "recent_drivers": [
       "FY26 (Jun-26): Distributable income R5.2bn, annualized EBITDA ~R8.75bn (~71% margin), LTV reduced to 38.7%.",
-      "Nov-26: Listed GRT74 senior unsecured DMTN notes (ZAG000230426); Moody's maintains Ba2 Positive / Aaa(za)."
+      "Nov-26: Listed GRT74 senior unsecured DMTN notes (ZAG000230426); Moody's maintains Ba2 Positive / Aaa(za).",
+      "FY26 (ended Jun-26): Distributable income R5.2bn, annualized EBITDA ~R8.75bn (~71% margin), group LTV strengthened to 38.7% (from 40.1%); Moody's Ba2 Positive / Aaa(za)."
     ],
     "catalysts": [
       {
@@ -221,6 +222,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba2 Positive (Moody's) / Aaa(za)",
       "price": null,
       "ytm": null,

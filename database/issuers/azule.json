@@ -35,7 +35,8 @@
       "ebitda_margin_pct": 84.0,
       "observations": {
         "notes": "FY24 revenue $4,882m, EBITDA $4,099m."
-      }
+      },
+      "calculated_ebitda": 4099.0
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_leverage": 0.84,
       "observations": {
         "notes": "FY25 rev $3,688m (-24% on lower oil prices & 55 MMboe liftings), EBITDA $3,443m, borrowings $3,477.2m, cash $595.6m, net debt $2,881.7m (0.84x net leverage); $1.2bn 8.125% 5Y senior Eurobond."
-      }
+      },
+      "calculated_ebitda": 3443.0
     }
   ],
   "supplementary_data": {
@@ -1035,6 +1037,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / Ba3",
+      "price": 98.5,
+      "ytm": 8.45,
+      "spread_bp": 410,
+      "net_leverage": null,
+      "ebitda": 4099.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ / Ba3",
       "price": 98.5,
       "ytm": 8.45,

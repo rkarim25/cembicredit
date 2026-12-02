@@ -61,7 +61,8 @@
       "net_leverage": -0.23,
       "observations": {
         "notes": "9M26 rev $13.88bn (-23% YoY on lower LPG/export benchmarks), EBITDA $5.05bn (36.4% margin), NI $3.08bn, net cash ~$1.16-$1.20bn."
-      }
+      },
+      "calculated_ebitda": 5050.0
     }
   ],
   "capital_structure_tranches": [
@@ -118,7 +119,8 @@
     },
     "recent_drivers": [
       "9M26: Rev $13.88bn, EBITDA $5.05bn (36.4%), NI $3.08bn, net cash ~$1.18bn.",
-      "2025A: 9M25 revenue ~$14.18bn (+10% domestic gas growth); FY25 ended in net cash ~$1.16bn (-0.21x net leverage)."
+      "2025A: 9M25 revenue ~$14.18bn (+10% domestic gas growth); FY25 ended in net cash ~$1.16bn (-0.21x net leverage).",
+      "9M26 rev $13.88bn (-23% YoY on lower LPG/export benchmarks), EBITDA $5.05bn (36.4% margin), NI $3.08bn, net cash ~$1.16-$1.20bn."
     ],
     "catalysts": [
       {
@@ -265,6 +267,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 8650.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
       "price": null,
       "ytm": null,

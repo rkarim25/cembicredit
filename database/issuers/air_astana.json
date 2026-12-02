@@ -117,7 +117,9 @@
       "ownership_governance": "Rated BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%); disclosures sourced from Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x: Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet."
+      "Nov 2026 \u2014 9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x: Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet.",
+      "9M26 revenue & other income $1,293m (+17.9% YoY; Q3 $529.1m +20.6%); EBITDAR $247.3m (-5.7% YoY); 9M26 net loss -$2.7m (Q3 net profit +$18.5m); fleet 63-65 aircraft; Net Debt/EBITDAR 1.89x (below <3.0x ceiling).",
+      "2025A: YE25 Net Debt/EBITDAR ~1.3x prior to 2026 fleet expansion."
     ],
     "catalysts": [
       {
@@ -222,6 +224,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
       "price": null,
       "ytm": null,

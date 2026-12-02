@@ -1078,6 +1078,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B / B3",
+      "price": 98.1,
+      "ytm": 7.35,
+      "spread_bp": 275,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1191,7 +1204,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Assets TRY 5.38tn, bank-only NPAT TRY 26.27bn (+30% YoY), CAR 14.5%, CET1 9.2%, NPL up to 4.7%.",
-      "9M 2026 Filing: Published consolidated 30-Sep-26 BRSA statements showing core balance-sheet growth under normalizing policy."
+      "9M 2026 Filing: Published consolidated 30-Sep-26 BRSA statements showing core balance-sheet growth under normalizing policy.",
+      "9M26 consolidated assets ~TRY 5.38tn, bank-only NPAT TRY 26.27bn (+30.0% YoY), bank-only CAR 14.5%, CET1 9.2%, NPL ticked up to 4.7% (from 4.4%) with 10.5% Stage 2 loans."
     ],
     "catalysts": [
       {

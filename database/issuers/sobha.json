@@ -1093,6 +1093,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
+      "price": 102.0,
+      "ytm": 7.95,
+      "spread_bp": 390,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1206,7 +1219,8 @@
     },
     "recent_drivers": [
       "FY25: Record sales AED 30bn (+30% YoY); $530m Jul-28 Sukuk supported by large backlog vs land/dividend outlays.",
-      "2026: Moody's affirmed Ba3 CFR and upgraded senior unsecured sukuk to Ba2 Stable; S&P maintained BB but cut outlook to Negative on higher term-loan leverage."
+      "2026: Moody's affirmed Ba3 CFR and upgraded senior unsecured sukuk to Ba2 Stable; S&P maintained BB but cut outlook to Negative on higher term-loan leverage.",
+      "H126 rev AED 6.6bn (vs AED 7.2bn H125), gross debt AED 9.7bn, cash AED 6.1bn, net debt AED 3.65bn (0.3x net debt/equity)."
     ],
     "catalysts": [
       {

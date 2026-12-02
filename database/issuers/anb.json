@@ -122,7 +122,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: Assets Cross SAR 302.5bn, Net Profit SAR 4.13bn (+4.1%): Sustained NII expansion (+6.9%) offset tighter deposit competition.",
-      "2026 \u2014 $750m 6.50% AT1 Capital Sukuk Issuance (XS3482759688): Reinforced Tier 1 regulatory cushion for Vision 2030 corporate lending."
+      "2026 \u2014 $750m 6.50% AT1 Capital Sukuk Issuance (XS3482759688): Reinforced Tier 1 regulatory cushion for Vision 2030 corporate lending.",
+      "9M26 net profit SAR 4.13bn (+4.1% YoY); operating income SAR 7.88bn (+5.6%); NII SAR 6.52bn (+6.9%); assets SAR 302.52bn (+7.9% YoY); loans SAR 209.17bn (+9.3%); deposits SAR 217.53bn (+3.2%)."
     ],
     "catalysts": [
       {
@@ -240,6 +241,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- Stable (Fitch) / A- Stable (S&P)",
       "price": null,
       "ytm": null,

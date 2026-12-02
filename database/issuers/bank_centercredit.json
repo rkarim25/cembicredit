@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "id": "bank_centercredit",
+    "name": "Bank CenterCredit JSC",
+    "ticker": "CCBN",
+    "country": "Kazakhstan",
+    "region": "Central Asia",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+    "tier": "BB",
+    "benchmark_bond": "Bank CenterCredit KASE Bonds (CCBNb33) & Syndicated Lines (Moody's Baa3)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_CenterCredit_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_CenterCredit_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KZT",
+    "provenance": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Bank CenterCredit FY24 Audited KASE Report",
+      "assets": 7067889.0,
+      "equity": 637887.0,
+      "net_profit": 202419.0,
+      "observations": "FY24 assets KZT 7,067.9bn, equity KZT 637.9bn, PAT KZT 202.4bn."
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
+      "assets": 8520954.0,
+      "equity": 848799.0,
+      "net_profit": 268325.0,
+      "roe_pct": 31.61,
+      "observations": "FY25 assets KZT 8.52trn (+20.6% YoY), equity KZT 848.8bn (+33.1%), PAT KZT 268.3bn (+32.6% YoY), ROA 3.15%, ROE 31.61%."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KZT",
+      "source": "Bank CenterCredit 9M 2026 Financial Report (30-Sep-26)",
+      "nii": 271071.0,
+      "fees": 95345.0,
+      "observations": "9M26 NII KZT 271.1bn (+17.4% YoY vs KZT 230.9bn), gross loan interest KZT 660.7bn (+24.6% YoY), net non-interest income KZT 95.3bn."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank CenterCredit KASE Local Senior & Subordinated Bonds (CCBNb33 / CCBNpp1)",
+      "instrument_type": "Domestic Senior / Subordinated Notes",
+      "currency": "KZT",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "Fixed / Indexed",
+      "maturity": "2029-12-31",
+      "seniority": "Senior / Subordinated",
+      "governing_law": "Kazakhstan Law",
+      "observation": "Cleared legacy state support liabilities; KZ2C00006062 redeemed Oct-26"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 200.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 450.0,
+    "source": "BCC KASE Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "ARDFM Basel III compliance bolstered by 31.6% ROE retention",
+    "total_car_floor": "State support liabilities fully repaid enabling dividend flexibility",
+    "at1_loss_absorption": "KASE subordinated series CCBNpp1",
+    "liquidity_ratios": "Strong domestic deposit funding base"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBK Repo & International Trade Finance Lines",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 450.0,
+    "drawn_margin": "TONIA / SOFR + 225 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "NBK & Regional Syndicate",
+    "rcf_financial_covenants": "ARDFM CAR compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Rising-Star Kazakh Top-3 Bank (Baa3 / BB+ Positive, 31.6% ROE)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank CenterCredit holds Moody's investment-grade 'Baa3' Stable and S&P 'BB+' Positive ratings following full repayment of legacy state support and surging profitability (FY25 PAT +32.6% to KZT 268.3bn, ROE 31.61%). 9M26 NII grew +17.4% YoY to KZT 271.1bn, positioning BCC on the cusp of dual IG status."
+    },
+    "positives": [
+      "Rising-star trajectory: Moody's Baa3 Stable & S&P BB+ Positive after clearing legacy state support.",
+      "Exceptional 31.61% ROE and +32.6% FY25 profit growth (KZT 268.3bn); 9M26 NII +17.4% YoY.",
+      "Systemically important private Kazakh franchise with KZT 8.52trn assets."
+    ],
+    "negatives": [
+      "Rapid retail/SME loan expansion risks cyclical seasoning under high NBK base rates.",
+      "Domestic KZT funding and FX/geopolitical spillover from Russia trade corridors.",
+      "High equity-to-asset growth requiring ongoing capital retention."
+    ],
+    "background": {
+      "business_overview": "One of Kazakhstan's top three private universal banks across corporate, SME, and retail.",
+      "asset_perimeter": "KZT 8.52trn assets, KZT 848.8bn equity across Kazakhstan.",
+      "ownership_governance": "Listed on KASE (CCBN); regulated by ARDFM."
+    },
+    "recent_drivers": [
+      "9M26: NII KZT 271.1bn (+17.4% YoY), loan interest income KZT 660.7bn (+24.6% YoY), net non-interest income KZT 95.3bn.",
+      "FY25 Audited: Assets KZT 8.52trn (+20.6%), equity KZT 848.8bn (+33.1%), PAT KZT 268.3bn (+32.6%), ROE 31.61%, ROA 3.15%.",
+      "Ratings: Moody's Baa3 Stable / S&P BB+ Positive (kzAA+); KZ2C00006062 redeemed 28-Oct-26."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited KASE Results & S&P Upgrade Watch",
+        "impact": "Potential S&P upgrade to BBB- IG if capitalization & NPLs hold."
+      },
+      {
+        "date": "2027",
+        "event": "Debut International USD Eurobond Watch",
+        "impact": "Follows peers Halyk & ForteBank into international DCM."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 9M26 Tier 1 / Total CAR and Stage 3 NPL ratio under ARDFM reporting.",
+        "focus_area": "Capital & Quality",
+        "relevance": "S&P IG trigger"
+      },
+      {
+        "question": "Clarify plans for a debut USD Eurobond now that Moody's rates BCC Baa3.",
+        "focus_area": "DCM Plans",
+        "relevance": "CEMBI entry"
+      },
+      {
+        "question": "Detail retail unsecured vs mortgage loan growth split amid NBK macroprudential caps.",
+        "focus_area": "Loan Mix",
+        "relevance": "CoR outlook"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Profitability & Rating",
+      "management_target": "Maintain ROE >25% and achieve S&P IG upgrade",
+      "current_runrate": "FY25 ROE 31.61%, 9M26 NII +17.4%, S&P BB+ Positive",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong NII expansion",
+      "last_guided_source": "BCC 9M26 Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "16:00 Almaty",
+    "ir_webcast_url": "https://www.bcc.kz/en/about/investors/",
+    "days_to_earnings": 103
+  },
+  "management_questions": [
+    {
+      "question": "Confirm 9M26 Tier 1 / Total CAR and Stage 3 NPL ratio under ARDFM reporting.",
+      "focus_area": "Capital & Quality",
+      "relevance": "S&P IG trigger"
+    },
+    {
+      "question": "Clarify plans for a debut USD Eurobond now that Moody's rates BCC Baa3.",
+      "focus_area": "DCM Plans",
+      "relevance": "CEMBI entry"
+    },
+    {
+      "question": "Detail retail unsecured vs mortgage loan growth split amid NBK macroprudential caps.",
+      "focus_area": "Loan Mix",
+      "relevance": "CoR outlook"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Bank CenterCredit (Baa3 / BB+ Pos, FY25 PAT KZT 268.3bn, 9M26 NII +17.4%)",
+      "source": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "FY25 assets KZT 8.52trn, PAT KZT 268.3bn (ROE 31.61%); 9M26 NII +17.4% to KZT 271.1bn; Moody's Baa3 / S&P BB+ Pos."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "bank_centercredit",
+      "sector": "Banks",
+      "topic": "9M26 NII +17.4% & IG Rising-Star Trajectory",
+      "source": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02",
+      "note": "Moody's Baa3 / S&P BB+ Pos; FY25 PAT KZT 268.3bn (31.6% ROE); 9M26 NII KZT 271.1bn (+17.4%)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

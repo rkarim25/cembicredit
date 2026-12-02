@@ -121,7 +121,8 @@
     },
     "recent_drivers": [
       "9M26: Assets NGN 32.20tn, deposits NGN 22.91tn, PBT NGN 911.24bn, PAT NGN 744.45bn.",
-      "Mid-2026: Flagship FirstBank restored CAR to 16.7% (+170bp over 15% CBN threshold); S&P updated CreditWatch Negative assessment."
+      "Mid-2026: Flagship FirstBank restored CAR to 16.7% (+170bp over 15% CBN threshold); S&P updated CreditWatch Negative assessment.",
+      "9M26 assets NGN 32.20tn (+18% YTD), net loans NGN 9.39tn, deposits NGN 22.91tn, NII NGN 1.26tn, PBT NGN 911.24bn, PAT NGN 744.45bn. Flagship FirstBank restored CAR to 16.7% by mid-2026 (~170bp above 15% CBN minimum), prompting S&P CreditWatch resolution."
     ],
     "catalysts": [
       {
@@ -283,6 +284,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch) / B (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch) / B (S&P)",
       "price": null,
       "ytm": null,

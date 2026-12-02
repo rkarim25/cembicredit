@@ -106,7 +106,8 @@
     },
     "recent_drivers": [
       "19-Nov-26: Repaid & delisted $300m 6.75% senior Eurobond (XS2409171225) at maturity.",
-      "9M26 (NGX): Assets NGN 34.96tn, Deposits NGN 28.87tn, Loans NGN 7.44tn, NII NGN 1.19tn, PAT NGN 401.6bn (-25.3% YoY on NGN 272.12bn provisions)."
+      "9M26 (NGX): Assets NGN 34.96tn, Deposits NGN 28.87tn, Loans NGN 7.44tn, NII NGN 1.19tn, PAT NGN 401.6bn (-25.3% YoY on NGN 272.12bn provisions).",
+      "9M26 assets NGN 34.96tn (+5.4% YTD), loans NGN 7.44tn (+6.0% YTD), deposits NGN 28.87tn (core 24.60tn), equity NGN 4.39tn, NII NGN 1.19tn (+2.7% YoY), PBT NGN 502.98bn, PAT NGN 401.60bn (-25.3% YoY as impairments jumped to NGN 272.12bn post-forbearance). Moody's Tier 1 17.2%, Stage 3 ~8.1%."
     ],
     "catalysts": [
       {
@@ -273,6 +274,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
       "price": null,
       "ytm": null,

@@ -150,7 +150,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Revenue SAR 1.76bn (+1.9%), PAT SAR 993.1m: Steady core rental growth post-Mall of Dhahran handover.",
-      "Mid-2026 \u2014 Full Oct-26 Sukuk Redemption & Fitch Outlook to Stable (BB): Eliminated near-term refinancing wall; cleared path to Mar-29."
+      "Mid-2026 \u2014 Full Oct-26 Sukuk Redemption & Fitch Outlook to Stable (BB): Eliminated near-term refinancing wall; cleared path to Mar-29.",
+      "9M26 revenue SAR 1.76bn (+1.9% YoY); net profit SAR 993.1m (vs SAR 1.19bn in 9M25 boosted by insurance gain); fully redeemed Oct-26 $875m sukuk; Fitch revised outlook to Stable (BB)."
     ],
     "catalysts": [
       {
@@ -255,6 +256,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch, 2026) / Ba3",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1399.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch, 2026) / Ba3",
       "price": null,
       "ytm": null,

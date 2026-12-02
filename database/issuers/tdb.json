@@ -100,7 +100,8 @@
     },
     "recent_drivers": [
       "Balance sheet crossed $10bn milestone (from $9.9bn, $7.3bn gross portfolio, $170.5m profit, 35.9% CAR).",
-      "Fitch affirmed TDB at BB Stable (Moody's Ba1, GCR BBB+) noting strong capital & PCS vs sovereign restructurings."
+      "Fitch affirmed TDB at BB Stable (Moody's Ba1, GCR BBB+) noting strong capital & PCS vs sovereign restructurings.",
+      "2025A: Crossed $10bn balance sheet milestone with CAR >30% policy floor (~35%), strong preferred creditor status (PCS), and private-sector Stage 3 NPL ~3.2%."
     ],
     "catalysts": [
       {
@@ -229,6 +230,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
       "price": null,
       "ytm": null,

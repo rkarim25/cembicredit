@@ -135,7 +135,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: Record PBT AED 2,948m (+4.1% YoY), Assets AED 167.9bn: Maintained >21% ROE and 15.53% CAR.",
-      "Jul 2026 \u2014 $600m 6.625% NC6 AT1 Issuance: Smoothly refinanced 2020 $600m AT1 without CET1 dilution."
+      "Jul 2026 \u2014 $600m 6.625% NC6 AT1 Issuance: Smoothly refinanced 2020 $600m AT1 without CET1 dilution.",
+      "9M26 assets AED 167.9bn; pre-tax profit AED 2,948m (+4.1% YoY); ROE >21%; CET1 12.71%, Tier 1 14.39%, CAR 15.53%."
     ],
     "catalysts": [
       {
@@ -240,6 +241,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
       "price": null,
       "ytm": null,

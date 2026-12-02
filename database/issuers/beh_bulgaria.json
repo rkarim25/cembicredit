@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "id": "beh_bulgaria",
+    "name": "Bulgarian Energy Holding EAD (BEH)",
+    "ticker": "BULENR",
+    "country": "Bulgaria",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+    "tier": "BB",
+    "benchmark_bond": "BEH €800m Senior Unsecured Eurobond (Euronext Dublin)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bulgarian_Energy_Holding_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-81b4-8fd3-e6324b2a7d3d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bulgarian_Energy_Holding_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "BEH FY25 Disclosures / Fitch & Moody's Credit Opinions",
+      "observations": "100% Bulgarian state-owned integrated nuclear (Kozloduy), hydro (NEK), and gas transmission (Bulgartransgaz) utility; solid FY25 results despite SESF fund contributions; Fitch BB+ Positive (SCP bb) / Moody's Ba1 Stable (BCA ba3)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BEH €800m 5-Year Senior Unsecured Eurobond (Euronext Dublin)",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 870.0,
+      "coupon": "Fixed",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Flagship CEE quasi-sovereign utility Eurobond; major maturity wall centered ~2028"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 50.0,
+    "2027": 100.0,
+    "2028": 870.0,
+    "2029": 100.0,
+    "2030_plus": 150.0,
+    "total_outstanding_usd_m": 1270.0,
+    "source": "BEH & Fitch Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Eurobond leverage & interest coverage incurrence covenants",
+    "restricted_payments_covenant": "High state dividend payouts & SESF energy security fund levies monitored by Fitch",
+    "change_of_control_put": "100% Republic of Bulgaria ownership (Fitch +1 notch uplift; +2 on sovereign upgrade)",
+    "negative_pledge": "Standard GRE Eurobond negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "BEH Subsidiary Bank & EIB Infrastructure Facilities",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 400.0,
+    "drawn_margin": "EURIBOR + 165 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "EIB & CEE Commercial Banks",
+    "rcf_financial_covenants": "Consolidated Net Leverage limits"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.5,
+    "restructuring_framework": "Bulgarian Energy & Insolvency Law",
+    "thesis": "100% state-owned monopoly across Kozloduy nuclear, hydro, and gas grid anchors Fitch BB+ Positive / Moody's Ba1."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Rising-Star Bulgarian State Utility (Fitch BB+ Positive, Euro Adoption Catalyst)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% state-owned Bulgarian Energy Holding sits one notch below investment grade at Fitch 'BB+' Positive (SCP 'bb') and Moody's 'Ba1' Stable (BCA 'ba3'). Fitch notes an eventual upgrade of Bulgaria (BBB+) would trigger a two-notch GRE uplift pulling BEH into IG ('BBB-'), though heavy state dividends, SESF levies, and new nuclear capex warrant monitoring."
+    },
+    "positives": [
+      "100% ownership by Republic of Bulgaria (BBB+) with clear IG rising-star catalyst on sovereign upgrade.",
+      "Low-carbon Kozloduy nuclear & hydro generation plus regulated gas/power transmission monopolies.",
+      "Manageable near-term debt maturities ahead of 2028 Eurobond block."
+    ],
+    "negatives": [
+      "High state dividend extractions and Security of the Electricity System Fund (SESF) earnings caps.",
+      "Large medium-term capex for new nuclear units and Vertical Gas Corridor infrastructure.",
+      "Gas transit uncertainty under EU bans on Russian pipeline gas and postponed retail power liberalization."
+    ],
+    "background": {
+      "business_overview": "100% state-owned Bulgarian integrated electricity generation (nuclear/hydro/thermal) and gas/power grid holding.",
+      "asset_perimeter": "Kozloduy NPP, NEK, Bulgartransgaz, Bulgargaz, ESO, Maritsa East 2.",
+      "ownership_governance": "100% owned by Republic of Bulgaria (Ministry of Energy); Eurobonds listed on Euronext Dublin."
+    },
+    "recent_drivers": [
+      "Fitch affirmed 'BB+' and revised outlook to Positive (SCP 'bb'); two-notch uplift possible to 'BBB-' on Bulgarian sovereign upgrade.",
+      "Moody's maintains 'Ba1' Stable (BCA 'ba3' + 2 notches state support) citing low-carbon nuclear/hydro mix.",
+      "Regulatory watch: Postponed retail electricity market liberalization, SESF fund levies, and Euro integration transition."
+    ],
+    "catalysts": [
+      {
+        "date": "1H-27",
+        "event": "Bulgaria Sovereign Rating & Eurozone Review",
+        "impact": "Direct trigger for Fitch two-notch GRE uplift of BEH to BBB- IG."
+      },
+      {
+        "date": "2027",
+        "event": "FY2026 Audited IFRS Report & New Nuclear Capex Plan",
+        "impact": "Clarifies state dividend burden and capex funding."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify FY25/FY26 revenue, EBITDA, cash, and gross debt in EUR post Euro-area accounting transition.",
+        "focus_area": "Financials",
+        "relevance": "Leverage baseline"
+      },
+      {
+        "question": "Detail Kozloduy Units 7-8 new nuclear capex schedule and state equity/guarantee backing.",
+        "focus_area": "Capex",
+        "relevance": "FCF burn"
+      },
+      {
+        "question": "Assess Bulgartransgaz transit revenue resilience post EU Russian gas bans.",
+        "focus_area": "Gas Transit",
+        "relevance": "EBITDA stability"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "IG Rating & Regulated Stability",
+      "management_target": "Maintain standalone bb/ba3 profile & fund grid/nuclear transition",
+      "current_runrate": "Fitch BB+ Positive / Moody's Ba1 Stable",
+      "tracking_status": "On Track",
+      "variance_analysis": "Sovereign upgrade provides direct IG catalyst",
+      "last_guided_source": "Fitch & Moody's Reports",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-30",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "11:00 Sofia",
+    "ir_webcast_url": "https://www.bgenh.com/en/page/103/Financial-Reports.html",
+    "days_to_earnings": 149
+  },
+  "management_questions": [
+    {
+      "question": "Quantify FY25/FY26 revenue, EBITDA, cash, and gross debt in EUR post Euro-area accounting transition.",
+      "focus_area": "Financials",
+      "relevance": "Leverage baseline"
+    },
+    {
+      "question": "Detail Kozloduy Units 7-8 new nuclear capex schedule and state equity/guarantee backing.",
+      "focus_area": "Capex",
+      "relevance": "FCF burn"
+    },
+    {
+      "question": "Assess Bulgartransgaz transit revenue resilience post EU Russian gas bans.",
+      "focus_area": "Gas Transit",
+      "relevance": "EBITDA stability"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Bulgarian Energy Holding (Fitch BB+ Positive, Moody's Ba1, IG Rising-Star)",
+      "source": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "100% Bulgarian state utility; Fitch BB+ Positive (IG catalyst on sovereign upgrade), Moody's Ba1 Stable; €800m 5Y Eurobond."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "beh_bulgaria",
+      "sector": "Utilities",
+      "topic": "Fitch BB+ Positive & IG Rising-Star Catalyst",
+      "source": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02",
+      "note": "Fitch BB+ Positive (SCP bb, +2 uplift to BBB- on sovereign upgrade) / Moody's Ba1 Stable; €800m Eurobond."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

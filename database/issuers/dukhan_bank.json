@@ -123,7 +123,9 @@
       "ownership_governance": "Listed on Qatar Stock Exchange (DUBK) with QIA / Qatar sovereign-related entity stakes."
     },
     "recent_drivers": [
-      "9M26 QSE Results: Assets QAR 126.8bn, financing QAR 94.0bn (+4.5%), PAT QAR 1.192bn, CAR up to 19.1%, NPF down to 3.8%."
+      "9M26 QSE Results: Assets QAR 126.8bn, financing QAR 94.0bn (+4.5%), PAT QAR 1.192bn, CAR up to 19.1%, NPF down to 3.8%.",
+      "9M26 assets QAR 126.8bn (+2.4% YTD), financing assets QAR 94.0bn (+4.5% YTD), net banking income QAR 2.26bn (+6.0% YoY), net profit QAR 1.192bn (+0.1% YoY); CAR strengthened to 19.1%, NPF ratio improved to 3.8%.",
+      "2025A: FY25 net profit QAR 1.41bn ($388m, +5% YoY); CAR 18.2%, NPF/NPL 4.2%."
     ],
     "catalysts": [
       {
@@ -213,6 +215,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
       "price": null,
       "ytm": null,

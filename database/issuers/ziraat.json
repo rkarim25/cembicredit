@@ -135,7 +135,8 @@
     },
     "recent_drivers": [
       "Nov-26 (9M26): Total assets hit TRY 10.1tn, cash loans TRY 5.5tn, NI TRY 124.5bn, NPL 2.0%.",
-      "2025A: FY25 cash loans TRY 4.2tn (~50% of assets), securities TRY 2.0tn, CAR 18.6% (supported by $600m AT1), cash NPL 1.7%."
+      "2025A: FY25 cash loans TRY 4.2tn (~50% of assets), securities TRY 2.0tn, CAR 18.6% (supported by $600m AT1), cash NPL 1.7%.",
+      "9M26: First Turkish bank to surpass TRY 10.1tn total assets in 9M26; cash loans TRY 5.5tn (+non-cash TRY 2.2tn), 9M26 net profit TRY 124.5bn, NPL 2.0% (vs ~3% sector avg)."
     ],
     "catalysts": [
       {
@@ -295,6 +296,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- (Fitch) / Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- (Fitch) / Ba3 (Moody's)",
       "price": null,
       "ytm": null,

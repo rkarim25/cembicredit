@@ -46,7 +46,8 @@
       "fcf": -4179.6,
       "observations": {
         "notes": "FY25 proforma rev TRY 243,847.1m (+2.5%), BNRI EBITDA TRY 40,509.5m (16.6% margin), FCF -TRY 4,179.6m on heavy capex & interest."
-      }
+      },
+      "calculated_ebitda": 40509.5
     },
     {
       "period": "9M26",
@@ -112,7 +113,8 @@
     },
     "recent_drivers": [
       "Nov-26: Fitch affirmed BB / Negative Outlook, projecting ~4.7x YE26 gross leverage; 9M26 Turkish beer volume -15% YoY.",
-      "2025A: FY25 proforma rev TRY 243,847.1m (+2.5%), BNRI EBITDA TRY 40,509.5m (16.6% margin), FCF -TRY 4,179.6m on heavy capex & interest."
+      "2025A: FY25 proforma rev TRY 243,847.1m (+2.5%), BNRI EBITDA TRY 40,509.5m (16.6% margin), FCF -TRY 4,179.6m on heavy capex & interest.",
+      "9M26 domestic beer volumes fell ~15% YoY amid Turkish inflation; Fitch affirmed BB with Negative Outlook in Nov-26 forecasting YE26 gross leverage ~4.7x."
     ],
     "catalysts": [
       {
@@ -272,6 +274,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Negative (Fitch, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Negative (Fitch, Nov-26)",
       "price": null,
       "ytm": null,

@@ -34,7 +34,8 @@
       "ebitda_margin_pct": 92.4,
       "observations": {
         "notes": "FY24 operating rev $260.4m, Adjusted EBITDA $240.5m."
-      }
+      },
+      "calculated_ebitda": 240.5
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_leverage": 5.78,
       "observations": {
         "notes": "FY25 operating rev $393.5m (+51% YoY), Adj EBITDA $264.6m, NI $65.7m, cash ~$1.2bn, contractual debt $2.73bn, net debt ~$1.53bn. Issued $500m 7.50% Oct-30 (USG4023LAD31) & Dec-31 (USG4023LAE14) senior notes."
-      }
+      },
+      "calculated_ebitda": 264.6
     },
     {
       "period": "Q326",
@@ -656,6 +658,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ (S&P)",
+      "price": 99.5,
+      "ytm": 7.85,
+      "spread_bp": 420,
+      "net_leverage": null,
+      "ebitda": 240.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ (S&P)",
       "price": 99.5,
       "ytm": 7.85,

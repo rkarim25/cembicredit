@@ -41,7 +41,8 @@
       "net_leverage": 1.23,
       "observations": {
         "notes": "FY24 turnover R275.1bn, Adj EBITDA R60.0bn, capex R30.2bn, cash R47.6bn, net debt ex-leases $4.11bn (R73.7bn)."
-      }
+      },
+      "calculated_ebitda": 60012.0
     },
     {
       "period": "2025A",
@@ -57,7 +58,8 @@
       "fcf": 12500.0,
       "observations": {
         "notes": "FY25 turnover R249.1bn, Adj EBITDA R51.8bn, CFO R47.8bn, capex R25.4bn, net debt ex-leases $3.7bn."
-      }
+      },
+      "calculated_ebitda": 51800.0
     },
     {
       "period": "FY26",
@@ -76,7 +78,8 @@
       "net_leverage": 0.96,
       "observations": {
         "notes": "FY26 (Jun-26) turnover R272.1bn (+9% YoY), Adj EBITDA R60.7bn (+17% YoY), capex R20.9bn (-18% YoY), CFO R42.0bn, FCF R11.9bn, cash R43.3bn, net debt ex-leases down 11% to $3.3bn (~R58.5bn)."
-      }
+      },
+      "calculated_ebitda": 60700.0
     }
   ],
   "supplementary_data": {
@@ -1090,6 +1093,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+      "price": 98.4,
+      "ytm": 7.85,
+      "spread_bp": 365,
+      "net_leverage": 1.23,
+      "ebitda": 60012.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
       "price": 98.4,
       "ytm": 7.85,

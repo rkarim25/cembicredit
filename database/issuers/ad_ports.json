@@ -36,7 +36,8 @@
       "net_profit": 2070.0,
       "observations": {
         "notes": "FY25 rev AED 20.77bn (+20% YoY), EBITDA AED 5.11bn (+13% YoY), NPAT AED 2.07bn (+16% YoY)."
-      }
+      },
+      "calculated_ebitda": 5110.0
     },
     {
       "period": "9M26",
@@ -107,7 +108,8 @@
     },
     "recent_drivers": [
       "Nov-26 (Q3/9M26): Q3 rev AED 7.99bn (+48%), Q3 EBITDA AED 1.97bn (+63%), 9M NPAT AED 2.46bn, net debt AED 23.95bn (3.5x).",
-      "Oct-26: Completed acquisition of Brazil's CLI Group."
+      "Oct-26: Completed acquisition of Brazil's CLI Group.",
+      "9M26 revenue surged +41% YoY to AED 20.83bn; 9M26 EBITDA jumped +49% YoY to AED 5.22bn (25.1% margin; Q3 rev AED 7.99bn +48%, Q3 EBITDA AED 1.97bn +63%)."
     ],
     "catalysts": [
       {
@@ -267,6 +269,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- (Fitch) / A1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- (Fitch) / A1 (Moody's)",
       "price": null,
       "ytm": null,

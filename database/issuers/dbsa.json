@@ -105,7 +105,9 @@
       "ownership_governance": "Rated Ba2 / BB- (Aligned with South Africa Sovereign); disclosures sourced from DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30."
     },
     "recent_drivers": [
-      "2026 \u2014 FY26 Audited Results: PAT ZAR 7.8bn (+47% YoY), Assets +7.8%, CIR 20.3%: Best profitability & efficiency print among SA state financial entities."
+      "2026 \u2014 FY26 Audited Results: PAT ZAR 7.8bn (+47% YoY), Assets +7.8%, CIR 20.3%: Best profitability & efficiency print among SA state financial entities.",
+      "FY26 (YE Mar-26) net profit jumped +47% YoY to ZAR 7.8bn (sustainable earnings ZAR 7.4bn); total assets grew +7.8% YoY; cost-to-income improved to 20.3%.",
+      "2025A: FY25 (YE Mar-25) net profit ZAR 5.3bn; sustainable earnings ZAR 5.1bn; cost-to-income ratio 22.0%."
     ],
     "catalysts": [
       {
@@ -210,6 +212,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
       "price": null,
       "ytm": null,

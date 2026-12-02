@@ -38,7 +38,8 @@
       "net_leverage": 0.58,
       "observations": {
         "notes": "FY24 rev KZT 8,330bn ($17.75bn), EBITDA KZT 2,001bn ($4.26bn), FCF KZT 1,199bn ($2.56bn), net debt KZT 1,163bn ($2.21bn)."
-      }
+      },
+      "calculated_ebitda": 2001000.0
     },
     {
       "period": "2025A",
@@ -55,7 +56,8 @@
       "net_leverage": 0.14,
       "observations": {
         "notes": "FY25 rev KZT 9,371bn ($17.98bn), Adj EBITDA KZT 2,598bn ($4.98bn; rep KZT 2,393bn), cash capex KZT 668bn ($1.28bn), gross debt KZT 3,522bn ($6.97bn), net debt KZT 375bn ($742m, 0.14x)."
-      }
+      },
+      "calculated_ebitda": 2598000.0
     },
     {
       "period": "H126",
@@ -72,7 +74,8 @@
       "net_leverage": 0.3,
       "observations": {
         "notes": "H126 rev KZT 5,568bn ($11.45bn), EBITDA KZT 1,655bn ($3.41bn; Adj KZT 1,619bn), cash capex KZT 422bn ($868m), gross debt KZT 3,411bn ($7.10bn), net debt KZT 983bn ($2.05bn). KMG International 9M26 EBITDA $469m, NPAT $269m."
-      }
+      },
+      "calculated_ebitda": 1655000.0
     }
   ],
   "supplementary_data": {
@@ -1079,6 +1082,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
+      "price": 88.5,
+      "ytm": 6.75,
+      "spread_bp": 270,
+      "net_leverage": 0.58,
+      "ebitda": 2001000.0,
+      "fcf": 1199000.0,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
       "price": 88.5,
       "ytm": 6.75,

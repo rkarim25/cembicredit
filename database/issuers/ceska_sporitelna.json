@@ -1,0 +1,225 @@
+{
+  "metadata": {
+    "id": "ceska_sporitelna",
+    "name": "Česká spořitelna, a.s.",
+    "ticker": "CSAS",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A+ / A1 (Erste Group Core Subsidiary)",
+    "tier": "A",
+    "benchmark_bond": "Česká spořitelna 5.737% Fix-to-Float Mar-2028 (XS2676413235) / Covered Curve",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ceska_Sporitelna_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8107-b3c3-cc643f80ef91",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ceska_Sporitelna_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "CZK",
+    "provenance": "Česká spořitelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "CZK",
+      "source": "Česká spořitelna FY25 Audited Annual Report",
+      "assets": 2040000.0,
+      "ppop": 33900.0,
+      "net_profit": 27800.0,
+      "car_pct": 20.5,
+      "observations": "FY25 assets CZK 2.04trn (~€80.7bn), operating result CZK 33.9bn, PAT CZK 27.8bn (~€1.04bn), unconsolidated CAR 20.5%, mortgage book >CZK 500bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "CZK",
+      "source": "Česká spořitelna 9M 2026 IFRS Results",
+      "ppop": 28200.0,
+      "net_profit": 22200.0,
+      "observations": "9M26 operating profit CZK 28.2bn (+13.8% YoY), PAT CZK 22.2bn (+16.7% YoY)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Česká spořitelna 5.737% Fix-to-Float Senior Notes due Mar 2028 (XS2676413235)",
+      "instrument_type": "Senior Preferred / MREL",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "5.737%",
+      "maturity": "2028-03-08",
+      "seniority": "Senior Preferred",
+      "governing_law": "Austrian / English Law",
+      "observation": "MREL-eligible EUR benchmark under Vienna listing"
+    },
+    {
+      "tranche_name": "Česká spořitelna EUR Covered Bonds (2026 Issues: XS3379780615, XS3539497993)",
+      "instrument_type": "Covered Bonds",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 2000.0,
+      "coupon": "Fixed",
+      "maturity": "2031-12-31",
+      "seniority": "Secured Covered",
+      "governing_law": "Czech Law",
+      "observation": "Multiple May–Oct 2026 covered bond tranches backed by prime Czech mortgages"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 400.0,
+    "2028": 540.0,
+    "2029": 600.0,
+    "2030_plus": 1000.0,
+    "total_outstanding_usd_m": 2540.0,
+    "source": "Česká spořitelna EMTN & Covered Bond Disclosures"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "CNB Basel III & Erste Group MREL Single-Point-of-Entry/MPE framework",
+    "total_car_floor": "Unconsolidated CAR 20.5% at FY25 well above CNB O-SII requirement",
+    "at1_loss_absorption": "BRRD / Czech resolution framework with large MREL buffer",
+    "liquidity_ratios": "Dominant ~24% Czech retail deposit market share"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CNB Repo & Erste Group Parent Liquidity Lines",
+    "total_committed_capacity_usd_m": 3000.0,
+    "drawn_amount_usd_m": 500.0,
+    "undrawn_available_usd_m": 2500.0,
+    "drawn_margin": "PRIBOR / EURIBOR + 45 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "CNB & Erste Group",
+    "rcf_financial_covenants": "CNB CAR/MREL compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Czech Banking Champion (CZK 2.04trn Assets, 9M26 PAT +16.7%, CAR 20.5%)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Česká spořitelna (Czech Republic's largest bank by assets at CZK 2.04trn / €80.7bn and core subsidiary of Erste Group) grew 9M26 net profit +16.7% YoY to CZK 22.2bn (op profit +13.8% to CZK 28.2bn). A 20.5% CAR and ~24% retail deposit share underpin elite CEE bank credit quality."
+    },
+    "positives": [
+      "Largest Czech bank (CZK 2.04trn assets, ~24% retail deposit share) with 9M26 PAT +16.7% YoY.",
+      "Strong 20.5% CAR and prime Czech mortgage collateral backing covered bond curve.",
+      "Strategic ownership by Erste Group Bank."
+    ],
+    "negatives": [
+      "Czech windfall/bank tax and CNB rate-cut cycle normalizing NII.",
+      "Concentrated domestic Czech macro and commercial real estate exposure.",
+      "Heavy EUR covered & MREL issuance cadence in 2026."
+    ],
+    "background": {
+      "business_overview": "Largest retail, SME, and corporate bank in the Czech Republic.",
+      "asset_perimeter": "CZK 2.04trn (~€80.7bn) assets; >CZK 500bn mortgage portfolio.",
+      "ownership_governance": "100% subsidiary of Erste Group Bank AG; regulated by Czech National Bank (CNB)."
+    },
+    "recent_drivers": [
+      "9M26 IFRS: Operating profit CZK 28.2bn (+13.8% YoY), net profit CZK 22.2bn (+16.7% YoY).",
+      "May–Oct 2026: Active EUR covered bond issuance (XS3379780615, XS3487878293, XS3498880254, XS3539497993).",
+      "FY25 Audited: Assets CZK 2.04trn, operating profit CZK 33.9bn, PAT CZK 27.8bn, CAR 20.5%."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY2026 Audited Erste / CSAS Results",
+        "impact": "Confirms full-year CAR, NPL ratio, and MREL stack."
+      },
+      {
+        "date": "2027",
+        "event": "CNB Monetary Policy & Covered Bond Issuance",
+        "impact": "Tracks NII sensitivity and EUR wholesale spreads."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 9M26 CET1, Total CAR, and MREL TREA ratio vs CNB binding requirements.",
+        "focus_area": "Capital & MREL",
+        "relevance": "Loss absorption"
+      },
+      {
+        "question": "Detail Stage 3 NPL ratio and commercial real estate provisioning trends at 9M26.",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost"
+      },
+      {
+        "question": "Outline 2027 EUR MREL vs covered bond wholesale issuance budget.",
+        "focus_area": "Supply",
+        "relevance": "Bond spreads"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Profitability & Capital",
+      "management_target": "Sustain double-digit operating profit growth and CAR >19%",
+      "current_runrate": "9M26 op profit +13.8%, PAT +16.7%, FY25 CAR 20.5%",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Strong fee and NII momentum",
+      "last_guided_source": "CSAS 9M26 IFRS",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "10:00 Prague",
+    "ir_webcast_url": "https://www.csas.cz/en/about-us/investor-relations",
+    "days_to_earnings": 86
+  },
+  "management_questions": [
+    {
+      "question": "Confirm 9M26 CET1, Total CAR, and MREL TREA ratio vs CNB binding requirements.",
+      "focus_area": "Capital & MREL",
+      "relevance": "Loss absorption"
+    },
+    {
+      "question": "Detail Stage 3 NPL ratio and commercial real estate provisioning trends at 9M26.",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit cost"
+    },
+    {
+      "question": "Outline 2027 EUR MREL vs covered bond wholesale issuance budget.",
+      "focus_area": "Supply",
+      "relevance": "Bond spreads"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Česká spořitelna (CZK 2.04trn Assets, 9M26 PAT +16.7%, CAR 20.5%)",
+      "source": "Česká spořitelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 op profit CZK 28.2bn (+13.8%), PAT CZK 22.2bn (+16.7%); FY25 assets CZK 2.04trn, CAR 20.5%."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ceska_sporitelna",
+      "sector": "Banks",
+      "topic": "9M26 PAT +16.7% & EUR Covered Issuance",
+      "source": "Česká spořitelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02",
+      "note": "9M26 op profit CZK 28.2bn (+13.8%), PAT CZK 22.2bn (+16.7%); FY25 CAR 20.5%; active 2026 EUR covered bonds."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "A+ / A1 (Erste Group Core Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

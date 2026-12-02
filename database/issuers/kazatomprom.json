@@ -113,7 +113,9 @@
       "ownership_governance": "75% owned by Samruk-Kazyna; dual-listed on LSE and AIX."
     },
     "recent_drivers": [
-      "FY25 Audited & Mid-26 Debt Paydown: Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 139-157bn; $100m bond repaid mid-26."
+      "FY25 Audited & Mid-26 Debt Paydown: Adj. EBITDA KZT 1,133bn (62.8% margin), net cash KZT 139-157bn; $100m bond repaid mid-26.",
+      "2025A: FY25 rev KZT 1,803bn (~$3.45bn), Adj. EBITDA KZT 1,133bn (~$2.17bn, 62.8% margin), attrib. net profit KZT 545bn ($1.09bn); cash KZT 347-360bn vs total debt KZT 203-207bn (net cash KZT 139-157bn); repaid $100m bond mid-2026; strict <1.0x net leverage policy.",
+      "2024A: FY24 consolidated revenue KZT 1,813bn (~1% above FY25 on higher EUP deliveries)."
     ],
     "catalysts": [
       {
@@ -203,6 +205,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

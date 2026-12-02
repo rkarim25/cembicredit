@@ -4,16 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/firstrand.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- FIRSTR 6.25% 2028: price 98.8, YTM 6.75%, spread 270bp (as of 2026-11-23).
+- FIRSTR 6.25% 2028: price 98.8, YTM 6.75%, spread 270bp (as of 2026-12-02).
 - Rating as recorded: Ba2 / BB-.
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2022A |  | 4402.0 |  | 17.1 | 4.1 |
-| 2023A |  | 4760.3 |  | 17.1 | 4.1 |
-| 2024A |  | 5092.2 |  | 17.1 | 4.1 |
+| 2025A |  |  | 14.0 | 17.1 | 4.7 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=firstrand) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/firstrand.json)
 <!-- auto-data-end -->

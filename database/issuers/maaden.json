@@ -37,7 +37,8 @@
       "net_leverage": 1.8,
       "observations": {
         "revenue": "FY24 revenue SAR 32.55bn ($8.68bn, +11% YoY); EBITDA SAR 9.29bn ($2.48bn); Net Debt/EBITDA ~1.8x."
-      }
+      },
+      "calculated_ebitda": 2477.3
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_leverage": 1.5,
       "observations": {
         "revenue": "FY25 revenue SAR 38.58bn ($10.29bn, +19% YoY), EBITDA SAR 16.2bn ($4.32bn), Net Profit SAR 7.35bn (+156% YoY), Net Leverage 1.5x."
-      }
+      },
+      "calculated_ebitda": 4320.0
     },
     {
       "period": "9M26",
@@ -65,7 +67,8 @@
       "observations": {
         "revenue": "9M26 revenue SAR 30.87bn ($8.23bn, +10.5% YoY); Q3 revenue SAR 11.1bn ($2.96bn, +11% YoY).",
         "ebitda": "Q3 EBITDA SAR 3.3bn ($0.88bn, -24% YoY) on elevated sulfur raw material costs and phosphate logistics; Net Debt/EBITDA ~1.4x."
-      }
+      },
+      "calculated_ebitda": 2640.0
     }
   ],
   "capital_structure_tranches": [
@@ -153,7 +156,8 @@
     },
     "recent_drivers": [
       "09-Nov-26 (Q3/9M 2026): Q3 rev SAR 11.1bn (+11% YoY), Q3 EBITDA SAR 3.3bn (-24% YoY), 9M rev SAR 30.87bn (+10.5% YoY), net leverage ~1.4x.",
-      "Mid-2026: Fitch reaffirmed BBB+ Stable (SCP bbb-); closed $1bn inaugural international term loan & RCF."
+      "Mid-2026: Fitch reaffirmed BBB+ Stable (SCP bbb-); closed $1bn inaugural international term loan & RCF.",
+      "9M26: revenue: 9M26 revenue SAR 30.87bn ($8.23bn, +10.5% YoY); Q3 revenue SAR 11.1bn ($2.96bn, +11% YoY). ebitda: Q3 EBITDA SAR 3.3bn ($0.88bn, -24% YoY) on elevated sulfur raw material costs and phosphate logistics; Net Debt/EBITDA ~1.4x."
     ],
     "catalysts": [
       {
@@ -365,6 +369,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa1 / BBB+",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.8,
+      "ebitda": 2477.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa1 / BBB+",
       "price": null,
       "ytm": null,

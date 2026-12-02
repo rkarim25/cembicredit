@@ -45,7 +45,8 @@
       "gross_debt": 1150.0,
       "observations": {
         "notes": "Q126 revenue $164m impacted by 33-day security shutdown (Operation Roaring Lion); Q326 rebounded to record volumes with 100% project EBITDA $260.6m and avg realized price >$6.39/MMbtu post-3rd Gathering Line & Ashdod-Ashkelon looping."
-      }
+      },
+      "calculated_ebitda": 260.6
     }
   ],
   "capital_structure_tranches": [
@@ -108,7 +109,8 @@
     },
     "recent_drivers": [
       "Q326: Record gas output with 100% project EBITDA $260.6m at >$6.39/MMbtu after Q126 33-day shutdown.",
-      "Jun-27 $600m bullet approaching within 7 months; Fitch 'BB' affirms DSCR resilience."
+      "Jun-27 $600m bullet approaching within 7 months; Fitch 'BB' affirms DSCR resilience.",
+      "9M26: Q126 revenue $164m impacted by 33-day security shutdown (Operation Roaring Lion); Q326 rebounded to record volumes with 100% project EBITDA $260.6m and avg realized price >$6.39/MMbtu post-3rd Gathering Line & Ashdod-Ashkelon looping."
     ],
     "catalysts": [
       {
@@ -250,6 +252,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB (Fitch) / Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB (Fitch) / Ba3 (Moody's)",
       "price": null,
       "ytm": null,

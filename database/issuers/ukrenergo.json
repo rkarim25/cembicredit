@@ -32,7 +32,8 @@
       "ebitda": -500.0,
       "observations": {
         "notes": "FY24 EBITDA -UAH 0.5bn on wartime grid damage and balancing market receivables; suspended coupons on $825m state-guaranteed Eurobond."
-      }
+      },
+      "calculated_ebitda": -500.0
     },
     {
       "period": "2025A",
@@ -43,7 +44,8 @@
       "reported_ebitda": 8400.0,
       "observations": {
         "notes": "FY25 EBITDA UAH 8.4bn per Fitch Ratings; Fitch projects FY26 EBITDA ~UAH 4.0bn due to grid attacks & balancing deficits before recovery."
-      }
+      },
+      "calculated_ebitda": 8400.0
     }
   ],
   "capital_structure_tranches": [
@@ -118,7 +120,8 @@
     },
     "recent_drivers": [
       "Oct-26: Closed $825m green bond debt-for-energy swap via Mavka Finance DAC (XS3450183101 & XS3526064210); Fitch upgraded to CCC.",
-      "2024A: FY24 EBITDA -UAH 0.5bn on wartime grid damage and balancing market receivables; suspended coupons on $825m state-guaranteed Eurobond."
+      "2024A: FY24 EBITDA -UAH 0.5bn on wartime grid damage and balancing market receivables; suspended coupons on $825m state-guaranteed Eurobond.",
+      "2025A: FY25 EBITDA UAH 8.4bn per Fitch Ratings; Fitch projects FY26 EBITDA ~UAH 4.0bn due to grid attacks & balancing deficits before recovery."
     ],
     "catalysts": [
       {
@@ -285,6 +288,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": -500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "CCC (Fitch upgrade from RD, Nov-26)",
       "price": null,
       "ytm": null,

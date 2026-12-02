@@ -118,7 +118,8 @@
     },
     "recent_drivers": [
       "9M26: CAR 18.9% (+100bps), CET1 12.8%, NPAT QAR 1.53bn, NPL 5.8%.",
-      "2025A: FY25 assets QAR 192.9bn (+16.4% YoY), NPAT QAR 2,204.9m (after Pillar Two tax & Alternatif Bank IAS 29), CET1 12.3%, CAR 17.6%."
+      "2025A: FY25 assets QAR 192.9bn (+16.4% YoY), NPAT QAR 2,204.9m (after Pillar Two tax & Alternatif Bank IAS 29), CET1 12.3%, CAR 17.6%.",
+      "9M26 NPAT QAR 1.53bn (QAR 1.644bn pre-Pillar Two tax), assets QAR 183.6bn (-4.4% YoY), CET1 rose to 12.8%, CAR strengthened to 18.9% (vs 17.9%), NPL 5.8% (56.9% Stage 3 coverage)."
     ],
     "catalysts": [
       {
@@ -265,6 +266,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
       "price": null,
       "ytm": null,

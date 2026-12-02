@@ -104,7 +104,8 @@
     },
     "recent_drivers": [
       "9M26 (NGX): Assets NGN 34.39tn (+9.3% YTD), Deposits NGN 27.11tn (+11.4%), Loans NGN 11.64tn (+11.4%), NII NGN 1.93tn, PAT NGN 675.83bn, impairments -70.5% to NGN 230.77bn, equity NGN 5.07tn.",
-      "2026: Fitch affirmed B Stable (AA(nga)); Moody's affirmed B3 Stable (~3.8% post-forbearance NPL, ~26% TCE/RWA)."
+      "2026: Fitch affirmed B Stable (AA(nga)); Moody's affirmed B3 Stable (~3.8% post-forbearance NPL, ~26% TCE/RWA).",
+      "9M26 assets NGN 34.39tn (+9.3% YTD), loans NGN 11.64tn (+11.4% YTD), deposits NGN 27.11tn (+11.4% YTD), equity NGN 5.07tn, NII NGN 1.93tn, PBT NGN 928.79bn, PAT NGN 675.83bn (-12% YoY on lower FX trading gains, partially offset by 70.5% drop in impairments to NGN 230.77bn). ROE ~23%, TCE/RWA ~26%, post-forbearance NPL "
     ],
     "catalysts": [
       {
@@ -271,6 +272,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
       "price": null,
       "ytm": null,

@@ -98,7 +98,8 @@
     },
     "recent_drivers": [
       "2025/2026: Impact Report confirmed >AED 500bn ($136bn) AUM and 13.5% share of Dubai GDP; listed REIT/TECOM leasing portfolios posting double-digit growth.",
-      "2024A: Group contributed ~13.5% to Dubai nominal GDP; Dubai Residential REIT maintained ~3% Net LTV and ~74%-75% EBITDA margin."
+      "2024A: Group contributed ~13.5% to Dubai nominal GDP; Dubai Residential REIT maintained ~3% Net LTV and ~74%-75% EBITDA margin.",
+      "2025A: Manages >AED 500bn ($136bn) diversified asset portfolio across 10 sectors; accounted for 13.5% of Dubai GDP in 2025. Consolidated group P&L private; listed subsidiaries (TECOM, Dubai Residential REIT) report ~75% leasing EBITDA margins."
     ],
     "catalysts": [
       {
@@ -258,6 +259,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
       "price": null,
       "ytm": null,

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "ronesans",
-    "name": "Rönesans Holding A.Ş.",
+    "name": "R\u00f6nesans Holding A.\u015e.",
     "ticker": "RONES",
     "country": "Turkey",
     "region": "Turkey",
@@ -9,7 +9,7 @@
     "type": "corporate",
     "rating": "B+ Stable (Fitch RR4 / S&P)",
     "tier": "B",
-    "benchmark_bond": "Rönesans $425m 8.500% Oct-29 Senior Guaranteed Sustainable Notes",
+    "benchmark_bond": "R\u00f6nesans $425m 8.500% Oct-29 Senior Guaranteed Sustainable Notes",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -19,14 +19,14 @@
     "last_updated": "2026-12-01",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "TRY",
-    "provenance": "Rönesans FY25 Audited Disclosures, Euronext $425m Bond Tap & S&P/Fitch B+ Reviews (2026), read 2026-12-01; quotes await [BBG]"
+    "provenance": "R\u00f6nesans FY25 Audited Disclosures, Euronext $425m Bond Tap & S&P/Fitch B+ Reviews (2026), read 2026-12-01; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Rönesans FY24 Disclosures / S&P B+ Review",
+      "source": "R\u00f6nesans FY24 Disclosures / S&P B+ Review",
       "calculated_ebitda": 17900.0,
       "reported_ebitda": 17900.0,
       "ebitda": 17900.0,
@@ -37,7 +37,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Rönesans FY25 Disclosures & S&P/Fitch B+ Reviews",
+      "source": "R\u00f6nesans FY25 Disclosures & S&P/Fitch B+ Reviews",
       "calculated_ebitda": 36300.0,
       "reported_ebitda": 36300.0,
       "ebitda": 36300.0,
@@ -47,7 +47,7 @@
   ],
   "capital_structure_tranches": [
     {
-      "tranche_name": "Rönesans $425m 8.500% Senior Guaranteed Sustainable Notes due Oct-29",
+      "tranche_name": "R\u00f6nesans $425m 8.500% Senior Guaranteed Sustainable Notes due Oct-29",
       "instrument_type": "Senior Guaranteed Eurobond",
       "currency": "USD",
       "amount_outstanding_usd_m": 425.0,
@@ -58,7 +58,7 @@
       "observation": "$350m Oct-24 + $75m Sep-25 tap; IFC/EBRD/DEG anchor"
     },
     {
-      "tranche_name": "Rönesans Infrastructure & PPPs Project Finance Debt",
+      "tranche_name": "R\u00f6nesans Infrastructure & PPPs Project Finance Debt",
       "instrument_type": "Project & Corporate Bank Debt",
       "currency": "EUR/USD/TRY",
       "amount_outstanding_usd_m": 2800.0,
@@ -66,7 +66,7 @@
       "maturity": "2032-12-31",
       "seniority": "OpCo Project Debt",
       "governing_law": "English / Turkish Law",
-      "observation": "Nakkaş Toll Road, healthcare PPPs & Ceyhan PP"
+      "observation": "Nakka\u015f Toll Road, healthcare PPPs & Ceyhan PP"
     }
   ],
   "debt_maturities": {
@@ -76,16 +76,16 @@
     "2029": 825.0,
     "2030_plus": 1300.0,
     "total_outstanding_usd_m": 3225.0,
-    "source": "Rönesans Euronext Prospectus & S&P/Fitch B+ Reviews"
+    "source": "R\u00f6nesans Euronext Prospectus & S&P/Fitch B+ Reviews"
   },
   "covenant_analysis": {
     "debt_incurrence_covenant": "Oct-29 Note Incurrence & S&P 4.0x-6.0x Debt/EBITDA threshold (FY25 4.4x)",
-    "restricted_payments_covenant": "Sustainable Note RP basket & guarantor merger tests (RI Rönesans İnşaat merger)",
-    "change_of_control_put": "101% CoC put on Ilıcak family control loss",
+    "restricted_payments_covenant": "Sustainable Note RP basket & guarantor merger tests (RI R\u00f6nesans \u0130n\u015faat merger)",
+    "change_of_control_put": "101% CoC put on Il\u0131cak family control loss",
     "negative_pledge": "HoldCo/Guarantor negative pledge (non-recourse project debt carve-out)"
   },
   "rcf_facility_liquidity": {
-    "facility_name": "Rönesans International Bonding & Corporate Credit Lines",
+    "facility_name": "R\u00f6nesans International Bonding & Corporate Credit Lines",
     "total_committed_capacity_usd_m": 600.0,
     "drawn_amount_usd_m": 200.0,
     "undrawn_available_usd_m": 400.0,
@@ -103,7 +103,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Rönesans Holding (Fitch/S&P B+ Stable, RR4) posted +22% YoY EUR revenue growth and TRY 36.3bn (~EUR 0.8bn) adj. EBITDA in FY25 with S&P gross debt/EBITDA steady at 4.4x. Backed by +20% backlog expansion and IFC/EBRD/DEG participation in its $425m 8.50% Oct-29 sustainable notes, remaining ~EUR 170m equity commitments to Ceyhan PP & PPPs are covered by cash."
+      "summary": "R\u00f6nesans Holding (Fitch/S&P B+ Stable, RR4) posted +22% YoY EUR revenue growth and TRY 36.3bn (~EUR 0.8bn) adj. EBITDA in FY25 with S&P gross debt/EBITDA steady at 4.4x. Backed by +20% backlog expansion and IFC/EBRD/DEG participation in its $425m 8.50% Oct-29 sustainable notes, remaining ~EUR 170m equity commitments to Ceyhan PP & PPPs are covered by cash."
     },
     "positives": [
       "Strong EUR-denominated construction & PPP revenue base (+22% YoY) insulating against TRY depreciation.",
@@ -117,16 +117,18 @@
     ],
     "background": {
       "business_overview": "Turkey's largest international EPC contractor, PPP healthcare/infrastructure operator, and industrial investor.",
-      "asset_perimeter": "EPC backlog across Europe/Turkey/CIS, Nakkaş Toll Road, hospital PPPs, and Ceyhan polypropylene JV.",
-      "ownership_governance": "Privately held by Ilıcak family (IFC minority investor in holding structure)."
+      "asset_perimeter": "EPC backlog across Europe/Turkey/CIS, Nakka\u015f Toll Road, hospital PPPs, and Ceyhan polypropylene JV.",
+      "ownership_governance": "Privately held by Il\u0131cak family (IFC minority investor in holding structure)."
     },
     "recent_drivers": [
-      "FY25 & 2026 Rating Affirmations: EUR rev +22%, backlog +20%, adj. EBITDA ~EUR 0.8bn (TRY 36.3bn), S&P lev 4.4x; $425m Oct-29 notes."
+      "FY25 & 2026 Rating Affirmations: EUR rev +22%, backlog +20%, adj. EBITDA ~EUR 0.8bn (TRY 36.3bn), S&P lev 4.4x; $425m Oct-29 notes.",
+      "2025A: FY25 EUR revenue +22% YoY, backlog +20% YoY; adj. EBITDA ~TRY 36.3bn (~EUR 0.8bn); S&P adj. gross debt/EBITDA stable at 4.4x (inside 4.0x-6.0x threshold); tapped Oct-29 8.50% notes by $75m (Sep-25) to $425m; ~EUR 170m unspent equity commitments.",
+      "2024A: FY24 adj. EBITDA TRY 17.9bn; S&P adj. gross debt/EBITDA 4.4x; issued $350m 8.50% Oct-29 Sustainable Notes (Oct-24)."
     ],
     "catalysts": [
       {
         "date": "2026-27",
-        "event": "RI Rönesans İnşaat Guarantor Merger & Ceyhan PP Milestones",
+        "event": "RI R\u00f6nesans \u0130n\u015faat Guarantor Merger & Ceyhan PP Milestones",
         "impact": "Streamlines guarantor perimeter & tests EUR 170m equity spend."
       },
       {
@@ -147,7 +149,7 @@
         "relevance": "EUR 170m cash draw"
       },
       {
-        "question": "Provide guarantor EBITDA/asset coverage ratio post-RI Rönesans İnşaat merger.",
+        "question": "Provide guarantor EBITDA/asset coverage ratio post-RI R\u00f6nesans \u0130n\u015faat merger.",
         "focus_area": "Documentation",
         "relevance": "Senior note protection"
       }
@@ -184,7 +186,7 @@
       "relevance": "EUR 170m cash draw"
     },
     {
-      "question": "Provide guarantor EBITDA/asset coverage ratio post-RI Rönesans İnşaat merger.",
+      "question": "Provide guarantor EBITDA/asset coverage ratio post-RI R\u00f6nesans \u0130n\u015faat merger.",
       "focus_area": "Documentation",
       "relevance": "Senior note protection"
     }
@@ -192,8 +194,8 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: Rönesans Holding A.Ş. ($425m 8.5% Sustainable Notes & 4.4x Lev)",
-      "source": "Rönesans FY25 Audited Disclosures, Euronext $425m Bond Tap & S&P/Fitch B+ Reviews (2026), read 2026-12-01; quotes await [BBG]",
+      "title": "Initial Coverage: R\u00f6nesans Holding A.\u015e. ($425m 8.5% Sustainable Notes & 4.4x Lev)",
+      "source": "R\u00f6nesans FY25 Audited Disclosures, Euronext $425m Bond Tap & S&P/Fitch B+ Reviews (2026), read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 EUR rev +22%, adj. EBITDA TRY 36.3bn (~EUR 0.8bn), S&P lev 4.4x; $425m 8.50% Oct-29 notes (Fitch B+ RR4); EUR 170m residual equity spend."
     }
@@ -202,7 +204,7 @@
     {
       "sector": "Industrials",
       "topic": "$425m 8.5% Sustainable Notes & 4.4x Lev",
-      "source": "Rönesans / S&P / Fitch B+",
+      "source": "R\u00f6nesans / S&P / Fitch B+",
       "note": "FY25 EUR rev +22%, adj. EBITDA TRY 36.3bn (~EUR 0.8bn), S&P lev 4.4x; $425m 8.50% Oct-29 notes (Fitch B+ RR4); EUR 170m residual equity spend."
     }
   ],
@@ -211,6 +213,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ Stable (Fitch RR4 / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 4.4,
+      "ebitda": 17900.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ Stable (Fitch RR4 / S&P)",
       "price": null,
       "ytm": null,

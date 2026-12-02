@@ -125,7 +125,9 @@
       "ownership_governance": "Majority state-owned via Sovereign Wealth Fund Samruk-Kazyna; listed on KASE."
     },
     "recent_drivers": [
-      "FY25 Audited KASE: Service rev KZT 587.2bn (+18%), EBITDA KZT 182.9bn, Net Profit KZT 146.96bn, Net Debt KZT 396bn (~2.17x)."
+      "FY25 Audited KASE: Service rev KZT 587.2bn (+18%), EBITDA KZT 182.9bn, Net Profit KZT 146.96bn, Net Debt KZT 396bn (~2.17x).",
+      "2025A: FY25 consolidated service rev KZT 587.2bn (KASE sales KZT 568.2bn); EBITDA KZT 182.9bn (31.1% margin); net profit KZT 146.96bn; gross debt KZT 525bn, cash KZT 128bn, net debt KZT 396bn (~2.17x); Fitch projects 2.2x-2.6x net leverage in 2026-29 on 5G/rural fiber capex & special dividends.",
+      "2024A: FY24 consolidated service revenue KZT 497.8bn; net profit KZT 77.2bn prior to Tele2-Altel (MTS) divestment."
     ],
     "catalysts": [
       {
@@ -215,6 +217,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
       "price": null,
       "ytm": null,

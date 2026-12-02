@@ -120,7 +120,8 @@
     },
     "recent_drivers": [
       "17-Nov-26: Issued \u20ac350m 7.40% Perpetual NC5 AT1 notes (XS3565258764).",
-      "2026 Upgrades: Moody's upgraded issuer rating to A2 (Mar-26); S&P revised BBB+ to Positive (Jun-26); Q226 PAT \u20ac133.1m."
+      "2026 Upgrades: Moody's upgraded issuer rating to A2 (Mar-26); S&P revised BBB+ to Positive (Jun-26); Q226 PAT \u20ac133.1m.",
+      "H126: Q226 net profit \u20ac133.1m with ~10%+ loan growth; S&P revised outlook to Positive (Jun-26, BBB+), Moody's upgraded to A2 (Mar-26); placed \u20ac350m 7.40% AT1 (XS3565258764) on 17-Nov-26."
     ],
     "catalysts": [
       {
@@ -249,6 +250,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
       "price": null,
       "ytm": null,

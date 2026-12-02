@@ -1070,6 +1070,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / B1",
+      "price": 99.8,
+      "ytm": 6.55,
+      "spread_bp": 195,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1183,7 +1196,8 @@
     },
     "recent_drivers": [
       "9M26 (BRSA): Sector-leading NPAT TRY 98.2bn (+16% YoY, 27.5% ROAE), assets TRY 5.6tn, deposits TRY 3.6tn, CET1 12.0%, CAR 16.1%.",
-      "9M 2026 Results: Net profit TRY 98bn (+16% YoY), ROAE 27.5%, NPL 3.9% (up from 3.2% Q126), Consolidated CAR 16.1%."
+      "9M 2026 Results: Net profit TRY 98bn (+16% YoY), ROAE 27.5%, NPL 3.9% (up from 3.2% Q126), Consolidated CAR 16.1%.",
+      "9M26 assets ~TRY 5.60tn, deposits TRY 3.60tn, NPAT TRY 98.2bn (+16% YoY; Q3 TRY 33.8bn), ROAE 27.5%, NIM ~6.0%, CET1 12.0%, CAR 16.1%."
     ],
     "catalysts": [
       {

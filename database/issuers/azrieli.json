@@ -1,0 +1,224 @@
+{
+  "metadata": {
+    "id": "azrieli",
+    "name": "Azrieli Group Ltd.",
+    "ticker": "AZRG",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
+    "tier": "A",
+    "benchmark_bond": "Azrieli Group TASE Debentures (NIS 30.6bn Gross Debt, ~37% Net LTV)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Azrieli_Group_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8122-b875-ca924526b3ed",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Azrieli_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ILS",
+    "provenance": "Azrieli Group FY25 Audited & Q3 2026 TASE Filings, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ILS",
+      "source": "Azrieli Group FY25 Audited TASE Annual Report",
+      "ebitda": 2527.0,
+      "calculated_ebitda": 2527.0,
+      "observations": "FY25 NOI reached NIS 2,527m with portfolio occupancy 96%-99% across malls, offices, senior housing, and data centers."
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "ILS",
+      "source": "Azrieli Group Q3 2026 TASE Interim Report",
+      "ebitda": 653.0,
+      "calculated_ebitda": 653.0,
+      "fcf": 472.0,
+      "gross_debt": 30600.0,
+      "net_debt": 24800.0,
+      "observations": "Q326 NOI NIS 653m (~NIS 2.6bn annualized), FFO incl. senior housing NIS 472m (+13% YoY; excl. NIS 392m), gross debt NIS 30.6bn, net debt NIS 24.8bn, net LTV ~37% (net of Leumi shares), unencumbered assets ~NIS 38bn, portfolio >NIS 54bn."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Azrieli Group CPI-Linked & Nominal TASE Senior Debentures",
+      "instrument_type": "Senior Unsecured Domestic Bonds",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 8300.0,
+      "coupon": "CPI + 1.5%-3.8%",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli Law",
+      "observation": "NIS 30.6bn gross debt backed by ~NIS 38bn unencumbered assets and ~37% net LTV"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 400.0,
+    "2027": 900.0,
+    "2028": 1100.0,
+    "2029": 1200.0,
+    "2030_plus": 4700.0,
+    "total_outstanding_usd_m": 8300.0,
+    "source": "Azrieli Q326 TASE Filings"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Net financial debt/assets ~37% (equity/assets ~40%-41%); unencumbered assets ~NIS 38bn",
+    "restricted_payments_covenant": "Standard TASE debenture minimum equity & leverage covenants",
+    "change_of_control_put": "Azrieli family controlling stake",
+    "negative_pledge": "Substantial unencumbered asset pool (~NIS 38bn)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Israeli & European Real Estate / Data Center Facilities",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 1200.0,
+    "drawn_margin": "Prime / EURIBOR + 125 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Leumi, Hapoalim, International Lenders",
+    "rcf_financial_covenants": "Equity/Assets >25% (actual ~40%-41%)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 12.0,
+    "restructuring_framework": "Israeli Insolvency Law",
+    "thesis": "~NIS 38bn unencumbered assets and ~37% net LTV against >NIS 54bn trophy portfolio ensure full senior bond recovery."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Israel's Flagship Commercial REIT (37% LTV, NIS 38bn Unencumbered Pool)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Azrieli Group delivered Q326 FFO growth of +13% YoY to NIS 472m and annualized NOI of ~NIS 2.6bn across its >NIS 54bn portfolio (96%-99% occupancy). Conservative ~37% net LTV, 40%-41% equity-to-assets, and ~NIS 38bn unencumbered assets anchor top-tier local credit quality."
+    },
+    "positives": [
+      "Massive ~NIS 38bn unencumbered asset pool covering NIS 30.6bn gross debt.",
+      "High-barrier Israeli retail malls, Tel Aviv CBD offices, and growing European data center platform.",
+      "Q326 FFO +13% YoY to NIS 472m with 96%-99% occupancy."
+    ],
+    "negatives": [
+      "CPI-linked domestic debenture principal inflation sensitivity.",
+      "Capex commitments for Spiral Tower and European data center rollouts.",
+      "Israeli macro/geopolitical retail and office demand risks."
+    ],
+    "background": {
+      "business_overview": "Israel's largest income-producing real estate group (malls, offices, senior housing, European data centers).",
+      "asset_perimeter": ">NIS 54bn investment property portfolio; annualized NOI ~NIS 2.6bn; minority Bank Leumi stake.",
+      "ownership_governance": "Listed on TASE (AZRG); controlled by the Azrieli family."
+    },
+    "recent_drivers": [
+      "Q326 TASE: NOI NIS 653m (~NIS 2.6bn ann.), FFO NIS 472m (+13% YoY), gross debt NIS 30.6bn, net debt NIS 24.8bn, net LTV ~37%.",
+      "Balance sheet: >NIS 54bn investment property, ~NIS 38bn unencumbered assets, equity/assets ~40%-41%.",
+      "FY25 Audited: NOI NIS 2,527m at 96%-99% occupancy."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited TASE Results",
+        "impact": "Confirms full-year FFO, property revaluations, and data center capex."
+      },
+      {
+        "date": "2027",
+        "event": "Green Mountain / European Data Center Leasing",
+        "impact": "Tracks non-Israeli USD/EUR NOI diversification."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail 2027 data center and Spiral Tower capex commitments vs asset recycling plans.",
+        "focus_area": "Capex",
+        "relevance": "LTV stability"
+      },
+      {
+        "question": "Provide CPI-linked vs fixed-rate debt split inside the NIS 30.6bn gross debt stack.",
+        "focus_area": "Rate/CPI Risk",
+        "relevance": "Interest cover"
+      },
+      {
+        "question": "Update on office occupancy and rental reversion in Tel Aviv amid new supply.",
+        "focus_area": "Operations",
+        "relevance": "NOI growth"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "NOI & Leverage",
+      "management_target": "Keep Net LTV <40% and Equity/Assets ~40% while scaling data centers",
+      "current_runrate": "Q326 Net LTV ~37%, FFO +13% YoY, Equity/Assets ~40-41%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Healthy FFO momentum",
+      "last_guided_source": "Azrieli Q326 TASE",
+      "last_verified_period": "Q326"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 Tel Aviv",
+    "ir_webcast_url": "https://www.azrieligroup.com/en/investors/",
+    "days_to_earnings": 108
+  },
+  "management_questions": [
+    {
+      "question": "Detail 2027 data center and Spiral Tower capex commitments vs asset recycling plans.",
+      "focus_area": "Capex",
+      "relevance": "LTV stability"
+    },
+    {
+      "question": "Provide CPI-linked vs fixed-rate debt split inside the NIS 30.6bn gross debt stack.",
+      "focus_area": "Rate/CPI Risk",
+      "relevance": "Interest cover"
+    },
+    {
+      "question": "Update on office occupancy and rental reversion in Tel Aviv amid new supply.",
+      "focus_area": "Operations",
+      "relevance": "NOI growth"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Azrieli Group (Q326 FFO +13%, ~37% Net LTV, NIS 38bn Unencumbered)",
+      "source": "Azrieli Group FY25 Audited & Q3 2026 TASE Filings, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "Q326 NOI NIS 653m, FFO NIS 472m (+13%), net debt NIS 24.8bn (~37% LTV), unencumbered assets NIS 38bn."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "azrieli",
+      "sector": "Real Estate",
+      "topic": "Q326 FFO +13% & 37% Net LTV",
+      "source": "Azrieli Group FY25 Audited & Q3 2026 TASE Filings, read 2026-12-02",
+      "note": "Q326 NOI NIS 653m, FFO NIS 472m (+13% YoY), gross debt NIS 30.6bn, net debt NIS 24.8bn (~37% LTV)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -108,7 +108,8 @@
     },
     "recent_drivers": [
       "2025/2026: S&P upgraded to BB+ Stable following FY24 MAD 11.7bn NPAT and 36.1% CIR.",
-      "2024A: FY24 assets MAD 726.5bn (~$72.6bn), Net Banking Income MAD 34.5bn (+15.2%), Gross Operating Income MAD 22.0bn (+24.2%, CIR 36.1%), consolidated NPAT MAD 11.7bn (Group Share MAD 9.5bn +26.6%), RoaTE 22.5%."
+      "2024A: FY24 assets MAD 726.5bn (~$72.6bn), Net Banking Income MAD 34.5bn (+15.2%), Gross Operating Income MAD 22.0bn (+24.2%, CIR 36.1%), consolidated NPAT MAD 11.7bn (Group Share MAD 9.5bn +26.6%), RoaTE 22.5%.",
+      "2025A: FY25 assets MAD 795.5bn (+9.5% YoY), NBI MAD 34.9bn, total net income MAD 12.4bn (group share MAD 10.6bn, +16.2%), equity MAD 80.5bn (+11%), Tier 1 11.9%, Solvency/CAR 13.13% (13.73% H125), Cost of Risk 0.78%."
     ],
     "catalysts": [
       {
@@ -255,6 +256,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB+ Stable (S&P / Moody's / Fitch)",
       "price": null,
       "ytm": null,

@@ -165,7 +165,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%: Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x.",
-      "Feb 2025 \u2014 $700m 5.279% Green Sukuk Mar-30 (XS3013061489): Refinanced 2025 sukuk wall and locked in 5yr green funding."
+      "Feb 2025 \u2014 $700m 5.279% Green Sukuk Mar-30 (XS3013061489): Refinanced 2025 sukuk wall and locked in 5yr green funding.",
+      "9M26 rev AED 1,910m (+3% YoY); EBITDA AED 955m (50% margin); CFO AED 882m (+20% YoY, 92% cash conversion); connected capacity 1.59m RT (+15%); net debt ~AED 5.8bn (4.6x)."
     ],
     "catalysts": [
       {
@@ -283,6 +284,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.67,
+      "ebitda": 1252.0,
+      "fcf": 970.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
       "price": null,
       "ytm": null,

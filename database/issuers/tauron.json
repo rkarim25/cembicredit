@@ -145,7 +145,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Revenue PLN 26bn (+3%), Reported EBITDA +10% YoY: Distribution segment growth offset weaker renewable wind/hydro yields.",
-      "Sep 2026 \u2014 Fitch Affirms 'BBB-', Revises Outlook to Stable (from Positive): Reflected rising 2026-2029 grid capex lifting FFO net leverage toward 3.9x."
+      "Sep 2026 \u2014 Fitch Affirms 'BBB-', Revises Outlook to Stable (from Positive): Reflected rising 2026-2029 grid capex lifting FFO net leverage toward 3.9x.",
+      "9M26 revenue ~PLN 26.0bn (+3% YoY); EBITDA +10% YoY; Fitch revised outlook to Stable (BBB-) in Sep-26 expecting FFO net leverage to rise toward ~3.9x on heavy grid/renewables capex."
     ],
     "catalysts": [
       {
@@ -263,6 +264,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.7,
+      "ebitda": 6470.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (Fitch) / A(pol) Stable",
       "price": null,
       "ytm": null,

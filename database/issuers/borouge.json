@@ -34,7 +34,8 @@
       "gross_debt": 17200.0,
       "observations": {
         "notes": "Post-Borouge/Borealis/Nova Chemicals ($13.4bn) merger: 9M26 Adj EBITDA $2.7bn (26% margin), FCF $1.2bn, adjusted gross debt ~$16bn-$18.5bn (incl. $9.4bn Nova bridge)."
-      }
+      },
+      "calculated_ebitda": 2700.0
     },
     {
       "period": "2026E",
@@ -105,7 +106,8 @@
     },
     "recent_drivers": [
       "Nov-26: Fitch assigned final A- (Stable) rating and S&P prelim A to Borouge Group International's GMTN programme.",
-      "9M26: Combined Adj EBITDA $2.7bn (26% margin), FCF $1.2bn; YE26 proforma net leverage ~3.9x."
+      "9M26: Combined Adj EBITDA $2.7bn (26% margin), FCF $1.2bn; YE26 proforma net leverage ~3.9x.",
+      "2026E: Fitch forecasts YE26 proforma EBITDA net leverage ~3.9x prior to planned equity raise & GMTN bridge takeout."
     ],
     "catalysts": [
       {
@@ -234,6 +236,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

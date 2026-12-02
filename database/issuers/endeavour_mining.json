@@ -32,7 +32,8 @@
       "net_leverage": 0.55,
       "observations": {
         "notes": "FY24 Adjusted EBITDA ~$1.33bn, net debt ~$732m, net debt/Adj EBITDA 0.55x."
-      }
+      },
+      "calculated_ebitda": 1330.0
     },
     {
       "period": "2025A",
@@ -60,7 +61,8 @@
       "net_leverage": -0.1,
       "observations": {
         "notes": "9M26 YTD Adj EBITDA $2.25bn (+38% YoY); gross debt cut to $586m vs cash $849m -> moved to $263m NET CASH at Q326."
-      }
+      },
+      "calculated_ebitda": 2250.0
     }
   ],
   "capital_structure_tranches": [
@@ -112,7 +114,8 @@
     },
     "recent_drivers": [
       "Q3/9M26: YTD Adj EBITDA $2.25bn (+38% YoY); gross debt cut to $586m, cash $849m ($263m net cash).",
-      "2025A: FY25 production 1,209 koz at $1,433/oz AISC; Adj EBITDA $2,316m (+75% YoY), record FCF $1,156m, net debt slashed to $158m (0.07x leverage)."
+      "2025A: FY25 production 1,209 koz at $1,433/oz AISC; Adj EBITDA $2,316m (+75% YoY), record FCF $1,156m, net debt slashed to $158m (0.07x leverage).",
+      "9M26 YTD Adj EBITDA $2.25bn (+38% YoY); gross debt cut to $586m vs cash $849m -> moved to $263m NET CASH at Q326."
     ],
     "catalysts": [
       {
@@ -254,6 +257,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- / Ba3 (S&P / Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 1330.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- / Ba3 (S&P / Moody's)",
       "price": null,
       "ytm": null,

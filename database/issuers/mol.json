@@ -35,7 +35,8 @@
       "net_leverage": 0.47,
       "observations": {
         "notes": "FY25 Clean CCS EBITDA $3,369m, net debt $1,541m, net debt/EBITDA 0.47x."
-      }
+      },
+      "calculated_ebitda": 3369.0
     },
     {
       "period": "9M26",
@@ -1067,6 +1068,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1198,7 +1212,8 @@
     },
     "recent_drivers": [
       "Q326 (Nov-26): Net debt cut to $1,367m (0.30x leverage, down from 0.49x H126); upstream >95 mboepd.",
-      "Q3/9M 2026 Results: Q3 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt cut to $1.54bn (0.3x net leverage)."
+      "Q3/9M 2026 Results: Q3 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt cut to $1.54bn (0.3x net leverage).",
+      "9M26: Q326 net debt fell to $1,367m (from $1,541m YE25) and net leverage compressed to 0.30x (from 0.49x H126) on strong refining margins, insurance recoveries, and >95 mboepd upstream output."
     ],
     "catalysts": [
       {

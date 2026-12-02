@@ -43,7 +43,8 @@
         "revenue": "FY2024 revenue $16.54bn (+6% LC YoY) led by Austedo and Ajovy expansion.",
         "ebitda": "Adjusted EBITDA ~$4.6bn; Free Cash Flow $2,068m incl. securitization/divestments.",
         "net_leverage": "FY2024 gross debt $17.78bn; net leverage ~3.11x on continued debt paydown."
-      }
+      },
+      "calculated_ebitda": 4600.0
     },
     {
       "period": "2025A",
@@ -63,7 +64,8 @@
       "observations": {
         "revenue": "FY2025 revenue $17.26bn (+4.3% YoY).",
         "ebitda": "Operating cash flow rose to $1,649m; gross debt fell ~$1.0bn YoY to $16.81bn."
-      }
+      },
+      "calculated_ebitda": 4750.0
     },
     {
       "period": "Q326",
@@ -80,7 +82,8 @@
         "revenue": "Q3 2026 revenue $4.4bn (-2% YoY on generics/Revlimid roll-off, offset by +33% innovative brands: Austedo $751m, Ajovy $269m, Uzedy $85m).",
         "ebitda": "Q3 Adj EBITDA $1.5bn (+7% YoY), non-GAAP gross margin 58.7%, Q3 FCF $495m.",
         "net_leverage": "Net debt/EBITDA improved to 2.71x (vs 3.11x YoY); targeting 2.0x by end-2027."
-      }
+      },
+      "calculated_ebitda": 1500.0
     }
   ],
   "capital_structure_tranches": [
@@ -169,7 +172,8 @@
     },
     "recent_drivers": [
       "03-Nov-26 (Q3 2026): Revenue $4.4bn (-2% YoY), Adj EBITDA $1.5bn (+7% YoY), FCF $495m, Net Leverage 2.71x (vs 3.11x YoY).",
-      "2026 Rating Milestones: Upgraded to Baa3 (Moody's) and IG at S&P/Fitch; refinanced ~$4.9bn senior notes, extending avg maturity to 6.3 yrs."
+      "2026 Rating Milestones: Upgraded to Baa3 (Moody's) and IG at S&P/Fitch; refinanced ~$4.9bn senior notes, extending avg maturity to 6.3 yrs.",
+      "Q326: revenue: Q3 2026 revenue $4.4bn (-2% YoY on generics/Revlimid roll-off, offset by +33% innovative brands: Austedo $751m, Ajovy $269m, Uzedy $85m). ebitda: Q3 Adj EBITDA $1.5bn (+7% YoY), non-GAAP gross margin 58.7%, Q3 FCF $495m. net_leverage: Net debt/EBITDA improved to 2.71x (vs 3.11x YoY); targeting 2.0x by en"
     ],
     "catalysts": [
       {
@@ -376,6 +380,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa3 / BBB- / BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.11,
+      "ebitda": 4600.0,
+      "fcf": 2068.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa3 / BBB- / BBB-",
       "price": null,
       "ytm": null,

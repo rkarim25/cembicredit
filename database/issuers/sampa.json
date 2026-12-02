@@ -36,7 +36,8 @@
       "net_profit": 809.0,
       "observations": {
         "notes": "FY24 ISO 500 statutory net sales ~TRY 7.6bn, EBITDA ~TRY 1.01bn, net income ~TRY 809m."
-      }
+      },
+      "calculated_ebitda": 1010.0
     },
     {
       "period": "2025A",
@@ -1017,6 +1018,19 @@
       "ebitda": 1010.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B / B2 Implied (Unrated Publicly)",
+      "price": 97.5,
+      "ytm": 10.4,
+      "spread_bp": 600,
+      "net_leverage": null,
+      "ebitda": 1010.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1130,7 +1144,8 @@
     },
     "recent_drivers": [
       "Jun-26: Issued oversubscribed EUR 300m 5-year senior secured bond (maturing Jun 2031) for debt refinancing and new plant capex.",
-      "2024A: FY24 ISO 500 statutory net sales ~TRY 7.6bn, EBITDA ~TRY 1.01bn, net income ~TRY 809m."
+      "2024A: FY24 ISO 500 statutory net sales ~TRY 7.6bn, EBITDA ~TRY 1.01bn, net income ~TRY 809m.",
+      "2025A: FY25 net sales scaled past TRY 11.5bn (+51% YoY nominal). In Jun/Jul-26 Sampa Finance and Investment B.V. issued \u20ac300m 9.50% Jul-31 Senior Secured Nordic notes (NO0013757195) to refinance debt and fund new manufacturing plant."
     ],
     "catalysts": [
       {

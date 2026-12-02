@@ -37,7 +37,8 @@
       "ebitda_margin_pct": 41.1,
       "observations": {
         "notes": "FY25 revenue CZK 333.0bn (-3.3% YoY), EBITDA CZK 137.0bn."
-      }
+      },
+      "calculated_ebitda": 137000.0
     },
     {
       "period": "9M26",
@@ -53,7 +54,8 @@
       "net_leverage": 2.0,
       "observations": {
         "notes": "9M26 rev CZK 238.5bn (-1% YoY), EBITDA CZK 86.1bn (-17% YoY on lower European power prices/nuclear output), NPAT rose 24% YoY to CZK 26.6bn on windfall tax expiry; net debt CZK 236.0bn (+14% YTD, 2.0x leverage)."
-      }
+      },
+      "calculated_ebitda": 86100.0
     }
   ],
   "supplementary_data": {
@@ -1073,6 +1075,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "A- / A3",
+      "price": 99.8,
+      "ytm": 4.95,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1186,7 +1201,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): EBITDA CZK 86.1bn (-17%), NPAT CZK 26.6bn (+24% ex-windfall tax), net debt CZK 236bn (2.0x).",
-      "9M 2026 Results: EBITDA CZK 86.1bn (-17% YoY), FY26 EBITDA guide reaffirmed CZK 109-114bn, Net Debt CZK 236.0bn (+14% YTD, 2.0x vs 1.5x)."
+      "9M 2026 Results: EBITDA CZK 86.1bn (-17% YoY), FY26 EBITDA guide reaffirmed CZK 109-114bn, Net Debt CZK 236.0bn (+14% YTD, 2.0x vs 1.5x).",
+      "9M26 rev CZK 238.5bn (-1% YoY), EBITDA CZK 86.1bn (-17% YoY on lower European power prices/nuclear output), NPAT rose 24% YoY to CZK 26.6bn on windfall tax expiry; net debt CZK 236.0bn (+14% YTD, 2.0x leverage)."
     ],
     "catalysts": [
       {

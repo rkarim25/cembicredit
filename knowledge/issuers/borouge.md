@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/borouge.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's).
 

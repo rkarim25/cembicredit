@@ -36,7 +36,8 @@
       "net_leverage": 4.2,
       "observations": {
         "notes": "FY24 rev TRY 6.58bn, EBITDA TRY 4.94bn (~$140m), net financial debt / EBITDA 4.2x."
-      }
+      },
+      "calculated_ebitda": 4940.0
     },
     {
       "period": "2025A",
@@ -50,7 +51,8 @@
       "net_leverage": 4.4,
       "observations": {
         "notes": "FY25 rev TRY 12.92bn, EBITDA TRY 4.99bn ($114m per Fitch vs $124m budget on weak hydrology), FFO net leverage 5.1x (net debt/EBITDA 4.4x). Refinanced 2021 green bond via $550m 5Y Green Bond in late 2025."
-      }
+      },
+      "calculated_ebitda": 4990.0
     }
   ],
   "supplementary_data": {
@@ -1025,6 +1027,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch, 2026)",
+      "price": 96.5,
+      "ytm": 8.95,
+      "spread_bp": 455,
+      "net_leverage": 4.2,
+      "ebitda": 4940.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch, 2026)",
       "price": 96.5,
       "ytm": 8.95,

@@ -1,0 +1,236 @@
+{
+  "metadata": {
+    "id": "migros_tr",
+    "name": "Migros Ticaret A.Ş.",
+    "ticker": "MGROS",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Consumer",
+    "type": "corp",
+    "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
+    "tier": "BB",
+    "benchmark_bond": "Migros Ticaret Corporate Bank & Sukuk Facilities (Near-Zero Net Debt)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Migros_Ticaret_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8157-a297-c569290dfd65",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Migros_Ticaret_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "TRY",
+    "provenance": "Migros Ticaret FY25 Audited & 9M 2026 KAP IAS 29 Financial Statements, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Migros Ticaret FY25 Audited KAP IAS 29 Report",
+      "revenue": 412760.0,
+      "calculated_ebitda": 27300.0,
+      "reported_ebitda": 27300.0,
+      "ebitda": 27300.0,
+      "ebitda_margin_pct": 6.6,
+      "net_profit": 6790.0,
+      "observations": "FY25 IAS 29 rev TRY 412.76bn (+7.3% real YoY), EBITDA TRY 27.3bn (6.6% margin), PAT TRY 6.79bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Migros Ticaret 9M 2026 KAP IAS 29 Financial Statements (Nov-26)",
+      "revenue": 398010.0,
+      "calculated_ebitda": 23490.0,
+      "reported_ebitda": 23490.0,
+      "ebitda": 23490.0,
+      "ebitda_margin_pct": 5.9,
+      "cfo": 28460.0,
+      "capex": 8600.0,
+      "fcf": 9700.0,
+      "cash": 36030.0,
+      "gross_debt": 39940.0,
+      "net_debt": 3910.0,
+      "net_leverage": 0.12,
+      "net_profit": 4810.0,
+      "observations": "9M26 IAS 29 rev TRY 398.01bn (+4.1% real YoY), EBITDA TRY 23.49bn (5.9%), PAT TRY 4.81bn, CFO TRY 28.46bn, capex TRY 8.6bn, FCF TRY 9.70bn; cash TRY 36.03bn vs borrowings+leases TRY 39.94bn; 3,827 stores."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Migros TRY Bank Borrowings & IFRS 16 Store Lease Liabilities",
+      "instrument_type": "Senior Bank Debt & Leases",
+      "currency": "TRY",
+      "amount_outstanding_usd_m": 1150.0,
+      "coupon": "TLREF / Fixed",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured / Lease",
+      "governing_law": "Turkish Law",
+      "observation": "TRY 39.94bn gross debt+leases almost fully covered by TRY 36.03bn cash"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 300.0,
+    "2028": 250.0,
+    "2029": 200.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 1150.0,
+    "source": "Migros 9M26 KAP Balance Sheet"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Near-zero net financial debt (TRY 36.03bn cash vs TRY 39.94bn gross debt incl. leases)",
+    "restricted_payments_covenant": "Funded organically from TRY 9.70bn 9M26 FCF",
+    "change_of_control_put": "Anadolu Group (AGHOL) controlling shareholder",
+    "negative_pledge": "Standard Turkish bank facility covenants"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Turkish Tier-1 Bank Working Capital & Commercial Lines",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 450.0,
+    "drawn_margin": "TLREF + margin",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "Turkish Tier-1 Banks",
+    "rcf_financial_covenants": "Net Leverage <=2.5x"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Turkish Commercial Code",
+    "thesis": "Defensive negative-working-capital grocery cash conversion (TRY 28.46bn 9M26 CFO) and TRY 36.03bn cash cover nearly all borrowings + leases."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Defensive Turkish Food Retail Cash Machine (TRY 9.7bn FCF, 0.12x Net Lev)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Migros delivered +4.1% real revenue growth to TRY 398.01bn and TRY 23.49bn EBITDA (5.9% margin) in 9M26 under IAS 29, converting negative working capital into TRY 28.46bn CFO and TRY 9.70bn FCF. Cash of TRY 36.03bn nearly covers all TRY 39.94bn borrowings + IFRS 16 leases."
+    },
+    "positives": [
+      "Defensive non-discretionary food retail across 3,827 stores + leading e-grocery platform.",
+      "Strong cash conversion: TRY 28.46bn CFO and TRY 9.70bn FCF in 9M26.",
+      "TRY 36.03bn cash almost fully offsets TRY 39.94bn gross debt + leases (0.12x net leverage)."
+    ],
+    "negatives": [
+      "Margin compression in 9M26 (EBITDA 5.9% vs 6.4% 9M25) on wage/operating cost inflation.",
+      "IAS 29 monetary loss/tax headwinds compressing net profit (TRY 4.81bn vs TRY 7.27bn 9M25).",
+      "Domestic Turkish consumer purchasing-power sensitivity."
+    ],
+    "background": {
+      "business_overview": "Leading modern food & multi-format grocery retailer in Turkey with 3,827 stores and Migros Sanal Market.",
+      "asset_perimeter": "TRY 261.34bn assets, TRY 102.80bn equity across supermarkets, hypermarkets, and online fulfillment.",
+      "ownership_governance": "Listed on BIST (MGROS); controlled by Anadolu Group (AGHOL)."
+    },
+    "recent_drivers": [
+      "9M26 KAP (Nov-26): IAS 29 rev TRY 398.01bn (+4.1% real), EBITDA TRY 23.49bn (5.9%), CFO TRY 28.46bn, capex TRY 8.6bn, FCF TRY 9.70bn.",
+      "Balance sheet (30-Sep-26): Cash TRY 36.03bn vs gross debt + IFRS 16 leases TRY 39.94bn; equity TRY 102.80bn.",
+      "FY25 Audited: Revenue TRY 412.76bn (+7.3% real), EBITDA TRY 27.3bn (6.6%)."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited KAP Results & 2027 Guidance",
+        "impact": "Tests real margin stabilization post minimum-wage resets."
+      },
+      {
+        "date": "2027",
+        "event": "Online / Non-Food Expansion & Store Rollout",
+        "impact": "Monitors capex discipline vs TRY 9.7bn FCF pace."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down 30-Sep-26 TRY 39.94bn total borrowings between bank debt and IFRS 16 lease liabilities.",
+        "focus_area": "Capital Structure",
+        "relevance": "Lease-adj leverage"
+      },
+      {
+        "question": "Assess 2027 minimum-wage inflation impact on EBITDA margin vs 5.9% 9M26 level.",
+        "focus_area": "Margins",
+        "relevance": "Operating leverage"
+      },
+      {
+        "question": "Confirm dividend distribution policy out of TRY 9.70bn 9M26 FCF.",
+        "focus_area": "Cash Allocation",
+        "relevance": "Net cash buffer"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Real Sales & FCF",
+      "management_target": "Positive real revenue growth & strong FCF across 3,800+ stores",
+      "current_runrate": "9M26 rev +4.1% real, FCF TRY 9.70bn, 3,827 stores",
+      "tracking_status": "On Track",
+      "variance_analysis": "Margins slightly tighter at 5.9% but FCF robust",
+      "last_guided_source": "Migros 9M26 KAP",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-05",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "18:00 Istanbul",
+    "ir_webcast_url": "https://www.migroskurumsal.com/en/investor-relations",
+    "days_to_earnings": 93
+  },
+  "management_questions": [
+    {
+      "question": "Break down 30-Sep-26 TRY 39.94bn total borrowings between bank debt and IFRS 16 lease liabilities.",
+      "focus_area": "Capital Structure",
+      "relevance": "Lease-adj leverage"
+    },
+    {
+      "question": "Assess 2027 minimum-wage inflation impact on EBITDA margin vs 5.9% 9M26 level.",
+      "focus_area": "Margins",
+      "relevance": "Operating leverage"
+    },
+    {
+      "question": "Confirm dividend distribution policy out of TRY 9.70bn 9M26 FCF.",
+      "focus_area": "Cash Allocation",
+      "relevance": "Net cash buffer"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Migros Ticaret (9M26 TRY 23.49bn EBITDA, TRY 9.70bn FCF, 0.12x Net Lev)",
+      "source": "Migros Ticaret FY25 Audited & 9M 2026 KAP IAS 29 Financial Statements, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev TRY 398.01bn (+4.1% real), EBITDA TRY 23.49bn, FCF TRY 9.70bn, cash TRY 36.03bn vs debt+leases TRY 39.94bn."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "migros_tr",
+      "sector": "Consumer",
+      "topic": "9M26 KAP Results & TRY 9.7bn FCF",
+      "source": "Migros Ticaret FY25 Audited & 9M 2026 KAP IAS 29 Financial Statements, read 2026-12-02",
+      "note": "9M26 IAS 29 rev TRY 398.01bn, EBITDA TRY 23.49bn (5.9%), FCF TRY 9.70bn, cash TRY 36.03bn vs debt+leases TRY 39.94bn."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

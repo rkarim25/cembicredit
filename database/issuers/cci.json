@@ -37,7 +37,8 @@
       "net_leverage": 0.77,
       "observations": {
         "notes": "FY25 net sales TRY 187.2bn (+3.9% real / +38.2% ex-IAS 29), EBITDA TRY 33.20bn (17.7% margin), net debt TRY 25.59bn (0.77x net leverage, down from 1.0x YE24)."
-      }
+      },
+      "calculated_ebitda": 33197.0
     },
     {
       "period": "9M26",
@@ -1063,6 +1064,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB- / BBB",
+      "price": 97.2,
+      "ytm": 5.35,
+      "spread_bp": 130,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1176,7 +1190,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Net sales TRY 198.5bn (+5.4%), EBIT TRY 31.0bn (+14.3%), NI +23.1%, net leverage cut to 0.3x.",
-      "Q3 2026 Results: Volume 516m unit cases (+8.3% YoY), TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on T\u00fcrkiye softness and raw material costs."
+      "Q3 2026 Results: Volume 516m unit cases (+8.3% YoY), TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on T\u00fcrkiye softness and raw material costs.",
+      "9M26 net sales TRY 198.5bn (+5.4% reported) led by Pakistan/Uzbekistan volume growth; 9M EBIT TRY 31.0bn (+14.3% YoY, 15.6% margin +121bps), NI +23.1% YoY, net debt/EBITDA deleveraged sharply to 0.3x."
     ],
     "catalysts": [
       {

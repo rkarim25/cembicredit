@@ -37,7 +37,8 @@
       "net_leverage": 5.3,
       "observations": {
         "notes": "FY24 rev ~AED 2.48bn, EBITDA ~AED 584m (derived from +170%/+174% FY25 growth to AED 6.7bn / AED 1.6bn), gross debt/EBITDA 5.3x per Fitch."
-      }
+      },
+      "calculated_ebitda": 584.0
     },
     {
       "period": "2025A",
@@ -1033,6 +1034,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / B1",
+      "price": 99.66,
+      "ytm": 8.13,
+      "spread_bp": 329,
+      "net_leverage": 5.3,
+      "ebitda": 584.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ / B1",
       "price": 99.66,
       "ytm": 8.13,

@@ -35,7 +35,8 @@
       "ebitda_margin_pct": 15.1,
       "observations": {
         "notes": "FY26 (ended Mar-26) ecosystem revenue >$7.3bn, ecosystem Adj EBITDA $1.1bn."
-      }
+      },
+      "calculated_ebitda": 1100.0
     },
     {
       "period": "H127",
@@ -48,7 +49,8 @@
       "ebitda_margin_pct": 8.7,
       "observations": {
         "notes": "H1 FY27 rev $5.7bn (+10% reported / +16% LFL), Adj EBITDA ~$492-500m; FY27 rev guided $12.0-12.3bn. Raised $1.65bn in 7Y (5.528% 2033) & 10Y (5.873% 2036) notes to pre-fund 2027 maturities."
-      }
+      },
+      "calculated_ebitda": 496.0
     }
   ],
   "capital_structure_tranches": [
@@ -154,7 +156,8 @@
     },
     "recent_drivers": [
       "Nov-26 H1 FY27: Ecosystem rev $5.7bn (+16% LFL), Adj EBITDA ~$496m; FY27 rev guided $12.0-12.3bn.",
-      "2026A: FY26 (ended Mar-26) ecosystem revenue >$7.3bn, ecosystem Adj EBITDA $1.1bn."
+      "2026A: FY26 (ended Mar-26) ecosystem revenue >$7.3bn, ecosystem Adj EBITDA $1.1bn.",
+      "H127: H1 FY27 rev $5.7bn (+10% reported / +16% LFL), Adj EBITDA ~$492-500m; FY27 rev guided $12.0-12.3bn. Raised $1.65bn in 7Y (5.528% 2033) & 10Y (5.873% 2036) notes to pre-fund 2027 maturities."
     ],
     "catalysts": [
       {
@@ -301,6 +304,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB (S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB (S&P) / Baa2 (Moody's)",
       "price": null,
       "ytm": null,

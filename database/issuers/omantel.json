@@ -46,7 +46,8 @@
       "net_profit": 371.0,
       "observations": {
         "notes": "FY25 group revenue OMR 3,413.1m (+11.4% YoY), EBITDA OMR 1,155.4m (+10.6% YoY), group NPAT OMR 371.0m (+87.7% YoY), parent NPAT OMR 88.4m (+63.1% YoY)."
-      }
+      },
+      "calculated_ebitda": 1155.4
     },
     {
       "period": "H126",
@@ -114,7 +115,8 @@
     },
     "recent_drivers": [
       "H126: Group NPAT surged 73.5% YoY to OMR 292.8m after FY25 EBITDA reached OMR 1,155.4m (+10.6%).",
-      "2025A: FY25 group revenue OMR 3,413.1m (+11.4% YoY), EBITDA OMR 1,155.4m (+10.6% YoY), group NPAT OMR 371.0m (+87.7% YoY), parent NPAT OMR 88.4m (+63.1% YoY)."
+      "2025A: FY25 group revenue OMR 3,413.1m (+11.4% YoY), EBITDA OMR 1,155.4m (+10.6% YoY), group NPAT OMR 371.0m (+87.7% YoY), parent NPAT OMR 88.4m (+63.1% YoY).",
+      "H126 group net profit surged 73.5% YoY to OMR 292.8m (following Q126 NPAT OMR 107.9m, +52.2% YoY)."
     ],
     "catalysts": [
       {
@@ -274,6 +276,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba1 (Moody's) / BB+ (Fitch)",
       "price": null,
       "ytm": null,

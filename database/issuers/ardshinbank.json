@@ -107,7 +107,8 @@
     },
     "recent_drivers": [
       "Jan 2026 \u2014 Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book): Deeply extended funding duration and diversified international investor base.",
-      "Nov 2026 \u2014 9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn: Continued core credit growth backed by AMD 325bn+ cash liquidity."
+      "Nov 2026 \u2014 9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn: Continued core credit growth backed by AMD 325bn+ cash liquidity.",
+      "9M26 assets ~AMD 2.87trn; net loans ~AMD 1.67trn; cash & equivalents AMD 325.5bn-449bn."
     ],
     "catalysts": [
       {
@@ -225,6 +226,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
       "price": null,
       "ytm": null,

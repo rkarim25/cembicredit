@@ -1079,6 +1079,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
+      "price": 98.0,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1192,7 +1205,8 @@
     },
     "recent_drivers": [
       "H1 2026: Record headline earnings R26.1bn (+10% YoY), ROE 19.8%, CET1 13.6%, CAR 16.6%; declining NPLs in vehicle/asset finance.",
-      "2026: Moody's Ba2 Positive (SBSA Baa3 Pos); Fitch BB Stable; updated $4bn LSE EMTN programme."
+      "2026: Moody's Ba2 Positive (SBSA Baa3 Pos); Fitch BB Stable; updated $4bn LSE EMTN programme.",
+      "H126: 1H26 record headline earnings ZAR 26.1bn (+10% YoY), ROE 19.8%, CET1 13.6%, Tier 1 14.9%, Total CAR 16.6%, Stage 3 NPL 5.6% (50% coverage), CLR improved to 73bps (vs 93bps 1H25), assets ZAR 3.8tn (+12%), gross loans ZAR 1.8tn (+7%)."
     ],
     "catalysts": [
       {

@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "id": "emaar_dev",
+    "name": "Emaar Development PJSC",
+    "ticker": "EMAARDEV",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
+    "tier": "BBB",
+    "benchmark_bond": "Emaar Development PJSC Build-to-Sell UAE Platform (AED 119.8bn Backlog)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Emaar_Development_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-81f9-9885-d1e12597b617",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emaar_Development_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "AED",
+    "provenance": "Emaar Development FY25 Audited & 9M 2026 DFM Financial Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Emaar Development FY25 Audited DFM Report",
+      "observations": "FY25 record property sales AED 71.1bn (+8.7% YoY); year-end revenue backlog AED 125.2bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Emaar Development 9M 2026 DFM Financial Results",
+      "revenue": 22200.0,
+      "calculated_ebitda": 11400.0,
+      "reported_ebitda": 11400.0,
+      "ebitda": 11400.0,
+      "ebitda_margin_pct": 51.4,
+      "net_profit": 10800.0,
+      "observations": "9M26 rev AED 22.2bn (+26% YoY), EBITDA AED 11.4bn (+28% YoY, ~52% margin), PAT AED 10.8bn (+24% YoY); property sales AED 26.2bn; backlog AED 119.8bn ($32.6bn)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Emaar Development Project Escrow & Corporate Banking Facilities",
+      "instrument_type": "Senior Unsecured / Project Facilities",
+      "currency": "AED",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "EIBOR + margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "UAE Law",
+      "observation": "Minimal corporate debt funded by RERA escrow milestone presales collections"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 50.0,
+    "2027": 100.0,
+    "2028": 150.0,
+    "2029": 200.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 500.0,
+    "source": "Emaar Development DFM Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "RERA escrow ring-fencing of project customer advances",
+    "restricted_payments_covenant": "Substantial cash dividend distributions to parent Emaar Properties and minorities",
+    "change_of_control_put": "Emaar Properties PJSC majority ownership",
+    "negative_pledge": "Standard UAE corporate facility covenants"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "UAE Relationship Bank Revolving Credit Lines",
+    "total_committed_capacity_usd_m": 1000.0,
+    "drawn_amount_usd_m": 100.0,
+    "undrawn_available_usd_m": 900.0,
+    "drawn_margin": "EIBOR + 110 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "ENBD, FAB, DIB",
+    "rcf_financial_covenants": "Net cash / conservative leverage"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "UAE Commercial Law",
+    "thesis": "AED 119.8bn ($32.6bn) contracted revenue backlog and 52% EBITDA margin provide overwhelming asset coverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Flagship Dubai Build-to-Sell Engine (AED 119.8bn Backlog, 52% Margin)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Emaar Development (Emaar Properties' flagship UAE residential development subsidiary) grew 9M26 revenue +26% YoY to AED 22.2bn, EBITDA +28% to AED 11.4bn (52% margin), and PAT +24% to AED 10.8bn. An AED 119.8bn ($32.6bn) revenue backlog provides multi-year earnings and cash flow visibility."
+    },
+    "positives": [
+      "Massive AED 119.8bn ($32.6bn) revenue backlog securing multi-year deliveries.",
+      "Industry-leading ~52% EBITDA margin (AED 11.4bn in 9M26).",
+      "RERA escrow presales funding construction with minimal corporate debt."
+    ],
+    "negatives": [
+      "Pure exposure to Dubai residential real estate cycle and off-plan demand moderation (9M26 sales AED 26.2bn vs FY25 record AED 71.1bn).",
+      "High dividend upstreaming to parent Emaar Properties.",
+      "Contractor/land acquisition cost inflation."
+    ],
+    "background": {
+      "business_overview": "UAE build-to-sell residential & commercial property developer; core growth arm of Emaar Properties.",
+      "asset_perimeter": "Master-planned Dubai communities (Downtown, Dubai Creek Harbour, Dubai Hills, Emaar Beachfront).",
+      "ownership_governance": "Majority owned by Emaar Properties PJSC (DFM: EMAAR); listed separately on DFM (EMAARDEV)."
+    },
+    "recent_drivers": [
+      "9M26 DFM: Revenue AED 22.2bn (+26% YoY), EBITDA AED 11.4bn (+28% YoY, 52% margin), PAT AED 10.8bn (+24% YoY).",
+      "9M26 property sales AED 26.2bn ($7.1bn); contracted backlog AED 119.8bn ($32.6bn) as of 30-Sep-26.",
+      "FY25 record property sales AED 71.1bn (+8.7% YoY); FY25 closing backlog AED 125.2bn."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY2026 Audited DFM Results & Dividend",
+        "impact": "Confirms full-year cash conversion and payout to parent."
+      },
+      {
+        "date": "2027",
+        "event": "Dubai Masterplan Handover Pace",
+        "impact": "Converts AED 119.8bn backlog into revenue/cash."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 30-Sep-26 unrestricted corporate cash vs RERA escrow cash and gross debt.",
+        "focus_area": "Liquidity",
+        "relevance": "Balance sheet"
+      },
+      {
+        "question": "Explain moderation in 9M26 sales (AED 26.2bn) vs FY25 pace (AED 71.1bn).",
+        "focus_area": "Demand",
+        "relevance": "Backlog replenishment"
+      },
+      {
+        "question": "Detail expected 2027 dividend upstreaming vs land bank capex.",
+        "focus_area": "Cash Allocation",
+        "relevance": "Liquidity buffer"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Backlog Conversion & Margin",
+      "management_target": "Maintain >50% EBITDA margin on AED 119.8bn backlog",
+      "current_runrate": "9M26 EBITDA AED 11.4bn (~52% margin)",
+      "tracking_status": "On Track",
+      "variance_analysis": "EBITDA +28% YoY outpacing revenue +26%",
+      "last_guided_source": "Emaar Dev 9M26 DFM",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "15:00 Dubai",
+    "ir_webcast_url": "https://properties.emaar.com/en/investor-relations/",
+    "days_to_earnings": 75
+  },
+  "management_questions": [
+    {
+      "question": "Confirm 30-Sep-26 unrestricted corporate cash vs RERA escrow cash and gross debt.",
+      "focus_area": "Liquidity",
+      "relevance": "Balance sheet"
+    },
+    {
+      "question": "Explain moderation in 9M26 sales (AED 26.2bn) vs FY25 pace (AED 71.1bn).",
+      "focus_area": "Demand",
+      "relevance": "Backlog replenishment"
+    },
+    {
+      "question": "Detail expected 2027 dividend upstreaming vs land bank capex.",
+      "focus_area": "Cash Allocation",
+      "relevance": "Liquidity buffer"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Emaar Development PJSC (9M26 AED 11.4bn EBITDA, AED 119.8bn Backlog)",
+      "source": "Emaar Development FY25 Audited & 9M 2026 DFM Financial Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev AED 22.2bn (+26%), EBITDA AED 11.4bn (52%), PAT AED 10.8bn (+24%), backlog AED 119.8bn."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "emaar_dev",
+      "sector": "Real Estate",
+      "topic": "9M26 AED 11.4bn EBITDA & Backlog",
+      "source": "Emaar Development FY25 Audited & 9M 2026 DFM Financial Results, read 2026-12-02",
+      "note": "9M26 rev AED 22.2bn (+26%), EBITDA AED 11.4bn (52%), PAT AED 10.8bn; backlog AED 119.8bn ($32.6bn)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

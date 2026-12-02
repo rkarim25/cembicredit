@@ -38,7 +38,8 @@
       "gross_debt": 14400.0,
       "observations": {
         "notes": "FY25 record revenue SAR 77.8bn (+2.5%), EBITDA SAR 24.5bn (+6.1% ex-one-offs), long-term loans SAR 14.4bn."
-      }
+      },
+      "calculated_ebitda": 24500.0
     },
     {
       "period": "9M26",
@@ -56,7 +57,8 @@
       "net_leverage": 0.6,
       "observations": {
         "notes": "9M26 rev SAR 60.10bn (+3.7%), EBITDA SAR 19.15bn (+3.5%, 31.9% margin), NPAT SAR 10.92bn (+2.6-6.3% normalized), total debt SAR 23.7bn, ex-stc-bank cash SAR 8.3bn."
-      }
+      },
+      "calculated_ebitda": 19150.0
     }
   ],
   "supplementary_data": {
@@ -1076,6 +1078,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "A1 / A+",
+      "price": 97.5,
+      "ytm": 4.85,
+      "spread_bp": 80,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1189,7 +1204,8 @@
     },
     "recent_drivers": [
       "9M26 (Tadawul): Rev SAR 60.1bn (+3.7%), EBITDA SAR 19.2bn (+3.5%), NPAT SAR 10.9bn, total debt SAR 23.7bn vs SAR 8.3bn cash (<0.65x net lev).",
-      "Q3/9M 2026 Results: 9M rev SAR 60.10bn (+3.7% YoY), 9M op profit SAR 11.28bn (+4.1%), 9M NI SAR 10.92bn (Q3 ~SAR 3.6bn); 9M dividends SAR 8.2bn."
+      "Q3/9M 2026 Results: 9M rev SAR 60.10bn (+3.7% YoY), 9M op profit SAR 11.28bn (+4.1%), 9M NI SAR 10.92bn (Q3 ~SAR 3.6bn); 9M dividends SAR 8.2bn.",
+      "9M26 rev SAR 60.10bn (+3.7%), EBITDA SAR 19.15bn (+3.5%, 31.9% margin), NPAT SAR 10.92bn (+2.6-6.3% normalized), total debt SAR 23.7bn, ex-stc-bank cash SAR 8.3bn."
     ],
     "catalysts": [
       {

@@ -123,7 +123,8 @@
     },
     "recent_drivers": [
       "9M/Q3 2026 Results: Assets AED 405.6bn (+33% YoY), Loans AED 190.6bn, Deposits AED 237.1bn, NPAT AED 6.1bn (+18% YoY), ROE 20.4%, NPL 0.7%, CAR 16.7%.",
-      "2026 Issuance: Priced $500m 6.25% Perp NC5.5 AT1 ($2.1bn book) in Feb-26 and $500m 5Y senior bond in Q3-26."
+      "2026 Issuance: Priced $500m 6.25% Perp NC5.5 AT1 ($2.1bn book) in Feb-26 and $500m 5Y senior bond in Q3-26.",
+      "9M26 assets surged +33% YoY to AED 405.6bn, loans AED 190.6bn (+33% YoY), deposits AED 237.1bn (+27% YoY), NPAT AED 6.1bn (+18% YoY; PBT AED 7.3bn), ROE 20.4%, NPL 0.7% (311% coverage, AED 116m net impairment release), CAR 16.7%, LCR 124%."
     ],
     "catalysts": [
       {
@@ -331,6 +332,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
       "price": null,
       "ytm": null,

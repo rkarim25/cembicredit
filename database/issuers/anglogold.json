@@ -37,7 +37,8 @@
       "net_leverage": 0.21,
       "observations": {
         "notes": "FY24 product sales $5.79bn, adj EBITDA $2,747m, adj net debt $567m (total net debt $728m)."
-      }
+      },
+      "calculated_ebitda": 2747.0
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_leverage": -0.14,
       "observations": {
         "notes": "FY25 product sales $9.89bn, record adj EBITDA $6.29bn (+129% YoY), shifted to $879m adjusted net cash (-0.14x net leverage)."
-      }
+      },
+      "calculated_ebitda": 6290.0
     },
     {
       "period": "Q326",
@@ -154,7 +156,8 @@
     },
     "recent_drivers": [
       "Nov-26 (Q326): NI $787m at $4,239/oz realized gold; net cash balance sheet preserved; FY26 guidance reaffirmed.",
-      "2025A: FY25 product sales $9.89bn, record adj EBITDA $6.29bn (+129% YoY), shifted to $879m adjusted net cash (-0.14x net leverage)."
+      "2025A: FY25 product sales $9.89bn, record adj EBITDA $6.29bn (+129% YoY), shifted to $879m adjusted net cash (-0.14x net leverage).",
+      "Q326 EBITDA $1,568m (+12% YoY); FCF $722m; net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m)."
     ],
     "catalysts": [
       {
@@ -314,6 +317,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.21,
+      "ebitda": 2747.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
       "price": null,
       "ytm": null,

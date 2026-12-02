@@ -38,7 +38,8 @@
       "net_profit": -3163.0,
       "observations": {
         "notes": "FY24 rev PLN 64,483m, recurring EBITDA PLN 10,878m (reported PLN 12,215m), net financial debt PLN 4,161m (economic net debt PLN 17,204m incl CO2 provisions), net loss -PLN 3,163m on impairments."
-      }
+      },
+      "calculated_ebitda": 10878.0
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_profit": -3400.0,
       "observations": {
         "notes": "FY25 recurring EBITDA reached record PLN 12.9bn; net economic debt fell to PLN 4.2bn (reported net debt/EBITDA 1.23x); net loss -PLN 3.4bn from non-cash generation write-downs."
-      }
+      },
+      "calculated_ebitda": 12900.0
     },
     {
       "period": "9M26",
@@ -1082,6 +1084,19 @@
       "ebitda": 10878.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB Stable (Fitch, Sep-26) / Baa1 Stable (Moody's, Jul-26)",
+      "price": 99.2,
+      "ytm": 5.3,
+      "spread_bp": 125,
+      "net_leverage": 0.34,
+      "ebitda": 10878.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1195,7 +1210,8 @@
     },
     "recent_drivers": [
       "Nov-26 (Q326 est): Headline EBITDA PLN 4.61bn (recurring PLN 2.89bn), attributable net profit PLN 3.0bn.",
-      "Jul/Sep-26: Moody's confirmed Baa1 Stable (Jul-26); Fitch affirmed BBB Stable (Sep-26), flagging negative FCF from transition capex."
+      "Jul/Sep-26: Moody's confirmed Baa1 Stable (Jul-26); Fitch affirmed BBB Stable (Sep-26), flagging negative FCF from transition capex.",
+      "9M26 rev PLN 48.57bn, net profit swung to +PLN 7.04bn aided by one-off reclamation provision release and solid gas/heat/grid earnings."
     ],
     "catalysts": [
       {

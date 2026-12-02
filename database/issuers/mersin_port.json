@@ -115,7 +115,8 @@
     },
     "recent_drivers": [
       "2026: Fitch affirmed BB- with Positive Outlook; 60-70% USD-tariff EBITDA margin resilience.",
-      "2024A: FY24 revenue +7.7% YoY, EBITDA margin 62.1% (vs 66% prior), ~$600m Nov-28 Eurobond, net leverage ~2.0x."
+      "2024A: FY24 revenue +7.7% YoY, EBITDA margin 62.1% (vs 66% prior), ~$600m Nov-28 Eurobond, net leverage ~2.0x.",
+      "H126 operating revenue $269.0m (+5.3% YoY vs $255.5m H125); Adj. EBITDA $129.2m (48.0% margin); total non-derivative financial liabilities >$1.0bn incl. lease structures."
     ],
     "catalysts": [
       {
@@ -262,6 +263,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.0,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Positive (Fitch) / B Stable (S&P)",
       "price": null,
       "ytm": null,

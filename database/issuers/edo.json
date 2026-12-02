@@ -34,7 +34,8 @@
       "net_leverage": 0.95,
       "observations": {
         "notes": "FY24 revenue $16.07bn, S&P-adj EBITDA ~$8.5bn, net profit $712m, net debt ~$8.1bn (<1.0x leverage)."
-      }
+      },
+      "calculated_ebitda": 8500.0
     },
     {
       "period": "2025A",
@@ -47,7 +48,8 @@
       "net_leverage": 0.8,
       "observations": {
         "notes": "FY25 revenue $14.77bn, EBIT $3.72bn (after $5.2bn royalties & $4.12bn DD&A), net profit $523m. Total equity rose to $11.63bn after $3.31bn shareholder loan converted to equity; leverage <1.0x."
-      }
+      },
+      "calculated_ebitda": 8300.0
     }
   ],
   "capital_structure_tranches": [
@@ -121,7 +123,8 @@
     },
     "recent_drivers": [
       "FY25: Revenue $14.77bn, EBIT $3.72bn, equity up to $11.63bn post-$3.31bn shareholder loan equity conversion.",
-      "Jan-26: Priced 5.14% Sukuk due Jan-2036 (XS3037926865) extending debt maturity curve."
+      "Jan-26: Priced 5.14% Sukuk due Jan-2036 (XS3037926865) extending debt maturity curve.",
+      "2025A: FY25 revenue $14.77bn, EBIT $3.72bn (after $5.2bn royalties & $4.12bn DD&A), net profit $523m. Total equity rose to $11.63bn after $3.31bn shareholder loan converted to equity; leverage <1.0x."
     ],
     "catalysts": [
       {
@@ -263,6 +266,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- (S&P) / BBB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.95,
+      "ebitda": 8500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- (S&P) / BBB+ (Fitch)",
       "price": null,
       "ytm": null,

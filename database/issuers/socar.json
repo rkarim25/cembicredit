@@ -35,7 +35,8 @@
       "ebitda_margin_pct": 10.3,
       "observations": {
         "notes": "FY24 revenue ~AZN 84.7bn, EBITDA AZN 8.7bn; consolidated Southern Gas Corridor (SGC) and STAR Refinery stakes (~AZN 7.8bn enterprise debt integration)."
-      }
+      },
+      "calculated_ebitda": 8700.0
     },
     {
       "period": "2025A",
@@ -53,7 +54,8 @@
       "net_leverage": 0.59,
       "observations": {
         "notes": "FY25 audited revenue AZN 86.3bn (~$50.8bn), EBITDA AZN 10.9bn (+26% YoY, ~$6.4bn), operating profit AZN 5.2bn, CFO +136% YoY. Cash AZN 8,719m (plus AZN 6,261m bank deposits = ~AZN 14.98bn total liquidity) vs AZN 15,103m total debt; Fitch upgraded SCP to 'bb'."
-      }
+      },
+      "calculated_ebitda": 10900.0
     }
   ],
   "capital_structure_tranches": [
@@ -139,7 +141,8 @@
     },
     "recent_drivers": [
       "FY25 (EY Audited): Revenue AZN 86.3bn, EBITDA AZN 10.9bn (+26% YoY), cash AZN 8.72bn (+AZN 6.26bn deposits), debt AZN 15.10bn.",
-      "2026: Fitch affirmed BBB- Stable and upgraded SCP to 'bb'; S&P BB Positive; issued 2035 ($1bn) & 2056 ($1bn) Eurobonds."
+      "2026: Fitch affirmed BBB- Stable and upgraded SCP to 'bb'; S&P BB Positive; issued 2035 ($1bn) & 2056 ($1bn) Eurobonds.",
+      "2025A: FY25 audited revenue AZN 86.3bn (~$50.8bn), EBITDA AZN 10.9bn (+26% YoY, ~$6.4bn), operating profit AZN 5.2bn, CFO +136% YoY. Cash AZN 8,719m (plus AZN 6,261m bank deposits = ~AZN 14.98bn total liquidity) vs AZN 15,103m total debt; Fitch upgraded SCP to 'bb'."
     ],
     "catalysts": [
       {
@@ -301,6 +304,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 8700.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
       "price": null,
       "ytm": null,

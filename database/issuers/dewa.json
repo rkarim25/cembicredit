@@ -36,7 +36,8 @@
       "net_profit": 9090.0,
       "observations": {
         "notes": "FY25 rev AED 32.84bn, EBITDA AED 17.37bn (52.9% margin), PAT AED 9.09bn."
-      }
+      },
+      "calculated_ebitda": 17370.0
     },
     {
       "period": "9M26",
@@ -52,7 +53,8 @@
       "net_profit": 7630.0,
       "observations": {
         "notes": "9M26 record rev AED 25.74bn (+3.3% YoY), EBITDA AED 13.43bn (+2.1%, 52.2% margin), PAT AED 7.63bn (+11.7%), CFO AED 14.59bn, total borrowings ~AED 44.7bn."
-      }
+      },
+      "calculated_ebitda": 13430.0
     }
   ],
   "capital_structure_tranches": [
@@ -109,7 +111,8 @@
     },
     "recent_drivers": [
       "9M26: Record rev AED 25.74bn (+3.3%), EBITDA AED 13.43bn, PAT AED 7.63bn (+11.7%), CFO AED 14.59bn.",
-      "2025A: FY25 rev AED 32.84bn, EBITDA AED 17.37bn (52.9% margin), PAT AED 9.09bn."
+      "2025A: FY25 rev AED 32.84bn, EBITDA AED 17.37bn (52.9% margin), PAT AED 9.09bn.",
+      "9M26 record rev AED 25.74bn (+3.3% YoY), EBITDA AED 13.43bn (+2.1%, 52.2% margin), PAT AED 7.63bn (+11.7%), CFO AED 14.59bn, total borrowings ~AED 44.7bn."
     ],
     "catalysts": [
       {
@@ -256,6 +259,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
       "price": null,
       "ytm": null,

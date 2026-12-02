@@ -39,7 +39,8 @@
       "net_leverage": 0.66,
       "observations": {
         "revenue": "Pre-full-year MPNU consolidation; pro-forma combined EBITDA was $1,353.5m (0.66x pro-forma leverage)."
-      }
+      },
+      "calculated_ebitda": 539.0
     },
     {
       "period": "2025A",
@@ -56,7 +57,8 @@
       "net_leverage": 0.53,
       "observations": {
         "revenue": "Full-year consolidation of shallow-water MPNU offshore assets drove revenue +144% YoY to $2,726m and EBITDA +137% to $1,275.4m."
-      }
+      },
+      "calculated_ebitda": 1275.4
     },
     {
       "period": "9M26",
@@ -76,7 +78,8 @@
         "revenue": "9M26 revenue $2,764m (+27% YoY) on 144,999 boepd production (Q3: 155,801 boepd) and $96.19/bbl realized oil.",
         "ebitda": "9M26 Adj EBITDA $1,530m (+38% YoY), PAT $260.2m (+174% YoY), 9M FCF $749m.",
         "net_leverage": "Net debt slashed 65% to $234.9m (0.14x Net Debt/EBITDA); remaining $100m MPNU acquisition facility repaid 27-Oct-26."
-      }
+      },
+      "calculated_ebitda": 1530.0
     }
   ],
   "capital_structure_tranches": [
@@ -141,7 +144,8 @@
     },
     "recent_drivers": [
       "9M 2026 Results: Revenue $2,764m (+27% YoY), Adj EBITDA $1,530m (+38% YoY), FCF $749m, Net Debt $234.9m (0.14x).",
-      "27-Oct-26: Fully repaid remaining $100m balance on MPNU acquisition facility, clearing all MPNU acquisition debt."
+      "27-Oct-26: Fully repaid remaining $100m balance on MPNU acquisition facility, clearing all MPNU acquisition debt.",
+      "9M26: revenue: 9M26 revenue $2,764m (+27% YoY) on 144,999 boepd production (Q3: 155,801 boepd) and $96.19/bbl realized oil. ebitda: 9M26 Adj EBITDA $1,530m (+38% YoY), PAT $260.2m (+174% YoY), 9M FCF $749m. net_leverage: Net debt slashed 65% to $234.9m (0.14x Net Debt/EBITDA); remaining $100m MPNU acquisition facility "
     ],
     "catalysts": [
       {
@@ -346,6 +350,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B / B2 / B",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.66,
+      "ebitda": 539.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B / B2 / B",
       "price": null,
       "ytm": null,

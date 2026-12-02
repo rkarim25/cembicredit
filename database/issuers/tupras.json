@@ -37,7 +37,8 @@
       "net_leverage": 0.0,
       "observations": {
         "notes": "FY25 revenue TRY 830.36bn, EBITDA TRY 64.5bn, net cash TRY 57.0bn, capex $476m."
-      }
+      },
+      "calculated_ebitda": 64500.0
     },
     {
       "period": "9M26",
@@ -1064,6 +1065,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB / BB-",
+      "price": 99.5,
+      "ytm": 7.2,
+      "spread_bp": 315,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB / BB-",
       "price": 99.5,
       "ytm": 7.2,

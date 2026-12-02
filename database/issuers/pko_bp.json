@@ -102,7 +102,8 @@
     },
     "recent_drivers": [
       "Nov-26 (9M26): NI PLN 8.22bn, ROE 19.0%, C/I 31.0%, Tier 1 15.28%, CoR 27-30bps, CHF provisions down to PLN 1.1bn.",
-      "2025A: FY25 net profit PLN 10.7bn after absorbing PLN 4.4bn CHF mortgage legal risk provisions; total assets ~$162.3bn."
+      "2025A: FY25 net profit PLN 10.7bn after absorbing PLN 4.4bn CHF mortgage legal risk provisions; total assets ~$162.3bn.",
+      "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions \u2014 sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
     ],
     "catalysts": [
       {
@@ -262,6 +263,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A2 (Moody's) / A- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A2 (Moody's) / A- (S&P)",
       "price": null,
       "ytm": null,

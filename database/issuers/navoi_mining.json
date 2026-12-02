@@ -39,7 +39,9 @@
       "net_leverage": 0.55,
       "observations": {
         "notes": "FY24 rev ~$7.4bn, Adj EBITDA $4,561m, CFO $2,702m, cash capex $914m, equity $4,809m, net debt $2,491m (0.5x). Issued $1.0bn debut Eurobonds in Oct-24."
-      }
+      },
+      "calculated_ebitda": 4561.0,
+      "fcf": 1788.0
     },
     {
       "period": "2025A",
@@ -56,7 +58,9 @@
       "net_leverage": 0.34,
       "observations": {
         "notes": "FY25 rev $10.8bn, gold output 3.15Moz, Adj EBITDA $6,951m (64.2% margin), CFO $4,652m, cash capex $1,019m, equity $5,425m, net debt $2,360m (0.3x). Tapped $500m 6.75% 2030 Eurobond in May-25."
-      }
+      },
+      "calculated_ebitda": 6951.0,
+      "fcf": 3633.0
     },
     {
       "period": "H126",
@@ -72,7 +76,8 @@
       "net_leverage": 0.3,
       "observations": {
         "notes": "H126 rev $7,070m (+49.9% YoY), Adj EBITDA $4,890m (+59.8% YoY, 69.2% margin), NPAT $2,380m, gold output 1.51Moz (-1.8% YoY), AISC $1,647/oz (vs $1,164/oz H125 on gold-linked royalties/stripping), cash capex $543m, net leverage 0.3x."
-      }
+      },
+      "calculated_ebitda": 4890.0
     }
   ],
   "capital_structure_tranches": [
@@ -158,7 +163,8 @@
     },
     "recent_drivers": [
       "H126: Revenue $7.07bn (+49.9% YoY), Adj EBITDA $4.89bn (+59.8% YoY, 69.2% margin), NPAT $2.38bn, net leverage 0.3x.",
-      "FY25: Revenue $10.8bn, Adj EBITDA $6.95bn, CFO $4.65bn, net debt $2.36bn; Fitch affirmed BB Positive (SCP bb+, RR4)."
+      "FY25: Revenue $10.8bn, Adj EBITDA $6.95bn, CFO $4.65bn, net debt $2.36bn; Fitch affirmed BB Positive (SCP bb+, RR4).",
+      "H126 rev $7,070m (+49.9% YoY), Adj EBITDA $4,890m (+59.8% YoY, 69.2% margin), NPAT $2,380m, gold output 1.51Moz (-1.8% YoY), AISC $1,647/oz (vs $1,164/oz H125 on gold-linked royalties/stripping), cash capex $543m, net leverage 0.3x."
     ],
     "catalysts": [
       {
@@ -327,6 +333,19 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 4561.0,
+      "fcf": 1788.0,
       "guidance_status": "On Track"
     }
   ],

@@ -99,7 +99,8 @@
     },
     "recent_drivers": [
       "FY25: Sold ~400k vehicles, revenue $4.1bn, Fitch EBITDA $355m, cash $89.5m (vs $42.8m YE24).",
-      "Refinancing & Upgrade: Placed $350m 7.375% Nov-30 Eurobond (XS3187746097) to retire May-26 $300m notes; Fitch upgraded to BB Stable."
+      "Refinancing & Upgrade: Placed $350m 7.375% Nov-30 Eurobond (XS3187746097) to retire May-26 $300m notes; Fitch upgraded to BB Stable.",
+      "2025A: FY25 sales ~400k vehicles, revenue $4.1bn, Fitch-defined EBITDA $355m, cash doubled to $89.5m; issued $350m 7.375% Nov-30 Eurobond (XS3187746097) to retire $300m May-26 notes."
     ],
     "catalysts": [
       {
@@ -228,6 +229,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
       "price": null,
       "ytm": null,

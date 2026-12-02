@@ -1,0 +1,231 @@
+{
+  "metadata": {
+    "id": "bank_aljazira",
+    "name": "Bank AlJazira",
+    "ticker": "BJAZ",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+    "tier": "BBB",
+    "benchmark_bond": "Bank AlJazira SAIBOR+ Tier 2 Sukuk Dec-31 (SA15EFK0JH39) / AT1 Sukuk",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_AlJazira_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-814b-90d0-e10e46a1fe53",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_AlJazira_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "SAR",
+    "provenance": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Bank AlJazira FY25 Audited Tadawul Report",
+      "assets": 165900.0,
+      "loans": 110900.0,
+      "net_profit": 1506.0,
+      "npl_pct": 1.03,
+      "observations": "FY25 PAT SAR 1,506m (+22% YoY), assets SAR 165.9bn (+11% YoY), net financing SAR 110.9bn (+14% YoY), NPL 1.03%, CoR 36 bps."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "Bank AlJazira 9M 2026 Tadawul Financial Results",
+      "assets": 183220.0,
+      "loans": 123370.0,
+      "deposits": 129850.0,
+      "net_profit": 1319.4,
+      "equity": 23400.0,
+      "car_pct": 19.3,
+      "npl_pct": 0.96,
+      "ldr_pct": 95.0,
+      "observations": "9M26 PAT SAR 1,319.4m (+15.4% YoY vs SAR 1,143.3m), assets SAR 183.22bn (+12.1%), loans SAR 123.37bn (+14.4%), deposits SAR 129.85bn (+12.6%, CASA 45.1%), CAR 19.3%, NPL 0.96%, CoR 28 bps."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank AlJazira SAR Tier 2 Sukuk due Dec 2031 (SA15EFK0JH39)",
+      "instrument_type": "Tier 2 Subordinated Sukuk",
+      "currency": "SAR",
+      "amount_outstanding_usd_m": 533.0,
+      "coupon": "6M SAIBOR + margin",
+      "maturity": "2031-12-08",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "Saudi Arabian Law",
+      "observation": "Dec-26 early call option window alongside domestic Tier 1 sukuk issuance"
+    },
+    {
+      "tranche_name": "Bank AlJazira Perpetual Additional Tier 1 Sukuk (H1 2026 Issue)",
+      "instrument_type": "Additional Tier 1 Perpetual Sukuk",
+      "currency": "SAR/USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "Fixed Reset",
+      "maturity": "2099-12-31",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "Saudi / English Law",
+      "observation": "Replaced called $500m 3.95% AT1 (XS2358740590 redeemed 29-Jun-26); lifted equity to SAR 23.4bn"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 1033.0,
+    "total_outstanding_usd_m": 1033.0,
+    "source": "Bank AlJazira Tadawul & Sukuk Filings"
+  },
+  "covenant_analysis": {
+    "cet1_regulatory_floor": "SAMA Basel III Pillar 1 CAR 19.3% at 9M26",
+    "total_car_floor": "19.3% CAR providing substantial loss-absorption cushion",
+    "at1_loss_absorption": "SAMA PONV & non-cumulative profit distribution on AT1 sukuk",
+    "liquidity_ratios": "LDR ~95.0% with CASA ratio rising to 45.1%"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SAMA Liquidity Facilities & Interbank Sukuk Funding",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 400.0,
+    "undrawn_available_usd_m": 1100.0,
+    "drawn_margin": "SAIBOR + 65 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "SAMA & GCC Interbank",
+    "rcf_financial_covenants": "SAMA regulatory compliance"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Strong Saudi Islamic Franchise (19.3% CAR, 0.96% NPL, +15.4% PAT)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank AlJazira grew 9M26 net profit +15.4% YoY to SAR 1,319.4m as financing rose +14.4% to SAR 123.37bn and NPLs improved below 1% to 0.96% (28 bps CoR). Active capital management—calling its $500m 3.95% AT1 in Jun-26 and issuing fresh Tier 1 sukuk—supports a 19.3% CAR."
+    },
+    "positives": [
+      "Clean asset quality with 9M26 NPL ratio down to 0.96% and cost of risk 28 bps.",
+      "Strong 19.3% CAR and SAR 23.4bn equity post H126 AT1 issuance.",
+      "15.4% YoY net profit growth and rising 45.1% CASA deposit mix."
+    ],
+    "negatives": [
+      "Mid-tier Saudi market share vs megabanks (SNB, Al Rajhi, Riyad).",
+      "Rapid +14.4% loan growth requiring sustained deposit mobilization (LDR ~95%).",
+      "Vision 2030 funding competition keeping Saudi time-deposit costs elevated."
+    ],
+    "background": {
+      "business_overview": "Shariah-compliant Saudi commercial and retail bank with brokerage/takaful arms.",
+      "asset_perimeter": "SAR 183.22bn balance sheet across Saudi corporate, retail mortgage, and treasury assets.",
+      "ownership_governance": "Listed on Tadawul (1020); regulated by Saudi Central Bank (SAMA)."
+    },
+    "recent_drivers": [
+      "9M26 Tadawul: PAT SAR 1,319.4m (+15.4% YoY), assets SAR 183.22bn (+12.1%), loans SAR 123.37bn (+14.4%), deposits SAR 129.85bn (+12.6%).",
+      "Capital & Asset Quality: 9M26 CAR 19.3%, equity SAR 23.4bn, NPL 0.96%, CoR 28 bps.",
+      "Jun-26: Redeemed $500m 3.95% AT1 (XS2358740590) at first call date; Dec-26 call watch on Tier 2 SA15EFK0JH39."
+    ],
+    "catalysts": [
+      {
+        "date": "Dec-26",
+        "event": "Tier 2 Sukuk (SA15EFK0JH39) Early Call Option",
+        "impact": "Potential call and domestic refinancing at tighter spreads."
+      },
+      {
+        "date": "Feb-27",
+        "event": "FY2026 Audited Tadawul Results",
+        "impact": "Confirms full-year NIM, CASA mix, and CAR trajectory."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm execution plan for December 2026 early call option on Tier 2 Sukuk SA15EFK0JH39.",
+        "focus_area": "Capital Stack",
+        "relevance": "Refinancing"
+      },
+      {
+        "question": "Break down 9M26 CET1 vs Tier 1 ratio inside the 19.3% Total CAR.",
+        "focus_area": "Capitalization",
+        "relevance": "Loss absorption"
+      },
+      {
+        "question": "Assess SAMA LDR regulatory headroom at 95% gross loan-to-deposit ratio.",
+        "focus_area": "Funding",
+        "relevance": "Growth capacity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Financing Growth & Asset Quality",
+      "management_target": "Double-digit asset growth with NPL <1.1% and CAR >18%",
+      "current_runrate": "9M26 loans +14.4%, NPL 0.96%, CAR 19.3%",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "NPL and CoR (28 bps) stronger than FY25",
+      "last_guided_source": "Bank AlJazira 9M26 Tadawul",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-10",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "15:00 Riyadh",
+    "ir_webcast_url": "https://www.bankaljazira.com/en-us/investor-relations",
+    "days_to_earnings": 70
+  },
+  "management_questions": [
+    {
+      "question": "Confirm execution plan for December 2026 early call option on Tier 2 Sukuk SA15EFK0JH39.",
+      "focus_area": "Capital Stack",
+      "relevance": "Refinancing"
+    },
+    {
+      "question": "Break down 9M26 CET1 vs Tier 1 ratio inside the 19.3% Total CAR.",
+      "focus_area": "Capitalization",
+      "relevance": "Loss absorption"
+    },
+    {
+      "question": "Assess SAMA LDR regulatory headroom at 95% gross loan-to-deposit ratio.",
+      "focus_area": "Funding",
+      "relevance": "Growth capacity"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Bank AlJazira (9M26 PAT +15.4%, CAR 19.3%, NPL 0.96%)",
+      "source": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 PAT SAR 1,319.4m (+15.4%), assets SAR 183.22bn, CAR 19.3%, NPL 0.96%; Jun-26 $500m AT1 called."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "bank_aljazira",
+      "sector": "Banks",
+      "topic": "9M26 Results & AT1/T2 Call Management",
+      "source": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02",
+      "note": "9M26 PAT SAR 1,319.4m (+15.4%), CAR 19.3%, NPL 0.96%; called $500m AT1 Jun-26; Dec-26 T2 call watch."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

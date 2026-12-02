@@ -4,7 +4,7 @@ _Page created 01-Dec-26 from `database/issuers/nbb.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B+ / B2 Sovereign-Anchored (Mumtalakat 44%+).
 

@@ -134,7 +134,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: PAT OMR 57.58m (+11.2% YoY), Assets OMR 6.07bn: Strong balance sheet expansion (+12.9% YoY) funded by +9.5% deposit growth.",
-      "Nov 2025 \u2014 $450m 6.625% AT1 Issuance (XS3215636435): Refinanced legacy AT1 and locked in perpetual call structure to Nov-2030."
+      "Nov 2025 \u2014 $450m 6.625% AT1 Issuance (XS3215636435): Refinanced legacy AT1 and locked in perpetual call structure to Nov-2030.",
+      "9M26 net profit OMR 57.58m (+11.2% YoY vs OMR 51.77m); assets OMR 6,072m (+12.9% YoY); deposits OMR 4,459m (+9.5% YoY); equity OMR 928m (incl. OMR 283m AT1)."
     ],
     "catalysts": [
       {
@@ -239,6 +240,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
       "price": null,
       "ytm": null,

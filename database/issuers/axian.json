@@ -151,7 +151,9 @@
       "ownership_governance": "Rated B+ Stable (S&P / Fitch); disclosures sourced from Axian Telecom FY24/FY25 Audited Reports & 9M 2026 Results, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M26 Results: Rev $1,505m (+23%), Adj. EBITDA $626m (+20%), Lev 2.1x: Cash nearly doubled to $294.6m (USD/EUR heavy) strengthening 2027 liquidity."
+      "Nov 2026 \u2014 9M26 Results: Rev $1,505m (+23%), Adj. EBITDA $626m (+20%), Lev 2.1x: Cash nearly doubled to $294.6m (USD/EUR heavy) strengthening 2027 liquidity.",
+      "9M26 rev $1,505m (+23% YoY); Adj. EBITDA $626m (+20% YoY; Q3 $227m); cash surged to $294.6m (from $153.8m YE25); net debt/Adj. EBITDA improved to 2.1x.",
+      "2025A: 9M25 rev $1,224m / Adj. EBITDA $522m; YE25 cash $153.8m; adj. net debt ~$1.6bn (2.3x); issued $600m 7.250% 2030 notes (XS3107112503)."
     ],
     "catalysts": [
       {
@@ -256,6 +258,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ Stable (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.25,
+      "ebitda": 629.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ Stable (S&P / Fitch)",
       "price": null,
       "ytm": null,

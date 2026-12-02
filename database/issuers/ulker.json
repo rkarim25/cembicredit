@@ -35,7 +35,8 @@
       "net_leverage": 0.97,
       "observations": {
         "notes": "FY25 rev TRY 112.0bn, EBITDA margin 16.5% (~TRY 18.48bn), covenant net debt/EBITDA 0.97x."
-      }
+      },
+      "calculated_ebitda": 18480.0
     },
     {
       "period": "9M26",
@@ -106,7 +107,8 @@
     },
     "recent_drivers": [
       "9M26: Ex-IAS 29 rev +19.4% YoY (TRY 95.7bn reported), covenant net leverage 1.45x.",
-      "2025A: FY25 rev TRY 112.0bn, EBITDA margin 16.5% (~TRY 18.48bn), covenant net debt/EBITDA 0.97x."
+      "2025A: FY25 rev TRY 112.0bn, EBITDA margin 16.5% (~TRY 18.48bn), covenant net debt/EBITDA 0.97x.",
+      "9M26 reported IAS 29 revenue TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn); 9M26 EBITDA TRY 11.1bn (11.6% margin) amid cocoa cost & pricing pressures."
     ],
     "catalysts": [
       {
@@ -253,6 +255,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / BB Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch) / BB Negative (S&P)",
       "price": null,
       "ytm": null,

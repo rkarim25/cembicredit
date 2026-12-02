@@ -48,7 +48,8 @@
       "net_leverage": -0.06,
       "observations": {
         "notes": "FY25 revenue PLN 267.8bn, LIFO EBITDA PLN 41.5bn (adj PLN 41.9bn, reported PLN 40.5bn), net cash PLN 1.4bn (-0.06x net leverage)."
-      }
+      },
+      "calculated_ebitda": 41500.0
     },
     {
       "period": "9M26",
@@ -62,7 +63,8 @@
       "net_leverage": 0.1,
       "observations": {
         "notes": "9M26 rev PLN 232.4bn, LIFO EBITDA ex-impairments PLN 42.8bn, CFO PLN 36.4bn, ultra-low net debt/EBITDA 0.10x."
-      }
+      },
+      "calculated_ebitda": 42800.0
     }
   ],
   "supplementary_data": {
@@ -1083,6 +1085,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB+ / A3",
+      "price": 98.8,
+      "ytm": 5.05,
+      "spread_bp": 100,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1214,7 +1229,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): LIFO EBITDA PLN 42.8bn, CFO PLN 36.4bn, net leverage 0.10x.",
-      "Q3/9M 2026 Results: Q3 LIFO EBITDA PLN 14.8bn, 9M LIFO EBITDA PLN 42.8bn, gross debt PLN 30.5bn, net leverage -0.06x (net cash)."
+      "Q3/9M 2026 Results: Q3 LIFO EBITDA PLN 14.8bn, 9M LIFO EBITDA PLN 42.8bn, gross debt PLN 30.5bn, net leverage -0.06x (net cash).",
+      "9M26 rev PLN 232.4bn, LIFO EBITDA ex-impairments PLN 42.8bn, CFO PLN 36.4bn, ultra-low net debt/EBITDA 0.10x."
     ],
     "catalysts": [
       {

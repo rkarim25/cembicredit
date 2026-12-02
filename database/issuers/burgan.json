@@ -115,7 +115,8 @@
     },
     "recent_drivers": [
       "9M26 (Boursa Kuwait): Assets KWD 9.4bn, Deposits KWD 5.5bn (+6% YoY), Loans KWD 5.1bn (+8% YoY), NPAT KWD 22m (IAS 29 Turkey drag), CoR 50bp.",
-      "Dec-26 Catalyst: Upcoming first call/reset window on $500m 2.75% Tier 2 due Dec 2031 (XS2265369491)."
+      "Dec-26 Catalyst: Upcoming first call/reset window on $500m 2.75% Tier 2 due Dec 2031 (XS2265369491).",
+      "9M26 assets KWD 9.4bn (vs 8.9bn 9M25), deposits KWD 5.5bn (+6% YoY; Kuwait +5%), loans KWD 5.1bn (+8% YoY), attributable NPAT KWD 22m (vs 32m 9M25 due to Turkey IAS 29 hyperinflation & cautious provisioning), cost of credit eased to 50bp."
     ],
     "catalysts": [
       {
@@ -282,6 +283,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A+ (Fitch) / BBB+ (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A+ (Fitch) / BBB+ (CI)",
       "price": null,
       "ytm": null,

@@ -7,7 +7,7 @@
     "region": "Africa",
     "sector": "Energy",
     "type": "corp",
-    "rating": "CCC+ / CCC+ / Caa2",
+    "rating": "CCC+ / Caa2 (Post-Restructuring)",
     "tier": "B",
     "benchmark_bond": "TLWLN 10.250% 2028 (15.00% all-in)",
     "price": 97.0,
@@ -16,7 +16,7 @@
     "model_file": "Tullow_Oil_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681c2ad7ddb4ae404fb62",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tullow_Oil_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "cognitive_credit_id": "tullowoil",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/tullowoil/description",
     "model_type": "corp",
@@ -462,6 +462,13 @@
     "thesis": "Tullow Oil reached a landmark $387m Ghana ICC tax arbitration settlement in Nov-26 ($112m upfront cash), trimming FY26 FCF guidance to $160m-$210m but removing the single largest legal overhang ahead of its 2027 refinancing. Structural recovery anchored by Ghana energy asset perimeter and TLWLN 10.250% 2028 (15.00% all-in) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "tullow",
+      "sector": "Energy",
+      "topic": "Late-Nov-26 Production >42 kboepd Beat",
+      "source": "Fitch / S&P / Filings (Dec-26)",
+      "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance."
+    },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
@@ -1463,6 +1470,19 @@
       "ebitda": 1008.1,
       "fcf": 141.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "CCC+ / Caa2 (Post-Restructuring)",
+      "price": 97.0,
+      "ytm": 16.5,
+      "spread_bp": 1180,
+      "net_leverage": 1.41,
+      "ebitda": 1008.1,
+      "fcf": 141.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1659,7 +1679,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "verdict": {
       "stance": "Neutral / Cautious (Overweight Withdrawn)",
       "target_price": null,
@@ -1687,6 +1707,7 @@
       "ownership_governance": "Rated CCC+ / CCC+ / Caa2; disclosures sourced from financials reconciled to the Cognitive Credit workbook (USD)."
     },
     "recent_drivers": [
+      "Late-Nov-26 Trading Update: Tullow guided FY26 production to exceed the upper end of 34-42 kboepd on strong Jubilee/TEN Ghana well performance alongside steady debt reduction post 2026 restructuring.",
       "26 Nov 2026 \u2014 Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
       "Late-Nov 26: Raised FY26 production guidance on strong Jubilee & TEN performance in Ghana, reinforcing $160m-$210m FY26 FCF guidance alongside the $387m Ghana ICC tax settlement.",
       "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing.",
@@ -1708,6 +1729,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "02-Dec-26 News: FY26 Production Tracking Above 42 kboepd Guidance Ceiling",
+      "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
+      "status": "Current Living View",
+      "summary": "Late-Nov trading update guides FY26 output above upper end of 34-42 kboepd on Jubilee/TEN outperformance."
+    },
     {
       "date": "2026-11-30",
       "title": "26-Nov-26 Trading Update: FY26 Output Above Top End of 34-42 kboepd Guidance",

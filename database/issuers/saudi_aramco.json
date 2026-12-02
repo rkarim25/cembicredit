@@ -38,7 +38,8 @@
         "notes": "FY24 sales SAR 1,637.3bn (~$436.6bn), NI $106.2bn, CFO $135.7bn, capex $53.3bn ($50.4bn organic), FCF $85.3bn, gearing 4.5%. FY24 EBITDA ~SAR 872.4bn (~$232.6bn), CFO $136bn."
       },
       "ebitda": 232600.0,
-      "net_leverage": 0.2
+      "net_leverage": 0.2,
+      "calculated_ebitda": 232600.0
     },
     {
       "period": "2025A",
@@ -54,7 +55,8 @@
         "notes": "FY25 sales SAR 1,559.34bn (~$415.8bn), reported NI $93.4bn (adj NI $104.7bn), CFO $136.2bn, capex $52.2bn, FCF $85.4bn, gearing 3.8%. FY25 EBITDA ~SAR 825.1bn (~$220.0bn), FCF ~$85.4bn, Fitch net leverage 0.1x-0.4x."
       },
       "ebitda": 220000.0,
-      "net_leverage": 0.25
+      "net_leverage": 0.25,
+      "calculated_ebitda": 220000.0
     },
     {
       "period": "9M26",
@@ -331,6 +333,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Aa3 (Moody's) / A+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.2,
+      "ebitda": 232600.0,
+      "fcf": 85300.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Aa3 (Moody's) / A+ (Fitch)",
       "price": null,
       "ytm": null,

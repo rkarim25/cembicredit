@@ -106,7 +106,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Assets >TRY 2.6trn, Net Profit TRY 46.7bn (+15% YoY): Strong loan/deposit momentum (+34%/+27% YTD) and 149.6% LCR.",
-      "Mar 2026 \u2014 Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-'): Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity."
+      "Mar 2026 \u2014 Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-'): Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity.",
+      "9M26 assets >TRY 2.60trn; cash loans TRY 1,504bn (total lending TRY 1,998bn, +34% YTD); deposits TRY 1,614bn (+27% YTD); net profit TRY 46.7bn (+15% YoY); RoAE 26.2%; NPL 4.4% (65% coverage); CAR 14.0%, T1 12.1%, LCR 149.6%."
     ],
     "catalysts": [
       {
@@ -224,6 +225,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Stable (Fitch, VR bb-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Stable (Fitch, VR bb-)",
       "price": null,
       "ytm": null,

@@ -103,7 +103,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Net Profit BHD 62m (+9%), Operating Income BHD 138m (+16%): Core NII and fee growth drove earnings expansion even as securities MTM weighed on comprehensive income.",
-      "2026 \u2014 Sustainability-Linked Conversion of $500m Club Facility: Maintained diversified international wholesale liquidity alongside XS2834924867."
+      "2026 \u2014 Sustainability-Linked Conversion of $500m Club Facility: Maintained diversified international wholesale liquidity alongside XS2834924867.",
+      "9M26 net profit BHD 62.0m (+9% YoY; Q3 BHD 19.0m +6.1% YoY); operating income BHD 138.0m (+16% YoY); OCI pressured by securities mark-to-market."
     ],
     "catalysts": [
       {
@@ -221,6 +222,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B2 Stable (Moody's)",
       "price": null,
       "ytm": null,

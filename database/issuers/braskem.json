@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -774,6 +774,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "braskem",
+      "sector": "Materials",
+      "topic": "08-Dec-26 NY Ch.15 Hearing & Opposition",
+      "source": "Fitch / S&P / Filings (Dec-26)",
+      "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active."
+    },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
@@ -1701,10 +1708,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-02",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1730,6 +1750,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "Dec-26 Court Calendar: NY Chapter 15 (Case No. 26-11522, Judge Wiles) critical recognition hearing set for 08-Dec-26 with dissenting funds opposing recognition for Braskem America Finance; S\u00e3o Paulo court keeps 120-day extrajudicial stay in force.",
       "Late-Nov/Dec-26 Restructuring Execution: Braskem sought Brazil court extension to formalize 24-Nov $4.9bn deal ($1.3bn Petrobras-backed equity + up to $3.6bn D2E + 10.5% 2031+ takeback w/ PIK to Dec-28) alongside NY Chapter 15 recognition.",
       "24 Nov 2026 \u2014 Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt: Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders.",
       "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
@@ -1796,6 +1817,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "02-Dec-26 News: NY Chapter 15 Recognition Hearing Set 08-Dec-26 Amid Creditor Opposition",
+      "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
+      "status": "Current Living View",
+      "summary": "Dissenting funds oppose Ch.15 recognition for Braskem America Finance ahead of 08-Dec-26 SDNY hearing; Brazil court maintains 120-day stay on $10.9bn deal."
+    },
     {
       "date": "2026-12-01",
       "title": "Restructuring Formalization: Brazil Court Extension & NY Chapter 15 on $4.9bn Deal",

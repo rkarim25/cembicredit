@@ -52,7 +52,8 @@
       "net_leverage": -0.12,
       "observations": {
         "notes": "9M26 rev $22.48bn, EBITDA $5.52bn, CFO $3.68bn, PAT $4.73bn (vs -$117.2m 9M25); swung to net cash $650.8m (debt cut to $5.67bn at mid-26). IPO of 4.1bn shares at NGN 525 (~$1.63bn) launched to fund 1.4 mbpd expansion."
-      }
+      },
+      "calculated_ebitda": 5520.0
     }
   ],
   "supplementary_data": {
@@ -1042,6 +1043,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
       "price": null,
       "ytm": null,

@@ -1037,6 +1037,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "A1 / A-",
+      "price": 100.8,
+      "ytm": 4.75,
+      "spread_bp": 55,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1150,7 +1163,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): NFI +16.7% to SAR 25.33bn, NPAT +13.3% to SAR 20.87bn, CAR 23.6%, Tier 1 21.5%, NPL 0.76%.",
-      "Q3/9M 2026 Results: Record Q3 NP SAR 7.11bn (+12% YoY), 9M NP SAR 20.87bn (+13.3%), Assets SAR 1.08tn (+1.8%), Financing SAR 775bn (+2.5%), ROE 23.3%, CIR 22.2%."
+      "Q3/9M 2026 Results: Record Q3 NP SAR 7.11bn (+12% YoY), 9M NP SAR 20.87bn (+13.3%), Assets SAR 1.08tn (+1.8%), Financing SAR 775bn (+2.5%), ROE 23.3%, CIR 22.2%.",
+      "9M26 assets SAR 1,076bn (+1.8% YoY), net financing & investment income SAR 25.33bn (+16.7% YoY), NPAT SAR 20.87bn (+13.3% YoY), Tier 1 21.5%, CAR 23.6%, NPL 0.76% (152% coverage)."
     ],
     "catalysts": [
       {

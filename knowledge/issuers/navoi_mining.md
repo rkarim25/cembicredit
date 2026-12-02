@@ -4,14 +4,14 @@ _Page created 24-Nov-26 from `database/issuers/navoi_mining.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Positive (Fitch, SCP bb+) / BB Stable (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 7400.0 | 4561.0 |  | 2491.0 | 0.55 |  |
-| 2025A | 10800.0 | 6951.0 |  | 2360.0 | 0.34 |  |
+| 2024A | 7400.0 | 4561.0 | 1788.0 | 2491.0 | 0.55 |  |
+| 2025A | 10800.0 | 6951.0 | 3633.0 | 2360.0 | 0.34 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=navoi_mining) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/navoi_mining.json)

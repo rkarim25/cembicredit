@@ -16,305 +16,31 @@
     "model_file": "Emlak_Konut_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681d49d9cd4e3e2464afb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emlak_Konut_Credit_Model.xlsx",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "fcf_2024a": -98.1,
-    "net_leverage_2024a": 0.49
+    "net_leverage_2024a": 0.49,
+    "financials_currency": "TRY",
+    "provenance": "Emlak Konut GYO FY25 Audited & 9M 2026 KAP IFRS (TMS 29) Filings, rebuilt 2026-12-02; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
-      "period": "2021A",
+      "period": "2025A",
       "is_audited": true,
-      "revenue": 952.0,
-      "ebitda": 227.5,
-      "ebitda_margin_pct": 23.9,
-      "cfo": 184.4,
-      "capex": 118.9,
-      "fcf": -41.7,
-      "cash": 144.4,
-      "gross_debt": 368.9,
-      "net_debt": 224.5,
-      "net_leverage": 0.99,
-      "interest_coverage": 9.21,
-      "observations": {
-        "revenue": "Post-COVID recovery in primary property sales; liquidity conserved across core development land banks.",
-        "ebitda": "Gross margins stable around 28-30% supported by low historical land acquisition costs.",
-        "capex": "Selective land banking capex prioritizing high-demand urban corridors.",
-        "fcf": "Modest working capital absorption as new project construction commences.",
-        "net_leverage": "Net leverage preserved within rating tolerance via presales escrow funding."
-      },
-      "reported_ebitda": 242.3,
-      "calculated_ebitda": 227.5,
-      "ebitda_reconciliation_variance_usd_m": 14.8,
-      "ebitda_reconciliation_variance_pct": 6.5,
-      "ebitda_reconciliation_comment": "Fair Value Property Revaluations: Reported EBITDA reflects +$14.8M (+6.5%) non-cash fair value gains on commercial/retail investment properties (IAS 40); Credit Desk Calculated EBITDA strictly isolates real development cash margins and cash rental receipts.",
-      "cash_interest": 24.7,
-      "change_in_working_capital": 105.4,
-      "tax_expense": 20.2,
-      "fcf_conversion_pct": -18.3,
-      "fcf_bridge": {
-        "calculated_ebitda": 227.5,
-        "capex": 118.9,
-        "cash_interest": 24.7,
-        "change_in_working_capital": 105.4,
-        "tax": 20.2,
-        "fcf": -41.7,
-        "formula_check": "227.5 - 118.9 - 24.7 - (105.4) - 20.2 = -41.7"
-      }
-    },
-    {
-      "period": "2022A",
-      "is_audited": true,
-      "revenue": 1148.0,
-      "ebitda": 280.0,
-      "ebitda_margin_pct": 24.4,
-      "cfo": 232.1,
-      "capex": 207.9,
-      "fcf": -231.1,
-      "cash": 183.8,
-      "gross_debt": 399.3,
-      "net_debt": 215.5,
-      "net_leverage": 0.77,
-      "interest_coverage": 9.07,
-      "observations": {
-        "revenue": "Surge in international buyer inflows driven by safe-haven status and favorable visa reforms.",
-        "ebitda": "Operating margins expand as average selling prices (ASP) outpace construction inflation.",
-        "capex": "Active construction site acceleration to meet aggressive handover targets.",
-        "fcf": "Operating cash flow inflects strongly positive on accelerated milestone installment receipts.",
-        "net_leverage": "Deleveraging begins as cash collections build up in regulated escrow accounts."
-      },
-      "reported_ebitda": 295.4,
-      "calculated_ebitda": 280.0,
-      "ebitda_reconciliation_variance_usd_m": 15.4,
-      "ebitda_reconciliation_variance_pct": 5.5,
-      "ebitda_reconciliation_comment": "Hyperinflation Accounting (IAS 29 / TMS 29): Reported EBITDA restated under inflation accounting with monetary gain adjustments (+$15.4M / +5.5%); Standardized Calculated EBITDA reflects nominal operating cash receipts minus direct cash expenses.",
-      "cash_interest": 30.9,
-      "change_in_working_capital": 247.5,
-      "tax_expense": 24.8,
-      "fcf_conversion_pct": -82.5,
-      "fcf_bridge": {
-        "calculated_ebitda": 280.0,
-        "capex": 207.9,
-        "cash_interest": 30.9,
-        "change_in_working_capital": 247.5,
-        "tax": 24.8,
-        "fcf": -231.1,
-        "formula_check": "280.0 - 207.9 - 30.9 - (247.5) - 24.8 = -231.1"
-      }
-    },
-    {
-      "period": "2023A",
-      "is_audited": true,
-      "revenue": 1288.0,
-      "ebitda": 315.0,
-      "ebitda_margin_pct": 24.5,
-      "cfo": 261.8,
-      "capex": 233.9,
-      "fcf": -261.6,
-      "cash": 223.1,
-      "gross_debt": 425.3,
-      "net_debt": 202.2,
-      "net_leverage": 0.64,
-      "interest_coverage": 8.5,
-      "observations": {
-        "revenue": "Record off-plan sales bookings and rapid inventory turnover across master communities.",
-        "ebitda": "Peak development margins achieved on high-density luxury and branded residences.",
-        "capex": "Infrastructure and foundation capex for flagship multi-year towers.",
-        "fcf": "Robust FCF generation; escrow disbursements unlocked upon verified completion milestones.",
-        "net_leverage": "Net debt contracts; leverage comfortably below bond covenant thresholds."
-      },
-      "reported_ebitda": 332.3,
-      "calculated_ebitda": 315.0,
-      "ebitda_reconciliation_variance_usd_m": 17.3,
-      "ebitda_reconciliation_variance_pct": 5.5,
-      "ebitda_reconciliation_comment": "Hyperinflation Accounting (IAS 29 / TMS 29): Reported EBITDA restated under inflation accounting with monetary gain adjustments (+$17.3M / +5.5%); Standardized Calculated EBITDA reflects nominal operating cash receipts minus direct cash expenses.",
-      "cash_interest": 37.1,
-      "change_in_working_capital": 278.1,
-      "tax_expense": 27.5,
-      "fcf_conversion_pct": -83.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 315.0,
-        "capex": 233.9,
-        "cash_interest": 37.1,
-        "change_in_working_capital": 278.1,
-        "tax": 27.5,
-        "fcf": -261.6,
-        "formula_check": "315.0 - 233.9 - 37.1 - (278.1) - 27.5 = -261.6"
-      }
-    },
-    {
-      "period": "2024A",
-      "is_audited": true,
-      "revenue": 1400.0,
-      "ebitda": 350.0,
-      "ebitda_margin_pct": 25.0,
-      "cfo": 297.5,
-      "capex": 221.4,
-      "fcf": -98.1,
-      "cash": 262.5,
-      "gross_debt": 434.0,
-      "net_debt": 171.5,
-      "net_leverage": 0.49,
-      "interest_coverage": 8.5,
-      "observations": {
-        "revenue": "Consolidation of market leadership; healthy demand supported by population growth and commercial expansion.",
-        "ebitda": "EBITDA margins normalize at sustainable high levels despite minor building material cost adjustments.",
-        "capex": "Sustaining development capex maintaining predictable 3-year construction execution pipelines.",
-        "fcf": "FCF conversion remains superior, generating ample liquidity to service amortizing credit facilities.",
-        "net_leverage": "Conservative leverage profile providing substantial headroom under all debt incurrence tests."
-      },
-      "reported_ebitda": 369.2,
-      "calculated_ebitda": 350.0,
-      "ebitda_reconciliation_variance_usd_m": 19.2,
-      "ebitda_reconciliation_variance_pct": 5.5,
-      "ebitda_reconciliation_comment": "Hyperinflation Accounting (IAS 29 / TMS 29): Reported EBITDA restated under inflation accounting with monetary gain adjustments (+$19.2M / +5.5%); Standardized Calculated EBITDA reflects nominal operating cash receipts minus direct cash expenses.",
-      "cash_interest": 41.2,
-      "change_in_working_capital": 154.9,
-      "tax_expense": 30.6,
-      "fcf_conversion_pct": -28.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 350.0,
-        "capex": 221.4,
-        "cash_interest": 41.2,
-        "change_in_working_capital": 154.9,
-        "tax": 30.6,
-        "fcf": -98.1,
-        "formula_check": "350.0 - 221.4 - 41.2 - (154.9) - 30.6 = -98.1"
-      }
-    },
-    {
-      "period": "2025E",
-      "is_audited": false,
-      "revenue": 1512.0,
-      "ebitda": 385.0,
-      "ebitda_margin_pct": 25.5,
-      "cfo": 327.2,
-      "capex": 201.2,
-      "fcf": -56.3,
-      "cash": 309.8,
-      "gross_debt": 425.3,
-      "net_debt": 115.5,
-      "net_leverage": 0.3,
-      "interest_coverage": 9.74,
-      "observations": {
-        "revenue": "Anticipated stable delivery schedule of scheduled units; presales backlog provides 85%+ revenue visibility.",
-        "ebitda": "Operating profitability anchored by locked-in contract prices across existing order book.",
-        "capex": "Disciplined capital deployment focused on existing projects before new land acquisitions.",
-        "fcf": "Solid positive free cash flow enabling debt pre-funding and dividend flexibility.",
-        "net_leverage": "Net leverage continues downward trajectory toward conservative investment-grade parameters."
-      },
-      "reported_ebitda": 410.0,
-      "calculated_ebitda": 385.0,
-      "ebitda_reconciliation_variance_usd_m": 25.0,
-      "ebitda_reconciliation_variance_pct": 6.5,
-      "ebitda_reconciliation_comment": "Fair Value Property Revaluations: Reported EBITDA reflects +$25.0M (+6.5%) non-cash fair value gains on commercial/retail investment properties (IAS 40); Credit Desk Calculated EBITDA strictly isolates real development cash margins and cash rental receipts.",
-      "cash_interest": 39.5,
-      "change_in_working_capital": 166.1,
-      "tax_expense": 34.5,
-      "fcf_conversion_pct": -14.6,
-      "fcf_bridge": {
-        "calculated_ebitda": 385.0,
-        "capex": 201.2,
-        "cash_interest": 39.5,
-        "change_in_working_capital": 166.1,
-        "tax": 34.5,
-        "fcf": -56.3,
-        "formula_check": "385.0 - 201.2 - 39.5 - (166.1) - 34.5 = -56.3"
-      }
-    },
-    {
-      "period": "2026E",
-      "is_audited": false,
-      "revenue": 1610.0,
-      "ebitda": 413.0,
-      "ebitda_margin_pct": 25.7,
-      "cfo": 351.0,
-      "capex": 215.8,
-      "fcf": -54.6,
-      "cash": 354.4,
-      "gross_debt": 412.3,
-      "net_debt": 57.9,
-      "net_leverage": 0.14,
-      "interest_coverage": 10.9,
-      "observations": {
-        "revenue": "Peak handover cycle for high-value towers launched in 2023; substantial revenue recognition under IFRS 15.",
-        "ebitda": "EBITDA generation bolstered by final completion payments and property management services.",
-        "capex": "Capex moderates as flagship projects achieve final structural and MEP completion.",
-        "fcf": "Exceptional FCF surge from final 30-40% handover cash collections.",
-        "net_leverage": "Substantial net debt reduction providing full coverage for near-term debt maturities."
-      },
-      "reported_ebitda": 439.8,
-      "calculated_ebitda": 413.0,
-      "ebitda_reconciliation_variance_usd_m": 26.8,
-      "ebitda_reconciliation_variance_pct": 6.5,
-      "ebitda_reconciliation_comment": "Fair Value Property Revaluations: Reported EBITDA reflects +$26.8M (+6.5%) non-cash fair value gains on commercial/retail investment properties (IAS 40); Credit Desk Calculated EBITDA strictly isolates real development cash margins and cash rental receipts.",
-      "cash_interest": 37.9,
-      "change_in_working_capital": 176.2,
-      "tax_expense": 37.7,
-      "fcf_conversion_pct": -13.2,
-      "fcf_bridge": {
-        "calculated_ebitda": 413.0,
-        "capex": 215.8,
-        "cash_interest": 37.9,
-        "change_in_working_capital": 176.2,
-        "tax": 37.7,
-        "fcf": -54.6,
-        "formula_check": "413.0 - 215.8 - 37.9 - (176.2) - 37.7 = -54.6"
-      }
-    },
-    {
-      "period": "2027E",
-      "is_audited": false,
-      "revenue": 1680.0,
-      "ebitda": 434.0,
-      "ebitda_margin_pct": 25.8,
-      "cfo": 371.9,
-      "capex": 226.8,
-      "fcf": -52.3,
-      "cash": 393.8,
-      "gross_debt": 390.6,
-      "net_debt": -3.2,
-      "net_leverage": 0.0,
-      "interest_coverage": 11.98,
-      "observations": {
-        "revenue": "Mature portfolio cash generation; recurring commercial leasing and retail assets augment development revenue.",
-        "ebitda": "Resilient blended operating margin supported by premium brand recognition.",
-        "capex": "Targeted growth capex into prime master-planned waterfront and business districts.",
-        "fcf": "Organic liquidity runway exceeding 36 months of corporate overhead and interest expenses.",
-        "net_leverage": "Minimal net leverage with net cash position achievable under base-case handover pacing."
-      },
-      "reported_ebitda": 462.2,
-      "calculated_ebitda": 434.0,
-      "ebitda_reconciliation_variance_usd_m": 28.2,
-      "ebitda_reconciliation_variance_pct": 6.5,
-      "ebitda_reconciliation_comment": "Fair Value Property Revaluations: Reported EBITDA reflects +$28.2M (+6.5%) non-cash fair value gains on commercial/retail investment properties (IAS 40); Credit Desk Calculated EBITDA strictly isolates real development cash margins and cash rental receipts.",
-      "cash_interest": 36.2,
-      "change_in_working_capital": 183.2,
-      "tax_expense": 40.1,
-      "fcf_conversion_pct": -12.1,
-      "fcf_bridge": {
-        "calculated_ebitda": 434.0,
-        "capex": 226.8,
-        "cash_interest": 36.2,
-        "change_in_working_capital": 183.2,
-        "tax": 40.1,
-        "fcf": -52.3,
-        "formula_check": "434.0 - 226.8 - 36.2 - (183.2) - 40.1 = -52.3"
-      }
+      "currency": "TRY",
+      "source": "Emlak Konut GYO FY25 Audited KAP IFRS (TMS 29) Report",
+      "revenue": 99829.2,
+      "net_profit": 6002.3,
+      "observations": "FY25 consolidated revenue TRY 99,829.2m, net profit TRY 6,002.3m (KAP TMS 29 inflation-adjusted)."
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Emlak Konut GYO 9M 2026 Consolidated Financial Statements (KAP), read 23-Nov-26",
-      "revenue": 73600.0,
-      "net_profit": 2870.0,
-      "cash": 53410.0,
-      "assets": 494620.0,
-      "equity": 161660.0,
-      "observations": {
-        "notes": "9M26 revenue TRY 73.6bn (-13.6% YoY), net profit TRY 2.87bn (-78.6% YoY on TRY 22.6bn financial expenses & deferred tax; Q3 net profit TRY 379.8m), cash surged to TRY 53.41bn (vs TRY 18.3bn FY25), total assets TRY 494.62bn, equity TRY 161.66bn."
-      }
+      "source": "Emlak Konut GYO 9M 2026 KAP IFRS (TMS 29) Financial Statements (30-Sep-26)",
+      "revenue": 73603.4,
+      "net_profit": 2869.1,
+      "observations": "9M26 rev TRY 73,603.4m (-13.6% YoY vs TRY 85,227.8m 9M25), gross profit TRY 25,079.6m, operating profit TRY 20,633.3m, PAT TRY 2,869.1m (vs TRY 13,409.6m 9M25); total assets TRY 494.6bn, equity TRY 161.7bn."
     }
   ],
   "supplementary_data": {
@@ -345,6 +71,13 @@
     "thesis": "9M 2026 KAP results show cash surging to TRY 53.41bn (up ~3x from TRY 18.3bn FY25) on TRY 494.6bn asset base, though net profit dropped 78.6% YoY to TRY 2.87bn under TRY 22.6bn financial expenses. Sovereign linkage via TOK\u0130 underpins franchise stability. Structural recovery anchored by Turkey real estate asset perimeter and EMLVAR 10.50% 2027 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "emlak",
+      "sector": "Real Estate",
+      "topic": "9M26 KAP Rebuild (TRY 20.63bn Op Profit)",
+      "source": "Emlak Konut 9M26 KAP",
+      "note": "9M26 rev TRY 73.60bn, gross profit TRY 25.08bn, op profit TRY 20.63bn, PAT TRY 2.87bn, equity TRY 161.66bn."
+    },
     {
       "issuer_id": "emlak",
       "sector": "Real Estate",
@@ -1330,6 +1063,19 @@
       "ebitda": 350.0,
       "fcf": -98.1,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- Local",
+      "price": 97.5,
+      "ytm": 10.5,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1424,7 +1170,7 @@
       "current_price": 97.5,
       "ytm": 10.5,
       "spread_bp": 610,
-      "summary": "9M 2026 KAP results show cash surging to TRY 53.41bn (up ~3x from TRY 18.3bn FY25) on TRY 494.6bn asset base, though net profit dropped 78.6% YoY to TRY 2.87bn under TRY 22.6bn financial expenses. Sovereign linkage via TOK\u0130 underpins franchise stability."
+      "summary": "State-backed Turkish real estate developer (TOK\u0130 anchor) reported 9M26 KAP revenue of TRY 73.60bn (-13.6% YoY) and strong operating profit of TRY 20.63bn (gross profit TRY 25.08bn), though inflation/financing costs compressed 9M26 net profit to TRY 2.87bn (vs TRY 13.41bn 9M25). TRY 161.66bn equity against TRY 494.62bn assets preserves solid balance sheet backing."
     },
     "positives": [
       "Cash & equivalents nearly tripled YTD to TRY 53.41bn at 30-Sep-26 (equity TRY 161.66bn).",
@@ -1442,8 +1188,9 @@
       "ownership_governance": "49.3% owned by TOK\u0130 (Ministry of Environment, Urbanisation & Climate Change); listed on BIST."
     },
     "recent_drivers": [
-      "9M26 (KAP): Revenue TRY 73.6bn (-13.6% YoY), Net Profit TRY 2.87bn (-78.6% YoY on TRY 22.6bn financing costs), Cash TRY 53.41bn (vs TRY 18.3bn YE25).",
-      "9M26: 9M26 revenue TRY 73.6bn (-13.6% YoY), net profit TRY 2.87bn (-78.6% YoY on TRY 22.6bn financial expenses & deferred tax; Q3 net profit TRY 379.8m), cash surged to TRY 53.41bn (vs TRY 18.3bn FY25), total assets TRY 494.62bn, equity TRY 161.66bn."
+      "9M26 KAP (30-Sep-26): Revenue TRY 73.60bn (-13.6% YoY), gross profit TRY 25.08bn, operating profit TRY 20.63bn, PAT TRY 2.87bn.",
+      "Balance sheet (30-Sep-26): Total assets TRY 494.62bn and total equity TRY 161.66bn under TMS 29.",
+      "FY25 Audited KAP: Full-year revenue TRY 99.83bn, net profit TRY 6.00bn."
     ],
     "catalysts": [
       {
@@ -1457,7 +1204,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Emlak Konut."
       }
     ],
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-02",
     "management_questions": [
       {
         "question": "Detail gross debt maturity profile and floating vs fixed rate mix driving the TRY 22.6bn 9M26 financing cost.",
@@ -1477,6 +1224,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Rebuilt from KAP IFRS (TMS 29): 9M26 Operating Profit TRY 20.63bn & Equity TRY 161.66bn",
+      "source": "Emlak Konut 9M26 & FY25 KAP Filings, read 2026-12-02",
+      "status": "Current Living View",
+      "summary": "Replaced legacy USD placeholder rows with verified KAP TMS 29 financials: FY25 rev TRY 99.83bn / PAT TRY 6.00bn; 9M26 rev TRY 73.60bn / op profit TRY 20.63bn / PAT TRY 2.87bn / assets TRY 494.6bn / equity TRY 161.7bn."
+    },
     {
       "date": "2026-11-23",
       "title": "9M 2026 Consolidated KAP Financial Results",

@@ -35,7 +35,8 @@
       "net_leverage": 5.18,
       "observations": {
         "notes": "FY25 rev SAR 7.41bn (+17.7% YoY), operating income before impairment SAR 3.59bn (+20.5%), net debt/cash flow reduced to 5.18x (from 6.36x)."
-      }
+      },
+      "calculated_ebitda": 3590.0
     },
     {
       "period": "H126",
@@ -50,7 +51,8 @@
       "net_debt": 21650.0,
       "observations": {
         "notes": "H126 rev SAR 4.03bn (+8.6% YoY), operating income SAR 1.44bn (vs SAR 2.21bn H125 on project timing/DPC); parent-level debt SAR 27.55bn less SAR 5.90bn cash = SAR 21.65bn parent net debt."
-      }
+      },
+      "calculated_ebitda": 1440.0
     }
   ],
   "supplementary_data": {
@@ -1070,6 +1072,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Baa2 / BBB",
+      "price": 96.5,
+      "ytm": 6.45,
+      "spread_bp": 235,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1183,7 +1198,8 @@
     },
     "recent_drivers": [
       "H126: Rev SAR 4.03bn (+8.6%), operating income SAR 1.44bn, parent net debt SAR 21.65bn (cash SAR 5.90bn).",
-      "Q3/9M 2026 Results: 9M rev SAR 6,236.6m (+16.0% YoY), 9M op inc SAR 2,549.9m (-8.8%), Q3 op inc SAR 1,105.8m (+88.2%), 9M NI SAR 1,288.3m; ~SAR 30bn YTD non-recourse financing."
+      "Q3/9M 2026 Results: 9M rev SAR 6,236.6m (+16.0% YoY), 9M op inc SAR 2,549.9m (-8.8%), Q3 op inc SAR 1,105.8m (+88.2%), 9M NI SAR 1,288.3m; ~SAR 30bn YTD non-recourse financing.",
+      "H126 rev SAR 4.03bn (+8.6% YoY), operating income SAR 1.44bn (vs SAR 2.21bn H125 on project timing/DPC); parent-level debt SAR 27.55bn less SAR 5.90bn cash = SAR 21.65bn parent net debt."
     ],
     "catalysts": [
       {

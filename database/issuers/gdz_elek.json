@@ -1065,6 +1065,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+      "price": 98.2,
+      "ytm": 9.1,
+      "spread_bp": 470,
+      "net_leverage": 3.1,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1178,7 +1191,8 @@
     },
     "recent_drivers": [
       "Nov-26: Fitch affirmed GDZ Elektrik Long-Term IDR at 'BB-' Stable and senior USD notes, citing EMRA 5th period WACC uplift to 13.5%.",
-      "2026: Higher allowed capex budget under 2026-2030 regulatory framework."
+      "2026: Higher allowed capex budget under 2026-2030 regulatory framework.",
+      "2025A: Serves ~6m population / 16 TWh in Izmir & Manisa; financial assets ~$942m, LTM EBITDA+capex reimbursements ~$575m. Fitch projects FFO net leverage <=3.0-3.2x, FFO int coverage ~3.1x, FCF ~-$80m/yr on ~$250m/yr grid capex with zero dividends through 2030."
     ],
     "catalysts": [
       {

@@ -1074,6 +1074,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "A3 / A",
+      "price": 99.7,
+      "ytm": 5.1,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1187,7 +1200,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): CET1 +110bps YTD to 13.4%, NPF/NPL cut to 2.4% (from 3.36%), NPAT AED 5.61bn.",
-      "Q3/9M 2026 Results: 9M total income AED 18.58bn (+7% YoY), 9M NP AED 5.61bn (Q3 AED 1.87bn, -4%), Assets AED 427.0bn, CAR 16.5%."
+      "Q3/9M 2026 Results: 9M total income AED 18.58bn (+7% YoY), 9M NP AED 5.61bn (Q3 AED 1.87bn, -4%), Assets AED 427.0bn, CAR 16.5%.",
+      "9M26 assets AED 427bn (+3% YTD), gross revenue AED 18.6bn (+7%), net operating rev AED 9.9bn, NPAT AED 5.608bn (PBT AED 6.6bn), CET1 up ~110bps YTD to 13.4%, CAR 16.5%, NPF/NPL compressed sharply to 2.4% (from 3.36% YE25)."
     ],
     "catalysts": [
       {

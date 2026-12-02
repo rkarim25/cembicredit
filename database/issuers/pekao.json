@@ -134,7 +134,8 @@
     },
     "recent_drivers": [
       "Q3/Jul-26: TCR rose to 20.2% following \u20ac500m 4.276% Tier 2 issue (XS3438593926).",
-      "2025A: FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued \u20ac500m Tier 2 due Feb-36 (XS3238272572) in Nov-25."
+      "2025A: FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued \u20ac500m Tier 2 due Feb-36 (XS3238272572) in Nov-25.",
+      "9M26: Total Capital Ratio (TCR) rose to ~20.2% by Q3 2026 following \u20ac500m Sustainable Tier 2 issuance in Jul-26 (4.276% due Jul-37c32, XS3438593926)."
     ],
     "catalysts": [
       {
@@ -281,6 +282,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- (S&P) / BBB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- (S&P) / BBB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

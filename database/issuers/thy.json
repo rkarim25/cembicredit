@@ -36,7 +36,8 @@
       "net_profit": 2900.0,
       "observations": {
         "notes": "FY25 revenue ~$24.1bn, EBITDAR $5.7bn (23.7% margin), profit from main ops $2.2bn, NPAT $2.9bn."
-      }
+      },
+      "calculated_ebitda": 5700.0
     },
     {
       "period": "9M26",
@@ -51,7 +52,8 @@
       "net_profit": 1710.0,
       "observations": {
         "notes": "9M26 revenue $21.4bn, EBITDAR $3,778m (17.6% margin), NPAT $1.71bn, capex $4.6bn, total assets >$52bn. Q326 standalone revenue $8.3bn (+19.3% YoY), EBITDAR $2,104m (25.4% margin), NPAT $1.29bn."
-      }
+      },
+      "calculated_ebitda": 3778.0
     }
   ],
   "supplementary_data": {
@@ -1068,6 +1070,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / BB-",
+      "price": 99.2,
+      "ytm": 7.45,
+      "spread_bp": 340,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1181,7 +1196,8 @@
     },
     "recent_drivers": [
       "9M26: Revenue $21.4bn, EBITDAR $3.78bn (17.6% margin; Q3 rebound to 25.4%), NPAT $1.71bn, capex $4.6bn, assets >$52bn.",
-      "Q3/9M 2026 Results: 9M rev $21.42bn (+20.2% YoY), Q3 rev $8.30bn (+19.3% YoY), Q3 EBITDAR $2.104bn (25.4%), 9M EBITDAR $3.78bn (17.6%), 9M capex $4.6bn, net debt $9.7bn (2.2x LTM)."
+      "Q3/9M 2026 Results: 9M rev $21.42bn (+20.2% YoY), Q3 rev $8.30bn (+19.3% YoY), Q3 EBITDAR $2.104bn (25.4%), 9M EBITDAR $3.78bn (17.6%), 9M capex $4.6bn, net debt $9.7bn (2.2x LTM).",
+      "9M26 revenue $21.4bn, EBITDAR $3,778m (17.6% margin), NPAT $1.71bn, capex $4.6bn, total assets >$52bn. Q326 standalone revenue $8.3bn (+19.3% YoY), EBITDAR $2,104m (25.4% margin), NPAT $1.29bn."
     ],
     "catalysts": [
       {

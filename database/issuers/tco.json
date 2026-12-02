@@ -99,7 +99,8 @@
     },
     "recent_drivers": [
       "9M26: Direct fiscal payments to Kazakhstan reached $10.2bn following $10.6bn in FY25 with 3GP online.",
-      "2024A: FY24 pre-3GP steady production and multi-billion fiscal transfers to Kazakhstan; $750m 3.25% Aug-30 secured notes (XS2010030083) sole public Eurobond."
+      "2024A: FY24 pre-3GP steady production and multi-billion fiscal transfers to Kazakhstan; $750m 3.25% Aug-30 secured notes (XS2010030083) sole public Eurobond.",
+      "2025A: FY25 crude oil production reached 39.0m metric tonnes (~311.3m bbls) with 3GP (FGP-WPMP) safely ramped; direct fiscal payments to Kazakhstan hit $10.6bn in FY25 and $10.2bn in 9M26."
     ],
     "catalysts": [
       {
@@ -246,6 +247,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
       "price": null,
       "ytm": null,

@@ -31,7 +31,8 @@
       "ebitda": 115000.0,
       "observations": {
         "notes": "FY24 revenue ~KZT 318bn prior to tariff uplift."
-      }
+      },
+      "calculated_ebitda": 115000.0
     },
     {
       "period": "2025A",
@@ -254,6 +255,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 115000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

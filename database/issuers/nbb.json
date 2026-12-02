@@ -74,7 +74,7 @@
   "covenant_analysis": {
     "cet1_regulatory_floor": "CBB Basel III minimum CET1 9.0% incl. CCB & DSIB",
     "total_car_floor": "CBB Basel III minimum CAR 12.5%+ (NBB well above regulatory floors)",
-    "at1_loss_absorption": "N/A — primarily equity & deposit funded",
+    "at1_loss_absorption": "N/A \u2014 primarily equity & deposit funded",
     "liquidity_ratios": "CBB LCR & NSFR compliant well above 100% thresholds"
   },
   "rcf_facility_liquidity": {
@@ -114,7 +114,9 @@
       "ownership_governance": "Listed on Bahrain Bourse; Bahrain Mumtalakat Holding Company (~44%+) & SIO anchor ownership."
     },
     "recent_drivers": [
-      "H1 2026 Bahrain Bourse Filing: Q226 core net profit +16% YoY to BHD 22.5m (H126 PAT BHD 43.1m excl. H125 BHD 7.7m property gain)."
+      "H1 2026 Bahrain Bourse Filing: Q226 core net profit +16% YoY to BHD 22.5m (H126 PAT BHD 43.1m excl. H125 BHD 7.7m property gain).",
+      "H126 attrib. net profit BHD 43.1m (Q226 core PAT +16% YoY to BHD 22.5m; H125 included BHD 7.7m one-off real estate gain).",
+      "2025A: FY25 record attrib. net profit BHD 85.1m ($225.7m, +4% YoY); total assets +14% YoY to BHD 6.276bn ($16.6bn+); 35% cash dividend."
     ],
     "catalysts": [
       {
@@ -204,6 +206,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
       "price": null,
       "ytm": null,

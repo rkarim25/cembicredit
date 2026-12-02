@@ -136,7 +136,8 @@
     },
     "recent_drivers": [
       "9M26: Assets SAR 341.4bn (+11.1% YoY), loans SAR 252.7bn (+12.0%), net profit SAR 4,862m (+4.0%), NII +9.9% YoY.",
-      "2026: Active Tier 2 (Jan-36, XS3277009877) and AT1 (XS3310388734) USD sukuk issuances."
+      "2026: Active Tier 2 (Jan-36, XS3277009877) and AT1 (XS3310388734) USD sukuk issuances.",
+      "9M26 assets SAR 341.4bn (+11.1% YoY), financing SAR 252.7bn (+12.0% YoY), deposits SAR 251.9bn (+7.4% YoY), NII SAR 7,607.1m (+9.9% YoY), net profit SAR 4,862.0m (+4.0% YoY), CoR ~64 bps."
     ],
     "catalysts": [
       {
@@ -278,6 +279,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

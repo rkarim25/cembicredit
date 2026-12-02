@@ -1076,6 +1076,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BB- / B1",
+      "price": 99.2,
+      "ytm": 6.95,
+      "spread_bp": 235,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1189,7 +1202,8 @@
     },
     "recent_drivers": [
       "9M26 (Nov-26): Assets TRY 6.2tn (+24.8% YoY), equity >TRY 357bn (+35.4%), NPAT TRY 45.5bn (+8.5%).",
-      "Q3/9M 2026 Results: 9M NI TRY 45.5bn (+8.5% YoY), Q3 NI TRY 15.4-18.1bn, Total Assets >TRY 6.2tn (+24.8% YoY), Loan+non-cash growth +34% ann."
+      "Q3/9M 2026 Results: 9M NI TRY 45.5bn (+8.5% YoY), Q3 NI TRY 15.4-18.1bn, Total Assets >TRY 6.2tn (+24.8% YoY), Loan+non-cash growth +34% ann.",
+      "9M26 total assets reached TRY 6.2tn (+24.8% YoY), equity >TRY 357bn (+35.4% YoY), 9M26 net profit TRY 45.5bn (+8.5% YoY)."
     ],
     "catalysts": [
       {

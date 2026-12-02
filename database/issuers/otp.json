@@ -152,7 +152,8 @@
     },
     "recent_drivers": [
       "9M/Q3 2026 Results: PAT HUF 934.5bn, NII HUF 1,619.9bn (+13.1% YoY), Adj ROE 19.9% (Q3 24.7%), CET1 17.8%, Stage 3 NPL 3.2%.",
-      "Jul-26 Moody's Action: Affirmed Baa1 deposits / Baa3 senior unsecured and revised Outlook to Positive from Stable on Luminor acquisition."
+      "Jul-26 Moody's Action: Affirmed Baa1 deposits / Baa3 senior unsecured and revised Outlook to Positive from Stable on Luminor acquisition.",
+      "9M26 PAT HUF 934.5bn, NII HUF 1,619.9bn (+13.1% YoY / +19% FX-adj), Adj ROE 19.9% (Q3 24.7%), CET1 17.8% (+2.9pp organic generation in 9M), Stage 3 NPL down to 3.2% (-0.3pp YTD), CoR 74bp."
     ],
     "catalysts": [
       {
@@ -360,6 +361,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
       "price": null,
       "ytm": null,

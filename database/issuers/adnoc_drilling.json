@@ -1,0 +1,232 @@
+{
+  "metadata": {
+    "id": "adnoc_drilling",
+    "name": "ADNOC Drilling Company PJSC",
+    "ticker": "ADNOCDRILL",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+    "tier": "AA",
+    "benchmark_bond": "ADNOC Drilling Senior Corporate & Syndicated Facilities (~1.0x Net Leverage)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ADNOC_Drilling_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8140-b9ab-ff298ad7091c",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADNOC_Drilling_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "ADNOC Drilling FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "ADNOC Drilling FY25 Audited ADX Annual Report",
+      "revenue": 4900.0,
+      "calculated_ebitda": 2200.0,
+      "reported_ebitda": 2200.0,
+      "ebitda": 2200.0,
+      "ebitda_margin_pct": 44.9,
+      "capex": 500.0,
+      "fcf": 1470.0,
+      "net_profit": 1450.0,
+      "observations": "FY25 rev $4.9bn (+22% YoY), EBITDA $2.2bn (+9% YoY, 44.9% margin), PAT $1.45bn (+11% YoY), FCF excl. M&A $1.47bn (+62% YoY)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "ADNOC Drilling 9M 2026 ADX Financial Results (Oct-26)",
+      "revenue": 3710.0,
+      "calculated_ebitda": 1660.0,
+      "reported_ebitda": 1660.0,
+      "ebitda": 1660.0,
+      "ebitda_margin_pct": 44.7,
+      "net_leverage": 1.0,
+      "net_profit": 1070.0,
+      "observations": "9M26 rev $3.71bn (+2% YoY), EBITDA $1.66bn (+2% YoY, 44.7% margin), PAT $1.07bn (+1% YoY); net leverage ~1.0x vs <2.0x ceiling."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ADNOC Drilling Corporate Term & Revolving Credit Facilities",
+      "instrument_type": "Senior Unsecured Bank Facilities",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 2200.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / UAE Law",
+      "observation": "Maintains ~1.0x net debt/EBITDA against <2.0x target ceiling"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 400.0,
+    "2028": 600.0,
+    "2029": 650.0,
+    "2030_plus": 400.0,
+    "total_outstanding_usd_m": 2200.0,
+    "source": "ADNOC Drilling ADX Filings"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Conservative net debt / EBITDA <2.0x long-term framework (9M26 actual ~1.0x)",
+    "restricted_payments_covenant": "Progressive dividend policy underpinned by contracted FCF",
+    "change_of_control_put": "ADNOC majority parent ownership",
+    "negative_pledge": "Standard senior corporate negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ADNOC Drilling Revolving & Growth Capex Liquidity",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 300.0,
+    "undrawn_available_usd_m": 1200.0,
+    "drawn_margin": "SOFR + 85 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "FAB, ADCB, International Syndicate",
+    "rcf_financial_covenants": "Net Leverage <2.0x"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Abu Dhabi / ADGM Law",
+    "thesis": "100% full recovery anchored by captive long-term ADNOC onshore/offshore rig contracts and ~1.0x net leverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Captive ADNOC Drilling Monopoly (~1.0x Net Leverage, 45% EBITDA Margin)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "ADNOC Drilling posted resilient 9M26 results ($3.71bn rev, $1.66bn EBITDA at 44.7% margin, $1.07bn PAT) following record FY25 FCF of $1.47bn (+62% YoY). Captive multi-year rig and oilfield services contracts with parent ADNOC underpin ~1.0x net leverage against a <2.0x ceiling."
+    },
+    "positives": [
+      "Captive long-term contracts with ADNOC Group supporting Abu Dhabi oil/gas capacity expansion.",
+      "High ~45% EBITDA margin and strong FCF generation ($1.47bn FY25 excl. M&A).",
+      "Conservative ~1.0x net leverage vs <2.0x target ceiling."
+    ],
+    "negatives": [
+      "100% revenue concentration on ADNOC Group upstream capex cadence.",
+      "Elevated growth capex (~$500m planned for 2027) and M&A expansion (Enersol/Turnwell).",
+      "Progressive dividend payouts absorbing recurring FCF."
+    ],
+    "background": {
+      "business_overview": "Largest national drilling & integrated oilfield services company in the Middle East.",
+      "asset_perimeter": "Onshore, offshore jack-up, island rigs, and unconventionals/oilfield services across Abu Dhabi.",
+      "ownership_governance": "Majority owned by ADNOC (Government of Abu Dhabi); listed on ADX (ADNOCDRILL)."
+    },
+    "recent_drivers": [
+      "9M26 ADX: Rev $3.71bn (+2% YoY), EBITDA $1.66bn (+2% YoY), PAT $1.07bn (+1% YoY).",
+      "FY25 Audited: Rev $4.9bn (+22% YoY), EBITDA $2.2bn (+9% YoY), FCF $1.47bn (+62% YoY).",
+      "FY26 guidance reaffirmed at ~$5.0bn revenue and ~$1.45bn net profit; maintenance capex <=$0.3bn/yr."
+    ],
+    "catalysts": [
+      {
+        "date": "Feb-27",
+        "event": "FY2026 Audited ADX Results",
+        "impact": "Tests ~$5.0bn revenue and ~$1.45bn net profit guidance."
+      },
+      {
+        "date": "2027",
+        "event": "2027 ~$500m Growth Capex Execution",
+        "impact": "Tracks unconventionals/offshore fleet expansion vs <2.0x leverage."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Break down 9M26 gross debt, cash balance, and undrawn RCF headroom backing ~1.0x net leverage.",
+        "focus_area": "Liquidity",
+        "relevance": "Capex funding"
+      },
+      {
+        "question": "Detail 2027 ~$500m growth capex allocation between unconventionals and Enersol JVs.",
+        "focus_area": "Capex",
+        "relevance": "FCF trajectory"
+      },
+      {
+        "question": "Confirm dividend payout ratio flexibility if upstream capex slows.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Creditor buffer"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY26 Revenue & Net Profit",
+      "management_target": "Rev ~$5.0bn; Net Profit ~$1.45bn; Net Lev <2.0x",
+      "current_runrate": "9M26 Rev $3.71bn, PAT $1.07bn, ~1.0x Lev",
+      "tracking_status": "On Track",
+      "variance_analysis": "Steady run-rate tracking full-year target",
+      "last_guided_source": "ADNOC Drilling 9M26 ADX",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-12",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "15:00 Abu Dhabi",
+    "ir_webcast_url": "https://www.adnocdrilling.ae/en/investor-relations",
+    "days_to_earnings": 72
+  },
+  "management_questions": [
+    {
+      "question": "Break down 9M26 gross debt, cash balance, and undrawn RCF headroom backing ~1.0x net leverage.",
+      "focus_area": "Liquidity",
+      "relevance": "Capex funding"
+    },
+    {
+      "question": "Detail 2027 ~$500m growth capex allocation between unconventionals and Enersol JVs.",
+      "focus_area": "Capex",
+      "relevance": "FCF trajectory"
+    },
+    {
+      "question": "Confirm dividend payout ratio flexibility if upstream capex slows.",
+      "focus_area": "Capital Allocation",
+      "relevance": "Creditor buffer"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: ADNOC Drilling Company PJSC (9M26 $1.66bn EBITDA, ~1.0x Lev)",
+      "source": "ADNOC Drilling FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev $3.71bn, EBITDA $1.66bn, PAT $1.07bn; FY25 FCF $1.47bn; ~1.0x net leverage."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "adnoc_drilling",
+      "sector": "Energy",
+      "topic": "9M26 Results & ~1.0x Leverage",
+      "source": "ADNOC Drilling FY25 Audited & 9M 2026 ADX Financial Results, read 2026-12-02",
+      "note": "9M26 rev $3.71bn (+2%), EBITDA $1.66bn (44.7% margin), PAT $1.07bn; FY26 guidance ~$5.0bn rev / ~$1.45bn PAT."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

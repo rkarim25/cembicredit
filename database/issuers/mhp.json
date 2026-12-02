@@ -37,7 +37,8 @@
       "net_leverage": 2.69,
       "observations": {
         "notes": "FY25 rev ~$3,766m, LTM adj EBITDA (pre-IFRS 16) $569m, net debt $1,532m (2.5-2.69x, below 3.0x bond covenant)."
-      }
+      },
+      "calculated_ebitda": 569.0
     },
     {
       "period": "H126",
@@ -52,7 +53,8 @@
       "net_leverage": 2.8,
       "observations": {
         "notes": "H126 rev +32% YoY to $2,161m ($738m European segment incl. UVESA Spain), adj EBITDA $232-247m ($153m Q2 rebound), net loss -$57m (FX loss ~$85m), cash $348m, pro forma net leverage 2.8x (<3.0x covenant)."
-      }
+      },
+      "calculated_ebitda": 240.0
     }
   ],
   "supplementary_data": {
@@ -1067,6 +1069,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "CCC (Fitch, 2026) / Caa2",
+      "price": 82.5,
+      "ytm": 13.1,
+      "spread_bp": 875,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1180,7 +1195,8 @@
     },
     "recent_drivers": [
       "H126: Rev +32% to $2,161m (UVESA Spain), adj EBITDA ~$240m, cash $348m, pro forma leverage 2.8x.",
-      "2026 Upgrade & Refi: Completed debt refinancing earlier in 2026, earning Fitch upgrade to 'CCC'; European expansion cushions wartime Black Sea bottlenecks."
+      "2026 Upgrade & Refi: Completed debt refinancing earlier in 2026, earning Fitch upgrade to 'CCC'; European expansion cushions wartime Black Sea bottlenecks.",
+      "H126 rev +32% YoY to $2,161m ($738m European segment incl. UVESA Spain), adj EBITDA $232-247m ($153m Q2 rebound), net loss -$57m (FX loss ~$85m), cash $348m, pro forma net leverage 2.8x (<3.0x covenant)."
     ],
     "catalysts": [
       {

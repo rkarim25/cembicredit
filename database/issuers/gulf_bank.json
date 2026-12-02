@@ -112,7 +112,9 @@
       "ownership_governance": "Listed on Boursa Kuwait; regulated by Central Bank of Kuwait (CBK)."
     },
     "recent_drivers": [
-      "9M26 Boursa Kuwait Results: PAT KWD 41.9m (+9.1% YoY), loans +7.0% to KWD 6.3bn, NPL 1.2% (334% coverage), CAR 15.7%."
+      "9M26 Boursa Kuwait Results: PAT KWD 41.9m (+9.1% YoY), loans +7.0% to KWD 6.3bn, NPL 1.2% (334% coverage), CAR 15.7%.",
+      "9M26 assets KWD 7.9bn (+2.4% YTD), net loans KWD 6.3bn (+7.0% YTD), deposits KWD 5.8bn, equity KWD 860m; operating income KWD 143.1m (+1.8%), PAT KWD 41.9m (+9.1% YoY); NPL 1.2% (334% coverage); Tier 1 13.7%, CAR 15.7%.",
+      "2025A: FY25 net profit KWD 52.4m; total assets ~KWD 7.7bn ($25.1bn)."
     ],
     "catalysts": [
       {
@@ -202,6 +204,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A Stable (Fitch) / A3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A Stable (Fitch) / A3 (Moody's)",
       "price": null,
       "ytm": null,

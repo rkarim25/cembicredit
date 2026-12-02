@@ -49,7 +49,8 @@
       "net_profit": 22900.0,
       "observations": {
         "notes": "FY26 rev surged 58% YoY to ZAR 135.1bn, EBITDA >4x to ZAR 43.6bn (32.3% margin), headline earnings ZAR 22.9bn, capex ZAR 7.2bn, closing adjusted net cash ZAR 22.0bn."
-      }
+      },
+      "calculated_ebitda": 43600.0
     }
   ],
   "capital_structure_tranches": [
@@ -107,7 +108,8 @@
     },
     "recent_drivers": [
       "FY26 (Jun-26): Rev ZAR 135.1bn (+58%), EBITDA ZAR 43.6bn (>4x), net cash ZAR 22.0bn.",
-      "2025A: FY25 (ended Jun-25) revenue ZAR 85.5bn."
+      "2025A: FY25 (ended Jun-25) revenue ZAR 85.5bn.",
+      "2026A: FY26 rev surged 58% YoY to ZAR 135.1bn, EBITDA >4x to ZAR 43.6bn (32.3% margin), headline earnings ZAR 22.9bn, capex ZAR 7.2bn, closing adjusted net cash ZAR 22.0bn."
     ],
     "catalysts": [
       {
@@ -254,6 +256,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB / Ba2 (Implied, Net Cash)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB / Ba2 (Implied, Net Cash)",
       "price": null,
       "ytm": null,

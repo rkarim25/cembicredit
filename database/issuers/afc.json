@@ -115,7 +115,8 @@
     },
     "recent_drivers": [
       "Jul-26: Issued $500m 5.375% 5-year Eurobond due Jul-2031; Apr-26 $650m notes matured & paid.",
-      "2025-26: Closed $500m perp hybrid (XS2933422888), $1.5bn syndicated loan, and $700m ARISE IIP stake monetization."
+      "2025-26: Closed $500m perp hybrid (XS2933422888), $1.5bn syndicated loan, and $700m ARISE IIP stake monetization.",
+      "2025A: 2025-H126 closed $1.5bn syndicated loan, inaugural $500m perpetual hybrid bond (XS2933422888), and $700m ARISE IIP partial monetization; Jul-26 issued $500m 5.375% Jul-31 Eurobond."
     ],
     "catalysts": [
       {
@@ -257,6 +258,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A3 (Moody's) / AAA (China Chengxin)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A3 (Moody's) / AAA (China Chengxin)",
       "price": null,
       "ytm": null,

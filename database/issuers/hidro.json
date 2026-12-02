@@ -38,7 +38,8 @@
       "net_leverage": -0.85,
       "observations": {
         "notes": "FY24 rev RON 9,123m, EBITDA RON 5,503m (Adj RON 5,517m), NPAT RON 4,128m, adjusted net cash RON 4,677m."
-      }
+      },
+      "calculated_ebitda": 5503.0
     },
     {
       "period": "2025A",
@@ -52,7 +53,8 @@
       "net_profit": 3370.0,
       "observations": {
         "notes": "FY25 rev RON 9,619m, EBITDA RON 4,646m (Adj RON 4,768m), NPAT RON 3,370m."
-      }
+      },
+      "calculated_ebitda": 4646.0
     },
     {
       "period": "9M26",
@@ -68,7 +70,8 @@
       "cash": 1390.0,
       "observations": {
         "notes": "9M26 rev RON 8.60bn (+28% YoY on retail supply expansion & +10% hydro generation), EBITDA RON 4,145m (48.2% margin), NPAT RON 3,108m (+34% YoY), CFO RON 3.19bn, cash RON 1.39bn."
-      }
+      },
+      "calculated_ebitda": 4145.0
     }
   ],
   "supplementary_data": {
@@ -1087,6 +1090,19 @@
       "ebitda": 5503.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB- (Fitch / Sovereign Floor)",
+      "price": 99.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": -0.85,
+      "ebitda": 5503.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1200,7 +1216,8 @@
     },
     "recent_drivers": [
       "9M26 (BVB): Revenue RON 8,601m (+28% YoY), Adj. EBITDA RON 4,132m (+27% YoY), Net Profit RON 3,108m (+34% YoY); Q3 NPAT RON 537m (-26% YoY on drought).",
-      "2025A: FY25 rev RON 9,619m, EBITDA RON 4,646m (Adj RON 4,768m), NPAT RON 3,370m."
+      "2025A: FY25 rev RON 9,619m, EBITDA RON 4,646m (Adj RON 4,768m), NPAT RON 3,370m.",
+      "9M26 rev RON 8.60bn (+28% YoY on retail supply expansion & +10% hydro generation), EBITDA RON 4,145m (48.2% margin), NPAT RON 3,108m (+34% YoY), CFO RON 3.19bn, cash RON 1.39bn."
     ],
     "catalysts": [
       {

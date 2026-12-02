@@ -112,7 +112,8 @@
     },
     "recent_drivers": [
       "9M26: Revenue AED 35.01bn (+32.4% YoY), EBITDA AED 4.10bn (+26.2% YoY), net profit AED 2.90bn (+36.6% YoY), net leverage 0.59x.",
-      "2025A: FY25 revenue AED 35.89bn ($9.77bn), EBITDA AED 4.28bn ($1.17bn, +11% YoY), net debt/EBITDA 0.70x."
+      "2025A: FY25 revenue AED 35.89bn ($9.77bn), EBITDA AED 4.28bn ($1.17bn, +11% YoY), net debt/EBITDA 0.70x.",
+      "9M26 revenue AED 35.01bn (+32.4% YoY), EBITDA AED 4.10bn ($1.12bn, +26.2% YoY), net profit AED 2.90bn ($791m), cash/liquidity >AED 5.4bn, net debt/EBITDA improved to 0.59x."
     ],
     "catalysts": [
       {
@@ -254,6 +255,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- (Implied ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.7,
+      "ebitda": 3860.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- (Implied ADNOC Group)",
       "price": null,
       "ytm": null,

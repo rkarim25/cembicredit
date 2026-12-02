@@ -124,7 +124,9 @@
       "ownership_governance": "Privately controlled (Bulat Utemuratov majority shareholder); listed on KASE/AIX."
     },
     "recent_drivers": [
-      "FY25 Results & 2026 Capital Actions: Assets KZT 6.1trn (+49%), PAT KZT 191bn (32.9% ROE), 100% earnings retained + KZT 46.1bn share issue."
+      "FY25 Results & 2026 Capital Actions: Assets KZT 6.1trn (+49%), PAT KZT 191bn (32.9% ROE), 100% earnings retained + KZT 46.1bn share issue.",
+      "2025A: FY25 assets +49% YoY to KZT 6.1trn (Home Credit Bank KZ acquisition); NII KZT 313.9bn (+19.5%); record PAT KZT 191.0bn (ROE 32.9%); NPL 4.7% (86-90% coverage); Tier 1 ~15.5%, CAR k2 ~21.4%; retained 100% FY25 profit + KZT 46.1bn 2026 capital injection.",
+      "2024A: FY24 net profit KZT 160.3bn; pre-Home Credit Bank acquisition baseline."
     ],
     "catalysts": [
       {
@@ -214,6 +216,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
       "price": null,
       "ytm": null,

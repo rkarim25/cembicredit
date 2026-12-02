@@ -45,7 +45,8 @@
       "net_leverage": 1.87,
       "observations": {
         "notes": "FY25 revenue KZT 752.8bn, operating profit KZT 225.8bn, net profit KZT 154.8bn, net debt KZT 495.7bn; electricity output 40.4bn kWh (+1.7% YoY)."
-      }
+      },
+      "calculated_ebitda": 265000.0
     }
   ],
   "capital_structure_tranches": [
@@ -96,7 +97,8 @@
     },
     "recent_drivers": [
       "FY25: Revenue KZT 752.8bn, operating profit KZT 225.8bn, net profit KZT 154.8bn, net debt KZT 495.7bn.",
-      "Moody's assigned inaugural Baa2 Stable IG rating; Fitch affirmed BB+ Stable."
+      "Moody's assigned inaugural Baa2 Stable IG rating; Fitch affirmed BB+ Stable.",
+      "2025A: FY25 revenue KZT 752.8bn, operating profit KZT 225.8bn, net profit KZT 154.8bn, net debt KZT 495.7bn; electricity output 40.4bn kWh (+1.7% YoY)."
     ],
     "catalysts": [
       {
@@ -225,6 +227,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -51,7 +51,8 @@
       "gross_debt": 3300.0,
       "observations": {
         "notes": "Q326 standalone sales $1.91bn, Adjusted EBITDA $402m; FY26 full-year Adjusted EBITDA guided at $1.4bn-$1.6bn."
-      }
+      },
+      "calculated_ebitda": 402.0
     }
   ],
   "capital_structure_tranches": [
@@ -114,7 +115,8 @@
     },
     "recent_drivers": [
       "Q326: Sales $1.91bn, Adjusted EBITDA $402m; FY26 full-year Adjusted EBITDA guidance reiterated at $1.4bn-$1.6bn.",
-      "FY25 Audited 20-F: CFO $1,056m, cash capex $764m, Adj FCF ~$700m, net debt $2,488m; $497m/$1,550m RCF drawn."
+      "FY25 Audited 20-F: CFO $1,056m, cash capex $764m, Adj FCF ~$700m, net debt $2,488m; $497m/$1,550m RCF drawn.",
+      "9M26: Q326 standalone sales $1.91bn, Adjusted EBITDA $402m; FY26 full-year Adjusted EBITDA guided at $1.4bn-$1.6bn."
     ],
     "catalysts": [
       {
@@ -269,6 +271,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- (S&P) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- (S&P) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

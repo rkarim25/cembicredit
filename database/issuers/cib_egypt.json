@@ -105,7 +105,8 @@
     },
     "recent_drivers": [
       "9M26 (EGX): Revenue EGP 103bn (NII +19% YoY), NPAT EGP 63.1bn (+18% normalized YoY), NPL 1.47% (343% cov), CET1 25.3%, CAR 28.8%; lifted FY26 deposit growth guidance to ~30%.",
-      "2025A: FY25 assets EGP 1.44tn (vs 1.21tn FY24), gross loans EGP 576bn (+44% YoY), deposits EGP 1.11tn (+14% YoY), revenue EGP 117bn (+19% YoY), NPAT EGP 82.25bn (+49% YoY), NPL 1.67% (358% coverage), Total CAR 27.3%."
+      "2025A: FY25 assets EGP 1.44tn (vs 1.21tn FY24), gross loans EGP 576bn (+44% YoY), deposits EGP 1.11tn (+14% YoY), revenue EGP 117bn (+19% YoY), NPAT EGP 82.25bn (+49% YoY), NPL 1.67% (358% coverage), Total CAR 27.3%.",
+      "9M26 revenue EGP 103bn (NII +19% YoY), NPAT EGP 63.1bn (+2% YoY headline / +18% normalized ex-Q325 EGP 13.1bn provision release), NPL 1.47% (343% coverage), CET1 25.3%, Total CAR 28.8%. Guided FY26 deposit growth ~30%."
     ],
     "catalysts": [
       {
@@ -272,6 +273,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B Stable (Fitch)",
       "price": null,
       "ytm": null,

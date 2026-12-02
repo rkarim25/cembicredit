@@ -59,7 +59,8 @@
       "net_debt": 16750.0,
       "observations": {
         "notes": "9M26 revenue $1,446.9m (+13.2% YoY), operating profit before exceptionals $794.8m, pre-tax profit $370.7m. Net debt rose to $16.75bn following $9.0bn Macquarie AirFinance acquisition (Jul-26, fleet ~1,000 aircraft); net debt/equity 2.60x, liquidity $5.6bn, 88.3% unsecured debt."
-      }
+      },
+      "calculated_ebitda": 794.8
     }
   ],
   "capital_structure_tranches": [
@@ -121,7 +122,8 @@
     },
     "recent_drivers": [
       "Jul-26: Completed $9.0bn acquisition of Macquarie AirFinance Limited.",
-      "9M26: Revenue $1,446.9m (+13.2% YoY), pre-tax profit $370.7m, liquidity $5.6bn, net debt/equity 2.60x."
+      "9M26: Revenue $1,446.9m (+13.2% YoY), pre-tax profit $370.7m, liquidity $5.6bn, net debt/equity 2.60x.",
+      "9M26 revenue $1,446.9m (+13.2% YoY), operating profit before exceptionals $794.8m, pre-tax profit $370.7m. Net debt rose to $16.75bn following $9.0bn Macquarie AirFinance acquisition (Jul-26, fleet ~1,000 aircraft); net debt/equity 2.60x, liquidity $5.6bn, 88.3% unsecured debt."
     ],
     "catalysts": [
       {
@@ -263,6 +265,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1272.7,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
       "price": null,
       "ytm": null,

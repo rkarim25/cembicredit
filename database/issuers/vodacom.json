@@ -1,0 +1,217 @@
+{
+  "metadata": {
+    "id": "vodacom",
+    "name": "Vodacom Group Limited",
+    "ticker": "VOD",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "TMT",
+    "type": "corp",
+    "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
+    "tier": "BB",
+    "benchmark_bond": "Vodacom DMTN & Safaricom Acquisition Bridge / Term Debt (ZAR 135.6bn Net Debt)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Vodacom_Group_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-812d-9218-f759bc697d9f",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodacom_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "H1_FY27",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Vodacom Group H1 FY27 Reviewed Interims (6M ended 30-Sep-26)",
+      "revenue": 102500.0,
+      "calculated_ebitda": 42700.0,
+      "reported_ebitda": 42700.0,
+      "ebitda": 42700.0,
+      "ebitda_margin_pct": 41.6,
+      "net_debt": 135600.0,
+      "net_leverage": 1.6,
+      "observations": "H1 FY27 (Sep-26) rev R102.5bn (+25.6% reported; service rev R85.1bn +29.4% / +13.3% pro-forma), EBITDA R42.7bn (+40.0% reported / +18.0% pro-forma, 41.6% margin); net debt R135.6bn (vs R56.8bn) post R35bn Safaricom funding + R18.1bn consolidated Safaricom debt; reported 1.6x / pro-forma 1.3x leverage."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Vodacom ZAR Term Loans, DMTN Notes & Safaricom Acquisition Debt",
+      "instrument_type": "Senior Unsecured Term & DMTN",
+      "currency": "ZAR/KES",
+      "amount_outstanding_usd_m": 8200.0,
+      "coupon": "JIBAR / Fixed",
+      "maturity": "2030-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African / Kenyan Law",
+      "observation": "R135.6bn net debt incl. R35bn Safaricom transaction funding + R18.1bn Safaricom net debt"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 500.0,
+    "2027": 1400.0,
+    "2028": 1800.0,
+    "2029": 2000.0,
+    "2030_plus": 2500.0,
+    "total_outstanding_usd_m": 8200.0,
+    "source": "Vodacom H1 FY27 Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Bank leverage ceiling <=2.5x (H1 FY27 actual 1.6x reported / 1.3x pro-forma)",
+    "restricted_payments_covenant": "Dividend payout calibrated to post-Safaricom deleveraging",
+    "change_of_control_put": "Vodafone Group majority ownership (~65%)",
+    "negative_pledge": "Standard SA DMTN & syndicated loan negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Vodacom Group Multi-Currency Revolving & Vodafone Facilities",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 400.0,
+    "undrawn_available_usd_m": 1600.0,
+    "drawn_margin": "JIBAR + 130 bps",
+    "undrawn_commitment_fee": "35 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "FirstRand, Standard Bank, Absa, International Banks",
+    "rcf_financial_covenants": "Net Debt/EBITDA <=2.5x"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "South Africa Companies Act",
+    "thesis": "Low 1.3x pro-forma leverage across South Africa, Egypt, and newly consolidated Safaricom supports full senior recovery."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Pan-African Telecom Leader (1.3x Pro-Forma Lev Post Safaricom Consolidation)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Vodacom consolidated Safaricom from 30-Jun-26, lifting H1 FY27 revenue +25.6% to R102.5bn and EBITDA +40.0% to R42.7bn (41.6% margin). Despite net debt jumping to R135.6bn (from R56.8bn) on R35bn acquisition funding and Safaricom's R18.1bn debt, pro-forma net leverage remains conservative at 1.3x (1.6x reported)."
+    },
+    "positives": [
+      "Leading mobile, fiber, and fintech (M-Pesa/VodaPay) scale across South Africa, Egypt, and Kenya/Ethiopia.",
+      "Conservative 1.3x pro-forma net leverage (1.6x reported) even after consolidating Safaricom.",
+      "EBITDA margin expanded +430 bps to 41.6% in H1 FY27."
+    ],
+    "negatives": [
+      "Net debt more than doubled to R135.6bn post Safaricom buyout + GoK advance.",
+      "FX repatriation and devaluation exposure across Egypt, Ethiopia, DRC, and Mozambique.",
+      "High South African spectrum, battery-resilience, and 5G capex demands."
+    ],
+    "background": {
+      "business_overview": "Sub-Saharan Africa's largest telecom & mobile-money operator (SA 39% rev / 34% EBITDA pro-forma, Egypt, Safaricom).",
+      "asset_perimeter": "South Africa, Vodacom Egypt, Safaricom (Kenya/Ethiopia), Tanzania, DRC, Mozambique, Lesotho.",
+      "ownership_governance": "Listed on JSE (VOD); ~65% owned by Vodafone Group plc."
+    },
+    "recent_drivers": [
+      "H1 FY27 (30-Sep-26): Rev R102.5bn (+25.6% rep), service rev R85.1bn (+13.3% pro-forma), EBITDA R42.7bn (+40.0% rep / +18.0% pro-forma, 41.6% margin).",
+      "30-Jun-26: Consolidated Safaricom as subsidiary; net debt rose to R135.6bn (1.6x rep / 1.3x pro-forma).",
+      "Pro-forma mix: South Africa represents 39% of revenue & 34% of EBITDA as Egypt/Safaricom scale."
+    ],
+    "catalysts": [
+      {
+        "date": "May-27",
+        "event": "FY2027 Audited Results (ending Mar-27)",
+        "impact": "Demonstrates full-year Safaricom consolidation FCF and deleveraging toward ~1.1x."
+      },
+      {
+        "date": "2027",
+        "event": "Safaricom Ethiopia Breakeven & Egypt FX Stability",
+        "impact": "Key drivers of consolidated margin expansion."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail terming-out schedule and currency mix for the R35bn Safaricom acquisition funding inside R135.6bn net debt.",
+        "focus_area": "Refinancing",
+        "relevance": "Maturity wall"
+      },
+      {
+        "question": "Quantify cash upstreaming capacity from Vodacom Egypt and Safaricom to SA HoldCo.",
+        "focus_area": "Cash Fungibility",
+        "relevance": "Debt service"
+      },
+      {
+        "question": "Confirm H1 FY27 capex intensity and Ethiopian JV funding burn.",
+        "focus_area": "Capex",
+        "relevance": "FCF"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Pro-Forma Leverage & Margin",
+      "management_target": "Keep net leverage <1.5x pro-forma while integrating Safaricom",
+      "current_runrate": "H1 FY27 1.3x pro-forma (1.6x rep), EBITDA margin 41.6%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Margin up 430 bps on Safaricom mix",
+      "last_guided_source": "Vodacom H1 FY27",
+      "last_verified_period": "H1_FY27"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-05-18",
+    "period_reporting": "FY 2027",
+    "confirmation_status": "Estimated",
+    "call_time": "12:00 Johannesburg",
+    "ir_webcast_url": "https://www.vodacom.com/investor-relations.php",
+    "days_to_earnings": 167
+  },
+  "management_questions": [
+    {
+      "question": "Detail terming-out schedule and currency mix for the R35bn Safaricom acquisition funding inside R135.6bn net debt.",
+      "focus_area": "Refinancing",
+      "relevance": "Maturity wall"
+    },
+    {
+      "question": "Quantify cash upstreaming capacity from Vodacom Egypt and Safaricom to SA HoldCo.",
+      "focus_area": "Cash Fungibility",
+      "relevance": "Debt service"
+    },
+    {
+      "question": "Confirm H1 FY27 capex intensity and Ethiopian JV funding burn.",
+      "focus_area": "Capex",
+      "relevance": "FCF"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Vodacom Group (H1 FY27 EBITDA R42.7bn, 1.3x Pro-Forma Lev Post Safaricom)",
+      "source": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "H1 FY27 rev R102.5bn, EBITDA R42.7bn (41.6%), net debt R135.6bn (1.6x rep / 1.3x pro-forma post Safaricom)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "vodacom",
+      "sector": "TMT",
+      "topic": "Safaricom Consolidation & H1 FY27 Results",
+      "source": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02",
+      "note": "H1 FY27 rev R102.5bn, EBITDA R42.7bn (41.6%), net debt R135.6bn (1.6x rep / 1.3x pro-forma) post Safaricom."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

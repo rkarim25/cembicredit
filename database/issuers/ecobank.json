@@ -107,7 +107,8 @@
     },
     "recent_drivers": [
       "Nov-26: S&P revised B-/B Outlook to Stable; 9M26 rev $1.96bn (+12%), PBT $736.9m (+12%), assets $36.0bn.",
-      "2024A: FY24 net rev $2.10bn (+18% CC; NII $1.20bn + NIR $914m), CIR record low 53.0%, PBT $658m, PAT attributable $333m (+45% CC), CAR 15.8%, NPL 6.7%, CoR 1.79%."
+      "2024A: FY24 net rev $2.10bn (+18% CC; NII $1.20bn + NIR $914m), CIR record low 53.0%, PBT $658m, PAT attributable $333m (+45% CC), CAR 15.8%, NPL 6.7%, CoR 1.79%.",
+      "9M26 gross earnings $2,551.2m (+11% YoY), revenue $1,962.1m (+12% YoY), PBT $736.9m (+12% YoY), assets $36.0bn. Subsidiary Ecobank Nigeria repaid $300m Eurobond in Feb-26; S&P revised ETI Outlook to Stable (B-/B) in Nov-26."
     ],
     "catalysts": [
       {
@@ -254,6 +255,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- Stable (S&P, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B- Stable (S&P, Nov-26)",
       "price": null,
       "ytm": null,

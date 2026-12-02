@@ -119,7 +119,8 @@
     },
     "recent_drivers": [
       "Jul-26: Closed \u20ac1.2bn Kondor Finance Eurobond restructuring extending XS2027394233 to Jan-32 and XS2027393938 to Jan-33 at 8.95%.",
-      "2024A: FY24 rev UAH 256.36bn, NI UAH 37.9bn."
+      "2024A: FY24 rev UAH 256.36bn, NI UAH 37.9bn.",
+      "2025A: FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; restructured UAH 2.9bn domestic loans to 2026-2029."
     ],
     "catalysts": [
       {
@@ -286,6 +287,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Restructured (Jul-26) / CCC",
       "price": null,
       "ytm": null,

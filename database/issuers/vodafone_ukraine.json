@@ -60,7 +60,8 @@
       "net_leverage": 0.9,
       "observations": {
         "notes": "Q226 revenue $173m / EBITDA $87m (~50% margin); mid-2026 cash & ST investments hit decade-high $262m (~28% in FX) vs $294m net debt (0.9x LTM EBITDA); ~$280m-$300m Eurobond due Feb-27 faces NBU FX control watch."
-      }
+      },
+      "calculated_ebitda": 172.0
     }
   ],
   "capital_structure_tranches": [
@@ -112,7 +113,8 @@
     },
     "recent_drivers": [
       "H126: Cash hit $262m (~28% FX), net debt $294m (0.9x LTM EBITDA); Q226 EBITDA $87m.",
-      "Nov-26: Feb 11, 2027 ~$280m bond maturity window imminent; bondholder consent/NBU exemption watched closely."
+      "Nov-26: Feb 11, 2027 ~$280m bond maturity window imminent; bondholder consent/NBU exemption watched closely.",
+      "H126: Q226 revenue $173m / EBITDA $87m (~50% margin); mid-2026 cash & ST investments hit decade-high $262m (~28% in FX) vs $294m net debt (0.9x LTM EBITDA); ~$280m-$300m Eurobond due Feb-27 faces NBU FX control watch."
     ],
     "catalysts": [
       {
@@ -254,6 +256,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

@@ -125,7 +125,8 @@
     },
     "recent_drivers": [
       "9M/3Q 2026 Results: 9M profit GEL 1,865.7m (+18.6% YoY), Q3 GEL 661.9m (+21.0% YoY), ROAE 27.2%, NPL 2.0%, BoG CET1 18.1%.",
-      "Funding: Placed $300m 9.50% Perp AT1 (Apr-24, redeemed $100m old AT1) and GEL 450m 11.50% 2028 senior notes."
+      "Funding: Placed $300m 9.50% Perp AT1 (Apr-24, redeemed $100m old AT1) and GEL 450m 11.50% 2028 senior notes.",
+      "9M26 profit GEL 1,865.7m (+18.6% YoY), Q3 GEL 661.9m (+21.0% YoY), ROAE 27.2%, CIR 32.1%, NPL 2.0%, CoR 0.7%. BoG CET1 18.1% (2.6pp buffer over 15.5% req); Ameriabank CET1 14.0% (+200bp buffer)."
     ],
     "catalysts": [
       {
@@ -330,6 +331,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB / Ba2",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB / Ba2",
       "price": null,
       "ytm": null,

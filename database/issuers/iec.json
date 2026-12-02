@@ -173,7 +173,8 @@
     },
     "recent_drivers": [
       "2026 \u2014 Jan-26 $500m 5.633% 2038 USD Bond & Apr-26 ILS 3bn Domestic Bonds: Pre-funded ILS 7-8bn annual capex and smoothed debt duration.",
-      "2026 \u2014 FY25 Adj. EBITDA Rebound to ILS 7.7bn & 3-Year Tariff Framework: Improved cost recovery and S&P outlook stabilization to Stable."
+      "2026 \u2014 FY25 Adj. EBITDA Rebound to ILS 7.7bn & 3-Year Tariff Framework: Improved cost recovery and S&P outlook stabilization to Stable.",
+      "H126: Q126 net profit ILS 442m, Q226 ILS 489m (normalizing ex-2025 Eshkol land gains); Apr-26 issued ILS 3.0bn domestic CPI-linked Series 38/39 bonds; new 3yr Electricity Authority tariff through 2028."
     ],
     "catalysts": [
       {
@@ -291,6 +292,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.36,
+      "ebitda": 5500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
       "price": null,
       "ytm": null,

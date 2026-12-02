@@ -47,7 +47,8 @@
       "net_leverage": 2.7,
       "observations": {
         "notes": "9M26 revenue \u20ac1.8bn (+11% YoY; Q3 \u20ac633m-\u20ac640m), Adj EBITDA ex-leases \u20ac528m (+21% YoY; Q3 \u20ac197m), Q326 capex \u20ac207m, net debt ~\u20ac1.8bn (co. leverage 2.7x)."
-      }
+      },
+      "calculated_ebitda": 528.0
     }
   ],
   "capital_structure_tranches": [
@@ -109,7 +110,8 @@
     },
     "recent_drivers": [
       "9M26: Revenue \u20ac1.8bn (+11% YoY), Adj EBITDA ex-leases \u20ac528m (+21% YoY), net debt \u20ac1.8bn (2.7x co. leverage).",
-      "2031 Notes: Upsized \u20ac600m 4.625% Senior Secured Notes due 2031 (XS3216614084) rated BB+/RR3 by Fitch."
+      "2031 Notes: Upsized \u20ac600m 4.625% Senior Secured Notes due 2031 (XS3216614084) rated BB+/RR3 by Fitch.",
+      "9M26 revenue \u20ac1.8bn (+11% YoY; Q3 \u20ac633m-\u20ac640m), Adj EBITDA ex-leases \u20ac528m (+21% YoY; Q3 \u20ac197m), Q326 capex \u20ac207m, net debt ~\u20ac1.8bn (co. leverage 2.7x)."
     ],
     "catalysts": [
       {
@@ -238,6 +240,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
       "price": null,
       "ytm": null,

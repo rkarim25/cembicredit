@@ -116,7 +116,8 @@
     },
     "recent_drivers": [
       "FY25: Total income QAR 4.78bn ($1.31bn), EBITDA QAR 3.55bn, net profit QAR 1.69bn (+3.1% YoY).",
-      "Fitch affirmed Nakilat Inc. $850m Sr Sec 2033 at AA- and $300m Sub 2033 at A+ (Stable)."
+      "Fitch affirmed Nakilat Inc. $850m Sr Sec 2033 at AA- and $300m Sub 2033 at A+ (Stable).",
+      "2026E: 2026 maintenance capex light at $10m-$15m (~QAR 55m) post-2025 dry-docking peak; growth capex dedicated to North Field LNG carrier newbuilds."
     ],
     "catalysts": [
       {
@@ -245,6 +246,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "AA- Sr Sec / A+ Sub (Fitch)",
       "price": null,
       "ytm": null,

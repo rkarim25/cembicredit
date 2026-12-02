@@ -40,7 +40,9 @@
       "net_leverage": 4.1,
       "observations": {
         "notes": "FY24 revenue $20,023m (+9.7%), Adj EBITDA $5,450m, CFO $5,514m, capex $2,205m, net leverage 4.1x post-IFRS 16 (3.4x pre-IFRS 16)."
-      }
+      },
+      "calculated_ebitda": 5450.0,
+      "fcf": 3309.0
     },
     {
       "period": "2025A",
@@ -59,7 +61,9 @@
       "net_leverage": 4.05,
       "observations": {
         "notes": "FY25 record rev $24.4bn (+22%), Adj EBITDA $6.4bn (+18%, 26.3% margin), CFO $6.3bn, capex $3.1bn, cash $4.7bn, post-IFRS 16 net debt $25.9bn ($17.9bn pre-IFRS 16)."
-      }
+      },
+      "calculated_ebitda": 6400.0,
+      "fcf": 3200.0
     },
     {
       "period": "H126",
@@ -75,7 +79,9 @@
       "net_leverage": 4.3,
       "observations": {
         "notes": "H126 rev $12.7bn (+13.1% YoY), Adj EBITDA $2.9bn (-5.6% YoY on Jebel Ali regional disruption; ex-Jebel Ali +9.7%), CFO $2.0bn, capex $1.5bn (~$3bn FY26 guide), net leverage 4.3x post-IFRS 16 (3.7x pre-IFRS 16)."
-      }
+      },
+      "calculated_ebitda": 2900.0,
+      "fcf": 500.0
     }
   ],
   "supplementary_data": {
@@ -1087,6 +1093,19 @@
       "net_leverage": 4.1,
       "ebitda": 5450.0,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+      "price": 98,
+      "ytm": 5.35,
+      "spread_bp": 120,
+      "net_leverage": 4.1,
+      "ebitda": 5450.0,
+      "fcf": 3309.0,
       "guidance_status": "On Track"
     }
   ],

@@ -7,7 +7,7 @@
     "region": "Turkey",
     "sector": "Industrials",
     "type": "corp",
-    "rating": "B Negative (S&P, Nov-26) / B+ (Fitch)",
+    "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
     "tier": "HY",
     "benchmark_bond": "ARCLK 8.50% Sep 2028 ($400M, XS2695038401)",
     "price": null,
@@ -16,7 +16,7 @@
     "model_file": "Arcelik_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f3-80f8-f6591fa7be9e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arcelik_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "financials built 25-Nov-26 from Ar\u00e7elik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
@@ -35,7 +35,8 @@
       "observations": {
         "notes": "FY24 rev TRY 560.94bn, EBITDA margin 5.3%, FCF -TRY 11.4bn amid Whirlpool EMEA integration. FY24 adjusted EBITDA ~TRY 24-28bn range under IAS 29."
       },
-      "ebitda": 26000.0
+      "ebitda": 26000.0,
+      "calculated_ebitda": 26000.0
     },
     {
       "period": "2025A",
@@ -50,7 +51,8 @@
         "notes": "FY25 rev TRY 523.93bn (-6.6% real YoY), EBITDA margin 5.9%, FCF turned positive +TRY 5.7bn, MGL-adjusted net leverage 3.74x. FY25 S&P adjusted EBITDA ~TRY 25bn (~4.8% margin); total financial debt elevated (scaled toward TRY 289bn by late 2026)."
       },
       "ebitda": 25000.0,
-      "gross_debt": 224000.0
+      "gross_debt": 224000.0,
+      "calculated_ebitda": 25000.0
     },
     {
       "period": "9M26",
@@ -94,7 +96,7 @@
     "source": "Benchmark 8.50% Sep-28 USD Eurobond XS2695038401 (alongside substantial TRY/EUR bank & syndicated loans)."
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "verdict": {
       "stance": "Underweight / Margin Squeeze, S&P Downgrade to B & Dec-26 Covenant Waiver Pursuit",
       "target_price": null,
@@ -119,6 +121,7 @@
       "ownership_governance": "Ko\u00e7 Holding (~57% economic/voting control); Borsa Istanbul listed (ARCLK)."
     },
     "recent_drivers": [
+      "Nov-26 Dual Downgrade: Fitch downgraded Ar\u00e7elik to 'B' Negative and senior unsecured notes to 'CCC+' on delayed deleveraging and prior-ranking opco debt; S&P cut to 'B' Negative ('28 notes 'B-') citing <1x interest coverage and negative 2026 FOCF.",
       "Late-26: S&P downgraded Ar\u00e7elik to B; pursuing Dec-26 covenant waivers after 9M26 net loss of TRY 5.77bn and TRY 36.3bn interest/fin costs.",
       "2025A: FY25 rev TRY 523.93bn (-6.6% real YoY), EBITDA margin 5.9%, FCF turned positive +TRY 5.7bn, MGL-adjusted net leverage 3.74x. FY25 S&P adjusted EBITDA ~TRY 25bn (~4.8% margin); total financial debt elevated (scaled toward TRY 289bn by late 2026)."
     ],
@@ -181,6 +184,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "arcelik",
+      "sector": "Industrials",
+      "topic": "Nov-26 Fitch B / CCC+ & S&P B / B- Downgrades",
+      "source": "Fitch / S&P / Filings (Dec-26)",
+      "note": "Fitch cut IDR to B Neg & senior notes to CCC+ on prior-ranking opco debt; S&P cut IDR to B Neg & 2028 notes to B- on <1x ICR and negative FOCF."
+    },
     {
       "issuer_id": "arcelik",
       "sector": "Industrials",
@@ -295,6 +305,19 @@
       "ebitda": 26000.0,
       "fcf": -11400.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 26000.0,
+      "fcf": -11400.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "recovery_analysis": {
@@ -307,6 +330,13 @@
     "thesis": "S&P downgraded Ar\u00e7elik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Ko\u00e7 Holding parentage remains key backstop. Structural recovery anchored by Turkey industrials asset perimeter and ARCLK 8.50% Sep 2028 ($400M, XS2695038401) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "02-Dec-26 News: Dual Fitch (B / CCC+ Notes) & S&P (B / B- Notes) Downgrades",
+      "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
+      "status": "Current Living View",
+      "summary": "Fitch downgraded to B Neg (notes CCC+ on opco subordination) and S&P cut to B Neg (2028 notes B-) on <1x ICR and negative 2026 FCF."
+    },
     {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (9M26)",

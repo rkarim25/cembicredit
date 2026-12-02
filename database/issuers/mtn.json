@@ -39,7 +39,8 @@
       "net_leverage": 0.7,
       "observations": {
         "notes": "FY24 service revenue R177.8bn, EBITDA pre-once-offs R60.1bn (32.0% margin), capex ex-leases R29.9bn, net debt/EBITDA 0.7x."
-      }
+      },
+      "calculated_ebitda": 60095.0
     },
     {
       "period": "2025A",
@@ -56,7 +57,8 @@
       "net_leverage": 0.3,
       "observations": {
         "notes": "FY25 service revenue R218.5bn (+22.9%), EBITDA R98.5bn (43.5% margin), capex ex-leases R38.5bn, cash/investments R49.9bn, net debt R21.8bn (0.3x)."
-      }
+      },
+      "calculated_ebitda": 98500.0
     },
     {
       "period": "9M26",
@@ -72,7 +74,8 @@
       "net_leverage": 0.2,
       "observations": {
         "notes": "9M26 service revenue R176.2bn (+17.2% cc), EBITDA R86.0bn (+22.9% cc, 47.9% margin), capex ex-leases R28.8bn, FCF R22.4bn, net debt/EBITDA down to 0.2x (H126 HoldCo net debt R8.2bn)."
-      }
+      },
+      "calculated_ebitda": 86000.0
     }
   ],
   "supplementary_data": {
@@ -1078,6 +1081,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+      "price": 99.4,
+      "ytm": 6.9,
+      "spread_bp": 285,
+      "net_leverage": 0.7,
+      "ebitda": 60095.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
       "price": 99.4,
       "ytm": 6.9,

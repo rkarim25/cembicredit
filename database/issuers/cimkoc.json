@@ -800,6 +800,19 @@
       "ebitda": 212.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "B+ Stable (Fitch, May-26)",
+      "price": 105.0,
+      "ytm": 8.6,
+      "spread_bp": 391,
+      "net_leverage": null,
+      "ebitda": 212.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "commodity_drivers": {
@@ -904,7 +917,8 @@
     },
     "recent_drivers": [
       "May-26: Fitch affirmed Long-Term Foreign and Local Currency IDRs at 'B+' with Stable Outlook.",
-      "2026: Ongoing reconstruction volume support across southeastern Turkey."
+      "2026: Ongoing reconstruction volume support across southeastern Turkey.",
+      "2025A: LTM revenue ~$712m, EBITDA ~$150-180m (Fitch forecasts margin strengthening toward ~29% and gross leverage trending <2.5x from ~2.7x). Issued $300m 10.75% May-30 Eurobond (XS3045389700) in May-25 anchored by IFC/EBRD. FY25 EBITDA expanded to $227m (32% margin) on input hedging and captive aggregate/port logistic"
     ],
     "catalysts": [
       {

@@ -115,7 +115,8 @@
     },
     "recent_drivers": [
       "FY25: Net profit SAR 8.45bn (+4.7% YoY), assets SAR 454.45bn (+13.4%), loans SAR 298.63bn (+15.2%).",
-      "9M26: NSCI SAR 8,891.5m (+2.8% YoY), total operating income SAR 11,116.5m (+1.2% YoY); Fitch A- Stable."
+      "9M26: NSCI SAR 8,891.5m (+2.8% YoY), total operating income SAR 11,116.5m (+1.2% YoY); Fitch A- Stable.",
+      "9M26 net special commission income SAR 8,891.5m (+2.8% YoY), total operating income SAR 11,116.5m (+1.2% YoY); Q326 NSCI SAR 3,071.3m (+6.5% YoY)."
     ],
     "catalysts": [
       {
@@ -244,6 +245,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
       "price": null,
       "ytm": null,

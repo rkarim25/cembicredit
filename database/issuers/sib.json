@@ -143,7 +143,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%: Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%.",
-      "2026 \u2014 Rapid Balance Sheet Expansion Toward AED 100bn Milestone: Total assets hit AED 99.7bn on 18.9% Islamic financing expansion."
+      "2026 \u2014 Rapid Balance Sheet Expansion Toward AED 100bn Milestone: Total assets hit AED 99.7bn on 18.9% Islamic financing expansion.",
+      "9M26 net profit AED 1.21bn (+9.0% YoY); operating income AED 2.1bn (+13.6%); assets AED 99.7bn (+10.4% YTD); financing AED 54.1bn (+18.9%); deposits AED 60.4bn; CAR surged to 19.37% post-capital raise; NPF 3.2% w/ 108% coverage."
     ],
     "catalysts": [
       {
@@ -261,6 +262,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
       "price": null,
       "ytm": null,

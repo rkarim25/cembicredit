@@ -39,7 +39,8 @@
       "net_leverage": 0.26,
       "observations": {
         "notes": "FY25 rev $8,751.3m, adj EBITDA $5,637.4m, net debt $1,442m ($959m ex-leases)."
-      }
+      },
+      "calculated_ebitda": 5637.4
     },
     {
       "period": "Q326",
@@ -1067,6 +1068,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1198,7 +1212,8 @@
     },
     "recent_drivers": [
       "Q326 (Nov-26): 605 koz output, AISC $1,965/oz, net debt $981m (0.13x leverage) post-$854m buybacks.",
-      "Q3 2026 Update: Net debt $981m ($410m ex-leases) at 30-Sep-26; Net Debt/Adj EBITDA 0.13x after interim dividends & buybacks."
+      "Q3 2026 Update: Net debt $981m ($410m ex-leases) at 30-Sep-26; Net Debt/Adj EBITDA 0.13x after interim dividends & buybacks.",
+      "Q326 attributable gold-eq output 605 koz (on track for 2.4-2.6Moz FY26 guidance); net debt $981m (0.13x Net Debt/Adj. EBITDA) post-interim dividend & buybacks."
     ],
     "catalysts": [
       {

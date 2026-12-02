@@ -97,7 +97,8 @@
     },
     "recent_drivers": [
       "FY25-26 (Mar-26): Record revenue AED 150.5bn ($41.0bn), EBITDA AED 41.1bn ($11.2bn), PAT AED 21.0bn ($5.7bn).",
-      "Cash balance surged to all-time high AED 59.6bn ($16.2bn), self-funding fleet capex."
+      "Cash balance surged to all-time high AED 59.6bn ($16.2bn), self-funding fleet capex.",
+      "FY26: Record FY25-26 (ended Mar-26): Revenue AED 150.5bn ($41.0bn, +3% YoY), EBITDA AED 41.1bn ($11.2bn), PBT AED 24.4bn ($6.6bn), PAT AED 21.0bn ($5.7bn), record cash AED 59.6bn ($16.2bn)."
     ],
     "catalysts": [
       {
@@ -226,6 +227,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "NR (Dubai State-Owned)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "NR (Dubai State-Owned)",
       "price": null,
       "ytm": null,

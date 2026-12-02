@@ -126,7 +126,9 @@
       "ownership_governance": "Listed on Muscat Stock Exchange (BKDB) with Omani institutional & sovereign-linked backing."
     },
     "recent_drivers": [
-      "9M26 MSX Results: Net profit OMR 38.85m (+7.86% YoY), assets ~OMR 6.08bn, CAR 16.72%, CET1 11.19%."
+      "9M26 MSX Results: Net profit OMR 38.85m (+7.86% YoY), assets ~OMR 6.08bn, CAR 16.72%, CET1 11.19%.",
+      "9M26 net profit after tax OMR 38.85m (+7.86% YoY vs OMR 36.02m 9M25); total assets ~OMR 6.08bn; mid-26 CAR 16.72%, CET1 11.19% (vs 13.5%/9.5% CBO mins).",
+      "2025A: FY25 net profit rose +17.1% YoY to OMR 51.05m."
     ],
     "catalysts": [
       {
@@ -216,6 +218,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
       "price": null,
       "ytm": null,

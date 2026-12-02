@@ -1,0 +1,227 @@
+{
+  "metadata": {
+    "id": "elbit_systems",
+    "name": "Elbit Systems Ltd.",
+    "ticker": "ESLT",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Industrials",
+    "type": "corp",
+    "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+    "tier": "A",
+    "benchmark_bond": "Elbit Systems ILS/USD Defense Notes & Facilities (Net Cash $913m, $33.0bn Backlog)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Elbit_Systems_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Elbit_Systems_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Elbit Systems FY25 Audited Annual Report",
+      "revenue": 6828.0,
+      "calculated_ebitda": 880.0,
+      "reported_ebitda": 880.0,
+      "ebitda": 880.0,
+      "ebitda_margin_pct": 12.9,
+      "observations": "FY25 rev $6,828m (+16% YoY), EBITDA $880m (vs $685m FY24), year-end backlog $28.1bn."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Elbit Systems Q3 & 9M 2026 Financial Release",
+      "revenue": 6728.0,
+      "cfo": 862.5,
+      "capex": 226.2,
+      "fcf": 636.3,
+      "net_debt": -913.0,
+      "observations": "9M26 rev $6,728m (Q326 $2,252.1m, +17.2% YoY; GAAP op inc $232.5m / 10.3%), CFO $862.5m (vs $461m 9M25), capex $226.2m, FCF $636.3m; net cash ~$913m incl. swaps; record backlog $33.0bn (~74% outside Israel)."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Elbit Systems Senior Unsecured Local Notes & Working Capital Facilities",
+      "instrument_type": "Senior Unsecured Notes / Loans",
+      "currency": "USD/ILS",
+      "amount_outstanding_usd_m": 1200.0,
+      "coupon": "Fixed / Floating",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli / NY Law",
+      "observation": "Group holds ~$913m net cash position at Q326 post equity raise & strong FCF"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0,
+    "2027": 250.0,
+    "2028": 300.0,
+    "2029": 350.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 1200.0,
+    "source": "Elbit Systems 9M26 Filings"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Net cash ~$913m providing massive headroom on financial covenants",
+    "restricted_payments_covenant": "Conservative dividend policy funding capacity expansion",
+    "change_of_control_put": "Federmann Enterprises control & Israeli defense regulatory approvals",
+    "negative_pledge": "Standard senior corporate covenants"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Multi-Currency Defense Working Capital & Guarantee Facilities",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 200.0,
+    "undrawn_available_usd_m": 1300.0,
+    "drawn_margin": "SOFR + 110 bps",
+    "undrawn_commitment_fee": "25 bps",
+    "maturity": "2029-12-31",
+    "syndicate_banks": "Israeli & International Banks",
+    "rcf_financial_covenants": "Net Leverage <3.0x (actual net cash)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.5,
+    "restructuring_framework": "Israeli Companies Law",
+    "thesis": "100% recovery underpinned by $913m net cash and $33.0bn defense order backlog (74% international)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Overweight / Net-Cash Defense Prime With Record $33.0bn Backlog (74% Non-Israel)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Elbit Systems accelerated through 9M26 with $6.73bn revenue (Q3 +17.2% YoY to $2.25bn), surging CFO of $862.5m (+87% YoY), and $636m FCF. A record $33.0bn order backlog (~74% international, led by European rearmament) and ~$913m net cash position create a fortress credit profile."
+    },
+    "positives": [
+      "Record $33.0bn order backlog (~74% international/European) giving multi-year revenue visibility.",
+      "Swung to ~$913m net cash on $862.5m 9M26 operating cash flow and prior equity raise.",
+      "Q326 revenue +17.2% YoY with expanding 10.8% non-GAAP operating margin."
+    ],
+    "negatives": [
+      "Geopolitical and export-licensing/boycott risks tied to Israeli defense operations.",
+      "Elevated capacity capex ($226.2m in 9M26) to fulfill $33bn backlog.",
+      "Working capital swings on large sovereign contract milestones."
+    ],
+    "background": {
+      "business_overview": "Global defense electronics, aerospace, C4ISR, unmanned systems, and munitions prime.",
+      "asset_perimeter": "Operations across Israel, US (Elbit America), Europe, and APAC; $33.0bn backlog.",
+      "ownership_governance": "Listed on NASDAQ & TASE (ESLT); ~44% owned by Federmann Enterprises."
+    },
+    "recent_drivers": [
+      "Q3/9M26: 9M rev $6,728m, Q3 rev $2,252.1m (+17.2% YoY), 9M CFO $862.5m (vs $461m 9M25), capex $226.2m, net cash ~$913m.",
+      "Backlog hit record $33.0bn at 30-Sep-26 (~74% outside Israel) vs $28.1bn at FY25.",
+      "FY25 Audited: Revenue $6,828m (+16% YoY), EBITDA $880m."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited 20-F / Annual Results",
+        "impact": "Confirms full-year EBITDA >$1.0bn and net cash build."
+      },
+      {
+        "date": "2027",
+        "event": "European NATO/Defense Contract Conversions",
+        "impact": "Drives further international backlog diversification."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 30-Sep-26 gross debt vs unrestricted cash breakdown underlying ~$913m net cash.",
+        "focus_area": "Liquidity",
+        "relevance": "Debt capacity"
+      },
+      {
+        "question": "Assess supply-chain/component bottlenecks or export restrictions on European contracts.",
+        "focus_area": "Execution",
+        "relevance": "Margin defense"
+      },
+      {
+        "question": "Detail 2027 capex envelope required to deliver the $33.0bn backlog.",
+        "focus_area": "FCF",
+        "relevance": "Capex intensity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Backlog Execution & Cash Conversion",
+      "management_target": "Convert $33bn backlog with double-digit op margins & positive FCF",
+      "current_runrate": "9M26 CFO $862.5m, Q3 non-GAAP op margin 10.8%, net cash $913m",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "CFO nearly doubled YoY",
+      "last_guided_source": "Elbit Q326 Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "16:00 Tel Aviv / 09:00 EST",
+    "ir_webcast_url": "https://ir.elbitsystems.com/",
+    "days_to_earnings": 106
+  },
+  "management_questions": [
+    {
+      "question": "Confirm 30-Sep-26 gross debt vs unrestricted cash breakdown underlying ~$913m net cash.",
+      "focus_area": "Liquidity",
+      "relevance": "Debt capacity"
+    },
+    {
+      "question": "Assess supply-chain/component bottlenecks or export restrictions on European contracts.",
+      "focus_area": "Execution",
+      "relevance": "Margin defense"
+    },
+    {
+      "question": "Detail 2027 capex envelope required to deliver the $33.0bn backlog.",
+      "focus_area": "FCF",
+      "relevance": "Capex intensity"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: Elbit Systems (Q326 $33bn Backlog, $913m Net Cash, $636m 9M FCF)",
+      "source": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 rev $6,728m, CFO $862.5m, FCF $636.3m, net cash $913m, backlog $33.0bn (74% international)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "elbit_systems",
+      "sector": "Industrials",
+      "topic": "9M26 $636m FCF & $33bn Backlog",
+      "source": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02",
+      "note": "9M26 rev $6.73bn, CFO $862.5m, capex $226.2m, net cash $913m, record $33.0bn backlog (74% outside Israel)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

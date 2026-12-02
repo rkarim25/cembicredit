@@ -37,7 +37,8 @@
       "net_debt": 2940.0,
       "observations": {
         "notes": "FY25 revenue EUR 3.41bn, EBITDA EUR 684m, net profit EUR 301m, net debt ~EUR 2.94bn."
-      }
+      },
+      "calculated_ebitda": 684.0
     },
     {
       "period": "9M26",
@@ -53,7 +54,8 @@
       "net_profit": -40.0,
       "observations": {
         "notes": "9M26 rev EUR 2,821m (+8% YoY), EBITDA EUR 486m (-30% YoY, 17.2% margin), 9M net loss EUR 40m on spring fuel/geopolitical headwinds; strong Q326 recovery (rev EUR 1,314m +19%, EBITDA EUR 404m, NPAT EUR 205m). Net debt EUR 2.94bn, net cash reserve EUR 766m."
-      }
+      },
+      "calculated_ebitda": 486.0
     }
   ],
   "supplementary_data": {
@@ -1055,6 +1057,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+      "price": 103.5,
+      "ytm": 7.65,
+      "spread_bp": 360,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
       "price": 103.5,
       "ytm": 7.65,

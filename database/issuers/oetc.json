@@ -143,7 +143,8 @@
     },
     "recent_drivers": [
       "2026 \u2014 Fitch Upgrade to 'BBB-' Stable & H126 Covenant Compliance (Net Debt/Equity 1.64x): IG status achieved on strengthened shareholder support and Rabt Phase 2 grid execution.",
-      "Oct 2025 \u2014 $750m 4.662% Green Sukuk Oct-30 (XS3199474852): Diversified green funding base ahead of multi-year capex."
+      "Oct 2025 \u2014 $750m 4.662% Green Sukuk Oct-30 (XS3199474852): Diversified green funding base ahead of multi-year capex.",
+      "2025A: FY25 EBITDA OMR 162.14m (+13.2% YoY); net debt/equity 1.42x; backed by OMR 225m equity injection plan (2025-2026) and dividend payout trimmed to 50-55%."
     ],
     "catalysts": [
       {
@@ -261,6 +262,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.26,
+      "ebitda": 143.2,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB- Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -120,7 +120,8 @@
     },
     "recent_drivers": [
       "06-Nov-26 (Q3/9M 2026): Record Q3 profit GEL 404m (+10% YoY), 9M profit GEL 1,155m (+12% YoY), ROE 23.4%; Group NPL 3.3% (Uzbekistan 11.8% NPL / 10.8% CoR).",
-      "Capital Returns: Declared GEL 1.75/sh quarterly dividend and launched GEL 50m share buyback & cancellation programme."
+      "Capital Returns: Declared GEL 1.75/sh quarterly dividend and launched GEL 50m share buyback & cancellation programme.",
+      "9M26 profit GEL 1,155m (+12% YoY), Q3 record GEL 404m (+10% YoY), 9M ROE 23.4%. Group NPL 3.3% (CoR 1.3%), but Uzbekistan segment NPL hit 11.8% (CoR 10.8%). Launched GEL 50m buyback."
     ],
     "catalysts": [
       {
@@ -325,6 +326,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BB (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BB (Fitch)",
       "price": null,
       "ytm": null,

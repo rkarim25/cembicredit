@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "id": "cpi_pg",
+    "name": "CPI Property Group S.A.",
+    "ticker": "CPIPGR",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "Ba2 (Moody's) / BB (S&P)",
+    "tier": "BB",
+    "benchmark_bond": "CPIPG Multi-Currency EMTN & Hybrid Curve (€8.8bn Net Debt, 49.3% Lev)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "CPI_Property_Group_Credit_Model.xlsx",
+    "notion_id": "42a1d0ad-68c6-813e-8722-e409b5c20376",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CPI_Property_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-02",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "CPI Property Group FY25 Audited Report",
+      "revenue": 763.0,
+      "calculated_ebitda": 703.0,
+      "reported_ebitda": 703.0,
+      "ebitda": 703.0,
+      "fcf": 275.0,
+      "net_leverage": 12.7,
+      "observations": "FY25 net rental income €763m, adj. EBITDA €703m, FFO1 €275m, Net LTV 49.5%, Net Debt/EBITDA 12.7x, portfolio €18.0bn, €1.1bn disposals."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "CPI Property Group 9M 2026 & H1 2026 Financial Reports",
+      "revenue": 568.0,
+      "calculated_ebitda": 516.0,
+      "reported_ebitda": 516.0,
+      "ebitda": 516.0,
+      "net_debt": 8800.0,
+      "interest_coverage": 2.2,
+      "observations": "9M26 NRI €568m (-3% YoY on disposals), EBITDA €516m (Q3 €175m), net debt ~€8.8bn, ICR 2.2x, portfolio €17.7bn, YTD disposals €756m; H126 liquidity €1.6bn covering maturities to Q128 & unsecured bonds to Q330."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "CPIPG Senior Unsecured EMTN Curve (EUR / GBP / CHF)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 5500.0,
+      "coupon": "2.75%-6.00%",
+      "maturity": "2030-09-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "€1.7bn unsecured & hybrid bonds issued YTD H126; H126 liquidity covers unsecured bonds through Q3 2030"
+    },
+    {
+      "tranche_name": "CPIPG Secured Bank Loans & Perpetual Hybrids",
+      "instrument_type": "Secured Bank / Subordinated Hybrid",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 4500.0,
+      "coupon": "Fixed / Floating",
+      "maturity": "2031-12-31",
+      "seniority": "Secured OpCo / Hybrid",
+      "governing_law": "Luxembourg / German / Czech Law",
+      "observation": "New secured drawdowns reduced unencumbered assets to 43% at Q326"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 1200.0,
+    "2028": 1800.0,
+    "2029": 2000.0,
+    "2030_plus": 4800.0,
+    "total_outstanding_usd_m": 10000.0,
+    "source": "CPIPG H1/9M26 Disclosures"
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "EMTN Consolidated Leverage 49.3% (vs <=60% limit) and Net ICR 2.2x",
+    "restricted_payments_covenant": "Prioritizing €1bn+ disposal deleveraging over shareholder distributions",
+    "change_of_control_put": "Radovan Vítek majority ownership (90%+)",
+    "negative_pledge": "Unencumbered asset ratio fell to 43% at Q326 on secured drawdowns (watch covenant headroom)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CPIPG Revolving Credit Facilities & Available Liquidity",
+    "total_committed_capacity_usd_m": 1700.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1700.0,
+    "drawn_margin": "EURIBOR + 190 bps",
+    "undrawn_commitment_fee": "50 bps",
+    "maturity": "2028-12-31",
+    "syndicate_banks": "European Syndicate",
+    "rcf_financial_covenants": "Consolidated Leverage <=60%, ICR >=1.5x"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 95.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 95.0,
+    "implied_stress_ev_multiple": 15.0,
+    "restructuring_framework": "Luxembourg / European Insolvency Law",
+    "thesis": "€17.7bn diversified CEE/German real estate portfolio covers €8.8bn net debt at 49.3% LTV, though rising secured share (unencumbered 43%) weakens unsecured subordination buffers."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-02",
+    "verdict": {
+      "stance": "Neutral / Deleveraging CEE Real Estate Giant (49.3% Lev, Unencumbered Down to 43%)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "CPIPG accelerated disposals to €756m YTD 9M26 and maintained €1.6bn H126 liquidity (covering debt maturities to Q128 and unsecured bonds to Q330) alongside 9M26 EBITDA of €516m and 2.2x ICR. However, heavy net debt (~€8.8bn / 12.7x) and a shift to secured bank loans (cutting unencumbered assets to 43%) keep unsecured bondholders sensitive to Ba2/BB subordination."
+    },
+    "positives": [
+      "€1.6bn liquidity (H126) covering all debt maturities through Q1 2028 and unsecured bonds through Q3 2030.",
+      "Proven disposal execution (€1.1bn FY25, €756m YTD 9M26) and €1.7bn YTD 2026 unsecured/hybrid market access.",
+      "Diversified €17.7bn CEE/Berlin/Western Europe portfolio generating €568m 9M26 NRI."
+    ],
+    "negatives": [
+      "Elevated 12.7x Net Debt/EBITDA (€8.8bn net debt) and tight 2.2x Net ICR.",
+      "Secured loan drawdowns compressed unencumbered assets to 43% at Q326, increasing structural subordination for EMTN holders.",
+      "Fallen-angel Ba2/BB profile requiring sustained asset sales to stabilize ratings."
+    ],
+    "background": {
+      "business_overview": "Leading European/CEE commercial real estate owner (Czech/Berlin office, CEE retail, hotels, residential).",
+      "asset_perimeter": "€17.7bn property portfolio (€20.4bn total assets) across Czech Republic, Germany, Poland, Austria, Hungary.",
+      "ownership_governance": "Luxembourg-incorporated (FSE: O5G); controlled by Radovan Vítek."
+    },
+    "recent_drivers": [
+      "9M26: NRI €568m (-3% YoY), EBITDA €516m (Q3 €175m), net debt ~€8.8bn, ICR 2.2x, disposals €756m YTD, unencumbered assets down to 43%.",
+      "H126: Liquidity €1.6bn covering debt through Q128 & unsecured bonds through Q330; €2.3bn YTD financing incl. €1.7bn bonds/hybrids.",
+      "FY25 Audited: Portfolio €18.0bn, NRI €763m, adj EBITDA €703m, FFO1 €275m, Net LTV 49.5%, 12.7x."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-27",
+        "event": "FY2026 Audited Annual Report",
+        "impact": "Tests asset valuation stability, unencumbered ratio (43%), and net LTV <49%."
+      },
+      {
+        "date": "2027",
+        "event": "2027 Disposal & Hybrid Liability Management",
+        "impact": "Key for restoring investment-grade metrics."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Explain the Q326 drop in unencumbered assets to 43% and minimum unencumbered headroom under EMTN covenants.",
+        "focus_area": "Subordination",
+        "relevance": "Unsecured recovery"
+      },
+      {
+        "question": "Detail 2027 disposal pipeline and expected proceeds earmarked for gross debt reduction.",
+        "focus_area": "Deleveraging",
+        "relevance": "12.7x leverage"
+      },
+      {
+        "question": "Clarify hybrid reset/call intentions following 2026 NC2026 tender offers.",
+        "focus_area": "Hybrid Stack",
+        "relevance": "Rating equity credit"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Disposals & Leverage",
+      "management_target": "Continue €1bn/yr asset sales & maintain Consolidated Leverage <50%",
+      "current_runrate": "9M26 disposals €756m YTD, H126 Lev 49.3%, ICR 2.2x",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong disposal pace offset by higher secured borrowing",
+      "last_guided_source": "CPIPG 9M26 Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-26",
+    "period_reporting": "FY 2026",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 CET",
+    "ir_webcast_url": "https://cpipg.com/en/for-investors",
+    "days_to_earnings": 114
+  },
+  "management_questions": [
+    {
+      "question": "Explain the Q326 drop in unencumbered assets to 43% and minimum unencumbered headroom under EMTN covenants.",
+      "focus_area": "Subordination",
+      "relevance": "Unsecured recovery"
+    },
+    {
+      "question": "Detail 2027 disposal pipeline and expected proceeds earmarked for gross debt reduction.",
+      "focus_area": "Deleveraging",
+      "relevance": "12.7x leverage"
+    },
+    {
+      "question": "Clarify hybrid reset/call intentions following 2026 NC2026 tender offers.",
+      "focus_area": "Hybrid Stack",
+      "relevance": "Rating equity credit"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-02",
+      "title": "Initial Coverage: CPI Property Group (9M26 €516m EBITDA, €8.8bn Net Debt, 43% Unencumbered)",
+      "source": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02; quotes await [BBG]",
+      "status": "Current Living View",
+      "summary": "9M26 NRI €568m, EBITDA €516m, net debt €8.8bn, ICR 2.2x, disposals €756m; unencumbered assets fell to 43%."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "cpi_pg",
+      "sector": "Real Estate",
+      "topic": "9M26 Disposals & Unencumbered Drop to 43%",
+      "source": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02",
+      "note": "9M26 EBITDA €516m, net debt €8.8bn, ICR 2.2x, disposals €756m; H126 liquidity €1.6bn; unencumbered ratio down to 43%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Ba2 (Moody's) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

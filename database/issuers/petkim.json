@@ -159,7 +159,8 @@
     },
     "recent_drivers": [
       "Nov 2026 \u2014 9M26 Results: Revenue TRY 100.94bn, Gross Profit +TRY 3.33bn, Operating Loss -TRY 6.29bn: Q2 margin bounce faded in Q3, preserving elevated leverage and cash burn.",
-      "Sep 2026 \u2014 Fitch Affirms Petkim at 'CCC' Citing 12.6x Leverage & ST Refinancing Wall: Highlighted dependence on SOCAR ad-hoc support for 2026-2027 debt service."
+      "Sep 2026 \u2014 Fitch Affirms Petkim at 'CCC' Citing 12.6x Leverage & ST Refinancing Wall: Highlighted dependence on SOCAR ad-hoc support for 2026-2027 debt service.",
+      "9M26 rev TRY 100.94bn; gross profit turned positive TRY 3.33bn (Q2 spread spike), operating loss -TRY 6.29bn; net debt ~TRY 48.8bn; cash TRY 6.23bn; Fitch affirmed 'CCC' predicting FY26 EBITDA ~$100m & 12.6x avg net leverage."
     ],
     "catalysts": [
       {
@@ -277,6 +278,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "CCC (Fitch, Affirmed Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.0,
+      "ebitda": -1242.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "CCC (Fitch, Affirmed Sep-26)",
       "price": null,
       "ytm": null,

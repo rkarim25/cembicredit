@@ -47,7 +47,8 @@
       "ebitda_margin_pct": 81.2,
       "observations": {
         "notes": "FY24 rev $642m, EBITDA $521m (81.2% margin)."
-      }
+      },
+      "calculated_ebitda": 521.0
     },
     {
       "period": "9M26",
@@ -63,7 +64,8 @@
       "net_leverage": 0.6,
       "observations": {
         "notes": "1Q26 rev $307.9m / EBITDA $265.6m (incl $137.5m KRG back-billing); 2Q26 rev $208.6m / EBITDA $152.4m (H1 sum $516.5m rev / $418.0m EBITDA). Dana Gas 9M26 reported Pearl cash $122m (Dana share/consolidated basis). Nov-26 priced $500m 10.375% Nov-2031 senior secured notes (1.7x covered) to call/refinance $350m 13.00% May-28 NO0013387860."
-      }
+      },
+      "calculated_ebitda": 418.0
     }
   ],
   "capital_structure_tranches": [
@@ -709,6 +711,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 521.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
       "price": null,
       "ytm": null,

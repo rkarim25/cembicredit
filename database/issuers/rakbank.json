@@ -155,7 +155,8 @@
     },
     "recent_drivers": [
       "Oct 2026 \u2014 9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%: Core earnings plus AED 473m divestment gain boosted capital.",
-      "Jun 2026 \u2014 $600m 5Y Senior Bond Placement: First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31."
+      "Jun 2026 \u2014 $600m 5Y Senior Bond Placement: First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31.",
+      "9M26 PAT AED 2.5bn (+21.3% YoY, incl. AED 473m merchant acquiring sale gain); CAR 18.4% (Q126 CET1 14.2%)."
     ],
     "catalysts": [
       {
@@ -260,6 +261,19 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
       "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
       "price": null,
       "ytm": null,
