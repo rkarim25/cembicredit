@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-africell-forecasting-23-Sep-2026.xlsx",
-  "parsed_at": "2026-10-08T06:45:30.721022",
+  "parsed_at": "2026-12-02T21:46:49.848672",
   "sheets": {
     "Annual": {
       "currency_unit": "$mm, Dec year-end",
@@ -23,6 +23,7 @@
       ],
       "row_count": 148,
       "formula_count": 1789,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,

@@ -16,7 +16,7 @@
     "model_file": "NBK_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-811b-8884-c1acbdcd6a70",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBK_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-02",
     "model_type": "bank",
     "financials_currency": "KWD",
     "provenance": "financials built 25-Nov-26 from NBK FY2025 Audited & 9M 2026 Interim Financial Statements (Boursa Kuwait / IR, Nov-26); quotes await [BBG]",
@@ -28,31 +28,40 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "KWD",
-      "source": "NBK FY2025 Audited Consolidated Financial Statements (Boursa Kuwait / IR), read 25-Nov-26",
-      "assets": 45600.0,
+      "source": "National Bank of Kuwait Group Q3-26 FS Comparative & FY25 Basel III Pillar 3 (KWD m)",
+      "assets": 45612.8,
       "net_profit": 575.6,
       "car_pct": 17.0,
       "npl_pct": 1.36,
       "observations": {
         "notes": "FY25 assets KWD 45.6bn ($149.4bn, +13.1% YoY), net operating income KWD 1.3bn, NPAT KWD 575.6m, NPL 1.36% (240% coverage), CAR 17.0%."
-      }
+      },
+      "loans": 26815.6,
+      "deposits": 26064.0,
+      "equity": 5650.2,
+      "ldr_pct": 102.9
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "KWD",
-      "source": "NBK 9M 2026 Unaudited Financial Results (Nov-26), read 25-Nov-26",
-      "assets": 46900.0,
-      "loans": 28200.0,
-      "deposits": 27900.0,
-      "nii": 754.0,
+      "source": "National Bank of Kuwait Group 9M 2026 Interim FS & Q3-26 Pillar 3 (KWD m)",
+      "assets": 46918.2,
+      "loans": 28193.3,
+      "deposits": 27896.8,
+      "nii": 754.3,
       "net_profit": 481.7,
       "cet1_pct": 12.8,
       "car_pct": 15.9,
       "npl_pct": 1.29,
       "observations": {
         "notes": "9M26 assets KWD 46.9bn ($152.4bn), loans KWD 28.2bn (+8.2% YoY), deposits KWD 27.9bn (+13.5%), conventional NII KWD 587m + Islamic financing KWD 167m = KWD 754m (operating income KWD 1.0bn), NPAT KWD 481.7m (+3.1% YoY), CET1 12.8%, Tier 1 13.8%, CAR 15.9%, NPL 1.29% (236% coverage)."
-      }
+      },
+      "total_operating_income": 1005.7,
+      "ppop": 625.5,
+      "provisions": 24.0,
+      "equity": 5468.9,
+      "ldr_pct": 101.1
     }
   ],
   "capital_structure_tranches": [
@@ -224,7 +233,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -237,7 +247,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -250,7 +261,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -263,7 +275,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -276,7 +289,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -289,7 +303,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -302,7 +317,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -315,13 +331,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "National Bank of Kuwait (NBK) \u2014 Verified Filings & Credit Profile",
+      "title": "National Bank of Kuwait (NBK) — Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from NBK FY2025 Audited & 9M 2026 Interim Financial Statements (Boursa Kuwait / IR, Nov-26); quotes await [BBG]",
       "summary": "9M26 NPAT KWD 481.7m (+3.1%), assets KWD 46.9bn, CET1 12.8%, CAR 15.9%, NPL 1.29% (236% cov)."
     }
@@ -366,6 +383,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Kuwait (CBK) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Kuwait (CBK) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

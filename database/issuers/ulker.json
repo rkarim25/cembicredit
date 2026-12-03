@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "ulker",
-    "name": "\u00dclker Bisk\u00fcvi Sanayi A.\u015e.",
+    "name": "Ülker Bisküvi Sanayi A.Ş.",
     "ticker": "ULKER",
     "country": "Turkey",
     "region": "Turkey",
@@ -19,7 +19,7 @@
     "last_updated": "2026-11-30",
     "model_type": "corp",
     "financials_currency": "TRY",
-    "provenance": "financials built 26-Nov-26 from \u00dclker FY2025 Audited & 9M 2026 KAP Statements + Fitch/S&P BB Reviews; quotes await [BBG]",
+    "provenance": "financials built 26-Nov-26 from Ülker FY2025 Audited & 9M 2026 KAP Statements + Fitch/S&P BB Reviews; quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "\u00dclker FY2025 Audited KAP Financial Statements, read 26-Nov-26",
+      "source": "Ülker FY2025 Audited KAP Financial Statements, read 26-Nov-26",
       "revenue": 112000.0,
       "ebitda": 18480.0,
       "ebitda_margin_pct": 16.5,
@@ -42,7 +42,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "\u00dclker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "source": "Ülker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
       "revenue": 95700.0,
       "net_leverage": 1.45,
       "observations": "9M26 reported IAS 29 revenue TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn); 9M26 EBITDA TRY 11.1bn (11.6% margin) amid cocoa cost & pricing pressures.",
@@ -54,8 +54,8 @@
   ],
   "capital_structure_tranches": [
     {
-      "instrument": "\u00dclker 7.875% Senior Unsecured Eurobond due Jul 2031",
-      "tranche_name": "\u00dclker 7.875% Senior Unsecured Eurobond due Jul 2031",
+      "instrument": "Ülker 7.875% Senior Unsecured Eurobond due Jul 2031",
+      "tranche_name": "Ülker 7.875% Senior Unsecured Eurobond due Jul 2031",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 550.0,
@@ -78,7 +78,7 @@
     "2029": 0.0,
     "2030_plus": 550.0,
     "total_outstanding_usd_m": 850.0,
-    "source": "\u00dclker 9M26 KAP (~71% LT incl. $550m Jul-31 XS2855391533, 29% ST)."
+    "source": "Ülker 9M26 KAP (~71% LT incl. $550m Jul-31 XS2855391533, 29% ST)."
   },
   "credit_view": {
     "last_updated": "2026-11-30",
@@ -88,7 +88,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "\u00dclker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533)."
+      "summary": "Ülker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533)."
     },
     "positives": [
       "Conservative 1.45x covenant net leverage with substantial offshore hard-currency cash.",
@@ -96,14 +96,14 @@
       "Strategic Consumer market positioning in Turkey supporting resilient operating cash generation."
     ],
     "negatives": [
-      "S&P Negative outlook on parent Y\u0131ld\u0131z Holding governance/dividend linkage.",
+      "S&P Negative outlook on parent Yıldız Holding governance/dividend linkage.",
       "IAS 29 accounting noise and high TRY working capital financing costs.",
       "Exposure to Turkey macro/FX volatility and sovereign spread widening cycles."
     ],
     "background": {
-      "business_overview": "Leading Turkish & regional confectionery/biscuit manufacturer (pladis/Y\u0131ld\u0131z affiliate).",
+      "business_overview": "Leading Turkish & regional confectionery/biscuit manufacturer (pladis/Yıldız affiliate).",
       "asset_perimeter": "Plants in Turkey, Saudi Arabia, Egypt, Kazakhstan.",
-      "ownership_governance": "Controlled by Y\u0131ld\u0131z Holding (pladis); BIST listed (ULKER)."
+      "ownership_governance": "Controlled by Yıldız Holding (pladis); BIST listed (ULKER)."
     },
     "recent_drivers": [
       "9M26: Ex-IAS 29 rev +19.4% YoY (TRY 95.7bn reported), covenant net leverage 1.45x.",
@@ -114,17 +114,17 @@
       {
         "date": "2027-03-05",
         "event": "FY2026 Audited KAP Results",
-        "impact": "Monitors dividend upstreaming to Y\u0131ld\u0131z and cocoa margin tailwind."
+        "impact": "Monitors dividend upstreaming to Yıldız and cocoa margin tailwind."
       },
       {
         "date": "2027-03-05",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for \u00dclker Bisk\u00fcvi Sanayi A.\u015e.."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ülker Bisküvi Sanayi A.Ş.."
       }
     ],
     "management_questions": [
       {
-        "question": "Detail offshore USD cash balance and 2027 dividend policy relative to Y\u0131ld\u0131z Holding needs.",
+        "question": "Detail offshore USD cash balance and 2027 dividend policy relative to Yıldız Holding needs.",
         "focus_area": "Governance & Liquidity",
         "relevance": "Key to S&P BB Negative resolution."
       },
@@ -147,13 +147,13 @@
       "current_runrate": "1.45x covenant net lev at Sep-26",
       "tracking_status": "On Track",
       "variance_analysis": "Dividend payout lifted leverage modestly from 0.97x while remaining conservative.",
-      "last_guided_source": "\u00dclker 9M26 KAP",
+      "last_guided_source": "Ülker 9M26 KAP",
       "last_verified_period": "9M 2026"
     }
   ],
   "management_questions": [
     {
-      "question": "Detail offshore USD cash balance and 2027 dividend policy relative to Y\u0131ld\u0131z Holding needs.",
+      "question": "Detail offshore USD cash balance and 2027 dividend policy relative to Yıldız Holding needs.",
       "focus_area": "Governance & Liquidity",
       "relevance": "Key to S&P BB Negative resolution."
     },
@@ -173,7 +173,7 @@
       "issuer_id": "ulker",
       "sector": "Consumer",
       "topic": "9M26 KAP Results (1.45x Net Lev) & $550m Jul-31 Bond",
-      "source": "\u00dclker KAP / Fitch / S&P (Nov-26)",
+      "source": "Ülker KAP / Fitch / S&P (Nov-26)",
       "note": "FY25 rev TRY 112bn (16.5% margin, 0.97x); 9M26 rev TRY 95.7bn, net lev 1.45x; XS2855391533 ($550m 7.875% Jul-31)."
     }
   ],
@@ -197,7 +197,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -210,7 +211,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -223,7 +225,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -236,7 +239,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -249,7 +253,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -262,7 +267,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -275,23 +281,24 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (9M26)",
-      "source": "\u00dclker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "source": "Ülker 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
       "status": "Current Living View",
       "summary": "9M26 reported IAS 29 revenue TRY 95.7bn (-8.8% YoY; ex-IAS 29 +19.4% to TRY 89.4bn); 9M26 EBITDA TRY 11.1bn (11.6% margin) amid cocoa cost & pricing pressures."
     },
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier \u2014 \u00dclker Bisk\u00fcvi Sanayi A.\u015e.",
-      "source": "financials built 26-Nov-26 from \u00dclker FY2025 Audited & 9M 2026 KAP Statements + Fitch/S&P BB Reviews; quotes await [BBG]",
+      "title": "Initial Filings Dossier — Ülker Bisküvi Sanayi A.Ş.",
+      "source": "financials built 26-Nov-26 from Ülker FY2025 Audited & 9M 2026 KAP Statements + Fitch/S&P BB Reviews; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
-      "summary": "\u00dclker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533)."
+      "summary": "Ülker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533)."
     }
   ],
   "recovery_analysis": {
@@ -301,7 +308,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": 5.5,
     "restructuring_framework": "Turkey Commercial Law",
-    "thesis": "\u00dclker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533). Structural recovery anchored by Turkey consumer asset perimeter and ULKER 7.875% Jul 2031 ($550m, XS2855391533) seniority."
+    "thesis": "Ülker posted 19.4% organic ex-IAS 29 sales growth in 9M26 (TRY 95.7bn reported) with conservative 1.45x covenant net leverage (up from 0.97x YE25 after dividends). Offshore hard-currency cash reserves and easing cocoa costs support BB Stable (Fitch) / BB Negative (S&P) on the $550m 7.875% Jul-31 bond (XS2855391533). Structural recovery anchored by Turkey consumer asset perimeter and ULKER 7.875% Jul 2031 ($550m, XS2855391533) seniority."
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -336,7 +343,7 @@
     "cross_default_threshold": "Standard HY cross-default / cross-acceleration ($25m-$50m threshold)."
   },
   "rcf_facility_liquidity": {
-    "facility_name": "\u00dclker Bisk\u00fcvi Sanayi A.\u015e. Credit Facilities (RCF Undisclosed)",
+    "facility_name": "Ülker Bisküvi Sanayi A.Ş. Credit Facilities (RCF Undisclosed)",
     "total_committed_capacity_usd_m": 0.0,
     "drawn_amount_usd_m": 0.0,
     "undrawn_available_usd_m": 0.0,
@@ -344,6 +351,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

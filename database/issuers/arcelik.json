@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "arcelik",
-    "name": "Ar\u00e7elik (Beko)",
+    "name": "Arçelik (Beko)",
     "ticker": "ARCLK",
     "country": "Turkey",
     "region": "Turkey",
@@ -19,7 +19,7 @@
     "last_updated": "2026-12-02",
     "model_type": "corp",
     "financials_currency": "TRY",
-    "provenance": "financials built 25-Nov-26 from Ar\u00e7elik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
+    "provenance": "financials built 25-Nov-26 from Arçelik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Ar\u00e7elik FY2024 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
+      "source": "Arçelik FY2024 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
       "revenue": 560937.0,
       "ebitda_margin_pct": 5.3,
       "fcf": -11400.0,
@@ -42,7 +42,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Ar\u00e7elik FY2025 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
+      "source": "Arçelik FY2025 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
       "revenue": 523933.0,
       "ebitda_margin_pct": 5.9,
       "fcf": 5700.0,
@@ -58,7 +58,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Ar\u00e7elik 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "source": "Arçelik 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
       "revenue": 435300.0,
       "net_profit": -5770.0,
       "observations": "9M26 net sales TRY 435.3bn; 9M26 Adj. EBITDA TRY 24,738m (-18.8% YoY, 5.7% margin); net loss TRY 5.77bn under TRY 36.3bn financial expenses.",
@@ -70,8 +70,8 @@
   ],
   "capital_structure_tranches": [
     {
-      "instrument": "Ar\u00e7elik 8.500% Senior Unsecured due Sep 2028",
-      "tranche_name": "Ar\u00e7elik 8.500% Senior Unsecured due Sep 2028",
+      "instrument": "Arçelik 8.500% Senior Unsecured due Sep 2028",
+      "tranche_name": "Arçelik 8.500% Senior Unsecured due Sep 2028",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 400.0,
@@ -103,10 +103,10 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "S&P downgraded Ar\u00e7elik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Ko\u00e7 Holding parentage remains key backstop."
+      "summary": "S&P downgraded Arçelik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Koç Holding parentage remains key backstop."
     },
     "positives": [
-      "Ko\u00e7 Holding flagship consumer durables subsidiary with strong domestic market share and Beko/Whirlpool European scale.",
+      "Koç Holding flagship consumer durables subsidiary with strong domestic market share and Beko/Whirlpool European scale.",
       "FY25 FCF turned positive (+TRY 5.7bn) on strict NWC/capex discipline.",
       "Portfolio simplification (Hitachi/LG JV adjustments) aimed at debt paydown."
     ],
@@ -116,13 +116,13 @@
       "Structurally thin EBITDA margins (~5-6%) amid depressed European white-goods pricing."
     ],
     "background": {
-      "business_overview": "Major global home-appliances manufacturer (Beko, Grundig, Whirlpool EMEA) controlled by Ko\u00e7 Holding.",
+      "business_overview": "Major global home-appliances manufacturer (Beko, Grundig, Whirlpool EMEA) controlled by Koç Holding.",
       "asset_perimeter": "Manufacturing facilities across Turkey, Europe, Asia, and Africa; Whirlpool Europe & MENA integration.",
-      "ownership_governance": "Ko\u00e7 Holding (~57% economic/voting control); Borsa Istanbul listed (ARCLK)."
+      "ownership_governance": "Koç Holding (~57% economic/voting control); Borsa Istanbul listed (ARCLK)."
     },
     "recent_drivers": [
-      "Nov-26 Dual Downgrade: Fitch downgraded Ar\u00e7elik to 'B' Negative and senior unsecured notes to 'CCC+' on delayed deleveraging and prior-ranking opco debt; S&P cut to 'B' Negative ('28 notes 'B-') citing <1x interest coverage and negative 2026 FOCF.",
-      "Late-26: S&P downgraded Ar\u00e7elik to B; pursuing Dec-26 covenant waivers after 9M26 net loss of TRY 5.77bn and TRY 36.3bn interest/fin costs.",
+      "Nov-26 Dual Downgrade: Fitch downgraded Arçelik to 'B' Negative and senior unsecured notes to 'CCC+' on delayed deleveraging and prior-ranking opco debt; S&P cut to 'B' Negative ('28 notes 'B-') citing <1x interest coverage and negative 2026 FOCF.",
+      "Late-26: S&P downgraded Arçelik to B; pursuing Dec-26 covenant waivers after 9M26 net loss of TRY 5.77bn and TRY 36.3bn interest/fin costs.",
       "2025A: FY25 rev TRY 523.93bn (-6.6% real YoY), EBITDA margin 5.9%, FCF turned positive +TRY 5.7bn, MGL-adjusted net leverage 3.74x. FY25 S&P adjusted EBITDA ~TRY 25bn (~4.8% margin); total financial debt elevated (scaled toward TRY 289bn by late 2026)."
     ],
     "catalysts": [
@@ -162,7 +162,7 @@
       "current_runrate": "Pursuing Dec-26 covenant waivers; 9M26 loss TRY 5.77bn",
       "tracking_status": "Under Watch",
       "variance_analysis": "High TRY rates and weak EU margins eroded headroom, triggering S&P downgrade to B.",
-      "last_guided_source": "Ar\u00e7elik 9M26 / S&P Late-26",
+      "last_guided_source": "Arçelik 9M26 / S&P Late-26",
       "last_verified_period": "9M / FY 2026"
     }
   ],
@@ -202,8 +202,8 @@
       "issuer_id": "arcelik",
       "sector": "Industrials",
       "topic": "S&P Downgrade to B & Dec-26 Covenant Waivers",
-      "source": "S&P Global / Ar\u00e7elik 9M26 (Late-26)",
-      "note": "S&P downgraded Ar\u00e7elik to B; 9M26 sales TRY 435.3bn, net loss TRY 5.77bn, fin expenses TRY 36.3bn; pursuing Dec-26 covenant waivers."
+      "source": "S&P Global / Arçelik 9M26 (Late-26)",
+      "note": "S&P downgraded Arçelik to B; 9M26 sales TRY 435.3bn, net loss TRY 5.77bn, fin expenses TRY 36.3bn; pursuing Dec-26 covenant waivers."
     }
   ],
   "next_earnings_release": {
@@ -226,7 +226,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -239,7 +240,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -252,7 +254,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -265,7 +268,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -278,7 +282,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -291,7 +296,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -304,7 +310,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -317,7 +324,8 @@
       "net_leverage": null,
       "ebitda": 26000.0,
       "fcf": -11400.0,
-      "guidance_status": "Under Watch"
+      "guidance_status": "Under Watch",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -327,7 +335,7 @@
     "recovery_base_pct": 88.0,
     "implied_stress_ev_multiple": 5.0,
     "restructuring_framework": "Turkey Commercial Law",
-    "thesis": "S&P downgraded Ar\u00e7elik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Ko\u00e7 Holding parentage remains key backstop. Structural recovery anchored by Turkey industrials asset perimeter and ARCLK 8.50% Sep 2028 ($400M, XS2695038401) seniority."
+    "thesis": "S&P downgraded Arçelik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Koç Holding parentage remains key backstop. Structural recovery anchored by Turkey industrials asset perimeter and ARCLK 8.50% Sep 2028 ($400M, XS2695038401) seniority."
   },
   "historical_notes": [
     {
@@ -340,14 +348,14 @@
     {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (9M26)",
-      "source": "Ar\u00e7elik 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "source": "Arçelik 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
       "status": "Current Living View",
       "summary": "9M26 net sales TRY 435.3bn; 9M26 Adj. EBITDA TRY 24,738m (-18.8% YoY, 5.7% margin); net loss TRY 5.77bn under TRY 36.3bn financial expenses."
     },
     {
       "date": "2026-11-27",
-      "title": "Ar\u00e7elik (Beko) \u2014 Verified Filings & Credit Profile",
-      "source": "financials built 25-Nov-26 from Ar\u00e7elik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
+      "title": "Arçelik (Beko) — Verified Filings & Credit Profile",
+      "source": "financials built 25-Nov-26 from Arçelik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
       "summary": "S&P downgraded to B Negative on <1x interest coverage, negative FOCF, and Dec-26 IFRS 18 covenant waiver requests."
     }
   ],
@@ -384,7 +392,7 @@
     "cross_default_threshold": "Standard HY cross-default / cross-acceleration ($25m-$50m threshold)."
   },
   "rcf_facility_liquidity": {
-    "facility_name": "Ar\u00e7elik (Beko) Credit Facilities (RCF Undisclosed)",
+    "facility_name": "Arçelik (Beko) Credit Facilities (RCF Undisclosed)",
     "total_committed_capacity_usd_m": 0.0,
     "drawn_amount_usd_m": 0.0,
     "undrawn_available_usd_m": 0.0,
@@ -392,6 +400,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

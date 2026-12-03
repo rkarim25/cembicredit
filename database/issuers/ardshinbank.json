@@ -97,7 +97,7 @@
     ],
     "negatives": [
       "Elevated single-country Armenian macroeconomic and regional geopolitical sensitivity.",
-      "Potential normalization of exceptional 2022\u20132025 Russia-relocation FX/fee windfall revenues.",
+      "Potential normalization of exceptional 2022–2025 Russia-relocation FX/fee windfall revenues.",
       "High asset growth (loans +48% from FY24 to 9M26) requires seasoning discipline."
     ],
     "background": {
@@ -106,8 +106,8 @@
       "ownership_governance": "Rated BB- Positive (Fitch) / Ba3 Positive (Moody's); disclosures sourced from Ardshinbank FY24/FY25 Audited & 9M 2026 IFRS Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Jan 2026 \u2014 Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book): Deeply extended funding duration and diversified international investor base.",
-      "Nov 2026 \u2014 9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn: Continued core credit growth backed by AMD 325bn+ cash liquidity.",
+      "Jan 2026 — Landmark $600m 6.60% Jan-31 Eurobond ($2.1bn Order Book): Deeply extended funding duration and diversified international investor base.",
+      "Nov 2026 — 9M26 Balance Sheet Expansion: Assets AMD 2.87trn, Net Loans AMD 1.67trn: Continued core credit growth backed by AMD 325bn+ cash liquidity.",
       "9M26 assets ~AMD 2.87trn; net loans ~AMD 1.67trn; cash & equivalents AMD 325.5bn-449bn."
     ],
     "catalysts": [
@@ -207,7 +207,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -220,7 +221,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -233,7 +235,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -246,7 +249,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "covenant_analysis": {
@@ -289,6 +293,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International & Regional Interbank / DFI Lenders",
-    "rcf_financial_covenants": "CAR, CET1, LCR and National Central Bank prudential liquidity compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and National Central Bank prudential liquidity compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

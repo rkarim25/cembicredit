@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-zorluenerji-financials-23-Sep-2026.xlsx",
-  "parsed_at": "2026-10-08T06:42:30.329815",
+  "parsed_at": "2026-12-02T21:46:59.149179",
   "sheets": {
     "Annual and Quarterly": {
       "currency_unit": "TRYmm, Dec year-end",
@@ -26,8 +26,9 @@
         "Q/o/Q",
         "Y/o/Y"
       ],
-      "row_count": 298,
-      "formula_count": 2714,
+      "row_count": 300,
+      "formula_count": 2721,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -1842,8 +1843,23 @@
           }
         },
         {
+          "row_index": 54,
+          "category": "Cash Flow Statement",
+          "label": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "values": {
+            "1Q25": -202.701,
+            "2Q25": -1.926,
+            "1Q26": 0,
+            "2Q26": 0
+          },
+          "formulas": {
+            "2Q25": "='Quarterly YTD'!K54-N54",
+            "2Q26": "='Quarterly YTD'!O54-R54"
+          }
+        },
+        {
           "row_index": 55,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to share of affiliates",
           "values": {
             "FY23": -196.693,
@@ -1881,7 +1897,7 @@
         },
         {
           "row_index": 56,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to tax (income)/expense",
           "values": {
             "FY23": -8307.716,
@@ -1919,7 +1935,7 @@
         },
         {
           "row_index": 57,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to gains from disposals of fixed assets",
           "values": {
             "FY23": -8.905,
@@ -1944,7 +1960,7 @@
         },
         {
           "row_index": 58,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments Related to Gains from Disposals of Fixed Assets",
           "values": {
             "FY24": -1.059,
@@ -1953,8 +1969,30 @@
           "formulas": {}
         },
         {
+          "row_index": 59,
+          "category": "Cash Flow Statement",
+          "label": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "values": {
+            "1Q24": -3.011,
+            "2Q24": -0.181,
+            "3Q24": -0.239,
+            "1Q25": 9.436,
+            "2Q25": -110.122,
+            "3Q25": -4.16,
+            "1Q26": -6.824,
+            "2Q26": -18.134
+          },
+          "formulas": {
+            "2Q24": "='Quarterly YTD'!G59-J59",
+            "3Q24": "='Quarterly YTD'!H59-'Quarterly YTD'!G59",
+            "2Q25": "='Quarterly YTD'!K59-N59",
+            "3Q25": "='Quarterly YTD'!L59-'Quarterly YTD'!K59+-24.473",
+            "2Q26": "='Quarterly YTD'!O59-R59"
+          }
+        },
+        {
           "row_index": 60,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to (gains)/losses resulting from disposal of tangible assets",
           "values": {
             "FY23": -8.905,
@@ -1992,7 +2030,7 @@
         },
         {
           "row_index": 61,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for (gains)/losses on disposal of subsidiaries or joint operations",
           "values": {
             "FY23": 0,
@@ -2030,7 +2068,7 @@
         },
         {
           "row_index": 62,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Other adjustments related to monetary (gains)/losses",
           "values": {
             "FY23": -25992.964,
@@ -2068,7 +2106,7 @@
         },
         {
           "row_index": 63,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments Related to Gains from Disposals of Subsidiaries or Joint Operations",
           "values": {
             "FY23": -4251.452,
@@ -2106,7 +2144,7 @@
         },
         {
           "row_index": 64,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Other adjustment related to profit/(loss) reconciliation",
           "values": {
             "FY23": 176.186,
@@ -2144,7 +2182,7 @@
         },
         {
           "row_index": 65,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Net Cash Generated from Operating Activities Before Changes in Working Capital",
           "values": {
             "FY23": 13750.679,
@@ -2189,7 +2227,7 @@
         },
         {
           "row_index": 66,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in trade receivables",
           "values": {
             "FY23": 6781.109,
@@ -2227,7 +2265,7 @@
         },
         {
           "row_index": 67,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade receivables from related parties",
           "values": {
             "FY23": 2123.754,
@@ -2265,7 +2303,7 @@
         },
         {
           "row_index": 68,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade receivables from third parties",
           "values": {
             "FY23": 4657.355,
@@ -2303,7 +2341,7 @@
         },
         {
           "row_index": 69,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in other receivables",
           "values": {
             "FY23": 12421.204,
@@ -2341,7 +2379,7 @@
         },
         {
           "row_index": 70,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other receivables from related parties",
           "values": {
             "FY23": 12417.495,
@@ -2379,7 +2417,7 @@
         },
         {
           "row_index": 71,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other receivables from third parties",
           "values": {
             "FY23": 3.709,
@@ -2417,7 +2455,7 @@
         },
         {
           "row_index": 72,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in financial assets service concession arrangements",
           "values": {
             "FY23": 1078.204,
@@ -2455,7 +2493,7 @@
         },
         {
           "row_index": 73,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in inventories",
           "values": {
             "FY23": 478.433,
@@ -2493,7 +2531,7 @@
         },
         {
           "row_index": 74,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for increase/(decrease) in trade payables",
           "values": {
             "FY23": -4642.839,
@@ -2531,7 +2569,7 @@
         },
         {
           "row_index": 75,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in trade payables to related parties",
           "values": {
             "FY23": -615.615,
@@ -2569,7 +2607,7 @@
         },
         {
           "row_index": 76,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in trade payables to third parties",
           "values": {
             "FY23": -4027.224,
@@ -2607,7 +2645,7 @@
         },
         {
           "row_index": 77,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for increase/(decrease) in other payables",
           "values": {
             "FY23": -290.079,
@@ -2645,7 +2683,7 @@
         },
         {
           "row_index": 78,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease in other payables to third parties",
           "values": {
             "FY23": -290.079,
@@ -2683,7 +2721,7 @@
         },
         {
           "row_index": 79,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to other decrease/(increase) in working capital",
           "values": {
             "FY23": -1367.376,
@@ -2721,7 +2759,7 @@
         },
         {
           "row_index": 80,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other assets",
           "values": {
             "FY23": -1512.667,
@@ -2759,7 +2797,7 @@
         },
         {
           "row_index": 81,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in other liabilities",
           "values": {
             "FY23": 145.291,
@@ -2797,7 +2835,7 @@
         },
         {
           "row_index": 82,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to other decrease/(increase) in assets arising from customer contracts",
           "values": {
             "FY23": -418.233,
@@ -2835,7 +2873,7 @@
         },
         {
           "row_index": 83,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other contract assets",
           "values": {
             "FY23": -418.233,
@@ -2873,7 +2911,7 @@
         },
         {
           "row_index": 84,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in deferred revenue",
           "values": {
             "FY23": -289.744,
@@ -2911,7 +2949,7 @@
         },
         {
           "row_index": 85,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Net cash generated from operating activities",
           "values": {
             "FY23": 17513.143,
@@ -2956,7 +2994,7 @@
         },
         {
           "row_index": 86,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Payments for employee benefits",
           "values": {
             "FY23": -66.468,
@@ -2994,7 +3032,7 @@
         },
         {
           "row_index": 87,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Tax payments",
           "values": {
             "FY23": -456.664,
@@ -3032,7 +3070,7 @@
         },
         {
           "row_index": 88,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "CASH FLOWS FROM INVESTING ACTIVITIES",
           "values": {
             "FY23": -114.165,
@@ -3081,7 +3119,7 @@
         },
         {
           "row_index": 89,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows Related to Sales Resulting in Loss of Control of Subsidiaries",
           "values": {
             "FY23": 3039.266,
@@ -3119,7 +3157,7 @@
         },
         {
           "row_index": 90,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows Related to Sales Resulting in Loss of Control of Affiliates",
           "values": {
             "FY23": 0,
@@ -3157,7 +3195,7 @@
         },
         {
           "row_index": 91,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows arising from the sale of shares in associates and/or joint ventures or capital reductions",
           "values": {
             "FY23": 0,
@@ -3195,7 +3233,7 @@
         },
         {
           "row_index": 92,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to capital advance payments of subsidiaries and/or joint ventures",
           "values": {
             "FY23": -1974.778,
@@ -3233,7 +3271,7 @@
         },
         {
           "row_index": 93,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from the sale of tangible and intangible assets",
           "values": {
             "FY23": 267.173,
@@ -3271,7 +3309,7 @@
         },
         {
           "row_index": 94,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "-Cash inflows from the sale of tangible assets",
           "values": {
             "FY23": 267.173,
@@ -3309,7 +3347,7 @@
         },
         {
           "row_index": 95,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from the sale of intangible assets",
           "values": {
             "FY23": 0,
@@ -3347,7 +3385,7 @@
         },
         {
           "row_index": 96,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows from purchases of tangible and intangible assets",
           "values": {
             "FY23": -1486.255,
@@ -3385,7 +3423,7 @@
         },
         {
           "row_index": 97,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "-Cash outflows from the purchase of tangible assets",
           "values": {
             "FY23": -1404.197,
@@ -3423,7 +3461,7 @@
         },
         {
           "row_index": 98,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "-Cash outflows from the purchase of intangible assets",
           "values": {
             "FY23": -82.058,
@@ -3461,7 +3499,7 @@
         },
         {
           "row_index": 99,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Other inflows/ (outflows)",
           "values": {
             "FY23": -120.006,
@@ -3499,7 +3537,7 @@
         },
         {
           "row_index": 100,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Dividend Received",
           "values": {
             "FY23": 160.435,
@@ -3537,7 +3575,7 @@
         },
         {
           "row_index": 101,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "CASH FLOW FROM FINANCING ACTIVITIES:",
           "values": {
             "FY23": -17196.679,
@@ -3586,7 +3624,7 @@
         },
         {
           "row_index": 102,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from issuance of shares and other equity instruments",
           "values": {
             "FY23": 1928.247,
@@ -3596,7 +3634,7 @@
         },
         {
           "row_index": 103,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from share issuance",
           "values": {
             "FY23": 1928.247,
@@ -3634,7 +3672,7 @@
         },
         {
           "row_index": 104,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from proceeds of borrowings",
           "values": {
             "FY23": 6570.376,
@@ -3672,7 +3710,7 @@
         },
         {
           "row_index": 105,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows from Bank Loans",
           "values": {
             "FY23": 377.314,
@@ -3710,7 +3748,7 @@
         },
         {
           "row_index": 106,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows related to loan repayments",
           "values": {
             "FY23": 0,
@@ -3748,7 +3786,7 @@
         },
         {
           "row_index": 107,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from issued debt instruments",
           "values": {
             "FY23": 6193.062,
@@ -3786,7 +3824,7 @@
         },
         {
           "row_index": 108,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to debt payments",
           "values": {
             "FY23": -17503.79,
@@ -3824,7 +3862,7 @@
         },
         {
           "row_index": 109,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to loan repayments",
           "values": {
             "FY23": -12962.201,
@@ -3862,7 +3900,7 @@
         },
         {
           "row_index": 110,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows from repayments of issued debt instruments",
           "values": {
             "FY23": -4541.589,
@@ -3900,7 +3938,7 @@
         },
         {
           "row_index": 111,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Decrease in other payables to related parties",
           "values": {
             "FY23": -1122.044,
@@ -3938,7 +3976,7 @@
         },
         {
           "row_index": 112,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Payment of lease liabilities",
           "values": {
             "FY23": -213.834,
@@ -3976,7 +4014,7 @@
         },
         {
           "row_index": 113,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Interest paid",
           "values": {
             "FY23": -8714.016,
@@ -4014,7 +4052,7 @@
         },
         {
           "row_index": 114,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Interest received",
           "values": {
             "FY23": 1123.121,
@@ -4052,7 +4090,7 @@
         },
         {
           "row_index": 115,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows from Derivative Instruments",
           "values": {
             "FY23": 388.775,
@@ -4090,7 +4128,7 @@
         },
         {
           "row_index": 116,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Other inflows/ (outflows)",
           "values": {
             "FY23": 346.486,
@@ -4128,7 +4166,7 @@
         },
         {
           "row_index": 117,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "NET INCREASE/(DECREASE) IN CASH AND CASH EQUIVALENTS BEFORE EFFECT OF CURRENCY TRANSLATION DIFFERENCES",
           "values": {
             "FY23": -320.833,
@@ -4177,7 +4215,7 @@
         },
         {
           "row_index": 118,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "Effect of Foreign Currency Translation Differences in Cash and Cash Equivalents",
           "values": {
             "FY23": -211.657,
@@ -4215,7 +4253,7 @@
         },
         {
           "row_index": 119,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "NET INCREASE/(DECREASE) IN CASH AND CASH EQUIVALENTS",
           "values": {
             "FY23": -532.49,
@@ -4264,7 +4302,7 @@
         },
         {
           "row_index": 120,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "CASH AND CASH EQUIVALENTS AT THE BEGINNING OF THE PERIOD",
           "values": {
             "FY23": 5456.515,
@@ -4311,7 +4349,7 @@
         },
         {
           "row_index": 121,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "INFLATION EFFECT ON CASH AND CASH EQUIVALENTS",
           "values": {
             "FY23": -2144.94,
@@ -4349,7 +4387,7 @@
         },
         {
           "row_index": 122,
-          "category": "Adjustments related to (gains)/losses on disposals of fixed assets",
+          "category": "Cash Flow Statement",
           "label": "CASH AND CASH EQUIVALENTS AT THE END OF THE PERIOD",
           "values": {
             "FY23": 2779.085,
@@ -10582,8 +10620,9 @@
         "1Q26",
         "1H26"
       ],
-      "row_count": 299,
+      "row_count": 300,
       "formula_count": 1457,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -11759,8 +11798,20 @@
           "formulas": {}
         },
         {
+          "row_index": 54,
+          "category": "Cash Flow Statement",
+          "label": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "values": {
+            "1Q25": -202.701,
+            "1H25": -204.627,
+            "1Q26": 0,
+            "1H26": 0
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 55,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to share of affiliates",
           "values": {
             "1Q23": -69.461,
@@ -11782,7 +11833,7 @@
         },
         {
           "row_index": 56,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to tax (income)/expense",
           "values": {
             "1Q23": 838.071,
@@ -11804,7 +11855,7 @@
         },
         {
           "row_index": 57,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to gains from disposals of fixed assets",
           "values": {
             "1Q23": -2.286,
@@ -11820,7 +11871,7 @@
         },
         {
           "row_index": 58,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments Related to Gains from Disposals of Fixed Assets",
           "values": {
             "FY24": -1.059,
@@ -11830,7 +11881,7 @@
         },
         {
           "row_index": 59,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to (gains)/losses on disposals of fixed assets",
           "values": {
             "1Q24": -3.011,
@@ -11846,7 +11897,7 @@
         },
         {
           "row_index": 60,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to (gains)/losses resulting from disposal of tangible assets",
           "values": {
             "1Q23": -2.286,
@@ -11868,7 +11919,7 @@
         },
         {
           "row_index": 61,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for (gains)/losses on disposal of subsidiaries or joint operations",
           "values": {
             "1Q23": 0,
@@ -11890,7 +11941,7 @@
         },
         {
           "row_index": 62,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Other adjustments related to monetary (gains)/losses",
           "values": {
             "1Q23": -4784.202,
@@ -11912,7 +11963,7 @@
         },
         {
           "row_index": 63,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments Related to Gains from Disposals of Subsidiaries or Joint Operations",
           "values": {
             "1Q23": -1485.703,
@@ -11934,7 +11985,7 @@
         },
         {
           "row_index": 64,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Other adjustment related to profit/(loss) reconciliation",
           "values": {
             "1Q23": 98.951,
@@ -11956,7 +12007,7 @@
         },
         {
           "row_index": 65,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Net Cash Generated from Operating Activities Before Changes in Working Capital",
           "values": {
             "1Q23": 2793.449,
@@ -11993,7 +12044,7 @@
         },
         {
           "row_index": 66,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in trade receivables",
           "values": {
             "1Q23": 1561.283,
@@ -12015,7 +12066,7 @@
         },
         {
           "row_index": 67,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade receivables from related parties",
           "values": {
             "1Q23": 279.215,
@@ -12037,7 +12088,7 @@
         },
         {
           "row_index": 68,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade receivables from third parties",
           "values": {
             "1Q23": 1282.068,
@@ -12059,7 +12110,7 @@
         },
         {
           "row_index": 69,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in other receivables",
           "values": {
             "1Q23": 2844.01,
@@ -12081,7 +12132,7 @@
         },
         {
           "row_index": 70,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other receivables from related parties",
           "values": {
             "1Q23": 2689.559,
@@ -12103,7 +12154,7 @@
         },
         {
           "row_index": 71,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other receivables from third parties",
           "values": {
             "1Q23": 154.451,
@@ -12125,7 +12176,7 @@
         },
         {
           "row_index": 72,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in financial assets service concession arrangements",
           "values": {
             "1Q23": 508.657,
@@ -12147,7 +12198,7 @@
         },
         {
           "row_index": 73,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for decrease/(increase) in inventories",
           "values": {
             "1Q23": 312.332,
@@ -12169,7 +12220,7 @@
         },
         {
           "row_index": 74,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for increase/(decrease) in trade payables",
           "values": {
             "1Q23": -101.166,
@@ -12191,7 +12242,7 @@
         },
         {
           "row_index": 75,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in trade payables to related parties",
           "values": {
             "1Q23": 792.115,
@@ -12213,7 +12264,7 @@
         },
         {
           "row_index": 76,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in trade payables to third parties",
           "values": {
             "1Q23": -893.281,
@@ -12235,7 +12286,7 @@
         },
         {
           "row_index": 77,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments for increase/(decrease) in other payables",
           "values": {
             "1Q23": -1585.56,
@@ -12257,7 +12308,7 @@
         },
         {
           "row_index": 78,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease in other payables to third parties",
           "values": {
             "1Q23": -1585.56,
@@ -12279,7 +12330,7 @@
         },
         {
           "row_index": 79,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to other decrease/(increase) in working capital",
           "values": {
             "1Q23": -194.745,
@@ -12301,7 +12352,7 @@
         },
         {
           "row_index": 80,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other assets",
           "values": {
             "1Q23": -248.558,
@@ -12323,7 +12374,7 @@
         },
         {
           "row_index": 81,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Increase/(decrease) in other liabilities",
           "values": {
             "1Q23": 53.813,
@@ -12345,7 +12396,7 @@
         },
         {
           "row_index": 82,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Adjustments related to other decrease/(increase) in assets arising from customer contracts",
           "values": {
             "1Q23": -153.317,
@@ -12367,7 +12418,7 @@
         },
         {
           "row_index": 83,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in other contract assets",
           "values": {
             "1Q23": -153.317,
@@ -12389,7 +12440,7 @@
         },
         {
           "row_index": 84,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in deferred revenue",
           "values": {
             "1Q23": -398.045,
@@ -12411,7 +12462,7 @@
         },
         {
           "row_index": 85,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Net cash generated from operating activities",
           "values": {
             "1Q23": 6830.417,
@@ -12448,7 +12499,7 @@
         },
         {
           "row_index": 86,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Payments for employee benefits",
           "values": {
             "1Q23": -30.193,
@@ -12470,7 +12521,7 @@
         },
         {
           "row_index": 87,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Tax payments",
           "values": {
             "1Q23": -42.655,
@@ -12492,7 +12543,7 @@
         },
         {
           "row_index": 88,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "CASH FLOWS FROM INVESTING ACTIVITIES",
           "values": {
             "1Q23": 1217.648,
@@ -12529,7 +12580,7 @@
         },
         {
           "row_index": 89,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows Related to Sales Resulting in Loss of Control of Subsidiaries",
           "values": {
             "1Q23": 1580.554,
@@ -12551,7 +12602,7 @@
         },
         {
           "row_index": 90,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows Related to Sales Resulting in Loss of Control of Affiliates",
           "values": {
             "1Q23": 0,
@@ -12573,7 +12624,7 @@
         },
         {
           "row_index": 91,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows arising from the sale of shares in associates and/or joint ventures or capital reductions",
           "values": {
             "1Q23": 0,
@@ -12595,7 +12646,7 @@
         },
         {
           "row_index": 92,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to capital advance payments of subsidiaries and/or joint ventures",
           "values": {
             "1Q23": 0,
@@ -12617,7 +12668,7 @@
         },
         {
           "row_index": 93,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from the sale of tangible and intangible assets",
           "values": {
             "1Q23": 8.75,
@@ -12639,7 +12690,7 @@
         },
         {
           "row_index": 94,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "-Cash inflows from the sale of tangible assets",
           "values": {
             "1Q23": 6.472,
@@ -12661,7 +12712,7 @@
         },
         {
           "row_index": 95,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from the sale of intangible assets",
           "values": {
             "1Q23": 2.278,
@@ -12683,7 +12734,7 @@
         },
         {
           "row_index": 96,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows from purchases of tangible and intangible assets",
           "values": {
             "1Q23": -371.656,
@@ -12705,7 +12756,7 @@
         },
         {
           "row_index": 97,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "-Cash outflows from the purchase of tangible assets",
           "values": {
             "1Q23": -344.998,
@@ -12727,7 +12778,7 @@
         },
         {
           "row_index": 98,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "-Cash outflows from the purchase of intangible assets",
           "values": {
             "1Q23": -26.658,
@@ -12749,7 +12800,7 @@
         },
         {
           "row_index": 99,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Other inflows/ (outflows)",
           "values": {
             "1Q23": 0,
@@ -12771,7 +12822,7 @@
         },
         {
           "row_index": 100,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Dividend Received",
           "values": {
             "1Q23": 0,
@@ -12793,7 +12844,7 @@
         },
         {
           "row_index": 101,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "CASH FLOW FROM FINANCING ACTIVITIES:",
           "values": {
             "1Q23": -9757.582,
@@ -12830,7 +12881,7 @@
         },
         {
           "row_index": 102,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from issuance of shares and other equity instruments",
           "values": {
             "FY23": 1928.247,
@@ -12840,7 +12891,7 @@
         },
         {
           "row_index": 103,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from share issuance",
           "values": {
             "1Q23": 0,
@@ -12862,7 +12913,7 @@
         },
         {
           "row_index": 104,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from proceeds of borrowings",
           "values": {
             "1Q23": 2628.837,
@@ -12884,7 +12935,7 @@
         },
         {
           "row_index": 105,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows from Bank Loans",
           "values": {
             "1Q23": 30.051,
@@ -12906,7 +12957,7 @@
         },
         {
           "row_index": 106,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows related to loan repayments",
           "values": {
             "1Q23": 0,
@@ -12928,7 +12979,7 @@
         },
         {
           "row_index": 107,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash inflows from issued debt instruments",
           "values": {
             "1Q23": 2598.786,
@@ -12950,7 +13001,7 @@
         },
         {
           "row_index": 108,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to debt payments",
           "values": {
             "1Q23": -9124.664,
@@ -12972,7 +13023,7 @@
         },
         {
           "row_index": 109,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows related to loan repayments",
           "values": {
             "1Q23": -7064.859,
@@ -12994,7 +13045,7 @@
         },
         {
           "row_index": 110,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash outflows from repayments of issued debt instruments",
           "values": {
             "1Q23": -2059.805,
@@ -13016,7 +13067,7 @@
         },
         {
           "row_index": 111,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Decrease in other payables to related parties",
           "values": {
             "1Q23": 259.755,
@@ -13038,7 +13089,7 @@
         },
         {
           "row_index": 112,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Payment of lease liabilities",
           "values": {
             "1Q23": -35.224,
@@ -13060,7 +13111,7 @@
         },
         {
           "row_index": 113,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Interest paid",
           "values": {
             "1Q23": -3082.286,
@@ -13082,7 +13133,7 @@
         },
         {
           "row_index": 114,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Interest received",
           "values": {
             "1Q23": 158.988,
@@ -13104,7 +13155,7 @@
         },
         {
           "row_index": 115,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Cash Inflows from Derivative Instruments",
           "values": {
             "1Q23": 213.503,
@@ -13126,7 +13177,7 @@
         },
         {
           "row_index": 116,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Other inflows/ (outflows)",
           "values": {
             "1Q23": -776.491,
@@ -13148,7 +13199,7 @@
         },
         {
           "row_index": 117,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "NET INCREASE/(DECREASE) IN CASH AND CASH EQUIVALENTS BEFORE EFFECT OF CURRENCY TRANSLATION DIFFERENCES",
           "values": {
             "1Q23": -1782.365,
@@ -13185,7 +13236,7 @@
         },
         {
           "row_index": 118,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "Effect of Foreign Currency Translation Differences in Cash and Cash Equivalents",
           "values": {
             "1Q23": -85.055,
@@ -13207,7 +13258,7 @@
         },
         {
           "row_index": 119,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "NET INCREASE/(DECREASE) IN CASH AND CASH EQUIVALENTS",
           "values": {
             "1Q23": -1867.42,
@@ -13244,7 +13295,7 @@
         },
         {
           "row_index": 120,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "CASH AND CASH EQUIVALENTS AT THE BEGINNING OF THE PERIOD",
           "values": {
             "1Q23": 5456.515,
@@ -13277,7 +13328,7 @@
         },
         {
           "row_index": 121,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "INFLATION EFFECT ON CASH AND CASH EQUIVALENTS",
           "values": {
             "1Q23": 0,
@@ -13299,7 +13350,7 @@
         },
         {
           "row_index": 122,
-          "category": "Adjustments related to share of (profit)/loss of equity - accounted investees",
+          "category": "Cash Flow Statement",
           "label": "CASH AND CASH EQUIVALENTS AT THE END OF THE PERIOD",
           "values": {
             "1Q23": 2481.189,
@@ -18280,6 +18331,7 @@
       ],
       "row_count": 297,
       "formula_count": 2466,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,

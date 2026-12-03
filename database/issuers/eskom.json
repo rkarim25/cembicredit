@@ -78,7 +78,8 @@
     "generation_volume_gwh": 85600.0,
     "renewable_capacity_pct": 65.0,
     "fx_indexed_tariffs_pct": 82.0,
-    "capacity_utilization_factor_pct": 54.0
+    "capacity_utilization_factor_pct": 54.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 1795.2,
@@ -146,7 +147,7 @@
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "Eskom Holdings FY2024 Strategic Investor Presentation & Capital Markets Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "reporting_currency": "ZAR",
     "management_guidance_targets": {
       "contracted_ebitda_share": "> 90.0% contracted under long-term take-or-pay Power Purchase Agreements (PPAs)",
       "net_debt_ebitda_target": "< 4.5x - 5.0x at consolidated level (< 1.5x at corporate parent level)",
@@ -178,7 +179,9 @@
       "recent_quarterly_performance": "Consistent high-single-digit EBITDA expansion driven by new capacity commercial operations",
       "esg_decarbonization_milestone": "Avoided over 12M tonnes of CO2 equivalent emissions in 2024 via clean power dispatch",
       "next_earnings_update": "Semi-Annual Project Construction Progress & Capital Allocation Briefing"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency — Legacy template estimates labeled in USD ($M); unverified against ZAR primary filings (refer to financials_multi_year for verified ZAR figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -251,14 +254,16 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
       "covenant_type": "Incurrence: Maximum Consolidated Net Debt / EBITDA",
       "covenant_threshold": "4.50x",
       "actual_current": "6.80x",
-      "headroom": "-2.30x leverage buffer ($-5060.0M EBITDA headroom)",
+      "headroom": "-2.30x leverage buffer (-$5060.0M EBITDA headroom)",
       "status": "Breached / Restricted"
     },
     "interest_coverage_ratio": {
@@ -283,7 +288,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -381,7 +387,8 @@
       "net_leverage": 7.15,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -394,7 +401,8 @@
       "net_leverage": 7.05,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -407,7 +415,8 @@
       "net_leverage": 6.95,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -420,7 +429,8 @@
       "net_leverage": 6.85,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -433,7 +443,8 @@
       "net_leverage": 6.82,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -446,7 +457,8 @@
       "net_leverage": 6.75,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -459,7 +471,8 @@
       "net_leverage": 6.7,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -472,7 +485,8 @@
       "net_leverage": 6.68,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -485,7 +499,8 @@
       "net_leverage": 6.72,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -498,7 +513,8 @@
       "net_leverage": 6.78,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -511,7 +527,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": 1100.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -524,7 +541,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -537,7 +555,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -550,7 +569,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -563,7 +583,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -576,7 +597,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -589,7 +611,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -602,7 +625,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -615,7 +639,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -628,7 +653,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -641,7 +667,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -654,7 +681,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -667,7 +695,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -680,7 +709,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -693,7 +723,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -706,7 +737,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -719,7 +751,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -732,7 +765,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -745,7 +779,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -758,7 +793,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -771,7 +807,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -784,7 +821,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -797,7 +835,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -810,7 +849,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -823,7 +863,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -836,7 +877,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -849,7 +891,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -862,7 +905,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -875,7 +919,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -888,7 +933,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -901,7 +947,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -914,7 +961,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -927,7 +975,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -940,7 +989,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -953,7 +1003,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -966,7 +1017,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -979,7 +1031,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -992,7 +1045,8 @@
       "net_leverage": 6.8,
       "ebitda": 2200.0,
       "fcf": -1991.7,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -1005,7 +1059,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -1018,7 +1073,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1031,7 +1087,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1044,7 +1101,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1057,7 +1115,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1070,7 +1129,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1083,7 +1143,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1096,7 +1157,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1109,7 +1171,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1208,7 +1271,7 @@
       "summary": "Eskom delivered a second consecutive profitable year in FY26 (ended Mar-26): EBITDA jumped 10.9% to R108.6bn (30.6% margin), NPAT more than doubled to R30.3bn, and cash hit R124.9bn following R80bn Treasury debt relief (R38bn applied to Apr-26 ES26 maturity). Net leverage fell to 2.88x."
     },
     "positives": [
-      "Operational turnaround: Second consecutive profit \u2014 FY26 PAT doubled to R30.3bn (vs restated R14.0bn FY25); zero load-shedding since 16-May-25.",
+      "Operational turnaround: Second consecutive profit — FY26 PAT doubled to R30.3bn (vs restated R14.0bn FY25); zero load-shedding since 16-May-25.",
       "Rating upgrade: Fitch upgraded IDR/unsecured to B+ Stable (guaranteed BB) in Jun-26 following South Africa's sovereign upgrade.",
       "Regulatory support: Multi-year tariff hikes (12.74% in FY26, 8.76% in 26/27, 8.83% in 27/28) plus R54.7bn error-correction recovery and R254bn Treasury Debt Relief Act."
     ],

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "vakifbank",
-    "name": "Vak\u0131fBank",
+    "name": "VakıfBank",
     "ticker": "VAKBN",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -18,7 +18,7 @@
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vakifbank_Credit_Model.xlsx",
     "last_updated": "2026-11-26",
     "model_type": "bank",
-    "provenance": "financials rebuilt 26-Nov-26 from Vak\u0131fBank FY24/FY25 Audited & 9M 2026 BRSA Statements",
+    "provenance": "financials rebuilt 26-Nov-26 from VakıfBank FY24/FY25 Audited & 9M 2026 BRSA Statements",
     "financials_currency": "TRY"
   },
   "financials_multi_year": [
@@ -26,7 +26,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Vak\u0131fBank FY2024 Audited BRSA Financial Statements, read 26-Nov-26",
+      "source": "VakıfBank FY2024 Audited BRSA Financial Statements, read 26-Nov-26",
       "assets": 4000000.0,
       "net_profit": 40380.0,
       "car_pct": 16.11,
@@ -39,7 +39,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Vak\u0131fBank FY2025 Audited BRSA Financial Statements, read 26-Nov-26",
+      "source": "VakıfBank FY2025 Audited BRSA Financial Statements, read 26-Nov-26",
       "assets": 5490000.0,
       "net_profit": 70000.0,
       "observations": {
@@ -50,7 +50,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Vak\u0131fBank 9M 2026 Consolidated BRSA Financial Statements (KAP / IR, Nov-26), read 25-Nov-26",
+      "source": "VakıfBank 9M 2026 Consolidated BRSA Financial Statements (KAP / IR, Nov-26), read 25-Nov-26",
       "assets": 6200000.0,
       "equity": 357000.0,
       "net_profit": 45500.0,
@@ -65,7 +65,8 @@
     "foreign_currency_loans_pct": 30.5,
     "liquidity_coverage_ratio_lcr_pct": 172.0,
     "net_stable_funding_ratio_nsfr_pct": 126.0,
-    "cost_of_risk_bp": 115.0
+    "cost_of_risk_bp": 115.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 748.8,
@@ -90,12 +91,12 @@
       "issuer_id": "vakifbank",
       "sector": "Banks",
       "topic": "9M26 Results: TRY 6.2tn Assets & +35.4% Equity",
-      "source": "Vak\u0131fBank KAP / IR (Nov-26)",
+      "source": "VakıfBank KAP / IR (Nov-26)",
       "note": "9M26 assets TRY 6.2tn (+24.8% YoY), equity >TRY 357bn (+35.4%), NPAT TRY 45.5bn (+8.5% YoY)."
     },
     {
       "issuer_id": "vakifbank",
-      "issuer_name": "Vak\u0131fBank",
+      "issuer_name": "VakıfBank",
       "sector": "Banks",
       "topic": "NIM & Asset-Liability Repricing",
       "source": "Cognitive Credit / J.P. Morgan",
@@ -103,7 +104,7 @@
     },
     {
       "issuer_id": "vakifbank",
-      "issuer_name": "Vak\u0131fBank",
+      "issuer_name": "VakıfBank",
       "sector": "Banks",
       "topic": "Prudential Capital & AT1 Instruments",
       "source": "Central Bank / Fitch Ratings",
@@ -111,7 +112,7 @@
     },
     {
       "issuer_id": "vakifbank",
-      "issuer_name": "Vak\u0131fBank",
+      "issuer_name": "VakıfBank",
       "sector": "Banks",
       "topic": "Asset Quality & Stage 2 Risk",
       "source": "BRSA / Audit Reports",
@@ -121,13 +122,13 @@
       "issuer_id": "vakifbank",
       "sector": "Banks",
       "topic": "9M26 TRY 6.2tn Assets",
-      "source": "Vak\u0131fBank 9M 2026 Filing",
+      "source": "VakıfBank 9M 2026 Filing",
       "note": "9M26 NI TRY 45.5bn (+8.5% YoY), total assets exceeded TRY 6.2tn (+24.8% YoY)."
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-    "reporting_currency": "USD / Local Currency Statutory",
+    "source_deck": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+    "reporting_currency": "TRY",
     "management_guidance_targets": {
       "loan_growth_target": "12.0% - 16.0% YoY organic loan expansion",
       "net_interest_margin_target": "4.90% - 5.20% (Supported by high-yielding corporate assets)",
@@ -159,7 +160,9 @@
       "latest_quarter_earnings": "Record quarterly net operating profit driven by strong trade finance and retail fee generation",
       "digital_banking_penetration": "86% of retail banking transactions executed via mobile / digital channels",
       "next_earnings_release": "Q2 / 1H Audited Interim Results & Earnings Webcast"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency Statutory — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -232,7 +235,8 @@
     "undrawn_commitment_fee": "38.5 bps",
     "maturity": "2027-09-30 (with 1-year extension option)",
     "syndicate_banks": "Consortium of 14 international correspondent banks",
-    "rcf_financial_covenants": "Minimum CET1 of 10.5%, Minimum LCR of 115%"
+    "rcf_financial_covenants": "Minimum CET1 of 10.5%, Minimum LCR of 115%",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": {
@@ -272,7 +276,7 @@
       "current_runrate": "+13.8% YoY annualized loan disbursement",
       "tracking_status": "On Track",
       "variance_analysis": "Corporate trade finance and residential mortgage origination performing strongly.",
-      "last_guided_source": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of +12.0% - 15.0% YoY organic lending expansion. With current run-rate at +13.8% YoY annualized loan disbursement, do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -283,7 +287,7 @@
       "current_runrate": "5.02%",
       "tracking_status": "On Track",
       "variance_analysis": "Asset yield repricing outpacing deposit cost inflation; sticky CASA base.",
-      "last_guided_source": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of 4.90% - 5.15%. Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -294,7 +298,7 @@
       "current_runrate": "36.8%",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Digital branch automation and back-office straight-through processing cutting overhead.",
-      "last_guided_source": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 38.0% for Cost-to-Income Ratio (CIR). Can you confirm whether current execution at 36.8% remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -305,7 +309,7 @@
       "current_runrate": "68 bps annualized credit cost",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Conservative underwriting and robust commercial recoveries preserving asset quality.",
-      "last_guided_source": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 75 - 90 bps of gross loans for Cost of Risk (Credit Impairment). Can you confirm whether current execution at 68 bps annualized credit cost remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -316,7 +320,7 @@
       "current_runrate": "40.0% payout proposed",
       "tracking_status": "On Track",
       "variance_analysis": "Internal capital generation (+160 bps) comfortably funds organic balance sheet growth.",
-      "last_guided_source": "Vak\u0131fBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "VakıfBank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 40.0% of annual attributable net profit for Dividend Payout Ratio. Can you confirm whether current execution at 40.0% payout proposed remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -360,7 +364,8 @@
       "net_leverage": 3.85,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -373,7 +378,8 @@
       "net_leverage": 3.75,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -386,7 +392,8 @@
       "net_leverage": 3.65,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -399,7 +406,8 @@
       "net_leverage": 3.55,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -412,7 +420,8 @@
       "net_leverage": 3.52,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -425,7 +434,8 @@
       "net_leverage": 3.45,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -438,7 +448,8 @@
       "net_leverage": 3.4,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -451,7 +462,8 @@
       "net_leverage": 3.38,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -464,7 +476,8 @@
       "net_leverage": 3.42,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -477,7 +490,8 @@
       "net_leverage": 3.48,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -490,7 +504,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -503,7 +518,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -516,7 +532,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -529,7 +546,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -542,7 +560,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -555,7 +574,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -568,7 +588,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -581,7 +602,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -594,7 +616,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -607,7 +630,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -620,7 +644,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -633,7 +658,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -646,7 +672,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -659,7 +686,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -672,7 +700,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -685,7 +714,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -698,7 +728,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -711,7 +742,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -724,7 +756,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -737,7 +770,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -750,7 +784,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -763,7 +798,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -776,7 +812,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -789,7 +826,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -802,7 +840,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -815,7 +854,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -828,7 +868,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -841,7 +882,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -854,7 +896,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -867,7 +910,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -880,7 +924,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -893,7 +938,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -906,7 +952,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -919,7 +966,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -932,7 +980,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -945,7 +994,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -958,7 +1008,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -971,7 +1022,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -984,7 +1036,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -997,7 +1050,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1010,7 +1064,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1023,7 +1078,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1036,7 +1092,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1049,7 +1106,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1062,7 +1120,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1075,7 +1134,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1088,7 +1148,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1096,7 +1157,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "Vak\u0131fBank: Forward Earnings & Refinancing Profile",
+      "report_title": "VakıfBank: Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1179,14 +1240,14 @@
   "credit_view": {
     "verdict": {
       "stance": "Neutral / State-Bank Quasi-Sovereign Scale & 25% Asset Growth",
-      "summary": "Vak\u0131fBank expanded assets 24.8% YoY to TRY 6.2tn and equity 35.4% YoY to >TRY 357bn at 9M26, delivering TRY 45.5bn net profit (+8.5% YoY). State-owned T\u00fcrkiye Wealth Fund backing anchors systemic support, balanced against CPI-linker margin normalization.",
+      "summary": "VakıfBank expanded assets 24.8% YoY to TRY 6.2tn and equity 35.4% YoY to >TRY 357bn at 9M26, delivering TRY 45.5bn net profit (+8.5% YoY). State-owned Türkiye Wealth Fund backing anchors systemic support, balanced against CPI-linker margin normalization.",
       "target_price": null,
       "current_price": 99.2,
       "ytm": 6.95,
       "spread_bp": 235
     },
     "positives": [
-      "Strong quasi-sovereign support from T\u00fcrkiye Wealth Fund (TVF) / Treasury.",
+      "Strong quasi-sovereign support from Türkiye Wealth Fund (TVF) / Treasury.",
       "Steady earnings expansion (+8.5% YoY 9M26 net profit to TRY 45.5bn) on TRY 6.2tn+ asset scale.",
       "Comfortable capital cushions above regulatory floors."
     ],
@@ -1196,9 +1257,9 @@
       "Sovereign rating ceiling (BB-/B1)."
     ],
     "background": {
-      "business_overview": "T\u00fcrkiye's second-largest state-controlled commercial bank serving corporate, SME, and retail segments.",
-      "asset_perimeter": "Vak\u0131fBank T\u00fcrkiye plus Vak\u0131fBank International (Vienna) and domestic leasing/factoring.",
-      "ownership_governance": "Majority controlled by T\u00fcrkiye Wealth Fund (TVF) & Ministry of Treasury/Finance."
+      "business_overview": "Türkiye's second-largest state-controlled commercial bank serving corporate, SME, and retail segments.",
+      "asset_perimeter": "VakıfBank Türkiye plus VakıfBank International (Vienna) and domestic leasing/factoring.",
+      "ownership_governance": "Majority controlled by Türkiye Wealth Fund (TVF) & Ministry of Treasury/Finance."
     },
     "recent_drivers": [
       "9M26 (Nov-26): Assets TRY 6.2tn (+24.8% YoY), equity >TRY 357bn (+35.4%), NPAT TRY 45.5bn (+8.5%).",
@@ -1214,7 +1275,7 @@
       {
         "date": "2027-02-09",
         "event": "FY 2026 BRSA",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Vak\u0131fBank."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for VakıfBank."
       }
     ],
     "last_updated": "2026-11-25",
@@ -1241,7 +1302,7 @@
     {
       "date": "2026-11-22",
       "title": "9M 2026 Results: Profit +8.5% YoY to TRY 45.5bn & Assets Surpass TRY 6.2tn",
-      "source": "Vak\u0131fBank 9M 2026 Release",
+      "source": "VakıfBank 9M 2026 Release",
       "status": "Q3/9M 2026 Credit Update",
       "summary": "9M26 net profit TRY 45.5bn (+8.5% YoY), Q3 TRY 15.4-18.1bn; total assets >TRY 6.2tn (+24.8% YoY)."
     }

@@ -23,19 +23,6 @@
   },
   "financials_multi_year": [
     {
-      "period": "2025A",
-      "is_audited": true,
-      "currency": "USD",
-      "source": "Georgian Railway FY25 / Galt & Taggart & S&P Reports, read 27-Nov-26",
-      "revenue": 222.8,
-      "ebitda": 67.0,
-      "net_leverage": 4.9,
-      "observations": {
-        "notes": "FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x."
-      },
-      "calculated_ebitda": 67.0
-    },
-    {
       "period": "H126",
       "is_audited": false,
       "currency": "GEL",
@@ -180,7 +167,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Initiation \u2014 Middle Corridor Modernization Payoff",
+      "title": "Initiation — Middle Corridor Modernization Payoff",
       "source": "Georgian Railway FY25-H126",
       "summary": "Initiated Georgian Railway (BB-): 5M26 EBITDA +91% YoY, $150m cash Sep-26, $500m Jun-28 green Eurobond (XS2340149439)."
     }
@@ -197,7 +184,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -210,7 +198,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -223,7 +212,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -236,7 +226,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -249,7 +240,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -262,7 +254,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -315,6 +308,25 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity anchored by ~$150m balance sheet cash as of Sep-26."
+    "rcf_financial_covenants": "Liquidity anchored by ~$150m balance sheet cash as of Sep-26.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "alt_currency_financials": [
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Georgian Railway FY25 / Galt & Taggart & S&P Reports, read 27-Nov-26",
+        "revenue": 222.8,
+        "ebitda": 67.0,
+        "net_leverage": 4.9,
+        "observations": {
+          "notes": "FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x."
+        },
+        "calculated_ebitda": 67.0
+      }
+    ],
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

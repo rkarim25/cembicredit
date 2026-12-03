@@ -48,17 +48,9 @@
       "ebitda": 660.0,
       "reported_ebitda": 660.0,
       "observations": {
-        "notes": "Fitch estimated FY25 DTEK Energy EBITDA ~$660m on higher peak-hour tariff caps. Separately, DTEK Renewables 1H26 rev jumped 92% YoY to $133m and EBITDA doubled to $104m (~78% margin), with \u20ac281m green bonds due Nov-27 rated CC due to NBU FX controls."
+        "notes": "Fitch estimated FY25 DTEK Energy EBITDA ~$660m on higher peak-hour tariff caps. Separately, DTEK Renewables 1H26 rev jumped 92% YoY to $133m and EBITDA doubled to $104m (~78% margin), with €281m green bonds due Nov-27 rated CC due to NBU FX controls."
       },
       "calculated_ebitda": 660.0
-    },
-    {
-      "period": "H126",
-      "is_audited": false,
-      "currency": "UAH",
-      "source": "DTEK Energy & DTEK Group H1 2026 Operational & Tax Disclosures",
-      "capex": 7200.0,
-      "observations": "H126 DTEK Energy capex UAH 7.2bn for TPP restoration & coal prep; paid UAH 10.6bn taxes (Group UAH 29.6bn / EUR 580m, +22% YoY). Sister DTEK Renewables H126 rev $133m (+92% YoY), EBITDA $104m (+116% YoY)."
     }
   ],
   "supplementary_data": {
@@ -66,7 +58,18 @@
     "generation_volume_gwh": 15420,
     "renewable_capacity_pct": 65,
     "fx_indexed_tariffs_pct": 82,
-    "capacity_utilization_factor_pct": 54
+    "capacity_utilization_factor_pct": 54,
+    "alt_currency_financials": [
+      {
+        "period": "H126",
+        "is_audited": false,
+        "currency": "UAH",
+        "source": "DTEK Energy & DTEK Group H1 2026 Operational & Tax Disclosures",
+        "capex": 7200.0,
+        "observations": "H126 DTEK Energy capex UAH 7.2bn for TPP restoration & coal prep; paid UAH 10.6bn taxes (Group UAH 29.6bn / EUR 580m, +22% YoY). Sister DTEK Renewables H126 rev $133m (+92% YoY), EBITDA $104m (+116% YoY)."
+      }
+    ],
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 152.2,
@@ -84,7 +87,7 @@
     "recovery_base_pct": 80,
     "implied_stress_ev_multiple": 4.2,
     "restructuring_framework": "Ukraine Commercial & Bankruptcy Code",
-    "thesis": "DTEK Energy (Fitch CCC- / Moody's Caa3) posted FY24 revenue of UAH 57.8bn (~$520m EBITDA) and ~$660m Fitch-projected FY25 EBITDA under raised price caps, though thermal plants suffer ongoing strikes ahead of 2027 Eurobond maturities. Sister unit DTEK Renewables doubled 1H26 EBITDA to $104m but carries CC-rated \u20ac281m Nov-27 green bonds constrained by NBU FX transfer rules. Structural recovery anchored by Ukraine utilities asset perimeter and DTEK 18.50% 2027 seniority."
+    "thesis": "DTEK Energy (Fitch CCC- / Moody's Caa3) posted FY24 revenue of UAH 57.8bn (~$520m EBITDA) and ~$660m Fitch-projected FY25 EBITDA under raised price caps, though thermal plants suffer ongoing strikes ahead of 2027 Eurobond maturities. Sister unit DTEK Renewables doubled 1H26 EBITDA to $104m but carries CC-rated €281m Nov-27 green bonds constrained by NBU FX transfer rules. Structural recovery anchored by Ukraine utilities asset perimeter and DTEK 18.50% 2027 seniority."
   },
   "annotations": [
     {
@@ -92,14 +95,14 @@
       "sector": "Utilities",
       "topic": "DTEK O&G Dec-29 Extension & Energy/Ren Watch",
       "source": "Fitch / S&P / Filings (Dec-26)",
-      "note": "DTEK O&G extended $425m to Dec-29 (9.875%); DTEK Energy CCC- ($753m Dec-27) & Renewables CC (\u20ac281m Nov-27) constrained by NBU FX rules."
+      "note": "DTEK O&G extended $425m to Dec-29 (9.875%); DTEK Energy CCC- ($753m Dec-27) & Renewables CC (€281m Nov-27) constrained by NBU FX rules."
     },
     {
       "issuer_id": "dtek",
       "sector": "Utilities",
       "topic": "FY24/FY25 DTEK Energy & 1H26 DTEK Renewables Verified",
       "source": "LSE / Fitch / Dragon Capital (2026)",
-      "note": "DTEK Energy FY24 rev UAH 57.8bn, EBITDA ~$520m; FY25E ~$660m. DTEK Renewables 1H26 rev $133m (+92%), EBITDA $104m; \u20ac281m Nov-27 bond CC."
+      "note": "DTEK Energy FY24 rev UAH 57.8bn, EBITDA ~$520m; FY25E ~$660m. DTEK Renewables 1H26 rev $133m (+92%), EBITDA $104m; €281m Nov-27 bond CC."
     },
     {
       "issuer_id": "dtek",
@@ -137,12 +140,12 @@
       "sector": "Utilities",
       "topic": "O&G 2029 Restructured vs Renewables CC",
       "source": "Fitch / Interfax (2026)",
-      "note": "DTEK O&G restructured $425m bond to Dec-2029 at 9.875%; DTEK Renewables rated CC by Fitch on \u20ac281m Nov-2027 green bond refi risk."
+      "note": "DTEK O&G restructured $425m bond to Dec-2029 at 9.875%; DTEK Renewables rated CC by Fitch on €281m Nov-2027 green bond refi risk."
     }
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "DTEK Energy FY2024 Strategic Investor Presentation & Capital Markets Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "reporting_currency": "USD",
     "management_guidance_targets": {
       "contracted_ebitda_share": "> 90.0% contracted under long-term take-or-pay Power Purchase Agreements (PPAs)",
       "net_debt_ebitda_target": "< 4.5x - 5.0x at consolidated level (< 1.5x at corporate parent level)",
@@ -174,7 +177,9 @@
       "recent_quarterly_performance": "Consistent high-single-digit EBITDA expansion driven by new capacity commercial operations",
       "esg_decarbonization_milestone": "Avoided over 12M tonnes of CO2 equivalent emissions in 2024 via clean power dispatch",
       "next_earnings_update": "Semi-Annual Project Construction Progress & Capital Allocation Briefing"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -247,7 +252,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -279,7 +286,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -348,7 +356,7 @@
   },
   "management_questions": [
     {
-      "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
+      "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables €281m Nov-2027 green bond.",
       "focus_area": "Maturity Wall",
       "relevance": "Fitch 'CC' flags imminent 2027 refi risk.",
       "conviction_trigger": "Consensual extension or offshore reserve funding."
@@ -376,7 +384,8 @@
       "net_leverage": 3.37,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -389,7 +398,8 @@
       "net_leverage": 3.27,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -402,7 +412,8 @@
       "net_leverage": 3.17,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -415,7 +426,8 @@
       "net_leverage": 3.07,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -428,7 +440,8 @@
       "net_leverage": 3.04,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -441,7 +454,8 @@
       "net_leverage": 2.97,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -454,7 +468,8 @@
       "net_leverage": 2.92,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -467,7 +482,8 @@
       "net_leverage": 2.9,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -480,7 +496,8 @@
       "net_leverage": 2.94,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -493,7 +510,8 @@
       "net_leverage": 3.0,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -506,7 +524,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": 210.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -519,7 +538,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -532,7 +552,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -545,7 +566,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -558,7 +580,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -571,7 +594,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -584,7 +608,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -597,7 +622,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -610,7 +636,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -623,7 +650,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -636,7 +664,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -649,7 +678,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -662,7 +692,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -675,7 +706,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -688,7 +720,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -701,7 +734,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -714,7 +748,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -727,7 +762,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -740,7 +776,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -753,7 +790,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -766,7 +804,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -779,7 +818,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -792,7 +832,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -805,7 +846,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -818,7 +860,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -831,7 +874,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -844,7 +888,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -857,7 +902,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -870,7 +916,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -883,7 +930,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -896,7 +944,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -909,7 +958,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -922,7 +972,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -935,7 +986,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -948,7 +1000,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -961,7 +1014,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -974,7 +1028,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -987,7 +1042,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -1000,7 +1056,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -1013,7 +1070,8 @@
       "net_leverage": 3.02,
       "ebitda": 420.0,
       "fcf": -100.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1026,7 +1084,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1039,7 +1098,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1052,7 +1112,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1065,7 +1126,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1078,7 +1140,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1091,7 +1154,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1104,7 +1168,8 @@
       "net_leverage": null,
       "ebitda": 520.0,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1195,7 +1260,7 @@
   "credit_view": {
     "verdict": {
       "stance": "Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge",
-      "summary": "DTEK Energy (Fitch CCC- / Moody's Caa3) posted FY24 revenue of UAH 57.8bn (~$520m EBITDA) and ~$660m Fitch-projected FY25 EBITDA under raised price caps, though thermal plants suffer ongoing strikes ahead of 2027 Eurobond maturities. Sister unit DTEK Renewables doubled 1H26 EBITDA to $104m but carries CC-rated \u20ac281m Nov-27 green bonds constrained by NBU FX transfer rules.",
+      "summary": "DTEK Energy (Fitch CCC- / Moody's Caa3) posted FY24 revenue of UAH 57.8bn (~$520m EBITDA) and ~$660m Fitch-projected FY25 EBITDA under raised price caps, though thermal plants suffer ongoing strikes ahead of 2027 Eurobond maturities. Sister unit DTEK Renewables doubled 1H26 EBITDA to $104m but carries CC-rated €281m Nov-27 green bonds constrained by NBU FX transfer rules.",
       "target_price": null,
       "current_price": 68.5,
       "ytm": 18.5,
@@ -1207,25 +1272,25 @@
       "Critical domestic Ukrainian energy/power resilience."
     ],
     "negatives": [
-      "DTEK Renewables Fitch 'CC' rating on \u20ac281m green bond maturing November 2027 refinancing risk.",
+      "DTEK Renewables Fitch 'CC' rating on €281m green bond maturing November 2027 refinancing risk.",
       "Ongoing Russian drone/missile strikes on DTEK thermal power & grid assets.",
       "Siloed ring-fencing and NBU capital-control friction."
     ],
     "background": {
       "business_overview": "Ukraine's largest private vertically integrated energy company (thermal power, coal, renewables, O&G, grids).",
-      "asset_perimeter": "DTEK Energy, DTEK Renewables (\u20ac281m 2027 green bond), DTEK Oil & Gas ($425m 2029s), DTEK Grids.",
+      "asset_perimeter": "DTEK Energy, DTEK Renewables (€281m 2027 green bond), DTEK Oil & Gas ($425m 2029s), DTEK Grids.",
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
-      "2026 Debt & Rating Status: DTEK Oil & Gas closed 3-yr restructuring of $425m notes to Dec-29 at 9.875%; DTEK Energy remains 'CCC-' on Dec-27 $753m Eurobond & NBU FX restrictions; DTEK Renewables 'CC' on Nov-27 \u20ac281m green bonds.",
+      "2026 Debt & Rating Status: DTEK Oil & Gas closed 3-yr restructuring of $425m notes to Dec-29 at 9.875%; DTEK Energy remains 'CCC-' on Dec-27 $753m Eurobond & NBU FX restrictions; DTEK Renewables 'CC' on Nov-27 €281m green bonds.",
       "H1 2026 Disclosures: DTEK Energy invested UAH 7.2bn in TPP repair & paid UAH 10.6bn taxes; DTEK Renewables H126 EBITDA jumped +116% YoY to $104m.",
       "H126: DTEK Renewables EBITDA doubled to $104m (78% margin) while DTEK Energy remained CCC-/CC amid thermal strikes.",
-      "2026 Restructuring: DTEK Oil & Gas ($425m NGD Holdings) extended repayments to Dec-2029 at 9.875% coupon; DTEK Renewables affirmed at Fitch 'CC' ahead of \u20ac281m Nov-2027 green bond maturity."
+      "2026 Restructuring: DTEK Oil & Gas ($425m NGD Holdings) extended repayments to Dec-2029 at 9.875% coupon; DTEK Renewables affirmed at Fitch 'CC' ahead of €281m Nov-2027 green bond maturity."
     ],
     "catalysts": [
       {
         "date": "H1 2027",
-        "event": "DTEK Renewables \u20ac281m Nov-2027 Green Bond Refinancing / Extension Launch",
+        "event": "DTEK Renewables €281m Nov-2027 Green Bond Refinancing / Extension Launch",
         "impact": "Critical maturity wall test for DTEK Renewables."
       },
       {
@@ -1237,7 +1302,7 @@
     "last_updated": "2026-12-02",
     "management_questions": [
       {
-        "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
+        "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables €281m Nov-2027 green bond.",
         "focus_area": "Maturity Wall",
         "relevance": "Fitch 'CC' flags imminent 2027 refi risk.",
         "conviction_trigger": "Consensual extension or offshore reserve funding."
@@ -1260,7 +1325,7 @@
       "title": "02-Dec-26 News: DTEK O&G Dec-29 Extension Complete; Dec-27/Nov-27 Maturity Focus",
       "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
       "status": "Current Living View",
-      "summary": "DTEK O&G $425m extended to Dec-29 at 9.875%; Fitch holds DTEK Energy at CCC- ($753m Dec-27) and Renewables at CC (\u20ac281m Nov-27)."
+      "summary": "DTEK O&G $425m extended to Dec-29 at 9.875%; Fitch holds DTEK Energy at CCC- ($753m Dec-27) and Renewables at CC (€281m Nov-27)."
     },
     {
       "date": "2026-12-01",
@@ -1277,7 +1342,7 @@
     },
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 DTEK Energy",
+      "title": "26-Nov-26 Filings Rebuild — DTEK Energy",
       "source": "financials rebuilt 26-Nov-26 from DTEK Energy FY24 LSE Filing, Fitch CCC- Assessment (~$660m FY25 EBITDA) & DTEK Renewables 1H26 Results",
       "status": "Archived / Previous Note Run",
       "summary": "financials rebuilt 26-Nov-26 from DTEK Energy FY24 LSE Filing, Fitch CCC- Assessment (~$660m FY25 EBITDA) & DTEK Renewables 1H26 Results"
@@ -1287,7 +1352,7 @@
       "title": "2026 Debt Update: DTEK O&G Extended to 2029 (9.875%) vs Renewables 'CC' Nov-27 Risk",
       "source": "Fitch / Interfax (2026)",
       "status": "Q3/9M 2026 Credit Update",
-      "summary": "DTEK O&G restructured $425m bond to Dec-2029 (9.875%); DTEK Renewables remains Fitch 'CC' on \u20ac281m Nov-2027 green bond refi risk."
+      "summary": "DTEK O&G restructured $425m bond to Dec-2029 (9.875%); DTEK Renewables remains Fitch 'CC' on €281m Nov-2027 green bond refi risk."
     }
   ]
 }

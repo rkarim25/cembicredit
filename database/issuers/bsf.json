@@ -16,7 +16,7 @@
     "model_file": "Banque_Saudi_Fransi_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6810db83fcb3605d5ba36",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Banque_Saudi_Fransi_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-02",
     "model_type": "bank",
     "financials_currency": "SAR",
     "provenance": "financials built 27-Nov-26 from BSF FY24/FY25 Annual Reports & 9M26 Tadawul Statements; quotes await [BBG]"
@@ -39,31 +39,42 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "BSF FY25 Audited Statements (Tadawul), read 27-Nov-26",
-      "assets": 309010.0,
-      "loans": 214890.0,
-      "deposits": 195220.0,
+      "source": "Banque Saudi Fransi Condensed Interim FS Q3 2026 (Audited Dec-25 Comparative BS & Note 22, SAR m)",
+      "assets": 309005.8,
+      "loans": 214891.3,
+      "deposits": 195219.1,
       "net_profit": 5353.0,
       "observations": {
         "notes": "FY25 assets SAR 309.01bn (+5.5%), net loans SAR 214.89bn, deposits SAR 195.22bn (+5.5%), net profit SAR 5,353m (+17.8%), impairments -16% YoY."
-      }
+      },
+      "equity": 50659.4,
+      "cet1_pct": 16.2,
+      "car_pct": 21.38,
+      "npl_pct": 0.97,
+      "ldr_pct": 110.1
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "SAR",
-      "source": "BSF 9M26 Earnings Release (Tadawul / IR), read 27-Nov-26",
-      "assets": 338600.0,
-      "loans": 230400.0,
-      "deposits": 203200.0,
+      "source": "Banque Saudi Fransi Unaudited 9M 2026 Condensed Interim Consolidated FS (30-Sep-26, pp.1-36)",
+      "assets": 338643.0,
+      "loans": 230398.8,
+      "deposits": 203227.4,
       "nii": 6863.1,
       "net_profit": 4376.6,
-      "cet1_pct": 15.3,
-      "car_pct": 20.2,
+      "cet1_pct": 15.25,
+      "car_pct": 20.19,
       "npl_pct": 0.95,
       "observations": {
         "notes": "9M26 assets SAR 338.6bn (+10% YTD), loans SAR 230.4bn (+7% YTD), deposits SAR 203.2bn, NSCI SAR 6,863.1m (+6.0% YoY), net profit SAR 4,376.6m (+6.9% YoY), CET1 15.3%, Tier-1 18.1%, CAR 20.2%, NPL 0.95% (165.3% coverage)."
-      }
+      },
+      "total_operating_income": 8419.0,
+      "ppop": 5645.9,
+      "provisions": 784.0,
+      "equity": 50406.1,
+      "nim_pct": 3.01,
+      "ldr_pct": 113.4
     }
   ],
   "capital_structure_tranches": [
@@ -207,7 +218,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Banque Saudi Fransi (BSF) \u2014 Verified Filings & Credit Profile",
+      "title": "Banque Saudi Fransi (BSF) — Verified Filings & Credit Profile",
       "source": "financials built 27-Nov-26 from BSF FY24/FY25 Annual Reports & 9M26 Tadawul Statements; quotes await [BBG]",
       "summary": "9M26 assets SAR 338.6bn, net profit SAR 4,376.6m, CET1 15.3%, CAR 20.2%, NPL 0.95% (165.3% cov)."
     }
@@ -224,7 +235,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -237,7 +249,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -250,7 +263,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -263,7 +277,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -276,7 +291,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -289,12 +305,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "supplementary_data": {
     "tier1_pct": 18.1,
-    "npl_coverage_pct": 165.3
+    "npl_coverage_pct": 165.3,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": {
@@ -336,6 +354,7 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Saudi Central Bank (SAMA) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Saudi Central Bank (SAMA) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
   }
 }

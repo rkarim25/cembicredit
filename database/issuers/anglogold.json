@@ -16,7 +16,7 @@
     "model_file": "AngloGold_Ashanti_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-816e-97c8-f51a85d14f86",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AngloGold_Ashanti_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from AngloGold Ashanti FY24/FY25 SEC 20-F & Q3 2026 Financial Results (Nov-26); quotes await [BBG]",
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "AngloGold Ashanti FY2024 Audited SEC Form 20-F, read 25-Nov-26",
+      "source": "AngloGold Ashanti plc FY2024 Form 20-F XBRL (SEC EDGAR)",
       "revenue": 5790.0,
       "ebitda": 2747.0,
       "reported_ebitda": 2747.0,
@@ -38,13 +38,16 @@
       "observations": {
         "notes": "FY24 product sales $5.79bn, adj EBITDA $2,747m, adj net debt $567m (total net debt $728m)."
       },
-      "calculated_ebitda": 2747.0
+      "calculated_ebitda": 2747.0,
+      "net_profit": 1049.0,
+      "cfo": 1968.0,
+      "cash": 1425.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "AngloGold Ashanti FY2025 Audited SEC Form 20-F, read 25-Nov-26",
+      "source": "AngloGold Ashanti plc FY2025 Form 20-F XBRL (SEC EDGAR)",
       "revenue": 9890.0,
       "ebitda": 6290.0,
       "reported_ebitda": 6290.0,
@@ -54,20 +57,61 @@
       "observations": {
         "notes": "FY25 product sales $9.89bn, record adj EBITDA $6.29bn (+129% YoY), shifted to $879m adjusted net cash (-0.14x net leverage)."
       },
-      "calculated_ebitda": 6290.0
+      "calculated_ebitda": 6290.0,
+      "net_profit": 3174.0,
+      "cfo": 4784.0,
+      "cash": 2905.0
     },
     {
       "period": "Q326",
       "is_audited": false,
       "currency": "USD",
-      "source": "AngloGold Ashanti Q3 2026 NYSE/SEC Filing (Nov-26)",
+      "source": "AngloGold Ashanti plc Q3 2026 Form 6-K Earnings Release (05-Nov-26)",
       "net_profit": 787.0,
-      "observations": "Q326 EBITDA $1,568m (+12% YoY); FCF $722m; net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m).",
+      "observations": "Q326 EBITDA $1,568m (+12% YoY); FCF $722m (IFRS CFO $1,380m less $161m NCI distributions less $497m capex per Form 6-K Note F); net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m).",
       "calculated_ebitda": 1568.0,
       "reported_ebitda": 1568.0,
       "ebitda": 1568.0,
       "fcf": 722.0,
-      "net_debt": -1256.0
+      "net_debt": -1256.0,
+      "revenue": 2619.0,
+      "cfo": 1380.0,
+      "capex": 497.0,
+      "cash_interest": 20.0,
+      "tax_expense": 177.0,
+      "cash": 3060.0,
+      "fcf_bridge": {
+        "cfo": 1380.0,
+        "jv_loan_repayments": 0.0,
+        "distributions_to_nci": 161.0,
+        "operating_cash_flow_non_gaap": 1219.0,
+        "capex": 497.0,
+        "fcf": 722.0,
+        "note": "SEC Form 6-K Note F (05-Nov-26): IFRS CFO $1,380m less $161m distributions to non-controlling interests = $1,219m Non-GAAP operating cash flow, less $497m capex = $722m Free Cash Flow."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "AngloGold Ashanti plc Q3/9M 2026 Form 6-K Earnings Release (05-Nov-26)",
+      "revenue": 8959.0,
+      "cfo": 4521.0,
+      "capex": 1412.0,
+      "cash_interest": 90.0,
+      "tax_expense": 1022.0,
+      "fcf": 2617.0,
+      "cash": 3060.0,
+      "fcf_bridge": {
+        "cfo": 4521.0,
+        "jv_loan_repayments": 66.0,
+        "distributions_to_nci": 558.0,
+        "operating_cash_flow_non_gaap": 4029.0,
+        "capex": 1412.0,
+        "fcf": 2617.0,
+        "note": "SEC Form 6-K Note F (05-Nov-26): IFRS CFO $4,521m + $66m JV loan repayments less $558m distributions to non-controlling interests = $4,029m Non-GAAP operating cash flow, less $1,412m capex = $2,617m Free Cash Flow (headline summary rounds to $2.6bn)."
+      },
+      "observations": "9M26 Non-GAAP FCF $2,617m (headline rounds to $2.6bn): IFRS CFO $4,521m + $66m JV loan repayments - $558m NCI distributions = $4,029m operating cash flow - $1,412m capex (Form 6-K Note F)."
     }
   ],
   "capital_structure_tranches": [
@@ -246,7 +290,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -259,7 +304,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -272,7 +318,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -285,7 +332,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -298,7 +346,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -311,7 +360,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -324,7 +374,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -337,7 +388,8 @@
       "net_leverage": 0.21,
       "ebitda": 2747.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -359,7 +411,7 @@
     },
     {
       "date": "2026-11-25",
-      "title": "AngloGold Ashanti \u2014 Verified Filings & Credit Profile",
+      "title": "AngloGold Ashanti — Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from AngloGold Ashanti FY24/FY25 SEC 20-F & Q3 2026 Financial Results (Nov-26); quotes await [BBG]",
       "summary": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x)."
     }
@@ -405,6 +457,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

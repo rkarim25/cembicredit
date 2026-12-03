@@ -33,18 +33,28 @@
     },
     "cognitive_credit": {
       "file": "cognitive-credit-transoil-financials-23-Sep-2026.xlsx",
-      "ingested": "2026-10-08",
+      "ingested": "2026-12-02",
       "archive": "aragvi_cognitive_credit.json",
       "currency": "USD"
     },
-    "provenance": "financials reconciled to the Cognitive Credit workbook (USD); 0 unsourced legacy rows removed",
-    "financials_currency": "USD"
+    "provenance": "financials reconciled to the Cognitive Credit workbook (USD); 12 CC periods + 0 IR interim rows",
+    "financials_currency": "USD",
+    "latest_audited_period": "2025A",
+    "net_leverage_latest_audited": 4.52,
+    "net_leverage_2025a": 4.52,
+    "fcf_latest_audited": -134.1,
+    "fcf_2025a": -134.1,
+    "ltm_revenue": 2256.6,
+    "ltm_ebitda": 207.9,
+    "ltm_net_debt": 1167.0,
+    "ltm_fcf": -174.6,
+    "current_net_leverage": 5.61
   },
   "financials_multi_year": [
     {
       "period": "2016A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY16",
       "revenue": 303.2,
@@ -52,32 +62,27 @@
       "gross_debt": 225.5,
       "net_debt": 220.4,
       "cash": 5.176,
-      "capex": -8.002,
-      "fcf": 8.1,
-      "cash_interest": 24.3,
+      "cfo": 16.1,
+      "capex": 8.002,
+      "fcf": 8.093,
+      "cash_interest": 24.9,
+      "tax_expense": 0.0,
+      "change_in_working_capital": 12.9,
+      "net_profit": 0.631,
+      "total_assets": 493.8,
+      "total_equity": 203.5,
       "net_leverage_cc": 6.473,
       "gross_leverage_cc": 6.625,
       "ebitda": 34.0,
       "ebitda_margin_pct": 11.2,
       "net_leverage": 6.48,
       "interest_coverage": 1.4,
-      "change_in_working_capital": 9.6,
-      "tax_expense": 0.0,
-      "fcf_conversion_pct": 23.8,
-      "fcf_bridge": {
-        "calculated_ebitda": 34.0,
-        "capex": -8.002,
-        "cash_interest": 24.3,
-        "change_in_working_capital": 9.6,
-        "tax": 0.0,
-        "fcf": 8.1,
-        "formula_check": "34.0 - -8.0 - 24.3 - (9.6) - 0.0 = 8.1"
-      }
+      "fcf_conversion_pct": 23.8
     },
     {
       "period": "2017A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY17",
       "revenue": 349.5,
@@ -85,32 +90,27 @@
       "gross_debt": 251.2,
       "net_debt": 242.6,
       "cash": 8.649,
-      "capex": -10.5,
-      "fcf": 2.3,
-      "cash_interest": 22.2,
+      "cfo": 12.8,
+      "capex": 10.5,
+      "fcf": 2.318,
+      "cash_interest": 22.5,
+      "tax_expense": 0.0,
+      "change_in_working_capital": -13.6,
+      "net_profit": 10.9,
+      "total_assets": 535.3,
+      "total_equity": 216.9,
       "net_leverage_cc": 5.446,
       "gross_leverage_cc": 5.64,
       "ebitda": 44.5,
       "ebitda_margin_pct": 12.7,
       "net_leverage": 5.45,
       "interest_coverage": 2.0,
-      "change_in_working_capital": 29.2,
-      "tax_expense": 1.3,
-      "fcf_conversion_pct": 5.2,
-      "fcf_bridge": {
-        "calculated_ebitda": 44.5,
-        "capex": -10.5,
-        "cash_interest": 22.2,
-        "change_in_working_capital": 29.2,
-        "tax": 1.3,
-        "fcf": 2.3,
-        "formula_check": "44.5 - -10.5 - 22.2 - (29.2) - 1.3 = 2.3"
-      }
+      "fcf_conversion_pct": 5.2
     },
     {
       "period": "2018A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY18",
       "revenue": 458.0,
@@ -118,32 +118,27 @@
       "gross_debt": 233.2,
       "net_debt": 207.0,
       "cash": 26.2,
-      "capex": -6.847,
-      "fcf": 2.7,
-      "cash_interest": 25.1,
+      "cfo": 9.55,
+      "capex": 6.847,
+      "fcf": 2.703,
+      "cash_interest": 25.2,
+      "tax_expense": 0.0,
+      "change_in_working_capital": -25.3,
+      "net_profit": 26.1,
+      "total_assets": 525.5,
+      "total_equity": 243.0,
       "net_leverage_cc": 3.432,
       "gross_leverage_cc": 3.866,
       "ebitda": 60.3,
       "ebitda_margin_pct": 13.2,
       "net_leverage": 3.43,
       "interest_coverage": 2.4,
-      "change_in_working_capital": 36.7,
-      "tax_expense": 2.6,
-      "fcf_conversion_pct": 4.5,
-      "fcf_bridge": {
-        "calculated_ebitda": 60.3,
-        "capex": -6.847,
-        "cash_interest": 25.1,
-        "change_in_working_capital": 36.7,
-        "tax": 2.6,
-        "fcf": 2.7,
-        "formula_check": "60.3 - -6.8 - 25.1 - (36.7) - 2.6 = 2.7"
-      }
+      "fcf_conversion_pct": 4.5
     },
     {
       "period": "2019A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY19",
       "revenue": 552.3,
@@ -151,32 +146,27 @@
       "gross_debt": 390.9,
       "net_debt": 315.6,
       "cash": 75.3,
-      "capex": -5.023,
+      "cfo": -56.7,
+      "capex": 5.023,
       "fcf": -88.5,
-      "cash_interest": 27.2,
+      "cash_interest": 26.8,
+      "tax_expense": 0.0,
+      "change_in_working_capital": -130.2,
+      "net_profit": 34.4,
+      "total_assets": 719.3,
+      "total_equity": 286.4,
       "net_leverage_cc": 3.995,
       "gross_leverage_cc": 4.947,
       "ebitda": 79.0,
       "ebitda_margin_pct": 14.3,
       "net_leverage": 3.99,
       "interest_coverage": 2.9,
-      "change_in_working_capital": 141.1,
-      "tax_expense": 4.2,
-      "fcf_conversion_pct": -112.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 79.0,
-        "capex": -5.023,
-        "cash_interest": 27.2,
-        "change_in_working_capital": 141.1,
-        "tax": 4.2,
-        "fcf": -88.5,
-        "formula_check": "79.0 - -5.0 - 27.2 - (141.1) - 4.2 = -88.5"
-      }
+      "fcf_conversion_pct": -112.0
     },
     {
       "period": "2020A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY20",
       "revenue": 814.5,
@@ -184,32 +174,27 @@
       "gross_debt": 463.3,
       "net_debt": 403.3,
       "cash": 60.0,
-      "capex": -21.7,
+      "cfo": -14.4,
+      "capex": 21.7,
       "fcf": -76.2,
-      "cash_interest": 38.2,
+      "cash_interest": 37.9,
+      "tax_expense": 0.029,
+      "change_in_working_capital": -110.3,
+      "net_profit": 39.6,
+      "total_assets": 859.9,
+      "total_equity": 332.1,
       "net_leverage_cc": 4.222,
       "gross_leverage_cc": 4.851,
       "ebitda": 95.5,
       "ebitda_margin_pct": 11.7,
       "net_leverage": 4.22,
       "interest_coverage": 2.5,
-      "change_in_working_capital": 150.9,
-      "tax_expense": 4.3,
-      "fcf_conversion_pct": -79.8,
-      "fcf_bridge": {
-        "calculated_ebitda": 95.5,
-        "capex": -21.7,
-        "cash_interest": 38.2,
-        "change_in_working_capital": 150.9,
-        "tax": 4.3,
-        "fcf": -76.2,
-        "formula_check": "95.5 - -21.7 - 38.2 - (150.9) - 4.3 = -76.2"
-      }
+      "fcf_conversion_pct": -79.8
     },
     {
       "period": "2021A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY21",
       "revenue": 1357.3,
@@ -217,32 +202,27 @@
       "gross_debt": 673.9,
       "net_debt": 606.6,
       "cash": 67.3,
-      "capex": -18.0,
+      "cfo": -27.6,
+      "capex": 18.0,
       "fcf": -139.8,
-      "cash_interest": 91.3,
+      "cash_interest": 92.7,
+      "tax_expense": 7.078,
+      "change_in_working_capital": -158.2,
+      "net_profit": 13.9,
+      "total_assets": 1156.2,
+      "total_equity": 382.1,
       "net_leverage_cc": 4.428,
       "gross_leverage_cc": 4.92,
       "ebitda": 137.0,
       "ebitda_margin_pct": 10.1,
       "net_leverage": 4.43,
       "interest_coverage": 1.5,
-      "change_in_working_capital": 202.8,
-      "tax_expense": 0.7,
-      "fcf_conversion_pct": -102.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 137.0,
-        "capex": -18.0,
-        "cash_interest": 91.3,
-        "change_in_working_capital": 202.8,
-        "tax": 0.7,
-        "fcf": -139.8,
-        "formula_check": "137.0 - -18.0 - 91.3 - (202.8) - 0.7 = -139.8"
-      }
+      "fcf_conversion_pct": -102.0
     },
     {
       "period": "2022A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY22",
       "revenue": 2675.2,
@@ -251,34 +231,29 @@
       "gross_debt": 787.9,
       "net_debt": 709.1,
       "cash": 78.9,
-      "capex": -13.4,
+      "cfo": 22.8,
+      "capex": 13.4,
       "fcf": -53.7,
-      "cash_interest": 63.9,
+      "cash_interest": 61.9,
+      "tax_expense": 14.8,
+      "change_in_working_capital": -213.2,
+      "net_profit": 148.3,
+      "total_assets": 1432.4,
+      "total_equity": 523.3,
       "net_leverage_cc": 2.936,
       "gross_leverage_cc": 3.262,
       "ebitda": 241.5,
       "ebitda_margin_pct": 9.0,
       "net_leverage": 2.94,
       "interest_coverage": 3.9,
+      "fcf_conversion_pct": -22.2,
       "ebitda_reconciliation_variance": -7.8,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 235.9,
-      "tax_expense": 16.6,
-      "fcf_conversion_pct": -21.5,
-      "fcf_bridge": {
-        "calculated_ebitda": 249.3,
-        "capex": -13.4,
-        "cash_interest": 63.9,
-        "change_in_working_capital": 235.9,
-        "tax": 16.6,
-        "fcf": -53.7,
-        "formula_check": "249.3 - -13.4 - 63.9 - (235.9) - 16.6 = -53.7"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2023A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY23",
       "revenue": 2134.3,
@@ -287,34 +262,29 @@
       "gross_debt": 747.3,
       "net_debt": 679.5,
       "cash": 67.8,
-      "capex": -40.3,
+      "cfo": 207.6,
+      "capex": 40.3,
       "fcf": 96.3,
-      "cash_interest": 71.4,
+      "cash_interest": 69.7,
+      "tax_expense": 19.5,
+      "change_in_working_capital": 38.4,
+      "net_profit": 73.4,
+      "total_assets": 1558.0,
+      "total_equity": 636.3,
       "net_leverage_cc": 3.687,
       "gross_leverage_cc": 4.055,
       "ebitda": 184.3,
       "ebitda_margin_pct": 8.6,
       "net_leverage": 3.69,
       "interest_coverage": 2.6,
+      "fcf_conversion_pct": 52.3,
       "ebitda_reconciliation_variance": -1.4,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 49.5,
-      "tax_expense": 8.8,
-      "fcf_conversion_pct": 51.9,
-      "fcf_bridge": {
-        "calculated_ebitda": 185.7,
-        "capex": -40.3,
-        "cash_interest": 71.4,
-        "change_in_working_capital": 49.5,
-        "tax": 8.8,
-        "fcf": 96.3,
-        "formula_check": "185.7 - -40.3 - 71.4 - (49.5) - 8.8 = 96.3"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2024A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY24",
       "revenue": 2309.7,
@@ -323,34 +293,29 @@
       "gross_debt": 871.3,
       "net_debt": 737.1,
       "cash": 134.2,
-      "capex": -22.4,
+      "cfo": 58.5,
+      "capex": 22.4,
       "fcf": -52.2,
-      "cash_interest": 88.5,
+      "cash_interest": 86.9,
+      "tax_expense": 14.2,
+      "change_in_working_capital": -120.6,
+      "net_profit": 67.6,
+      "total_assets": 1757.3,
+      "total_equity": 700.6,
       "net_leverage_cc": 3.469,
       "gross_leverage_cc": 4.101,
       "ebitda": 212.5,
       "ebitda_margin_pct": 9.2,
       "net_leverage": 3.47,
       "interest_coverage": 2.4,
-      "ebitda_reconciliation_variance": 0.0,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 189.6,
-      "tax_expense": 9.0,
       "fcf_conversion_pct": -24.6,
-      "fcf_bridge": {
-        "calculated_ebitda": 212.5,
-        "capex": -22.4,
-        "cash_interest": 88.5,
-        "change_in_working_capital": 189.6,
-        "tax": 9.0,
-        "fcf": -52.2,
-        "formula_check": "212.5 - -22.4 - 88.5 - (189.6) - 9.0 = -52.2"
-      }
+      "ebitda_reconciliation_variance": 0.0,
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2025A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY25",
       "revenue": 2174.9,
@@ -358,34 +323,83 @@
       "gross_debt": 1117.5,
       "net_debt": 958.6,
       "cash": 158.9,
-      "capex": -25.3,
+      "cfo": -20.2,
+      "capex": 25.3,
       "fcf": -134.1,
-      "cash_interest": 84.8,
+      "cash_interest": 85.3,
+      "tax_expense": 23.3,
+      "change_in_working_capital": -218.1,
+      "net_profit": 53.9,
+      "total_assets": 2052.9,
+      "total_equity": 761.9,
       "net_leverage_cc": 4.52,
       "gross_leverage_cc": 5.269,
       "ebitda": 212.1,
       "ebitda_margin_pct": 9.8,
       "net_leverage": 4.52,
       "interest_coverage": 2.5,
-      "change_in_working_capital": 277.1,
-      "tax_expense": 9.6,
-      "fcf_conversion_pct": -63.2,
-      "fcf_bridge": {
-        "calculated_ebitda": 212.1,
-        "capex": -25.3,
-        "cash_interest": 84.8,
-        "change_in_working_capital": 277.1,
-        "tax": 9.6,
-        "fcf": -134.1,
-        "formula_check": "212.1 - -25.3 - 84.8 - (277.1) - 9.6 = -134.1"
-      }
+      "fcf_conversion_pct": -63.2
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Jun year-end), ingested 2026-12-02",
+      "currency": "USD",
+      "revenue": 1213.0,
+      "calculated_ebitda": 118.8,
+      "gross_debt": 1361.8,
+      "net_debt": 1167.0,
+      "cash": 194.8,
+      "cfo": -116.3,
+      "capex": 31.7,
+      "fcf": -212.6,
+      "cash_interest": 63.9,
+      "tax_expense": 0.0,
+      "change_in_working_capital": -226.1,
+      "net_profit": 24.7,
+      "total_assets": 2366.2,
+      "total_equity": 792.0,
+      "net_leverage_cc": 5.612,
+      "gross_leverage_cc": 6.549,
+      "ebitda": 118.8,
+      "ebitda_margin_pct": 9.8,
+      "interest_coverage": 1.9,
+      "fcf_conversion_pct": -179.0
+    },
+    {
+      "period": "LTM_1H26",
+      "is_audited": false,
+      "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Rolling LTM' ($mm, Jun year-end), ingested 2026-12-02",
+      "currency": "USD",
+      "revenue": 2256.6,
+      "calculated_ebitda": 207.9,
+      "gross_debt": 1361.8,
+      "net_debt": 1167.0,
+      "cash": 194.8,
+      "cfo": -37.0,
+      "capex": 37.1,
+      "fcf": -174.6,
+      "cash_interest": 97.2,
+      "tax_expense": 23.3,
+      "change_in_working_capital": -221.0,
+      "net_profit": 45.8,
+      "total_assets": 2366.2,
+      "total_equity": 792.0,
+      "net_leverage_cc": 5.612,
+      "gross_leverage_cc": 6.549,
+      "ebitda": 207.9,
+      "ebitda_margin_pct": 9.2,
+      "net_leverage": 5.61,
+      "interest_coverage": 2.1,
+      "fcf_conversion_pct": -84.0
     }
   ],
   "supplementary_data": {
     "hard_currency_revenue_pct": 68.0,
     "concession_life_years": 27.0,
     "contracted_backlog_usd_m": 3045.0,
-    "utilization_rate_pct": 84.0
+    "utilization_rate_pct": 84.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 50.5,
@@ -608,7 +622,7 @@
       "sector": "Consumer",
       "topic": "Nov-26 Consent Mechanics (30-Nov Deadline, 0.75% Fee)",
       "source": "Fitch (23-Nov-26) & S&P Global Ratings",
-      "note": "Missed 20-Nov \u20ac450m coupon (10d grace to 30-Nov) + 26-Nov $300m coupon; defer ~$44m to Mar-27 w/ 0.75% fee; Fitch C / S&P CCC-."
+      "note": "Missed 20-Nov €450m coupon (10d grace to 30-Nov) + 26-Nov $300m coupon; defer ~$44m to Mar-27 w/ 0.75% fee; Fitch C / S&P CCC-."
     },
     {
       "issuer_id": "aragvi",
@@ -644,7 +658,7 @@
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "Aragvi / Trans-Oil FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-    "reporting_currency": "USD / Local Currency",
+    "reporting_currency": "USD",
     "management_guidance_targets": {
       "sales_growth_target": "+10.0% - 15.0% YoY revenue expansion",
       "ebitda_margin_target": "11.0% - 13.0%",
@@ -672,7 +686,9 @@
     "quarterly_cadence_and_highlights": {
       "recent_quarterly_run_rate": "Resilient double-digit top-line momentum with stable gross margins",
       "next_earnings_event": "Q2 / 1H Financial Performance & Capital Allocation Presentation"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -745,7 +761,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -777,7 +795,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -876,7 +895,8 @@
       "net_leverage": 2.98,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -889,7 +909,8 @@
       "net_leverage": 2.88,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -902,7 +923,8 @@
       "net_leverage": 2.78,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -915,7 +937,8 @@
       "net_leverage": 2.68,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -928,7 +951,8 @@
       "net_leverage": 2.65,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -941,7 +965,8 @@
       "net_leverage": 2.58,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -954,7 +979,8 @@
       "net_leverage": 2.53,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -967,7 +993,8 @@
       "net_leverage": 2.51,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -980,7 +1007,8 @@
       "net_leverage": 2.55,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -993,7 +1021,8 @@
       "net_leverage": 2.61,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -1006,7 +1035,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -1019,7 +1049,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -1032,7 +1063,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -1045,7 +1077,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -1058,7 +1091,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -1071,7 +1105,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -1084,7 +1119,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -1097,7 +1133,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -1110,7 +1147,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -1123,7 +1161,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -1136,7 +1175,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -1149,7 +1189,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -1162,7 +1203,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -1175,7 +1217,8 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -1188,7 +1231,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -1201,7 +1245,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -1214,7 +1259,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -1227,7 +1273,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -1240,7 +1287,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -1253,7 +1301,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -1266,7 +1315,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -1279,7 +1329,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -1292,7 +1343,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -1305,7 +1357,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -1318,7 +1371,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -1331,7 +1385,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -1344,7 +1399,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -1357,7 +1413,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -1370,7 +1427,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -1383,7 +1441,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -1396,7 +1455,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -1409,7 +1469,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -1422,7 +1483,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -1435,7 +1497,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -1448,7 +1511,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -1461,7 +1525,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -1474,7 +1539,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -1487,7 +1553,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -1500,7 +1567,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -1513,7 +1581,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1526,7 +1595,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1539,7 +1609,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1552,7 +1623,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1565,7 +1637,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1578,7 +1651,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1591,7 +1665,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1604,7 +1679,8 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1792,10 +1868,10 @@
     },
     "recent_drivers": [
       "Late-Nov/Dec-26 Revised Consent Terms: Shortened coupon deferral target from March to February 2027, added $1.342bn debt cap, dividend halt, shareholder loan subordination, interest on deferred coupons, rolling 3-month cash flows from mid-Dec; consent deadline extended to 07-Dec-26.",
-      "29 Nov 2026 \u2014 Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
-      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
-      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
-      "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD).",
+      "29 Nov 2026 — Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
+      "Nov 2026 — Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
+      "Nov 2026 — Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
+      "20-26 Nov 26: Missed 20-Nov coupon on €450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD).",
       "Nov-26: Launched consent solicitation to defer ~$44m coupons to Mar-27 after missing payment; S&P cut to CCC-, Fitch to C.",
       "Nov 2026: S&P downgraded Aragvi to B- with Negative outlook citing weakened cash flow, ~$165M EBITDA vs ~$148M financing charges, and covenant waivers.",
       "PXF Extension: Seeking extension of $247M pre-export working capital facility toward Jun-27 while lining up a $400M RCF for 2027.",
@@ -1859,9 +1935,9 @@
     },
     {
       "date": "2026-11-28",
-      "title": "20-30 Nov 26 Grace Period & Consent Mechanics (0.75% Fee, \u20ac450m/29 & $300m/31)",
+      "title": "20-30 Nov 26 Grace Period & Consent Mechanics (0.75% Fee, €450m/29 & $300m/31)",
       "source": "Fitch (23-Nov-26) & S&P Global Ratings",
-      "summary": "Missed 20-Nov-26 coupon on \u20ac450m 11.125% Nov-29s (grace expires 30-Nov) + 26-Nov coupon on $300m 12.75% May-31s; 0.75% fee to defer ~$44m to Mar-27; Fitch C (RD watch), S&P CCC- (SD watch)."
+      "summary": "Missed 20-Nov-26 coupon on €450m 11.125% Nov-29s (grace expires 30-Nov) + 26-Nov coupon on $300m 12.75% May-31s; 0.75% fee to defer ~$44m to Mar-27; Fitch C (RD watch), S&P CCC- (SD watch)."
     },
     {
       "date": "2026-11-26",

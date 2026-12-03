@@ -1,9 +1,9 @@
 {
   "source_file": "cognitive-credit-aviasolutions-financials-07-Oct-2026.xlsx",
-  "parsed_at": "2026-10-08T06:44:08.312610",
+  "parsed_at": "2026-12-02T21:46:51.343615",
   "sheets": {
     "Annual and Quarterly": {
-      "currency_unit": "\u20acmm, Dec year-end",
+      "currency_unit": "€mm, Dec year-end",
       "periods": [
         "FY18",
         "FY19",
@@ -49,6 +49,7 @@
       ],
       "row_count": 308,
       "formula_count": 5615,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -969,7 +970,7 @@
         {
           "row_index": 15,
           "category": "Income Statement",
-          "label": "Finance costs \u2013 net",
+          "label": "Finance costs – net",
           "values": {
             "FY18": -1.895,
             "FY19": -6.898,
@@ -17719,7 +17720,7 @@
       ]
     },
     "Quarterly YTD": {
-      "currency_unit": "\u20acmm, Dec year-end",
+      "currency_unit": "€mm, Dec year-end",
       "periods": [
         "FY18",
         "1Q19",
@@ -17753,8 +17754,9 @@
         "1Q26",
         "1H26"
       ],
-      "row_count": 287,
-      "formula_count": 3097,
+      "row_count": 308,
+      "formula_count": 3153,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -18259,7 +18261,7 @@
         {
           "row_index": 15,
           "category": "Income Statement",
-          "label": "Finance costs \u2013 net",
+          "label": "Finance costs – net",
           "values": {
             "FY18": -1.895,
             "1Q19": -1.152,
@@ -25544,8 +25546,27 @@
           }
         },
         {
+          "row_index": 179,
+          "category": "Debt Note",
+          "label": "Adjusted Gross Leverage",
+          "values": {
+            "FY21": 3.093,
+            "FY22": 2.491,
+            "FY23": 3.114,
+            "FY24": 5.263,
+            "FY25": 2.88
+          },
+          "formulas": {
+            "FY21": "=IF(N187<=0,\"NM\",N177/N187)",
+            "FY22": "=IF(R187<=0,\"NM\",R177/R187)",
+            "FY23": "=IF(V187<=0,\"NM\",V177/V187)",
+            "FY24": "=IF(Z187<=0,\"NM\",Z177/Z187)",
+            "FY25": "=IF(AD187<=0,\"NM\",AD177/AD187)"
+          }
+        },
+        {
           "row_index": 180,
-          "category": "Adjusted Gross Leverage",
+          "category": "Debt Note",
           "label": "Total Net Debt",
           "values": {
             "FY18": 43.381,
@@ -25610,7 +25631,7 @@
         },
         {
           "row_index": 181,
-          "category": "Adjusted Gross Leverage",
+          "category": "Debt Note",
           "label": "Net Leverage",
           "values": {
             "FY18": 1.714,
@@ -25671,6 +25692,25 @@
             "FY25": "=IF(AD186<=0,\"NM\",AD180/AD186)",
             "1Q26": "='Rolling LTM'!AE181",
             "1H26": "='Rolling LTM'!AF181"
+          }
+        },
+        {
+          "row_index": 182,
+          "category": "Debt Note",
+          "label": "Adjusted Net Leverage",
+          "values": {
+            "FY21": 1.696,
+            "FY22": 1.364,
+            "FY23": 2.602,
+            "FY24": 4.691,
+            "FY25": 2.536
+          },
+          "formulas": {
+            "FY21": "=IF(N187<=0,\"NM\",N180/N187)",
+            "FY22": "=IF(R187<=0,\"NM\",R180/R187)",
+            "FY23": "=IF(V187<=0,\"NM\",V180/V187)",
+            "FY24": "=IF(Z187<=0,\"NM\",Z180/Z187)",
+            "FY25": "=IF(AD187<=0,\"NM\",AD180/AD187)"
           }
         },
         {
@@ -25784,8 +25824,59 @@
           }
         },
         {
+          "row_index": 187,
+          "category": "EBITDA Analysis",
+          "label": "Company Reported Adjusted EBITDA",
+          "values": {
+            "FY21": 155.084,
+            "FY22": 288.175,
+            "FY23": 392.111,
+            "FY24": 322.876,
+            "FY25": 360.757
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 188,
+          "category": "EBITDA Analysis",
+          "label": "Implied Adjustments to Derived EBITDA",
+          "values": {
+            "FY21": -17.376,
+            "FY22": -14.469,
+            "FY23": -11.048,
+            "FY24": -199.062,
+            "FY25": -88.3
+          },
+          "formulas": {
+            "FY21": "=N187-N185",
+            "FY22": "=R187-R185",
+            "FY23": "=V187-V185",
+            "FY24": "=Z187-Z185",
+            "FY25": "=AD187-AD185"
+          }
+        },
+        {
+          "row_index": 189,
+          "category": "EBITDA Analysis",
+          "label": "Adjustments / Derived EBITDA",
+          "values": {
+            "FY21": -0.101,
+            "FY22": -0.048,
+            "FY23": -0.027,
+            "FY24": -0.381,
+            "FY25": -0.197
+          },
+          "formulas": {
+            "FY21": "=IF(N188=0,0,IF(N185<=0,\"NM\",N188/N185))",
+            "FY22": "=IF(R188=0,0,IF(R185<=0,\"NM\",R188/R185))",
+            "FY23": "=IF(V188=0,0,IF(V185<=0,\"NM\",V188/V185))",
+            "FY24": "=IF(Z188=0,0,IF(Z185<=0,\"NM\",Z188/Z185))",
+            "FY25": "=IF(AD188=0,0,IF(AD185<=0,\"NM\",AD188/AD185))"
+          }
+        },
+        {
           "row_index": 190,
-          "category": "Adjustments / Derived EBITDA",
+          "category": "EBITDA Analysis",
           "label": "Derived EBITDA / Company Reported EBITDA",
           "values": {
             "1H19": 0.172,
@@ -26824,8 +26915,53 @@
           "formulas": {}
         },
         {
+          "row_index": 236,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Logistics and Distribution (Adjusted EBITDA)",
+          "values": {
+            "FY21": 127.998,
+            "FY22": 232.063,
+            "FY23": 330.076,
+            "FY24": 228.78,
+            "FY25": 266.88
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 237,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Support Services (Adjusted EBITDA)",
+          "values": {
+            "FY21": 18.858,
+            "FY22": 42.531,
+            "FY23": 77.596,
+            "FY24": 99.306,
+            "FY25": 95.697
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 238,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Company Reported Adjusted EBITDA by Segment",
+          "values": {
+            "FY21": 146.856,
+            "FY22": 274.594,
+            "FY23": 407.672,
+            "FY24": 328.086,
+            "FY25": 362.577
+          },
+          "formulas": {
+            "FY21": "=SUM(N236:N237)",
+            "FY22": "=SUM(R236:R237)",
+            "FY23": "=SUM(V236:V237)",
+            "FY24": "=SUM(Z236:Z237)",
+            "FY25": "=SUM(AD236:AD237)"
+          }
+        },
+        {
           "row_index": 239,
-          "category": "Total Company Reported Adjusted EBITDA by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Total Company Reported EBITDA by Segment",
           "values": {
             "1H19": 81.7,
@@ -26863,8 +26999,46 @@
           }
         },
         {
+          "row_index": 242,
+          "category": "KPIs",
+          "label": "Block Hours Passenger (hours)",
+          "values": {
+            "FY20": 10682,
+            "FY21": 35796,
+            "FY22": 143810,
+            "FY23": 260966,
+            "FY24": 235827,
+            "FY25": 264542
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 243,
+          "category": "KPIs",
+          "label": "Block Hours Cargo (hours)",
+          "values": {
+            "FY20": 30813,
+            "FY21": 35596,
+            "FY22": 39937,
+            "FY23": 35337,
+            "FY24": 28827,
+            "FY25": 23932
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 244,
+          "category": "KPIs",
+          "label": "Block Hours discontinued operations",
+          "values": {
+            "FY24": 161134,
+            "FY25": 69208
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 245,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of aircraft at the end of the period (owned or leased)",
           "values": {
             "FY18": 7,
@@ -26880,7 +27054,7 @@
         },
         {
           "row_index": 246,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Block Hours (Aviation Logistics and Distribution Services segment)",
           "values": {
             "FY18": 2006,
@@ -26891,7 +27065,7 @@
         },
         {
           "row_index": 247,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in base maintenance (thousands)",
           "values": {
             "FY18": 497.855,
@@ -26902,7 +27076,7 @@
         },
         {
           "row_index": 248,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in engineering (thousands)",
           "values": {
             "FY18": 80.201,
@@ -26913,7 +27087,7 @@
         },
         {
           "row_index": 249,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in maintenance training (thousands)",
           "values": {
             "FY18": 14.268,
@@ -26924,7 +27098,7 @@
         },
         {
           "row_index": 250,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of line stations at the end of the period",
           "values": {
             "FY18": 31,
@@ -26935,7 +27109,7 @@
         },
         {
           "row_index": 251,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of aircraft turnarounds (thousands)",
           "values": {
             "FY18": 18.645,
@@ -26951,7 +27125,7 @@
         },
         {
           "row_index": 252,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of passengers served (thousands)",
           "values": {
             "FY18": 2160.809,
@@ -26963,7 +27137,7 @@
         },
         {
           "row_index": 253,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Volume of fuel sold (tonnes)",
           "values": {
             "FY18": 253394,
@@ -26974,7 +27148,7 @@
         },
         {
           "row_index": 254,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Logistics (km) (thousands)",
           "values": {
             "FY18": 9238.521,
@@ -26985,7 +27159,7 @@
         },
         {
           "row_index": 255,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of lease days for rail wagons",
           "values": {
             "FY18": 66881,
@@ -26995,8 +27169,18 @@
           "formulas": {}
         },
         {
+          "row_index": 256,
+          "category": "KPIs",
+          "label": "Number of lease days for rail wagons (thousands)",
+          "values": {
+            "FY20": 623,
+            "FY21": 799
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 257,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "Number of rail wagons at the end of the period",
           "values": {
             "FY18": 394,
@@ -27008,7 +27192,7 @@
         },
         {
           "row_index": 258,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "TRTO - Number of sold theoretical training hours (thousands)",
           "values": {
             "FY18": 15.152,
@@ -27019,7 +27203,7 @@
         },
         {
           "row_index": 259,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "TRTO - Number of sold practical training (FFS) hours (thousands)",
           "values": {
             "FY18": 17.911,
@@ -27030,7 +27214,7 @@
         },
         {
           "row_index": 260,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "AbInitio - Number of SOLD flight hours (thousands)",
           "values": {
             "FY18": 11.504,
@@ -27041,7 +27225,7 @@
         },
         {
           "row_index": 261,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "AbInitio - Number of SOLD FNPT hours (thousands)",
           "values": {
             "FY18": 3.024,
@@ -27051,8 +27235,22 @@
           "formulas": {}
         },
         {
+          "row_index": 262,
+          "category": "KPIs",
+          "label": "Training simulators number of hours sold (thousands)",
+          "values": {
+            "FY20": 35.9,
+            "FY21": 39,
+            "FY22": 73,
+            "FY23": 60,
+            "FY24": 63,
+            "FY25": 42
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 263,
-          "category": "Training simulators number of hours sold (thousands)",
+          "category": "KPIs",
           "label": "Number of training simulators at the end of the period (owned or leased)",
           "values": {
             "FY18": 4,
@@ -27063,6 +27261,20 @@
             "FY23": 13,
             "FY24": 17,
             "FY25": 17
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 264,
+          "category": "KPIs",
+          "label": "Number of man-hours sold in MRO (thousands)",
+          "values": {
+            "FY20": 624,
+            "FY21": 744,
+            "FY22": 810,
+            "FY23": 1334,
+            "FY24": 1381,
+            "FY25": 1590
           },
           "formulas": {}
         },
@@ -27209,8 +27421,27 @@
           }
         },
         {
+          "row_index": 269,
+          "category": "Metrics",
+          "label": "Adjusted EBITDA Margin",
+          "values": {
+            "FY21": 0.153,
+            "FY22": 0.156,
+            "FY23": 0.173,
+            "FY24": 0.154,
+            "FY25": 0.165
+          },
+          "formulas": {
+            "FY21": "=IF(N3<0.05,\"NM\",N187/N3)",
+            "FY22": "=IF(R3<0.05,\"NM\",R187/R3)",
+            "FY23": "=IF(V3<0.05,\"NM\",V187/V3)",
+            "FY24": "=IF(Z3<0.05,\"NM\",Z187/Z3)",
+            "FY25": "=IF(AD3<0.05,\"NM\",AD187/AD3)"
+          }
+        },
+        {
           "row_index": 270,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "EBIT Margin",
           "values": {
             "FY18": 0.034,
@@ -27281,7 +27512,7 @@
         },
         {
           "row_index": 271,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "EBT Margin",
           "values": {
             "FY18": 0.029,
@@ -27352,7 +27583,7 @@
         },
         {
           "row_index": 272,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Profit Margin",
           "values": {
             "FY18": 0.022,
@@ -27423,7 +27654,7 @@
         },
         {
           "row_index": 273,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Depreciation and Amortisation",
           "values": {
             "FY18": 6.853,
@@ -27494,7 +27725,7 @@
         },
         {
           "row_index": 274,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Total Impairment",
           "values": {
             "FY18": 3.923,
@@ -27565,7 +27796,7 @@
         },
         {
           "row_index": 275,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Depreciation and Amortisation Rate",
           "values": {
             "FY19": 0.137,
@@ -27628,7 +27859,7 @@
         },
         {
           "row_index": 276,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex",
           "values": {
             "FY18": -25.222,
@@ -27699,7 +27930,7 @@
         },
         {
           "row_index": 277,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Capex",
           "values": {
             "FY18": -25.007,
@@ -27770,7 +28001,7 @@
         },
         {
           "row_index": 278,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex / Sales",
           "values": {
             "FY18": 0.058,
@@ -27841,7 +28072,7 @@
         },
         {
           "row_index": 279,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "PPE Growth Rate",
           "values": {
             "1Q19": 0.051,
@@ -27910,7 +28141,7 @@
         },
         {
           "row_index": 280,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex / D&A",
           "values": {
             "FY18": 3.68,
@@ -27981,7 +28212,7 @@
         },
         {
           "row_index": 281,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Intangibles Growth Rate",
           "values": {
             "1Q19": 0,
@@ -28050,7 +28281,7 @@
         },
         {
           "row_index": 282,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Funds From Operations (FFO)",
           "values": {
             "FY18": 22.069,
@@ -28121,7 +28352,7 @@
         },
         {
           "row_index": 283,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Free Cash Flow (FCF)",
           "values": {
             "FY18": -6.823,
@@ -28192,7 +28423,7 @@
         },
         {
           "row_index": 284,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Free Cash Flow to the Firm (FCFF)",
           "values": {
             "FY18": -3.296,
@@ -28263,7 +28494,7 @@
         },
         {
           "row_index": 285,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FFO / Total Net Debt",
           "values": {
             "FY18": 0.509,
@@ -28328,7 +28559,7 @@
         },
         {
           "row_index": 286,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FCF / Total Net Debt",
           "values": {
             "FY18": -0.157,
@@ -28393,7 +28624,7 @@
         },
         {
           "row_index": 287,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FCFF / Total Net Debt",
           "values": {
             "FY18": -0.076,
@@ -28458,7 +28689,7 @@
         },
         {
           "row_index": 288,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Days in Period",
           "values": {
             "FY18": 365,
@@ -28497,7 +28728,7 @@
         },
         {
           "row_index": 289,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Accounts Receivable Days",
           "values": {
             "FY19": 62.637,
@@ -28560,7 +28791,7 @@
         },
         {
           "row_index": 290,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Inventory Days",
           "values": {
             "FY19": 54.208,
@@ -28623,7 +28854,7 @@
         },
         {
           "row_index": 291,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Accounts Payable Days",
           "values": {
             "FY19": 54.703,
@@ -28686,7 +28917,7 @@
         },
         {
           "row_index": 292,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Working Capital",
           "values": {
             "FY18": 51.254,
@@ -28751,7 +28982,7 @@
         },
         {
           "row_index": 293,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Change In Net Working Capital",
           "values": {
             "FY18": -1.954,
@@ -28822,7 +29053,7 @@
         },
         {
           "row_index": 294,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Cash Interest",
           "values": {
             "FY18": -1.455,
@@ -28893,7 +29124,7 @@
         },
         {
           "row_index": 295,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Effective Interest Rate",
           "values": {
             "FY19": 0.027,
@@ -28956,7 +29187,7 @@
         },
         {
           "row_index": 296,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Interest Coverage Ratio (EBITDA)",
           "values": {
             "FY18": 17.398,
@@ -29020,8 +29251,27 @@
           }
         },
         {
+          "row_index": 297,
+          "category": "Metrics",
+          "label": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "values": {
+            "FY21": 5.998,
+            "FY22": 6.886,
+            "FY23": 5.259,
+            "FY24": 2.603,
+            "FY25": 3.326
+          },
+          "formulas": {
+            "FY21": "=IF(OR(N187<=0,N294=0),\"NM\",-N187/N294)",
+            "FY22": "=IF(OR(R187<=0,R294=0),\"NM\",-R187/R294)",
+            "FY23": "=IF(OR(V187<=0,V294=0),\"NM\",-V187/V294)",
+            "FY24": "=IF(OR(Z187<=0,Z294=0),\"NM\",-Z187/Z294)",
+            "FY25": "=IF(OR(AD187<=0,AD294=0),\"NM\",-AD187/AD294)"
+          }
+        },
+        {
           "row_index": 298,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "Net Cash Tax",
           "values": {
             "FY18": -0.931,
@@ -29092,7 +29342,7 @@
         },
         {
           "row_index": 299,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "LTM Fixed Charges",
           "values": {
             "FY18": -32.718,
@@ -29157,7 +29407,7 @@
         },
         {
           "row_index": 300,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "Fixed Charge Coverage Ratio (EBITDA)",
           "values": {
             "FY18": 0.774,
@@ -29218,6 +29468,25 @@
             "FY25": "=IF(OR(AD186<=0,AD299=0),\"NM\",-AD186/AD299)",
             "1Q26": "='Rolling LTM'!AE300",
             "1H26": "='Rolling LTM'!AF300"
+          }
+        },
+        {
+          "row_index": 301,
+          "category": "Metrics",
+          "label": "Fixed Charge Coverage Ratio (Adjusted EBITDA)",
+          "values": {
+            "FY21": 0.968,
+            "FY22": 0.983,
+            "FY23": 0.901,
+            "FY24": 0.589,
+            "FY25": 0.904
+          },
+          "formulas": {
+            "FY21": "=IF(OR(N187<=0,N299=0),\"NM\",-N187/N299)",
+            "FY22": "=IF(OR(R187<=0,R299=0),\"NM\",-R187/R299)",
+            "FY23": "=IF(OR(V187<=0,V299=0),\"NM\",-V187/V299)",
+            "FY24": "=IF(OR(Z187<=0,Z299=0),\"NM\",-Z187/Z299)",
+            "FY25": "=IF(OR(AD187<=0,AD299=0),\"NM\",-AD187/AD299)"
           }
         },
         {
@@ -29410,8 +29679,25 @@
           }
         },
         {
+          "row_index": 307,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted EBITDA Change",
+          "values": {
+            "FY22": 0.858,
+            "FY23": 0.361,
+            "FY24": -0.177,
+            "FY25": 0.117
+          },
+          "formulas": {
+            "FY22": "=IF(AND(R187=0,N187=0),0,IF(OR(N187=0,N187=\"NM\",R187=\"NM\"),\"NM\",IF(N187<0,-(R187/N187-1),R187/N187-1)))",
+            "FY23": "=IF(AND(V187=0,R187=0),0,IF(OR(R187=0,R187=\"NM\",V187=\"NM\"),\"NM\",IF(R187<0,-(V187/R187-1),V187/R187-1)))",
+            "FY24": "=IF(AND(Z187=0,V187=0),0,IF(OR(V187=0,V187=\"NM\",Z187=\"NM\"),\"NM\",IF(V187<0,-(Z187/V187-1),Z187/V187-1)))",
+            "FY25": "=IF(AND(AD187=0,Z187=0),0,IF(OR(Z187=0,Z187=\"NM\",AD187=\"NM\"),\"NM\",IF(Z187<0,-(AD187/Z187-1),AD187/Z187-1)))"
+          }
+        },
+        {
           "row_index": 308,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBIT Change",
           "values": {
             "FY19": 0.772,
@@ -29474,7 +29760,7 @@
         },
         {
           "row_index": 309,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBT Change",
           "values": {
             "FY19": 0.411,
@@ -29537,7 +29823,7 @@
         },
         {
           "row_index": 310,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Income Change",
           "values": {
             "FY19": 0.252,
@@ -29600,7 +29886,7 @@
         },
         {
           "row_index": 311,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y CFO Change",
           "values": {
             "FY19": 0.915,
@@ -29663,7 +29949,7 @@
         },
         {
           "row_index": 312,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Capex Change",
           "values": {
             "FY19": 0.573,
@@ -29726,7 +30012,7 @@
         },
         {
           "row_index": 313,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FFO Change",
           "values": {
             "FY19": 1.382,
@@ -29789,7 +30075,7 @@
         },
         {
           "row_index": 314,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FCF Change",
           "values": {
             "FY19": -3.595,
@@ -29852,7 +30138,7 @@
         },
         {
           "row_index": 315,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FCFF Change",
           "values": {
             "FY19": 3.196,
@@ -29915,7 +30201,7 @@
         },
         {
           "row_index": 316,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Total Net Cash Flow Change",
           "values": {
             "FY19": 45.69,
@@ -29978,7 +30264,7 @@
         },
         {
           "row_index": 317,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Debt Change",
           "values": {
             "FY19": 9.066,
@@ -30035,7 +30321,7 @@
         },
         {
           "row_index": 318,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Leverage Change",
           "values": {
             "FY19": 0.379,
@@ -30091,8 +30377,25 @@
           }
         },
         {
+          "row_index": 319,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted Gross Leverage Change",
+          "values": {
+            "FY22": -0.602,
+            "FY23": 0.622,
+            "FY24": 2.15,
+            "FY25": -2.384
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N179=0,N179=\"NM\",R179=\"NM\"),\"NM\",R179-N179)",
+            "FY23": "=IF(OR(R179=0,R179=\"NM\",V179=\"NM\"),\"NM\",V179-R179)",
+            "FY24": "=IF(OR(V179=0,V179=\"NM\",Z179=\"NM\"),\"NM\",Z179-V179)",
+            "FY25": "=IF(OR(Z179=0,Z179=\"NM\",AD179=\"NM\"),\"NM\",AD179-Z179)"
+          }
+        },
+        {
           "row_index": 320,
-          "category": "Y/o/Y Adjusted Gross Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Debt Change",
           "values": {
             "FY19": 5.848,
@@ -30149,7 +30452,7 @@
         },
         {
           "row_index": 321,
-          "category": "Y/o/Y Adjusted Gross Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Leverage Change",
           "values": {
             "FY19": -0.329,
@@ -30205,8 +30508,25 @@
           }
         },
         {
+          "row_index": 322,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted Net Leverage Change",
+          "values": {
+            "FY22": -0.332,
+            "FY23": 1.238,
+            "FY24": 2.089,
+            "FY25": -2.155
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N182=0,N182=\"NM\",R182=\"NM\"),\"NM\",R182-N182)",
+            "FY23": "=IF(OR(R182=0,R182=\"NM\",V182=\"NM\"),\"NM\",V182-R182)",
+            "FY24": "=IF(OR(V182=0,V182=\"NM\",Z182=\"NM\"),\"NM\",Z182-V182)",
+            "FY25": "=IF(OR(Z182=0,Z182=\"NM\",AD182=\"NM\"),\"NM\",AD182-Z182)"
+          }
+        },
+        {
           "row_index": 323,
-          "category": "Y/o/Y Adjusted Net Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Margin Change",
           "values": {
             "FY19": 433.655,
@@ -30269,7 +30589,7 @@
         },
         {
           "row_index": 324,
-          "category": "Y/o/Y Adjusted Net Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBITDA Margin Change",
           "values": {
             "FY19": 2946.697,
@@ -30331,8 +30651,25 @@
           }
         },
         {
+          "row_index": 325,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted EBITDA Margin Change",
+          "values": {
+            "FY22": 27.359,
+            "FY23": 177.434,
+            "FY24": -197.765,
+            "FY25": 112.697
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N269=0,N269=\"NM\",R269=\"NM\"),\"NM\",10000*(R269-N269))",
+            "FY23": "=IF(OR(R269=0,R269=\"NM\",V269=\"NM\"),\"NM\",10000*(V269-R269))",
+            "FY24": "=IF(OR(V269=0,V269=\"NM\",Z269=\"NM\"),\"NM\",10000*(Z269-V269))",
+            "FY25": "=IF(OR(Z269=0,Z269=\"NM\",AD269=\"NM\"),\"NM\",10000*(AD269-Z269))"
+          }
+        },
+        {
           "row_index": 326,
-          "category": "Y/o/Y Adjusted EBITDA Margin Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBIT Margin Change",
           "values": {
             "FY19": 88.129,
@@ -30396,7 +30733,7 @@
       ]
     },
     "Rolling LTM": {
-      "currency_unit": "\u20acmm, Dec year-end",
+      "currency_unit": "€mm, Dec year-end",
       "periods": [
         "FY18",
         "1Q19",
@@ -30430,8 +30767,9 @@
         "1Q26",
         "2Q26"
       ],
-      "row_count": 287,
-      "formula_count": 5128,
+      "row_count": 308,
+      "formula_count": 5184,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -31128,7 +31466,7 @@
         {
           "row_index": 15,
           "category": "Income Statement",
-          "label": "Finance costs \u2013 net",
+          "label": "Finance costs – net",
           "values": {
             "FY18": -1.895,
             "FY19": -6.898,
@@ -40038,8 +40376,27 @@
           }
         },
         {
+          "row_index": 179,
+          "category": "Debt Note",
+          "label": "Adjusted Gross Leverage",
+          "values": {
+            "FY21": 3.093,
+            "FY22": 2.491,
+            "FY23": 3.114,
+            "FY24": 5.263,
+            "FY25": 2.88
+          },
+          "formulas": {
+            "FY21": "=IF(N187<=0,\"NM\",N177/N187)",
+            "FY22": "=IF(R187<=0,\"NM\",R177/R187)",
+            "FY23": "=IF(V187<=0,\"NM\",V177/V187)",
+            "FY24": "=IF(Z187<=0,\"NM\",Z177/Z187)",
+            "FY25": "=IF(AD187<=0,\"NM\",AD177/AD187)"
+          }
+        },
+        {
           "row_index": 180,
-          "category": "Adjusted Gross Leverage",
+          "category": "Debt Note",
           "label": "Total Net Debt",
           "values": {
             "FY18": 43.381,
@@ -40104,7 +40461,7 @@
         },
         {
           "row_index": 181,
-          "category": "Adjusted Gross Leverage",
+          "category": "Debt Note",
           "label": "Net Leverage",
           "values": {
             "FY18": 1.714,
@@ -40165,6 +40522,25 @@
             "FY25": "=IF(AD186<=0,\"NM\",AD180/AD186)",
             "1Q26": "=IF(AE185<=0,\"NM\",AE180/AE185)",
             "2Q26": "=IF(AF185<=0,\"NM\",AF180/AF185)"
+          }
+        },
+        {
+          "row_index": 182,
+          "category": "Debt Note",
+          "label": "Adjusted Net Leverage",
+          "values": {
+            "FY21": 1.696,
+            "FY22": 1.364,
+            "FY23": 2.602,
+            "FY24": 4.691,
+            "FY25": 2.536
+          },
+          "formulas": {
+            "FY21": "=IF(N187<=0,\"NM\",N180/N187)",
+            "FY22": "=IF(R187<=0,\"NM\",R180/R187)",
+            "FY23": "=IF(V187<=0,\"NM\",V180/V187)",
+            "FY24": "=IF(Z187<=0,\"NM\",Z180/Z187)",
+            "FY25": "=IF(AD187<=0,\"NM\",AD180/AD187)"
           }
         },
         {
@@ -40266,8 +40642,59 @@
           }
         },
         {
+          "row_index": 187,
+          "category": "EBITDA Analysis",
+          "label": "Company Reported Adjusted EBITDA",
+          "values": {
+            "FY21": 155.084,
+            "FY22": 288.175,
+            "FY23": 392.111,
+            "FY24": 322.876,
+            "FY25": 360.757
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 188,
+          "category": "EBITDA Analysis",
+          "label": "Implied Adjustments to Derived EBITDA",
+          "values": {
+            "FY21": -17.376,
+            "FY22": -14.469,
+            "FY23": -11.048,
+            "FY24": -199.062,
+            "FY25": -88.3
+          },
+          "formulas": {
+            "FY21": "=N187-N185",
+            "FY22": "=R187-R185",
+            "FY23": "=V187-V185",
+            "FY24": "=Z187-Z185",
+            "FY25": "=AD187-AD185"
+          }
+        },
+        {
+          "row_index": 189,
+          "category": "EBITDA Analysis",
+          "label": "Adjustments / Derived EBITDA",
+          "values": {
+            "FY21": -0.101,
+            "FY22": -0.048,
+            "FY23": -0.027,
+            "FY24": -0.381,
+            "FY25": -0.197
+          },
+          "formulas": {
+            "FY21": "=IF(N188=0,0,IF(N185<=0,\"NM\",N188/N185))",
+            "FY22": "=IF(R188=0,0,IF(R185<=0,\"NM\",R188/R185))",
+            "FY23": "=IF(V188=0,0,IF(V185<=0,\"NM\",V188/V185))",
+            "FY24": "=IF(Z188=0,0,IF(Z185<=0,\"NM\",Z188/Z185))",
+            "FY25": "=IF(AD188=0,0,IF(AD185<=0,\"NM\",AD188/AD185))"
+          }
+        },
+        {
           "row_index": 190,
-          "category": "Adjustments / Derived EBITDA",
+          "category": "EBITDA Analysis",
           "label": "Derived EBITDA / Company Reported EBITDA",
           "values": {
             "FY19": 0.305,
@@ -41401,8 +41828,53 @@
           }
         },
         {
+          "row_index": 236,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Logistics and Distribution (Adjusted EBITDA)",
+          "values": {
+            "FY21": 127.998,
+            "FY22": 232.063,
+            "FY23": 330.076,
+            "FY24": 228.78,
+            "FY25": 266.88
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 237,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Support Services (Adjusted EBITDA)",
+          "values": {
+            "FY21": 18.858,
+            "FY22": 42.531,
+            "FY23": 77.596,
+            "FY24": 99.306,
+            "FY25": 95.697
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 238,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Company Reported Adjusted EBITDA by Segment",
+          "values": {
+            "FY21": 146.856,
+            "FY22": 274.594,
+            "FY23": 407.672,
+            "FY24": 328.086,
+            "FY25": 362.577
+          },
+          "formulas": {
+            "FY21": "=SUM(N236:N237)",
+            "FY22": "=SUM(R236:R237)",
+            "FY23": "=SUM(V236:V237)",
+            "FY24": "=SUM(Z236:Z237)",
+            "FY25": "=SUM(AD236:AD237)"
+          }
+        },
+        {
           "row_index": 239,
-          "category": "Total Company Reported Adjusted EBITDA by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Total Company Reported EBITDA by Segment",
           "values": {
             "FY19": 214.5,
@@ -41434,8 +41906,46 @@
           }
         },
         {
+          "row_index": 242,
+          "category": "KPIs",
+          "label": "Block Hours Passenger (hours)",
+          "values": {
+            "FY20": 10682,
+            "FY21": 35796,
+            "FY22": 143810,
+            "FY23": 260966,
+            "FY24": 235827,
+            "FY25": 264542
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 243,
+          "category": "KPIs",
+          "label": "Block Hours Cargo (hours)",
+          "values": {
+            "FY20": 30813,
+            "FY21": 35596,
+            "FY22": 39937,
+            "FY23": 35337,
+            "FY24": 28827,
+            "FY25": 23932
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 244,
+          "category": "KPIs",
+          "label": "Block Hours discontinued operations",
+          "values": {
+            "FY24": 161134,
+            "FY25": 69208
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 245,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of aircraft at the end of the period (owned or leased)",
           "values": {
             "FY18": 7,
@@ -41451,7 +41961,7 @@
         },
         {
           "row_index": 246,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Block Hours (Aviation Logistics and Distribution Services segment)",
           "values": {
             "FY18": 2006,
@@ -41462,7 +41972,7 @@
         },
         {
           "row_index": 247,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in base maintenance (thousands)",
           "values": {
             "FY18": 497.855,
@@ -41473,7 +41983,7 @@
         },
         {
           "row_index": 248,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in engineering (thousands)",
           "values": {
             "FY18": 80.201,
@@ -41484,7 +41994,7 @@
         },
         {
           "row_index": 249,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of SOLD man-hours in maintenance training (thousands)",
           "values": {
             "FY18": 14.268,
@@ -41495,7 +42005,7 @@
         },
         {
           "row_index": 250,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of line stations at the end of the period",
           "values": {
             "FY18": 31,
@@ -41506,7 +42016,7 @@
         },
         {
           "row_index": 251,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of aircraft turnarounds (thousands)",
           "values": {
             "FY18": 18.645,
@@ -41522,7 +42032,7 @@
         },
         {
           "row_index": 252,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of passengers served (thousands)",
           "values": {
             "FY18": 2160.809,
@@ -41534,7 +42044,7 @@
         },
         {
           "row_index": 253,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Volume of fuel sold (tonnes)",
           "values": {
             "FY18": 253394,
@@ -41545,7 +42055,7 @@
         },
         {
           "row_index": 254,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Logistics (km) (thousands)",
           "values": {
             "FY18": 9238.521,
@@ -41556,7 +42066,7 @@
         },
         {
           "row_index": 255,
-          "category": "Block Hours discontinued operations",
+          "category": "KPIs",
           "label": "Number of lease days for rail wagons",
           "values": {
             "FY18": 66881,
@@ -41566,8 +42076,18 @@
           "formulas": {}
         },
         {
+          "row_index": 256,
+          "category": "KPIs",
+          "label": "Number of lease days for rail wagons (thousands)",
+          "values": {
+            "FY20": 623,
+            "FY21": 799
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 257,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "Number of rail wagons at the end of the period",
           "values": {
             "FY18": 394,
@@ -41579,7 +42099,7 @@
         },
         {
           "row_index": 258,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "TRTO - Number of sold theoretical training hours (thousands)",
           "values": {
             "FY18": 15.152,
@@ -41590,7 +42110,7 @@
         },
         {
           "row_index": 259,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "TRTO - Number of sold practical training (FFS) hours (thousands)",
           "values": {
             "FY18": 17.911,
@@ -41601,7 +42121,7 @@
         },
         {
           "row_index": 260,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "AbInitio - Number of SOLD flight hours (thousands)",
           "values": {
             "FY18": 11.504,
@@ -41612,7 +42132,7 @@
         },
         {
           "row_index": 261,
-          "category": "Number of lease days for rail wagons (thousands)",
+          "category": "KPIs",
           "label": "AbInitio - Number of SOLD FNPT hours (thousands)",
           "values": {
             "FY18": 3.024,
@@ -41622,8 +42142,22 @@
           "formulas": {}
         },
         {
+          "row_index": 262,
+          "category": "KPIs",
+          "label": "Training simulators number of hours sold (thousands)",
+          "values": {
+            "FY20": 35.9,
+            "FY21": 39,
+            "FY22": 73,
+            "FY23": 60,
+            "FY24": 63,
+            "FY25": 42
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 263,
-          "category": "Training simulators number of hours sold (thousands)",
+          "category": "KPIs",
           "label": "Number of training simulators at the end of the period (owned or leased)",
           "values": {
             "FY18": 4,
@@ -41634,6 +42168,20 @@
             "FY23": 13,
             "FY24": 17,
             "FY25": 17
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 264,
+          "category": "KPIs",
+          "label": "Number of man-hours sold in MRO (thousands)",
+          "values": {
+            "FY20": 624,
+            "FY21": 744,
+            "FY22": 810,
+            "FY23": 1334,
+            "FY24": 1381,
+            "FY25": 1590
           },
           "formulas": {}
         },
@@ -41768,8 +42316,27 @@
           }
         },
         {
+          "row_index": 269,
+          "category": "Metrics",
+          "label": "Adjusted EBITDA Margin",
+          "values": {
+            "FY21": 0.153,
+            "FY22": 0.156,
+            "FY23": 0.173,
+            "FY24": 0.154,
+            "FY25": 0.165
+          },
+          "formulas": {
+            "FY21": "=IF(N3<0.05,\"NM\",N187/N3)",
+            "FY22": "=IF(R3<0.05,\"NM\",R187/R3)",
+            "FY23": "=IF(V3<0.05,\"NM\",V187/V3)",
+            "FY24": "=IF(Z3<0.05,\"NM\",Z187/Z3)",
+            "FY25": "=IF(AD3<0.05,\"NM\",AD187/AD3)"
+          }
+        },
+        {
           "row_index": 270,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "EBIT Margin",
           "values": {
             "FY18": 0.034,
@@ -41834,7 +42401,7 @@
         },
         {
           "row_index": 271,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "EBT Margin",
           "values": {
             "FY18": 0.029,
@@ -41899,7 +42466,7 @@
         },
         {
           "row_index": 272,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Profit Margin",
           "values": {
             "FY18": 0.022,
@@ -41964,7 +42531,7 @@
         },
         {
           "row_index": 273,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Depreciation and Amortisation",
           "values": {
             "FY18": 6.853,
@@ -42029,7 +42596,7 @@
         },
         {
           "row_index": 274,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Total Impairment",
           "values": {
             "FY18": 3.923,
@@ -42094,7 +42661,7 @@
         },
         {
           "row_index": 275,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Depreciation and Amortisation Rate",
           "values": {
             "FY19": 0.137,
@@ -42151,7 +42718,7 @@
         },
         {
           "row_index": 276,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex",
           "values": {
             "FY18": -25.222,
@@ -42216,7 +42783,7 @@
         },
         {
           "row_index": 277,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Capex",
           "values": {
             "FY18": -25.007,
@@ -42281,7 +42848,7 @@
         },
         {
           "row_index": 278,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex / Sales",
           "values": {
             "FY18": 0.058,
@@ -42346,7 +42913,7 @@
         },
         {
           "row_index": 279,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "PPE Growth Rate",
           "values": {
             "FY19": 0.581,
@@ -42403,7 +42970,7 @@
         },
         {
           "row_index": 280,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Gross Capex / D&A",
           "values": {
             "FY18": 3.68,
@@ -42468,7 +43035,7 @@
         },
         {
           "row_index": 281,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Intangibles Growth Rate",
           "values": {
             "FY19": 0,
@@ -42525,7 +43092,7 @@
         },
         {
           "row_index": 282,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Funds From Operations (FFO)",
           "values": {
             "FY18": 22.069,
@@ -42590,7 +43157,7 @@
         },
         {
           "row_index": 283,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Free Cash Flow (FCF)",
           "values": {
             "FY18": -6.823,
@@ -42655,7 +43222,7 @@
         },
         {
           "row_index": 284,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Free Cash Flow to the Firm (FCFF)",
           "values": {
             "FY18": -3.296,
@@ -42720,7 +43287,7 @@
         },
         {
           "row_index": 285,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FFO / Total Net Debt",
           "values": {
             "FY18": 0.509,
@@ -42785,7 +43352,7 @@
         },
         {
           "row_index": 286,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FCF / Total Net Debt",
           "values": {
             "FY18": -0.157,
@@ -42850,7 +43417,7 @@
         },
         {
           "row_index": 287,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "LTM FCFF / Total Net Debt",
           "values": {
             "FY18": -0.076,
@@ -42915,7 +43482,7 @@
         },
         {
           "row_index": 288,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Days in Period",
           "values": {
             "FY18": 365,
@@ -42954,7 +43521,7 @@
         },
         {
           "row_index": 289,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Accounts Receivable Days",
           "values": {
             "FY19": 62.637,
@@ -43011,7 +43578,7 @@
         },
         {
           "row_index": 290,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Inventory Days",
           "values": {
             "FY19": 54.208,
@@ -43068,7 +43635,7 @@
         },
         {
           "row_index": 291,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Accounts Payable Days",
           "values": {
             "FY19": 54.703,
@@ -43125,7 +43692,7 @@
         },
         {
           "row_index": 292,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Working Capital",
           "values": {
             "FY18": 51.254,
@@ -43190,7 +43757,7 @@
         },
         {
           "row_index": 293,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Change In Net Working Capital",
           "values": {
             "FY18": -1.954,
@@ -43255,7 +43822,7 @@
         },
         {
           "row_index": 294,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Net Cash Interest",
           "values": {
             "FY18": -1.455,
@@ -43320,7 +43887,7 @@
         },
         {
           "row_index": 295,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Effective Interest Rate",
           "values": {
             "FY19": 0.027,
@@ -43377,7 +43944,7 @@
         },
         {
           "row_index": 296,
-          "category": "Adjusted EBITDA Margin",
+          "category": "Metrics",
           "label": "Interest Coverage Ratio (EBITDA)",
           "values": {
             "FY18": 17.398,
@@ -43441,8 +44008,27 @@
           }
         },
         {
+          "row_index": 297,
+          "category": "Metrics",
+          "label": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "values": {
+            "FY21": 5.998,
+            "FY22": 6.886,
+            "FY23": 5.259,
+            "FY24": 2.603,
+            "FY25": 3.326
+          },
+          "formulas": {
+            "FY21": "=IF(OR(N187<=0,N294=0),\"NM\",-N187/N294)",
+            "FY22": "=IF(OR(R187<=0,R294=0),\"NM\",-R187/R294)",
+            "FY23": "=IF(OR(V187<=0,V294=0),\"NM\",-V187/V294)",
+            "FY24": "=IF(OR(Z187<=0,Z294=0),\"NM\",-Z187/Z294)",
+            "FY25": "=IF(OR(AD187<=0,AD294=0),\"NM\",-AD187/AD294)"
+          }
+        },
+        {
           "row_index": 298,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "Net Cash Tax",
           "values": {
             "FY18": -0.931,
@@ -43507,7 +44093,7 @@
         },
         {
           "row_index": 299,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "LTM Fixed Charges",
           "values": {
             "FY18": -32.718,
@@ -43572,7 +44158,7 @@
         },
         {
           "row_index": 300,
-          "category": "Interest Coverage Ratio (Adjusted EBITDA)",
+          "category": "Metrics",
           "label": "Fixed Charge Coverage Ratio (EBITDA)",
           "values": {
             "FY18": 0.774,
@@ -43633,6 +44219,25 @@
             "FY25": "=IF(OR(AD186<=0,AD299=0),\"NM\",-AD186/AD299)",
             "1Q26": "=IF(OR(AE185<=0,AE299=0),\"NM\",-AE185/AE299)",
             "2Q26": "=IF(OR(AF185<=0,AF299=0),\"NM\",-AF185/AF299)"
+          }
+        },
+        {
+          "row_index": 301,
+          "category": "Metrics",
+          "label": "Fixed Charge Coverage Ratio (Adjusted EBITDA)",
+          "values": {
+            "FY21": 0.968,
+            "FY22": 0.983,
+            "FY23": 0.901,
+            "FY24": 0.589,
+            "FY25": 0.904
+          },
+          "formulas": {
+            "FY21": "=IF(OR(N187<=0,N299=0),\"NM\",-N187/N299)",
+            "FY22": "=IF(OR(R187<=0,R299=0),\"NM\",-R187/R299)",
+            "FY23": "=IF(OR(V187<=0,V299=0),\"NM\",-V187/V299)",
+            "FY24": "=IF(OR(Z187<=0,Z299=0),\"NM\",-Z187/Z299)",
+            "FY25": "=IF(OR(AD187<=0,AD299=0),\"NM\",-AD187/AD299)"
           }
         },
         {
@@ -43807,8 +44412,25 @@
           }
         },
         {
+          "row_index": 307,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted EBITDA Change",
+          "values": {
+            "FY22": 0.858,
+            "FY23": 0.361,
+            "FY24": -0.177,
+            "FY25": 0.117
+          },
+          "formulas": {
+            "FY22": "=IF(AND(R187=0,N187=0),0,IF(OR(N187=0,N187=\"NM\",R187=\"NM\"),\"NM\",IF(N187<0,-(R187/N187-1),R187/N187-1)))",
+            "FY23": "=IF(AND(V187=0,R187=0),0,IF(OR(R187=0,R187=\"NM\",V187=\"NM\"),\"NM\",IF(R187<0,-(V187/R187-1),V187/R187-1)))",
+            "FY24": "=IF(AND(Z187=0,V187=0),0,IF(OR(V187=0,V187=\"NM\",Z187=\"NM\"),\"NM\",IF(V187<0,-(Z187/V187-1),Z187/V187-1)))",
+            "FY25": "=IF(AND(AD187=0,Z187=0),0,IF(OR(Z187=0,Z187=\"NM\",AD187=\"NM\"),\"NM\",IF(Z187<0,-(AD187/Z187-1),AD187/Z187-1)))"
+          }
+        },
+        {
           "row_index": 308,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBIT Change",
           "values": {
             "FY19": 0.772,
@@ -43865,7 +44487,7 @@
         },
         {
           "row_index": 309,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBT Change",
           "values": {
             "FY19": 0.411,
@@ -43922,7 +44544,7 @@
         },
         {
           "row_index": 310,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Income Change",
           "values": {
             "FY19": 0.252,
@@ -43979,7 +44601,7 @@
         },
         {
           "row_index": 311,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y CFO Change",
           "values": {
             "FY19": 0.915,
@@ -44036,7 +44658,7 @@
         },
         {
           "row_index": 312,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Capex Change",
           "values": {
             "FY19": 0.573,
@@ -44093,7 +44715,7 @@
         },
         {
           "row_index": 313,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FFO Change",
           "values": {
             "FY19": 1.382,
@@ -44150,7 +44772,7 @@
         },
         {
           "row_index": 314,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FCF Change",
           "values": {
             "FY19": -3.595,
@@ -44207,7 +44829,7 @@
         },
         {
           "row_index": 315,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y FCFF Change",
           "values": {
             "FY19": 3.196,
@@ -44264,7 +44886,7 @@
         },
         {
           "row_index": 316,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Total Net Cash Flow Change",
           "values": {
             "FY19": 45.69,
@@ -44321,7 +44943,7 @@
         },
         {
           "row_index": 317,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Debt Change",
           "values": {
             "FY19": 9.066,
@@ -44378,7 +45000,7 @@
         },
         {
           "row_index": 318,
-          "category": "Y/o/Y Adjusted EBITDA Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Leverage Change",
           "values": {
             "FY19": 0.379,
@@ -44434,8 +45056,25 @@
           }
         },
         {
+          "row_index": 319,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted Gross Leverage Change",
+          "values": {
+            "FY22": -0.602,
+            "FY23": 0.622,
+            "FY24": 2.15,
+            "FY25": -2.384
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N179=0,N179=\"NM\",R179=\"NM\"),\"NM\",R179-N179)",
+            "FY23": "=IF(OR(R179=0,R179=\"NM\",V179=\"NM\"),\"NM\",V179-R179)",
+            "FY24": "=IF(OR(V179=0,V179=\"NM\",Z179=\"NM\"),\"NM\",Z179-V179)",
+            "FY25": "=IF(OR(Z179=0,Z179=\"NM\",AD179=\"NM\"),\"NM\",AD179-Z179)"
+          }
+        },
+        {
           "row_index": 320,
-          "category": "Y/o/Y Adjusted Gross Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Debt Change",
           "values": {
             "FY19": 5.848,
@@ -44492,7 +45131,7 @@
         },
         {
           "row_index": 321,
-          "category": "Y/o/Y Adjusted Gross Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Net Leverage Change",
           "values": {
             "FY19": -0.329,
@@ -44548,8 +45187,25 @@
           }
         },
         {
+          "row_index": 322,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted Net Leverage Change",
+          "values": {
+            "FY22": -0.332,
+            "FY23": 1.238,
+            "FY24": 2.089,
+            "FY25": -2.155
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N182=0,N182=\"NM\",R182=\"NM\"),\"NM\",R182-N182)",
+            "FY23": "=IF(OR(R182=0,R182=\"NM\",V182=\"NM\"),\"NM\",V182-R182)",
+            "FY24": "=IF(OR(V182=0,V182=\"NM\",Z182=\"NM\"),\"NM\",Z182-V182)",
+            "FY25": "=IF(OR(Z182=0,Z182=\"NM\",AD182=\"NM\"),\"NM\",AD182-Z182)"
+          }
+        },
+        {
           "row_index": 323,
-          "category": "Y/o/Y Adjusted Net Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y Gross Margin Change",
           "values": {
             "FY19": 433.655,
@@ -44606,7 +45262,7 @@
         },
         {
           "row_index": 324,
-          "category": "Y/o/Y Adjusted Net Leverage Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBITDA Margin Change",
           "values": {
             "FY19": 2946.697,
@@ -44662,8 +45318,25 @@
           }
         },
         {
+          "row_index": 325,
+          "category": "Year-over-year Changes",
+          "label": "Y/o/Y Adjusted EBITDA Margin Change",
+          "values": {
+            "FY22": 27.359,
+            "FY23": 177.434,
+            "FY24": -197.765,
+            "FY25": 112.697
+          },
+          "formulas": {
+            "FY22": "=IF(OR(N269=0,N269=\"NM\",R269=\"NM\"),\"NM\",10000*(R269-N269))",
+            "FY23": "=IF(OR(R269=0,R269=\"NM\",V269=\"NM\"),\"NM\",10000*(V269-R269))",
+            "FY24": "=IF(OR(V269=0,V269=\"NM\",Z269=\"NM\"),\"NM\",10000*(Z269-V269))",
+            "FY25": "=IF(OR(Z269=0,Z269=\"NM\",AD269=\"NM\"),\"NM\",10000*(AD269-Z269))"
+          }
+        },
+        {
           "row_index": 326,
-          "category": "Y/o/Y Adjusted EBITDA Margin Change",
+          "category": "Year-over-year Changes",
           "label": "Y/o/Y EBIT Margin Change",
           "values": {
             "FY19": 88.129,

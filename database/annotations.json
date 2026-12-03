@@ -1026,7 +1026,7 @@
     "sector": "Materials / Cement",
     "topic": "Fitch B+ Stable & $300m 10.75% May-30 Bond Verified",
     "source": "Fitch / Cbonds (May-26)",
-    "note": "LTM rev ~$712m, EBITDA ~$150-180m, leverage ~2.5x; $300m 10.75% May-30 Eurobond ISIN XS3045389700."
+    "note": "FY25 rev ~$712m, EBITDA $227m (31.9% margin; prior LTM est. ~$150-180m), leverage ~2.5x; $300m 10.75% May-30 Eurobond ISIN XS3045389700."
   },
   {
     "issuer_id": "cimkoc",
@@ -1045,13 +1045,13 @@
     "sector": "Materials / Cement",
     "topic": "Pricing Power & Syria Moat",
     "source": "J.P. Morgan",
-    "note": "Domestic cement pricing resilient at /t (+11% yoy in USD). Management guiding -60M capex including  to build dedicated export grinding and clinker capacity across the Syrian border."
+    "note": "Domestic cement pricing resilient at $73/t (+11% yoy in USD). Management guiding $50-60M capex including $20M to build dedicated export grinding and clinker capacity across the Syrian border."
   },
   {
     "sector": "Materials / Cement",
     "topic": "Leverage & Relative Value",
     "source": "J.P. Morgan",
-    "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following  post-period dividend and capex ramp. Net debt  against  cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
+    "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following $30M post-period dividend and capex ramp. Net debt $410M against $104M cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
   },
   {
     "issuer_id": "cpi_pg",
@@ -1954,13 +1954,13 @@
     "sector": "Energy",
     "topic": "FLNG Backlog & Hilli / Gimi Deployment",
     "source": "Audited Annual Reports & Earnings Calls",
-    "note": "Golar LNG holds  in contracted EBITDA backlog across FLNG Hilli (Cameroon) and FLNG Gimi (BP Greater Tortue Ahmeyim off Mauritania/Senegal), providing multi-decade infrastructure annuity cash flows."
+    "note": "Golar LNG holds ~$17bn in contracted EBITDA backlog across FLNG Hilli (Cameroon/Argentina) and FLNG Gimi (BP Greater Tortue Ahmeyim off Mauritania/Senegal), providing multi-decade infrastructure annuity cash flows."
   },
   {
     "sector": "Energy",
     "topic": "Mark II FLNG Growth & Liquidity Buffer",
     "source": "Commercial Shipping Intelligence",
-    "note": "Cash position of ~+ and unencumbered equity provide substantial liquidity to fund the MK II FLNG conversion at CIMC Raffles shipyard before debt financing drawdown."
+    "note": "Cash position of ~$1,151m+ (FY25 unrestricted; ~$711m 30-Sep-26 pre-Oct-26 bond) and unencumbered equity provide substantial liquidity to fund the MK II FLNG conversion at CIMC Raffles shipyard."
   },
   {
     "issuer_id": "goldfields",

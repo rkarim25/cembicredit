@@ -29,7 +29,7 @@
       "source": "Investec FY25 (31-Mar-25) LSE/JSE Comparatives",
       "nii": 2189.0,
       "ppop": 920.0,
-      "observations": "FY25 revenue \u00a32,189m, adjusted operating profit \u00a3920m; core credit loss ratio 38 bps."
+      "observations": "FY25 revenue £2,189m, adjusted operating profit £920m; core credit loss ratio 38 bps."
     },
     {
       "period": "2026A",
@@ -42,7 +42,7 @@
       "ppop": 1075.2,
       "ldr_pct": 79.4,
       "cet1_pct": 13.6,
-      "observations": "FY26 (Mar-26) revenue \u00a32,281m (+4.2% YoY), pre-provision adj. op. profit \u00a31,075.2m, adj. op. profit \u00a3951m (+3.4%); net core loans \u00a335.5bn, customer deposits \u00a344.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std)."
+      "observations": "FY26 (Mar-26) revenue £2,281m (+4.2% YoY), pre-provision adj. op. profit £1,075.2m, adj. op. profit £951m (+3.4%); net core loans £35.5bn, customer deposits £44.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std)."
     }
   ],
   "capital_structure_tranches": [
@@ -55,7 +55,7 @@
       "maturity": "2030-12-31",
       "seniority": "Senior / Tier 2",
       "governing_law": "English / South African Law",
-      "observation": "Backed by \u00a344.7bn deposit base (79% LDR)"
+      "observation": "Backed by £44.7bn deposit base (79% LDR)"
     }
   ],
   "debt_maturities": {
@@ -82,7 +82,8 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2030-12-31",
     "syndicate_banks": "Bank of England, SARB & Global Clearing Banks",
-    "rcf_financial_covenants": "PRA & SARB capital/liquidity ratios"
+    "rcf_financial_covenants": "PRA & SARB capital/liquidity ratios",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -92,12 +93,12 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Investec (dual-listed LSE/JSE) delivered resilient FY26 (Mar-26) results: revenue +4.2% to \u00a32,281m, pre-provision operating profit \u00a31,075.2m, and adjusted operating profit +3.4% to \u00a3951m. A 79.4% LDR (\u00a344.7bn deposits vs \u00a335.5bn loans), benign 36 bps credit loss ratio, and 13.0%-13.6% CET1 ratios make it one of South Africa's highest-quality bank credits."
+      "summary": "Investec (dual-listed LSE/JSE) delivered resilient FY26 (Mar-26) results: revenue +4.2% to £2,281m, pre-provision operating profit £1,075.2m, and adjusted operating profit +3.4% to £951m. A 79.4% LDR (£44.7bn deposits vs £35.5bn loans), benign 36 bps credit loss ratio, and 13.0%-13.6% CET1 ratios make it one of South Africa's highest-quality bank credits."
     },
     "positives": [
       "Geographic & currency diversification splitting earnings between UK (Investec plc) and South Africa (Investec Ltd).",
       "Benign 36 bps credit loss ratio (down from 38 bps) and conservative 79.4% loan-to-deposit ratio.",
-      "Strong CET1 buffers (13.6% SA AIRB / 13.0% UK Standardised) even after \u00a3110m buybacks."
+      "Strong CET1 buffers (13.6% SA AIRB / 13.0% UK Standardised) even after £110m buybacks."
     ],
     "negatives": [
       "UK & South African middle-market commercial real estate & private client sensitivity to rate cuts.",
@@ -106,13 +107,13 @@
     ],
     "background": {
       "business_overview": "Anglo-South African specialist banking and wealth & investment group.",
-      "asset_perimeter": "\u00a335.5bn net core loans and \u00a344.7bn customer deposits across UK/Europe and Southern Africa.",
+      "asset_perimeter": "£35.5bn net core loans and £44.7bn customer deposits across UK/Europe and Southern Africa.",
       "ownership_governance": "Dual-listed DLC structure on LSE and JSE (Investec plc & Investec Ltd)."
     },
     "recent_drivers": [
-      "FY26 Audited Results (Mar-26): Revenue \u00a32,281m (+4.2%), Adj. Op. Profit \u00a3951m (+3.4%), CLR 36 bps, CET1 13.6% Ltd / 13.0% plc.",
-      "2026A: FY26 (Mar-26) revenue \u00a32,281m (+4.2% YoY), pre-provision adj. op. profit \u00a31,075.2m, adj. op. profit \u00a3951m (+3.4%); net core loans \u00a335.5bn, customer deposits \u00a344.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std).",
-      "2025A: FY25 revenue \u00a32,189m, adjusted operating profit \u00a3920m; core credit loss ratio 38 bps."
+      "FY26 Audited Results (Mar-26): Revenue £2,281m (+4.2%), Adj. Op. Profit £951m (+3.4%), CLR 36 bps, CET1 13.6% Ltd / 13.0% plc.",
+      "2026A: FY26 (Mar-26) revenue £2,281m (+4.2% YoY), pre-provision adj. op. profit £1,075.2m, adj. op. profit £951m (+3.4%); net core loans £35.5bn, customer deposits £44.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std).",
+      "2025A: FY25 revenue £2,189m, adjusted operating profit £920m; core credit loss ratio 38 bps."
     ],
     "catalysts": [
       {
@@ -183,18 +184,18 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: Investec Group (Investec Ltd / Investec plc) (FY26 \u00a3951m Profit & 13.6%/13.0% CET1)",
+      "title": "Initial Coverage: Investec Group (Investec Ltd / Investec plc) (FY26 £951m Profit & 13.6%/13.0% CET1)",
       "source": "Investec FY26 (31-Mar-26) Audited LSE/JSE Annual Report, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
-      "summary": "FY26 rev \u00a32,281m (+4.2%), adj. op. profit \u00a3951m (+3.4%), loans \u00a335.5bn, deposits \u00a344.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
+      "summary": "FY26 rev £2,281m (+4.2%), adj. op. profit £951m (+3.4%), loans £35.5bn, deposits £44.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
     }
   ],
   "annotations": [
     {
       "sector": "Banks",
-      "topic": "FY26 \u00a3951m Profit & 13.6%/13.0% CET1",
+      "topic": "FY26 £951m Profit & 13.6%/13.0% CET1",
       "source": "Investec FY26 LSE/JSE",
-      "note": "FY26 rev \u00a32,281m (+4.2%), adj. op. profit \u00a3951m (+3.4%), loans \u00a335.5bn, deposits \u00a344.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
+      "note": "FY26 rev £2,281m (+4.2%), adj. op. profit £951m (+3.4%), loans £35.5bn, deposits £44.7bn (79.4% LDR), CLR 36 bps, CET1 13.6%/13.0%."
     }
   ],
   "market_history": [
@@ -209,7 +210,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -222,7 +224,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

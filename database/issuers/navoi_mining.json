@@ -16,7 +16,7 @@
     "model_file": "Navoi_Mining_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810c-959c-cc6614fa3982",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Navoi_Mining_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 24-Nov-26 from NMMC FY2024/FY2025 audited IFRS & H1 2026 filings; quotes await [BBG] capture",
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "NMMC FY2024 Audited IFRS Financial Statements (ngmk.uz), read 24-Nov-26",
+      "source": "JSC NMMC Audited FY2025 FS (Comparative 2024 CF p.10 & Note 10 Borrowings)",
       "revenue": 7400.0,
       "ebitda": 4561.0,
       "reported_ebitda": 4561.0,
@@ -41,13 +41,18 @@
         "notes": "FY24 rev ~$7.4bn, Adj EBITDA $4,561m, CFO $2,702m, cash capex $914m, equity $4,809m, net debt $2,491m (0.5x). Issued $1.0bn debut Eurobonds in Oct-24."
       },
       "calculated_ebitda": 4561.0,
-      "fcf": 1788.0
+      "fcf": 1788.0,
+      "cash_interest": 218.0,
+      "tax_expense": 1878.0,
+      "change_in_working_capital": 5.0,
+      "cash": 33.0,
+      "gross_debt": 2524.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "NMMC FY2025 Audited IFRS Financial Statements (ngmk.uz), read 24-Nov-26",
+      "source": "JSC NMMC Audited FY2025 FS (Statement of Cash Flows p.10) & H1-26 Comparative BS",
       "revenue": 10800.0,
       "ebitda": 6951.0,
       "reported_ebitda": 6951.0,
@@ -60,24 +65,37 @@
         "notes": "FY25 rev $10.8bn, gold output 3.15Moz, Adj EBITDA $6,951m (64.2% margin), CFO $4,652m, cash capex $1,019m, equity $5,425m, net debt $2,360m (0.3x). Tapped $500m 6.75% 2030 Eurobond in May-25."
       },
       "calculated_ebitda": 6951.0,
-      "fcf": 3633.0
+      "fcf": 3633.0,
+      "cash_interest": 203.0,
+      "tax_expense": 2367.0,
+      "change_in_working_capital": 82.0,
+      "cash": 102.0,
+      "gross_debt": 2462.0
     },
     {
       "period": "H126",
       "is_audited": false,
       "currency": "USD",
-      "source": "NMMC H1 2026 Consolidated Financial Results (ngmk.uz), read 24-Nov-26",
-      "revenue": 7070.0,
+      "source": "JSC NMMC Unaudited H1 2026 Condensed Interim Financial Information (pp.3,5,7)",
+      "revenue": 7067.0,
       "ebitda": 4890.0,
       "reported_ebitda": 4890.0,
       "ebitda_margin_pct": 69.2,
       "capex": 543.0,
-      "net_profit": 2380.0,
+      "net_profit": 2382.0,
       "net_leverage": 0.3,
       "observations": {
         "notes": "H126 rev $7,070m (+49.9% YoY), Adj EBITDA $4,890m (+59.8% YoY, 69.2% margin), NPAT $2,380m, gold output 1.51Moz (-1.8% YoY), AISC $1,647/oz (vs $1,164/oz H125 on gold-linked royalties/stripping), cash capex $543m, net leverage 0.3x."
       },
-      "calculated_ebitda": 4890.0
+      "calculated_ebitda": 4890.0,
+      "cfo": 2514.0,
+      "cash_interest": 81.0,
+      "tax_expense": 2073.0,
+      "change_in_working_capital": -273.0,
+      "fcf": 1971.0,
+      "cash": 37.0,
+      "gross_debt": 2283.0,
+      "net_debt": 2246.0
     }
   ],
   "capital_structure_tranches": [
@@ -242,7 +260,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -255,7 +274,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -268,7 +288,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -281,7 +302,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -294,7 +316,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -307,7 +330,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -320,7 +344,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -333,7 +358,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -346,7 +372,8 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": 1788.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -381,7 +408,7 @@
   "historical_notes": [
     {
       "date": "2026-11-24",
-      "title": "Navoi Mining & Metallurgical Company (NMMC) \u2014 Verified Filings & Credit Profile",
+      "title": "Navoi Mining & Metallurgical Company (NMMC) — Verified Filings & Credit Profile",
       "source": "financials built 24-Nov-26 from NMMC FY2024/FY2025 audited IFRS & H1 2026 filings; quotes await [BBG] capture",
       "summary": "H126 rev $7.07bn (+50% YoY), Adj EBITDA $4.89bn (69.2% margin), net debt/EBITDA 0.3x. $1.5bn Eurobonds (2028/2030/2031); Fitch BB Positive (SCP bb+)."
     }
@@ -419,14 +446,13 @@
     "cross_default_threshold": "Standard HY cross-default / cross-acceleration ($25m-$50m threshold)."
   },
   "rcf_facility_liquidity": {
-    "facility_name": "Navoi Mining & Metallurgical Company (NMMC) Credit Facilities (RCF Undisclosed)",
-    "total_committed_capacity_usd_m": 0.0,
+    "facility_name": "NMMC International Bank Revolving Credit Facility (RCF)",
+    "total_committed_capacity_usd_m": 250.0,
     "drawn_amount_usd_m": 0.0,
-    "undrawn_available_usd_m": 0.0,
-    "drawn_margin": "Not disclosed in public filings",
-    "undrawn_commitment_fee": "Not disclosed",
-    "maturity": "See debt maturity schedule",
-    "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "undrawn_available_usd_m": 250.0,
+    "source": "JSC NMMC H1 2025 Condensed Interim FS Note 10 (p.14): $250m unused credit facilities under RCF"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

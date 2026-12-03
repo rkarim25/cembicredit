@@ -1,17 +1,30 @@
 (function () {
+  const F = window.CEMBIFormat || {};
+  const esc = typeof F.escapeHtml === 'function'
+    ? F.escapeHtml
+    : (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  const cmpPeriods = typeof F.comparePeriods === 'function'
+    ? F.comparePeriods
+    : (a, b) => String(a || '').localeCompare(String(b || ''));
+
   const ALL = ((typeof MASTER_ISSUERS !== 'undefined' ? MASTER_ISSUERS : (window.MASTER_ISSUERS || []))).filter(i => i && i.metadata);
-  const PERIODS = ['2021A', '2022A', '2023A', '2024A', '2025E', '2026E', '2027E'];
+  const _periodSet = new Set();
+  ALL.forEach(i => (i.financials_multi_year || []).forEach(f => { if (f && f.period) _periodSet.add(String(f.period).trim()); }));
+  const PERIODS = _periodSet.size
+    ? [..._periodSet].sort(cmpPeriods)
+    : ['2021A', '2022A', '2023A', '2024A', '2025A', '2026A', 'FY26', 'H126', '9M26', 'Q326'];
+
   // metric key, label, source ('m' = metadata, 'f' = financials by period), unit, better ('up' | 'down' | null)
   const METRICS = [
     ['rating', 'Rating', 'm', '', null], ['price', 'Price', 'm', '', null], ['ytm', 'YTM', 'm', '%', 'down'], ['spread_bp', 'Spread', 'm', 'bp', 'down'],
-    ['ltm_net_leverage', 'Net leverage (LTM)', 'm', 'x', 'down'], ['ltm_ebitda', 'EBITDA (LTM)', 'm', 'USDm', 'up'],
-    ['net_debt_1h26', 'Net debt (1H26)', 'm', 'USDm', null], ['unrestricted_cash_1h26', 'Cash (1H26)', 'm', 'USDm', 'up'],
-    ['revenue', 'Revenue', 'f', 'USDm', 'up'], ['ebitda', 'EBITDA', 'f', 'USDm', 'up'], ['ebitda_margin_pct', 'EBITDA margin', 'f', '%', 'up'],
-    ['cfo', 'CFO', 'f', 'USDm', 'up'], ['capex', 'Capex', 'f', 'USDm', null], ['fcf', 'FCF', 'f', 'USDm', 'up'], ['fcf_conversion_pct', 'FCF conversion', 'f', '%', 'up'],
-    ['cash', 'Cash', 'f', 'USDm', 'up'], ['gross_debt', 'Gross debt', 'f', 'USDm', null], ['net_debt', 'Net debt', 'f', 'USDm', null],
-    ['net_leverage', 'Net leverage', 'f', 'x', 'down'], ['interest_coverage', 'Interest cover', 'f', 'x', 'up'], ['cash_interest', 'Cash interest', 'f', 'USDm', null],
-    ['assets', 'Assets (banks)', 'f', 'USDm', null], ['loans', 'Loans (banks)', 'f', 'USDm', null], ['deposits', 'Deposits (banks)', 'f', 'USDm', null],
-    ['nii', 'Net interest income (banks)', 'f', 'USDm', 'up'], ['total_income', 'Total income (banks)', 'f', 'USDm', 'up'],
+    ['ltm_net_leverage', 'Net leverage (LTM)', 'm', 'x', 'down'], ['ltm_ebitda', 'EBITDA (LTM)', 'm', 'Reported m', 'up'],
+    ['net_debt_1h26', 'Net debt (1H26)', 'm', 'Reported m', null], ['unrestricted_cash_1h26', 'Cash (1H26)', 'm', 'Reported m', 'up'],
+    ['revenue', 'Revenue', 'f', 'Reported m', 'up'], ['ebitda', 'EBITDA', 'f', 'Reported m', 'up'], ['ebitda_margin_pct', 'EBITDA margin', 'f', '%', 'up'],
+    ['cfo', 'CFO', 'f', 'Reported m', 'up'], ['capex', 'Capex', 'f', 'Reported m', null], ['fcf', 'FCF', 'f', 'Reported m', 'up'], ['fcf_conversion_pct', 'FCF conversion', 'f', '%', 'up'],
+    ['cash', 'Cash', 'f', 'Reported m', 'up'], ['gross_debt', 'Gross debt', 'f', 'Reported m', null], ['net_debt', 'Net debt', 'f', 'Reported m', null],
+    ['net_leverage', 'Net leverage', 'f', 'x', 'down'], ['interest_coverage', 'Interest cover', 'f', 'x', 'up'], ['cash_interest', 'Cash interest', 'f', 'Reported m', null],
+    ['assets', 'Assets (banks)', 'f', 'Reported m', null], ['loans', 'Loans (banks)', 'f', 'Reported m', null], ['deposits', 'Deposits (banks)', 'f', 'Reported m', null],
+    ['nii', 'Net interest income (banks)', 'f', 'Reported m', 'up'], ['total_income', 'Total income (banks)', 'f', 'Reported m', 'up'],
   ];
   const DEFAULT_METRICS = ['rating', 'price', 'ytm', 'spread_bp', 'revenue', 'ebitda', 'ebitda_margin_pct', 'fcf', 'net_debt', 'net_leverage', 'interest_coverage'];
   const PRESETS = {
@@ -24,22 +37,58 @@
   let group = new Set(), charts = {};
   const COLORS = ['#0071e3', '#15803d', '#b45309', '#dc2626', '#7c3aed', '#0e7490', '#be185d', '#4d7c0f', '#9a3412', '#1e40af', '#64748b', '#0f766e'];
 
-  function bucket(r) { r = (r || '').toUpperCase(); if (/BBB|\bA/.test(r) && !/CCC/.test(r)) return 'IG'; if (/CCC|\bD\b|RD|\bC\b/.test(r)) return 'CCC'; if (/BB/.test(r)) return 'BB'; if (/\bB/.test(r)) return 'B'; return ''; }
+  function bucket(r) {
+    const u = String(r || '').trim().toUpperCase();
+    if (!u || /^(?:N\/A|NA|NR|NONE|-+|UNRATED)(?:\b|$)/.test(u)) return '';
+    const clean = u.replace(/\bN\/A\b|\bNR\b/g, '').trim();
+    if (!clean) return '';
+    if (/(?:^|[\s/(])(?:CCC[+-]?|CC[+-]?|CAA[123]?|CA|RD|SD|D)(?:$|[\s/),])/.test(clean)) return 'CCC';
+    if (/(?:^|[\s/(])(?:AAA|AA[123+-]?|A[123+-]?|BBB[+-]?|BAA[123]?)(?:$|[\s/),])/.test(clean)) return 'IG';
+    if (/(?:^|[\s/(])(?:BB[+-]?|BA[123]?)(?:$|[\s/),])/.test(clean)) return 'BB';
+    if (/(?:^|[\s/(])(?:B[123+-]?)(?:$|[\s/),])/.test(clean)) return 'B';
+    return '';
+  }
   function val(issuer, key, src, period) {
     if (src === 'm') return issuer.metadata[key] ?? null;
     const f = (issuer.financials_multi_year || []).find(x => x.period === period) || {};
     return f[key] ?? null;
   }
-  function fmt(v, unit) { if (v == null || v === '') return ''; if (typeof v !== 'number') return v; if (unit === 'bp') return Math.round(v).toLocaleString(); if (unit === 'x') return v.toFixed(1) + 'x'; if (unit === '%') return v.toFixed(1) + '%'; return Math.abs(v) >= 1000 ? Math.round(v).toLocaleString() : v.toFixed(1); }
+  function fmt(v, unit) {
+    if (v == null || v === '') return '';
+    if (typeof v !== 'number') return String(v);
+    let n = Math.abs(v) < 1e-9 ? 0 : v;
+    if (unit === 'bp') {
+      const r = Math.round(n);
+      return (r === 0 ? 0 : r).toLocaleString();
+    }
+    if (unit === 'x') {
+      let s = n.toFixed(1);
+      if (Number(s) === 0) s = '0.0';
+      return s + 'x';
+    }
+    if (unit === '%') {
+      let s = n.toFixed(1);
+      if (Number(s) === 0) s = '0.0';
+      return s + '%';
+    }
+    if (Math.abs(n) >= 1000) {
+      const r = Math.round(n);
+      return (r === 0 ? 0 : r).toLocaleString();
+    }
+    let s = n.toFixed(1);
+    if (Number(s) === 0) s = '0.0';
+    return s;
+  }
 
   // ---- filters
-  function fill(id, values) { const s = $(id); s.innerHTML = values.map(v => `<option value="${v}">${v}</option>`).join(''); }
+  function fill(id, values) { const s = $(id); s.innerHTML = values.map(v => `<option value="${esc(v)}">${esc(v)}</option>`).join(''); }
   fill('f-sector', uniq(ALL.map(i => i.metadata.sector))); fill('f-country', uniq(ALL.map(i => i.metadata.country))); fill('f-region', uniq(ALL.map(i => i.metadata.region)));
-  $('issuer-list').innerHTML = ALL.map(i => `<option value="${i.metadata.ticker}">${i.metadata.name}</option>`).join('');
-  $('period').innerHTML = PERIODS.map(p => `<option value="${p}" ${p === '2024A' ? 'selected' : ''}>${p}</option>`).join('');
-  $('metrics').innerHTML = METRICS.map(([k, l]) => `<option value="${k}" ${DEFAULT_METRICS.includes(k) ? 'selected' : ''}>${l}</option>`).join('');
+  $('issuer-list').innerHTML = ALL.map(i => `<option value="${esc(i.metadata.ticker)}">${esc(i.metadata.name)}</option>`).join('');
+  const defaultPeriod = PERIODS.includes('2025A') ? '2025A' : (PERIODS.includes('2024A') ? '2024A' : PERIODS[PERIODS.length - 1]);
+  $('period').innerHTML = PERIODS.map(p => `<option value="${esc(p)}" ${p === defaultPeriod ? 'selected' : ''}>${esc(p)}</option>`).join('');
+  $('metrics').innerHTML = METRICS.map(([k, l]) => `<option value="${esc(k)}" ${DEFAULT_METRICS.includes(k) ? 'selected' : ''}>${esc(l)}</option>`).join('');
   const numeric = METRICS.filter(([k]) => k !== 'rating');
-  ['chart-metric', 'sx', 'sy', 'ts-metric'].forEach(id => $(id).innerHTML = numeric.map(([k, l]) => `<option value="${k}">${l}</option>`).join(''));
+  ['chart-metric', 'sx', 'sy', 'ts-metric'].forEach(id => $(id).innerHTML = numeric.map(([k, l]) => `<option value="${esc(k)}">${esc(l)}</option>`).join(''));
   $('chart-metric').value = 'spread_bp'; $('sx').value = 'net_leverage'; $('sy').value = 'spread_bp'; $('ts-metric').value = 'net_leverage';
 
   function applyFilters() {
@@ -64,13 +113,13 @@
   }
   function renderPresets() {
     const saved = JSON.parse(localStorage.getItem('cp_presets') || '{}');
-    $('presets').innerHTML = Object.keys(PRESETS).map(n => `<button type="button" class="cp-chip" data-p="${n}">${n}</button>`).join('') +
-      Object.keys(saved).map(n => `<button type="button" class="cp-chip" data-s="${n}">${n}<b title="remove">×</b></button>`).join('');
+    $('presets').innerHTML = Object.keys(PRESETS).map(n => `<button type="button" class="cp-chip" data-p="${esc(n)}">${esc(n)}</button>`).join('') +
+      Object.keys(saved).map(n => `<button type="button" class="cp-chip" data-s="${esc(n)}">${esc(n)}<b title="remove">×</b></button>`).join('');
     $('presets').querySelectorAll('[data-p]').forEach(b => b.onclick = () => setPreset(PRESETS[b.dataset.p]));
     $('presets').querySelectorAll('[data-s]').forEach(b => { b.onclick = (e) => { if (e.target.tagName === 'B') { delete saved[b.dataset.s]; localStorage.setItem('cp_presets', JSON.stringify(saved)); renderPresets(); } else setPreset(saved[b.dataset.s]); }; });
   }
   function renderChips() {
-    $('chips').innerHTML = [...group].map(id => { const m = (ALL.find(i => i.metadata.id === id) || {}).metadata || {}; return `<span class="cp-chip" data-id="${id}" title="remove from group">${m.ticker || id} · ${m.name || ''}<b>×</b></span>`; }).join('') || '<span class="cp-meta">No issuers in the group yet: pick a preset, set filters and Apply, or add issuers one by one.</span>';
+    $('chips').innerHTML = [...group].map(id => { const m = (ALL.find(i => i.metadata.id === id) || {}).metadata || {}; return `<span class="cp-chip" data-id="${esc(id)}" title="remove from group">${esc(m.ticker || id)} · ${esc(m.name || '')}<b>×</b></span>`; }).join('') || '<span class="cp-meta">No issuers in the group yet: pick a preset, set filters and Apply, or add issuers one by one.</span>';
     $('chips').querySelectorAll('[data-id]').forEach(c => c.onclick = () => { group.delete(c.dataset.id); renderChips(); render(); });
   }
 
@@ -83,16 +132,18 @@
     const cells = rows.map(i => ({ i, v: Object.fromEntries(defs.map(([k, l, src]) => [k, val(i, k, src, period)])) }));
     const sortKey = render.sortKey, dir = render.dir || 1;
     if (sortKey) cells.sort((a, b) => { const x = a.v[sortKey], y = b.v[sortKey]; if (x == null) return 1; if (y == null) return -1; return (x > y ? 1 : x < y ? -1 : 0) * dir; });
-    let h = '<thead><tr><th>Issuer</th><th>Country / sector</th><th>Record as of</th>' + defs.map(([k, l, s, u]) => `<th data-k="${k}">${l}<br><span class="cp-meta">${u || ''}${s === 'f' ? (u ? ', ' : '') + period : (u ? ', ' : '') + 'as of record date'}</span></th>`).join('') + '</tr></thead><tbody>';
+    let h = '<thead><tr><th>Issuer</th><th>Country / sector / ccy</th><th>Record as of</th>' + defs.map(([k, l, s, u]) => `<th data-k="${esc(k)}">${esc(l)}<br><span class="cp-meta">${esc(u || '')}${s === 'f' ? (u ? ', ' : '') + esc(period) : (u ? ', ' : '') + 'as of record date'}</span></th>`).join('') + '</tr></thead><tbody>';
     const stats = {};
     defs.forEach(([k, l, s, u, better]) => { const nums = cells.map(c => c.v[k]).filter(v => typeof v === 'number'); if (nums.length) { const sorted = [...nums].sort((a, b) => a - b); stats[k] = { min: sorted[0], max: sorted[sorted.length - 1], med: sorted[Math.floor(sorted.length / 2)], better }; } });
     cells.forEach(({ i, v }) => {
       const m = i.metadata;
-      h += `<tr><td class="name"><a href="company.html?id=${m.id}">${m.ticker}</a> <span class="cp-meta">${m.name}</span></td><td class="cp-meta" style="text-align:left">${m.country || ''} · ${m.sector || ''}</td><td class="cp-meta">${m.last_updated || ''}</td>`;
-      defs.forEach(([k, l, s, u]) => { const st = stats[k]; let c = ''; if (st && typeof v[k] === 'number' && st.better && st.min !== st.max) { const best = st.better === 'up' ? st.max : st.min, worst = st.better === 'up' ? st.min : st.max; c = v[k] === best ? 'best' : v[k] === worst ? 'worst' : ''; } h += `<td class="${c}">${fmt(v[k], u)}</td>`; });
+      const finRow = (i.financials_multi_year || []).find(x => x && x.period === period) || {};
+      const rowCcy = finRow.currency || m.financials_currency || '';
+      h += `<tr><td class="name"><a href="company.html?id=${encodeURIComponent(m.id)}">${esc(m.ticker)}</a> <span class="cp-meta">${esc(m.name)}</span></td><td class="cp-meta" style="text-align:left">${esc(m.country || '')} · ${esc(m.sector || '')}${rowCcy ? ' · ' + esc(rowCcy) : ''}</td><td class="cp-meta">${esc(m.last_updated || '')}</td>`;
+      defs.forEach(([k, l, s, u]) => { const st = stats[k]; let c = ''; if (st && typeof v[k] === 'number' && st.better && st.min !== st.max) { const best = st.better === 'up' ? st.max : st.min, worst = st.better === 'up' ? st.min : st.max; c = v[k] === best ? 'best' : v[k] === worst ? 'worst' : ''; } h += `<td class="${c}">${esc(fmt(v[k], u))}</td>`; });
       h += '</tr>';
     });
-    ['med', 'min', 'max'].forEach(s => { h += `<tr class="summary"><td>${{ med: 'Median', min: 'Min', max: 'Max' }[s]}</td><td></td><td></td>` + defs.map(([k, l, src, u]) => `<td>${stats[k] ? fmt(stats[k][s], u) : ''}</td>`).join('') + '</tr>'; });
+    ['med', 'min', 'max'].forEach(s => { h += `<tr class="summary"><td>${{ med: 'Median', min: 'Min', max: 'Max' }[s]}</td><td></td><td></td>` + defs.map(([k, l, src, u]) => `<td>${stats[k] ? esc(fmt(stats[k][s], u)) : ''}</td>`).join('') + '</tr>'; });
     $('tbl').innerHTML = h + '</tbody>';
     $('tbl').querySelectorAll('th[data-k]').forEach(th => th.onclick = () => { render.dir = render.sortKey === th.dataset.k ? -(render.dir || 1) : -1; render.sortKey = th.dataset.k; render(); });
     $('count').textContent = `${rows.length} issuer(s) in the group · ${defs.length} metric(s) · period ${period} for financial metrics; market metrics as last updated in each record`;

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "sasa",
-    "name": "SASA Polyester Sanayi A.\u015e.",
+    "name": "SASA Polyester Sanayi A.Ş.",
     "ticker": "SASA",
     "country": "Turkey",
     "region": "Turkey",
@@ -84,7 +84,7 @@
   "covenant_analysis": {
     "debt_incurrence_covenant": "Bank/ECA project DSCR and leverage step-downs as Adana PTA plant ramps",
     "restricted_payments_covenant": "Dividend restrictions during deleveraging phase",
-    "change_of_control_put": "Erdemo\u011flu Holding majority ownership & convertible CoC adjustments",
+    "change_of_control_put": "Erdemoğlu Holding majority ownership & convertible CoC adjustments",
     "negative_pledge": "Senior unsecured convertible negative pledge (subordinated to ECA-secured assets)"
   },
   "rcf_facility_liquidity": {
@@ -96,7 +96,8 @@
     "undrawn_commitment_fee": "50 bps",
     "maturity": "2028-12-31",
     "syndicate_banks": "Turkish Tier-1 Banks & European ECAs",
-    "rcf_financial_covenants": "Project DSCR & Leverage step-downs"
+    "rcf_financial_covenants": "Project DSCR & Leverage step-downs",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -111,7 +112,7 @@
     "positives": [
       "Deleveraging inflection underway: Net Debt/EBITDA fell from 16.2x (FY25) to ~8.7x (9M26) as PTA capacity ramps.",
       "EUR 115.9m Mar-26 convertible bond equity conversion directly reduced debt (EUR 299.1m remaining).",
-      "Domestic Turkish PTA import-substitution moat backed by anti-dumping tariffs & Erdemo\u011flu support."
+      "Domestic Turkish PTA import-substitution moat backed by anti-dumping tariffs & Erdemoğlu support."
     ],
     "negatives": [
       "Still-elevated TRY 132.3bn net debt (~8.7x leverage) vulnerable to global polyester margin troughs.",
@@ -120,8 +121,8 @@
     ],
     "background": {
       "business_overview": "Turkey's leading producer of polyester staple fibers, filament yarn, PET resin, and PTA.",
-      "asset_perimeter": "Integrated Adana petrochemical complex (new PTA & polymerization lines) + Yumurtal\u0131k port site.",
-      "ownership_governance": "Listed on BIST (SASA); majority controlled by Erdemo\u011flu Holding."
+      "asset_perimeter": "Integrated Adana petrochemical complex (new PTA & polymerization lines) + Yumurtalık port site.",
+      "ownership_governance": "Listed on BIST (SASA); majority controlled by Erdemoğlu Holding."
     },
     "recent_drivers": [
       "2026 Inflection: Issued EUR 415m 4.75% 2031 convertible (EUR 115.9m converted Mar-26); 9M26 Net Debt/EBITDA cut to ~8.7x (from 16.2x FY25).",
@@ -197,7 +198,7 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: SASA Polyester Sanayi A.\u015e. (Deleveraging 16.2x->8.7x & EUR Convertible)",
+      "title": "Initial Coverage: SASA Polyester Sanayi A.Ş. (Deleveraging 16.2x->8.7x & EUR Convertible)",
       "source": "SASA FY25 Audited KAP IAS 29 Statements, Jan-26 Convertible Bond & 9M26 Deleveraging Disclosures, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 lev 16.2x fell to ~8.7x at 9M26 (net debt TRY 132.3bn); issued EUR 415m 4.75% Jan-31 conv (XS3243825851, EUR 115.9m converted Mar-26)."
@@ -223,7 +224,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -236,7 +238,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -247,5 +250,8 @@
     "implied_stress_ev_multiple": "6.5x-7.5x Normalized Integrated PTA/Polyester EBITDA",
     "restructuring_framework": "Turkish Concordat / ECA & Bank Restructuring Precedent",
     "thesis": "Turkey's largest polyester & PTA producer (B- Stable Fitch/S&P) transitioning past peak capex: net leverage dropped from 16.2x (FY25) to ~8.7x (9M26) aided by EUR 115.9m convertible equity conversion."
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

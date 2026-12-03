@@ -48,13 +48,16 @@
       "revenue": 240.0,
       "gross_debt": 525.0,
       "observations": {
-        "notes": "Annual revenue range ~$220-260m (~90% EBITDA from \u00c7etin & Alkumru HPPs with USD-linked YEKDEM tariffs). Issued $450m + $75m tap = $525m 9.625% Aug-30 Green Bond in Feb-25. Fitch downgraded to B+ Stable in Sep-26 as weak hydrology + front-loaded capex pushed FFO net leverage >5x. FY25 consolidated revenue $230m ($272m combined), EBITDA $153m ($181m combined), gross debt $580m, cash $269m, net debt $311m (~2.0x net leverage)."
+        "notes": "Annual revenue range ~$220-260m (~90% EBITDA from Çetin & Alkumru HPPs with USD-linked YEKDEM tariffs). Issued $450m + $75m tap = $525m 9.625% Aug-30 Green Bond in Feb-25. Fitch downgraded to B+ Stable in Sep-26 as weak hydrology + front-loaded capex pushed FFO net leverage >5x. FY25 consolidated revenue $230m ($272m combined), EBITDA $153m ($181m combined), gross debt $580m, cash $269m, net debt $311m (~2.0x net leverage)."
       },
       "ebitda": 153.0,
       "calculated_ebitda": 153.0,
       "cash": 269.0,
       "net_debt": 311.0,
-      "net_leverage": 2.03
+      "net_leverage": 2.03,
+      "ebit": 80.0,
+      "observations_mgmt_2026": "2025A combined EBIT $80m, generation 1.5 TWh (Management Meeting 17-Sep-26).",
+      "ebitda_margin_pct": 63.7
     }
   ],
   "supplementary_data": {
@@ -62,7 +65,8 @@
     "generation_volume_gwh": 3704.0,
     "renewable_capacity_pct": 65.0,
     "fx_indexed_tariffs_pct": 82.0,
-    "capacity_utilization_factor_pct": 54.0
+    "capacity_utilization_factor_pct": 54.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2026": 0.0,
@@ -80,7 +84,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": 4.2,
     "restructuring_framework": "Turkey Commercial & Bankruptcy Code",
-    "thesis": "Fitch downgraded Limak Renewable to B+ Stable (from BB-) in Sep-26 after weak hydrology depressed EBITDA alongside front-loaded expansion capex, keeping FFO net leverage >5x until expected deleveraging around 2029. The $525m 9.625% Aug-30 Green Bond retains natural USD cash flow protection from \u00c7etin/Alkumru YEKDEM tariffs. Structural recovery anchored by Turkey utilities asset perimeter and LIMAKR 9.625% Aug 2030 Green ($525m, Feb-25) seniority."
+    "thesis": "Fitch downgraded Limak Renewable to B+ Stable (from BB-) in Sep-26 after weak hydrology depressed EBITDA alongside front-loaded expansion capex, keeping FFO net leverage >5x until expected deleveraging around 2029. The $525m 9.625% Aug-30 Green Bond retains natural USD cash flow protection from Çetin/Alkumru YEKDEM tariffs. Structural recovery anchored by Turkey utilities asset perimeter and LIMAKR 9.625% Aug 2030 Green ($525m, Feb-25) seniority."
   },
   "annotations": [
     {
@@ -126,12 +130,12 @@
       "sector": "Utilities",
       "topic": "Mid-2026 $525m Green Bond",
       "source": "Bond Issuance Disclosure 2026",
-      "note": "Placed $525m 5.5NC2 green Eurobond ($1.25bn+ demand) to refinance ~80% of debt and fund \u0130ncir & Pervari hydro."
+      "note": "Placed $525m 5.5NC2 green Eurobond ($1.25bn+ demand) to refinance ~80% of debt and fund İncir & Pervari hydro."
     }
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "Limak Renewable FY2024 Strategic Investor Presentation & Capital Markets Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "reporting_currency": "USD",
     "management_guidance_targets": {
       "contracted_ebitda_share": "> 90.0% contracted under long-term take-or-pay Power Purchase Agreements (PPAs)",
       "net_debt_ebitda_target": "< 4.5x - 5.0x at consolidated level (< 1.5x at corporate parent level)",
@@ -163,7 +167,9 @@
       "recent_quarterly_performance": "Consistent high-single-digit EBITDA expansion driven by new capacity commercial operations",
       "esg_decarbonization_milestone": "Avoided over 12M tonnes of CO2 equivalent emissions in 2024 via clean power dispatch",
       "next_earnings_update": "Semi-Annual Project Construction Progress & Capital Allocation Briefing"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -180,7 +186,7 @@
       "maturity_date": "2030-08-15",
       "seniority": "Senior Secured",
       "governing_law": "English",
-      "observation": "Feb-25 $450m + $75m tap; ~90% EBITDA from \u00c7etin & Alkumru hydro assets."
+      "observation": "Feb-25 $450m + $75m tap; ~90% EBITDA from Çetin & Alkumru hydro assets."
     }
   ],
   "rcf_facility_liquidity": {
@@ -192,7 +198,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -224,7 +232,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -293,7 +302,7 @@
   },
   "management_questions": [
     {
-      "question": "Provide construction progress and COD timeline for \u0130ncir and Pervari hydro plants plus pro-forma post-refi DSCR.",
+      "question": "Provide construction progress and COD timeline for İncir and Pervari hydro plants plus pro-forma post-refi DSCR.",
       "focus_area": "Projects & DSCR",
       "relevance": "Key deleveraging driver.",
       "conviction_trigger": "On-budget COD & DSCR >1.4x."
@@ -321,7 +330,8 @@
       "net_leverage": 4.35,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -334,7 +344,8 @@
       "net_leverage": 4.25,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -347,7 +358,8 @@
       "net_leverage": 4.15,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -360,7 +372,8 @@
       "net_leverage": 4.05,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -373,7 +386,8 @@
       "net_leverage": 4.02,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -386,7 +400,8 @@
       "net_leverage": 3.95,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -399,7 +414,8 @@
       "net_leverage": 3.9,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -412,7 +428,8 @@
       "net_leverage": 3.88,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -425,7 +442,8 @@
       "net_leverage": 3.92,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -438,7 +456,8 @@
       "net_leverage": 3.98,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -451,7 +470,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": 137.6,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -464,7 +484,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -477,7 +498,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -490,7 +512,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -503,7 +526,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -516,7 +540,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -529,7 +554,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -542,7 +568,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -555,7 +582,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -568,7 +596,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -581,7 +610,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -594,7 +624,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -607,7 +638,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -620,7 +652,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -633,7 +666,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -646,7 +680,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -659,7 +694,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -672,7 +708,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -685,7 +722,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -698,7 +736,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -711,7 +750,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -724,7 +764,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -737,7 +778,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -750,7 +792,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -763,7 +806,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -776,7 +820,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -789,7 +834,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -802,7 +848,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -815,7 +862,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -828,7 +876,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -841,7 +890,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -854,7 +904,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -867,7 +918,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -880,7 +932,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -893,7 +946,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -906,7 +960,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -919,7 +974,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -932,7 +988,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -945,7 +1002,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -958,7 +1016,8 @@
       "net_leverage": 4.0,
       "ebitda": 275.0,
       "fcf": -110.8,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -971,7 +1030,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -984,7 +1044,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -997,7 +1058,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1010,7 +1072,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1023,7 +1086,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1036,7 +1100,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1049,7 +1114,8 @@
       "net_leverage": 2.13,
       "ebitda": 149.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1140,7 +1206,7 @@
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 Limak Renewable",
+      "title": "26-Nov-26 Filings Rebuild — Limak Renewable",
       "source": "financials rebuilt 26-Nov-26 from Limak Renewable Energy Green Bond Disclosures ($525m 9.625% Aug-30) & Fitch Sep-26 Downgrade to B+ Stable",
       "status": "Archived / Previous Note Run",
       "summary": "financials rebuilt 26-Nov-26 from Limak Renewable Energy Green Bond Disclosures ($525m 9.625% Aug-30) & Fitch Sep-26 Downgrade to B+ Stable"
@@ -1150,29 +1216,29 @@
       "title": "Mid-2026 $525m 5.5NC2 Green Eurobond Refinancing Integrated",
       "source": "Limak Renewable Bond Disclosure (2026)",
       "status": "Q3/9M 2026 Credit Update",
-      "summary": "Closed $525m 5.5NC2 green Eurobond ($1.25bn+ book), refinancing ~80% of legacy debt and funding \u0130ncir & Pervari hydro assets."
+      "summary": "Closed $525m 5.5NC2 green Eurobond ($1.25bn+ book), refinancing ~80% of legacy debt and funding İncir & Pervari hydro assets."
     },
     {
       "date": "2026-09-16",
-      "title": "Limak Renewable \u2014 Management Meeting, EM Investor Conference (17-Sep-2026)",
+      "title": "Limak Renewable — Management Meeting, EM Investor Conference (17-Sep-2026)",
       "source": "J.P. Morgan EM Credit Conference (15-17 Sep 2026)",
       "status": "Archived / Previous Note Run",
-      "summary": "Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.",
-      "details": "# Limak Renewable \u2014 Management Meeting, EM Investor Conference (17-Sep-2026)\n\n**Metadata**: Date: 17-Sep-2026 | Format: Group credit-investor meeting (IR / Corporate Finance Leadership) | Issuer Profile: Clean energy generation subsidiary of Turkish industrial conglomerate Limak Holding. Asset Portfolio: Operational hydro (Alpaslan-2 280MW, Cetin 420MW, Kargi 100MW, Tatar 128MW) and hybrid solar assets. Ratings: Fitch B / S&P B.\n\n---\n\n### Key Points\n\n* **Robust cash generation from hydro baseload**: Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.\n* **Active project pipeline execution & capacities**: Two key hydro assets are under active construction: \u0130ncir HES (120 MW installed capacity on the \u00c7oruh basin) has achieved over 70% physical completion with commercial operation (COD) targeted for 1-Apr-2027, while Tatar HES (128 MW dam commissioned in 2013 on Peri River) is adding ~20 MW hybrid floating solar PV.\n* **Pervari mega-project tendering**: Advancing the 319 MW Pervari hydropower project on the Botan River in Siirt province (budget >$300m, COD 2029); electromechanical equipment tenders are active with primary EPC and turbine procurement contracts slated for finalization by end-2026.\n* **International diversification into Kosovo**: Due to regulatory grid allocation bottlenecks for domestic hybrid solar projects with TE\u0130A\u015e in Turkey, Limak is redirecting growth capital toward Kosovo, developing solar and wind capacity to capture regional Balkan power prices.\n* **Conservative project debt structure**: Debt profile consists primarily of long-tenor, amortising project finance facilities with DFI and commercial bank syndicates, matched against long-term YEKDEM dollar cash flow profiles.\n* **Merchant power price dynamics**: Turkish spot electricity prices have stabilized following Q2 hydro-driven volatility, with Limak optimizing reservoir storage to sell into peak day-ahead hours at premium tariffs.\n\n### Takeaways\n\n**Operational cash flow anchored by dollar-linked YEKDEM tariffs.**  \nLimak Renewable's operating fleet of hydropower plants\u2014including the massive Alpaslan-2 (280 MW) and Cetin (420 MW) dams\u2014operates with superior cash conversion. A significant portion of generation continues to benefit from statutory YEKDEM feed-in tariffs, which guarantee hard-currency floor revenues in USD terms, shielding the company from Turkish lira depreciation and domestic inflation.\n\n**\u0130ncir project tracks toward April 2027 commercial launch.**  \nThe construction of the 120 MW \u0130ncir hydroelectric project on the \u00c7oruh River basin has surpassed 70% physical completion, with tunnel boring and dam wall construction largely finalized. Management confirmed that the first generating turbine unit remains on track for commercial operation (COD) by 1 April 2027. Once commissioned, \u0130ncir will provide immediate incremental EBITDA under the updated YEKDEM tariff framework.\n\n**Pervari tender launch represents next capital expenditure cycle.**  \nThe planned 319 MW Pervari hydro project in Siirt represents the next major growth leg for the group, with a total investment budget exceeding $300m and COD scheduled for 2029. Management is conducting electromechanical tendering and aims to award main turbine procurement contracts before year-end 2026. Financing will follow the group's standard template: 75\u201380% long-term non-recourse project debt with a 3\u20134 year construction grace period, backed by export credit agencies (ECAs) and local syndicates.\n\n**Pragmatic geographic pivot to Kosovo renewables.**  \nFacing delays from Turkish transmission operator TE\u0130A\u015e in allocating grid capacity for hybrid solar installations at existing dam sites (such as the ~20 MW hybrid addition at Tatar HES), Limak has proactively diversified across the Balkans. The company is advancing solar and wind projects in Kosovo, leveraging Limak Holding's existing footprint in the country (Pristina Airport and KEDS electricity distribution) to achieve favorable grid access and euro-denominated offtake contracts.\n\n**Prudent leverage and parent ring-fencing.**  \nLimak Renewable operates in a distinct corporate silo from the parent holding company's construction and infrastructure concessions. Net leverage sits at manageable levels (~3.0x net debt/EBITDA), with project cash flows ring-fenced to amortise project debt while allowing steady dividend upstreaming to the genco HoldCo.\n\n\n### Guidance \u2014 Limak Renewable\n\n| Metric | Guidance / Desk Assessment |\n| :--- | :--- |\n| **EBITDA & Margin Outlook** | FY26 EBITDA guided to track steady y/y, supported by solid hydrology and reservoir dispatch optimization; EBITDA margins guided >75%. |\n| **Capex Commitments** | FY26\u201327 capex concentrated on \u0130ncir completion ($40\u201350m remaining spend) and initial civil earthworks for Pervari. |\n| **Commissioning Milestones** | \u0130ncir (120 MW) Unit 1 COD targeted for 1-Apr-2027; Tatar solar hybrid additions to complete in H2-27. |\n| **Pervari Project Budget** | Total project budget >$300m for 319 MW capacity; main electromechanical procurement closing end-2026; COD 2029. |\n| **Free Cash Flow (FCF)** | Sustained positive operational cash flow; project equity injections funded from genco cash reserves without parent dilution. |\n| **Net Leverage Trajectory** | Net debt to EBITDA targeted to remain around ~3.0x through the active construction cycle. |\n\n### Funding & Issuance\n\n| Item | Detail |\n| :--- | :--- |\n| **Project Finance Debt** | Structured as long-term senior secured amortising bank consortium facilities; average remaining tenor 7\u20139 years matched to dollar YEKDEM revenues. |\n| **Refinancing Pipeline** | Evaluating debut green Eurobond issuance or syndicated DFI facility once \u0130ncir achieves commercial operation. |\n| **Liquidity Buffer & DSRA** | Robust cash reserves maintained at project level to satisfy mandatory 6-month debt service reserve accounts (DSRA). |\n| **Parent Separation & Silo** | Ring-fenced financing silo; zero cross-guarantees with Limak Cement or Limak Port bond structures. |\n\n### Watch Items\n\n* Execution of 120 MW \u0130ncir Unit 1 commercial commissioning by 1-Apr-2027.\n* Award and contract finalization for the 319 MW Pervari electromechanical procurement by end-2026.\n* TE\u0130A\u015e regulatory rulings on Turkish hybrid renewable grid capacity allocations.\n* Autumn and winter precipitation levels across eastern Turkish river basins.\n* Progress on Kosovo renewable project licensing and grid interconnection agreements.\n\n### In Our View\n\nLimak Renewable represents the gold standard of Turkish private power generation, distinguished by its massive baseload hydro assets (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) and premier engineering pedigree. The company's heavy reliance on dollar-linked YEKDEM feed-in tariffs insulates it almost entirely from Turkish sovereign macro volatility and currency depreciation, while its dispatchable reservoirs allow management to capture peak merchant spot pricing during high-demand hours.\n\nFrom a credit standpoint, the credit profile is conservative. Non-recourse project debt amortises predictably against guaranteed cash flows, and management's decision to pivot to Kosovo demonstrates sharp commercial agility in bypassing domestic grid bottlenecks. With 120 MW \u0130ncir set to enter service in April 2027 and add high-margin generation, Limak Renewable remains an exemplary defensive credit within the Turkish corporate universe. We maintain an Overweight stance on Limak generation assets.\n\n\n---\n"
+      "summary": "Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.",
+      "details": "# Limak Renewable — Management Meeting, EM Investor Conference (17-Sep-2026)\n\n**Metadata**: Date: 17-Sep-2026 | Format: Group credit-investor meeting (IR / Corporate Finance Leadership) | Issuer Profile: Clean energy generation subsidiary of Turkish industrial conglomerate Limak Holding. Asset Portfolio: Operational hydro (Alpaslan-2 280MW, Cetin 420MW, Kargi 100MW, Tatar 128MW) and hybrid solar assets. Ratings: Fitch B / S&P B.\n\n---\n\n### Key Points\n\n* **Robust cash generation from hydro baseload**: Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.\n* **Active project pipeline execution & capacities**: Two key hydro assets are under active construction: İncir HES (120 MW installed capacity on the Çoruh basin) has achieved over 70% physical completion with commercial operation (COD) targeted for 1-Apr-2027, while Tatar HES (128 MW dam commissioned in 2013 on Peri River) is adding ~20 MW hybrid floating solar PV.\n* **Pervari mega-project tendering**: Advancing the 319 MW Pervari hydropower project on the Botan River in Siirt province (budget >$300m, COD 2029); electromechanical equipment tenders are active with primary EPC and turbine procurement contracts slated for finalization by end-2026.\n* **International diversification into Kosovo**: Due to regulatory grid allocation bottlenecks for domestic hybrid solar projects with TEİAŞ in Turkey, Limak is redirecting growth capital toward Kosovo, developing solar and wind capacity to capture regional Balkan power prices.\n* **Conservative project debt structure**: Debt profile consists primarily of long-tenor, amortising project finance facilities with DFI and commercial bank syndicates, matched against long-term YEKDEM dollar cash flow profiles.\n* **Merchant power price dynamics**: Turkish spot electricity prices have stabilized following Q2 hydro-driven volatility, with Limak optimizing reservoir storage to sell into peak day-ahead hours at premium tariffs.\n\n### Takeaways\n\n**Operational cash flow anchored by dollar-linked YEKDEM tariffs.**  \nLimak Renewable's operating fleet of hydropower plants—including the massive Alpaslan-2 (280 MW) and Cetin (420 MW) dams—operates with superior cash conversion. A significant portion of generation continues to benefit from statutory YEKDEM feed-in tariffs, which guarantee hard-currency floor revenues in USD terms, shielding the company from Turkish lira depreciation and domestic inflation.\n\n**İncir project tracks toward April 2027 commercial launch.**  \nThe construction of the 120 MW İncir hydroelectric project on the Çoruh River basin has surpassed 70% physical completion, with tunnel boring and dam wall construction largely finalized. Management confirmed that the first generating turbine unit remains on track for commercial operation (COD) by 1 April 2027. Once commissioned, İncir will provide immediate incremental EBITDA under the updated YEKDEM tariff framework.\n\n**Pervari tender launch represents next capital expenditure cycle.**  \nThe planned 319 MW Pervari hydro project in Siirt represents the next major growth leg for the group, with a total investment budget exceeding $300m and COD scheduled for 2029. Management is conducting electromechanical tendering and aims to award main turbine procurement contracts before year-end 2026. Financing will follow the group's standard template: 75–80% long-term non-recourse project debt with a 3–4 year construction grace period, backed by export credit agencies (ECAs) and local syndicates.\n\n**Pragmatic geographic pivot to Kosovo renewables.**  \nFacing delays from Turkish transmission operator TEİAŞ in allocating grid capacity for hybrid solar installations at existing dam sites (such as the ~20 MW hybrid addition at Tatar HES), Limak has proactively diversified across the Balkans. The company is advancing solar and wind projects in Kosovo, leveraging Limak Holding's existing footprint in the country (Pristina Airport and KEDS electricity distribution) to achieve favorable grid access and euro-denominated offtake contracts.\n\n**Prudent leverage and parent ring-fencing.**  \nLimak Renewable operates in a distinct corporate silo from the parent holding company's construction and infrastructure concessions. Net leverage sits at manageable levels (~3.0x net debt/EBITDA), with project cash flows ring-fenced to amortise project debt while allowing steady dividend upstreaming to the genco HoldCo.\n\n\n### Guidance — Limak Renewable\n\n| Metric | Guidance / Desk Assessment |\n| :--- | :--- |\n| **EBITDA & Margin Outlook** | FY26 EBITDA guided to track steady y/y, supported by solid hydrology and reservoir dispatch optimization; EBITDA margins guided >75%. |\n| **Capex Commitments** | FY26–27 capex concentrated on İncir completion ($40–50m remaining spend) and initial civil earthworks for Pervari. |\n| **Commissioning Milestones** | İncir (120 MW) Unit 1 COD targeted for 1-Apr-2027; Tatar solar hybrid additions to complete in H2-27. |\n| **Pervari Project Budget** | Total project budget >$300m for 319 MW capacity; main electromechanical procurement closing end-2026; COD 2029. |\n| **Free Cash Flow (FCF)** | Sustained positive operational cash flow; project equity injections funded from genco cash reserves without parent dilution. |\n| **Net Leverage Trajectory** | Net debt to EBITDA targeted to remain around ~3.0x through the active construction cycle. |\n\n### Funding & Issuance\n\n| Item | Detail |\n| :--- | :--- |\n| **Project Finance Debt** | Structured as long-term senior secured amortising bank consortium facilities; average remaining tenor 7–9 years matched to dollar YEKDEM revenues. |\n| **Refinancing Pipeline** | Evaluating debut green Eurobond issuance or syndicated DFI facility once İncir achieves commercial operation. |\n| **Liquidity Buffer & DSRA** | Robust cash reserves maintained at project level to satisfy mandatory 6-month debt service reserve accounts (DSRA). |\n| **Parent Separation & Silo** | Ring-fenced financing silo; zero cross-guarantees with Limak Cement or Limak Port bond structures. |\n\n### Watch Items\n\n* Execution of 120 MW İncir Unit 1 commercial commissioning by 1-Apr-2027.\n* Award and contract finalization for the 319 MW Pervari electromechanical procurement by end-2026.\n* TEİAŞ regulatory rulings on Turkish hybrid renewable grid capacity allocations.\n* Autumn and winter precipitation levels across eastern Turkish river basins.\n* Progress on Kosovo renewable project licensing and grid interconnection agreements.\n\n### In Our View\n\nLimak Renewable represents the gold standard of Turkish private power generation, distinguished by its massive baseload hydro assets (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) and premier engineering pedigree. The company's heavy reliance on dollar-linked YEKDEM feed-in tariffs insulates it almost entirely from Turkish sovereign macro volatility and currency depreciation, while its dispatchable reservoirs allow management to capture peak merchant spot pricing during high-demand hours.\n\nFrom a credit standpoint, the credit profile is conservative. Non-recourse project debt amortises predictably against guaranteed cash flows, and management's decision to pivot to Kosovo demonstrates sharp commercial agility in bypassing domestic grid bottlenecks. With 120 MW İncir set to enter service in April 2027 and add high-margin generation, Limak Renewable remains an exemplary defensive credit within the Turkish corporate universe. We maintain an Overweight stance on Limak generation assets.\n\n\n---\n"
     },
     {
       "date": "17-Sep-2026",
-      "title": "Limak Renewable \u2014 Management Meeting, EM Investor Conference (17-Sep-2026)",
+      "title": "Limak Renewable — Management Meeting, EM Investor Conference (17-Sep-2026)",
       "source": "J.P. Morgan EM Credit Conference (15-17 Sep 2026)",
       "status": "Enriched Research Note (Strict 2-Column Tables)",
-      "summary": "Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.",
-      "details": "# Limak Renewable \u2014 Management Meeting, EM Investor Conference (17-Sep-2026)\n\n**Metadata**: Date: 17-Sep-2026 | Format: Group credit-investor meeting (IR / Corporate Finance Leadership) | Issuer Profile: Clean energy generation subsidiary of Turkish industrial conglomerate Limak Holding. Asset Portfolio: Operational hydro (Alpaslan-2 280MW, Cetin 420MW, Kargi 100MW, Tatar 128MW) and hybrid solar assets. Ratings: Fitch B / S&P B.\n\n---\n\n### Key Points\n\n* **Robust cash generation from hydro baseload**: Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.\n* **Active project pipeline execution & capacities**: Two key hydro assets are under active construction: \u0130ncir HES (120 MW installed capacity on the \u00c7oruh basin) has achieved over 70% physical completion with commercial operation (COD) targeted for 1-Apr-2027, while Tatar HES (128 MW dam commissioned in 2013 on Peri River) is adding ~20 MW hybrid floating solar PV.\n* **Pervari mega-project tendering**: Advancing the 319 MW Pervari hydropower project on the Botan River in Siirt province (budget >$300m, COD 2029); electromechanical equipment tenders are active with primary EPC and turbine procurement contracts slated for finalization by end-2026.\n* **International diversification into Kosovo**: Due to regulatory grid allocation bottlenecks for domestic hybrid solar projects with TE\u0130A\u015e in Turkey, Limak is redirecting growth capital toward Kosovo, developing solar and wind capacity to capture regional Balkan power prices.\n* **Conservative project debt structure**: Debt profile consists primarily of long-tenor, amortising project finance facilities with DFI and commercial bank syndicates, matched against long-term YEKDEM dollar cash flow profiles.\n* **Merchant power price dynamics**: Turkish spot electricity prices have stabilized following Q2 hydro-driven volatility, with Limak optimizing reservoir storage to sell into peak day-ahead hours at premium tariffs.\n\n### Takeaways\n\n**Operational cash flow anchored by dollar-linked YEKDEM tariffs.**  \nLimak Renewable's operating fleet of hydropower plants\u2014including the massive Alpaslan-2 (280 MW) and Cetin (420 MW) dams\u2014operates with superior cash conversion. A significant portion of generation continues to benefit from statutory YEKDEM feed-in tariffs, which guarantee hard-currency floor revenues in USD terms, shielding the company from Turkish lira depreciation and domestic inflation.\n\n**\u0130ncir project tracks toward April 2027 commercial launch.**  \nThe construction of the 120 MW \u0130ncir hydroelectric project on the \u00c7oruh River basin has surpassed 70% physical completion, with tunnel boring and dam wall construction largely finalized. Management confirmed that the first generating turbine unit remains on track for commercial operation (COD) by 1 April 2027. Once commissioned, \u0130ncir will provide immediate incremental EBITDA under the updated YEKDEM tariff framework.\n\n**Pervari tender launch represents next capital expenditure cycle.**  \nThe planned 319 MW Pervari hydro project in Siirt represents the next major growth leg for the group, with a total investment budget exceeding $300m and COD scheduled for 2029. Management is conducting electromechanical tendering and aims to award main turbine procurement contracts before year-end 2026. Financing will follow the group's standard template: 75\u201380% long-term non-recourse project debt with a 3\u20134 year construction grace period, backed by export credit agencies (ECAs) and local syndicates.\n\n**Pragmatic geographic pivot to Kosovo renewables.**  \nFacing delays from Turkish transmission operator TE\u0130A\u015e in allocating grid capacity for hybrid solar installations at existing dam sites (such as the ~20 MW hybrid addition at Tatar HES), Limak has proactively diversified across the Balkans. The company is advancing solar and wind projects in Kosovo, leveraging Limak Holding's existing footprint in the country (Pristina Airport and KEDS electricity distribution) to achieve favorable grid access and euro-denominated offtake contracts.\n\n**Prudent leverage and parent ring-fencing.**  \nLimak Renewable operates in a distinct corporate silo from the parent holding company's construction and infrastructure concessions. Net leverage sits at manageable levels (~3.0x net debt/EBITDA), with project cash flows ring-fenced to amortise project debt while allowing steady dividend upstreaming to the genco HoldCo.\n\n\n### Guidance \u2014 Limak Renewable\n\n| Metric | Guidance / Desk Assessment |\n| :--- | :--- |\n| **EBITDA & Margin Outlook** | FY26 EBITDA guided to track steady y/y, supported by solid hydrology and reservoir dispatch optimization; EBITDA margins guided >75%. |\n| **Capex Commitments** | FY26\u201327 capex concentrated on \u0130ncir completion ($40\u201350m remaining spend) and initial civil earthworks for Pervari. |\n| **Commissioning Milestones** | \u0130ncir (120 MW) Unit 1 COD targeted for 1-Apr-2027; Tatar solar hybrid additions to complete in H2-27. |\n| **Pervari Project Budget** | Total project budget >$300m for 319 MW capacity; main electromechanical procurement closing end-2026; COD 2029. |\n| **Free Cash Flow (FCF)** | Sustained positive operational cash flow; project equity injections funded from genco cash reserves without parent dilution. |\n| **Net Leverage Trajectory** | Net debt to EBITDA targeted to remain around ~3.0x through the active construction cycle. |\n\n### Funding & Issuance\n\n| Item | Detail |\n| :--- | :--- |\n| **Project Finance Debt** | Structured as long-term senior secured amortising bank consortium facilities; average remaining tenor 7\u20139 years matched to dollar YEKDEM revenues. |\n| **Refinancing Pipeline** | Evaluating debut green Eurobond issuance or syndicated DFI facility once \u0130ncir achieves commercial operation. |\n| **Liquidity Buffer & DSRA** | Robust cash reserves maintained at project level to satisfy mandatory 6-month debt service reserve accounts (DSRA). |\n| **Parent Separation & Silo** | Ring-fenced financing silo; zero cross-guarantees with Limak Cement or Limak Port bond structures. |\n\n### Watch Items\n\n* Execution of 120 MW \u0130ncir Unit 1 commercial commissioning by 1-Apr-2027.\n* Award and contract finalization for the 319 MW Pervari electromechanical procurement by end-2026.\n* TE\u0130A\u015e regulatory rulings on Turkish hybrid renewable grid capacity allocations.\n* Autumn and winter precipitation levels across eastern Turkish river basins.\n* Progress on Kosovo renewable project licensing and grid interconnection agreements.\n\n### In Our View\n\nLimak Renewable represents the gold standard of Turkish private power generation, distinguished by its massive baseload hydro assets (Alpaslan-2 280MW, \u00c7etin 420MW, Karg\u0131 100MW, Tatar 128MW) and premier engineering pedigree. The company's heavy reliance on dollar-linked YEKDEM feed-in tariffs insulates it almost entirely from Turkish sovereign macro volatility and currency depreciation, while its dispatchable reservoirs allow management to capture peak merchant spot pricing during high-demand hours.\n\nFrom a credit standpoint, the credit profile is conservative. Non-recourse project debt amortises predictably against guaranteed cash flows, and management's decision to pivot to Kosovo demonstrates sharp commercial agility in bypassing domestic grid bottlenecks. With 120 MW \u0130ncir set to enter service in April 2027 and add high-margin generation, Limak Renewable remains an exemplary defensive credit within the Turkish corporate universe. We maintain an Overweight stance on Limak generation assets.\n\n\n---\n"
+      "summary": "Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.",
+      "details": "# Limak Renewable — Management Meeting, EM Investor Conference (17-Sep-2026)\n\n**Metadata**: Date: 17-Sep-2026 | Format: Group credit-investor meeting (IR / Corporate Finance Leadership) | Issuer Profile: Clean energy generation subsidiary of Turkish industrial conglomerate Limak Holding. Asset Portfolio: Operational hydro (Alpaslan-2 280MW, Cetin 420MW, Kargi 100MW, Tatar 128MW) and hybrid solar assets. Ratings: Fitch B / S&P B.\n\n---\n\n### Key Points\n\n* **Robust cash generation from hydro baseload**: Operational portfolio anchored by flagship dispatchable hydropower plants (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) benefiting from dollar-linked YEKDEM feed-in tariffs, providing high-visibility cash flow and operating EBITDA margins above 75%.\n* **Active project pipeline execution & capacities**: Two key hydro assets are under active construction: İncir HES (120 MW installed capacity on the Çoruh basin) has achieved over 70% physical completion with commercial operation (COD) targeted for 1-Apr-2027, while Tatar HES (128 MW dam commissioned in 2013 on Peri River) is adding ~20 MW hybrid floating solar PV.\n* **Pervari mega-project tendering**: Advancing the 319 MW Pervari hydropower project on the Botan River in Siirt province (budget >$300m, COD 2029); electromechanical equipment tenders are active with primary EPC and turbine procurement contracts slated for finalization by end-2026.\n* **International diversification into Kosovo**: Due to regulatory grid allocation bottlenecks for domestic hybrid solar projects with TEİAŞ in Turkey, Limak is redirecting growth capital toward Kosovo, developing solar and wind capacity to capture regional Balkan power prices.\n* **Conservative project debt structure**: Debt profile consists primarily of long-tenor, amortising project finance facilities with DFI and commercial bank syndicates, matched against long-term YEKDEM dollar cash flow profiles.\n* **Merchant power price dynamics**: Turkish spot electricity prices have stabilized following Q2 hydro-driven volatility, with Limak optimizing reservoir storage to sell into peak day-ahead hours at premium tariffs.\n\n### Takeaways\n\n**Operational cash flow anchored by dollar-linked YEKDEM tariffs.**  \nLimak Renewable's operating fleet of hydropower plants—including the massive Alpaslan-2 (280 MW) and Cetin (420 MW) dams—operates with superior cash conversion. A significant portion of generation continues to benefit from statutory YEKDEM feed-in tariffs, which guarantee hard-currency floor revenues in USD terms, shielding the company from Turkish lira depreciation and domestic inflation.\n\n**İncir project tracks toward April 2027 commercial launch.**  \nThe construction of the 120 MW İncir hydroelectric project on the Çoruh River basin has surpassed 70% physical completion, with tunnel boring and dam wall construction largely finalized. Management confirmed that the first generating turbine unit remains on track for commercial operation (COD) by 1 April 2027. Once commissioned, İncir will provide immediate incremental EBITDA under the updated YEKDEM tariff framework.\n\n**Pervari tender launch represents next capital expenditure cycle.**  \nThe planned 319 MW Pervari hydro project in Siirt represents the next major growth leg for the group, with a total investment budget exceeding $300m and COD scheduled for 2029. Management is conducting electromechanical tendering and aims to award main turbine procurement contracts before year-end 2026. Financing will follow the group's standard template: 75–80% long-term non-recourse project debt with a 3–4 year construction grace period, backed by export credit agencies (ECAs) and local syndicates.\n\n**Pragmatic geographic pivot to Kosovo renewables.**  \nFacing delays from Turkish transmission operator TEİAŞ in allocating grid capacity for hybrid solar installations at existing dam sites (such as the ~20 MW hybrid addition at Tatar HES), Limak has proactively diversified across the Balkans. The company is advancing solar and wind projects in Kosovo, leveraging Limak Holding's existing footprint in the country (Pristina Airport and KEDS electricity distribution) to achieve favorable grid access and euro-denominated offtake contracts.\n\n**Prudent leverage and parent ring-fencing.**  \nLimak Renewable operates in a distinct corporate silo from the parent holding company's construction and infrastructure concessions. Net leverage sits at manageable levels (~3.0x net debt/EBITDA), with project cash flows ring-fenced to amortise project debt while allowing steady dividend upstreaming to the genco HoldCo.\n\n\n### Guidance — Limak Renewable\n\n| Metric | Guidance / Desk Assessment |\n| :--- | :--- |\n| **EBITDA & Margin Outlook** | FY26 EBITDA guided to track steady y/y, supported by solid hydrology and reservoir dispatch optimization; EBITDA margins guided >75%. |\n| **Capex Commitments** | FY26–27 capex concentrated on İncir completion ($40–50m remaining spend) and initial civil earthworks for Pervari. |\n| **Commissioning Milestones** | İncir (120 MW) Unit 1 COD targeted for 1-Apr-2027; Tatar solar hybrid additions to complete in H2-27. |\n| **Pervari Project Budget** | Total project budget >$300m for 319 MW capacity; main electromechanical procurement closing end-2026; COD 2029. |\n| **Free Cash Flow (FCF)** | Sustained positive operational cash flow; project equity injections funded from genco cash reserves without parent dilution. |\n| **Net Leverage Trajectory** | Net debt to EBITDA targeted to remain around ~3.0x through the active construction cycle. |\n\n### Funding & Issuance\n\n| Item | Detail |\n| :--- | :--- |\n| **Project Finance Debt** | Structured as long-term senior secured amortising bank consortium facilities; average remaining tenor 7–9 years matched to dollar YEKDEM revenues. |\n| **Refinancing Pipeline** | Evaluating debut green Eurobond issuance or syndicated DFI facility once İncir achieves commercial operation. |\n| **Liquidity Buffer & DSRA** | Robust cash reserves maintained at project level to satisfy mandatory 6-month debt service reserve accounts (DSRA). |\n| **Parent Separation & Silo** | Ring-fenced financing silo; zero cross-guarantees with Limak Cement or Limak Port bond structures. |\n\n### Watch Items\n\n* Execution of 120 MW İncir Unit 1 commercial commissioning by 1-Apr-2027.\n* Award and contract finalization for the 319 MW Pervari electromechanical procurement by end-2026.\n* TEİAŞ regulatory rulings on Turkish hybrid renewable grid capacity allocations.\n* Autumn and winter precipitation levels across eastern Turkish river basins.\n* Progress on Kosovo renewable project licensing and grid interconnection agreements.\n\n### In Our View\n\nLimak Renewable represents the gold standard of Turkish private power generation, distinguished by its massive baseload hydro assets (Alpaslan-2 280MW, Çetin 420MW, Kargı 100MW, Tatar 128MW) and premier engineering pedigree. The company's heavy reliance on dollar-linked YEKDEM feed-in tariffs insulates it almost entirely from Turkish sovereign macro volatility and currency depreciation, while its dispatchable reservoirs allow management to capture peak merchant spot pricing during high-demand hours.\n\nFrom a credit standpoint, the credit profile is conservative. Non-recourse project debt amortises predictably against guaranteed cash flows, and management's decision to pivot to Kosovo demonstrates sharp commercial agility in bypassing domestic grid bottlenecks. With 120 MW İncir set to enter service in April 2027 and add high-margin generation, Limak Renewable remains an exemplary defensive credit within the Turkish corporate universe. We maintain an Overweight stance on Limak generation assets.\n\n\n---\n"
     }
   ],
   "credit_view": {
     "verdict": {
       "stance": "Neutral / Hydro-Linked USD Cash Flows vs Elevated >5x Capex Leverage (B+ Stable)",
-      "summary": "Fitch downgraded Limak Renewable to B+ Stable (from BB-) in Sep-26 after weak hydrology depressed EBITDA alongside front-loaded expansion capex, keeping FFO net leverage >5x until expected deleveraging around 2029. The $525m 9.625% Aug-30 Green Bond retains natural USD cash flow protection from \u00c7etin/Alkumru YEKDEM tariffs.",
+      "summary": "Fitch downgraded Limak Renewable to B+ Stable (from BB-) in Sep-26 after weak hydrology depressed EBITDA alongside front-loaded expansion capex, keeping FFO net leverage >5x until expected deleveraging around 2029. The $525m 9.625% Aug-30 Green Bond retains natural USD cash flow protection from Çetin/Alkumru YEKDEM tariffs.",
       "target_price": null,
       "current_price": 98.2,
       "ytm": 8.75,
@@ -1184,24 +1250,24 @@
       "Strong institutional reception ('Bond Deal of the Year' 2026)."
     ],
     "negatives": [
-      "Elevated ~4.0x consolidated net leverage and construction execution on \u0130ncir/Pervari hydro.",
-      "Hydrology variability and T\u00fcrkiye sovereign/regulatory risk.",
+      "Elevated ~4.0x consolidated net leverage and construction execution on İncir/Pervari hydro.",
+      "Hydrology variability and Türkiye sovereign/regulatory risk.",
       "Parent Limak Holding group cross-sector capital needs."
     ],
     "background": {
-      "business_overview": "Renewable power generation arm of Limak Group operating hydro, geothermal, and solar plants across T\u00fcrkiye.",
-      "asset_perimeter": "Existing hydro/geothermal fleet plus \u0130ncir and Pervari hydroelectric projects.",
+      "business_overview": "Renewable power generation arm of Limak Group operating hydro, geothermal, and solar plants across Türkiye.",
+      "asset_perimeter": "Existing hydro/geothermal fleet plus İncir and Pervari hydroelectric projects.",
       "ownership_governance": "Owned by Limak Holding; BIST/international bond reporting."
     },
     "recent_drivers": [
       "Late-2026: Fitch adjusted Limak Yenilenebilir Enerji IDR to 'B+' Stable citing macro pressures, leverage metrics, and extensive hydro capex cycles.",
-      "Mid-2026 Issuance: Priced $525m 5.5NC2 green Eurobond ($1.25bn+ demand) refinancing ~80% of debt and funding \u0130ncir/Pervari hydro.",
-      "2025A: Annual revenue range ~$220-260m (~90% EBITDA from \u00c7etin & Alkumru HPPs with USD-linked YEKDEM tariffs). Issued $450m + $75m tap = $525m 9.625% Aug-30 Green Bond in Feb-25. Fitch downgraded to B+ Stable in Sep-26 as weak hydrology + front-loaded capex pushed FFO net leverage >5x. FY25 consolidated revenue $230m ("
+      "Mid-2026 Issuance: Priced $525m 5.5NC2 green Eurobond ($1.25bn+ demand) refinancing ~80% of debt and funding İncir/Pervari hydro.",
+      "2025A: Annual revenue range ~$220-260m (~90% EBITDA from Çetin & Alkumru HPPs with USD-linked YEKDEM tariffs). Issued $450m + $75m tap = $525m 9.625% Aug-30 Green Bond in Feb-25. Fitch downgraded to B+ Stable in Sep-26 as weak hydrology + front-loaded capex pushed FFO net leverage >5x. FY25 consolidated revenue $230m ("
     ],
     "catalysts": [
       {
         "date": "2027",
-        "event": "\u0130ncir & Pervari Hydro Commissioning Milestones",
+        "event": "İncir & Pervari Hydro Commissioning Milestones",
         "impact": "Drives step-down in net leverage from ~4.0x toward 3.0x."
       },
       {
@@ -1213,7 +1279,7 @@
     "last_updated": "2026-11-26",
     "management_questions": [
       {
-        "question": "Provide construction progress and COD timeline for \u0130ncir and Pervari hydro plants plus pro-forma post-refi DSCR.",
+        "question": "Provide construction progress and COD timeline for İncir and Pervari hydro plants plus pro-forma post-refi DSCR.",
         "focus_area": "Projects & DSCR",
         "relevance": "Key deleveraging driver.",
         "conviction_trigger": "On-budget COD & DSCR >1.4x."

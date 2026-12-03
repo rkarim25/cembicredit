@@ -105,7 +105,8 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2030-12-31",
     "syndicate_banks": "MNB & European Clearing Banks",
-    "rcf_financial_covenants": "MNB CAR & EU MREL compliance"
+    "rcf_financial_covenants": "MNB CAR & EU MREL compliance",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -115,7 +116,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "MBH Bank is Hungary's #2 lender (>16% market share, HUF 13.04trn assets at 3Q26) formed from the MKB/Takar\u00e9k/Budapest Bank merger. Capital is very strong (18.6% CET1, 20.8% CAR) and MREL targets are well covered after EUR 1.95bn in 2025-26 EUR issuances, though Hungarian windfall/extra-profit taxes and 3.8% NPLs cap ROE (7.5-12.7%)."
+      "summary": "MBH Bank is Hungary's #2 lender (>16% market share, HUF 13.04trn assets at 3Q26) formed from the MKB/Takarék/Budapest Bank merger. Capital is very strong (18.6% CET1, 20.8% CAR) and MREL targets are well covered after EUR 1.95bn in 2025-26 EUR issuances, though Hungarian windfall/extra-profit taxes and 3.8% NPLs cap ROE (7.5-12.7%)."
     },
     "positives": [
       "Strong capital cushions (18.6% CET1, 20.8% CAR at 3Q26) well above MNB SREP floors.",
@@ -232,7 +233,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -245,7 +247,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

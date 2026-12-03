@@ -202,7 +202,7 @@
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation \u2014 FY25 Audited Results & Debut $100m AT1",
+      "title": "Initiation — FY25 Audited Results & Debut $100m AT1",
       "source": "Ameriabank FY25 Audited Financial Statements & Q1/Q2 2026 Disclosures, read 28-Nov-26",
       "summary": "Added Ameriabank (Ba3/BB-): FY25 ROE 25.0%, NPL 2.1%, CAR 17.9% post-$100m AT1."
     }
@@ -219,7 +219,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -232,7 +233,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -245,7 +247,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -258,7 +261,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -271,7 +275,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "covenant_analysis": {
@@ -314,6 +319,10 @@
     "undrawn_commitment_fee": "N/A (Bank Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International & Regional Interbank Lenders",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank prudential liquidity compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank prudential liquidity compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

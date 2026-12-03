@@ -3,47 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Intelligence & Annotations Vault | CEMBI Credit Master Platform</title>
-  <link rel="stylesheet" href="css/style.css?v=202612020519">
-  <script src="js/issuers_data.js?v=202612020519"></script>
-  <script src="js/app.js?v=202612020519"></script>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+  <title>Intelligence &amp; Annotations Vault | CEMBI Credit Master Platform</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612030652">
+  <link rel="stylesheet" href="css/site-header.css?v=202612030652">
+  <script src="js/formatters.js?v=202612030652"></script>
+  <script src="js/issuers_data.js?v=202612030652"></script>
+  <script src="js/app.js?v=202612030652"></script>
+  <script defer src="js/site-header.js?v=202612030652"></script>
+  <style>
+    .notes-hero { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border-color, #e2e8f0); }
+    .notes-hero h1 { font-size: 22px; font-weight: 800; color: var(--text-main, #0f172a); letter-spacing: -0.02em; margin: 0 0 4px 0; }
+    .notes-hero p { font-size: 13px; color: var(--text-muted, #475569); margin: 0; }
+    .note-card { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+    .note-issuer, .note-topic, .note-body { overflow-wrap: anywhere; }
+    .note-footer { flex-wrap: wrap; gap: 8px; }
+  </style>
 </head>
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="brand-logo">CEMBI</div>
+  <div class="container">
+
+    <div class="notes-hero">
       <div>
-        <div class="brand-title">Intelligence &amp; Annotations Vault</div>
-        <div class="brand-subtitle">Qualitative Footnotes, Cognitive Credit Adjustments &amp; Broker Consensus</div>
+        <h1>Intelligence &amp; Annotations Vault</h1>
+        <p>Qualitative Footnotes, Cognitive Credit Adjustments &amp; Broker Consensus</p>
       </div>
     </div>
-    <nav>
-      <a href="index.html" class="nav-link">Comp Sheet & Screener</a>
-      <a href="company.html" class="nav-link">Company Page</a>
-      <a href="local_em.html" class="nav-link" style="color:#0284c7; font-weight:700;">🌐 GBI-EM Desk</a>
-      <a href="cdx.html" class="nav-link" style="color:#7c3aed; font-weight:700;">📊 CDX Desk</a>
-      <a href="ust.html" class="nav-link" style="color:#059669; font-weight:700;">📈 UST Curve</a>
-      <a href="restructuring.html" class="nav-link" style="color:#e11d48; font-weight:700;" title="Special Situations, Workouts & Interactive Restructuring Sandboxes">⚖️ Restructuring Hub</a>
-      <a href="trends.html" class="nav-link">Zero-AI Trends</a>
-      <a href="notes.html" class="nav-link active">Footnotes</a>
-      <a href="https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEMBI_Master_Comp_Sheet.xlsx" class="btn-action btn-primary" download>
-        📊 Comp Sheet (.xlsx)
-      </a>
-      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank">
-        GitHub Repo
-      </a>
-    </nav>
-  </header>
-
-  <div class="container">
 
     <div class="filter-card">
       <div class="filter-group">
-        <input type="text" id="note-search" class="filter-input" placeholder="Search keywords (e.g. escrow, YEKDEM, fertilizer, restructuring)..." style="min-width:320px;">
+        <input type="text" id="note-search" class="filter-input" placeholder="Search keywords (e.g. escrow, YEKDEM, fertilizer, restructuring)..." style="flex: 1 1 320px; min-width: min(260px, 100%); max-width: 100%;">
         <select id="note-source-select" class="filter-input">
           <option value="">All Sources</option>
           <option value="Cognitive Credit">Cognitive Credit</option>
@@ -55,7 +46,7 @@
           <option value="Regulatory">Regulatory / Central Bank</option>
         </select>
       </div>
-      <div id="notes-count" style="font-size:12px; color:var(--text-dim); font-weight:600;">--</div>
+      <div id="notes-count" style="font-size:12px; color:var(--text-muted, #475569); font-weight:600;">--</div>
     </div>
 
     <!-- Notes Cards Grid -->

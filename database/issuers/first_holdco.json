@@ -16,7 +16,7 @@
     "model_file": "First_HoldCo_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81b6-83c1-f3241a531c47",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/First_HoldCo_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-02",
     "model_type": "bank",
     "financials_currency": "NGN",
     "provenance": "financials built 24-Nov-26 from First HoldCo FY2025 & 9M 2026 NGX financial filings; quotes await [BBG] capture"
@@ -26,31 +26,43 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "NGN",
-      "source": "First HoldCo Plc FY2025 Audited Financial Statements (NGX), read 24-Nov-26",
-      "assets": 27250000.0,
-      "loans": 8970000.0,
-      "deposits": 18880000.0,
-      "nii": 1916900.0,
-      "net_profit": 139500.0,
+      "source": "First HoldCo Plc FY2025 Audited Annual Report & Accounts (NGN m)",
+      "assets": 27250935.0,
+      "loans": 8966321.0,
+      "deposits": 18883009.0,
+      "nii": 1916939.0,
+      "net_profit": 139483.0,
       "car_pct": 10.95,
       "observations": {
         "notes": "FY25 assets NGN 27.25tn, net loans NGN 8.97tn, deposits NGN 18.88tn, NII NGN 1,916.9bn, PBT NGN 235.0bn, PAT NGN 139.5bn after heavy risk-reserve deductions post-CBN forbearance expiry; CAR dipped to 10.95% at YE25."
-      }
+      },
+      "provisions": 826303.0,
+      "equity": 3301365.0,
+      "npl_pct": 12.0,
+      "nim_pct": 11.1,
+      "ldr_pct": 47.5
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "NGN",
-      "source": "First HoldCo Plc 9M 2026 Financial Statements (NGX), read 24-Nov-26",
-      "assets": 32200000.0,
-      "loans": 9390000.0,
-      "deposits": 22910000.0,
-      "nii": 1260000.0,
+      "source": "First HoldCo Plc 9M 2026 Financial Statements & Press Release (NGN m)",
+      "assets": 32195884.0,
+      "loans": 9393696.0,
+      "deposits": 22909795.0,
+      "nii": 1260129.0,
       "net_profit": 744450.0,
-      "car_pct": 16.7,
+      "car_pct": 18.6,
       "observations": {
         "notes": "9M26 assets NGN 32.20tn (+18% YTD), net loans NGN 9.39tn, deposits NGN 22.91tn, NII NGN 1.26tn, PBT NGN 911.24bn, PAT NGN 744.45bn. Flagship FirstBank restored CAR to 16.7% by mid-2026 (~170bp above 15% CBN minimum), prompting S&P CreditWatch resolution."
-      }
+      },
+      "total_operating_income": 1983100.0,
+      "ppop": 1116500.0,
+      "equity": 3861523.0,
+      "npl_pct": 10.4,
+      "roe_pct": 27.7,
+      "nim_pct": 8.7,
+      "ldr_pct": 41.0
     }
   ],
   "capital_structure_tranches": [
@@ -200,7 +212,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -213,7 +226,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -226,7 +240,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -239,7 +254,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -252,7 +268,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -265,7 +282,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -278,7 +296,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -291,7 +310,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -304,7 +324,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "management_guidance_tracker": [
@@ -330,7 +351,7 @@
   "historical_notes": [
     {
       "date": "2026-11-24",
-      "title": "First HoldCo Plc (FirstBank) \u2014 Verified Filings & Credit Profile",
+      "title": "First HoldCo Plc (FirstBank) — Verified Filings & Credit Profile",
       "source": "financials built 24-Nov-26 from First HoldCo FY2025 & 9M 2026 NGX financial filings; quotes await [BBG] capture",
       "summary": "9M26 PAT NGN 744.45bn, assets NGN 32.20tn, deposits NGN 22.91tn; CAR restored to 16.7% by mid-26 (vs 10.95% YE25). $350m Oct-25 Eurobond (XS2243733685) redeemed."
     }
@@ -375,6 +396,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Nigeria (CBN) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Nigeria (CBN) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

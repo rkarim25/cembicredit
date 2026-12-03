@@ -25,23 +25,6 @@
   },
   "financials_multi_year": [
     {
-      "period": "2024A",
-      "is_audited": true,
-      "currency": "UZS",
-      "source": "Uzbekneftegaz JSC FY2024 Audited IFRS Financial Statements (ung.uz), read 25-Nov-26",
-      "revenue": 34127000.0,
-      "ebitda": 16154000.0,
-      "reported_ebitda": 16154000.0,
-      "net_profit": 5122000.0,
-      "gross_debt": 42774000.0,
-      "net_debt": 41491000.0,
-      "net_leverage": 2.57,
-      "observations": {
-        "notes": "FY24 rev UZS 34,127bn (~$2.7bn), adj EBITDA UZS 16,154bn (~$1.3bn), NPAT UZS 5,122bn, gross debt UZS 42,774bn, net debt UZS 41,491bn (2.57x)."
-      },
-      "calculated_ebitda": 16154000.0
-    },
-    {
       "period": "LTM26",
       "is_audited": false,
       "currency": "USD",
@@ -148,7 +131,7 @@
         "relevance": "Key driver of FCF retention."
       },
       {
-        "question": "Detail Uzbekistan GTL utilization rate and FY26\u201327 upstream reserve-replacement capex.",
+        "question": "Detail Uzbekistan GTL utilization rate and FY26–27 upstream reserve-replacement capex.",
         "focus_area": "Operations",
         "relevance": "Natural gas decline curve management."
       },
@@ -166,7 +149,7 @@
       "relevance": "Key driver of FCF retention."
     },
     {
-      "question": "Detail Uzbekistan GTL utilization rate and FY26\u201327 upstream reserve-replacement capex.",
+      "question": "Detail Uzbekistan GTL utilization rate and FY26–27 upstream reserve-replacement capex.",
       "focus_area": "Operations",
       "relevance": "Natural gas decline curve management."
     },
@@ -212,7 +195,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -225,7 +209,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -238,7 +223,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -251,7 +237,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -264,7 +251,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -277,7 +265,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -290,7 +279,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -303,7 +293,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -316,7 +307,8 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -351,7 +343,7 @@
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "JSC Uzbekneftegaz (UNG) \u2014 Verified Filings & Credit Profile",
+      "title": "JSC Uzbekneftegaz (UNG) — Verified Filings & Credit Profile",
       "source": "financials rebuilt 25-Nov-26 from Uzbekneftegaz FY2024 Audited & HY2025 LTM Results + Fitch BB Positive",
       "summary": "FY24 rev UZS 34.13tn, adj EBITDA UZS 16.15tn, net debt 2.57x; LTM HY25 EBITDA UZS 16.69tn (~2.7x); Fitch BB Positive."
     }
@@ -397,6 +389,29 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "alt_currency_financials": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "UZS",
+        "source": "Uzbekneftegaz JSC FY2024 Audited IFRS Financial Statements (ung.uz), read 25-Nov-26",
+        "revenue": 34127000.0,
+        "ebitda": 16154000.0,
+        "reported_ebitda": 16154000.0,
+        "net_profit": 5122000.0,
+        "gross_debt": 42774000.0,
+        "net_debt": 41491000.0,
+        "net_leverage": 2.57,
+        "observations": {
+          "notes": "FY24 rev UZS 34,127bn (~$2.7bn), adj EBITDA UZS 16,154bn (~$1.3bn), NPAT UZS 5,122bn, gross debt UZS 42,774bn, net debt UZS 41,491bn (2.57x)."
+        },
+        "calculated_ebitda": 16154000.0
+      }
+    ],
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

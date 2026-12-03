@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-transoil-financials-23-Sep-2026.xlsx",
-  "parsed_at": "2026-10-08T06:43:46.614492",
+  "parsed_at": "2026-12-02T21:46:53.369682",
   "sheets": {
     "Annual and Half-Yearly": {
       "currency_unit": "$mm, Jun year-end",
@@ -36,8 +36,9 @@
         "H/o/H",
         "Y/o/Y"
       ],
-      "row_count": 262,
-      "formula_count": 3601,
+      "row_count": 264,
+      "formula_count": 3608,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -532,8 +533,29 @@
           }
         },
         {
+          "row_index": 12,
+          "category": "Income Statement",
+          "label": "Finance costs",
+          "values": {
+            "FY24": -98.09,
+            "FY25": -109.252,
+            "LTM": -108.212,
+            "1H25": -71.859,
+            "2H25": -37.393,
+            "1H26": -70.819,
+            "H/o/H": 0.894,
+            "Y/o/Y": -0.014
+          },
+          "formulas": {
+            "LTM": "=K12+AC12-AA12",
+            "2H25": "=K12-AA12",
+            "H/o/H": "=IF(AND(AC12=0,AB12=0),0,IF(OR(AB12=0,AB12=\"NM\",AC12=\"NM\"),\"NM\",IF(AB12<0,(AC12/AB12-1),-(AC12/AB12-1))))",
+            "Y/o/Y": "=IF(AND(AC12=0,AA12=0),0,IF(OR(AA12=0,AA12=\"NM\",AC12=\"NM\"),\"NM\",IF(AA12<0,(AC12/AA12-1),-(AC12/AA12-1))))"
+          }
+        },
+        {
           "row_index": 13,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Profit before tax",
           "values": {
             "FY16": 0.907,
@@ -602,7 +624,7 @@
         },
         {
           "row_index": 14,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Income tax expense",
           "values": {
             "FY16": -0.276,
@@ -652,7 +674,7 @@
         },
         {
           "row_index": 15,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Profit for the period",
           "values": {
             "FY16": 0.631,
@@ -721,7 +743,7 @@
         },
         {
           "row_index": 16,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Gain on revaluation of property, plant and equipment",
           "values": {
             "FY16": 0,
@@ -771,7 +793,7 @@
         },
         {
           "row_index": 17,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Related tax",
           "values": {
             "FY16": 0,
@@ -821,7 +843,7 @@
         },
         {
           "row_index": 18,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Owners of the Company",
           "values": {
             "FY16": 1.865,
@@ -871,7 +893,7 @@
         },
         {
           "row_index": 19,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Non-controlling interest",
           "values": {
             "FY16": -1.234,
@@ -921,7 +943,7 @@
         },
         {
           "row_index": 20,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Currency translation reserve",
           "values": {
             "FY16": 0,
@@ -971,7 +993,7 @@
         },
         {
           "row_index": 21,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Total comprehensive income for the period",
           "values": {
             "FY16": 0.631,
@@ -1040,7 +1062,7 @@
         },
         {
           "row_index": 22,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Owners of the Company",
           "values": {
             "FY17": 14.416,
@@ -1089,7 +1111,7 @@
         },
         {
           "row_index": 23,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Non-controlling interest",
           "values": {
             "FY17": -1.068,
@@ -5953,8 +5975,23 @@
           }
         },
         {
+          "row_index": 136,
+          "category": "Debt Note",
+          "label": "Leases Liabilities (Balance Sheet)",
+          "values": {
+            "FY25": 20.503,
+            "1H25": 14.102,
+            "2H25": 20.503
+          },
+          "formulas": {
+            "FY25": "=K109+K118",
+            "1H25": "=AA109+AA118",
+            "2H25": "=AB109+AB118"
+          }
+        },
+        {
           "row_index": 137,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Total Gross Debt",
           "values": {
             "FY16": 225.527,
@@ -6021,7 +6058,7 @@
         },
         {
           "row_index": 138,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Gross Leverage",
           "values": {
             "FY16": 6.625,
@@ -6086,7 +6123,7 @@
         },
         {
           "row_index": 139,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Total Net Debt",
           "values": {
             "FY16": 220.351,
@@ -6153,7 +6190,7 @@
         },
         {
           "row_index": 140,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Net Leverage",
           "values": {
             "FY16": 6.473,
@@ -12566,8 +12603,9 @@
         "FY25",
         "1H26"
       ],
-      "row_count": 251,
-      "formula_count": 2591,
+      "row_count": 264,
+      "formula_count": 2604,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -12907,8 +12945,21 @@
           }
         },
         {
+          "row_index": 12,
+          "category": "Income Statement",
+          "label": "Finance costs",
+          "values": {
+            "FY24": -98.09,
+            "FY25": -109.252,
+            "1H26": -108.212
+          },
+          "formulas": {
+            "1H26": "=S12+'Annual and Half-Yearly'!AC12-'Annual and Half-Yearly'!AA12"
+          }
+        },
+        {
           "row_index": 13,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Profit before tax",
           "values": {
             "FY16": 0.907,
@@ -12953,7 +13004,7 @@
         },
         {
           "row_index": 14,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Income tax expense",
           "values": {
             "FY16": -0.276,
@@ -12988,7 +13039,7 @@
         },
         {
           "row_index": 15,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Profit for the period",
           "values": {
             "FY16": 0.631,
@@ -13033,7 +13084,7 @@
         },
         {
           "row_index": 16,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Gain on revaluation of property, plant and equipment",
           "values": {
             "FY16": 0,
@@ -13068,7 +13119,7 @@
         },
         {
           "row_index": 17,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Related tax",
           "values": {
             "FY16": 0,
@@ -13103,7 +13154,7 @@
         },
         {
           "row_index": 18,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Owners of the Company",
           "values": {
             "FY16": 1.865,
@@ -13138,7 +13189,7 @@
         },
         {
           "row_index": 19,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Non-controlling interest",
           "values": {
             "FY16": -1.234,
@@ -13173,7 +13224,7 @@
         },
         {
           "row_index": 20,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Currency translation reserve",
           "values": {
             "FY16": 0,
@@ -13208,7 +13259,7 @@
         },
         {
           "row_index": 21,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Total comprehensive income for the period",
           "values": {
             "FY16": 0.631,
@@ -13253,7 +13304,7 @@
         },
         {
           "row_index": 22,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Owners of the Company",
           "values": {
             "FY17": 14.416,
@@ -13287,7 +13338,7 @@
         },
         {
           "row_index": 23,
-          "category": "Finance costs",
+          "category": "Income Statement",
           "label": "Non-controlling interest",
           "values": {
             "FY17": -1.068,
@@ -17093,8 +17144,21 @@
           }
         },
         {
+          "row_index": 136,
+          "category": "Debt Note",
+          "label": "Leases Liabilities (Balance Sheet)",
+          "values": {
+            "1H25": 14.102,
+            "FY25": 20.503
+          },
+          "formulas": {
+            "1H25": "=R109+R118",
+            "FY25": "=S109+S118"
+          }
+        },
+        {
           "row_index": 137,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Total Gross Debt",
           "values": {
             "FY16": 225.527,
@@ -17139,7 +17203,7 @@
         },
         {
           "row_index": 138,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Gross Leverage",
           "values": {
             "FY16": 6.625,
@@ -17182,7 +17246,7 @@
         },
         {
           "row_index": 139,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Total Net Debt",
           "values": {
             "FY16": 220.351,
@@ -17227,7 +17291,7 @@
         },
         {
           "row_index": 140,
-          "category": "Leases Liabilities (Balance Sheet)",
+          "category": "Debt Note",
           "label": "Net Leverage",
           "values": {
             "FY16": 6.473,
@@ -17309,6 +17373,93 @@
             "1H25": "=R10+R236+R237",
             "FY25": "=S10+S236+S237",
             "1H26": "=T10+T236+T237"
+          }
+        },
+        {
+          "row_index": 144,
+          "category": "EBITDA Analysis",
+          "label": "Profit for the year",
+          "values": {
+            "FY22": 148.334,
+            "FY23": 73.399,
+            "FY24": 67.617
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 145,
+          "category": "EBITDA Analysis",
+          "label": "Income tax expense",
+          "values": {
+            "FY22": 18.439,
+            "FY23": 18.438,
+            "FY24": 21.843
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 146,
+          "category": "EBITDA Analysis",
+          "label": "Net finance costs",
+          "values": {
+            "FY22": 65.453,
+            "FY23": 67.857,
+            "FY24": 98.09
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 147,
+          "category": "EBITDA Analysis",
+          "label": "Operating profit",
+          "values": {
+            "FY22": 232.226,
+            "FY23": 159.694,
+            "FY24": 187.55
+          },
+          "formulas": {
+            "FY22": "=SUM(M144:M146)",
+            "FY23": "=SUM(O144:O146)",
+            "FY24": "=SUM(Q144:Q146)"
+          }
+        },
+        {
+          "row_index": 148,
+          "category": "EBITDA Analysis",
+          "label": "Depreciation and amortisation included in operating profit",
+          "values": {
+            "FY22": 17.089,
+            "FY23": 20.325,
+            "FY24": 24.927
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 149,
+          "category": "EBITDA Analysis",
+          "label": "Company Reported EBITDA",
+          "values": {
+            "FY22": 241.532,
+            "FY23": 184.303,
+            "FY24": 212.477
+          },
+          "formulas": {
+            "FY24": "=SUM(Q144:Q146)+Q148"
+          }
+        },
+        {
+          "row_index": 150,
+          "category": "EBITDA Analysis",
+          "label": "Derived EBITDA / Company Reported EBITDA",
+          "values": {
+            "FY22": 1.032,
+            "FY23": 1.008,
+            "FY24": 1
+          },
+          "formulas": {
+            "FY22": "=IF(OR(M149=0,M149=\"NM\",M143=\"NM\"),\"NM\",M143/M149)",
+            "FY23": "=IF(OR(O149=0,O149=\"NM\",O143=\"NM\"),\"NM\",O143/O149)",
+            "FY24": "=IF(OR(Q149=0,Q149=\"NM\",Q143=\"NM\"),\"NM\",Q143/Q149)"
           }
         },
         {
@@ -18732,6 +18883,54 @@
             "1H25": "=SUM(R197:R200)",
             "FY25": "=SUM(S197:S199)",
             "1H26": "=SUM(T197:T200)"
+          }
+        },
+        {
+          "row_index": 202,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "EBITDA (Origination and marketing:)",
+          "values": {
+            "FY22": 152.729,
+            "FY23": 98.798,
+            "FY24": 140.564
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 203,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "EBITDA (Infrastructure and other:)",
+          "values": {
+            "FY22": 9.755,
+            "FY23": 13.595,
+            "FY24": 11.129
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 204,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "EBITDA (Crushing and refining:)",
+          "values": {
+            "FY22": 79.049,
+            "FY23": 71.91,
+            "FY24": 60.785
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 205,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Company Reported EBITDA by Segment",
+          "values": {
+            "FY22": 241.533,
+            "FY23": 184.303,
+            "FY24": 212.478
+          },
+          "formulas": {
+            "FY22": "=SUM(M202:M204)",
+            "FY23": "=SUM(O202:O204)",
+            "FY24": "=SUM(Q202:Q204)"
           }
         },
         {

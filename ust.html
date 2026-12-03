@@ -3,29 +3,33 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <script src="site-scroll-init.js?v=20260610"></script>
-  <title>US Treasuries — Yield Curve & Macro Regime Model</title>
+  <script src="site-scroll-init.js"></script>
+  <title>US Treasuries — Yield Curve &amp; Macro Regime Model</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="css/style.css?v=202612030652" />
+  <link rel="stylesheet" href="css/site-header.css?v=202612030652" />
+  <script src="js/issuers_data.js?v=202612030652"></script>
+  <script defer src="js/site-header.js?v=202612030652"></script>
   <style>
     :root {
       color-scheme: light;
-      --bg: #f5f5f7;
-      --panel: rgba(255, 255, 255, .82);
+      --bg: #f8fafc;
+      --panel: #ffffff;
       --panel-solid: #ffffff;
-      --text: #1d1d1f;
-      --muted: #6e6e73;
-      --line: rgba(0, 0, 0, .10);
-      --accent: #0071e3;
-      --accent-soft: rgba(0, 113, 227, .10);
-      --good: #248a3d;
-      --good-soft: rgba(36, 138, 61, .12);
-      --warn: #b26a00;
-      --warn-soft: rgba(178, 106, 0, .12);
-      --bad: #d70015;
-      --bad-soft: rgba(215, 0, 21, .10);
-      --shadow: 0 18px 45px rgba(0, 0, 0, .08);
-      --purple: #af52de;
-      --orange: #ff9500;
+      --text: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+      --accent: #0056b3;
+      --accent-soft: rgba(0, 86, 179, .10);
+      --good: #15803d;
+      --good-soft: #ecfdf5;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --bad: #b91c1c;
+      --bad-soft: #fef2f2;
+      --shadow: 0 4px 20px -2px rgba(0, 0, 0, .05), 0 2px 6px -1px rgba(0, 0, 0, .03);
+      --purple: #6d28d9;
+      --orange: #b45309;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: auto; }
@@ -33,37 +37,43 @@
       margin: 0;
       font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
       background:
-        radial-gradient(circle at top left, rgba(0, 113, 227, .12), transparent 32rem),
-        radial-gradient(circle at top right, rgba(175, 82, 222, .08), transparent 28rem),
+        radial-gradient(circle at top left, rgba(0, 113, 227, .06), transparent 32rem),
+        radial-gradient(circle at top right, rgba(109, 40, 217, .05), transparent 28rem),
         linear-gradient(180deg, #fbfbfd 0%, var(--bg) 42%, #ffffff 100%);
       color: var(--text);
       -webkit-font-smoothing: antialiased;
     }
     main {
-      width: min(1180px, calc(100vw - 40px));
-      margin: 48px auto 72px;
+      width: min(1760px, 100%);
+      max-width: 100%;
+      margin: 0 auto;
+      padding: 20px 24px 56px;
     }
     h1 {
       margin: 0 0 10px;
-      font-size: clamp(34px, 5vw, 56px);
-      line-height: 1.05;
-      letter-spacing: -0.052em;
+      font-size: clamp(28px, 4vw, 44px);
+      line-height: 1.08;
+      letter-spacing: -0.04em;
       font-weight: 800;
+      color: var(--text);
     }
     h2 {
-      margin: 0 0 14px;
-      font-size: 24px;
+      margin: 0 0 12px;
+      font-size: 22px;
       line-height: 1.2;
-      letter-spacing: -0.028em;
+      letter-spacing: -0.025em;
       font-weight: 700;
+      color: var(--text);
     }
     h3 {
       margin: 0 0 8px;
-      font-size: 18px;
+      font-size: 17px;
       line-height: 1.3;
       letter-spacing: -0.015em;
+      color: var(--text);
     }
-    p { color: var(--muted); line-height: 1.58; }
+    p { color: var(--muted); line-height: 1.58; margin: 0 0 12px; }
+    main ul, main ol { margin: 0 0 12px; padding-left: 20px; }
     .subtitle {
       font-size: 17px;
       color: var(--muted);
@@ -98,15 +108,20 @@
     }
     .card {
       border: 1px solid var(--line);
-      border-radius: 26px;
+      border-radius: 20px;
       background: var(--panel);
-      padding: 24px;
+      padding: 22px;
       box-shadow: var(--shadow);
-      backdrop-filter: blur(22px);
-      transition: transform .2s ease, box-shadow .2s ease;
+      transition: box-shadow .2s ease;
+      min-width: 0;
+      max-width: 100%;
+    }
+    .grid > *, .two-col > *, .model-stance-grid > *, .headline-feed > *, .spread-stats-grid > *, .spread-explainer-grid > * {
+      min-width: 0;
+      max-width: 100%;
     }
     .card:hover {
-      box-shadow: 0 22px 50px rgba(0, 0, 0, .10);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .07);
     }
     .wide { grid-column: 1 / -1; }
     .stat-label {
@@ -120,9 +135,9 @@
       align-items: center;
     }
     .stat-value {
-      font-size: 38px;
+      font-size: 36px;
       font-weight: 800;
-      letter-spacing: -0.05em;
+      letter-spacing: -0.04em;
       line-height: 1;
       margin-bottom: 6px;
     }
@@ -138,10 +153,12 @@
       padding-top: 6px;
     }
     .spread-card {
-      background: rgba(255, 255, 255, .7);
+      background: var(--bg-sub, #f8fafc);
       border: 1px solid var(--line);
-      border-radius: 20px;
+      border-radius: 16px;
       padding: 16px 20px;
+      min-width: 0;
+      max-width: 100%;
     }
     .spread-title {
       font-size: 13px;
@@ -170,14 +187,17 @@
     .chart-container {
       position: relative;
       width: 100%;
+      max-width: 100%;
+      min-width: 0;
       margin-top: 14px;
     }
     canvas.interactive-chart {
       width: 100%;
+      max-width: 100%;
       height: 360px;
       display: block;
       border: 1px solid var(--line);
-      border-radius: 20px;
+      border-radius: 16px;
       background: linear-gradient(180deg, #ffffff 0%, #fafafc 100%);
     }
     canvas#historyChartCanvas {
@@ -188,18 +208,20 @@
     }
     .spread-stats-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
       gap: 12px;
       margin-top: 14px;
     }
     .spread-stat-card {
-      background: rgba(255, 255, 255, .7);
+      background: var(--bg-sub, #f8fafc);
       border: 1px solid var(--line);
       border-radius: 14px;
       padding: 12px 14px;
       display: flex;
       flex-direction: column;
       gap: 4px;
+      min-width: 0;
+      max-width: 100%;
     }
     .spread-stat-label {
       font-size: 11.5px;
@@ -220,13 +242,13 @@
     }
     .tracker-summary-bar {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
       gap: 12px;
       margin: 16px 0;
       padding: 16px;
       border-radius: 16px;
-      background: rgba(0, 113, 227, 0.04);
-      border: 1px solid rgba(0, 113, 227, 0.14);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
     }
     .tracker-summary-item {
       display: flex;
@@ -400,20 +422,22 @@
     }
     .model-point-card {
       border: 1px solid var(--line);
-      border-radius: 18px;
+      border-radius: 16px;
       padding: 18px;
-      background: rgba(255, 255, 255, .7);
+      background: var(--bg-sub, #f8fafc);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-width: 0;
+      max-width: 100%;
     }
     .model-point-card.top-pick {
       border-color: var(--good);
-      background: linear-gradient(180deg, rgba(36, 138, 61, .08) 0%, rgba(255, 255, 255, .9) 100%);
+      background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%);
     }
     .model-point-card.avoid-duration {
       border-color: var(--bad);
-      background: linear-gradient(180deg, rgba(215, 0, 21, .06) 0%, rgba(255, 255, 255, .9) 100%);
+      background: linear-gradient(180deg, #fef2f2 0%, #ffffff 100%);
     }
     .point-header {
       display: flex;
@@ -473,15 +497,20 @@
       gap: 14px;
       margin-top: 14px;
     }
-    .headline-item {
+    .headline-item, .headline-card {
       border: 1px solid var(--line);
-      border-radius: 18px;
-      padding: 18px;
-      background: rgba(255, 255, 255, .65);
+      border-radius: 16px;
+      padding: 16px 18px;
+      background: var(--bg-sub, #f8fafc);
+      min-width: 0;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
     .headline-header {
       display: flex;
       justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
       font-size: 11px;
       color: var(--muted);
       font-weight: 600;
@@ -493,6 +522,7 @@
       font-weight: 700;
       line-height: 1.35;
       letter-spacing: -0.015em;
+      color: var(--text);
     }
     .headline-summary {
       font-size: 13px;
@@ -506,32 +536,45 @@
       font-weight: 700;
       padding: 2px 8px;
       border-radius: 999px;
-      background: rgba(0, 0, 0, .06);
+      background: #e2e8f0;
       color: var(--text);
     }
     .headline-tag.bearish-duration { background: var(--bad-soft); color: var(--bad); }
     .headline-tag.supply-headwind { background: var(--warn-soft); color: var(--warn); }
-    .headline-tag.hawkish-anchor { background: var(--accent-soft); color: var(--accent); }
+    .headline-tag.hawkish-anchor { background: #eff6ff; color: var(--accent); }
+    .headline-tag.treasury-supply { background: var(--warn-soft); color: var(--warn); }
+    .headline-tag.monetary-policy { background: var(--bad-soft); color: var(--bad); }
+    .headline-tag.debt-management { background: #f1f5f9; color: var(--text); }
+    .headline-tag.curve-relative-value { background: var(--good-soft); color: var(--good); }
 
     /* Tables */
-    table {
+    main table {
       width: 100%;
       border-collapse: separate;
       border-spacing: 0;
       margin-top: 10px;
       font-size: 13.5px;
     }
-    th, td {
-      padding: 12px 14px;
+    main th, main td {
+      padding: 11px 12px;
       border-bottom: 1px solid var(--line);
+      border-right: 0;
       text-align: left;
+      white-space: normal;
+      color: var(--text);
     }
-    th {
+    main th {
+      background: var(--bg-sub, #f8fafc);
       color: var(--muted);
-      font-weight: 600;
-      font-size: 12px;
+      font-weight: 700;
+      font-size: 11.5px;
       text-transform: uppercase;
       letter-spacing: 0.04em;
+      cursor: default;
+    }
+    main th:hover {
+      background: var(--bg-sub, #f8fafc);
+      color: var(--text);
     }
     tr.current-regime-row {
       background: rgba(0, 113, 227, .06);
@@ -638,70 +681,20 @@
     .good-bar { background: var(--good); }
     .bad-bar { background: var(--bad); }
 
-    /* Site navigation styles matching site-nav.js */
-    .site-nav {
-      position: sticky;
-      top: 0;
-      z-index: 5;
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-      margin: 18px 0;
-      padding: 5px;
-      border: 1px solid rgba(0, 0, 0, .07);
-      border-radius: 999px;
-      background: rgba(255, 255, 255, .72);
-      backdrop-filter: blur(18px);
-    }
-    .site-nav[aria-label="Strategies"] {
-      gap: 4px;
-      padding: 4px;
-      background: rgba(0, 0, 0, .04);
-      border-color: rgba(0, 0, 0, .06);
-      box-shadow: none;
-    }
-    .site-nav .site-nav-link,
-    .site-nav button[data-page-target] {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-      margin: 0;
-      padding: 9px 15px;
-      border-radius: 999px;
-      border: 1px solid transparent;
-      background: transparent;
-      color: var(--muted);
-      font: inherit;
-      font-size: 13px;
-      font-weight: 560;
-      line-height: 1.25;
-      letter-spacing: -0.01em;
-      text-decoration: none;
-      cursor: pointer;
-      transition: color .2s ease, background .2s ease;
-    }
-    .site-nav .site-nav-link:hover {
-      color: var(--text);
-      background: rgba(255, 255, 255, .8);
-    }
-    .site-nav .site-nav-link.active {
-      color: var(--text);
-      background: #fff;
-      font-weight: 600;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, .08);
-    }
-
     @media (max-width: 900px) {
       .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .model-stance-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .two-col { grid-template-columns: 1fr; }
-      .headline-feed { grid-template-columns: 1fr; }
+      .two-col { grid-template-columns: minmax(0, 1fr); }
+      .headline-feed { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 768px) {
+      main { padding: 14px 12px 40px; }
     }
     @media (max-width: 600px) {
-      .grid { grid-template-columns: 1fr; }
-      .model-stance-grid { grid-template-columns: 1fr; }
-      main { margin: 24px auto 48px; }
+      .grid { grid-template-columns: minmax(0, 1fr); }
+      .model-stance-grid { grid-template-columns: minmax(0, 1fr); }
+      .card { padding: 16px; border-radius: 16px; }
+      main { padding: 12px 12px 36px; }
     }
   
     /* --- Interactive Chart Enhancements: Tooltips, Legends & Explainers --- */
@@ -723,6 +716,23 @@
       line-height: 1.4;
       color: var(--text);
       transition: opacity 0.12s ease-out;
+    }
+    @media (min-width: 641px) and (max-width: 900px) {
+      .chart-tooltip {
+        min-width: 180px;
+        max-width: 210px;
+      }
+    }
+    @media (max-width: 640px) {
+      .chart-tooltip {
+        left: 8px !important;
+        right: 8px !important;
+        top: 8px !important;
+        transform: none !important;
+        min-width: 0;
+        width: auto;
+        max-width: calc(100% - 16px);
+      }
     }
     .chart-tooltip .tooltip-date {
       font-weight: 700;
@@ -808,11 +818,12 @@
       font-weight: 700;
       font-variant-numeric: tabular-nums;
       margin-left: 2px;
+      color: var(--text) !important;
     }
 
     .spread-explainer-banner {
-      background: linear-gradient(135deg, rgba(0, 113, 227, 0.05) 0%, rgba(175, 82, 222, 0.05) 100%);
-      border: 1px solid rgba(0, 113, 227, 0.16);
+      background: linear-gradient(135deg, rgba(0, 86, 179, 0.05) 0%, rgba(109, 40, 217, 0.05) 100%);
+      border: 1px solid rgba(0, 86, 179, 0.16);
       border-radius: 18px;
       padding: 16px 20px;
       margin-top: 14px;
@@ -834,21 +845,23 @@
     }
     .spread-explainer-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
       gap: 12px;
       font-size: 12.5px;
       line-height: 1.5;
       color: var(--text);
     }
     .spread-explainer-col {
-      background: rgba(255, 255, 255, 0.75);
-      border: 1px solid rgba(0, 0, 0, 0.06);
+      background: #ffffff;
+      border: 1px solid var(--line);
       border-radius: 12px;
       padding: 12px 14px;
+      min-width: 0;
+      max-width: 100%;
     }
     .formula-badge {
       display: inline-block;
-      background: rgba(0, 113, 227, 0.1);
+      background: #eff6ff;
       color: var(--accent);
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 11px;
@@ -858,8 +871,8 @@
       margin: 2px 0;
     }
     .status-pill-normal {
-      background: rgba(52, 199, 89, 0.15);
-      color: #248a3d;
+      background: #ecfdf5;
+      color: #15803d;
       padding: 2px 8px;
       border-radius: 999px;
       font-weight: 700;
@@ -867,8 +880,8 @@
       letter-spacing: 0.02em;
     }
     .status-pill-inverted {
-      background: rgba(255, 59, 48, 0.15);
-      color: #d70015;
+      background: #fef2f2;
+      color: #b91c1c;
       padding: 2px 8px;
       border-radius: 999px;
       font-weight: 700;
@@ -877,13 +890,9 @@
     }
 
   </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
 </head>
 <body>
 <main>
-  <nav class="site-nav" aria-label="Strategies"></nav>
 
   <section class="card wide" style="margin-top: 14px;">
     <div class="as-of-badge" id="curveAsOfDate">Live Generic US Treasury Par Yields</div>
@@ -986,31 +995,31 @@
     <h2>Technical Indicators & Recommendation Invalidation Triggers</h2>
     <p>Quantitative trend metrics tracking curve momentum and specific mechanical triggers required to flip the trade recommendation.</p>
 
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; margin: 14px 0 20px;">
-      <div class="card" style="background: rgba(255, 255, 255, .7); padding: 14px 18px; border-radius: 16px; font-size: 13.5px;" id="tech10ySma">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin: 14px 0 20px;">
+      <div class="card" style="background: var(--bg-sub, #f8fafc); padding: 14px 18px; border-radius: 16px; font-size: 13.5px;" id="tech10ySma">
         <strong>10Y: 4.96%</strong> · 50d SMA: 4.68% · 200d SMA: 4.38% · RSI(14): <strong>76.6</strong> (Overbought Yield)
       </div>
-      <div class="card" style="background: rgba(255, 255, 255, .7); padding: 14px 18px; border-radius: 16px; font-size: 13.5px;" id="tech2s10sSma">
+      <div class="card" style="background: var(--bg-sub, #f8fafc); padding: 14px 18px; border-radius: 16px; font-size: 13.5px;" id="tech2s10sSma">
         <strong>2s10s: +58.1 bps</strong> · 50d SMA: +55.6 bps · 200d SMA: +62.8 bps · RSI(14): <strong>53.1</strong> (Steepening Trend Intact)
       </div>
     </div>
 
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-top: 14px;" id="triggersContainer">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 14px; margin-top: 14px;" id="triggersContainer">
       <!-- Injected by ust-page.js -->
     </div>
 
     <!-- DV01-Neutral Steepener Calculator -->
-    <div style="background: rgba(255, 255, 255, .75); border: 1px solid var(--line); border-radius: 20px; padding: 20px; margin-top: 18px;">
-      <h3 style="margin: 0 0 6px;">DV01-Neutral Steepener Trade Sizing & P&L Calculator</h3>
-      <p style="font-size: 13px; margin: 0 0 10px;">Simulate a duration-neutral 2s10s curve steepener (Long 2Y vs Short 10Y) to calculate exact sizing ratio and dollar P&L per basis point.</p>
+    <div style="background: var(--bg-sub, #f8fafc); border: 1px solid var(--line); border-radius: 20px; padding: 20px; margin-top: 18px; min-width: 0; max-width: 100%;">
+      <h3 style="margin: 0 0 6px;">DV01-Neutral Steepener Trade Sizing &amp; P&amp;L Calculator</h3>
+      <p style="font-size: 13px; margin: 0 0 10px;">Simulate a duration-neutral 2s10s curve steepener (Long 2Y vs Short 10Y) to calculate exact sizing ratio and dollar P&amp;L per basis point.</p>
       <div style="display: flex; gap: 16px; flex-wrap: wrap; align-items: center; margin-top: 12px;">
-        <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="display: flex; flex-direction: column; gap: 4px; max-width: 100%;">
           <label style="font-size: 12px; font-weight: 600; color: var(--muted);" for="steepenerNotional">10-Year Base Notional ($)</label>
-          <input type="number" id="steepenerNotional" value="1000000" step="250000" style="padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); font-size: 14px; background: #fff;" />
+          <input type="number" id="steepenerNotional" value="1000000" min="0" step="250000" style="padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); font-size: 14px; background: #fff; color: var(--text); width: min(240px, 100%); max-width: 100%;" />
         </div>
-        <div style="display: flex; flex-direction: column; gap: 4px;">
+        <div style="display: flex; flex-direction: column; gap: 4px; max-width: 100%;">
           <label style="font-size: 12px; font-weight: 600; color: var(--muted);" for="steepenerBpsShift">Expected 2s10s Steepening (bps)</label>
-          <input type="number" id="steepenerBpsShift" value="10" step="1" style="padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); font-size: 14px; background: #fff;" />
+          <input type="number" id="steepenerBpsShift" value="10" step="1" style="padding: 8px 14px; border-radius: 12px; border: 1px solid var(--line); font-size: 14px; background: #fff; color: var(--text); width: min(240px, 100%); max-width: 100%;" />
         </div>
       </div>
       <div style="display: flex; gap: 24px; flex-wrap: wrap; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line);">
@@ -1024,10 +1033,10 @@
         </div>
         <div style="display: flex; flex-direction: column;">
           <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700;">Combined DV01</span>
-          <span style="font-size: 18px; font-weight: 800; margin-top: 2px;">$820 / bp</span>
+          <span style="font-size: 18px; font-weight: 800; margin-top: 2px;" id="calcCombinedDv01">$820 / bp</span>
         </div>
         <div style="display: flex; flex-direction: column;">
-          <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700;">Simulated P&L</span>
+          <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700;">Simulated P&amp;L</span>
           <span style="font-size: 24px; font-weight: 800;" class="calc-pnl-val good" id="calcPnl">+$8,200</span>
         </div>
       </div>
@@ -1040,36 +1049,36 @@
   <section class="card wide" id="dualBandSection" style="margin-top: 20px;">
     <div class="chart-toolbar">
       <div>
-        <div class="as-of-badge" style="margin-bottom: 6px; background: rgba(0, 113, 227, 0.12); color: var(--accent);">Systematic Confluence Engine</div>
-        <h2 style="margin: 0 0 4px; font-size: 22px; font-weight: 700;">Dual-Band Strategy & Duration Sizing Matrix</h2>
+        <div class="as-of-badge" style="margin-bottom: 6px; background: #eff6ff; color: var(--accent);">Systematic Confluence Engine</div>
+        <h2 style="margin: 0 0 4px; font-size: 22px; font-weight: 700;">Dual-Band Strategy &amp; Duration Sizing Matrix</h2>
         <p style="margin: 0; font-size: 13.5px; color: var(--muted);">
-          Combines Fundamental Fair Value Bands (Macro r*, inflation breakevens & fiscal deficit supply) with Technical Trading Bands (Bollinger bands & 14-day RSI momentum).
+          Combines Fundamental Fair Value Bands (Macro r*, inflation breakevens &amp; fiscal deficit supply) with Technical Trading Bands (Bollinger bands &amp; 14-day RSI momentum).
         </p>
       </div>
       <div style="display: flex; gap: 8px; align-items: center;">
-        <span class="status-pill-normal" style="font-weight: 700; background: rgba(215, 0, 21, 0.12); color: var(--bad); border: 1px solid rgba(215, 0, 21, 0.3);">
+        <span class="status-pill-inverted" style="font-weight: 700; background: #fef2f2; color: var(--bad); border: 1px solid #fecaca;">
           Net Stance: -0.25y Underweight
         </span>
       </div>
     </div>
 
     <!-- Sizing Rules Callout Banner -->
-    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 14px;">
-      <div style="background: rgba(0, 113, 227, 0.06); border: 1px solid rgba(0, 113, 227, 0.2); border-radius: 14px; padding: 12px 14px;">
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: 12px; margin-top: 14px;">
+      <div style="background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 14px; padding: 12px 14px; min-width: 0; max-width: 100%;">
         <div style="font-size: 12px; font-weight: 700; color: var(--accent); text-transform: uppercase;">1. Technical Band (Tactical)</div>
-        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Near technical bands (Bollinger/RSI >70 or <30) triggers <strong>tactical swings</strong>. Sized at <strong>0.05y to 0.10y duration</strong>.</div>
+        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Near technical bands (Bollinger/RSI &gt;70 or &lt;30) triggers <strong>tactical swings</strong>. Sized at <strong>0.05y to 0.10y duration</strong>.</div>
       </div>
-      <div style="background: rgba(175, 82, 222, 0.06); border: 1px solid rgba(175, 82, 222, 0.2); border-radius: 14px; padding: 12px 14px;">
+      <div style="background: #f5f3ff; border: 1px solid #ddd6fe; border-radius: 14px; padding: 12px 14px; min-width: 0; max-width: 100%;">
         <div style="font-size: 12px; font-weight: 700; color: var(--purple); text-transform: uppercase;">2. Fundamental Band (Strategic)</div>
-        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Near fundamental boundaries (r* & deficit mispricing) triggers <strong>longer-term positioning</strong>. Sized at <strong>0.10y to 0.15y duration</strong>.</div>
+        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Near fundamental boundaries (r* &amp; deficit mispricing) triggers <strong>longer-term positioning</strong>. Sized at <strong>0.10y to 0.15y duration</strong>.</div>
       </div>
-      <div style="background: rgba(215, 0, 21, 0.06); border: 1px solid rgba(215, 0, 21, 0.25); border-radius: 14px; padding: 12px 14px;">
+      <div style="background: #fef2f2; border: 1px solid #fecaca; border-radius: 14px; padding: 12px 14px; min-width: 0; max-width: 100%;">
         <div style="font-size: 12px; font-weight: 700; color: var(--bad); text-transform: uppercase;">3. Dual Alignment (Bigger Size)</div>
         <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Both Technical + Fundamental boundaries aligned in same direction triggers <strong>MAX CONVICTION</strong>. Sized at <strong>0.20y to 0.25y duration</strong>.</div>
       </div>
-      <div style="background: rgba(36, 138, 61, 0.06); border: 1px solid rgba(36, 138, 61, 0.2); border-radius: 14px; padding: 12px 14px;">
+      <div style="background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 14px; padding: 12px 14px; min-width: 0; max-width: 100%;">
         <div style="font-size: 12px; font-weight: 700; color: var(--good); text-transform: uppercase;">4. Stop Loss Discipline</div>
-        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Trade recommendations used <strong>sparingly</strong>. Every trade carries a <strong>mandatory hard stop loss</strong> and live P&L tracking.</div>
+        <div style="font-size: 13px; color: var(--text); margin-top: 4px;">Trade recommendations used <strong>sparingly</strong>. Every trade carries a <strong>mandatory hard stop loss</strong> and live P&amp;L tracking.</div>
       </div>
     </div>
 
@@ -4980,7 +4989,202 @@
 }
 </script>
 
-<script src="site-nav.js?v=20260610"></script>
+<script>
+var curveData = null;
+(function () {
+  try {
+    var fb = document.getElementById("ustFallbackData");
+    if (fb && fb.textContent) curveData = JSON.parse(fb.textContent);
+  } catch (e) {}
+})();
+</script>
 <script src="ust-page.js?v=20260914"></script>
+<script>
+(function () {
+  "use strict";
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function hydrateDom(data) {
+    if (!data) return;
+    window.curveData = data;
+
+    if (typeof window.renderDualBandMatrix === "function") {
+      try { window.renderDualBandMatrix(); } catch (e) {}
+    }
+
+    var asOfEl = document.getElementById("curveAsOfDate");
+    var latestDate = data.latest_date || (data.macro_assessment && data.macro_assessment.as_of) || "";
+    if (asOfEl && latestDate) {
+      asOfEl.textContent = "Live Generic US Treasury Par Yields · As of " + latestDate;
+    }
+
+    var sp = data.spreads || {};
+    ["2s10s", "5s30s", "2s30s", "10s30s"].forEach(function (k) {
+      var el = document.getElementById("spread_" + k + "_status");
+      if (el && sp[k] && sp[k].status) el.textContent = sp[k].status;
+    });
+
+    var macro = data.macro_assessment || {};
+    var rec = macro.curve_trade_recommendation || {};
+    var execEl = document.getElementById("executiveParagraph");
+    if (execEl && macro.regime_summary && macro.executive_paragraph) {
+      execEl.textContent = macro.executive_paragraph;
+    }
+    var badgeEl = document.getElementById("curveTradeBadge");
+    if (badgeEl && rec.primary_trade) badgeEl.textContent = rec.primary_trade;
+    var sizingEl = document.getElementById("curveTradeSizing");
+    if (sizingEl && rec.sizing_rule) sizingEl.textContent = "Execution Rule: " + rec.sizing_rule;
+    var summEl = document.getElementById("macroRegimeSummary");
+    if (summEl && macro.regime_summary) summEl.textContent = macro.regime_summary;
+    var actEl = document.getElementById("curveActionBanner");
+    if (actEl && rec.curve_action) actEl.textContent = rec.curve_action;
+
+    var tech = macro.technicals || {};
+    var t10 = tech["10y"];
+    var t10El = document.getElementById("tech10ySma");
+    if (t10El && t10) {
+      t10El.innerHTML =
+        "<strong>10Y: " + Number(t10.current).toFixed(2) + "%</strong> · 50d SMA: " +
+        Number(t10.sma50).toFixed(2) + "% · 200d SMA: " +
+        Number(t10.sma200).toFixed(2) + "% · RSI(14): <strong>" +
+        Number(t10.rsi14).toFixed(1) + "</strong> (" + esc(t10.rsi_status || t10.trend || "") + ")";
+    }
+    var t210 = tech["2s10s"];
+    var t210El = document.getElementById("tech2s10sSma");
+    if (t210El && t210) {
+      var sgn = Number(t210.current) >= 0 ? "+" : "";
+      t210El.innerHTML =
+        "<strong>2s10s: " + sgn + Number(t210.current).toFixed(1) + " bps</strong> · 50d SMA: +" +
+        Number(t210.sma50).toFixed(1) + " bps · 200d SMA: +" +
+        Number(t210.sma200).toFixed(1) + " bps · RSI(14): <strong>" +
+        Number(t210.rsi14).toFixed(1) + "</strong> (" + esc(t210.trend || "") + ")";
+    }
+
+    var trigBox = document.getElementById("triggersContainer");
+    if (trigBox && Array.isArray(tech.triggers)) {
+      trigBox.innerHTML = tech.triggers.map(function (tr) {
+        var met = Boolean(tr.threshold_met);
+        var pillStyle = met
+          ? "background:#fffbeb;color:#b45309;border:1px solid #fde68a;"
+          : "background:#f1f5f9;color:#334155;border:1px solid #cbd5e1;";
+        return (
+          '<div style="background:#ffffff;border:1px solid var(--line);border-radius:16px;padding:16px;min-width:0;max-width:100%;">' +
+            '<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap;margin-bottom:8px;">' +
+              '<strong style="font-size:14px;color:var(--text);">' + esc(tr.title) + '</strong>' +
+              '<span style="font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;' + pillStyle + '">' + esc(tr.status) + '</span>' +
+            '</div>' +
+            '<div style="font-size:12.5px;color:var(--text);margin-bottom:6px;"><strong>Condition:</strong> ' + esc(tr.condition) + '</div>' +
+            '<div style="font-size:12.5px;color:var(--muted);margin-bottom:6px;"><strong>Current Distance:</strong> ' + esc(tr.active_metric) + '</div>' +
+            '<div style="font-size:12.5px;color:var(--accent);font-weight:600;"><strong>Action:</strong> ' + esc(tr.action) + '</div>' +
+          '</div>'
+        );
+      }).join("");
+    }
+
+    var indBody = document.getElementById("macroIndicatorsBody");
+    if (indBody && Array.isArray(macro.indicators)) {
+      indBody.innerHTML = macro.indicators.map(function (ind) {
+        var trCls = String(ind.trend || "neutral").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+        return (
+          "<tr>" +
+            "<td><strong>" + esc(ind.name) + "</strong></td>" +
+            "<td>" + esc(ind.value) + "</td>" +
+            '<td><span class="trend-pill ' + esc(trCls) + '">' + esc(ind.trend) + "</span></td>" +
+            "<td>" + esc(ind.target) + "</td>" +
+            "<td>" + esc(ind.impact) + "</td>" +
+          "</tr>"
+        );
+      }).join("");
+    }
+
+    var hlBox = document.getElementById("macroHeadlinesList");
+    if (hlBox && Array.isArray(macro.headlines)) {
+      hlBox.innerHTML = macro.headlines.map(function (h) {
+        var catCls = String(h.category || "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+        return (
+          '<div class="headline-item">' +
+            '<div class="headline-header">' +
+              "<span>" + esc(h.source) + " · " + esc(h.date) + "</span>" +
+              '<span class="headline-tag ' + esc(catCls) + '">' + esc(h.category) + "</span>" +
+            "</div>" +
+            '<h4 class="headline-title">' + esc(h.title) + "</h4>" +
+            '<p class="headline-summary" style="margin-bottom:0;">' + esc(h.takeaway) + "</p>" +
+          "</div>"
+        );
+      }).join("");
+    }
+
+    var inpNotional = document.getElementById("steepenerNotional");
+    var inpBps = document.getElementById("steepenerBpsShift");
+    var calc10 = document.getElementById("calcSize10y");
+    var calc2 = document.getElementById("calcSize2y");
+    var calcDv = document.getElementById("calcCombinedDv01");
+    var calcPnl = document.getElementById("calcPnl");
+    function fmtUsd(val, decimals) {
+      var num = Number(val) || 0;
+      var abs = Math.abs(num);
+      var formatted = typeof decimals === "number" ? abs.toFixed(decimals) : Math.round(abs).toLocaleString();
+      var isZero = typeof decimals === "number" ? Number(formatted) === 0 : Math.round(abs) === 0;
+      var sign = (num < 0 && !isZero) ? "-" : "";
+      return sign + "$" + formatted;
+    }
+    function updateSteepenerCalc() {
+      var y = data.yields || {};
+      var dv01_2 = (y["2y"] && y["2y"].dv01) ? Number(y["2y"].dv01) : 19.2;
+      var dv01_10 = (y["10y"] && y["10y"].dv01) ? Number(y["10y"].dv01) : 82.0;
+      var n10 = parseFloat(inpNotional && inpNotional.value) || 0;
+      var bps = parseFloat(inpBps && inpBps.value) || 0;
+      var ratio = dv01_10 / dv01_2;
+      var n2 = n10 * ratio;
+      var dvPerBp = (n10 / 100000) * dv01_10;
+      var pnl = dvPerBp * bps;
+      if (calc10) calc10.textContent = fmtUsd(n10 / 1000000, 2) + "M Short";
+      if (calc2) calc2.textContent = fmtUsd(n2 / 1000000, 2) + "M Long (Ratio " + ratio.toFixed(2) + "x)";
+      if (calcDv) calcDv.textContent = fmtUsd(dvPerBp) + " / bp";
+      if (calcPnl) {
+        calcPnl.textContent = (pnl >= 0 ? "+" : "-") + "$" + Math.round(Math.abs(pnl)).toLocaleString();
+        calcPnl.className = "calc-pnl-val " + (pnl >= 0 ? "good" : "bad");
+      }
+    }
+    if (inpNotional && !inpNotional.dataset.ustWired) {
+      inpNotional.dataset.ustWired = "1";
+      inpNotional.addEventListener("input", updateSteepenerCalc);
+      inpNotional.addEventListener("change", updateSteepenerCalc);
+    }
+    if (inpBps && !inpBps.dataset.ustWired) {
+      inpBps.dataset.ustWired = "1";
+      inpBps.addEventListener("input", updateSteepenerCalc);
+      inpBps.addEventListener("change", updateSteepenerCalc);
+    }
+    updateSteepenerCalc();
+  }
+
+  var liveData = null;
+  var stanceEl = document.getElementById("modelStanceContainer");
+  if (stanceEl && typeof MutationObserver !== "undefined") {
+    var obs = new MutationObserver(function () {
+      if (liveData) hydrateDom(liveData);
+    });
+    obs.observe(stanceEl, { childList: true });
+  }
+
+  fetch("ust_curve_data.json?v=" + Date.now())
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .catch(function () {
+      var fb = document.getElementById("ustFallbackData");
+      return fb ? JSON.parse(fb.textContent) : null;
+    })
+    .then(function (data) {
+      if (data) {
+        liveData = data;
+        hydrateDom(data);
+      }
+    });
+})();
+</script>
 </body>
 </html>

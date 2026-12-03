@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Aragvi Holding (Trans-Oil) — Refinancing & Restructuring Valuation Sandbox | CEMBI</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,18 +17,20 @@
       --bg-main: #f8fafc;
       --bg-card: #ffffff;
       --bg-card-sub: #f8fafc;
-      --bg-hover: #e2e8f0;
-      --border-color: var(--text-muted);
-      --border-highlight: #94a3b8;
+      --bg-sub: #f8fafc;
+      --bg-card-hover: #f1f5f9;
+      --bg-hover: #f1f5f9;
+      --border-color: #e2e8f0;
+      --border-highlight: #cbd5e1;
       --text-main: #0f172a;
       --text-muted: #334155;
-      --text-dim: #64748b;
-      --accent-cyan: #0071e3;
-      --accent-emerald: #15803d;
-      --accent-rose: #dc2626;
-      --accent-amber: #b45309;
-      --accent-gold: #b45309;
-      --accent-purple: #7c3aed;
+      --text-dim: #475569;
+      --accent-cyan: #0369a1;
+      --accent-emerald: #166534;
+      --accent-rose: #b91c1c;
+      --accent-amber: #92400e;
+      --accent-gold: #92400e;
+      --accent-purple: #6d28d9;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -38,24 +42,26 @@
       padding: 0;
       line-height: 1.4;
       font-size: 11.5px;
-      overflow-x: hidden;
     }
 
-    /* Top Sticky Header */
+    .workspace {
+      max-width: min(1760px, 100%);
+      margin: 0 auto;
+      padding: 14px 20px 48px;
+    }
+
+    /* Top Command Bar (static below global site-header) */
     .sticky-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-color);
-      padding: 8px 16px;
+      position: static;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-highlight);
+      padding: 10px 20px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
     }
 
     .brand-group {
@@ -105,8 +111,8 @@
     }
 
     .nav-btn.gold {
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.4);
+      background: #fef3c7;
+      border-color: #fde68a;
       color: var(--accent-gold);
     }
 
@@ -149,30 +155,31 @@
     }
 
     .status-sustainable {
-      background: rgba(16, 185, 129, 0.15);
+      background: #dcfce7;
       color: var(--accent-emerald);
-      border: 1px solid rgba(16, 185, 129, 0.4);
+      border: 1px solid #86efac;
     }
 
     .status-warning {
-      background: rgba(245, 158, 11, 0.15);
+      background: #fef3c7;
       color: var(--accent-amber);
-      border: 1px solid rgba(245, 158, 11, 0.4);
+      border: 1px solid #fde68a;
     }
 
     .status-distressed {
-      background: rgba(244, 63, 94, 0.15);
+      background: #fee2e2;
       color: var(--accent-rose);
-      border: 1px solid rgba(244, 63, 94, 0.4);
+      border: 1px solid #fecaca;
     }
 
     /* Cards */
     .card {
       background: var(--bg-card);
-      border: 1px solid var(--border-color);
+      border: 1px solid var(--border-highlight);
       border-radius: 8px;
       padding: 14px;
       margin-bottom: 14px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
 
     .card-title {
@@ -185,7 +192,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid var(--border-color);
       padding-bottom: 8px;
     }
 
@@ -199,9 +208,70 @@
     /* Slider Containers */
     .slider-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
       gap: 12px;
       margin-bottom: 12px;
+    }
+
+    .slider-row > *,
+    .bridge-grid-3 > *,
+    .sandbox-grid-3 > *,
+    .sandbox-grid-4 > *,
+    .grid-2col > *,
+    .meter-grid > * {
+      min-width: 0;
+    }
+
+    .slider-span-2 {
+      grid-column: span 2;
+    }
+
+    .bridge-grid-3 {
+      display: grid;
+      grid-template-columns: 1fr 1.3fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .sandbox-grid-3 {
+      display: grid;
+      grid-template-columns: 1.2fr 1.2fr 1.4fr;
+      gap: 14px;
+      align-items: start;
+    }
+
+    .sandbox-grid-4 {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1.2fr;
+      gap: 12px;
+      align-items: start;
+      margin-bottom: 12px;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .table-scroll-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (max-width: 1100px) {
+      .bridge-grid-3 { grid-template-columns: 1fr; }
+      .sandbox-grid-3 { grid-template-columns: 1fr 1fr; }
+      .sandbox-grid-4 { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .workspace { padding: 10px 12px 36px; }
+      .sticky-header { padding: 10px 12px; }
+      .sandbox-grid-3, .sandbox-grid-4, .grid-2col { grid-template-columns: 1fr; }
+      .slider-span-2 { grid-column: auto !important; }
     }
 
     .slider-box {
@@ -235,7 +305,8 @@
       width: 100%;
       height: 5px;
       border-radius: 3px;
-      background:#f1f5f9; border:1px solid #cbd5e1;
+      background: #e2e8f0;
+      border: 1px solid #cbd5e1;
       outline: none;
       -webkit-appearance: none;
       cursor: pointer;
@@ -248,8 +319,8 @@
       border-radius: 50%;
       background: var(--accent-cyan);
       cursor: pointer;
-      border: 2px solid #0f172a;
-      box-shadow: 0 0 5px rgba(56, 189, 248, 0.6);
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.35);
     }
 
     /* Tables */
@@ -280,9 +351,9 @@
 
     /* Preset Buttons */
     .preset-pill {
-      background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
-      color: #475569;
+      background: #ffffff;
+      border: 1px solid var(--border-highlight);
+      color: var(--text-dim);
       padding: 4px 10px;
       border-radius: 4px;
       font-size: 10px;
@@ -291,10 +362,16 @@
       transition: all 0.15s;
     }
 
-    .preset-pill:hover, .preset-pill.active {
+    .preset-pill:hover {
       border-color: var(--accent-cyan);
-      color: var(--text-main);
-      background: rgba(56, 189, 248, 0.12);
+      color: var(--accent-cyan);
+      background: #e0f2fe;
+    }
+
+    .preset-pill.active {
+      border-color: var(--accent-cyan);
+      color: #ffffff;
+      background: var(--accent-cyan);
     }
 
     /* Meters */
@@ -344,44 +421,71 @@
     }
 
     .pricing-band-container {
-      background:#f8fafc;
-      border:1px solid #cbd5e1;
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
       border-radius: 6px;
-      padding: 8px 12px;
-      margin-top: 8px;
+      padding: 12px 16px;
+      margin: 10px 0;
     }
 
     .pricing-band-track {
       position: relative;
       height: 8px;
-      background: linear-gradient(90deg, #f43f5e 0%, #f59e0b 40%, #10b981 70%, #38bdf8 100%);
+      background: #e2e8f0;
+      border: 1px solid #cbd5e1;
       border-radius: 4px;
-      margin: 18px 0 10px;
+      margin: 46px 18px 42px;
+    }
+
+    .pricing-band-track.has-lane-3 {
+      margin-top: 60px;
     }
 
     .pricing-marker {
       position: absolute;
-      top: -6px;
-      transform: translateX(-50%);
-      width: 18px;
-      height: 18px;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
-      background:#f1f5f9; border:1px solid #cbd5e1;
-      border: 2px solid #fff;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 8px;
-      font-weight: 800;
-      font-family: 'JetBrains Mono', monospace;
-      color: var(--text-main);
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.25);
+      z-index: 2;
     }
 
-    .pricing-marker.distressed { border-color: var(--accent-rose); color: var(--accent-rose); }
-    .pricing-marker.market { border-color: var(--text-main); background: #fff; color: #000; }
-    .pricing-marker.fair-value { border-color: var(--accent-emerald); color: var(--accent-emerald); }
-    .pricing-marker.asset-floor { border-color: var(--accent-cyan); color: var(--accent-cyan); }
-    .pricing-marker.target { border-color: var(--accent-purple); color: var(--accent-purple); }
+    .pricing-marker .pm-label {
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 9.5px;
+      font-weight: 800;
+      line-height: 1.1;
+      white-space: nowrap;
+      background: rgba(248, 250, 252, 0.95);
+      padding: 1px 4px;
+      border-radius: 3px;
+      pointer-events: none;
+    }
+
+    .pricing-marker.lane-above-1 .pm-label { bottom: 13px; }
+    .pricing-marker.lane-below-1 .pm-label { top: 13px; }
+    .pricing-marker.lane-above-2 .pm-label { bottom: 29px; }
+    .pricing-marker.lane-below-2 .pm-label { top: 29px; }
+    .pricing-marker.lane-above-3 .pm-label { bottom: 45px; }
+    .pricing-marker.edge-left .pm-label  { left: 0; transform: translateX(-15%); }
+    .pricing-marker.edge-right .pm-label { left: auto; right: 0; transform: translateX(15%); }
+
+    .pricing-marker.distressed { background: var(--accent-rose); }
+    .pricing-marker.distressed .pm-label { color: var(--accent-rose); }
+    .pricing-marker.market { background: #0f172a; }
+    .pricing-marker.market .pm-label { color: #0f172a; }
+    .pricing-marker.fair-value { background: var(--accent-emerald); }
+    .pricing-marker.fair-value .pm-label { color: var(--accent-emerald); }
+    .pricing-marker.asset-floor { background: var(--accent-cyan); }
+    .pricing-marker.asset-floor .pm-label { color: var(--accent-cyan); }
+    .pricing-marker.target { background: var(--accent-purple); }
+    .pricing-marker.target .pm-label { color: var(--accent-purple); }
   
     .asset-table, .band-table, table.data-table {
       width: 100%;
@@ -411,11 +515,57 @@
     .asset-table tr:hover td, .band-table tr:hover td, table.data-table tr:hover td {
       background: #f0f7ff;
     }
+    .sotp-overridden {
+      background: #f8fafc;
+      border: 1px dashed #cbd5e1;
+      border-radius: 6px;
+      padding: 6px;
+    }
+    .sotp-overridden-banner {
+      display: none;
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #475569;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      padding: 5px 10px;
+      margin-bottom: 8px;
+    }
+    .sotp-overridden .sotp-overridden-banner {
+      display: block;
+    }
+    .sotp-overridden .asset-table td,
+    .sotp-overridden .asset-table th {
+      color: #475569 !important;
+      background: #f8fafc;
+    }
+    .sotp-overridden .asset-table strong,
+    .sotp-overridden .asset-table span,
+    .sotp-overridden .asset-table div {
+      color: #475569 !important;
+    }
+    .asset-table tr.asset-excluded td,
+    .asset-table tr.asset-excluded:hover td {
+      background: #f1f5f9 !important;
+      color: #475569 !important;
+    }
+    .asset-table tr.asset-excluded td:not(:first-child) strong,
+    .asset-table tr.asset-excluded td:not(:first-child) span,
+    .asset-table tr.asset-excluded td:not(:first-child) div {
+      color: #475569 !important;
+      text-decoration: line-through;
+    }
+    .asset-table tr.asset-excluded input.num-input {
+      background: #f8fafc !important;
+      color: #475569 !important;
+      text-decoration: line-through;
+    }
     
 </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script src="js/issuers_data.js?v=202612030652"></script>
+<script defer src="js/site-header.js?v=202612030652"></script>
 </head>
 <body>
 
@@ -427,8 +577,8 @@
         <span class="badge-ticker">ARAGVI</span>
       </div>
       <a href="aragvi_background.html" class="nav-btn">📖 Asset Intelligence Subpage</a>
-      <a href="aragvi_background.html#creditor-violence" class="nav-btn" style="color:var(--accent-rose); border-color:rgba(244,63,94,0.4);">⚔️ Creditor Violence vs Banks</a>
-      <a href="restructuring.html" class="nav-btn" style="background:#fff1f2; color:#e11d48; border-color:#fecdd3; font-weight:700;">⚖️ Restructuring Hub</a>
+      <a href="aragvi_background.html#creditor-violence" class="nav-btn" style="color:var(--accent-rose); border-color:#fecaca;">⚔️ Creditor Violence vs Banks</a>
+      <a href="restructuring.html" class="nav-btn" style="background:#fee2e2; color:var(--accent-rose); border-color:#fecaca; font-weight:700;">⚖️ Restructuring Hub</a>
       <a href="company.html?id=aragvi" class="nav-btn">🏛️ Master Dossier</a>
       <a href="index.html" class="nav-btn">← Screener</a>
     </div>
@@ -460,16 +610,16 @@
     </div>
   </div>
 
-  <div class="workspace" style="max-width:1600px; margin:0 auto; padding:16px;">
+  <div class="workspace">
     
     <!-- COGNITIVE CREDIT AUDITED FINANCIAL & CAPITAL STRUCTURE RECONCILIATION -->
-    <div class="card" style="border:1px solid rgba(56,189,248,0.3); background:#f8fafc; border:1px solid #cbd5e1; margin-bottom:16px; padding:12px 16px;">
+    <div class="card" style="border:1px solid #bae6fd; background:#f8fafc; margin-bottom:16px; padding:12px 16px;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:8px;">
-        <div style="display:flex; align-items:center; gap:8px;">
-          <span style="font-size:12px; font-weight:800; color:#38bdf8; text-transform:uppercase; letter-spacing:0.5px;">
+        <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+          <span style="font-size:12px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase; letter-spacing:0.5px;">
             🔗 Cognitive Credit Live Audited Baseline (1H26 / LTM)
           </span>
-          <span class="badge" style="background:rgba(16,185,129,0.15); color:#34d399; border:1px solid rgba(16,185,129,0.3); font-size:9.5px; padding:2px 6px;">
+          <span class="badge" style="background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; font-size:9.5px; padding:2px 6px; border-radius:4px; font-weight:700;">
             Synced: 23-Sep-2026 Export
           </span>
         </div>
@@ -478,64 +628,64 @@
         </div>
       </div>
       <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap:10px; font-size:11px;">
-        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
           <div style="color:#475569; font-size:9.5px; text-transform:uppercase;">Gross Revenue (LTM)</div>
           <div style="font-size:14px; font-weight:700; color:#0f172a; font-family:'JetBrains Mono',monospace;">$2,256.6M</div>
-          <div style="color:#34d399; font-size:9.5px; margin-top:2px;">$1,213.0M 1H26 (+7.2% YoY)</div>
+          <div style="color:var(--accent-emerald); font-size:9.5px; margin-top:2px;">$1,213.0M 1H26 (+7.2% YoY)</div>
         </div>
-        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
           <div style="color:#475569; font-size:9.5px; text-transform:uppercase;">EBITDA (LTM)</div>
-          <div style="font-size:14px; font-weight:700; color:#fbbf24; font-family:'JetBrains Mono',monospace;">$207.9M</div>
+          <div style="font-size:14px; font-weight:700; color:var(--accent-gold); font-family:'JetBrains Mono',monospace;">$207.9M</div>
           <div style="color:#475569; font-size:9.5px; margin-top:2px;">9.2% Margin &bull; $118.8M 1H26</div>
         </div>
-        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
           <div style="color:#475569; font-size:9.5px; text-transform:uppercase;">Total Gross Debt</div>
-          <div style="font-size:14px; font-weight:700; color:#f87171; font-family:'JetBrains Mono',monospace;">$1,361.8M</div>
+          <div style="font-size:14px; font-weight:700; color:var(--accent-rose); font-family:'JetBrains Mono',monospace;">$1,361.8M</div>
           <div style="color:#475569; font-size:9.5px; margin-top:2px;">Consolidated Perimeter</div>
         </div>
-        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
           <div style="color:#475569; font-size:9.5px; text-transform:uppercase;">Unrestricted Cash</div>
-          <div style="font-size:14px; font-weight:700; color:#34d399; font-family:'JetBrains Mono',monospace;">$194.8M</div>
-          <div style="color:#34d399; font-size:9.5px; margin-top:2px;">+34.6% YoY Cash Build</div>
+          <div style="font-size:14px; font-weight:700; color:var(--accent-emerald); font-family:'JetBrains Mono',monospace;">$194.8M</div>
+          <div style="color:var(--accent-emerald); font-size:9.5px; margin-top:2px;">+34.6% YoY Cash Build</div>
         </div>
-        <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:4px; padding:8px 10px;">
           <div style="color:#475569; font-size:9.5px; text-transform:uppercase;">Consolidated Net Debt</div>
-          <div style="font-size:14px; font-weight:700; color:#0f172a; font-family:'JetBrains Mono',monospace;">$1,167.0M <span style="font-size:11px; color:#f87171;">(5.61x)</span></div>
-          <div style="color:#fbbf24; font-size:9.5px; margin-top:2px;">Incl. $696.7M Crop Trade Lines</div>
+          <div style="font-size:14px; font-weight:700; color:#0f172a; font-family:'JetBrains Mono',monospace;">$1,167.0M <span style="font-size:11px; color:var(--accent-rose);">(5.61x)</span></div>
+          <div style="color:var(--accent-amber); font-size:9.5px; margin-top:2px;">Incl. $696.7M Crop Trade Lines</div>
         </div>
       </div>
-      <div style="margin-top:8px; font-size:10px; color:#475569; line-height:1.4; border-top:1px dashed #1e293b; padding-top:6px;">
-        <strong style="color:#334155;">Debt Perimeter Reconciliation:</strong> Core bonded and term debt modeled below totals <strong style="color:#38bdf8;">$665.1M</strong> ($343.4M Eurobonds + $81.1M DFI Loans + $186.5M Term PXF + $54.1M Bilateral Debt) enjoying 219% asset coverage. Cognitive Credit's $1,361.8M gross debt includes <strong style="color:#fbbf24;">$696.7M</strong> in short-term, self-liquidating grain export working capital facilities.
+      <div style="margin-top:8px; font-size:10px; color:#475569; line-height:1.4; border-top:1px dashed #cbd5e1; padding-top:6px;">
+        <strong style="color:#334155;">Debt Perimeter Reconciliation:</strong> Core bonded and term debt modeled below totals <strong style="color:var(--accent-cyan);">$665.1M</strong> ($343.4M Eurobonds + $81.1M DFI Loans + $186.5M Term PXF + $54.1M Bilateral Debt) enjoying 219% asset coverage. Cognitive Credit's $1,361.8M gross debt includes <strong style="color:var(--accent-amber);">$696.7M</strong> in short-term, self-liquidating grain export working capital facilities.
       </div>
     </div>
 
   <!-- EXECUTIVE VALUATION BRIDGE & SECONDARY BOND PRICING BAND -->
-  <div class="card" style="border-color:#334155; box-shadow:0 4px 20px rgba(0,0,0,0.5); margin-bottom:16px;">
-    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid #1e293b; padding-bottom:8px;">
-      <div style="display:flex; align-items:center; gap:8px;">
+  <div class="card" style="border-color:#cbd5e1; box-shadow:0 2px 8px rgba(15,23,42,0.06); margin-bottom:16px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px; border-bottom:1px solid #e2e8f0; padding-bottom:8px;">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
         <span style="font-size:13px; font-weight:800; color:#0f172a; text-transform:uppercase; letter-spacing:0.5px;">
           ⚖️ The Executive Valuation Bridge &amp; Secondary Bond Pricing Band
         </span>
-        <span style="font-size:9.5px; background:rgba(192, 132, 252, 0.15); color:var(--accent-purple); border:1px solid rgba(192, 132, 252, 0.3); padding:2px 7px; border-radius:4px; font-family:'JetBrains Mono',monospace; font-weight:700;">
+        <span style="font-size:9.5px; background:#f3e8ff; color:var(--accent-purple); border:1px solid #ddd6fe; padding:2px 7px; border-radius:4px; font-family:'JetBrains Mono',monospace; font-weight:700;">
           QUALITATIVE BRIDGE &bull; BUY/SELL DECISION DESK
         </span>
       </div>
-      <div style="display:flex; align-items:center; gap:8px;">
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
         <span style="font-size:10.5px; color:#475569;">Trading Verdict:</span>
-        <span id="reconcile-action-badge" style="font-size:11px; font-weight:800; padding:4px 10px; border-radius:4px; font-family:'JetBrains Mono',monospace; background:rgba(16,185,129,0.15); color:var(--accent-emerald); border:1px solid rgba(16,185,129,0.4);">
+        <span id="reconcile-action-badge" style="font-size:11px; font-weight:800; padding:4px 10px; border-radius:4px; font-family:'JetBrains Mono',monospace; background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac;">
           STRONG BUY / CONVICTION
         </span>
       </div>
     </div>
 
     <!-- 3-Column Summary: Methodology 1, Qualitative Bridge Band, Methodology 2 -->
-    <div style="display:grid; grid-template-columns: 1fr 1.3fr 1fr; gap:12px; margin-bottom:14px;">
+    <div class="bridge-grid-3">
       
       <!-- METHODOLOGY 1 CARD -->
-      <div style="background:#060913; border:1px solid rgba(56,189,248,0.35); border-radius:6px; padding:12px;">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;">
+      <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
           <div>
-            <span style="font-size:9px; font-weight:800; color:var(--accent-cyan); background:rgba(56,189,248,0.15); padding:2px 6px; border-radius:3px; text-transform:uppercase;">
+            <span style="font-size:9px; font-weight:800; color:var(--accent-cyan); background:#e0f2fe; padding:2px 6px; border-radius:3px; text-transform:uppercase;">
               METHODOLOGY 1 &bull; ASSET-BACKED
             </span>
             <div style="font-size:12px; font-weight:800; color:#0f172a; margin-top:4px;">Fundamental EV Recovery</div>
@@ -543,25 +693,25 @@
           </div>
           <div style="text-align:right;">
             <div style="font-family:'JetBrains Mono',monospace; font-size:22px; font-weight:800; color:var(--accent-cyan); line-height:1;" id="stream1-val">100.0c Par</div>
-            <span style="font-size:9px; color:#475569;">Asset Coverage: <strong id="s1-nominal-rec" style="color:#34d399;">219.0%</strong></span>
+            <span style="font-size:9px; color:#475569;">Asset Coverage: <strong id="s1-nominal-rec" style="color:var(--accent-emerald);">219.0%</strong></span>
           </div>
         </div>
         <div style="font-size:10px; color:#334155; line-height:1.5; margin-top:8px;">
           <div>&bull; <strong>SOTP EV:</strong> <span id="s1-senior-pool">$870M</span> Net Distributable Pool</div>
           <div>&bull; <strong>EBITDA &bull; Multiple:</strong> <span id="s1-ebitda">$180M</span> &bull; <span id="s1-mult">5.74x</span></div>
           <div>&bull; <strong>Priority Carve-Outs:</strong> $268M PXF Trade Lines &amp; DFI Mortgages</div>
-          <div>&bull; <strong>Standstill Bleed:</strong> <span id="s1-duration">6M</span> @ <span id="s1-yield">12.50%</span> = <span id="s1-time-factor" style="color:#38bdf8; font-weight:700;">Performing (0.0c drag)</span></div>
-          <div style="margin-top:6px; border-top:1px dashed #334155; padding-top:4px; color:#475569; font-size:9.5px;">
+          <div>&bull; <strong>Standstill Bleed:</strong> <span id="s1-duration">6M</span> @ <span id="s1-yield">12.50%</span> = <span id="s1-time-factor" style="color:var(--accent-cyan); font-weight:700;">Performing (0.0c drag)</span></div>
+          <div style="margin-top:6px; border-top:1px dashed #cbd5e1; padding-top:4px; color:#475569; font-size:9.5px;">
             <strong>Anchor:</strong> What are the port terminal and crushing plants worth if liquidated under APR?
           </div>
         </div>
       </div>
 
       <!-- THE QUALITATIVE BRIDGE & SECONDARY PRICING BAND -->
-      <div style="background:#060913; border:1px solid rgba(192,132,252,0.35); border-radius:6px; padding:12px; display:flex; flex-direction:column; justify-content:space-between;">
+      <div style="background:#ffffff; border:1px solid #ddd6fe; border-radius:6px; padding:12px; display:flex; flex-direction:column; justify-content:space-between;">
         <div>
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
-            <span style="font-size:9px; font-weight:800; color:var(--accent-purple); background:rgba(192,132,252,0.15); padding:2px 6px; border-radius:3px; text-transform:uppercase;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
+            <span style="font-size:9px; font-weight:800; color:var(--accent-purple); background:#f3e8ff; padding:2px 6px; border-radius:3px; text-transform:uppercase;">
               THE QUALITATIVE BRIDGE
             </span>
             <span style="font-size:10px; color:#475569; font-family:'JetBrains Mono',monospace;">Secondary Quote: <strong style="color:#0f172a;" id="reconcile-mkt-px">89.0c</strong></span>
@@ -572,7 +722,7 @@
 
           <!-- Pricing Band Track -->
           <div class="pricing-band-container">
-            <div style="display:flex; justify-content:space-between; font-size:9.5px; color:#475569; margin-bottom:4px; font-family:'JetBrains Mono',monospace;">
+            <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; font-size:9.5px; color:#475569; margin-bottom:4px; font-family:'JetBrains Mono',monospace;">
               <span>Bear Floor: <strong id="pricing-band-distressed" style="color:var(--accent-rose);">68.0c</strong></span>
               <span>Secondary Mkt: <strong id="pricing-band-mkt" style="color:#0f172a;">89.0c</strong></span>
               <span>Fair Value: <strong id="pricing-band-fv" style="color:var(--accent-emerald);">97.0c</strong></span>
@@ -580,16 +730,16 @@
               <span>Bull Target: <strong id="pricing-band-target" style="color:var(--accent-purple);">103.5c</strong></span>
             </div>
             <div class="pricing-band-track">
-              <div class="pricing-marker distressed" style="left:12%;">68c</div>
-              <div class="pricing-marker market" style="left:52%;">89c</div>
-              <div class="pricing-marker fair-value" style="left:76%;">97c</div>
-              <div class="pricing-marker asset-floor" style="left:88%;">100c</div>
-              <div class="pricing-marker target" style="left:98%;">104c</div>
+              <div id="marker-distressed" class="pricing-marker distressed lane-above-1"><span class="pm-label">68.0c</span></div>
+              <div id="marker-market" class="pricing-marker market lane-below-1"><span class="pm-label">89.0c</span></div>
+              <div id="marker-fair-value" class="pricing-marker fair-value lane-above-1"><span class="pm-label">97.0c</span></div>
+              <div id="marker-asset-floor" class="pricing-marker asset-floor lane-below-1"><span class="pm-label">100.0c</span></div>
+              <div id="marker-target" class="pricing-marker target lane-above-2"><span class="pm-label">103.5c</span></div>
             </div>
           </div>
         </div>
 
-        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:8px; font-size:10px; margin-top:6px; background:rgba(255,255,255,0.02); padding:6px 10px; border-radius:4px;">
+        <div class="grid-2col" style="font-size:10px; margin-top:6px; background:#f8fafc; border:1px solid #e2e8f0; padding:6px 10px; border-radius:4px;">
           <div>
             <span style="color:#475569;">Upside to Fair Value:</span>
             <strong id="lbl-upside-fv" style="color:var(--accent-emerald); margin-left:4px;">+8.0c (+9.0%)</strong>
@@ -602,10 +752,10 @@
       </div>
 
       <!-- METHODOLOGY 2 CARD -->
-      <div style="background:#060913; border:1px solid rgba(16,185,129,0.35); border-radius:6px; padding:12px;">
-        <div style="display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:6px;">
+      <div style="background:#ecfdf5; border:1px solid #86efac; border-radius:6px; padding:12px;">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:6px; margin-bottom:6px;">
           <div>
-            <span style="font-size:9px; font-weight:800; color:var(--accent-emerald); background:rgba(16,185,129,0.15); padding:2px 6px; border-radius:3px; text-transform:uppercase;">
+            <span style="font-size:9px; font-weight:800; color:var(--accent-emerald); background:#dcfce7; padding:2px 6px; border-radius:3px; text-transform:uppercase;">
               METHODOLOGY 2 &bull; EXCHANGE TERMS
             </span>
             <div style="font-size:12px; font-weight:800; color:#0f172a; margin-top:4px;">Market-Based Instrument Pricing</div>
@@ -618,10 +768,10 @@
         </div>
         <div style="font-size:10px; color:#334155; line-height:1.5; margin-top:8px;">
           <div>&bull; <strong>Terms:</strong> 0% Cut &bull; <span id="s2-tenor">4Y</span> Ext &bull; <span id="s2-coupon">12.50%</span> Cpn (+35 bps step-up)</div>
-          <div>&bull; <strong>Leverage &amp; Yield:</strong> <span id="s2-leverage">2.63x</span> &rarr; <span id="s2-exit-yield" style="color:#fbbf24; font-weight:700;">12.50%</span> Exit Yield</div>
-          <div>&bull; <strong>Sovereign Spread:</strong> CEEMEA Single-B Benchmark + <span id="s2-spread" style="color:#38bdf8; font-weight:700;">+580 bps</span></div>
-          <div>&bull; <strong>Extended Note PV:</strong> <span id="s2-paper-px" style="color:#fbbf24; font-weight:700;">96.8c</span> &bull; Holding: <span id="s2-true-rec" style="color:var(--accent-emerald); font-weight:700;">96.8c</span></div>
-          <div style="margin-top:6px; border-top:1px dashed #334155; padding-top:4px; color:#475569; font-size:9.5px;">
+          <div>&bull; <strong>Leverage &amp; Yield:</strong> <span id="s2-leverage">2.63x</span> &rarr; <span id="s2-exit-yield" style="color:var(--accent-gold); font-weight:700;">12.50%</span> Exit Yield</div>
+          <div>&bull; <strong>Sovereign Spread:</strong> CEEMEA Single-B Benchmark + <span id="s2-spread" style="color:var(--accent-cyan); font-weight:700;">+580 bps</span></div>
+          <div>&bull; <strong>Extended Note PV:</strong> <span id="s2-paper-px" style="color:var(--accent-gold); font-weight:700;">96.8c</span> &bull; Holding: <span id="s2-true-rec" style="color:var(--accent-emerald); font-weight:700;">96.8c</span></div>
+          <div style="margin-top:6px; border-top:1px dashed #cbd5e1; padding-top:4px; color:#475569; font-size:9.5px;">
             <strong>Anchor:</strong> What will secondary traders pay for the extended paper on Day 1?
           </div>
         </div>
@@ -630,7 +780,7 @@
     </div>
 
     <!-- Live Execution Directive Banner -->
-    <div style="background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #cbd5e1; border-radius:6px; padding:8px 14px; font-size:11px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+    <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:8px 14px; font-size:11px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
       <div>
         <span style="color:#475569; text-transform:uppercase; font-size:9.5px; font-weight:700;">Desk Action Directive:</span>
         <span id="reconcile-signal-text" style="font-weight:700; color:var(--accent-emerald); margin-left:6px;">
@@ -639,7 +789,7 @@
       </div>
       <div>
         <span style="color:#475569; text-transform:uppercase; font-size:9.5px;">Reconciliation Gap (Method 2 - Method 1):</span>
-        <span style="font-family:'JetBrains Mono',monospace; font-weight:700; color:#fbbf24; font-size:12px; margin-left:4px;" id="reconcile-gap">-3.2c</span>
+        <span style="font-family:'JetBrains Mono',monospace; font-weight:700; color:var(--accent-gold); font-size:12px; margin-left:4px;" id="reconcile-gap">-3.2c</span>
       </div>
     </div>
   </div>
@@ -661,8 +811,8 @@
           <span class="sub"><a href="aragvi_background.html" style="color:var(--accent-cyan); text-decoration:none;">[View Asset Footprint &amp; Port Concession Blueprint →]</a></span>
         </div>
         <!-- Valuation Mode Toggle Pill -->
-        <div style="display:flex; gap:4px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid var(--border-color); border-radius:6px; padding:3px;">
-          <button type="button" id="btn-mode-sotp" class="mode-tab-btn active" onclick="setEbitdaValuationMode('sotp')" style="padding:4px 10px; font-size:10.5px; font-weight:700; border-radius:4px; border:none; cursor:pointer; background:var(--accent-cyan); color:#0b1120; transition:all 0.15s ease;">
+        <div style="display:flex; gap:4px; flex-wrap:wrap; background:#f8fafc; border:1px solid var(--border-highlight); border-radius:6px; padding:3px;">
+          <button type="button" id="btn-mode-sotp" class="mode-tab-btn active" onclick="setEbitdaValuationMode('sotp')" style="padding:4px 10px; font-size:10.5px; font-weight:700; border-radius:4px; border:none; cursor:pointer; background:var(--accent-cyan); color:#ffffff; transition:all 0.15s ease;">
             🏢 Bottom-Up Asset SOTP
           </button>
           <button type="button" id="btn-mode-consolidated" class="mode-tab-btn" onclick="setEbitdaValuationMode('consolidated')" style="padding:4px 10px; font-size:10.5px; font-weight:700; border-radius:4px; border:none; cursor:pointer; background:transparent; color:#475569; transition:all 0.15s ease;">
@@ -675,25 +825,25 @@
       </div>
 
       <!-- TOP-DOWN CONSOLIDATED EBITDA OVERRIDE PANEL -->
-      <div id="panel-consolidated-ebitda" style="display:none; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid rgba(56,189,248,0.35); border-radius:8px; padding:14px; margin-bottom:14px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.06); padding-bottom:8px; flex-wrap:wrap; gap:8px;">
-          <div style="display:flex; align-items:center; gap:8px;">
+      <div id="panel-consolidated-ebitda" style="display:none; background:#f8fafc; border:1px solid #bae6fd; border-radius:8px; padding:14px; margin-bottom:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid #e2e8f0; padding-bottom:8px; flex-wrap:wrap; gap:8px;">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
             <span style="font-size:12px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase; letter-spacing:0.5px;">⚡ Direct Consolidated EBITDA &amp; Multiple Sandbox</span>
-            <span style="font-size:9.5px; background:rgba(56,189,248,0.15); color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:700;">ACTIVE VALUATION DRIVER</span>
+            <span style="font-size:9.5px; background:#e0f2fe; color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:700;">ACTIVE VALUATION DRIVER</span>
           </div>
-          <button type="button" onclick="syncConsolidatedFromSotp()" style="background:rgba(255,255,255,0.06); border:1px solid var(--border-color); color:#334155; font-size:10px; padding:3px 8px; border-radius:4px; cursor:pointer;" title="Pull current sum of included assets and blended multiple">
+          <button type="button" onclick="syncConsolidatedFromSotp()" style="background:#ffffff; border:1px solid var(--border-highlight); color:#334155; font-size:10px; padding:3px 8px; border-radius:4px; cursor:pointer;" title="Pull current sum of included assets and blended multiple">
             🔄 Pull Sum from Asset SOTP (<span id="btn-pull-sotp-ebitda">$180M</span> @ <span id="btn-pull-sotp-mult">5.74x</span>)
           </button>
         </div>
 
-        <div style="display:grid; grid-template-columns: 1.2fr 1.2fr 1.4fr; gap:14px; align-items:start;">
+        <div class="sandbox-grid-3">
           <!-- 1. Total Group EBITDA Input -->
-          <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-color); border-radius:6px; padding:10px;">
+          <div style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
               <span style="font-size:11px; font-weight:700; color:#0f172a;">Total Consolidated EBITDA</span>
               <div style="display:flex; align-items:center; gap:4px;">
                 <span style="font-size:10px; color:var(--text-muted);">$</span>
-                <input type="number" id="input-consolidated-ebitda" min="50" max="500" step="5" value="180" oninput="onConsolidatedEbitdaInput(this.value)" style="width:75px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid var(--accent-cyan); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
+                <input type="number" id="input-consolidated-ebitda" min="50" max="500" step="5" value="180" oninput="onConsolidatedEbitdaInput(this.value)" style="width:75px; background:#ffffff; border:1px solid var(--accent-cyan); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
                 <span style="font-size:10px; color:var(--text-muted);">M</span>
               </div>
             </div>
@@ -713,11 +863,11 @@
           </div>
 
           <!-- 2. Consolidated Multiple Input -->
-          <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-color); border-radius:6px; padding:10px;">
+          <div style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
               <span style="font-size:11px; font-weight:700; color:#0f172a;">Consolidated EV Multiple</span>
               <div style="display:flex; align-items:center; gap:4px;">
-                <input type="number" id="input-consolidated-multiple" min="2.0" max="9.0" step="0.25" value="5.74" oninput="onConsolidatedMultipleInput(this.value)" style="width:65px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid var(--accent-cyan); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
+                <input type="number" id="input-consolidated-multiple" min="2.0" max="9.0" step="0.25" value="5.74" oninput="onConsolidatedMultipleInput(this.value)" style="width:65px; background:#ffffff; border:1px solid var(--accent-cyan); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
                 <span style="font-size:10px; color:var(--text-muted);">x</span>
               </div>
             </div>
@@ -737,7 +887,7 @@
           </div>
 
           <!-- 3. Real-Time Fundamental Value Output Card -->
-          <div style="background:rgba(56,189,248,0.06); border:1px solid rgba(56,189,248,0.3); border-radius:6px; padding:10px;">
+          <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:10px;">
             <div style="font-size:10px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:6px;">Fundamental Value Realization</div>
             <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:4px;">
               <span style="font-size:10.5px; color:#334155;">Operating EV:</span>
@@ -747,7 +897,7 @@
               <span style="font-size:10px; color:#475569;">+ Cash ($120M) + Equity:</span>
               <strong id="disp-cons-gross-pot" style="font-family:'JetBrains Mono',monospace; color:#334155; font-size:11px;">$1,153.0M</strong>
             </div>
-            <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px; border-bottom:1px solid rgba(255,255,255,0.08); padding-bottom:4px;">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:6px; border-bottom:1px solid #bae6fd; padding-bottom:4px;">
               <span style="font-size:10px; color:#475569;">- Priority ($268M Trade/DFI+Burn):</span>
               <strong id="disp-cons-senior-pool" style="font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-size:11px;">-$282.6M</strong>
             </div>
@@ -758,10 +908,10 @@
               </div>
               <div style="text-align:right;">
                 <span style="font-size:9px; color:var(--text-muted); text-transform:uppercase; display:block;">Nominal Pot</span>
-                <div style="font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:700; color:#fbbf24;" id="disp-cons-fund-nominal">100.0c</div>
+                <div style="font-family:'JetBrains Mono',monospace; font-size:13px; font-weight:700; color:var(--accent-gold);" id="disp-cons-fund-nominal">100.0c</div>
               </div>
             </div>
-            <div style="display:flex; justify-content:space-between; align-items:center; font-size:9.5px; color:#475569; border-top:1px dashed rgba(255,255,255,0.1); padding-top:4px; margin-top:4px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; font-size:9.5px; color:#475569; border-top:1px dashed #bae6fd; padding-top:4px; margin-top:4px;">
               <span>Net Lev: <strong id="disp-cons-lev" style="color:#0f172a;">2.9x</strong></span>
               <span>Coverage: <strong id="disp-cons-cov" style="color:#0f172a;">3.2x</strong></span>
               <span id="disp-cons-verdict" style="font-weight:700; color:var(--accent-emerald);">✓ Sustainable</span>
@@ -771,34 +921,34 @@
       </div>
 
       <!-- PRICE X VOLUME / UNIT ECONOMICS OVERRIDE PANEL -->
-      <div id="panel-pv-drivers" style="display:none; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid rgba(192,132,252,0.35); border-radius:8px; padding:14px; margin-bottom:14px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.06); padding-bottom:8px; flex-wrap:wrap; gap:8px;">
-          <div style="display:flex; align-items:center; gap:8px;">
-            <span style="font-size:12px; font-weight:800; color:#c084fc; text-transform:uppercase; letter-spacing:0.5px;">📦 Price × Volume / Unit Economics Sandbox</span>
-            <span style="font-size:9.5px; background:rgba(192,132,252,0.15); color:#c084fc; padding:2px 6px; border-radius:3px; font-weight:700;">ACTIVE VALUATION DRIVER</span>
+      <div id="panel-pv-drivers" style="display:none; background:#f8fafc; border:1px solid #ddd6fe; border-radius:8px; padding:14px; margin-bottom:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; border-bottom:1px solid #e2e8f0; padding-bottom:8px; flex-wrap:wrap; gap:8px;">
+          <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+            <span style="font-size:12px; font-weight:800; color:var(--accent-purple); text-transform:uppercase; letter-spacing:0.5px;">📦 Price × Volume / Unit Economics Sandbox</span>
+            <span style="font-size:9.5px; background:#f3e8ff; color:var(--accent-purple); padding:2px 6px; border-radius:3px; font-weight:700;">ACTIVE VALUATION DRIVER</span>
           </div>
           <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
-            <button type="button" onclick="syncPvFromSotp()" style="background:rgba(255,255,255,0.06); border:1px solid var(--border-color); color:#334155; font-size:10px; padding:3px 8px; border-radius:4px; cursor:pointer;" title="Reset PV drivers to baseline run-rates">
+            <button type="button" onclick="syncPvFromSotp()" style="background:#ffffff; border:1px solid var(--border-highlight); color:#334155; font-size:10px; padding:3px 8px; border-radius:4px; cursor:pointer;" title="Reset PV drivers to baseline run-rates">
               🔄 Reset to Base P×V
             </button>
-            <button type="button" onclick="applyPvToSotpTable()" style="background:rgba(192,132,252,0.2); border:1px solid #c084fc; color:#f3e8ff; font-size:10px; font-weight:700; padding:3px 10px; border-radius:4px; cursor:pointer;" title="Push calculated EBITDA into Bottom-Up SOTP table inputs">
+            <button type="button" onclick="applyPvToSotpTable()" style="background:var(--accent-purple); border:1px solid var(--accent-purple); color:#ffffff; font-size:10px; font-weight:700; padding:3px 10px; border-radius:4px; cursor:pointer;" title="Push calculated EBITDA into Bottom-Up SOTP table inputs">
               ⚡ Apply P×V to SOTP Table
             </button>
           </div>
         </div>
 
         <!-- Top-Down Group Unit Economics Sandbox -->
-        <div style="display:grid; grid-template-columns: 1fr 1fr 1fr 1.2fr; gap:12px; align-items:start; margin-bottom:12px;">
+        <div class="sandbox-grid-4">
           <!-- 1. Total Agribusiness Volume Input -->
-          <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-color); border-radius:6px; padding:10px;">
+          <div style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
               <span style="font-size:11px; font-weight:700; color:#0f172a;">Total Agribusiness Volume</span>
               <div style="display:flex; align-items:center; gap:4px;">
-                <input type="number" id="input-pv-total-vol" min="2000" max="8000" step="50" value="4500" oninput="onPvVolInput(this.value)" style="width:75px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #c084fc; color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
+                <input type="number" id="input-pv-total-vol" min="2000" max="8000" step="50" value="4500" oninput="onPvVolInput(this.value)" style="width:75px; background:#ffffff; border:1px solid var(--accent-purple); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
                 <span style="font-size:10px; color:var(--text-muted);">kt</span>
               </div>
             </div>
-            <input type="range" id="slider-pv-total-vol" min="2500" max="7000" step="50" value="4500" oninput="onPvVolSlider(this.value)" style="width:100%; accent-color:#c084fc; margin:6px 0;">
+            <input type="range" id="slider-pv-total-vol" min="2500" max="7000" step="50" value="4500" oninput="onPvVolSlider(this.value)" style="width:100%; accent-color:var(--accent-purple); margin:6px 0;">
             <div style="display:flex; justify-content:space-between; font-size:9px; color:var(--text-muted); margin-bottom:8px;">
               <span>3,200 kt (Drought)</span>
               <span>4,500 kt (Base)</span>
@@ -813,16 +963,16 @@
           </div>
 
           <!-- 2. Blended Agribusiness Margin / Spread -->
-          <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-color); border-radius:6px; padding:10px;">
+          <div style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
               <span style="font-size:11px; font-weight:700; color:#0f172a;">Blended Crush &amp; Port Margin</span>
               <div style="display:flex; align-items:center; gap:4px;">
                 <span style="font-size:10px; color:var(--text-muted);">$</span>
-                <input type="number" id="input-pv-blended-margin" min="15" max="80" step="1" value="40" oninput="onPvMarginInput(this.value)" style="width:65px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #c084fc; color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
+                <input type="number" id="input-pv-blended-margin" min="15" max="80" step="1" value="40" oninput="onPvMarginInput(this.value)" style="width:65px; background:#ffffff; border:1px solid var(--accent-purple); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
                 <span style="font-size:10px; color:var(--text-muted);">/t</span>
               </div>
             </div>
-            <input type="range" id="slider-pv-blended-margin" min="20" max="70" step="1" value="40" oninput="onPvMarginSlider(this.value)" style="width:100%; accent-color:#c084fc; margin:6px 0;">
+            <input type="range" id="slider-pv-blended-margin" min="20" max="70" step="1" value="40" oninput="onPvMarginSlider(this.value)" style="width:100%; accent-color:var(--accent-purple); margin:6px 0;">
             <div style="display:flex; justify-content:space-between; font-size:9px; color:var(--text-muted); margin-bottom:8px;">
               <span>$28/t (Trough)</span>
               <span>$40/t (Base)</span>
@@ -837,15 +987,15 @@
           </div>
 
           <!-- 3. Valuation Multiple -->
-          <div style="background:rgba(255,255,255,0.02); border:1px solid var(--border-color); border-radius:6px; padding:10px;">
+          <div style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
               <span style="font-size:11px; font-weight:700; color:#0f172a;">Valuation Multiple</span>
               <div style="display:flex; align-items:center; gap:4px;">
-                <input type="number" id="input-pv-multiple" min="2.0" max="9.0" step="0.25" value="5.74" oninput="onPvMultipleInput(this.value)" style="width:65px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #c084fc; color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
+                <input type="number" id="input-pv-multiple" min="2.0" max="9.0" step="0.25" value="5.74" oninput="onPvMultipleInput(this.value)" style="width:65px; background:#ffffff; border:1px solid var(--accent-purple); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700; padding:2px 6px; border-radius:4px; text-align:right;">
                 <span style="font-size:10px; color:var(--text-muted);">x</span>
               </div>
             </div>
-            <input type="range" id="slider-pv-multiple" min="3.0" max="8.5" step="0.25" value="5.74" oninput="onPvMultipleSlider(this.value)" style="width:100%; accent-color:#c084fc; margin:6px 0;">
+            <input type="range" id="slider-pv-multiple" min="3.0" max="8.5" step="0.25" value="5.74" oninput="onPvMultipleSlider(this.value)" style="width:100%; accent-color:var(--accent-purple); margin:6px 0;">
             <div style="display:flex; justify-content:space-between; font-size:9px; color:var(--text-muted); margin-bottom:8px;">
               <span>4.00x (Distressed)</span>
               <span>5.74x (Blended)</span>
@@ -860,11 +1010,11 @@
           </div>
 
           <!-- 4. Real-Time Fundamental Value Output Card -->
-          <div style="background:rgba(192,132,252,0.08); border:1px solid rgba(192,132,252,0.35); border-radius:6px; padding:10px;">
-            <div style="font-size:10px; font-weight:800; color:#c084fc; text-transform:uppercase; margin-bottom:6px;">Calculated P×V Realization</div>
+          <div style="background:#faf5ff; border:1px solid #ddd6fe; border-radius:6px; padding:10px;">
+            <div style="font-size:10px; font-weight:800; color:var(--accent-purple); text-transform:uppercase; margin-bottom:6px;">Calculated P×V Realization</div>
             <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:4px;">
               <span style="font-size:10.5px; color:#334155;">Implied EBITDA:</span>
-              <strong id="disp-pv-calc-ebitda" style="font-family:'JetBrains Mono',monospace; color:#38bdf8; font-size:13.5px;">$180.0M</strong>
+              <strong id="disp-pv-calc-ebitda" style="font-family:'JetBrains Mono',monospace; color:var(--accent-cyan); font-size:13.5px;">$180.0M</strong>
             </div>
             <div style="font-size:9.5px; color:#475569; margin-bottom:4px; font-family:'JetBrains Mono',monospace;">
               Formula: <span id="disp-pv-formula">4,500 kt × $40.0/t</span>
@@ -873,7 +1023,7 @@
               <span style="font-size:10.5px; color:#334155;">Operating EV:</span>
               <strong id="disp-pv-op-ev" style="font-family:'JetBrains Mono',monospace; color:#0f172a; font-size:13px;">$1,033.2M</strong>
             </div>
-            <div style="display:flex; justify-content:space-between; align-items:baseline; padding-top:4px; border-top:1px dashed rgba(255,255,255,0.1);">
+            <div style="display:flex; justify-content:space-between; align-items:baseline; padding-top:4px; border-top:1px dashed #ddd6fe;">
               <span style="font-size:10.5px; color:#334155;">Senior Bond Recovery:</span>
               <strong id="disp-pv-senior-rec" style="font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-size:13px;">100.0c</strong>
             </div>
@@ -881,14 +1031,14 @@
         </div>
 
         <!-- Granular Segment P×V Driver Accordion -->
-        <details style="background:#f8fafc; border:1px solid rgba(255,255,255,0.06); border-radius:6px; padding:8px 12px;">
-          <summary style="cursor:pointer; font-size:11px; font-weight:700; color:#c084fc; user-select:none;">
+        <details style="background:#ffffff; border:1px solid var(--border-highlight); border-radius:6px; padding:8px 12px;">
+          <summary style="cursor:pointer; font-size:11px; font-weight:700; color:var(--accent-purple); user-select:none;">
             🔍 Granular Segment-by-Segment Unit Economics (Click to expand port throughput, crushing volumes &amp; margins)
           </summary>
-          <div style="margin-top:10px; overflow-x:auto;">
-            <table style="width:100%; border-collapse:collapse; font-size:10.5px;">
+          <div class="table-scroll-wrap" style="margin-top:10px;">
+            <table style="width:100%; min-width:580px; border-collapse:collapse; font-size:10.5px;">
               <thead>
-                <tr style="border-bottom:1px solid rgba(255,255,255,0.1); color:#475569; text-align:left;">
+                <tr style="border-bottom:1px solid #cbd5e1; color:#475569; text-align:left;">
                   <th style="padding:6px;">Operating Asset / Fleet</th>
                   <th style="padding:6px; text-align:right;">Volume (kt)</th>
                   <th style="padding:6px; text-align:right;">Processing / Handling Margin ($/t)</th>
@@ -907,8 +1057,9 @@
 
       <!-- SOTP ASSET TABLE -->
       <div id="container-sotp-table">
-        <div style="overflow-x:auto;">
-          <table class="asset-table" id="asset-table">
+        <div class="sotp-overridden-banner">Override Active — Enterprise Value is driven by Consolidated / Price&times;Volume mode above; individual SOTP rows below are inactive.</div>
+        <div class="table-scroll-wrap">
+          <table class="asset-table" id="asset-table" style="min-width:600px;">
             <thead>
               <tr>
                 <th style="width:30px; text-align:center;">Inc</th>
@@ -923,7 +1074,7 @@
               <!-- Populated dynamically via JS -->
             </tbody>
             <tfoot>
-              <tr style="font-weight:700; border-top:2px solid #cbd5e1; background:rgba(255,255,255,0.02);">
+              <tr style="font-weight:700; border-top:2px solid #cbd5e1; background:#f8fafc;">
                 <td colspan="3" style="text-align:right; color:#334155; padding:8px 6px;">Total Selected SOTP Operating Assets:</td>
                 <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); font-size:12px; padding:8px 6px;" id="sotp-total-ebitda">$180.0M</td>
                 <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:#475569; font-size:11px; padding:8px 6px;" id="sotp-blended-mult">5.74x</td>
@@ -964,7 +1115,7 @@
           </div>
           <input type="range" id="input-duration" min="1" max="24" step="1" value="6" oninput="recalcEngine()">
           <div style="font-size:9.5px; color:var(--text-muted); margin-top:3px;">
-            Restructuring advisory &amp; trade finance fee burn: <strong style="color:#f87171;" id="lbl-advisor-drain">-$15.0M</strong>
+            Restructuring advisory &amp; trade finance fee burn: <strong style="color:var(--accent-rose);" id="lbl-advisor-drain">-$15.0M</strong>
           </div>
         </div>
 
@@ -996,30 +1147,30 @@
           <span>Enterprise Value Allocation by Priority Tier:</span>
           <span id="wf-bar-total-label" style="color:#0f172a; font-family:'JetBrains Mono',monospace;">Total Distributable Value: $1,153M</span>
         </div>
-        <div style="height:26px; border-radius:6px; overflow:hidden; display:flex; background:#f1f5f9; border:1px solid #cbd5e1; border:1px solid #cbd5e1; box-shadow:inset 0 2px 4px rgba(0,0,0,0.5);" id="wf-stacked-bar">
+        <div style="height:26px; border-radius:6px; overflow:hidden; display:flex; background:#f1f5f9; border:1px solid #cbd5e1; box-shadow:inset 0 1px 2px rgba(15,23,42,0.08);" id="wf-stacked-bar">
           <!-- Filled dynamically -->
         </div>
         <div style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; margin-top:8px; font-size:10.5px;">
           <div style="display:flex; align-items:center; gap:5px;">
-            <span style="width:10px; height:10px; background:#f87171; border-radius:2px; display:inline-block;"></span>
-            <span style="color:#475569;">Priority Secured Debt (PXF + DFI Mortgages): <strong id="wf-legend-priority" style="color:#f87171;">$268M (23.2%)</strong></span>
+            <span style="width:10px; height:10px; background:#dc2626; border-radius:2px; display:inline-block;"></span>
+            <span style="color:#475569;">Priority Secured Debt (PXF + DFI Mortgages): <strong id="wf-legend-priority" style="color:var(--accent-rose);">$268M (23.2%)</strong></span>
           </div>
           <div style="display:flex; align-items:center; gap:5px;">
-            <span style="width:10px; height:10px; background:#34d399; border-radius:2px; display:inline-block;"></span>
-            <span style="color:#475569;">Senior Eurobonds &amp; Pari Passu Credit Lines: <strong id="wf-legend-senior" style="color:#34d399;">$398M (34.5%)</strong></span>
+            <span style="width:10px; height:10px; background:#15803d; border-radius:2px; display:inline-block;"></span>
+            <span style="color:#475569;">Senior Eurobonds &amp; Pari Passu Credit Lines: <strong id="wf-legend-senior" style="color:var(--accent-emerald);">$398M (34.5%)</strong></span>
           </div>
           <div style="display:flex; align-items:center; gap:5px;">
-            <span style="width:10px; height:10px; background:#38bdf8; border-radius:2px; display:inline-block;"></span>
-            <span style="color:#475569;">Residual Sponsor Equity: <strong id="wf-legend-equity" style="color:#38bdf8;">$487M (42.3%)</strong></span>
+            <span style="width:10px; height:10px; background:#0369a1; border-radius:2px; display:inline-block;"></span>
+            <span style="color:#475569;">Residual Sponsor Equity: <strong id="wf-legend-equity" style="color:var(--accent-cyan);">$487M (42.3%)</strong></span>
           </div>
         </div>
       </div>
 
       <!-- 16-Row Comprehensive Step-by-Step Priority Waterfall Table -->
-      <div style="overflow-x:auto;">
-        <table class="data-table" style="font-size:10.5px; width:100%; border-collapse:collapse;">
+      <div class="table-scroll-wrap">
+        <table class="data-table" style="font-size:10.5px; width:100%; min-width:660px; border-collapse:collapse;">
           <thead>
-            <tr style="border-bottom:1px solid var(--border-color); color:var(--text-muted); text-align:left;">
+            <tr style="border-bottom:1px solid var(--border-highlight); color:var(--text-muted); text-align:left;">
               <th style="padding:6px 8px; width:45px;">Step</th>
               <th style="padding:6px 8px;">Capital Structure Layer / Waterfall Component</th>
               <th style="padding:6px 8px; text-align:right; width:110px;">Amount ($M)</th>
@@ -1038,8 +1189,8 @@
         <div style="font-size:11px; font-weight:700; color:#0f172a; text-transform:uppercase; margin-bottom:8px;">
           🏷️ Instrument-by-Instrument Recovery Allocation Under Absolute Priority
         </div>
-        <div style="overflow-x:auto;">
-          <table class="data-table" style="font-size:10.5px; width:100%; border-collapse:collapse;">
+        <div class="table-scroll-wrap">
+          <table class="data-table" style="font-size:10.5px; width:100%; min-width:660px; border-collapse:collapse;">
             <thead>
               <tr style="border-bottom:1px solid var(--border-color); color:var(--text-muted); text-align:left;">
                 <th style="padding:6px 8px;">Debt Instrument</th>
@@ -1099,13 +1250,13 @@
         <div class="meter-card">
           <div class="meter-title">Annual Cash Interest</div>
           <div class="meter-val" id="meter-interest">$52M</div>
-          <div class="meter-sub" style="color:#38bdf8;">Stable vs $54M FY24</div>
+          <div class="meter-sub" style="color:var(--accent-cyan);">Stable vs $54M FY24</div>
         </div>
 
         <div class="meter-card">
           <div class="meter-title">Post-Reorg FCF</div>
           <div class="meter-val" id="meter-fcf" style="color:var(--accent-emerald);">+$48M</div>
-          <div class="meter-sub">Covers 100% Amortization</div>
+          <div class="meter-sub" id="meter-fcf-sub">Covers 100% Amortization</div>
         </div>
 
         <div class="meter-card">
@@ -1120,7 +1271,7 @@
       </div>
       
       <!-- Required Terms & Guidance Box -->
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:12px; margin-top:12px;">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:12px; margin-top:12px;">
         <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
           <div style="font-size:11px; font-weight:800; color:var(--accent-amber); text-transform:uppercase; margin-bottom:6px;">
             🎯 Required Balance Sheet Concessions to Achieve Sustainability
@@ -1161,7 +1312,7 @@
       </div>
 
       <!-- Tenor Extension Architecture Selector & Container -->
-      <div style="background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px; margin-bottom:12px;">
+      <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px; margin-bottom:12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
           <div>
             <span style="font-size:11px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase;">
@@ -1171,7 +1322,7 @@
               Choose uniform maturity roll vs fixed consolidated exit tranches
             </span>
           </div>
-          <div style="display:flex; gap:6px;">
+          <div style="display:flex; gap:6px; flex-wrap:wrap;">
             <button type="button" id="btn-ext-mode-uniform" class="preset-pill active" onclick="setExtensionMode('uniform')">
               Mode A: Uniform Extension (+N Years)
             </button>
@@ -1191,7 +1342,7 @@
               </div>
               <input type="range" id="input-extension" min="1" max="7" step="1" value="4" oninput="recalcEngine()">
               <div style="font-size:9.5px; color:var(--text-muted); margin-top:3px;">
-                Extended Eurobond maturity wall: <strong style="color:#fbbf24;" id="lbl-new-maturity">2030</strong>
+                Extended Eurobond maturity wall: <strong style="color:var(--accent-gold);" id="lbl-new-maturity">2030</strong>
               </div>
             </div>
 
@@ -1223,10 +1374,10 @@
           </div>
 
           <!-- Live Tranche Inputs Table -->
-          <div style="overflow-x:auto;">
-            <table style="width:100%; border-collapse:collapse; font-size:10.5px; margin-bottom:6px;">
+          <div class="table-scroll-wrap">
+            <table style="width:100%; min-width:580px; border-collapse:collapse; font-size:10.5px; margin-bottom:6px;">
               <thead>
-                <tr style="border-bottom:1px solid #334155; color:var(--text-muted); text-align:left;">
+                <tr style="border-bottom:1px solid #cbd5e1; color:var(--text-muted); text-align:left;">
                   <th style="padding:4px 6px;">Exit Tranche Description</th>
                   <th style="padding:4px 6px; width:110px;">Tenor (Yrs)</th>
                   <th style="padding:4px 6px; width:120px;">Cash Coupon (%)</th>
@@ -1238,7 +1389,7 @@
               <tbody id="fixed-tranches-tbody">
                 <!-- Rendered dynamically via JS -->
               </tbody>
-              <tfoot id="fixed-tranches-tfoot" style="border-top:1px solid #334155; font-weight:700;">
+              <tfoot id="fixed-tranches-tfoot" style="border-top:1px solid #cbd5e1; font-weight:700;">
                 <!-- Rendered dynamically via JS -->
               </tfoot>
             </table>
@@ -1255,7 +1406,7 @@
           </div>
           <input type="range" id="input-senior-haircut" min="0" max="50" step="5" value="0" oninput="recalcEngine()">
           <div style="font-size:9.5px; color:var(--text-muted); margin-top:3px;">
-            Principal debt relief: <strong style="color:#f87171;" id="lbl-haircut-savings">$0M</strong>
+            Principal debt relief: <strong style="color:var(--accent-rose);" id="lbl-haircut-savings">$0M</strong>
           </div>
         </div>
 
@@ -1290,26 +1441,26 @@
           </div>
           <input type="range" id="input-pik-years" min="0" max="4" step="1" value="0" oninput="recalcEngine()">
           <div style="font-size:9.5px; color:var(--text-muted); margin-top:3px;">
-            Cumulative face value step-up: <strong style="color:#fbbf24;" id="lbl-pik-accrued">+0.0c</strong>
+            Cumulative face value step-up: <strong style="color:var(--accent-gold);" id="lbl-pik-accrued">+0.0c</strong>
           </div>
         </div>
       </div>
 
       <!-- Live Valuation Output Meters -->
       <div class="meter-grid" style="margin-top:10px; margin-bottom:6px;">
-        <div class="meter-card" style="border-color:rgba(56,189,248,0.4);">
+        <div class="meter-card" style="border-color:#7dd3fc;">
           <div class="meter-title" style="color:var(--accent-cyan);">Trading Px of New Paper</div>
           <div class="meter-val" id="meter-paper-px" style="color:var(--accent-cyan);">96.8c</div>
           <div class="meter-sub">Day-1 Market Price</div>
         </div>
 
-        <div class="meter-card" style="border-color:rgba(16,185,129,0.4);">
+        <div class="meter-card" style="border-color:#86efac;">
           <div class="meter-title" style="color:var(--accent-emerald);">Senior Economic Recovery</div>
           <div class="meter-val" id="meter-senior-rec" style="color:var(--accent-emerald);">96.8c</div>
           <div class="meter-sub">Total Consideration</div>
         </div>
 
-        <div class="meter-card" style="border-color:rgba(251,191,36,0.4);">
+        <div class="meter-card" style="border-color:#fde68a;">
           <div class="meter-title" style="color:var(--accent-gold);">Implied Reorg Spread</div>
           <div class="meter-val" id="meter-reorg-spread" style="color:var(--accent-gold);">+580 bps</div>
           <div class="meter-sub">Over Single-B Benchmark</div>
@@ -1317,7 +1468,7 @@
       </div>
 
       <!-- Dynamic 2D Exit Yield Sensitivity Matrix -->
-      <div style="margin-top:12px; background:rgba(6,9,19,0.7); border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px;">
+      <div style="margin-top:12px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; flex-wrap:wrap; gap:4px;">
           <span style="font-size:11px; font-weight:800; color:#0f172a; text-transform:uppercase;">
             📈 Exit Yield Sensitivity Matrix: Bond Prices &amp; Economic Recovery vs. Market Yield
@@ -1326,8 +1477,8 @@
             Evaluates current restructuring terms across market-clearing yield environments
           </span>
         </div>
-        <div style="overflow-x:auto;">
-          <table style="width:100%; border-collapse:collapse; font-size:10px; text-align:center;" id="exit-sensitivity-grid">
+        <div class="table-scroll-wrap">
+          <table style="width:100%; min-width:520px; border-collapse:collapse; font-size:10px; text-align:center;" id="exit-sensitivity-grid">
             <!-- Populated dynamically via JS -->
           </table>
         </div>
@@ -1343,10 +1494,10 @@
 
       <!-- Market Exit Yield Slider with Auto-Leverage Link -->
       <div class="slider-row" style="margin-bottom:10px;">
-        <div class="slider-box" style="border:1px solid rgba(56,189,248,0.35); background:rgba(56,189,248,0.04); grid-column:span 2;">
+        <div class="slider-box slider-span-2" style="border:1px solid #bae6fd; background:#f0f9ff;">
           <div class="slider-header">
-            <span class="slider-label" style="color:#38bdf8; font-weight:700;">🎯 Required Market Exit Yield (r<sub>exit</sub>)</span>
-            <span class="slider-val" id="val-exit-yield" style="color:#38bdf8; font-weight:800;">12.50%</span>
+            <span class="slider-label" style="color:var(--accent-cyan); font-weight:700;">🎯 Required Market Exit Yield (r<sub>exit</sub>)</span>
+            <span class="slider-val" id="val-exit-yield" style="color:var(--accent-cyan); font-weight:800;">12.50%</span>
           </div>
           <input type="range" id="input-exit-yield" min="9.0" max="18.0" step="0.25" value="12.50" oninput="onManualExitYield(this.value)">
           <div style="font-size:9.5px; color:var(--text-muted); margin-top:2px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:4px;">
@@ -1400,7 +1551,7 @@
       </div>
 
       <!-- Net Qualitative Adjustment Metric Strip -->
-      <div style="background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #cbd5e1; border-radius:6px; padding:8px 12px; margin-top:8px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+      <div style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:8px 12px; margin-top:8px; margin-bottom:8px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
         <div style="font-size:11px; font-weight:700; color:#334155;">
           Net Qualitative Adjustment: 
           <span id="lbl-total-qual-delta" style="font-family:'JetBrains Mono',monospace; font-weight:800; color:var(--accent-rose); font-size:12px;">-3.0c</span>
@@ -1413,13 +1564,13 @@
 
       <!-- Interactive Qualitative Assessment Guide Accordion -->
       <div style="margin-top:10px; margin-bottom:10px;">
-        <button type="button" onclick="toggleQualGuide()" style="width:100%; background:rgba(56,189,248,0.08); border:1px dashed rgba(56,189,248,0.3); border-radius:5px; padding:6px 10px; color:#38bdf8; font-size:10.5px; font-weight:700; cursor:pointer; display:flex; justify-content:space-between; align-items:center;">
+        <button type="button" onclick="toggleQualGuide()" style="width:100%; background:#f0f9ff; border:1px dashed #7dd3fc; border-radius:5px; padding:6px 10px; color:var(--accent-cyan); font-size:10.5px; font-weight:700; cursor:pointer; display:flex; justify-content:space-between; align-items:center;">
           <span>📘 Qualitative Assessment Guide: Trade Finance Violence, Bank Cooperation &amp; Cents Attribution</span>
           <span id="qual-guide-icon">▼ Click to Expand Guide</span>
         </button>
         
-        <div id="qual-guide-content" style="display:none; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid rgba(56,189,248,0.25); border-radius:6px; padding:12px 14px; margin-top:6px; font-size:11px; line-height:1.5; color:#334155;">
-          <div style="font-weight:700; color:#38bdf8; margin-bottom:6px; text-transform:uppercase; font-size:10.5px;">
+        <div id="qual-guide-content" style="display:none; background:#f8fafc; border:1px solid #bae6fd; border-radius:6px; padding:12px 14px; margin-top:6px; font-size:11px; line-height:1.5; color:#334155;">
+          <div style="font-weight:700; color:var(--accent-cyan); margin-bottom:6px; text-transform:uppercase; font-size:10.5px;">
             1. Creditor-on-Creditor Violence vs Trade Finance Syndicate Cooperation
           </div>
           <p style="margin-bottom:8px;">
@@ -1447,14 +1598,14 @@
           <div style="font-weight:700; color:var(--accent-gold); margin-bottom:6px; text-transform:uppercase; font-size:10.5px;">
             2. The Mathematical Synthesis: Direct Cents Bridge to Desk Fair Value
           </div>
-          <div style="background:#090d16; border:1px solid #cbd5e1; border-radius:4px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#38bdf8; margin-bottom:8px;">
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:4px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#0f2942; font-weight:700; margin-bottom:8px;">
             &Delta;<sub>qual</sub> = (-1.5c) + (-0.5c) + (-1.5c) + (+0.5c) = -3.0c Net Qualitative Adjustment<br>
             Desk Fair Value = 100.0c Par Coverage + (-3.0c) = 97.0c (vs 89.0c Secondary Mkt Quote &rarr; +8.0c Discount / STRONG BUY)
           </div>
 
           <div style="margin-top:8px; text-align:right;">
             <a href="aragvi_background.html#creditor-violence" target="_blank" style="color:var(--accent-rose); text-decoration:none; font-weight:700; font-size:10px; margin-right:12px;">⚔️ Read Complete Creditor Violence Deep Dive in Background Page &rarr;</a>
-            <a href="aragvi_background.html#qualitative-guide" target="_blank" style="color:#38bdf8; text-decoration:none; font-weight:700; font-size:10px;">📖 Complete Qualitative Guide &rarr;</a>
+            <a href="aragvi_background.html#qualitative-guide" target="_blank" style="color:var(--accent-cyan); text-decoration:none; font-weight:700; font-size:10px;">📖 Complete Qualitative Guide &rarr;</a>
           </div>
         </div>
       </div>
@@ -1470,7 +1621,8 @@
           </div>
         </div>
 
-        <table class="band-table" id="pricing-band-table">
+        <div class="table-scroll-wrap">
+        <table class="band-table" id="pricing-band-table" style="min-width:650px;">
           <thead>
             <tr>
               <th style="text-align:left; width:28%;">Instrument</th>
@@ -1478,23 +1630,23 @@
               <th style="text-align:right; width:18%;">
                 <div style="display:flex; justify-content:flex-end; align-items:center; gap:4px;">
                   <span style="color:var(--accent-rose); font-weight:800;">🔴 Bear Case</span>
-                  <a href="aragvi_background.html#scenario-bear" target="_blank" style="font-size:9px; color:#f87171; text-decoration:underline;">[📖 Subpage]</a>
+                  <a href="aragvi_background.html#scenario-bear" target="_blank" style="font-size:9px; color:var(--accent-rose); text-decoration:underline;">[📖 Subpage]</a>
                 </div>
-                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:#f87171;">Danube Blockade / 15% Cut</span>
+                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:var(--accent-rose);">Danube Blockade / 15% Cut</span>
               </th>
               <th style="text-align:right; width:18%;">
                 <div style="display:flex; justify-content:flex-end; align-items:center; gap:4px;">
                   <span style="color:var(--accent-gold); font-weight:800;">🟡 Base Case</span>
-                  <a href="aragvi_background.html#scenario-base" target="_blank" style="font-size:9px; color:#fbbf24; text-decoration:underline;">[📖 Subpage]</a>
+                  <a href="aragvi_background.html#scenario-base" target="_blank" style="font-size:9px; color:var(--accent-gold); text-decoration:underline;">[📖 Subpage]</a>
                 </div>
-                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:#fbbf24;">4Y A&amp;E / Active Model</span>
+                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:var(--accent-gold);">4Y A&amp;E / Active Model</span>
               </th>
               <th style="text-align:right; width:18%;">
                 <div style="display:flex; justify-content:flex-end; align-items:center; gap:4px;">
                   <span style="color:var(--accent-cyan); font-weight:800;">🟢 Bull Case</span>
-                  <a href="aragvi_background.html#scenario-bull" target="_blank" style="font-size:9px; color:#38bdf8; text-decoration:underline;">[📖 Subpage]</a>
+                  <a href="aragvi_background.html#scenario-bull" target="_blank" style="font-size:9px; color:var(--accent-cyan); text-decoration:underline;">[📖 Subpage]</a>
                 </div>
-                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:#38bdf8;">Strategic Western Entry / Par Call</span>
+                <span style="font-size:8.5px; font-weight:normal; text-transform:none; color:var(--accent-cyan);">Strategic Western Entry / Par Call</span>
               </th>
               <th style="text-align:center; width:14%;">Desk Action</th>
             </tr>
@@ -1503,14 +1655,15 @@
             <!-- Populated dynamically via JS -->
           </tbody>
         </table>
+        </div>
 
         <!-- Scenario Assumptions Cards -->
-        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:10px; margin-top:12px; background:rgba(6,9,19,0.8); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
+        <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:10px; margin-top:12px; background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
           <!-- Bear Assumptions -->
           <div style="border-left:3px solid var(--accent-rose); padding-left:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
               <strong style="color:var(--accent-rose); font-size:11px;">🔴 Bear Scenario Assumptions</strong>
-              <button type="button" onclick="loadPreset('crisis')" style="background:rgba(244,63,94,0.15); border:1px solid rgba(244,63,94,0.35); color:#f87171; border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
+              <button type="button" onclick="loadPreset('crisis')" style="background:#fee2e2; border:1px solid #fecaca; color:var(--accent-rose); border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
             </div>
             <div style="font-size:10px; color:#475569; line-height:1.45;">
               <div>&bull; <strong>EBITDA &bull; Mult:</strong> $115M &bull; 4.5x ($518M EV)</div>
@@ -1529,7 +1682,7 @@
           <div style="border-left:3px solid var(--accent-gold); padding-left:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
               <strong style="color:var(--accent-gold); font-size:11px;">🟡 Base Scenario Assumptions</strong>
-              <button type="button" onclick="loadPreset('base')" style="background:rgba(245,158,11,0.15); border:1px solid rgba(245,158,11,0.35); color:#fbbf24; border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
+              <button type="button" onclick="loadPreset('base')" style="background:#fef3c7; border:1px solid #fde68a; color:var(--accent-gold); border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
             </div>
             <div style="font-size:10px; color:#475569; line-height:1.45;">
               <div>&bull; <strong>EBITDA &bull; Mult:</strong> $180M &bull; 5.74x ($1,033M EV)</div>
@@ -1548,7 +1701,7 @@
           <div style="border-left:3px solid var(--accent-cyan); padding-left:10px;">
             <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
               <strong style="color:var(--accent-cyan); font-size:11px;">🟢 Bull Scenario Assumptions</strong>
-              <button type="button" onclick="loadPreset('ipo_recap')" style="background:rgba(56,189,248,0.15); border:1px solid rgba(56,189,248,0.35); color:#38bdf8; border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
+              <button type="button" onclick="loadPreset('ipo_recap')" style="background:#e0f2fe; border:1px solid #bae6fd; color:var(--accent-cyan); border-radius:3px; padding:2px 7px; font-size:9.5px; font-weight:700; cursor:pointer;">⚡ Load</button>
             </div>
             <div style="font-size:10px; color:#475569; line-height:1.45;">
               <div>&bull; <strong>EBITDA &bull; Mult:</strong> $220M &bull; 6.8x ($1,496M EV)</div>
@@ -1578,13 +1731,13 @@
       <span class="sub">Danube Maritime Logistics, Sunflower Oil Margins, PXF Trade Facilities &amp; Geopolitics</span>
     </div>
 
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:12px; margin-top:8px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:12px; margin-top:8px;">
       
       <!-- BEAR CARD -->
-      <div style="background:rgba(244, 63, 94, 0.05); border:1px solid rgba(244, 63, 94, 0.3); border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-rose); letter-spacing:0.5px; text-transform:uppercase;">🔴 Bear / Danube Chokepoint</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-rose); background:rgba(244,63,94,0.15); padding:2px 6px; border-radius:4px;">68.0c – 75.0c Senior</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-rose); background:#fee2e2; padding:2px 6px; border-radius:4px;">68.0c – 75.0c Senior</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.45;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $115.0M (Severe regional drought + drone strikes near Danube ports freeze shipping).</div>
@@ -1596,10 +1749,10 @@
       </div>
 
       <!-- BASE CARD -->
-      <div style="background:rgba(245, 158, 11, 0.05); border:1px solid rgba(245, 158, 11, 0.3); border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-gold); letter-spacing:0.5px; text-transform:uppercase;">🟡 Base Case Refinancing</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-emerald); background:rgba(16,185,129,0.15); padding:2px 6px; border-radius:4px;">96.8c Mkt / 100.0c Par</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-emerald); background:#dcfce7; padding:2px 6px; border-radius:4px;">96.8c Mkt / 100.0c Par</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.45;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $180.0M (High crushing utilization; Giurgiulești port operates at 90% capacity; 68% hard currency).</div>
@@ -1611,10 +1764,10 @@
       </div>
 
       <!-- BULL CARD -->
-      <div style="background:rgba(56, 189, 248, 0.05); border:1px solid rgba(56, 189, 248, 0.3); border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:12px 14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-cyan); letter-spacing:0.5px; text-transform:uppercase;">🟢 Bull / Western Strategic Entry</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:#38bdf8; background:rgba(56,189,248,0.15); padding:2px 6px; border-radius:4px;">103.5c Par Call / Tender</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-cyan); background:#e0f2fe; padding:2px 6px; border-radius:4px;">103.5c Par Call / Tender</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.45;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $220.0M (Record crop processing; Romanian crushing operations expand; Black Sea shipping normalized).</div>
@@ -1728,6 +1881,16 @@
       }
     };
 
+    function numOr(raw, fallback) {
+      const n = parseFloat(raw);
+      return Number.isFinite(n) ? n : fallback;
+    }
+
+    function intOr(raw, fallback) {
+      const n = parseInt(raw, 10);
+      return Number.isFinite(n) ? n : fallback;
+    }
+
     function onManualExitYield(val) {
       const chk = document.getElementById("chk-auto-exit-yield");
       if (chk) chk.checked = false;
@@ -1790,7 +1953,7 @@
       if (prop === 'name') {
         fixedTranches[idx].name = val;
       } else {
-        fixedTranches[idx][prop] = parseFloat(val) || 0;
+        fixedTranches[idx][prop] = numOr(val, 0);
       }
       recalcEngine();
     }
@@ -1808,15 +1971,15 @@
 
       if (btnSotp) {
         btnSotp.style.background = mode === 'sotp' ? 'var(--accent-cyan)' : 'transparent';
-        btnSotp.style.color = mode === 'sotp' ? '#0b1120' : '#94a3b8';
+        btnSotp.style.color = mode === 'sotp' ? '#ffffff' : '#475569';
       }
       if (btnCons) {
         btnCons.style.background = mode === 'consolidated' ? 'var(--accent-cyan)' : 'transparent';
-        btnCons.style.color = mode === 'consolidated' ? '#0b1120' : '#94a3b8';
+        btnCons.style.color = mode === 'consolidated' ? '#ffffff' : '#475569';
       }
       if (btnPv) {
-        btnPv.style.background = mode === 'pv' ? '#c084fc' : 'transparent';
-        btnPv.style.color = mode === 'pv' ? '#0b1120' : '#94a3b8';
+        btnPv.style.background = mode === 'pv' ? 'var(--accent-purple)' : 'transparent';
+        btnPv.style.color = mode === 'pv' ? '#ffffff' : '#475569';
       }
       if (panelCons) {
         panelCons.style.display = mode === 'consolidated' ? 'block' : 'none';
@@ -1825,7 +1988,7 @@
         panelPv.style.display = mode === 'pv' ? 'block' : 'none';
       }
       if (containerTable) {
-        containerTable.style.opacity = (mode === 'consolidated' || mode === 'pv') ? '0.65' : '1.0';
+        containerTable.classList.toggle('sotp-overridden', mode === 'consolidated' || mode === 'pv');
       }
       recalcEngine();
     }
@@ -1835,8 +1998,8 @@
       let sumEv = 0;
       ASSETS.forEach(a => {
         const isInc = document.getElementById(`chk-${a.id}`) ? document.getElementById(`chk-${a.id}`).checked : a.included;
-        const eb = parseFloat(document.getElementById(`ebitda-${a.id}`)?.value) || 0;
-        const m = parseFloat(document.getElementById(`mult-${a.id}`)?.value) || 0;
+        const eb = numOr(document.getElementById(`ebitda-${a.id}`)?.value, 0);
+        const m = numOr(document.getElementById(`mult-${a.id}`)?.value, 0);
         if (isInc) {
           sumEb += eb;
           sumEv += (eb * m);
@@ -1915,8 +2078,8 @@
       ASSETS.forEach(a => {
         const isInc = document.getElementById(`chk-${a.id}`) ? document.getElementById(`chk-${a.id}`).checked : a.included;
         const v = a.currentVol !== undefined ? a.currentVol : (a.baseVol || 0);
-        const eb = parseFloat(document.getElementById(`ebitda-${a.id}`)?.value) || 0;
-        const m = parseFloat(document.getElementById(`mult-${a.id}`)?.value) || 0;
+        const eb = numOr(document.getElementById(`ebitda-${a.id}`)?.value, 0);
+        const m = numOr(document.getElementById(`mult-${a.id}`)?.value, 0);
         if (isInc) {
           sumVol += v;
           sumEb += eb;
@@ -2020,18 +2183,18 @@
         const curEb = ((curVol * curMargin) / 1000.0).toFixed(1);
         const curEv = (((curVol * curMargin) / 1000.0) * a.multiple).toFixed(1);
         return `
-          <tr style="border-bottom:1px solid rgba(255,255,255,0.04);">
+          <tr style="border-bottom:1px solid #e2e8f0;">
             <td style="padding:6px;">
               <strong style="color:#0f172a; font-weight:700;">${a.name}</strong>
               <div style="font-size:9.5px; color:var(--text-muted);">${a.capacity}</div>
             </td>
             <td style="padding:6px; text-align:right;">
-              <input type="number" id="pv-vol-${a.id}" value="${curVol}" step="10" onchange="onSegmentPvChange('${a.id}')" style="width:75px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid rgba(255,255,255,0.15); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:11px; padding:2px 4px; border-radius:3px; text-align:right;">
+              <input type="number" id="pv-vol-${a.id}" value="${curVol}" step="10" onchange="onSegmentPvChange('${a.id}')" style="width:75px; background:#ffffff; border:1px solid #cbd5e1; color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:11px; padding:2px 4px; border-radius:3px; text-align:right;">
             </td>
             <td style="padding:6px; text-align:right;">
-              <input type="number" id="pv-margin-${a.id}" value="${curMargin}" step="1" onchange="onSegmentPvChange('${a.id}')" style="width:75px; background:#f8fafc; border:1px solid #cbd5e1; border:1px solid rgba(255,255,255,0.15); color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:11px; padding:2px 4px; border-radius:3px; text-align:right;">
+              <input type="number" id="pv-margin-${a.id}" value="${curMargin}" step="1" onchange="onSegmentPvChange('${a.id}')" style="width:75px; background:#ffffff; border:1px solid #cbd5e1; color:#0f172a; font-family:'JetBrains Mono',monospace; font-size:11px; padding:2px 4px; border-radius:3px; text-align:right;">
             </td>
-            <td style="padding:6px; text-align:right; font-family:'JetBrains Mono',monospace; font-weight:700; color:#38bdf8;" id="pv-ebitda-${a.id}">
+            <td style="padding:6px; text-align:right; font-family:'JetBrains Mono',monospace; font-weight:700; color:var(--accent-cyan);" id="pv-ebitda-${a.id}">
               $${curEb}M
             </td>
             <td style="padding:6px; text-align:right; font-family:'JetBrains Mono',monospace; color:#334155;">
@@ -2048,8 +2211,8 @@
     function onSegmentPvChange(id) {
       const asset = ASSETS.find(a => a.id === id);
       if (!asset) return;
-      const vol = parseFloat(document.getElementById(`pv-vol-${id}`)?.value) || 0;
-      const margin = parseFloat(document.getElementById(`pv-margin-${id}`)?.value) || 0;
+      const vol = numOr(document.getElementById(`pv-vol-${id}`)?.value, 0);
+      const margin = numOr(document.getElementById(`pv-margin-${id}`)?.value, 0);
       asset.currentVol = vol;
       asset.currentMargin = margin;
       const calcEb = (vol * margin) / 1000.0;
@@ -2064,8 +2227,8 @@
 
     function applyPvToSotpTable() {
       ASSETS.forEach(a => {
-        const vol = parseFloat(document.getElementById(`pv-vol-${a.id}`)?.value) || (a.currentVol !== undefined ? a.currentVol : a.baseVol);
-        const margin = parseFloat(document.getElementById(`pv-margin-${a.id}`)?.value) || (a.currentMargin !== undefined ? a.currentMargin : a.baseMargin);
+        const vol = numOr(document.getElementById(`pv-vol-${a.id}`)?.value, (a.currentVol !== undefined ? a.currentVol : a.baseVol));
+        const margin = numOr(document.getElementById(`pv-margin-${a.id}`)?.value, (a.currentMargin !== undefined ? a.currentMargin : a.baseMargin));
         const calcEb = Math.round((vol * margin) / 1000.0);
         const el = document.getElementById(`ebitda-${a.id}`);
         if (el) el.value = calcEb;
@@ -2082,7 +2245,7 @@
     function renderAssetTable() {
       const tbody = document.querySelector("#asset-table tbody");
       tbody.innerHTML = ASSETS.map((a, idx) => `
-        <tr id="row-${a.id}">
+        <tr id="row-${a.id}" class="${a.included ? '' : 'asset-excluded'}">
           <td style="text-align:center;">
             <input type="checkbox" class="asset-checkbox" id="chk-${a.id}" ${a.included ? 'checked' : ''} onchange="onAssetToggle('${a.id}')">
           </td>
@@ -2106,15 +2269,19 @@
       if (asset) {
         asset.included = document.getElementById(`chk-${id}`).checked;
         const row = document.getElementById(`row-${id}`);
-        if (row) row.style.opacity = asset.included ? "1.0" : "0.4";
+        if (row) row.classList.toggle('asset-excluded', !asset.included);
         recalcEngine();
       }
     }
 
     function loadPreset(name) {
-      document.querySelectorAll(".preset-pill").forEach(p => p.classList.remove("active"));
+      document.querySelectorAll(".presets-wrap .preset-pill, .preset-pill[onclick*='loadPreset']").forEach(p => {
+        const oc = p.getAttribute("onclick") || "";
+        p.classList.toggle("active", oc.includes(`'${name}'`) || oc.includes(`"${name}"`));
+      });
       if (typeof event !== 'undefined' && event && event.target) {
-        event.target.classList.add("active");
+        const pill = event.target.closest ? event.target.closest(".preset-pill") : null;
+        if (pill) pill.classList.add("active");
       }
       setExtensionMode('uniform');
 
@@ -2146,7 +2313,7 @@
           document.getElementById(`chk-${a.id}`).checked = inc;
           a.included = inc;
           const row = document.getElementById(`row-${a.id}`);
-          if (row) row.style.opacity = inc ? "1.0" : "0.4";
+          if (row) row.classList.toggle('asset-excluded', !inc);
           if (inc) {
             presetEb += eb;
             presetEv += (eb * m);
@@ -2171,6 +2338,33 @@
       recalcEngine();
     }
 
+    function fmtSignedM(val, showPlus = true) {
+      let n = Math.round(Number(val) || 0);
+      if (n === 0) n = 0;
+      if (n < 0) return `-$${Math.abs(n).toLocaleString()}M`;
+      return `${showPlus ? "+" : ""}$${n.toLocaleString()}M`;
+    }
+
+    function fmtUsdM(val, decimals = 0) {
+      const raw = Number(val) || 0;
+      if (decimals > 0) {
+        let rounded = Number(raw.toFixed(decimals));
+        if (rounded === 0) rounded = 0;
+        const isNeg = rounded < 0;
+        const absStr = Math.abs(rounded).toLocaleString(undefined, { minimumFractionDigits: decimals, maximumFractionDigits: decimals });
+        return `${isNeg ? "-" : ""}$${absStr}M`;
+      }
+      let n = Math.round(raw);
+      if (n === 0) n = 0;
+      return `${n < 0 ? "-" : ""}$${Math.abs(n).toLocaleString()}M`;
+    }
+
+    function fmtNegPct(pct, decimals = 1) {
+      let n = Number((Number(pct) || 0).toFixed(decimals));
+      if (n === 0) n = 0;
+      return `${n > 0 ? "-" : ""}${Math.abs(n).toFixed(decimals)}%`;
+    }
+
     function recalcEngine() {
       // 1. Read Inputs
       const durationMonths = parseInt(document.getElementById("input-duration").value);
@@ -2179,13 +2373,13 @@
       const extensionYears = parseInt(document.getElementById("input-extension").value);
       const newCouponPct = parseFloat(document.getElementById("input-coupon").value) / 100.0;
       const debtToEquityPct = parseFloat(document.getElementById("input-debt-equity").value) / 100.0;
-      const pikCouponPct = parseFloat(document.getElementById("input-pik-coupon")?.value) || 0.0;
-      const pikYears = parseInt(document.getElementById("input-pik-years")?.value) || 0;
+      const pikCouponPct = numOr(document.getElementById("input-pik-coupon")?.value, 0.0);
+      const pikYears = intOr(document.getElementById("input-pik-years")?.value, 0);
 
-      const qualMacroCents = parseFloat(document.getElementById("input-qual-macro").value) || 0;
-      const qualYekdemCents = parseFloat(document.getElementById("input-qual-yekdem").value) || 0;
-      const qualDoradCents = parseFloat(document.getElementById("input-qual-dorad").value) || 0;
-      const qualDiscountCents = parseFloat(document.getElementById("input-qual-discount").value) || 0;
+      const qualMacroCents = numOr(document.getElementById("input-qual-macro").value, 0);
+      const qualYekdemCents = numOr(document.getElementById("input-qual-yekdem").value, 0);
+      const qualDoradCents = numOr(document.getElementById("input-qual-dorad").value, 0);
+      const qualDiscountCents = numOr(document.getElementById("input-qual-discount").value, 0);
       const totalQualDeltaCents = qualMacroCents + qualYekdemCents + qualDoradCents + qualDiscountCents;
 
       // Update UI slider values
@@ -2215,8 +2409,8 @@
       let sotpSumEbitda = 0;
 
       ASSETS.forEach(a => {
-        const eb = parseFloat(document.getElementById(`ebitda-${a.id}`)?.value) || 0;
-        const m = parseFloat(document.getElementById(`mult-${a.id}`)?.value) || 0;
+        const eb = numOr(document.getElementById(`ebitda-${a.id}`)?.value, 0);
+        const m = numOr(document.getElementById(`mult-${a.id}`)?.value, 0);
         a.ebitda = eb;
         a.multiple = m;
         const impliedEv = eb * m;
@@ -2260,9 +2454,9 @@
       let totalOperatingEbitda = 0;
       let totalSotpEv = 0;
 
-      const pvVolVal = parseFloat(document.getElementById("input-pv-total-vol")?.value) || 4500;
-      const pvMarginVal = parseFloat(document.getElementById("input-pv-blended-margin")?.value) || 40.0;
-      const pvMultVal = parseFloat(document.getElementById("input-pv-multiple")?.value) || 5.74;
+      const pvVolVal = numOr(document.getElementById("input-pv-total-vol")?.value, 4500);
+      const pvMarginVal = numOr(document.getElementById("input-pv-blended-margin")?.value, 40.0);
+      const pvMultVal = numOr(document.getElementById("input-pv-multiple")?.value, 5.74);
       const pvCalcEb = (pvVolVal * pvMarginVal) / 1000.0;
       const pvCalcEv = pvCalcEb * pvMultVal;
 
@@ -2277,8 +2471,8 @@
       }
 
       if (ebitdaValuationMode === 'consolidated') {
-        const consEb = parseFloat(document.getElementById("input-consolidated-ebitda")?.value) || 180.0;
-        const consMult = parseFloat(document.getElementById("input-consolidated-multiple")?.value) || 5.74;
+        const consEb = numOr(document.getElementById("input-consolidated-ebitda")?.value, 180.0);
+        const consMult = numOr(document.getElementById("input-consolidated-multiple")?.value, 5.74);
         totalOperatingEbitda = consEb;
         totalSotpEv = consEb * consMult;
       } else if (ebitdaValuationMode === 'pv') {
@@ -2297,7 +2491,7 @@
 
       // Refinancing fees: $2.5M/mo
       const totalAdvisorDrain = durationMonths * 2.5;
-      document.getElementById("lbl-advisor-drain").textContent = `-$${totalAdvisorDrain.toFixed(1)}M`;
+      document.getElementById("lbl-advisor-drain").textContent = fmtUsdM(-totalAdvisorDrain, 1);
 
       // Priority Secured Debt: $186.5M Trade Finance + $81.1M DFI Loans = $267.6M
       const prioritySecuredTrade = 186.5;
@@ -2331,7 +2525,7 @@
       const proFormaLeverage = totalOperatingEbitda > 0 ? (proFormaNetDebt / totalOperatingEbitda) : 0;
 
       const chkAuto = document.getElementById("chk-auto-exit-yield");
-      let activeExitYield = parseFloat(document.getElementById("input-exit-yield").value) || 12.50;
+      let activeExitYield = numOr(document.getElementById("input-exit-yield").value, 12.50);
 
       if (chkAuto && chkAuto.checked) {
         // Aragvi leverage link: 6.75% CEEMEA Benchmark + [250 bps + (Leverage * 130 bps)]
@@ -2365,7 +2559,7 @@
           blendedNewPaperPrice += prorated;
 
           return `
-            <tr style="border-bottom:1px solid #1e293b;">
+            <tr style="border-bottom:1px solid #e2e8f0;">
               <td style="padding:4px 6px;">
                 <input type="text" class="num-input" style="width:160px; text-align:left;" value="${tr.name}" onchange="updateTrancheProp(${idx}, 'name', this.value)">
               </td>
@@ -2434,9 +2628,9 @@
       const exitYieldSteps = [10.0, 11.0, 12.0, 12.5, 13.0, 14.0, 15.0];
       const matrixThead = `
         <thead>
-          <tr style="border-bottom:1px solid #334155; color:var(--text-muted);">
+          <tr style="border-bottom:1px solid #cbd5e1; color:var(--text-muted);">
             <th style="padding:4px; text-align:left;">Metric / Exit Yield</th>
-            ${exitYieldSteps.map(y => `<th style="padding:4px; ${Math.abs(y - activeExitYield) < 0.26 ? 'color:var(--accent-gold); font-weight:800; background:rgba(251,191,36,0.1);' : ''}">${y.toFixed(1)}%</th>`).join('')}
+            ${exitYieldSteps.map(y => `<th style="padding:4px; ${Math.abs(y - activeExitYield) < 0.26 ? 'color:var(--accent-gold); font-weight:800; background:#fef3c7;' : ''}">${y.toFixed(1)}%</th>`).join('')}
           </tr>
         </thead>
       `;
@@ -2458,12 +2652,12 @@
       const matrixTbody = `
         <tbody>
           ${matrixRows.map(mr => `
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
+            <tr style="border-bottom:1px solid #e2e8f0;">
               <td style="padding:4px; text-align:left; font-weight:600; color:#0f172a;">${mr.label}</td>
               ${exitYieldSteps.map(y => {
                 const val = mr.fn(y);
                 const isCur = Math.abs(y - activeExitYield) < 0.26;
-                return `<td style="padding:4px; font-family:'JetBrains Mono',monospace; font-weight:700; ${isCur ? 'color:var(--accent-gold); background:rgba(251,191,36,0.1);' : 'color:#334155;'}">${val.toFixed(1)}c</td>`;
+                return `<td style="padding:4px; font-family:'JetBrains Mono',monospace; font-weight:700; ${isCur ? 'color:var(--accent-gold); background:#fef3c7;' : 'color:#334155;'}">${val.toFixed(1)}c</td>`;
               }).join('')}
             </tr>
           `).join('')}
@@ -2508,11 +2702,11 @@
 
         let badgeHtml = "";
         if (deltaPct > 4.0) {
-          badgeHtml = '<span style="background:rgba(16,185,129,0.15); color:var(--accent-emerald); border:1px solid rgba(16,185,129,0.3); padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">STRONG BUY</span>';
+          badgeHtml = '<span style="background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">STRONG BUY</span>';
         } else if (deltaPct >= -2.0) {
-          badgeHtml = '<span style="background:rgba(245,158,11,0.15); color:var(--accent-amber); border:1px solid rgba(245,158,11,0.3); padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">ACCUMULATE</span>';
+          badgeHtml = '<span style="background:#fef3c7; color:var(--accent-amber); border:1px solid #fde68a; padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">ACCUMULATE</span>';
         } else {
-          badgeHtml = '<span style="background:rgba(244,63,94,0.15); color:var(--accent-rose); border:1px solid rgba(244,63,94,0.3); padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">AVOID</span>';
+          badgeHtml = '<span style="background:#fee2e2; color:var(--accent-rose); border:1px solid #fecaca; padding:2px 6px; border-radius:4px; font-size:9.5px; font-weight:700;">AVOID</span>';
         }
 
         const bearDelta = bearRecovery - t.marketPx;
@@ -2524,7 +2718,7 @@
             <td style="text-align:right; color:#334155; font-weight:600;">${t.marketPx.toFixed(1)}c</td>
             <td style="text-align:right;">
               <strong style="color:var(--accent-rose); font-family:'JetBrains Mono',monospace;">${bearRecovery.toFixed(1)}c</strong>
-              <div style="font-size:9px; color:#f87171;">${bearDelta >= 0 ? '+' : ''}${bearDelta.toFixed(1)}c</div>
+              <div style="font-size:9px; color:var(--accent-rose);">${bearDelta >= 0 ? '+' : ''}${bearDelta.toFixed(1)}c</div>
             </td>
             <td style="text-align:right;">
               <strong style="color:var(--accent-gold); font-family:'JetBrains Mono',monospace;">${baseRecovery.toFixed(1)}c</strong>
@@ -2552,13 +2746,13 @@
       
       const stackedBar = document.getElementById("wf-stacked-bar");
       stackedBar.innerHTML = `
-        <div style="width:${pctPriority.toFixed(1)}%; background:linear-gradient(90deg, #ef4444, #f87171); display:flex; align-items:center; justify-content:center; color:#0f172a; font-size:9.5px; font-weight:700; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Priority Secured Debt: $${Math.round(totalPriorityDeductions).toLocaleString()}M (${pctPriority.toFixed(1)}%)">
+        <div style="width:${pctPriority.toFixed(1)}%; background:linear-gradient(90deg, #b91c1c, #dc2626); display:flex; align-items:center; justify-content:center; color:#ffffff; font-size:9.5px; font-weight:700; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Priority Secured Debt: $${Math.round(totalPriorityDeductions).toLocaleString()}M (${pctPriority.toFixed(1)}%)">
           ${pctPriority > 12 ? `Secured Debt: $${Math.round(totalPriorityDeductions)}M (${pctPriority.toFixed(0)}%)` : ''}
         </div>
-        <div style="width:${pctSenior.toFixed(1)}%; background:linear-gradient(90deg, #059669, #34d399); display:flex; align-items:center; justify-content:center; color:#0f172a; font-size:9.5px; font-weight:800; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Senior Eurobonds: $${Math.round(seniorAllocatedValue).toLocaleString()}M (${pctSenior.toFixed(1)}%)">
+        <div style="width:${pctSenior.toFixed(1)}%; background:linear-gradient(90deg, #166534, #15803d); display:flex; align-items:center; justify-content:center; color:#ffffff; font-size:9.5px; font-weight:800; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Senior Eurobonds: $${Math.round(seniorAllocatedValue).toLocaleString()}M (${pctSenior.toFixed(1)}%)">
           ${pctSenior > 12 ? `Senior Notes: $${Math.round(seniorAllocatedValue)}M (${pctSenior.toFixed(0)}%)` : (pctSenior > 5 ? `${pctSenior.toFixed(0)}%` : '')}
         </div>
-        <div style="width:${pctEquity.toFixed(1)}%; background:linear-gradient(90deg, #0284c7, #38bdf8); display:flex; align-items:center; justify-content:center; color:#0f172a; font-size:9.5px; font-weight:800; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Sponsor Equity Cushion: $${Math.round(equityResidual).toLocaleString()}M (${pctEquity.toFixed(1)}%)">
+        <div style="width:${pctEquity.toFixed(1)}%; background:linear-gradient(90deg, #075985, #0369a1); display:flex; align-items:center; justify-content:center; color:#ffffff; font-size:9.5px; font-weight:800; font-family:'JetBrains Mono',monospace; overflow:hidden; white-space:nowrap;" title="Sponsor Equity Cushion: $${Math.round(equityResidual).toLocaleString()}M (${pctEquity.toFixed(1)}%)">
           ${pctEquity > 8 ? `Equity: $${Math.round(equityResidual)}M (${pctEquity.toFixed(0)}%)` : ''}
         </div>
       `;
@@ -2574,43 +2768,43 @@
         { num: "03", name: "Operational Enterprise Value (EV)", val: `$${totalSotpEv.toFixed(1)}M`, unit: "EV Baseline", desc: "Core agribusiness & port infrastructure valuation derived from SOTP selections", isSub: false },
         { num: "04", name: "Add: Balance Sheet Unrestricted Cash", val: `+$${balanceSheetCash.toFixed(1)}M`, unit: "Liquid Reserves", desc: "Unrestricted cash and liquid bank balances held across Swiss & Moldovan accounts", isSub: false },
         { num: "05", name: "Add: Sponsor Equity / Strategic Partner Injection", val: `+$${sponsorEquity.toFixed(1)}M`, unit: "Fresh Equity Check", desc: "Fresh capital injection from Vaja Jhashi or strategic Western agribusiness investor", isSub: false },
-        { num: "06", name: "TOTAL DISTRIBUTABLE ASSET VALUE", val: `$${totalDistributableAssetValue.toFixed(1)}M`, unit: "100.0% Distributable Pot", desc: "Aggregate gross dollar liquidity pool available across all capital layers", isSub: true, color: "#38bdf8" },
-        { num: "07", name: "Less: Restructuring & Legal Advisory Fees", val: `-$${totalAdvisorDrain.toFixed(1)}M`, unit: `-$2.5M/mo x ${durationMonths}M`, desc: "Legal, trustee, rating agency and syndication expenses during maturity negotiation", isSub: false },
+        { num: "06", name: "TOTAL DISTRIBUTABLE ASSET VALUE", val: `$${totalDistributableAssetValue.toFixed(1)}M`, unit: "100.0% Distributable Pot", desc: "Aggregate gross dollar liquidity pool available across all capital layers", isSub: true, color: "#0369a1" },
+        { num: "07", name: "Less: Restructuring & Legal Advisory Fees", val: fmtUsdM(-totalAdvisorDrain, 1), unit: `-$2.5M/mo x ${durationMonths}M`, desc: "Legal, trustee, rating agency and syndication expenses during maturity negotiation", isSub: false },
         { num: "08", name: "Less: Senior Secured Pre-Export (PXF) Facilities", val: `-$186.5M`, unit: "100.0% Par Reinstated", desc: "First lien over physical grain silos, crop inventory, and Swiss collection accounts", isSub: false },
         { num: "09", name: "Less: DFI Port Mortgages & Term Loans (EBRD/BSTDB)", val: `-$81.1M`, unit: "100.0% Par Reinstated", desc: "First mortgage over Giurgiulești port infrastructure and crushing machinery", isSub: false },
-        { num: "10", name: "TOTAL PRIORITY CLAIMS DEDUCTED", val: `-$${totalPriorityDeductions.toFixed(1)}M`, unit: `-${pctPriority.toFixed(1)}% of Total Pot`, desc: "Senior secured commodity and project debt ranking ahead of Eurobonds under APR", isSub: true, color: "#f87171" },
-        { num: "11", name: "NET VALUE AVAILABLE TO SENIOR UNSECURED", val: `$${seniorAllocatedValue.toFixed(1)}M`, unit: `$${Math.min(totalSeniorClaims, seniorAllocatedValue).toFixed(0)}M of $${totalSeniorClaims.toFixed(0)}M`, desc: "Unencumbered asset value legally available to satisfy Eurobonds and credit lines", isSub: true, color: "#34d399" },
+        { num: "10", name: "TOTAL PRIORITY CLAIMS DEDUCTED", val: fmtUsdM(-totalPriorityDeductions, 1), unit: `${fmtNegPct(pctPriority, 1)} of Total Pot`, desc: "Senior secured commodity and project debt ranking ahead of Eurobonds under APR", isSub: true, color: "#b91c1c" },
+        { num: "11", name: "NET VALUE AVAILABLE TO SENIOR UNSECURED", val: `$${seniorAllocatedValue.toFixed(1)}M`, unit: `$${Math.min(totalSeniorClaims, seniorAllocatedValue).toFixed(0)}M of $${totalSeniorClaims.toFixed(0)}M`, desc: "Unencumbered asset value legally available to satisfy Eurobonds and credit lines", isSub: true, color: "#166534" },
         { num: "12", name: "Total Senior Unsecured Claims Pool", val: `$${totalSeniorClaims.toFixed(1)}M`, unit: "Pari Passu Claims", desc: "Aggregate face value of ARAGVI Eurobonds ($343.4M) + Drawn Credit Lines ($54.1M)", isSub: false },
-        { num: "13", name: "SENIOR UNSECURED RECOVERY PERCENTAGE (%)", val: `${(rawSeniorRecoveryPct * 100).toFixed(1)}%`, unit: "APR Recovery Ratio", desc: "Exact entitlement under Absolute Priority Rule (Net Available ÷ Total Claims)", isHighlight: true, color: "#34d399" },
-        { num: "14", name: "SENIOR UNSECURED RECOVERY PRICE (CENTS)", val: `${rawSeniorRecoveryCents.toFixed(1)}c`, unit: "Per $1.00 Face Value", desc: "Clean fundamental asset-backed recovery floor (before qualitative friction)", isHighlight: true, color: "#fbbf24" },
+        { num: "13", name: "SENIOR UNSECURED RECOVERY PERCENTAGE (%)", val: `${(rawSeniorRecoveryPct * 100).toFixed(1)}%`, unit: "APR Recovery Ratio", desc: "Exact entitlement under Absolute Priority Rule (Net Available ÷ Total Claims)", isHighlight: true, color: "#166534" },
+        { num: "14", name: "SENIOR UNSECURED RECOVERY PRICE (CENTS)", val: `${rawSeniorRecoveryCents.toFixed(1)}c`, unit: "Per $1.00 Face Value", desc: "Clean fundamental asset-backed recovery floor (before qualitative friction)", isHighlight: true, color: "#92400e" },
         { num: "15", name: "Value Residual to Junior Guarantees / Subordinated", val: `$0.0M`, unit: "0.0c (None Outstanding)", desc: "Aragvi Holding has no subordinated hybrid tranches in capital structure", isSub: false },
-        { num: "16", name: "Value Residual Remaining for Existing Equity", val: `$${equityResidual.toFixed(1)}M`, unit: `${equityResidual > 0 ? ((equityResidual / safeTotalPot) * 100).toFixed(1) + '% equity pot' : '0.0% (Wiped Out)'}`, desc: "Sponsor equity value retained by Vaja Jhashi / Trans-Oil after satisfying all claims", isSub: true, color: "#38bdf8" }
+        { num: "16", name: "Value Residual Remaining for Existing Equity", val: `$${equityResidual.toFixed(1)}M`, unit: `${equityResidual > 0 ? ((equityResidual / safeTotalPot) * 100).toFixed(1) + '% equity pot' : '0.0% (Wiped Out)'}`, desc: "Sponsor equity value retained by Vaja Jhashi / Trans-Oil after satisfying all claims", isSub: true, color: "#0369a1" }
       ];
 
       const tbodyWf = document.getElementById("dynamic-waterfall-tbody");
       tbodyWf.innerHTML = waterfallRows.map(r => {
         const isSub = r.isSub;
         const isHigh = r.isHighlight;
-        let rowBg = 'transparent';
-        let borderTop = '1px solid rgba(255,255,255,0.04)';
+        let rowBg = '#ffffff';
+        let borderTop = '1px solid #e2e8f0';
         let fontWeight = isSub || isHigh ? '700' : '400';
 
         if (isHigh) {
-          rowBg = 'rgba(251,191,36,0.08)';
-          borderTop = '2px solid rgba(251,191,36,0.4)';
+          rowBg = '#fef3c7';
+          borderTop = '2px solid #f59e0b';
         } else if (isSub) {
-          rowBg = 'rgba(255,255,255,0.03)';
-          borderTop = '1px solid #334155';
+          rowBg = '#f8fafc';
+          borderTop = '1px solid #cbd5e1';
         }
 
-        const textColor = isHigh ? (r.color || '#fbbf24') : (isSub ? (r.color || '#fff') : '#cbd5e1');
+        const textColor = isHigh ? (r.color || '#92400e') : (isSub ? (r.color || '#0f172a') : '#0f172a');
 
         return `
           <tr style="background:${rowBg}; border-top:${borderTop};">
             <td style="color:var(--text-muted); font-family:'JetBrains Mono',monospace;">${r.num}</td>
             <td style="font-weight:${fontWeight}; color:${textColor};">${r.name}</td>
             <td style="text-align:right; font-family:'JetBrains Mono',monospace; font-weight:${fontWeight}; color:${textColor}; font-size:${isHigh ? '13px' : '11px'};">${r.val}</td>
-            <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:${isHigh ? '#fbbf24' : '#94a3b8'}; font-weight:${fontWeight};">${r.unit}</td>
+            <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:${isHigh ? '#92400e' : '#475569'}; font-weight:${fontWeight};">${r.unit}</td>
             <td style="color:#475569; font-size:10.5px;">${r.desc}</td>
           </tr>
         `;
@@ -2630,14 +2824,14 @@
         const isPriority = inst.tier === "Senior Secured";
         const recoveryPct = (inst.allocVal / inst.claim) * 100.0;
         return `
-          <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
+          <tr style="border-bottom:1px solid #e2e8f0;">
             <td style="font-weight:700; color:#0f172a;">${inst.name}</td>
-            <td style="color:${isPriority ? '#f87171' : 'var(--accent-cyan)'}; font-size:10px;">${inst.tier}</td>
+            <td style="color:${isPriority ? 'var(--accent-rose)' : 'var(--accent-cyan)'}; font-size:10px; font-weight:600;">${inst.tier}</td>
             <td style="text-align:right; font-family:'JetBrains Mono',monospace;">$${inst.claim.toFixed(1)}M</td>
             <td style="text-align:right; font-family:'JetBrains Mono',monospace;">${inst.marketPx.toFixed(1)}c</td>
             <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald);">$${inst.allocVal.toFixed(1)}M</td>
-            <td style="text-align:right; font-family:'JetBrains Mono',monospace; font-weight:700; color:${recoveryPct >= 99.9 ? 'var(--accent-emerald)' : '#fbbf24'};">${recoveryPct.toFixed(1)}%</td>
-            <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:#fbbf24;">${inst.cleanPx.toFixed(1)}c</td>
+            <td style="text-align:right; font-family:'JetBrains Mono',monospace; font-weight:700; color:${recoveryPct >= 99.9 ? 'var(--accent-emerald)' : 'var(--accent-gold)'};">${recoveryPct.toFixed(1)}%</td>
+            <td style="text-align:right; font-family:'JetBrains Mono',monospace; color:var(--accent-gold);">${inst.cleanPx.toFixed(1)}c</td>
             <td style="text-align:right; font-family:'JetBrains Mono',monospace; font-weight:700; color:${inst.exitPx >= inst.marketPx ? 'var(--accent-emerald)' : 'var(--accent-rose)'};">${inst.exitPx.toFixed(1)}c</td>
           </tr>
         `;
@@ -2666,7 +2860,7 @@
         document.getElementById("disp-cons-gross-pot").textContent = `$${totalDistributableAssetValue.toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1})}M`;
       }
       if (document.getElementById("disp-cons-senior-pool")) {
-        document.getElementById("disp-cons-senior-pool").textContent = `-$${totalPriorityDeductions.toLocaleString(undefined, {minimumFractionDigits: 1, maximumFractionDigits: 1})}M`;
+        document.getElementById("disp-cons-senior-pool").textContent = fmtUsdM(-totalPriorityDeductions, 1);
       }
       if (document.getElementById("disp-cons-fund-nominal")) {
         document.getElementById("disp-cons-fund-nominal").textContent = `${rawSeniorRecoveryCents.toFixed(1)}c`;
@@ -2708,10 +2902,46 @@
       const gapCents = blendedNewPaperPrice - rawSeniorRecoveryCents;
       document.getElementById("reconcile-gap").textContent = `${gapCents >= 0 ? '+' : ''}${gapCents.toFixed(1)}c`;
       
-      const upsideFv = adjustedSeniorFairVal - 89.0;
-      const upsideAsset = rawSeniorRecoveryCents - 89.0;
-      document.getElementById("lbl-upside-fv").textContent = `+${upsideFv.toFixed(1)}c (+${((upsideFv / 89.0) * 100).toFixed(1)}%)`;
-      document.getElementById("lbl-upside-asset").textContent = `+${upsideAsset.toFixed(1)}c (+${((upsideAsset / 89.0) * 100).toFixed(1)}%)`;
+      // Secondary Bond Pricing Band & Collision-Free Markers
+      const distressedFloor = Math.max(45.0, rawSeniorRecoveryCents * 0.68);
+      const mktPx = 89.0;
+      const fairVal = adjustedSeniorFairVal;
+      const assetFloor = rawSeniorRecoveryCents;
+      const bullTarget = Math.min(108.0, adjustedSeniorFairVal + 6.5);
+
+      const elDist = document.getElementById("pricing-band-distressed");
+      if (elDist) elDist.textContent = `${distressedFloor.toFixed(1)}c`;
+      const elMkt = document.getElementById("pricing-band-mkt");
+      if (elMkt) elMkt.textContent = `${mktPx.toFixed(1)}c`;
+      const elFv = document.getElementById("pricing-band-fv");
+      if (elFv) elFv.textContent = `${fairVal.toFixed(1)}c`;
+      const elAsset = document.getElementById("pricing-band-asset");
+      if (elAsset) elAsset.textContent = `${assetFloor.toFixed(1)}c`;
+      const elTgt = document.getElementById("pricing-band-target");
+      if (elTgt) elTgt.textContent = `${bullTarget.toFixed(1)}c`;
+
+      const upsideFv = fairVal - mktPx;
+      const upsideAsset = assetFloor - mktPx;
+      const elUpFv = document.getElementById("lbl-upside-fv");
+      if (elUpFv) {
+        const s = upsideFv >= 0 ? "+" : "";
+        elUpFv.textContent = `${s}${upsideFv.toFixed(1)}c (${s}${((upsideFv / mktPx) * 100).toFixed(1)}%)`;
+        elUpFv.style.color = upsideFv >= 0 ? "var(--accent-emerald)" : "var(--accent-rose)";
+      }
+      const elUpAsset = document.getElementById("lbl-upside-asset");
+      if (elUpAsset) {
+        const s = upsideAsset >= 0 ? "+" : "";
+        elUpAsset.textContent = `${s}${upsideAsset.toFixed(1)}c (${s}${((upsideAsset / mktPx) * 100).toFixed(1)}%)`;
+        elUpAsset.style.color = upsideAsset >= 0 ? "var(--accent-cyan)" : "var(--accent-rose)";
+      }
+
+      layoutPricingBandMarkers([
+        { id: "marker-distressed", val: distressedFloor },
+        { id: "marker-market", val: mktPx },
+        { id: "marker-fair-value", val: fairVal },
+        { id: "marker-asset-floor", val: assetFloor },
+        { id: "marker-target", val: bullTarget }
+      ], 45.0, 110.0);
 
       // Status Badge
       const elStatus = document.getElementById("top-status-badge");
@@ -2727,33 +2957,118 @@
       }
 
       // Balance Sheet Sustainability Section Meters
-      document.getElementById("meter-net-debt").textContent = `$${Math.round(proFormaNetDebt)}M`;
+      document.getElementById("meter-net-debt").textContent = fmtUsdM(proFormaNetDebt);
       const netDebtDelta = proFormaNetDebt - 420.8;
-      document.getElementById("meter-net-debt-delta").textContent = `${netDebtDelta >= 0 ? '+' : ''}$${Math.round(netDebtDelta)}M vs FY24`;
+      document.getElementById("meter-net-debt-delta").textContent = `${fmtSignedM(netDebtDelta)} vs FY24`;
       document.getElementById("meter-leverage").textContent = `${proFormaLeverage.toFixed(2)}x`;
       
       const annualInterest = (proFormaGrossDebt * newCouponPct);
-      document.getElementById("meter-interest").textContent = `$${Math.round(annualInterest)}M`;
+      document.getElementById("meter-interest").textContent = fmtUsdM(annualInterest);
       const interestCoverage = annualInterest > 0 ? (totalOperatingEbitda / annualInterest) : 9.9;
       document.getElementById("meter-coverage").textContent = `${interestCoverage.toFixed(2)}x`;
       
       const postReorgFcf = totalOperatingEbitda - 60.0 - annualInterest - 20.0;
-      document.getElementById("meter-fcf").textContent = `+$${Math.round(postReorgFcf)}M`;
+      const elFcf = document.getElementById("meter-fcf");
+      elFcf.textContent = fmtSignedM(postReorgFcf);
+      elFcf.style.color = postReorgFcf >= 0 ? "var(--accent-emerald)" : "var(--accent-rose)";
+      const elFcfSub = document.getElementById("meter-fcf-sub");
+      if (elFcfSub) {
+        if (postReorgFcf >= 0) {
+          elFcfSub.textContent = "Covers 100% Amortization";
+          elFcfSub.style.color = "";
+        } else {
+          elFcfSub.textContent = "Cash Burn Deficit (Shortfall)";
+          elFcfSub.style.color = "var(--accent-rose)";
+        }
+      }
 
       const targetNetDebt = totalOperatingEbitda * 3.0;
       const debtCutRequired = Math.max(0, proFormaNetDebt - targetNetDebt);
-      document.getElementById("meter-cut-req").textContent = `$${Math.round(debtCutRequired)}M`;
-      document.getElementById("lbl-required-debt-cut").textContent = debtCutRequired > 0 ? `$${Math.round(debtCutRequired)}M` : "$0M";
+      document.getElementById("meter-cut-req").textContent = fmtUsdM(debtCutRequired);
+      document.getElementById("lbl-required-debt-cut").textContent = debtCutRequired > 0 ? fmtUsdM(debtCutRequired) : "$0M";
 
       const elVerdict = document.getElementById("sustainability-verdict");
       if (proFormaLeverage <= 3.0) {
-        elVerdict.innerHTML = `<strong>SUSTAINABLE PROFILE:</strong> Pro-forma Net Leverage is <strong>${proFormaLeverage.toFixed(2)}x</strong> (well below the 3.00x ceiling) and EBITDA Interest Coverage is <strong>${interestCoverage.toFixed(2)}x</strong>. Free Cash Flow of <strong>+$${Math.round(postReorgFcf)}M</strong> comfortably services all debt obligations without requiring nominal principal debt haircuts.`;
+        if (postReorgFcf >= 0) {
+          elVerdict.innerHTML = `<strong>SUSTAINABLE PROFILE:</strong> Pro-forma Net Leverage is <strong>${proFormaLeverage.toFixed(2)}x</strong> (well below the 3.00x ceiling) and EBITDA Interest Coverage is <strong>${interestCoverage.toFixed(2)}x</strong>. Free Cash Flow of <strong>${fmtSignedM(postReorgFcf)}</strong> comfortably services all debt obligations without requiring nominal principal debt haircuts.`;
+        } else {
+          elVerdict.innerHTML = `<strong>LOW LEVERAGE / FCF DEFICIT:</strong> Pro-forma Net Leverage is <strong>${proFormaLeverage.toFixed(2)}x</strong> (below the 3.00x ceiling) and EBITDA Interest Coverage is <strong>${interestCoverage.toFixed(2)}x</strong>, though Free Cash Flow is <strong>${fmtSignedM(postReorgFcf)}</strong> requiring liquidity buffer management.`;
+        }
         elVerdict.style.borderColor = "var(--accent-emerald)";
       } else {
-        elVerdict.innerHTML = `<strong>DELEVERAGING REQUIRED:</strong> Pro-forma Net Leverage of <strong>${proFormaLeverage.toFixed(2)}x</strong> exceeds the 3.00x target. An additional <strong>$${Math.round(debtCutRequired)}M</strong> of debt reduction or sponsor equity injection is needed.`;
+        elVerdict.innerHTML = `<strong>DELEVERAGING REQUIRED:</strong> Pro-forma Net Leverage of <strong>${proFormaLeverage.toFixed(2)}x</strong> exceeds the 3.00x target. An additional <strong>${fmtUsdM(debtCutRequired)}</strong> of debt reduction or sponsor equity injection is needed.`;
         elVerdict.style.borderColor = "var(--accent-amber)";
       }
     }
+
+    let _lastBandItems = null;
+    let _lastBandMin = 45.0;
+    let _lastBandMax = 110.0;
+
+    function layoutPricingBandMarkers(items, trackMin, trackMax) {
+      _lastBandItems = items;
+      _lastBandMin = trackMin;
+      _lastBandMax = trackMax;
+      const track = document.querySelector(".pricing-band-track");
+      const container = track ? track.parentElement : null;
+      if (!track || !container) return;
+
+      const trackWidth = track.clientWidth || 300;
+      const leftBound = -(Math.max(0, track.offsetLeft - 4));
+      const rightBound = Math.max(trackWidth, container.clientWidth - track.offsetLeft - 4);
+
+      track.classList.remove("has-lane-3");
+
+      const placed = [];
+      items.forEach(item => {
+        const el = document.getElementById(item.id);
+        if (!el) return;
+        const lbl = el.querySelector(".pm-label");
+        const pct = Math.min(95, Math.max(5, ((item.val - trackMin) / (trackMax - trackMin)) * 100));
+        el.style.left = `${pct.toFixed(1)}%`;
+        el.classList.remove("lane-above-1", "lane-below-1", "lane-above-2", "lane-below-2", "lane-above-3", "edge-left", "edge-right");
+        if (lbl) lbl.textContent = `${item.val.toFixed(1)}c`;
+        const w = lbl ? (lbl.offsetWidth || 44) : 44;
+        const cx = (pct / 100) * trackWidth;
+        let x0 = cx - w / 2;
+        let x1 = cx + w / 2;
+        if (x0 < leftBound) {
+          el.classList.add("edge-left");
+          x0 = cx - 0.15 * w;
+          x1 = x0 + w;
+        } else if (x1 > rightBound) {
+          el.classList.add("edge-right");
+          x1 = cx + 0.15 * w;
+          x0 = x1 - w;
+        }
+        placed.push({ el, x0, x1 });
+      });
+
+      placed.sort((a, b) => a.x0 - b.x0);
+      const lanes = [
+        { cls: "lane-above-1", lastRight: -Infinity },
+        { cls: "lane-below-1", lastRight: -Infinity },
+        { cls: "lane-above-2", lastRight: -Infinity },
+        { cls: "lane-below-2", lastRight: -Infinity },
+        { cls: "lane-above-3", lastRight: -Infinity }
+      ];
+
+      placed.forEach(item => {
+        let chosen = lanes.find(l => l.lastRight + 6 <= item.x0);
+        if (!chosen) {
+          chosen = lanes.reduce((best, l) => (l.lastRight < best.lastRight ? l : best), lanes[0]);
+        }
+        item.el.classList.add(chosen.cls);
+        chosen.lastRight = item.x1;
+        if (chosen.cls === "lane-above-3") {
+          track.classList.add("has-lane-3");
+        }
+      });
+    }
+
+    window.addEventListener("resize", () => {
+      if (_lastBandItems) layoutPricingBandMarkers(_lastBandItems, _lastBandMin, _lastBandMax);
+    });
 
     function toggleQualGuide() {
       const cnt = document.getElementById("qual-guide-content");

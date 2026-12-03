@@ -3,66 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zero-AI Trend Engine | CEMBI Credit Master Platform</title>
-  <link rel="stylesheet" href="css/style.css?v=202612020519">
+  <title>Credit &amp; Spread Trends | CEMBI Credit Master Platform</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612030652">
+  <link rel="stylesheet" href="css/site-header.css?v=202612030652">
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-  <script src="js/issuers_data.js?v=202612020519"></script>
-  <script src="js/history_data.js?v=202612020519"></script>
-  <script src="js/app.js?v=202612020519"></script>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+  <script src="js/formatters.js?v=202612030652"></script>
+  <script src="js/issuers_data.js?v=202612030652"></script>
+  <script src="js/history_data.js?v=202612030652"></script>
+  <script src="js/app.js?v=202612030652"></script>
+  <script defer src="js/site-header.js?v=202612030652"></script>
+  <style>
+    .trends-hero { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid var(--border-color, #e2e8f0); }
+    .trends-hero h1 { font-size: 22px; font-weight: 800; color: var(--text-main, #0f172a); letter-spacing: -0.02em; margin: 0 0 4px 0; }
+    .trends-hero p { font-size: 13px; color: var(--text-muted, #475569); margin: 0; }
+    .trends-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+    .trends-label { font-weight: 700; color: var(--text-main, #0f172a); }
+    .chart-container, .chart-container > div { min-width: 0; max-width: 100%; overflow: hidden; }
+    canvas { max-width: 100% !important; }
+  </style>
 </head>
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="brand-logo">CEMBI</div>
-      <div>
-        <div class="brand-title">Zero-AI Trend Engine</div>
-        <div class="brand-subtitle">Real-Time Multi-Year Time Series Analysis | Sub-5ms Client Execution</div>
-      </div>
-    </div>
-    <nav>
-      <a href="index.html" class="nav-link">Comp Sheet & Screener</a>
-      <a href="company.html" class="nav-link">Company Page</a>
-      <a href="local_em.html" class="nav-link" style="color:#0284c7; font-weight:700;">🌐 GBI-EM Desk</a>
-      <a href="cdx.html" class="nav-link" style="color:#7c3aed; font-weight:700;">📊 CDX Desk</a>
-      <a href="ust.html" class="nav-link" style="color:#059669; font-weight:700;">📈 UST Curve</a>
-      <a href="restructuring.html" class="nav-link" style="color:#e11d48; font-weight:700;" title="Special Situations, Workouts & Interactive Restructuring Sandboxes">⚖️ Restructuring Hub</a>
-      <a href="trends.html" class="nav-link active">Zero-AI Trends</a>
-      <a href="notes.html" class="nav-link">Footnotes</a>
-      <a href="https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEMBI_Master_Comp_Sheet.xlsx" class="btn-action btn-primary" download>
-        📊 Comp Sheet (.xlsx)
-      </a>
-      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank">
-        GitHub Repo
-      </a>
-    </nav>
-  </header>
-
   <div class="container">
 
-        <div class="filter-card">
-      <div style="display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap;">
+    <div class="trends-hero">
+      <div>
+        <h1>Credit &amp; Spread Trends</h1>
+        <p>Multi-Period Sourced Market Spreads &amp; Financial Trajectory by Sector Peer Group</p>
+      </div>
+    </div>
+
+    <div class="filter-card">
+      <div style="display:flex; gap:10px; margin-bottom:14px; flex-wrap:wrap; width:100%;">
         <button type="button" id="btn-mode-mkt" class="btn-action" onclick="setTrendMode('mkt')" style="font-size:12px; padding:6px 14px; background:var(--accent-blue); color:#fff; border-radius:6px; border:1px solid var(--accent-blue); cursor:pointer; font-weight:700;">
-          📈 Secondary Market History (Rating, Spreads & Bond Prices)
+          📈 Secondary Market History (Rating, Spreads &amp; Bond Prices)
         </button>
         <button type="button" id="btn-mode-fin" class="btn-action" onclick="setTrendMode('fin')" style="font-size:12px; padding:6px 14px; background:#ffffff; color:#475569; border-radius:6px; border:1px solid #cbd5e1; cursor:pointer; font-weight:600;">
-          📊 Multi-Period Financials (2021A - 2027E)
+          📊 Multi-Period Financials (Reported &amp; Forecast)
         </button>
       </div>
-      <div class="filter-group">
-        <span style="font-weight:700; color:var(--text-main);">Select Sector Peer Group:</span>
+      <div class="filter-group trends-controls">
+        <span class="trends-label">Select Sector Peer Group:</span>
         <select id="trend-sector" class="filter-input">
           <!-- Populated dynamically -->
         </select>
-        <span style="font-weight:700; color:var(--text-main); margin-left:12px;">Metric to Plot:</span>
+        <span class="trends-label">Metric to Plot:</span>
         <select id="trend-metric" class="filter-input">
           <!-- Populated dynamically based on mode -->
         </select>
       </div>
-      <div id="trend-subtext" style="font-size:11px; color:var(--text-dim); margin-top:8px;">
+      <div id="trend-subtext" style="font-size:12px; color:var(--text-muted, #475569); margin-top:8px;">
         Only market snapshots that name a source (a Bloomberg capture, a Cognitive Credit download or a pipeline run) are charted. The legacy desk history carried no source and is not shown; issuers appear empty until levels are captured via [BBG].
       </div>
     </div>

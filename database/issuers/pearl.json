@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
     "tier": "B",
-    "benchmark_bond": "PEARL 10.375% Nov 2031 ($500m, Refinanced Nov-26; prev 13.00% May-28 NO0013387860)",
+    "benchmark_bond": "PEARL 10.375% Nov 2031 ($500m, NO0013773721; refinanced May-28 13.00% NO0013387860)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -18,13 +18,13 @@
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Pearl_Petroleum_Credit_Model.xlsx",
     "last_updated": "2026-11-26",
     "model_type": "corp",
-    "fcf_2024a": null,
-    "net_leverage_2024a": 0.9,
+    "fcf_2024a": 508.0,
+    "net_leverage_2024a": -0.05,
     "ltm_fcf": 210.0,
     "ltm_net_leverage": 0.98,
-    "isin": "NO0013387860",
-    "coupon": 13.0,
-    "maturity": "2028-05-15",
+    "isin": "NO0013773721",
+    "coupon": 10.375,
+    "maturity": "2031-11-09",
     "analysts": "Institutional Buy-Side Credit Desk; CEEMEA Energy & Special Situations",
     "net_debt_1h26": 500.0,
     "total_debt_1h26": 595.0,
@@ -40,7 +40,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Pearl Petroleum FY2024 Audited Financials (Euronext Oslo / Tier-1 Capture), read 26-Nov-26",
+      "source": "Pearl Petroleum FY2024 Audited Financials (Euronext Oslo / 07-Oct-26 BBG Tier-1 Capture)",
       "revenue": 642.0,
       "ebitda": 521.0,
       "reported_ebitda": 521.0,
@@ -48,13 +48,48 @@
       "observations": {
         "notes": "FY24 rev $642m, EBITDA $521m (81.2% margin)."
       },
-      "calculated_ebitda": 521.0
+      "calculated_ebitda": 521.0,
+      "fcf": 508.0,
+      "gross_debt": 649.0,
+      "cash": 672.0,
+      "net_debt": -23.0,
+      "net_leverage": -0.05,
+      "fcf_conversion_pct": 97.5
     },
     {
-      "period": "9M26",
+      "period": "Q125",
       "is_audited": false,
       "currency": "USD",
-      "source": "Pearl Petroleum 1Q26/2Q26 Euronext Oslo Updates, Dana Gas 9M26 Release & Nov-26 $500m Bond Placement, read 26-Nov-26",
+      "source": "Pearl Petroleum Q1 2025 Financials (07-Oct-26 BBG / Oslo Stock Exchange Tier-1 Capture)",
+      "revenue": 166.0,
+      "ebitda": 138.0,
+      "reported_ebitda": 138.0,
+      "calculated_ebitda": 138.0,
+      "gross_debt": 604.0,
+      "cash": 612.0,
+      "net_debt": -8.0,
+      "ebitda_margin_pct": 83.1
+    },
+    {
+      "period": "Q126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Pearl Petroleum Q1-26 Reviewed Financial Update (Euronext Oslo, 14-May-26)",
+      "revenue": 307.9,
+      "ebitda": 265.6,
+      "reported_ebitda": 265.6,
+      "calculated_ebitda": 265.6,
+      "cash": 270.6,
+      "gross_debt": 574.0,
+      "net_debt": 303.0,
+      "observations": "Q1-26 incl. $137.5m KRG back-billing (ex-one-off rev $165.9m / EBITDA $137.7m); cash $270.6m incl. $86.6m DSRA.",
+      "ebitda_margin_pct": 86.3
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Pearl Petroleum 1Q26/2Q26 Euronext Oslo Updates (H126 P&L + Q1-26 BS) & Nov-26 $500m Bond Placement, read 26-Nov-26",
       "revenue": 516.5,
       "ebitda": 418.0,
       "reported_ebitda": 418.0,
@@ -63,9 +98,10 @@
       "net_debt": 303.4,
       "net_leverage": 0.6,
       "observations": {
-        "notes": "1Q26 rev $307.9m / EBITDA $265.6m (incl $137.5m KRG back-billing); 2Q26 rev $208.6m / EBITDA $152.4m (H1 sum $516.5m rev / $418.0m EBITDA). Dana Gas 9M26 reported Pearl cash $122m (Dana share/consolidated basis). Nov-26 priced $500m 10.375% Nov-2031 senior secured notes (1.7x covered) to call/refinance $350m 13.00% May-28 NO0013387860."
+        "notes": "H126 P&L sum: $516.5m rev / $418.0m EBITDA (80.9% margin) = 1Q26 ($307.9m rev / $265.6m EBITDA incl. $137.5m KRG back-billing) + 2Q26 ($208.6m rev / $152.4m EBITDA). Balance sheet ($270.6m cash incl. $86.6m DSRA, $574.0m gross debt, $303.4m net debt) reflects Q1-26 (31-Mar-26) as 2Q/3Q26 Pearl standalone BS not published (Dana Gas 9M26 reported $122m Pearl cash on Dana/consolidated basis). Nov-26 priced $500m 10.375% Nov-2031 senior secured notes (NO0013773721, 1.7x covered) to call/refinance $350m 13.00% May-28 NO0013387860."
       },
-      "calculated_ebitda": 418.0
+      "calculated_ebitda": 418.0,
+      "ebitda_margin_pct": 80.9
     }
   ],
   "capital_structure_tranches": [
@@ -79,11 +115,12 @@
       "amount_outstanding_usd_m": 500.0,
       "amount_usd_m": 500.0,
       "coupon": "10.375%",
-      "maturity": "2031-11-15",
-      "maturity_date": "2031-11-15",
+      "maturity": "2031-11-09",
+      "maturity_date": "2031-11-09",
       "seniority": "Senior Secured",
       "governing_law": "Nordic / English",
-      "observation": "Priced Nov-2026 (1.7x oversubscribed) to refinance $350m 13.00% May-28 notes (NO0013387860) and fund Khor Mor/Chemchemal."
+      "observation": "Priced Nov-2026 (ISIN NO0013773721, 1.7x oversubscribed) to refinance $350m 13.00% May-28 notes (NO0013387860) and fund Khor Mor/Chemchemal.",
+      "isin": "NO0013773721"
     },
     {
       "instrument": "U.S. DFC / Term Facility (BL370608 Corp)",
@@ -109,7 +146,8 @@
     "drawn_margin": "SOFR + 375 bps",
     "maturity": "2027-12-31",
     "syndicate_banks": "Bank of Sharjah and regional UAE/Iraqi commercial lenders",
-    "rcf_financial_covenants": "Tested semi-annually: Max Net Leverage < 2.50x, Min Interest Coverage > 3.00x"
+    "rcf_financial_covenants": "Tested semi-annually: Max Net Leverage < 2.50x, Min Interest Coverage > 3.00x",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -217,17 +255,17 @@
     "positives": [
       "Lower net leverage: Q1-26 cash $270.6M ($86.6M DSRA) vs $574M debt (~0.6x net debt / $510M LTM EBITDA).",
       "Low-cost KRI gas production feeding regional power generation plus new Kirkuk gas agreement (Aug-26).",
-      "Nordic bond structure (NO0013387860) with dedicated $86.6M DSRA liquidity buffer."
+      "Nordic senior secured bond structure (NO0013773721, $500m 10.375% due Nov-2031; refinanced May-28 NO0013387860) with dedicated $86.6M DSRA liquidity buffer."
     ],
     "negatives": [
       "Geopolitical/operational disruptions: Repeated Khor Mor shut-ins (Nov-25, Feb-Apr 26, Jul-26) require covenant/force majeure verification.",
       "KRG receivable & collection opacity: Q1-26 EBITDA included $137.5M back-billing; 2Q/3Q26 Pearl standalone numbers not yet published.",
-      "2028 maturity concentration: Both May-28 Nordic notes and Sep-28 floating/DFC facility require refinancing plan."
+      "Sep-28 DFC facility ($250m) & regional bank maturities remain ahead of Nov-31 bond; post-refinancing note documentation/DSRA mechanics require verification."
     ],
     "background": {
       "business_overview": "Consortium operating Khor Mor & Chemchemal gas fields in Kurdistan Region of Iraq (Dana Gas / Crescent / OMV / MOL / RWE).",
       "asset_perimeter": "Khor Mor gas processing & condensate/LPG facilities.",
-      "ownership_governance": "JV consortium; Nordic senior secured bond NO0013387860 + DFC facility."
+      "ownership_governance": "JV consortium; $500m 10.375% Nov-2031 Nordic senior secured bond (NO0013773721) + DFC facility."
     },
     "recent_drivers": [
       "Nov-2026: Priced $500m 10.375% Nov-31 senior secured bond to cleanly refinance $350m 13.00% May-28 notes (NO0013387860).",
@@ -242,9 +280,9 @@
         "impact": "Confirms post-shut-in production, KRG current billing collections, and dividend distributions."
       },
       {
-        "date": "2027",
-        "event": "May-28 Notes & Sep-28 DFC Refinancing Launch",
-        "impact": "Tests Nordic HY appetite ahead of 12-month maturity window."
+        "date": "2027-2028",
+        "event": "Sep-28 DFC Facility Refinancing & Post-Refinancing Liquidity Print",
+        "impact": "Addresses remaining 2028 DFC project facility maturity after Nov-26 takeout of May-28 Nordic notes."
       }
     ],
     "management_questions": [
@@ -270,7 +308,7 @@
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 Pearl Petroleum",
+      "title": "26-Nov-26 Filings Rebuild — Pearl Petroleum",
       "source": "financials rebuilt 26-Nov-26 from Pearl Petroleum FY24/1Q26 Euronext Oslo Updates, Dana Gas 9M26 Filings & Nov-26 $500m 10.375% 2031 Bond Refinancing",
       "status": "Archived / Previous Note Run",
       "summary": "financials rebuilt 26-Nov-26 from Pearl Petroleum FY24/1Q26 Euronext Oslo Updates, Dana Gas 9M26 Filings & Nov-26 $500m 10.375% 2031 Bond Refinancing"
@@ -287,7 +325,7 @@
       "title": "Comprehensive Credit Assessment: KM250 Commercial Ramp, 13% 2028 Senior Secured Bond & Geopolitical Risk Review",
       "author": "Institutional Buy-Side Credit Desk; CEEMEA Energy & Special Situations",
       "source": "Consortium Disclosures, Dana Gas 1H26 Financials & Nordic ABM Regulatory Filings",
-      "full_note": "PEARL PETROLEUM COMPANY LIMITED \u2014 COMPREHENSIVE CREDIT REVIEW & CAPITAL STRUCTURE ASSESSMENT\n\n1. EXECUTIVE SUMMARY & DESK VERDICT:\nWe initiate coverage on Pearl Petroleum Company Limited with an OVERWEIGHT / SECURED CARRY stance on the PEARL 13.00% Senior Secured Notes due May 15, 2028 (ISIN: NO0013387860), trading at ~103.50\u00a2 for an 11.45% Yield to Maturity (+625 bps spread vs UST). Pearl operates the giant Khor Mor and Chemchemal gas fields in the Kurdistan Region of Iraq (KRI), producing over 80% of the region's electricity fuel. The commissioning of the $1.1B KM250 expansion has successfully de-risked the operational profile, boosting processing capacity from 500 MMscfd to 750 MMscfd and lifting gross production above 70,000 boepd. Financial leverage is exceptionally conservative at ~1.0x Net Debt / EBITDA ($595M Gross Debt, $95M Cash, ~$510M LTM EBITDA). The 13.00% coupon carry provides robust total return insulation against regional geopolitical and payment friction.\n\n2. ASSET MOAT & OPERATIONAL REALITY:\n\u2022 Khor Mor Concession: Holds 15.2 Tcf of 2P natural gas reserves and 510 mmbbl of liquids. Consortium owned 35% Dana Gas, 35% Crescent Petroleum, 10% OMV, 10% MOL, 10% RWE.\n\u2022 Lifting Economics: Unit lifting cost is remarkably low at <$2.50/boe, generating massive gross cash flow margins (>80% EBITDA margin).\n\u2022 KM250 Milestone: Oct-2025 commissioning added 250 MMscfd capacity, expanding output to 655 MMscfd dedicated to KRG power stations (Bazian, Erbil, Chemchemal) and 100 MMscfd to Federal Iraq.\n\u2022 The Kirkuk Gas Diversion (August 2026): Pearl commenced supplying 100 MMscfd directly to the Iraqi Federal Ministry of Electricity at the Taza power plant in Kirkuk under a 1-year GSA. Despite KRG objections regarding authorization, this pivot establishes a vital hard-currency payment rail directly from Baghdad, hedging Erbil payment arrears.\n\n3. CAPITAL STRUCTURE & DEBT INSTRUMENTS:\n\u2022 $350.0M Senior Secured 13.00% Notes due 15-May-2028 (NO0013387860): Listed on Nordic ABM. First-lien pledge over Pearl shares, collection bank accounts, and Khor Mor plant assets. Traded price 103.5\u00a2 (11.45% YTM).\n\u2022 $185.0M U.S. DFC Project Finance Loan: 7-year term facility amortizing through 2028, senior secured pari passu with bond.\n\u2022 $60.0M Regional Commercial Bank Tranches: Working capital lines from Bank of Sharjah syndicate.\n\u2022 Gross Debt: $595.0M | Cash: $95.0M | Net Debt: $500.0M | Net Leverage: 0.98x | Gross Leverage: 1.17x | Interest Coverage: 7.2x.\n\n4. KEY CREDIT RISKS & MITIGANTS:\n\u2022 Counterparty Arrears: KRG payment delays persist (>3 years on legacy tranches) due to the shutdown of the Iraq-Turkey Pipeline (ITP). Mitigated by KRG's absolute dependence on Khor Mor fuel to avoid regional electrical collapse, plus newly established Federal Iraq cash flows.\n\u2022 Geopolitical Drone Threat: Targeted repeatedly by pro-Iranian militias in Kirkuk/Taza (April 2024 lethal attack). Mitigated by newly deployed U.S. C-RAM counter-drone air defense systems.\n\u2022 Condensate Discounting: Inability to pipe condensate to Ceyhan forces local trucking to domestic refiners at $20-$25/bbl discounts to Brent. Compensated by 50% expansion in gas throughput.\n\u2022 Dividend Leakage: Over $300M in HoldCo dividend upstreams in 2025. Bondholders are protected by 1.75x net leverage gateway and DSRA reserve requirements.\n\n5. DESK CONCLUSION:\nPearl's credit risk is defined by geopolitical and counterparty factors rather than balance sheet insolvency. With 1.0x net leverage, first-lien asset security, U.S. DFC co-lending protection, and an irreplaceable domestic power monopoly, PEARL 2028s at 103.5\u00a2 (~11.5% YTM) represent an outstanding risk-adjusted carry opportunity in CEEMEA energy."
+      "full_note": "PEARL PETROLEUM COMPANY LIMITED — COMPREHENSIVE CREDIT REVIEW & CAPITAL STRUCTURE ASSESSMENT\n\n1. EXECUTIVE SUMMARY & DESK VERDICT:\nWe initiate coverage on Pearl Petroleum Company Limited with an OVERWEIGHT / SECURED CARRY stance on the PEARL 13.00% Senior Secured Notes due May 15, 2028 (ISIN: NO0013387860), trading at ~103.50¢ for an 11.45% Yield to Maturity (+625 bps spread vs UST). Pearl operates the giant Khor Mor and Chemchemal gas fields in the Kurdistan Region of Iraq (KRI), producing over 80% of the region's electricity fuel. The commissioning of the $1.1B KM250 expansion has successfully de-risked the operational profile, boosting processing capacity from 500 MMscfd to 750 MMscfd and lifting gross production above 70,000 boepd. Financial leverage is exceptionally conservative at ~1.0x Net Debt / EBITDA ($595M Gross Debt, $95M Cash, ~$510M LTM EBITDA). The 13.00% coupon carry provides robust total return insulation against regional geopolitical and payment friction.\n\n2. ASSET MOAT & OPERATIONAL REALITY:\n• Khor Mor Concession: Holds 15.2 Tcf of 2P natural gas reserves and 510 mmbbl of liquids. Consortium owned 35% Dana Gas, 35% Crescent Petroleum, 10% OMV, 10% MOL, 10% RWE.\n• Lifting Economics: Unit lifting cost is remarkably low at <$2.50/boe, generating massive gross cash flow margins (>80% EBITDA margin).\n• KM250 Milestone: Oct-2025 commissioning added 250 MMscfd capacity, expanding output to 655 MMscfd dedicated to KRG power stations (Bazian, Erbil, Chemchemal) and 100 MMscfd to Federal Iraq.\n• The Kirkuk Gas Diversion (August 2026): Pearl commenced supplying 100 MMscfd directly to the Iraqi Federal Ministry of Electricity at the Taza power plant in Kirkuk under a 1-year GSA. Despite KRG objections regarding authorization, this pivot establishes a vital hard-currency payment rail directly from Baghdad, hedging Erbil payment arrears.\n\n3. CAPITAL STRUCTURE & DEBT INSTRUMENTS:\n• $350.0M Senior Secured 13.00% Notes due 15-May-2028 (NO0013387860): Listed on Nordic ABM. First-lien pledge over Pearl shares, collection bank accounts, and Khor Mor plant assets. Traded price 103.5¢ (11.45% YTM).\n• $185.0M U.S. DFC Project Finance Loan: 7-year term facility amortizing through 2028, senior secured pari passu with bond.\n• $60.0M Regional Commercial Bank Tranches: Working capital lines from Bank of Sharjah syndicate.\n• Gross Debt: $595.0M | Cash: $95.0M | Net Debt: $500.0M | Net Leverage: 0.98x | Gross Leverage: 1.17x | Interest Coverage: 7.2x.\n\n4. KEY CREDIT RISKS & MITIGANTS:\n• Counterparty Arrears: KRG payment delays persist (>3 years on legacy tranches) due to the shutdown of the Iraq-Turkey Pipeline (ITP). Mitigated by KRG's absolute dependence on Khor Mor fuel to avoid regional electrical collapse, plus newly established Federal Iraq cash flows.\n• Geopolitical Drone Threat: Targeted repeatedly by pro-Iranian militias in Kirkuk/Taza (April 2024 lethal attack). Mitigated by newly deployed U.S. C-RAM counter-drone air defense systems.\n• Condensate Discounting: Inability to pipe condensate to Ceyhan forces local trucking to domestic refiners at $20-$25/bbl discounts to Brent. Compensated by 50% expansion in gas throughput.\n• Dividend Leakage: Over $300M in HoldCo dividend upstreams in 2025. Bondholders are protected by 1.75x net leverage gateway and DSRA reserve requirements.\n\n5. DESK CONCLUSION:\nPearl's credit risk is defined by geopolitical and counterparty factors rather than balance sheet insolvency. With 1.0x net leverage, first-lien asset security, U.S. DFC co-lending protection, and an irreplaceable domestic power monopoly, PEARL 2028s at 103.5¢ (~11.5% YTM) represent an outstanding risk-adjusted carry opportunity in CEEMEA energy."
     }
   ],
   "market_history": [
@@ -302,7 +340,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -315,7 +354,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -328,7 +368,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -341,7 +382,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -354,7 +396,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -367,7 +410,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -380,7 +424,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -393,7 +438,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -406,7 +452,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -419,7 +466,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -432,7 +480,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -445,7 +494,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -458,7 +508,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -471,7 +522,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -484,7 +536,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -497,7 +550,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -510,7 +564,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -523,7 +578,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -536,7 +592,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -549,7 +606,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -562,7 +620,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -575,7 +634,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -588,7 +648,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -601,7 +662,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -614,7 +676,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -627,7 +690,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -640,7 +704,8 @@
       "net_leverage": 1.14,
       "ebitda": 415.0,
       "fcf": 165.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -653,7 +718,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -666,7 +732,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -679,7 +746,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -692,7 +760,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -705,7 +774,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -718,7 +788,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -731,7 +802,8 @@
       "net_leverage": null,
       "ebitda": 521.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "debt_maturities": {
@@ -758,5 +830,8 @@
       "source": "Pearl Petroleum 1H26 Update",
       "note": "Khor Mor KM250 expansion adds 250 MMscfd capacity; net debt $500m (0.98x LTM EBITDA $510m) vs KRG geopolitical/payment risk."
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

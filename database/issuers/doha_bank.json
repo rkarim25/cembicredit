@@ -128,7 +128,7 @@
     "positives": [
       "Very high likelihood of Qatari sovereign support (QIA/state entities ~17%+ stake; Fitch 'A' / Moody's 'A3' Stable).",
       "Solid capitalization with total CAR at 18.94% and CET1 ~13.3% providing loss absorption.",
-      "Diversified active EMTN curve ($2.0bn across 2029\u20132031 maturities) preserving international market access."
+      "Diversified active EMTN curve ($2.0bn across 2029–2031 maturities) preserving international market access."
     ],
     "negatives": [
       "Elevated loan-to-deposit ratio (~141% at 9M26) after +16.1% YoY loan expansion against -2.1% deposit decline.",
@@ -141,8 +141,8 @@
       "ownership_governance": "Rated A (Fitch) / A3 Stable (Moody's); disclosures sourced from Doha Bank FY24/FY25 Annual Reports & 9M 2026 QSE Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Oct 2026 \u2014 9M26 Results: Net Profit QAR 681m (-8.7% YoY), Loans +16.1% YoY: Strong asset/loan expansion (QAR 73.4bn) offset by deposit contraction (QAR 52.2bn) and margin compression.",
-      "Oct 2026 \u2014 Oct-31 $500m 6.250% Senior EMTN (XS3401886752): Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls.",
+      "Oct 2026 — 9M26 Results: Net Profit QAR 681m (-8.7% YoY), Loans +16.1% YoY: Strong asset/loan expansion (QAR 73.4bn) offset by deposit contraction (QAR 52.2bn) and margin compression.",
+      "Oct 2026 — Oct-31 $500m 6.250% Senior EMTN (XS3401886752): Extended wholesale maturity profile out to Oct-31, mitigating near-term refinancing walls.",
       "9M26 net profit QAR 681m (-8.7% YoY vs QAR 745m); operating income QAR 2.1bn (+4.8% YoY); loans QAR 73.4bn (+16.1% YoY); deposits QAR 52.2bn (-2.1% YoY)."
     ],
     "catalysts": [
@@ -242,7 +242,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -255,7 +256,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -268,7 +270,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -281,7 +284,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "covenant_analysis": {
@@ -324,6 +328,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International & Regional Interbank / DFI Lenders",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Qatar Central Bank (QCB) prudential liquidity compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Qatar Central Bank (QCB) prudential liquidity compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

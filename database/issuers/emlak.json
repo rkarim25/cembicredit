@@ -50,7 +50,8 @@
     "backlog_revenue_usd_m": 3920.0,
     "land_bank_gfa_sqft": "35.0M sq ft",
     "collection_efficiency_pct": 92.0,
-    "handover_units_annual": 2940
+    "handover_units_annual": 2940,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 20.6,
@@ -68,7 +69,7 @@
     "recovery_base_pct": 101.0,
     "implied_stress_ev_multiple": 4.2,
     "restructuring_framework": "Turkey Commercial & Bankruptcy Code",
-    "thesis": "9M 2026 KAP results show cash surging to TRY 53.41bn (up ~3x from TRY 18.3bn FY25) on TRY 494.6bn asset base, though net profit dropped 78.6% YoY to TRY 2.87bn under TRY 22.6bn financial expenses. Sovereign linkage via TOK\u0130 underpins franchise stability. Structural recovery anchored by Turkey real estate asset perimeter and EMLVAR 10.50% 2027 seniority."
+    "thesis": "9M 2026 KAP results show cash surging to TRY 53.41bn (up ~3x from TRY 18.3bn FY25) on TRY 494.6bn asset base, though net profit dropped 78.6% YoY to TRY 2.87bn under TRY 22.6bn financial expenses. Sovereign linkage via TOKİ underpins franchise stability. Structural recovery anchored by Turkey real estate asset perimeter and EMLVAR 10.50% 2027 seniority."
   },
   "annotations": [
     {
@@ -112,7 +113,7 @@
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "Emlak Konut FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-    "reporting_currency": "AED / USD",
+    "reporting_currency": "TRY",
     "management_guidance_targets": {
       "net_debt_to_equity_ceiling": "< 30.0% (Committed conservative leverage framework)",
       "annual_presales_growth": "+20.0% - 30.0% YoY presales value expansion",
@@ -146,7 +147,9 @@
       "quarterly_revenue_momentum": "+26.8% YoY growth in construction milestone revenue recognition",
       "sell_through_velocity": "New luxury project launches 90%+ sold out within 72 hours of release",
       "next_earnings_milestone": "Q2 / 1H Comprehensive Project Delivery & Cash Flow Briefing"
-    }
+    },
+    "reporting_basis_note": "AED / USD — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -219,7 +222,8 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -251,7 +255,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -347,7 +352,8 @@
       "net_leverage": 0.84,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -360,7 +366,8 @@
       "net_leverage": 0.74,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -373,7 +380,8 @@
       "net_leverage": 0.64,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -386,7 +394,8 @@
       "net_leverage": 0.54,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -399,7 +408,8 @@
       "net_leverage": 0.51,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -412,7 +422,8 @@
       "net_leverage": 0.44,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -425,7 +436,8 @@
       "net_leverage": 0.39,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -438,7 +450,8 @@
       "net_leverage": 0.37,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -451,7 +464,8 @@
       "net_leverage": 0.41,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -464,7 +478,8 @@
       "net_leverage": 0.47,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -477,7 +492,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": 175.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -490,7 +506,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -503,7 +520,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -516,7 +534,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -529,7 +548,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -542,7 +562,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -555,7 +576,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -568,7 +590,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -581,7 +604,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -594,7 +618,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -607,7 +632,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -620,7 +646,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -633,7 +660,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -646,7 +674,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -659,7 +688,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -672,7 +702,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -685,7 +716,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -698,7 +730,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -711,7 +744,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -724,7 +758,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -737,7 +772,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -750,7 +786,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -763,7 +800,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -776,7 +814,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -789,7 +828,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -802,7 +842,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -815,7 +856,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -828,7 +870,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -841,7 +884,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -854,7 +898,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -867,7 +912,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -880,7 +926,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -893,7 +940,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -906,7 +954,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -919,7 +968,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -932,7 +982,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -945,7 +996,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -958,7 +1010,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -971,7 +1024,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -984,7 +1038,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -997,7 +1052,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1010,7 +1066,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1023,7 +1080,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1036,7 +1094,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1049,7 +1108,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1062,7 +1122,8 @@
       "net_leverage": 0.49,
       "ebitda": 350.0,
       "fcf": -98.1,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1075,7 +1136,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1170,11 +1232,11 @@
       "current_price": 97.5,
       "ytm": 10.5,
       "spread_bp": 610,
-      "summary": "State-backed Turkish real estate developer (TOK\u0130 anchor) reported 9M26 KAP revenue of TRY 73.60bn (-13.6% YoY) and strong operating profit of TRY 20.63bn (gross profit TRY 25.08bn), though inflation/financing costs compressed 9M26 net profit to TRY 2.87bn (vs TRY 13.41bn 9M25). TRY 161.66bn equity against TRY 494.62bn assets preserves solid balance sheet backing."
+      "summary": "State-backed Turkish real estate developer (TOKİ anchor) reported 9M26 KAP revenue of TRY 73.60bn (-13.6% YoY) and strong operating profit of TRY 20.63bn (gross profit TRY 25.08bn), though inflation/financing costs compressed 9M26 net profit to TRY 2.87bn (vs TRY 13.41bn 9M25). TRY 161.66bn equity against TRY 494.62bn assets preserves solid balance sheet backing."
     },
     "positives": [
       "Cash & equivalents nearly tripled YTD to TRY 53.41bn at 30-Sep-26 (equity TRY 161.66bn).",
-      "Majority/controlling linkage to Turkey's Mass Housing Administration (TOK\u0130) provides privileged land bank access.",
+      "Majority/controlling linkage to Turkey's Mass Housing Administration (TOKİ) provides privileged land bank access.",
       "Revenue-sharing development model transfers construction cost inflation risk to private contractors."
     ],
     "negatives": [
@@ -1183,9 +1245,9 @@
       "Primarily domestic TRY cash flows with cyclical real estate sensitivity."
     ],
     "background": {
-      "business_overview": "Turkey's largest publicly traded REIT, acting as master developer in partnership with state housing agency TOK\u0130.",
+      "business_overview": "Turkey's largest publicly traded REIT, acting as master developer in partnership with state housing agency TOKİ.",
       "asset_perimeter": "Large prime Istanbul/Ankara land bank and revenue-sharing residential/mixed-use projects.",
-      "ownership_governance": "49.3% owned by TOK\u0130 (Ministry of Environment, Urbanisation & Climate Change); listed on BIST."
+      "ownership_governance": "49.3% owned by TOKİ (Ministry of Environment, Urbanisation & Climate Change); listed on BIST."
     },
     "recent_drivers": [
       "9M26 KAP (30-Sep-26): Revenue TRY 73.60bn (-13.6% YoY), gross profit TRY 25.08bn, operating profit TRY 20.63bn, PAT TRY 2.87bn.",

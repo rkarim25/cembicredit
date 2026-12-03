@@ -121,7 +121,8 @@
     "undrawn_commitment_fee": "40 bps",
     "maturity": "2029-06-30",
     "syndicate_banks": "Saudi & GCC Murabaha Syndicate",
-    "rcf_financial_covenants": "Consolidated LTV <=60% & DSCR >=1.25x"
+    "rcf_financial_covenants": "Consolidated LTV <=60% & DSCR >=1.25x",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-30",
@@ -149,8 +150,8 @@
       "ownership_governance": "Rated BB Stable (Fitch, 2026) / Ba3; disclosures sourced from Cenomi Centers FY24/FY25 Tadawul Reports, 9M26 Results & Fitch 2026 Review, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M26 Results: Revenue SAR 1.76bn (+1.9%), PAT SAR 993.1m: Steady core rental growth post-Mall of Dhahran handover.",
-      "Mid-2026 \u2014 Full Oct-26 Sukuk Redemption & Fitch Outlook to Stable (BB): Eliminated near-term refinancing wall; cleared path to Mar-29.",
+      "Nov 2026 — 9M26 Results: Revenue SAR 1.76bn (+1.9%), PAT SAR 993.1m: Steady core rental growth post-Mall of Dhahran handover.",
+      "Mid-2026 — Full Oct-26 Sukuk Redemption & Fitch Outlook to Stable (BB): Eliminated near-term refinancing wall; cleared path to Mar-29.",
       "9M26 revenue SAR 1.76bn (+1.9% YoY); net profit SAR 993.1m (vs SAR 1.19bn in 9M25 boosted by insurance gain); fully redeemed Oct-26 $875m sukuk; Fitch revised outlook to Stable (BB)."
     ],
     "catalysts": [
@@ -250,7 +251,8 @@
       "net_leverage": null,
       "ebitda": 1399.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -263,7 +265,8 @@
       "net_leverage": null,
       "ebitda": 1399.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -276,7 +279,11 @@
       "net_leverage": null,
       "ebitda": 1399.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

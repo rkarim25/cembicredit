@@ -1,13 +1,13 @@
 {
   "metadata": {
     "id": "enerjisa",
-    "name": "Enerjisa Enerji A.\u015e.",
+    "name": "Enerjisa Enerji A.Ş.",
     "ticker": "ENJSA",
     "country": "Turkey",
     "region": "Turkey",
     "sector": "Utilities",
     "type": "corporate",
-    "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
+    "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
     "tier": "BB",
     "benchmark_bond": "Enerjisa Local & DFI/EBRD Distribution Capex Facilities (1.1x Leverage)",
     "price": null,
@@ -72,7 +72,7 @@
   "covenant_analysis": {
     "debt_incurrence_covenant": "Bank/DFI Net Debt/Op. Earnings <3.0x (actual 1.1x)",
     "restricted_payments_covenant": "Dividend payout aligned with FCF after regulated grid capex",
-    "change_of_control_put": "Sabanc\u0131 Holding & E.ON SE joint control provisions",
+    "change_of_control_put": "Sabancı Holding & E.ON SE joint control provisions",
     "negative_pledge": "Senior unsecured pari passu negative pledge"
   },
   "rcf_facility_liquidity": {
@@ -84,7 +84,8 @@
     "undrawn_commitment_fee": "40 bps",
     "maturity": "2028-12-31",
     "syndicate_banks": "EBRD, IFC & Turkish Tier-1 Banks",
-    "rcf_financial_covenants": "Net Leverage <=3.0x"
+    "rcf_financial_covenants": "Net Leverage <=3.0x",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -94,12 +95,12 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Enerjisa Enerji (40% Sabanc\u0131 / 40% E.ON) is Turkey's #1 electricity distributor and retailer (TRY 84bn RAB). Under the 5th Regulatory Period (WACC lifted to 13.49%), 9M26 real operational earnings jumped +12% YoY to TRY 62.1bn and underlying net income surged +58% to TRY 11.6bn while holding leverage at just 1.1x."
+      "summary": "Enerjisa Enerji (40% Sabancı / 40% E.ON) is Turkey's #1 electricity distributor and retailer (TRY 84bn RAB). Under the 5th Regulatory Period (WACC lifted to 13.49%), 9M26 real operational earnings jumped +12% YoY to TRY 62.1bn and underlying net income surged +58% to TRY 11.6bn while holding leverage at just 1.1x."
     },
     "positives": [
       "Regulated monopoly distribution cash flows with 13.49% real WACC and +42% RAB growth to TRY 84bn.",
       "Conservative 1.1x Net Debt/Operational Earnings despite heavy grid modernization capex.",
-      "Blue-chip 40%/40% joint sponsorship from Sabanc\u0131 Holding and Germany's E.ON SE."
+      "Blue-chip 40%/40% joint sponsorship from Sabancı Holding and Germany's E.ON SE."
     ],
     "negatives": [
       "High Turkish interest rates lifting working capital financing costs on short-term TRY debt.",
@@ -107,9 +108,9 @@
       "Mostly domestic TRY debt market funding (limited USD Eurobond liquidity)."
     ],
     "background": {
-      "business_overview": "Turkey's largest electricity distribution (Ba\u015fkent, Ayeda\u015f, Toroslar) & retail supply company.",
-      "asset_perimeter": "TRY 84bn Regulated Asset Base serving >22m people + E\u015farj EV charging network.",
-      "ownership_governance": "40% Sabanc\u0131 Holding, 40% E.ON SE, 20% free float on BIST (ENJSA)."
+      "business_overview": "Turkey's largest electricity distribution (Başkent, Ayedaş, Toroslar) & retail supply company.",
+      "asset_perimeter": "TRY 84bn Regulated Asset Base serving >22m people + Eşarj EV charging network.",
+      "ownership_governance": "40% Sabancı Holding, 40% E.ON SE, 20% free float on BIST (ENJSA)."
     },
     "recent_drivers": [
       "9M26 KAP Results: Operational earnings TRY 62.1bn (+12% real), UNI TRY 11.6bn (+58% real), tracking top end of TRY 80-85bn guidance at 1.1x leverage.",
@@ -140,7 +141,7 @@
         "relevance": "Interest expense trajectory"
       },
       {
-        "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabanc\u0131/E.ON sponsorship.",
+        "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabancı/E.ON sponsorship.",
         "focus_area": "DCM Supply",
         "relevance": "CEMBI eligibility"
       }
@@ -177,7 +178,7 @@
       "relevance": "Interest expense trajectory"
     },
     {
-      "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabanc\u0131/E.ON sponsorship.",
+      "question": "Assess likelihood of an inaugural international EUR/USD green bond under Sabancı/E.ON sponsorship.",
       "focus_area": "DCM Supply",
       "relevance": "CEMBI eligibility"
     }
@@ -185,7 +186,7 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: Enerjisa Enerji A.\u015e. (9M26 Op. Earnings +12% & 1.1x Leverage)",
+      "title": "Initial Coverage: Enerjisa Enerji A.Ş. (9M26 Op. Earnings +12% & 1.1x Leverage)",
       "source": "Enerjisa Enerji FY25 Audited KAP & 9M 2026 Results, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
@@ -204,27 +205,29 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
-      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
+      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
       "price": null,
       "ytm": null,
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
       "period_name": "2026-12-02",
       "timestamp": "2026-12-02T05:12:44.600859",
-      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
+      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
       "price": null,
       "ytm": null,
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -234,6 +237,9 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": "1.0x Regulated Asset Base (TRY 84bn RAB)",
     "restructuring_framework": "Turkish EMRA Regulated Electricity Distribution Framework",
-    "thesis": "Turkey's premier regulated power distribution & retail utility (Sabanc\u0131/E.ON 40%/40% JV) with TRY 84bn RAB, 13.49% real WACC, and ultra-low 1.1x leverage."
+    "thesis": "Turkey's premier regulated power distribution & retail utility (Sabancı/E.ON 40%/40% JV) with TRY 84bn RAB, 13.49% real WACC, and ultra-low 1.1x leverage."
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

@@ -106,12 +106,13 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2028-06-14",
     "syndicate_banks": "CBUAE & Regional/International Syndicate",
-    "rcf_financial_covenants": "CBUAE Basel III CAR/LCR compliance"
+    "rcf_financial_covenants": "CBUAE Basel III CAR/LCR compliance",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-30",
     "verdict": {
-      "stance": "Overweight Senior / Neutral AT1 \u2014 High-ROE Dubai Bank (A-/Baa1)",
+      "stance": "Overweight Senior / Neutral AT1 — High-ROE Dubai Bank (A-/Baa1)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -134,8 +135,8 @@
       "ownership_governance": "Rated A- Stable (Fitch) / Baa1 Stable (Moody's); disclosures sourced from CBD FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 \u2014 9M26 Results: Record PBT AED 2,948m (+4.1% YoY), Assets AED 167.9bn: Maintained >21% ROE and 15.53% CAR.",
-      "Jul 2026 \u2014 $600m 6.625% NC6 AT1 Issuance: Smoothly refinanced 2020 $600m AT1 without CET1 dilution.",
+      "Oct 2026 — 9M26 Results: Record PBT AED 2,948m (+4.1% YoY), Assets AED 167.9bn: Maintained >21% ROE and 15.53% CAR.",
+      "Jul 2026 — $600m 6.625% NC6 AT1 Issuance: Smoothly refinanced 2020 $600m AT1 without CET1 dilution.",
       "9M26 assets AED 167.9bn; pre-tax profit AED 2,948m (+4.1% YoY); ROE >21%; CET1 12.71%, Tier 1 14.39%, CAR 15.53%."
     ],
     "catalysts": [
@@ -235,7 +236,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -248,7 +250,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -261,7 +264,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

@@ -16,7 +16,7 @@
     "model_file": "Teva_Pharmaceutical_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8119-9b78-c7144efee57d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Teva_Pharmaceutical_Credit_Model.xlsx",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "fcf_2024a": 2068.0,
     "net_leverage_2024a": 3.11,
@@ -28,13 +28,13 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Teva FY2024 10-K / IR filings, read 21-Nov-26",
+      "source": "Teva Pharmaceutical Industries Ltd FY2025 Form 10-K Audited Cash Flows (03-Feb-26)",
       "revenue": 16540.0,
       "ebitda": 4600.0,
       "reported_ebitda": 4600.0,
       "ebitda_margin_pct": 27.8,
       "cfo": 1247.0,
-      "capex": 500.0,
+      "capex": 498.0,
       "fcf": 2068.0,
       "gross_debt": 17780.0,
       "net_debt": 14306.0,
@@ -44,20 +44,23 @@
         "ebitda": "Adjusted EBITDA ~$4.6bn; Free Cash Flow $2,068m incl. securitization/divestments.",
         "net_leverage": "FY2024 gross debt $17.78bn; net leverage ~3.11x on continued debt paydown."
       },
-      "calculated_ebitda": 4600.0
+      "calculated_ebitda": 4600.0,
+      "cash_interest": 1004.0,
+      "tax_expense": 471.0,
+      "change_in_working_capital": -435.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Teva FY2025 results / SEC filings, read 21-Nov-26",
+      "source": "Teva Pharmaceutical Industries Ltd FY2025 Form 10-K Audited Cash Flows (03-Feb-26)",
       "revenue": 17260.0,
       "ebitda": 4750.0,
       "reported_ebitda": 4750.0,
       "ebitda_margin_pct": 27.5,
       "cfo": 1649.0,
-      "capex": 500.0,
-      "fcf": 1500.0,
+      "capex": 501.0,
+      "fcf": 2396.0,
       "gross_debt": 16810.0,
       "net_debt": 13500.0,
       "net_leverage": 2.84,
@@ -65,13 +68,16 @@
         "revenue": "FY2025 revenue $17.26bn (+4.3% YoY).",
         "ebitda": "Operating cash flow rose to $1,649m; gross debt fell ~$1.0bn YoY to $16.81bn."
       },
-      "calculated_ebitda": 4750.0
+      "calculated_ebitda": 4750.0,
+      "cash_interest": 950.0,
+      "tax_expense": 558.0,
+      "change_in_working_capital": -1366.0
     },
     {
       "period": "Q326",
       "is_audited": false,
       "currency": "USD",
-      "source": "Teva Q3 2026 Earnings Release (03-Nov-26), read 21-Nov-26",
+      "source": "Teva Pharmaceutical Industries Ltd Q3 2026 Form 10-Q & Release (03-Nov-26)",
       "revenue": 4400.0,
       "ebitda": 1500.0,
       "reported_ebitda": 1500.0,
@@ -83,7 +89,27 @@
         "ebitda": "Q3 Adj EBITDA $1.5bn (+7% YoY), non-GAAP gross margin 58.7%, Q3 FCF $495m.",
         "net_leverage": "Net debt/EBITDA improved to 2.71x (vs 3.11x YoY); targeting 2.0x by end-2027."
       },
-      "calculated_ebitda": 1500.0
+      "calculated_ebitda": 1500.0,
+      "cfo": 241.0,
+      "capex": 120.0,
+      "net_profit": 234.0,
+      "cash": 4085.0,
+      "gross_debt": 16718.0,
+      "net_debt": 12633.0
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Teva Pharmaceutical Industries Ltd Q3 2026 Form 10-Q (03-Nov-26)",
+      "revenue": 12519.0,
+      "net_profit": 27.0,
+      "cfo": 612.0,
+      "capex": 393.0,
+      "change_in_working_capital": -1523.0,
+      "cash": 4085.0,
+      "gross_debt": 16718.0,
+      "net_debt": 12633.0
     }
   ],
   "capital_structure_tranches": [
@@ -257,7 +283,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -270,7 +297,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -283,7 +311,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -296,7 +325,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -309,7 +339,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -322,7 +353,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -335,7 +367,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -348,7 +381,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -361,7 +395,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -374,7 +409,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -387,7 +423,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -400,7 +437,8 @@
       "net_leverage": 3.11,
       "ebitda": 4600.0,
       "fcf": 2068.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "annotations": [
@@ -482,6 +520,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

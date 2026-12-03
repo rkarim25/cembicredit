@@ -26,25 +26,58 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Elbit Systems FY25 Audited Annual Report",
-      "revenue": 6828.0,
+      "source": "Elbit Systems Ltd FY2025 Form 20-F XBRL & Q3-26 6-K Comparative BS (SEC EDGAR)",
+      "revenue": 7938.6,
       "calculated_ebitda": 880.0,
       "reported_ebitda": 880.0,
       "ebitda": 880.0,
-      "ebitda_margin_pct": 12.9,
-      "observations": "FY25 rev $6,828m (+16% YoY), EBITDA $880m (vs $685m FY24), year-end backlog $28.1bn."
+      "ebitda_margin_pct": 11.1,
+      "observations": "FY25 rev $7,938.6m (+16.3% YoY vs $6,827.9m FY24 per Form 20-F XBRL), EBITDA $880.0m (11.1% margin), CFO $778.4m, capex $225.6m, year-end backlog $28.1bn.",
+      "net_profit": 534.3,
+      "cfo": 778.4,
+      "capex": 225.6,
+      "cash_interest": 37.5,
+      "tax_expense": 56.0,
+      "cash": 635.1,
+      "gross_debt": 389.6
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "Elbit Systems Q3 & 9M 2026 Financial Release",
+      "source": "Elbit Systems Ltd Q3 2026 Form 6-K Earnings Release (17-Nov-26)",
       "revenue": 6728.0,
       "cfo": 862.5,
       "capex": 226.2,
       "fcf": 636.3,
       "net_debt": -913.0,
-      "observations": "9M26 rev $6,728m (Q326 $2,252.1m, +17.2% YoY; GAAP op inc $232.5m / 10.3%), CFO $862.5m (vs $461m 9M25), capex $226.2m, FCF $636.3m; net cash ~$913m incl. swaps; record backlog $33.0bn (~74% outside Israel)."
+      "observations": "9M26 rev $6,728m (Q326 $2,252.1m, +17.2% YoY; GAAP op inc $232.5m / 10.3%), CFO $862.5m (vs $461m 9M25), capex $226.2m, FCF $636.3m; net cash ~$913m incl. swaps; record backlog $33.0bn (~74% outside Israel).",
+      "net_profit": 512.4,
+      "cash": 174.0,
+      "gross_debt": 327.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Elbit Systems Ltd FY2024 Form 20-F XBRL (SEC EDGAR)",
+      "revenue": 6827.9,
+      "net_profit": 321.1,
+      "cfo": 534.6,
+      "capex": 215.1,
+      "cash_interest": 76.3,
+      "tax_expense": 34.9,
+      "cash": 265.4
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Elbit Systems Ltd Q3 2026 Form 6-K Earnings Release (17-Nov-26)",
+      "revenue": 2252.1,
+      "net_profit": 177.9,
+      "cash": 174.0,
+      "gross_debt": 327.0
     }
   ],
   "capital_structure_tranches": [
@@ -84,7 +117,8 @@
     "undrawn_commitment_fee": "25 bps",
     "maturity": "2029-12-31",
     "syndicate_banks": "Israeli & International Banks",
-    "rcf_financial_covenants": "Net Leverage <3.0x (actual net cash)"
+    "rcf_financial_covenants": "Net Leverage <3.0x (actual net cash)",
+    "data_quality": "legacy_template_unverified"
   },
   "recovery_analysis": {
     "distressed_floor_px": 95.0,
@@ -221,7 +255,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

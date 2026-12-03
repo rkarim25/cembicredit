@@ -16,7 +16,7 @@
     "model_file": "ICL_Group_Ltd_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681e7b3befd99a930df69",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ICL_Group_Ltd_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 28-Nov-26 from ICL Group FY25 Audited Form 20-F Filing & Q326 Earnings Release; quotes await [BBG]"
@@ -26,33 +26,65 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "ICL Group FY25 Audited Form 20-F (SEC Filing), read 28-Nov-26",
-      "revenue": 7150.0,
+      "source": "ICL Group Ltd Q3 2026 Form 6-K Comparative FY25 Financial Statements (10-Nov-26)",
+      "revenue": 7153.0,
       "ebitda": 1488.0,
       "calculated_ebitda": 1488.0,
-      "gross_debt": 3300.0,
+      "gross_debt": 2756.0,
       "observations": {
         "notes": "FY25 sales $7.15bn, Adjusted EBITDA $1,488m (20.8% margin), CFO $1,056m, cash capex $764m, Adjusted FCF ~$700m, gross debt ~$3.3bn, net debt $2,488m (1.67x; $2,635m incl. securitization)."
       },
       "cfo": 1056.0,
-      "capex": 764.0,
+      "capex": 824.0,
       "fcf": 700.0,
       "net_debt": 2488.0,
-      "cash": 812.0,
-      "net_leverage": 1.67
+      "cash": 291.0,
+      "net_leverage": 1.67,
+      "net_profit": 280.0,
+      "cash_interest": 117.0,
+      "tax_expense": 151.0,
+      "change_in_working_capital": -63.0
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "ICL Group Q326 Interim Financial Statements & Earnings Release (SEC Filing), read 28-Nov-26",
-      "revenue": 1910.0,
-      "ebitda": 402.0,
-      "gross_debt": 3300.0,
+      "source": "ICL Group Ltd Q3/9M 2026 Form 6-K Unaudited Condensed Consolidated FS (10-Nov-26)",
+      "revenue": 6068.0,
+      "ebitda": 1262.0,
+      "gross_debt": 3263.0,
       "observations": {
         "notes": "Q326 standalone sales $1.91bn, Adjusted EBITDA $402m; FY26 full-year Adjusted EBITDA guided at $1.4bn-$1.6bn."
       },
-      "calculated_ebitda": 402.0
+      "calculated_ebitda": 1262.0,
+      "net_profit": 421.0,
+      "cfo": 741.0,
+      "capex": 522.0,
+      "cash_interest": 85.0,
+      "tax_expense": 96.0,
+      "change_in_working_capital": -383.0,
+      "fcf": 219.0,
+      "cash": 494.0,
+      "net_debt": 2626.0
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "ICL Group Ltd Q3 2026 Form 6-K Unaudited Condensed Consolidated FS (10-Nov-26)",
+      "revenue": 1910.0,
+      "ebitda": 402.0,
+      "calculated_ebitda": 402.0,
+      "net_profit": 129.0,
+      "cfo": 256.0,
+      "capex": 190.0,
+      "cash_interest": 16.0,
+      "tax_expense": 30.0,
+      "change_in_working_capital": -100.0,
+      "fcf": 66.0,
+      "cash": 494.0,
+      "gross_debt": 3263.0,
+      "net_debt": 2626.0
     }
   ],
   "capital_structure_tranches": [
@@ -209,7 +241,7 @@
     },
     {
       "date": "2026-11-27",
-      "title": "Initiation \u2014 FY25/Q326 Financials & 2036/2038 Notes",
+      "title": "Initiation — FY25/Q326 Financials & 2036/2038 Notes",
       "source": "ICL Group SEC 20-F / Q326",
       "summary": "Initiated ICL Group (BBB-/Baa3): FY25 Adj EBITDA $1.49bn, Q326 $402m, 2036 & 2038 senior note ISINs."
     }
@@ -226,7 +258,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -239,7 +272,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -252,7 +286,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -265,7 +300,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -278,7 +314,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -291,7 +328,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -344,6 +382,10 @@
     "undrawn_commitment_fee": "Standard IG commitment fee",
     "maturity": "2030",
     "syndicate_banks": "Global Relationship Banks",
-    "rcf_financial_covenants": "Net Leverage & Interest Coverage maintenance tests; $497m/$1,550m RCF drawn & $325m/$350m securitization utilized at YE25."
+    "rcf_financial_covenants": "Net Leverage & Interest Coverage maintenance tests; $497m/$1,550m RCF drawn & $325m/$350m securitization utilized at YE25.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

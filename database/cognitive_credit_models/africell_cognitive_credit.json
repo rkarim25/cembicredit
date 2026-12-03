@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-africell-financials-23-Sep-2026.xlsx",
-  "parsed_at": "2026-10-08T06:45:27.420505",
+  "parsed_at": "2026-12-02T21:46:50.041591",
   "sheets": {
     "Annual and Quarterly": {
       "currency_unit": "$mm, Dec year-end",
@@ -27,6 +27,7 @@
       ],
       "row_count": 255,
       "formula_count": 2362,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -4593,7 +4594,7 @@
         {
           "row_index": 140,
           "category": "Balance Sheet",
-          "label": "Other long-term payable \u2013 current portion",
+          "label": "Other long-term payable – current portion",
           "values": {
             "FY22": 0,
             "FY23": 0,
@@ -8972,6 +8973,7 @@
       ],
       "row_count": 255,
       "formula_count": 1240,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -12229,7 +12231,7 @@
         {
           "row_index": 140,
           "category": "Balance Sheet",
-          "label": "Other long-term payable \u2013 current portion",
+          "label": "Other long-term payable – current portion",
           "values": {
             "FY22": 0,
             "FY23": 0,
@@ -15580,6 +15582,7 @@
       ],
       "row_count": 255,
       "formula_count": 1972,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -19244,7 +19247,7 @@
         {
           "row_index": 140,
           "category": "Balance Sheet",
-          "label": "Other long-term payable \u2013 current portion",
+          "label": "Other long-term payable – current portion",
           "values": {
             "FY22": 0,
             "FY23": 0,

@@ -178,7 +178,7 @@
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation \u2014 FY25 Results & Moody's Baa2 IG Rating",
+      "title": "Initiation — FY25 Results & Moody's Baa2 IG Rating",
       "source": "Samruk-Energy FY24/FY25 Audited Financial Statements & Moody's Baa2/Fitch BB+ Reports, read 28-Nov-26",
       "summary": "Added Samruk-Energy (Baa2/BB+): FY25 rev KZT 752.8bn, net debt KZT 495.7bn."
     }
@@ -195,7 +195,8 @@
       "net_leverage": null,
       "ebitda": 226241.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -208,7 +209,8 @@
       "net_leverage": null,
       "ebitda": 226241.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -221,7 +223,8 @@
       "net_leverage": null,
       "ebitda": 226241.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -234,7 +237,8 @@
       "net_leverage": null,
       "ebitda": 226241.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -247,7 +251,8 @@
       "net_leverage": null,
       "ebitda": 226241.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -300,6 +305,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Supported by cash reserves and committed bank facilities per filings."
+    "rcf_financial_covenants": "Supported by cash reserves and committed bank facilities per filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

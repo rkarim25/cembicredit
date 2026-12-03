@@ -193,7 +193,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Initiation \u2014 9M26 Results & 0.59x Leverage",
+      "title": "Initiation — 9M26 Results & 0.59x Leverage",
       "source": "ADNOC Distribution ADX Filings",
       "summary": "Added ADNOC Distribution from benchmark-universe gap list: 9M26 EBITDA AED 4.10bn (+26% YoY), net leverage 0.59x."
     }
@@ -210,7 +210,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -223,7 +224,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -236,7 +238,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -249,7 +252,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -262,7 +266,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -275,7 +280,8 @@
       "net_leverage": 0.7,
       "ebitda": 3860.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -328,6 +334,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity exceeds AED 5.4bn across cash and bank facilities as of 30-Sep-26."
+    "rcf_financial_covenants": "Liquidity exceeds AED 5.4bn across cash and bank facilities as of 30-Sep-26.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

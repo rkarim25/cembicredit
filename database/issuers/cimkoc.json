@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "cimkoc",
-    "name": "\u00c7imko \u00c7imento",
+    "name": "Çimko Çimento",
     "ticker": "CIMKOC",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -21,14 +21,14 @@
     "fcf_2024a": null,
     "net_leverage_2024a": 2.7,
     "financials_currency": "USD",
-    "provenance": "financials rebuilt 26-Nov-26 from \u00c7imko \u00c7imento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)"
+    "provenance": "financials rebuilt 26-Nov-26 from Çimko Çimento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "\u00c7imko \u00c7imento FY24 IAS 29 Real-Terms Financial Disclosures, read 27-Nov-26",
+      "source": "Çimko Çimento FY24 IAS 29 Real-Terms Financial Disclosures, read 27-Nov-26",
       "revenue": 759.0,
       "ebitda": 212.0,
       "calculated_ebitda": 212.0,
@@ -40,15 +40,15 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "\u00c7imko \u00c7imento Investor Filings & Fitch May-26 Affirmation, read 26-Nov-26",
+      "source": "Çimko Çimento Investor Filings & Fitch May-26 Affirmation, read 26-Nov-26",
       "revenue": 712.0,
-      "ebitda": 180.0,
-      "reported_ebitda": 180.0,
-      "ebitda_margin_pct": 25.3,
+      "ebitda": 227.0,
+      "reported_ebitda": 227.0,
+      "ebitda_margin_pct": 31.9,
       "gross_debt": 400.0,
       "net_leverage": 2.5,
       "observations": {
-        "notes": "LTM revenue ~$712m, EBITDA ~$150-180m (Fitch forecasts margin strengthening toward ~29% and gross leverage trending <2.5x from ~2.7x). Issued $300m 10.75% May-30 Eurobond (XS3045389700) in May-25 anchored by IFC/EBRD. FY25 EBITDA expanded to $227m (32% margin) on input hedging and captive aggregate/port logistics."
+        "notes": "FY25 revenue ~$712m and EBITDA expanded to $227m (31.9% margin; Fitch-calculated margin ~31%, up from 27% in FY24; prior LTM est. ~$150-180m) on input hedging and captive aggregate/port logistics; Fitch forecasts margin moderating toward ~27-29% and gross leverage <2.5x from ~2.7x. Issued $300m 10.75% May-30 Eurobond (XS3045389700) in May-25 anchored by IFC/EBRD."
       },
       "calculated_ebitda": 227.0
     }
@@ -60,7 +60,44 @@
     "hard_currency_export_pct": 28.0,
     "avg_domestic_cement_price_usd_t": 73.0,
     "syria_expansion_capex_usd_m": 20.0,
-    "cash_cost_quartile": "Q1 Domestic Low Cost"
+    "cash_cost_quartile": "Q1 Domestic Low Cost",
+    "alt_currency_financials": [
+      {
+        "period": "2Q26",
+        "is_audited": false,
+        "currency": "TRY",
+        "source": "Çimko Çimento 2Q26 / 1H26 Interim Financial Disclosure (21-Sep-26 Research Model)",
+        "revenue": 6629.0,
+        "ebitda": 2066.0,
+        "reported_ebitda": 2066.0,
+        "calculated_ebitda": 2066.0,
+        "fcf": 164.0,
+        "gross_debt": 24073.0,
+        "cash": 4869.0,
+        "net_debt": 19205.0,
+        "net_leverage": 2.3,
+        "ebitda_margin_pct": 31.2,
+        "fcf_conversion_pct": 7.9
+      },
+      {
+        "period": "H126",
+        "is_audited": false,
+        "currency": "TRY",
+        "source": "Çimko Çimento 2Q26 / 1H26 Interim Financial Disclosure (21-Sep-26 Research Model)",
+        "revenue": 10805.0,
+        "ebitda": 2940.0,
+        "reported_ebitda": 2940.0,
+        "calculated_ebitda": 2940.0,
+        "fcf": -404.0,
+        "gross_debt": 24073.0,
+        "cash": 4869.0,
+        "net_debt": 19205.0,
+        "net_leverage": 2.3,
+        "ebitda_margin_pct": 27.2,
+        "fcf_conversion_pct": -13.7
+      }
+    ],
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2026": 0.0,
@@ -69,7 +106,7 @@
     "2029": 0.0,
     "2030_plus": 300.0,
     "total_outstanding_usd_m": 300.0,
-    "source": "\u00c7imko May-25 $300m 10.75% May-30 Eurobond (XS3045389700)."
+    "source": "Çimko May-25 $300m 10.75% May-30 Eurobond (XS3045389700)."
   },
   "recovery_analysis": {
     "distressed_floor_px": 58.0,
@@ -86,14 +123,14 @@
       "sector": "Materials / Cement",
       "topic": "Fitch B+ Stable & $300m 10.75% May-30 Bond Verified",
       "source": "Fitch / Cbonds (May-26)",
-      "note": "LTM rev ~$712m, EBITDA ~$150-180m, leverage ~2.5x; $300m 10.75% May-30 Eurobond ISIN XS3045389700."
+      "note": "FY25 rev ~$712m, EBITDA $227m (31.9% margin; prior LTM est. ~$150-180m), leverage ~2.5x; $300m 10.75% May-30 Eurobond ISIN XS3045389700."
     },
     {
       "issuer_id": "cimkoc",
       "sector": "Materials / Cement",
       "topic": "Fitch May-26 Affirmation",
       "source": "Fitch Ratings (May-26)",
-      "note": "Fitch affirmed \u00c7imko Long-Term IDR at B+ Stable in May 2026, reflecting solid domestic market competitiveness and 2026-2027 financial structure projections."
+      "note": "Fitch affirmed Çimko Long-Term IDR at B+ Stable in May 2026, reflecting solid domestic market competitiveness and 2026-2027 financial structure projections."
     },
     {
       "sector": "Materials / Cement",
@@ -105,19 +142,19 @@
       "sector": "Materials / Cement",
       "topic": "Pricing Power & Syria Moat",
       "source": "J.P. Morgan",
-      "note": "Domestic cement pricing resilient at /t (+11% yoy in USD). Management guiding -60M capex including  to build dedicated export grinding and clinker capacity across the Syrian border."
+      "note": "Domestic cement pricing resilient at $73/t (+11% yoy in USD). Management guiding $50-60M capex including $20M to build dedicated export grinding and clinker capacity across the Syrian border."
     },
     {
       "sector": "Materials / Cement",
       "topic": "Leverage & Relative Value",
       "source": "J.P. Morgan",
-      "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following  post-period dividend and capex ramp. Net debt  against  cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
+      "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following $30M post-period dividend and capex ramp. Net debt $410M against $104M cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
     }
   ],
   "capital_structure_tranches": [
     {
-      "instrument": "\u00c7imko 10.750% Senior Unsecured Eurobond due May 2030",
-      "tranche_name": "\u00c7imko 10.750% Senior Unsecured Eurobond due May 2030",
+      "instrument": "Çimko 10.750% Senior Unsecured Eurobond due May 2030",
+      "tranche_name": "Çimko 10.750% Senior Unsecured Eurobond due May 2030",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 300.0,
@@ -146,29 +183,30 @@
       "Isbank",
       "Akbank"
     ],
-    "rcf_financial_covenants": "Net Debt / EBITDA < 3.5x, Interest Coverage > 3.0x"
+    "rcf_financial_covenants": "Net Debt / EBITDA < 3.5x, Interest Coverage > 3.0x",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": "3.50x maximum consolidated net leverage",
     "interest_coverage_ratio": "3.00x minimum EBITDA / interest coverage",
     "priority_secured_debt_basket": "15% of consolidated total assets",
     "change_of_control_put": "101% investor put upon rating downgrade and change of control",
-    "restricted_payments_basket": "50% of CNI builder basket plus general carveout of ",
-    "cross_default_threshold": ".0M threshold across material indebtedness"
+    "restricted_payments_basket": "50% of CNI builder basket plus general carveout (exact USD cap unverified; requires bond OM)",
+    "cross_default_threshold": "Material indebtedness cross-default threshold (exact USD threshold unverified; requires bond OM)"
   },
   "management_guidance_tracker": [
     {
       "guidance_metric": "FY26 Total Capex Program",
       "metric": "FY26 Total Capex Program",
-      "management_target": ".0M - .0M Total Capex",
-      "previous_target": ".0M baseline only",
+      "management_target": "$50.0M - $60.0M Total Capex",
+      "previous_target": "$30.0M baseline only",
       "revision_status": "REVISED_UP_EXPANSION",
-      "revision_highlight": "Expanded from  baseline to -60M (+67% to +100%) to include  dedicated Syrian export capacity.",
-      "details": "Comprises  baseline sustaining and environmental capex plus up to  for Syrian export grinding and clinker loading capacity near the border to capture premium USD reconstruction demand.",
-      "current_runrate": "2Q26 capex was minimal (<); spending ramps in 2H26.",
+      "revision_highlight": "Expanded from $30M baseline to $50-60M (+67% to +100%) to include $20M dedicated Syrian export capacity.",
+      "details": "Comprises $30M baseline sustaining and environmental capex plus up to $20M for Syrian export grinding and clinker loading capacity near the border to capture premium USD reconstruction demand.",
+      "current_runrate": "2Q26 capex was minimal (<$1M); spending ramps in 2H26.",
       "tracking_status": "On Track",
-      "variance_analysis": "Management actively deploying export capital; cash reserves of  comfortably fund the ramp without external debt.",
-      "forecasting_impact": "Directly anchored into 2026E Capex line at -.0M (midpoint), driving 2026E FCF to .0M.",
+      "variance_analysis": "Management actively deploying export capital; cash reserves of $104M comfortably fund the ramp without external debt.",
+      "forecasting_impact": "Directly anchored into 2026E Capex line at -$55.0M (midpoint), driving 2026E FCF to $30.0M.",
       "last_guided_source": "J.P. Morgan 2Q26 Earnings Review & Management Conference Call",
       "last_verified_period": "2Q26 / 1H26"
     },
@@ -178,27 +216,27 @@
       "management_target": "2.5x - 3.0x Peak Net Leverage",
       "previous_target": "< 2.0x (Historical YE25 1.8x)",
       "revision_status": "REVISED_UP_CYCLICAL",
-      "revision_highlight": "Leverage cresting at 2.5-3.0x by YE26 (up from 1.8x at YE25 and 2.3x in 2Q26) following  post-period dividend and capex ramp.",
+      "revision_highlight": "Leverage cresting at 2.5-3.0x by YE26 (up from 1.8x at YE25 and 2.3x in 2Q26) following $30M post-period dividend and capex ramp.",
       "details": "Includes full lease liabilities and reflects temporary working capital absorption. Guided to crest in late 2026 before deleveraging back towards 2.0x in 2027 as Syrian cash flows ramp.",
-      "current_runrate": "2.3x as of 2Q26 (Net Debt  / TRY 19.2B against cash of  / TRY 4.87B).",
+      "current_runrate": "2.3x as of 2Q26 (Net Debt $410M / TRY 19.2B against cash of $104M / TRY 4.87B).",
       "tracking_status": "On Track",
       "variance_analysis": "Comfortable 50-100 bps headroom below the 3.50x bond incurrence covenant; interest coverage remains solid at >7.0x.",
-      "forecasting_impact": "Enforces 2026E Net Debt forecast bound () and validates desk Overweight carry thesis on CIMKOC 30s.",
+      "forecasting_impact": "Enforces 2026E Net Debt forecast bound ($410.0M) and validates desk Overweight carry thesis on CIMKOC 30s.",
       "last_guided_source": "J.P. Morgan 2Q26 Earnings Review & Management Guidance",
       "last_verified_period": "2Q26"
     },
     {
       "guidance_metric": "Domestic Cement Pricing Corridor",
       "metric": "Domestic Cement Pricing Corridor",
-      "management_target": ">.0 / tonne",
-      "previous_target": ".0 - .0 / tonne",
+      "management_target": ">$70.0 / tonne",
+      "previous_target": "$66.0 - $70.0 / tonne",
       "revision_status": "REVISED_UP_PRICING",
-      "revision_highlight": "Pricing raised above /t following 1H26 print of /t (up +11% YoY from /t in 1H25).",
+      "revision_highlight": "Pricing raised above $70/t following 1H26 print of $73/t (up +11% YoY from $66/t in 1H25).",
       "details": "Southeastern regional supply tightness and rebuilding momentum in earthquake zones provide localized pricing power, insulating margins against raw material inflation.",
-      "current_runrate": ".0 / tonne in 1H26 (vs /t in 1H25 and /t in FY25).",
+      "current_runrate": "$73.0 / tonne in 1H26 (vs $66/t in 1H25 and $67/t in FY25).",
       "tracking_status": "Beating Target",
       "variance_analysis": "Realized pricing +4.3% ahead of initial budget corridor, supporting 31.2% EBITDA margin despite -22% volume unwind.",
-      "forecasting_impact": "Locks in 2026E Revenue floor of .0M and protects EBITDA margin at 31.1%.",
+      "forecasting_impact": "Locks in 2026E Revenue floor of $495.0M and protects EBITDA margin at 31.1%.",
       "last_guided_source": "J.P. Morgan 2Q26 Earnings Review",
       "last_verified_period": "1H26"
     }
@@ -240,7 +278,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -253,7 +292,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -266,7 +306,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -279,7 +320,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -292,7 +334,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -305,7 +348,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -318,7 +362,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -331,7 +376,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -344,7 +390,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -357,7 +404,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -370,7 +418,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -383,7 +432,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -396,7 +446,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -409,7 +460,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -422,7 +474,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -435,7 +488,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -448,7 +502,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -461,7 +516,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -474,7 +530,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -487,7 +544,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -500,7 +558,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -513,7 +572,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -526,7 +586,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -539,7 +600,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -552,7 +614,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -565,7 +628,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -578,7 +642,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -591,7 +656,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -604,7 +670,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -617,7 +684,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -630,7 +698,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -643,7 +712,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -656,7 +726,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -669,7 +740,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -682,7 +754,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -695,7 +768,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -708,7 +782,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -721,7 +796,8 @@
       "net_leverage": 1.8,
       "ebitda": 165.0,
       "fcf": 18.5,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -734,7 +810,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -747,7 +824,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -760,7 +838,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -773,7 +852,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -786,7 +866,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -799,7 +880,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -812,7 +894,8 @@
       "net_leverage": null,
       "ebitda": 212.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "commodity_drivers": {
@@ -835,7 +918,7 @@
       "broker": "J.P. Morgan",
       "analyst": "CEEMEA Corporate Credit Desk",
       "report_date": "2026-09-21",
-      "report_title": "\u00c7imko \u00c7imento (CIMKOC) 2Q26 results: EBITDA -24% yoy to TRY 2,066mn (margin 31.2%); Net leverage rises to 2.3x (YE26E 2.5-3.0x); Broker remains OW CIMKOC 30s",
+      "report_title": "Çimko Çimento (CIMKOC) 2Q26 results: EBITDA -24% yoy to TRY 2,066mn (margin 31.2%); Net leverage rises to 2.3x (YE26E 2.5-3.0x); Broker remains OW CIMKOC 30s",
       "recommendation": "Overweight",
       "target_spread_bps": 350,
       "raw_model": {
@@ -854,7 +937,7 @@
           "net_debt": 410.0
         }
       },
-      "notes": "Overweight CIMKOC 30s offering 8.6% yield at 105 (z+391). Normalisation in earthquake demand and bad weather headwind, but pricing resilient at /t and >7x interest coverage provides robust defensive carry.",
+      "notes": "Overweight CIMKOC 30s offering 8.6% yield at 105 (z+391). Normalisation in earthquake demand and bad weather headwind, but pricing resilient at $73/t and >7x interest coverage provides robust defensive carry.",
       "audited_model": {
         "2026E": {
           "revenue": 495.0,
@@ -898,7 +981,7 @@
       "current_price": 105.0,
       "ytm": 8.6,
       "spread_bp": 391,
-      "summary": "Fitch affirmed \u00c7imko at B+ Stable in May 2026, noting strong margins (~29% target), Adana Port integration, and deleveraging toward <2.5x post its $300m 10.75% May-30 Eurobond (XS3045389700) backed by IFC/EBRD. Credit constraint remains ~90% Turkish domestic market concentration."
+      "summary": "Fitch affirmed Çimko at B+ Stable in May 2026, noting strong margins (~29% target), Adana Port integration, and deleveraging toward <2.5x post its $300m 10.75% May-30 Eurobond (XS3045389700) backed by IFC/EBRD. Credit constraint remains ~90% Turkish domestic market concentration."
     },
     "positives": [
       "Fitch affirmed B+ Stable in May 2026 on solid competitive positioning in southeastern Turkey building materials.",
@@ -912,7 +995,7 @@
     ],
     "background": {
       "business_overview": "Major Turkish cement and ready-mix concrete producer operating integrated clinker plants in southeastern Anatolia (Sanko Holding group).",
-      "asset_perimeter": "Ad\u0131yaman, Kahramanmara\u015f, and Bart\u0131n cement/clinker & grinding facilities.",
+      "asset_perimeter": "Adıyaman, Kahramanmaraş, and Bartın cement/clinker & grinding facilities.",
       "ownership_governance": "Subsidiary of Sanko Holding (private Turkish industrial group)."
     },
     "recent_drivers": [
@@ -929,7 +1012,7 @@
       {
         "date": "2027-03-10",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for \u00c7imko \u00c7imento."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Çimko Çimento."
       }
     ],
     "last_updated": "2026-11-26",
@@ -954,10 +1037,10 @@
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 \u00c7imko \u00c7imento",
-      "source": "financials rebuilt 26-Nov-26 from \u00c7imko \u00c7imento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)",
+      "title": "26-Nov-26 Filings Rebuild — Çimko Çimento",
+      "source": "financials rebuilt 26-Nov-26 from Çimko Çimento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)",
       "status": "Archived / Previous Note Run",
-      "summary": "financials rebuilt 26-Nov-26 from \u00c7imko \u00c7imento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)"
+      "summary": "financials rebuilt 26-Nov-26 from Çimko Çimento Investor Disclosures & Fitch B+ Stable Affirmation (May-26)"
     },
     {
       "date": "2026-11-23",

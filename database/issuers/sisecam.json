@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "sisecam",
-    "name": "\u015ei\u015fecam",
+    "name": "Şişecam",
     "ticker": "SISE",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -20,7 +20,7 @@
     "model_type": "corp",
     "fcf_2024a": -66.2,
     "net_leverage_2024a": 2.18,
-    "provenance": "financials rebuilt 25-Nov-26 from \u015ei\u015fecam FY2025 Audited & 9M 2026 IAS 29 Statements (KAP / Garanti BBVA, Nov-26)",
+    "provenance": "financials rebuilt 25-Nov-26 from Şişecam FY2025 Audited & 9M 2026 IAS 29 Statements (KAP / Garanti BBVA, Nov-26)",
     "financials_currency": "TRY"
   },
   "financials_multi_year": [
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "\u015ei\u015fecam FY2025 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
+      "source": "Şişecam FY2025 Audited Consolidated Financial Statements (KAP), read 25-Nov-26",
       "revenue": 225000.0,
       "net_debt": 133000.0,
       "observations": {
@@ -39,7 +39,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "\u015ei\u015fecam 9M 2026 Financial Statements (KAP / Garanti BBVA Yatirim, Nov-26), read 25-Nov-26",
+      "source": "Şişecam 9M 2026 Financial Statements (KAP / Garanti BBVA Yatirim, Nov-26), read 25-Nov-26",
       "revenue": 195000.0,
       "ebitda": 3470.0,
       "reported_ebitda": 3470.0,
@@ -54,7 +54,8 @@
     "production_capacity_mtpa": 18.4,
     "hard_currency_export_pct": 76.0,
     "cash_cost_quartile": "Q1 Global Low Cost",
-    "expansion_capex_usd_m": 605.0
+    "expansion_capex_usd_m": 605.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 287.8,
@@ -72,19 +73,19 @@
     "recovery_base_pct": 102.0,
     "implied_stress_ev_multiple": 4.2,
     "restructuring_framework": "Turkey Commercial & Bankruptcy Code",
-    "thesis": "\u015ei\u015fecam's credit metrics remained under cyclically severe pressure in 9M26 as weak European flat-glass and global soda-ash pricing compressed Q3 EBITDA (~TRY 3.47bn) and lifted net debt to TRY 149.7bn (from TRY 133bn at YE25). \u0130\u015fbank parentage and US natural soda ash assets mitigate downside. Structural recovery anchored by Turkey materials asset perimeter and SISETR 6.85% 2029 seniority."
+    "thesis": "Şişecam's credit metrics remained under cyclically severe pressure in 9M26 as weak European flat-glass and global soda-ash pricing compressed Q3 EBITDA (~TRY 3.47bn) and lifted net debt to TRY 149.7bn (from TRY 133bn at YE25). İşbank parentage and US natural soda ash assets mitigate downside. Structural recovery anchored by Turkey materials asset perimeter and SISETR 6.85% 2029 seniority."
   },
   "annotations": [
     {
       "issuer_id": "sisecam",
       "sector": "Materials",
       "topic": "9M26 Results: Net Debt Up to TRY 149.7bn on Margin Squeeze",
-      "source": "\u015ei\u015fecam KAP / Garanti (Nov-26)",
+      "source": "Şişecam KAP / Garanti (Nov-26)",
       "note": "9M26 net debt rose to TRY 149.7bn (from TRY 133bn YE25) with compressed Q3 EBITDA (~TRY 3.47bn) on weak soda ash & glass prices."
     },
     {
       "issuer_id": "sisecam",
-      "issuer_name": "\u015ei\u015fecam",
+      "issuer_name": "Şişecam",
       "sector": "Materials",
       "topic": "Global Cost Curve Advantage",
       "source": "Cognitive Credit / CRU Group",
@@ -92,7 +93,7 @@
     },
     {
       "issuer_id": "sisecam",
-      "issuer_name": "\u015ei\u015fecam",
+      "issuer_name": "Şişecam",
       "sector": "Materials",
       "topic": "Hard-Currency Export Share",
       "source": "Audited Financial Statements",
@@ -100,7 +101,7 @@
     },
     {
       "issuer_id": "sisecam",
-      "issuer_name": "\u015ei\u015fecam",
+      "issuer_name": "Şişecam",
       "sector": "Materials",
       "topic": "Strategic Sovereign Resource Moat",
       "source": "Credit Rating Agency Memo",
@@ -110,13 +111,13 @@
       "issuer_id": "sisecam",
       "sector": "Materials",
       "topic": "Q326 Margin Trough (5.2%)",
-      "source": "\u015ei\u015fecam Q3/9M 2026 Release",
+      "source": "Şişecam Q3/9M 2026 Release",
       "note": "Q326 EBITDA plunged 61.2% YoY to TRY 3,466m (5.2% margin); 9M26 EBITDA TRY 13,032m (-38.3% YoY, 6.7% margin) on soda ash & European glass weakness."
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "source_deck": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
+    "reporting_currency": "TRY",
     "management_guidance_targets": {
       "cost_curve_positioning": "First-quartile global cash cost producer ($/boe or $/tonne)",
       "through_cycle_net_leverage": "< 1.5x - 2.0x Net Debt / EBITDA at mid-cycle commodity pricing",
@@ -148,7 +149,9 @@
       "quarterly_operating_highlights": "Robust cash generation with disciplined unit cost containment absorbing inflation",
       "hedging_policy": "Selective hedging on near-term commodity volumes to lock in high-margin operating cash flows",
       "next_earnings_call": "Q2 / Interim Financial Disclosures & Capital Allocation Update"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -221,7 +224,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -253,7 +258,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -262,7 +268,7 @@
       "current_runrate": "$5857.5M (+6.5% YoY)",
       "tracking_status": "On Track",
       "variance_analysis": "Commercial volumes and contract deliveries progressing in line with FY budget.",
-      "last_guided_source": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of $5940.0M (+8.0% YoY growth). With current run-rate at $5857.5M (+6.5% YoY), do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -273,7 +279,7 @@
       "current_runrate": "$1188.0M",
       "tracking_status": "On Track",
       "variance_analysis": "Operating cost discipline and high capacity utilization protecting margin guidance.",
-      "last_guided_source": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of $1210.0M (20.4% margin). Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -284,7 +290,7 @@
       "current_runrate": "2.18x",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Deleveraging on track with 1.57x buffer below covenant limit.",
-      "last_guided_source": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You previously committed to a Net Leverage ceiling of < 3.25x Net Debt / EBITDA. Current actual leverage stands at 2.18x. What specific cash flow generation or debt paydown milestones will be executed before year-end to hit this target?",
       "relevance_to_credit": "Directly dictates credit rating agency downgrade thresholds, bond covenant headroom, and secondary Eurobond spread performance."
@@ -295,7 +301,7 @@
       "current_runrate": "$371.9M committed",
       "tracking_status": "On Track",
       "variance_analysis": "Phased capital deployment self-funded from operating cashflow with zero debt draw.",
-      "last_guided_source": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You guided a maximum capex envelope of $404.2M (Maximum growth and sustaining envelope). Current commitments stand at $371.9M committed. Can any uncommitted growth projects be paused if operating cash flow softens, or is this capex non-discretionary?",
       "relevance_to_credit": "Capex flexibility determines Free Cash Flow preservation during macro down-cycles; non-discretionary capex creates severe liquidity drains."
@@ -306,7 +312,7 @@
       "current_runrate": "35% payout policy maintained",
       "tracking_status": "On Track",
       "variance_analysis": "Dividend fully covered 2.4x by organic Free Cash Flow.",
-      "last_guided_source": "\u015ei\u015fecam FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Şişecam FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 30% - 40% payout of attributable net profit for Annual Dividend Payout Policy. Can you confirm whether current execution at 35% payout policy maintained remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -350,7 +356,8 @@
       "net_leverage": 2.53,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -363,7 +370,8 @@
       "net_leverage": 2.43,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -376,7 +384,8 @@
       "net_leverage": 2.33,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -389,7 +398,8 @@
       "net_leverage": 2.23,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -402,7 +412,8 @@
       "net_leverage": 2.2,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -415,7 +426,8 @@
       "net_leverage": 2.13,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -428,7 +440,8 @@
       "net_leverage": 2.08,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -441,7 +454,8 @@
       "net_leverage": 2.06,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -454,7 +468,8 @@
       "net_leverage": 2.1,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -467,7 +482,8 @@
       "net_leverage": 2.16,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -480,7 +496,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": 550.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -493,7 +510,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -506,7 +524,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -519,7 +538,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -532,7 +552,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -545,7 +566,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -558,7 +580,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -571,7 +594,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -584,7 +608,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -597,7 +622,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -610,7 +636,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -623,7 +650,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -636,7 +664,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -649,7 +678,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -662,7 +692,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -675,7 +706,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -688,7 +720,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -701,7 +734,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -714,7 +748,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -727,7 +762,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -740,7 +776,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -753,7 +790,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -766,7 +804,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -779,7 +818,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -792,7 +832,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -805,7 +846,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -818,7 +860,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -831,7 +874,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -844,7 +888,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -857,7 +902,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -870,7 +916,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -883,7 +930,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -896,7 +944,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -909,7 +958,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -922,7 +972,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -935,7 +986,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -948,7 +1000,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -961,7 +1014,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -974,7 +1028,8 @@
       "net_leverage": 2.18,
       "ebitda": 1100.0,
       "fcf": -66.2,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -987,7 +1042,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1000,7 +1056,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1013,7 +1070,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1026,7 +1084,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1039,7 +1098,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1052,7 +1112,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1065,7 +1126,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1078,7 +1140,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1086,7 +1149,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "\u015ei\u015fecam: Forward Earnings & Refinancing Profile",
+      "report_title": "Şişecam: Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1169,7 +1232,7 @@
   "credit_view": {
     "verdict": {
       "stance": "Underweight / Severe Soda Ash & Glass Margin Contraction (5.2% Q3 Margin)",
-      "summary": "\u015ei\u015fecam's credit metrics remained under cyclically severe pressure in 9M26 as weak European flat-glass and global soda-ash pricing compressed Q3 EBITDA (~TRY 3.47bn) and lifted net debt to TRY 149.7bn (from TRY 133bn at YE25). \u0130\u015fbank parentage and US natural soda ash assets mitigate downside.",
+      "summary": "Şişecam's credit metrics remained under cyclically severe pressure in 9M26 as weak European flat-glass and global soda-ash pricing compressed Q3 EBITDA (~TRY 3.47bn) and lifted net debt to TRY 149.7bn (from TRY 133bn at YE25). İşbank parentage and US natural soda ash assets mitigate downside.",
       "target_price": null,
       "current_price": 99.5,
       "ytm": 6.85,
@@ -1177,7 +1240,7 @@
     },
     "positives": [
       "Global top-tier market position across flat glass, glassware, glass packaging, and natural soda ash (Wyoming).",
-      "Diversified international revenue base (~60% ex-T\u00fcrkiye / export) and strong \u0130\u015fbank parentage.",
+      "Diversified international revenue base (~60% ex-Türkiye / export) and strong İşbank parentage.",
       "Substantial long-term asset backing."
     ],
     "negatives": [
@@ -1188,7 +1251,7 @@
     "background": {
       "business_overview": "Global integrated glass and chemicals group operating across flat glass, glassware, glass packaging, and natural soda ash.",
       "asset_perimeter": "45+ plants across 14 countries including Sisecam Chemicals USA (Wyoming trona/soda ash).",
-      "ownership_governance": "Majority owned by T\u00fcrkiye \u0130\u015f Bankas\u0131 (~51%); BIST-listed (SISE)."
+      "ownership_governance": "Majority owned by Türkiye İş Bankası (~51%); BIST-listed (SISE)."
     },
     "recent_drivers": [
       "9M26 (Nov-26): Net debt rose to TRY 149.7bn (vs TRY 133bn YE25) amid depressed Q3 glass/soda-ash EBITDA.",
@@ -1204,7 +1267,7 @@
       {
         "date": "2027-03-02",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for \u015ei\u015fecam."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Şişecam."
       }
     ],
     "last_updated": "2026-11-25",
@@ -1231,7 +1294,7 @@
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: EBITDA Down 61% YoY in Q3 (5.2% Margin) on Soda Ash Weakness",
-      "source": "\u015ei\u015fecam Q3/9M 2026 Release",
+      "source": "Şişecam Q3/9M 2026 Release",
       "status": "Q3/9M 2026 Credit Update",
       "summary": "9M26 sales TRY 195.4bn (-7.2% YoY), 9M EBITDA TRY 13.03bn (-38.3% YoY, 6.7%), Q3 EBITDA TRY 3.47bn (-61.2% YoY, 5.2% margin)."
     }

@@ -31,7 +31,7 @@
       "source": "MVM Energetika FY2024 Audited IFRS Annual Report & Moody's Nov-26 Review, read 26-Nov-26",
       "net_profit": 323900.0,
       "observations": {
-        "notes": "FY24 profit after tax attributable to owners HUF 323.9bn (~\u20ac825m). In Nov-26 Moody's revised Outlook on Baa2 rating to Stable alongside BBB Fitch / BBB- S&P. FY24 consolidated revenue HUF 4,534bn (-10.7% YoY), EBITDA HUF 825bn (2nd highest in history), total liabilities fell to HUF 3,806bn (from HUF 5,088bn)."
+        "notes": "FY24 profit after tax attributable to owners HUF 323.9bn (~€825m). In Nov-26 Moody's revised Outlook on Baa2 rating to Stable alongside BBB Fitch / BBB- S&P. FY24 consolidated revenue HUF 4,534bn (-10.7% YoY), EBITDA HUF 825bn (2nd highest in history), total liabilities fell to HUF 3,806bn (from HUF 5,088bn)."
       },
       "revenue": 4534000.0,
       "ebitda": 825000.0,
@@ -105,7 +105,7 @@
       "maturity_date": "2027-11-18",
       "seniority": "Senior Unsecured",
       "governing_law": "English",
-      "observation": "\u20ac500m (~$540m) EUR benchmark."
+      "observation": "€500m (~$540m) EUR benchmark."
     }
   ],
   "debt_maturities": {
@@ -145,12 +145,12 @@
     "recent_drivers": [
       "H1 2026 Interim Results: EBITDA rose +9% YoY to HUF 519bn with conservative 1.5x Net Debt/EBITDA (well below 4.5x covenant).",
       "Nov-26: Moody's affirmed Baa2 and revised Outlook to Stable; FY24 NPAT HUF 323.9bn.",
-      "2024A: FY24 profit after tax attributable to owners HUF 323.9bn (~\u20ac825m). In Nov-26 Moody's revised Outlook on Baa2 rating to Stable alongside BBB Fitch / BBB- S&P. FY24 consolidated revenue HUF 4,534bn (-10.7% YoY), EBITDA HUF 825bn (2nd highest in history), total liabilities fell to HUF 3,806bn (from HUF 5,088bn)."
+      "2024A: FY24 profit after tax attributable to owners HUF 323.9bn (~€825m). In Nov-26 Moody's revised Outlook on Baa2 rating to Stable alongside BBB Fitch / BBB- S&P. FY24 consolidated revenue HUF 4,534bn (-10.7% YoY), EBITDA HUF 825bn (2nd highest in history), total liabilities fell to HUF 3,806bn (from HUF 5,088bn)."
     ],
     "catalysts": [
       {
         "date": "2027-04-30",
-        "event": "FY2026 Audited Annual Report & Nov-27 \u20ac500m Refi Prep",
+        "event": "FY2026 Audited Annual Report & Nov-27 €500m Refi Prep",
         "impact": "Quantifies 2026 EBITDA/net debt and 2027 Eurobond refinancing."
       },
       {
@@ -161,7 +161,7 @@
     ],
     "management_questions": [
       {
-        "question": "Provide FY25/H126 consolidated EBITDA and net debt figures plus Nov-27 \u20ac500m refinancing plan.",
+        "question": "Provide FY25/H126 consolidated EBITDA and net debt figures plus Nov-27 €500m refinancing plan.",
         "focus_area": "Financials & Refinancing",
         "relevance": "Next benchmark maturity is Nov-27."
       },
@@ -190,7 +190,7 @@
   ],
   "management_questions": [
     {
-      "question": "Provide FY25/H126 consolidated EBITDA and net debt figures plus Nov-27 \u20ac500m refinancing plan.",
+      "question": "Provide FY25/H126 consolidated EBITDA and net debt figures plus Nov-27 €500m refinancing plan.",
       "focus_area": "Financials & Refinancing",
       "relevance": "Next benchmark maturity is Nov-27."
     },
@@ -234,7 +234,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -247,7 +248,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -260,7 +262,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -273,7 +276,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -286,7 +290,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -299,7 +304,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -312,7 +318,8 @@
       "net_leverage": null,
       "ebitda": 825000.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
@@ -325,7 +332,7 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier \u2014 MVM Group (MVM Energetika Zrt.)",
+      "title": "Initial Filings Dossier — MVM Group (MVM Energetika Zrt.)",
       "source": "financials built 26-Nov-26 from MVM Group FY2024 Audited Annual Report, Moody's Nov-26 Baa2 Stable Action & Eurobond Filings; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
       "summary": "Moody's revised MVM Group's Baa2 outlook to Stable in Nov-26 (joining Fitch BBB and S&P BBB-), recognizing solid cash generation (FY24 NPAT HUF 323.9bn) and sovereign strategic backing across Paks nuclear, grid, and gas supply. Watchpoint remains heavy decarbonization/LNG capex and Nov-27/Jun-28 refinancing."
@@ -381,6 +388,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

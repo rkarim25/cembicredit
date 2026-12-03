@@ -217,7 +217,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Alinma Bank \u2014 Verified Filings & Credit Profile",
+      "title": "Alinma Bank — Verified Filings & Credit Profile",
       "source": "financials built 27-Nov-26 from Alinma Bank FY24/FY25 Annual Reports & 9M26 Tadawul Results; quotes await [BBG]",
       "summary": "9M26 assets SAR 341.4bn, loans SAR 252.7bn, net profit SAR 4,862m; XS3277009877 T2 & XS3310388734 AT1."
     }
@@ -234,7 +234,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -247,7 +248,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -260,7 +262,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -273,7 +276,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -286,7 +290,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -299,12 +304,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "supplementary_data": {
     "npl_coverage_pct": 150.3,
-    "cost_of_risk_bp": 64.0
+    "cost_of_risk_bp": 64.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": {
@@ -346,6 +353,7 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Saudi Central Bank (SAMA) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Saudi Central Bank (SAMA) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
   }
 }

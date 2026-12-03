@@ -16,7 +16,7 @@
     "model_file": "Access_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81c5-834c-f38ad952329f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Access_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-02",
     "model_type": "bank",
     "financials_currency": "NGN",
     "provenance": "financials built 22-Nov-26 from Access Holdings FY2025 audited results and 9M 2026 NGX filings; quotes await [BBG] capture"
@@ -26,35 +26,42 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "NGN",
-      "source": "Access Holdings FY2025 Audited Financial Statements (NGX), read 22-Nov-26",
-      "assets": 51560000.0,
-      "loans": 13340000.0,
-      "deposits": 34560000.0,
-      "nii": 1360000.0,
+      "source": "Access Holdings / Access Bank FY2025 Annual Report & Sep-26 FS Comparative (NGN m)",
+      "assets": 51419714.0,
+      "loans": 13330475.0,
+      "deposits": 34562154.0,
+      "nii": 1387844.0,
       "total_income": 3170000.0,
-      "provisions": 523550.0,
-      "net_profit": 743050.0,
-      "equity": 4330000.0,
+      "provisions": 522811.0,
+      "net_profit": 704133.0,
+      "equity": 4938444.0,
       "observations": {
         "notes": "FY25 assets NGN 51.56tn (+24.2% YoY), loans NGN 13.34tn, deposits NGN 34.56tn (+53.4% YoY), PBT NGN 1.01tn, PAT NGN 743.05bn, equity NGN 4.33tn."
-      }
+      },
+      "total_operating_income": 3065619.0,
+      "car_pct": 20.05,
+      "npl_pct": 2.82,
+      "ldr_pct": 38.6
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "NGN",
-      "source": "Access Holdings 9M 2026 Unaudited Results (NGX), read 22-Nov-26",
-      "assets": 52600000.0,
-      "loans": 14300000.0,
-      "deposits": 36800000.0,
-      "nii": 1290000.0,
-      "provisions": 92900.0,
-      "net_profit": 474200.0,
-      "equity": 4500000.0,
-      "car_pct": 17.4,
+      "source": "Access Bank Unaudited 9M 2026 Consolidated FS Nigeria (NGN m)",
+      "assets": 52247000.0,
+      "loans": 14306711.0,
+      "deposits": 36824325.0,
+      "nii": 1310133.0,
+      "provisions": 90432.0,
+      "net_profit": 467524.0,
+      "equity": 4962903.0,
+      "car_pct": 20.4,
       "observations": {
         "notes": "9M26 PBT NGN 667.4bn (+8.3% YoY), PAT NGN 474.2bn (+5.9% YoY). Impairment charges plunged 73.5% YoY to NGN 92.9bn (CoR 0.9% vs 3.8%). Assets NGN 52.6tn, loans NGN 14.3tn, deposits NGN 36.8tn, equity NGN 4.5tn; CAR ~17.4% (Fitch)."
-      }
+      },
+      "total_operating_income": 1960352.0,
+      "ppop": 734345.0,
+      "ldr_pct": 38.9
     }
   ],
   "capital_structure_tranches": [
@@ -222,7 +229,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -235,7 +243,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -248,7 +257,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -261,7 +271,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -274,7 +285,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -287,7 +299,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -300,7 +313,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -313,7 +327,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -326,7 +341,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -339,7 +355,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -352,7 +369,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "management_guidance_tracker": [
@@ -415,6 +433,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Nigeria (CBN) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Nigeria (CBN) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

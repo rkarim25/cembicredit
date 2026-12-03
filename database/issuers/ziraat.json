@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "ziraat",
-    "name": "Ziraat Bank (T.C. Ziraat Bankas\u0131)",
+    "name": "Ziraat Bank (T.C. Ziraat Bankası)",
     "ticker": "ZIRAAT",
     "country": "Turkey",
     "region": "Turkey",
@@ -116,10 +116,10 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Ziraat became Turkey's first bank to exceed TRY 10.1tn in assets at 9M26, generating TRY 124.5bn net profit with NPLs contained at 2.0% (well below ~3% sector average). 100% T\u00fcrkiye Wealth Fund ownership anchors systemic support, though subsidized agricultural/SME policy lending and sovereign ceiling cap ratings at BB-/Ba3."
+      "summary": "Ziraat became Turkey's first bank to exceed TRY 10.1tn in assets at 9M26, generating TRY 124.5bn net profit with NPLs contained at 2.0% (well below ~3% sector average). 100% Türkiye Wealth Fund ownership anchors systemic support, though subsidized agricultural/SME policy lending and sovereign ceiling cap ratings at BB-/Ba3."
     },
     "positives": [
-      "100% owned by T\u00fcrkiye Wealth Fund (TWF); Turkey's #1 bank by assets (TRY 10.1tn at 9M26).",
+      "100% owned by Türkiye Wealth Fund (TWF); Turkey's #1 bank by assets (TRY 10.1tn at 9M26).",
       "Superior asset quality vs sector (2.0% NPL vs ~3.0% system) and strong 18.6% YE25 CAR.",
       "9M26 net profit of TRY 124.5bn supports internal capital generation."
     ],
@@ -129,9 +129,9 @@
       "Direct linkage to Turkey sovereign credit ceiling, local policy rate cycles, and FX volatility."
     ],
     "background": {
-      "business_overview": "Largest state-owned commercial and agricultural bank in T\u00fcrkiye.",
+      "business_overview": "Largest state-owned commercial and agricultural bank in Türkiye.",
       "asset_perimeter": "Corporate, SME, agricultural, retail, and international banking (Azerbaijan, Bosnia, Uzbekistan, Georgia, Europe).",
-      "ownership_governance": "100% T\u00fcrkiye Wealth Fund (TWF)."
+      "ownership_governance": "100% Türkiye Wealth Fund (TWF)."
     },
     "recent_drivers": [
       "Nov-26 (9M26): Total assets hit TRY 10.1tn, cash loans TRY 5.5tn, NI TRY 124.5bn, NPL 2.0%.",
@@ -147,7 +147,7 @@
       {
         "date": "2027-02-25",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ziraat Bank (T.C. Ziraat Bankas\u0131)."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ziraat Bank (T.C. Ziraat Bankası)."
       }
     ],
     "management_questions": [
@@ -225,7 +225,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -238,7 +239,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -251,7 +253,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -264,7 +267,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -277,7 +281,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -290,7 +295,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -303,7 +309,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -316,13 +323,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "Ziraat Bank (T.C. Ziraat Bankas\u0131) \u2014 Verified Filings & Credit Profile",
+      "title": "Ziraat Bank (T.C. Ziraat Bankası) — Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Ziraat Bank FY2025 Audited & 9M 2026 BRSA/KAP Results (Nov-26); quotes await [BBG]",
       "summary": "First Turkish bank >TRY 10.1tn assets; 9M26 NI TRY 124.5bn, cash loans TRY 5.5tn, NPL 2.0%."
     }
@@ -367,6 +375,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and BDDK (BRSA) Turkey prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and BDDK (BRSA) Turkey prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

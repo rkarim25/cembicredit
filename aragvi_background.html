@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aragvi Holding (Trans-Oil) — Asset Footprint, EV Volatility & Creditor Game Theory | CEMBI</title>
+  <title>Aragvi Holding (Trans-Oil) — Asset Footprint, EV Volatility &amp; Creditor Game Theory | CEMBI</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,18 +20,18 @@
       --bg-main: #f8fafc;
       --bg-card: #ffffff;
       --bg-card-sub: #f8fafc;
-      --bg-hover: #e2e8f0;
-      --border-color: var(--text-muted);
-      --border-highlight: #94a3b8;
+      --bg-hover: #f1f5f9;
+      --border-color: #e2e8f0;
+      --border-highlight: #cbd5e1;
       --text-main: #0f172a;
       --text-muted: #334155;
-      --text-dim: #64748b;
-      --accent-cyan: #0071e3;
-      --accent-emerald: #15803d;
-      --accent-rose: #dc2626;
-      --accent-amber: #b45309;
-      --accent-gold: #b45309;
-      --accent-purple: #7c3aed;
+      --text-dim: #475569;
+      --accent-cyan: #0369a1;
+      --accent-emerald: #166534;
+      --accent-rose: #b91c1c;
+      --accent-amber: #92400e;
+      --accent-gold: #92400e;
+      --accent-purple: #6d28d9;
     }
 
     * {
@@ -42,20 +44,42 @@
       background-color: var(--bg-main);
       color: var(--text-main);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      padding: 12px 18px 40px;
+      padding: 0;
+      margin: 0;
       line-height: 1.4;
       font-size: 12px;
-      overflow-x: hidden;
     }
 
-    /* Top Sticky Navigation Bar */
+    .page-shell {
+      max-width: min(1760px, 100%);
+      margin: 0 auto;
+      padding: 14px 20px 48px;
+    }
+
+    .table-scroll-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .asset-cards-grid > *,
+    [style*="display:grid"] > *,
+    [style*="display: grid"] > * {
+      min-width: 0;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    /* Case Sub-Navigation Bar */
     .sticky-bar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border-color);
+      position: static;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 10px 16px;
       margin-bottom: 14px;
@@ -64,7 +88,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
     }
 
     .brand-section {
@@ -80,6 +104,7 @@
       color: var(--text-main);
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
@@ -92,7 +117,7 @@
 
     .nav-btn {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       color: var(--text-main);
       padding: 5px 11px;
       border-radius: 5px;
@@ -108,22 +133,23 @@
     .nav-btn:hover {
       border-color: var(--accent-cyan);
       color: var(--accent-cyan);
+      background: #f0f9ff;
     }
 
     .nav-btn.gold {
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.4);
+      background: #fef3c7;
+      border-color: #d97706;
       color: var(--accent-gold);
     }
     .nav-btn.gold:hover {
-      background: rgba(251, 191, 36, 0.22);
+      background: #fde68a;
       border-color: var(--accent-gold);
     }
 
     /* Hero Banner */
     .hero-banner {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(11, 17, 32, 0.95) 100%);
-      border: 1px solid var(--border-color);
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      border: 1px solid #cbd5e1;
       border-radius: 10px;
       padding: 18px 20px;
       margin-bottom: 16px;
@@ -132,6 +158,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
     }
 
     .hero-title-wrap h1 {
@@ -140,13 +167,14 @@
       color: var(--text-main);
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 10px;
       letter-spacing: -0.3px;
     }
 
     .ticker-pill {
-      background:#f1f5f9; border:1px solid #cbd5e1;
-      border:1px solid #cbd5e1;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
       padding: 2px 8px;
       border-radius: 4px;
       font-family: 'JetBrains Mono', monospace;
@@ -155,9 +183,9 @@
     }
 
     .badge-rating {
-      background: rgba(245, 158, 11, 0.15);
+      background: #fef3c7;
       color: var(--accent-amber);
-      border: 1px solid rgba(245, 158, 11, 0.4);
+      border: 1px solid #fcd34d;
       padding: 2px 8px;
       border-radius: 4px;
       font-size: 10px;
@@ -181,8 +209,8 @@
     }
 
     .hero-kpi-pill {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 5px;
       padding: 4px 9px;
       font-size: 10.5px;
@@ -195,18 +223,12 @@
     }
 
     /* Cards */
-    .card {
+    .card, .content-card {
       background: var(--bg-card);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 16px;
-    }
-
-    .content-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 8px;
-      padding: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
 
     .card-title, .section-title {
@@ -219,7 +241,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
       padding-bottom: 8px;
     }
 
@@ -239,24 +263,24 @@
 
     .data-table th {
       text-align: left;
-      color: var(--text-muted);
-      font-weight: 600;
+      color: #0f172a;
+      font-weight: 700;
       padding: 8px 10px;
       font-size: 10px;
       text-transform: uppercase;
-      border-bottom: 1px solid var(--border-color);
-      background:#f8fafc; border:1px solid #cbd5e1;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
     }
 
     .data-table td {
       padding: 8px 10px;
-      border-bottom: 1px solid rgba(255,255,255,0.04);
+      border-bottom: 1px solid #e2e8f0;
       vertical-align: top;
       line-height: 1.4;
     }
 
     .data-table tr:hover {
-      background: rgba(255, 255, 255, 0.02);
+      background: #f8fafc;
     }
 
     .mono {
@@ -266,26 +290,29 @@
     /* Asset Grid Cards */
     .asset-cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
       gap: 12px;
     }
 
     .asset-detail-card {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      min-width: 0;
     }
 
     .asset-card-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-bottom: 8px;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid #e2e8f0;
       padding-bottom: 6px;
     }
 
@@ -306,15 +333,15 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--accent-emerald);
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      background: #dcfce7;
+      border: 1px solid #86efac;
       padding: 2px 7px;
       border-radius: 4px;
     }
 
     .in-out-row {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
       font-size: 10.5px;
       margin-bottom: 8px;
@@ -336,7 +363,8 @@
     }
 
     .asset-moat-box {
-      background:#f8fafc;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
       border-left: 3px solid var(--accent-cyan);
       padding: 6px 9px;
       border-radius: 0 4px 4px 0;
@@ -348,7 +376,7 @@
     /* Interactive Engine Controls */
     .controls-wrapper {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px;
       margin-bottom: 12px;
@@ -358,6 +386,8 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-bottom: 6px;
     }
 
@@ -378,7 +408,8 @@
       width: 100%;
       height: 6px;
       border-radius: 3px;
-      background:#f1f5f9; border:1px solid #cbd5e1;
+      background: #e2e8f0;
+      border: 1px solid #cbd5e1;
       outline: none;
       -webkit-appearance: none;
       cursor: pointer;
@@ -391,13 +422,13 @@
       border-radius: 50%;
       background: var(--accent-cyan);
       cursor: pointer;
-      border: 2px solid #0f172a;
-      box-shadow: 0 0 6px rgba(56, 189, 248, 0.6);
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
     }
 
     .quick-pill-btn {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       color: var(--text-muted);
       font-size: 10px;
       font-weight: 600;
@@ -408,23 +439,25 @@
     }
 
     .quick-pill-btn:hover, .quick-pill-btn.active {
-      color: var(--accent-cyan); font-weight: 700;
+      color: var(--accent-cyan);
+      font-weight: 700;
       border-color: var(--accent-cyan);
-      background: rgba(56,189,248,0.15);
+      background: #e0f2fe;
     }
 
     .diagnostics-banner {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
       gap: 8px;
       margin-top: 10px;
     }
 
     .diag-card {
-      background:#f8fafc; border:1px solid #cbd5e1;
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 5px;
       padding: 8px 10px;
+      min-width: 0;
     }
 
     .diag-label {
@@ -451,21 +484,42 @@
     /* Chart Container */
     .chart-box {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px;
       margin-bottom: 12px;
       height: 260px;
       position: relative;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    canvas {
+      max-width: 100% !important;
+    }
+
+    .grid-2col > *, .calc-engine-grid > *, .vol-kpi-grid > *, .diagnostics-banner > * {
+      min-width: 0;
+    }
+
+    @media (max-width: 768px) {
+      .page-shell { padding: 10px 12px 36px; }
+      .grid-2col { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (max-width: 520px) {
+      .in-out-row { grid-template-columns: 1fr; }
     }
   </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+<script src="js/issuers_data.js?v=202612030652"></script>
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script defer src="js/site-header.js?v=202612030652"></script>
 </head>
 <body>
+<main class="page-shell">
 
-  <!-- Top Sticky Bar -->
+  <!-- Case Sub-Navigation Bar -->
   <div class="sticky-bar">
     <div class="brand-section">
       <div class="brand-title">
@@ -476,14 +530,14 @@
         <a href="#asset-blueprint" class="nav-btn">🚢 Asset Inputs &amp; Outputs</a>
         <a href="#ev-volatility" class="nav-btn">📊 EV Volatility Framework</a>
         <a href="#pricing-in-engine" class="nav-btn gold">🎯 "What's Priced In?" Engine</a>
-        <a href="#qualitative-guide" class="nav-btn" style="color:var(--accent-purple); border-color:rgba(192,132,252,0.4);">📘 Qualitative Cents Guide</a>
-        <a href="#creditor-violence" class="nav-btn" style="color:var(--accent-rose); border-color:rgba(244,63,94,0.4);">⚔️ Creditor Violence vs Banks</a>
+        <a href="#qualitative-guide" class="nav-btn" style="color:var(--accent-purple); border-color:#d8b4fe;">📘 Qualitative Cents Guide</a>
+        <a href="#creditor-violence" class="nav-btn" style="color:var(--accent-rose); border-color:#fecaca;">⚔️ Creditor Violence vs Banks</a>
       </div>
     </div>
 
     <div class="nav-links-wrap">
       <a href="aragvi_calculator.html" class="nav-btn gold">⚖️ Restructuring Sandbox</a>
-      <a href="restructuring.html" class="nav-btn" style="background:#fff1f2; color:#e11d48; border-color:#fecdd3; font-weight:700;">⚖️ Restructuring Hub</a>
+      <a href="restructuring.html" class="nav-btn" style="background:#ffe4e6; color:#9f1239; border-color:#fecdd3; font-weight:700;">⚖️ Restructuring Hub</a>
       <a href="company.html?id=aragvi" class="nav-btn">🏛️ Master Dossier</a>
       <a href="index.html" class="nav-btn">← Master Screener</a>
     </div>
@@ -529,8 +583,8 @@
     </div>
 
     <!-- Comparative Asset Matrix Table -->
-    <div style="overflow-x:auto; margin-bottom:16px;">
-      <table class="data-table">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
+      <table class="data-table" style="min-width:700px;">
         <thead>
           <tr>
             <th style="width:16%;">Asset Cluster</th>
@@ -862,22 +916,22 @@
     </div>
 
     <!-- Volatility Drivers Grid -->
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:12px; margin-bottom:14px;">
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:10px 12px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:12px; margin-bottom:14px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-amber); margin-bottom:4px;">🌾 Sunflower Seed Crush Margins</div>
         <div style="font-size:10.5px; color:#334155; line-height:1.45;">
           Crush margin is the spread between raw sunflower seed cost and the combined revenue from refined oil and meal. 
           Historically ranges from $60/MT (stress) to $140/MT (peak), averaging $90/MT across Aragvi's 1.2M MT crushing fleet.
         </div>
       </div>
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:10px 12px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); margin-bottom:4px;">⚓ Danube Export Volume &amp; Tariffs</div>
         <div style="font-size:10.5px; color:#334155; line-height:1.45;">
           Giurgiulești port transshipment fees and storage tariffs generate high-margin cash flow ($30–$40/MT handled). 
           Volume is supported by EU "Solidarity Lanes", ensuring stable throughput even when domestic Moldovan crop yields dip.
         </div>
       </div>
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:10px 12px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:10px 12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-emerald); margin-bottom:4px;">💵 Hard-Currency USD Working Capital</div>
         <div style="font-size:10.5px; color:#334155; line-height:1.45;">
           Pre-Export Finance (PXF) commodity facilities ($186.5M drawn) fund seasonal crop procurement in USD. 
@@ -887,8 +941,8 @@
     </div>
 
     <!-- SOTP Multiple Sensitivity Table -->
-    <div style="overflow-x:auto;">
-      <table class="data-table" style="font-size:10.5px;">
+    <div class="table-scroll-wrap">
+      <table class="data-table" style="font-size:10.5px; min-width:680px;">
         <thead>
           <tr>
             <th>Operational Regime</th>
@@ -903,7 +957,7 @@
           </tr>
         </thead>
         <tbody>
-          <tr style="background:rgba(244, 63, 94, 0.04);">
+          <tr style="background:#fef2f2;">
             <td><strong style="color:var(--accent-rose);">🔴 Drought / Black Sea Blockade</strong></td>
             <td style="text-align:right;" class="mono">$120.0M</td>
             <td style="text-align:right;" class="mono">4.50x</td>
@@ -912,9 +966,9 @@
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-$280.0M</td>
             <td style="text-align:right; font-weight:700;" class="mono">$350.0M</td>
             <td style="text-align:right; font-weight:700; color:var(--accent-amber);" class="mono">88.0%</td>
-            <td style="text-align:center;"><span style="background:rgba(245, 158, 11, 0.2); color:var(--accent-amber); padding:2px 6px; border-radius:3px; font-weight:700;">88.0c</span></td>
+            <td style="text-align:center;"><span style="background:#fef3c7; color:var(--accent-amber); padding:2px 6px; border-radius:3px; font-weight:700;">88.0c</span></td>
           </tr>
-          <tr style="background:rgba(245, 158, 11, 0.04);">
+          <tr style="background:#fffbeb;">
             <td><strong style="color:var(--accent-gold);">🟡 Mid-Cycle Baseline (Current)</strong></td>
             <td style="text-align:right;" class="mono">$180.0M</td>
             <td style="text-align:right;" class="mono">5.74x</td>
@@ -923,9 +977,9 @@
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-$282.6M</td>
             <td style="text-align:right; font-weight:700; color:var(--accent-emerald);" class="mono">$870.4M</td>
             <td style="text-align:right; font-weight:800; color:var(--accent-emerald);" class="mono">219.0%</td>
-            <td style="text-align:center;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:2px 6px; border-radius:3px; font-weight:800;">100.0c Par</span></td>
+            <td style="text-align:center;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:2px 6px; border-radius:3px; font-weight:800;">100.0c Par</span></td>
           </tr>
-          <tr style="background:rgba(16, 185, 129, 0.04);">
+          <tr style="background:#ecfdf5;">
             <td><strong style="color:var(--accent-emerald);">🟢 Peak Agribusiness Cycle</strong></td>
             <td style="text-align:right;" class="mono">$220.0M</td>
             <td style="text-align:right;" class="mono">6.50x</td>
@@ -934,7 +988,7 @@
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-$280.0M</td>
             <td style="text-align:right; font-weight:700; color:var(--accent-cyan);" class="mono">$1,290.0M</td>
             <td style="text-align:right; font-weight:800; color:var(--accent-cyan);" class="mono">324.5%</td>
-            <td style="text-align:center;"><span style="background:rgba(56, 189, 248, 0.2); color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:800;">100.0c Par+</span></td>
+            <td style="text-align:center;"><span style="background:#e0f2fe; color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:800;">100.0c Par+</span></td>
           </tr>
         </tbody>
       </table>
@@ -958,7 +1012,7 @@
 
     <!-- Controls Wrapper -->
     <div class="controls-wrapper">
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:14px;">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:14px;">
         <!-- Control 1: Entry Price -->
         <div>
           <div class="control-label-row">
@@ -967,11 +1021,11 @@
           </div>
           <input type="range" class="styled-slider" id="slider-entry-price" min="50" max="102" step="0.5" value="89.0" oninput="onPriceSliderChange(this.value)">
           <div style="display:flex; gap:6px; margin-top:6px; flex-wrap:wrap;">
-            <button class="quick-pill-btn" onclick="setEntryPrice(55)">55c (Distressed)</button>
-            <button class="quick-pill-btn" onclick="setEntryPrice(75)">75c (Haircut)</button>
-            <button class="quick-pill-btn active" onclick="setEntryPrice(89.0)">89.0c (Current)</button>
-            <button class="quick-pill-btn" onclick="setEntryPrice(95)">95c (Roll Px)</button>
-            <button class="quick-pill-btn" onclick="setEntryPrice(100)">100c (Par)</button>
+            <button class="quick-pill-btn" onclick="setEntryPrice(55, this)">55c (Distressed)</button>
+            <button class="quick-pill-btn" onclick="setEntryPrice(75, this)">75c (Haircut)</button>
+            <button class="quick-pill-btn active" onclick="setEntryPrice(89.0, this)">89.0c (Current)</button>
+            <button class="quick-pill-btn" onclick="setEntryPrice(95, this)">95c (Roll Px)</button>
+            <button class="quick-pill-btn" onclick="setEntryPrice(100, this)">100c (Par)</button>
           </div>
         </div>
 
@@ -1031,7 +1085,7 @@
     </div>
 
     <!-- Charts Row -->
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap:12px; margin-bottom:14px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:12px; margin-bottom:14px;">
       <div>
         <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:6px;">
           📈 Total Return by Exit Scenario (Entry: <span id="chart-entry-px-lbl">89.0c</span>)
@@ -1051,8 +1105,8 @@
     </div>
 
     <!-- Scenario Return Table -->
-    <div style="overflow-x:auto;">
-      <table class="data-table" style="font-size:10.5px;">
+    <div class="table-scroll-wrap">
+      <table class="data-table" style="font-size:10.5px; min-width:650px;">
         <thead>
           <tr>
             <th style="width:26%;">Core Restructuring / Refinancing Scenario</th>
@@ -1087,8 +1141,8 @@
       What Aragvi requires is a consensual <strong>4-year Amend &amp; Extend (A&amp;E)</strong> of its 2026 notes into 2030, matching debt maturity to asset life.
     </div>
 
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:12px;">
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:12px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-emerald); margin-bottom:4px;">✅ Organic Debt Service Capacity</div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           Under normal operations, Aragvi generates $180M EBITDA. Deducting $60M maintenance capex, $48M cash interest, and $25M tax/working capital leaves 
@@ -1096,7 +1150,7 @@
         </p>
       </div>
 
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-amber); margin-bottom:4px;">⚠️ Working Capital Seasonal Swing</div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           During harvest season (July–October), working capital absorbs $80M–$120M in cash to procure sunflower seeds and grain from farmers. 
@@ -1104,7 +1158,7 @@
         </p>
       </div>
 
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); margin-bottom:4px;">🎯 The Optimal A&amp;E Exchange Structure</div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           Exchange existing 12.15% 2026 notes into new 12.50% Senior Secured Notes due July 2030, sweetened with first-lien mortgages over the 
@@ -1123,18 +1177,18 @@
       <span class="sub">Concrete Operational Triggers, Multiple Assumptions &amp; Recovery Bands</span>
     </div>
 
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:14px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:14px;">
       <!-- Bear Scenario -->
-      <div id="scenario-bear" style="background:rgba(244, 63, 94, 0.05); border:1px solid rgba(244, 63, 94, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-bear" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-rose); text-transform:uppercase;">🔴 Bear: War Escalation &amp; Port Disruption</span>
-          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); background:rgba(244,63,94,0.15); padding:2px 6px; border-radius:3px;">65c–75c Recovery</span>
+          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); background:#fee2e2; border:1px solid #fecaca; padding:2px 6px; border-radius:3px;">65c–75c Recovery</span>
         </div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           Regional war spills into Danube shipping fairway; Russian drone strikes damage nearby Danube port facilities; shipping insurance spikes; 
           trade finance banks freeze seasonal PXF lines.
         </p>
-        <ul style="font-size:10px; color:#475569; line-height:1.5; margin-left:14px;">
+        <ul style="font-size:10px; color:#334155; line-height:1.5; margin-left:14px;">
           <li><strong>EBITDA:</strong> Drops to $120.0M due to grain export bottlenecks and high freight charges.</li>
           <li><strong>Valuation Multiple:</strong> Compresses to 4.50x EV ($540M operational EV).</li>
           <li><strong>Distributable Value:</strong> $350.0M after $280M priority debt &amp; fees.</li>
@@ -1143,16 +1197,16 @@
       </div>
 
       <!-- Base Scenario -->
-      <div id="scenario-base" style="background:rgba(245, 158, 11, 0.05); border:1px solid rgba(245, 158, 11, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-base" style="background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-gold); text-transform:uppercase;">🟡 Base: Consensual 4Y A&amp;E Rollover</span>
-          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); background:rgba(245,158,11,0.15); padding:2px 6px; border-radius:3px;">95c–98c Fair Value</span>
+          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); background:#fef3c7; border:1px solid #fcd34d; padding:2px 6px; border-radius:3px;">95c–98c Fair Value</span>
         </div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           Danube navigation remains stable under EU "Solidarity Lanes"; EBRD and commercial banks maintain bilateral PXF facilities; 
           consensual 4-year maturity extension executed with zero principal haircut.
         </p>
-        <ul style="font-size:10px; color:#475569; line-height:1.5; margin-left:14px;">
+        <ul style="font-size:10px; color:#334155; line-height:1.5; margin-left:14px;">
           <li><strong>EBITDA:</strong> Steady at $180.0M baseline across crushing, port, and silos.</li>
           <li><strong>Valuation Multiple:</strong> 5.74x SOTP weighted multiple ($1,033M operational EV).</li>
           <li><strong>Senior Coverage:</strong> 219.0% asset coverage ($870.4M net distributable value).</li>
@@ -1161,16 +1215,16 @@
       </div>
 
       <!-- Bull Scenario -->
-      <div id="scenario-bull" style="background:rgba(56, 189, 248, 0.05); border:1px solid rgba(56, 189, 248, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-bull" style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase;">🟢 Bull: EU Accession &amp; Strategic Stake</span>
-          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-cyan); background:rgba(56,189,248,0.15); padding:2px 6px; border-radius:3px;">100c–105c Full Par+</span>
+          <span style="font-size:10.5px; font-weight:800; font-family:'JetBrains Mono',monospace; color:var(--accent-cyan); background:#e0f2fe; border:1px solid #bae6fd; padding:2px 6px; border-radius:3px;">100c–105c Full Par+</span>
         </div>
         <p style="font-size:10.5px; color:#334155; line-height:1.5;">
           Moldova EU accession negotiations accelerate; global grain major (ADM, Bunge, Cargill) acquires 25%+ strategic equity stake; 
           notes called early at make-whole / par tender.
         </p>
-        <ul style="font-size:10px; color:#475569; line-height:1.5; margin-left:14px;">
+        <ul style="font-size:10px; color:#334155; line-height:1.5; margin-left:14px;">
           <li><strong>EBITDA:</strong> Expands to $220.0M on bumper harvest and widening European crush spreads.</li>
           <li><strong>Valuation Multiple:</strong> Re-rates to 6.50x EV ($1,430M operational EV).</li>
           <li><strong>Senior Coverage:</strong> 324.5% coverage; $100M+ strategic equity injection.</li>
@@ -1200,8 +1254,8 @@
     </div>
 
     <!-- The 4 Cents Dimensions Deep Dive Table -->
-    <div style="overflow-x:auto; margin-bottom:16px;">
-      <table class="data-table" style="font-size:11px;">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
+      <table class="data-table" style="font-size:11px; min-width:650px;">
         <thead>
           <tr>
             <th style="width:22%;">Qualitative Risk Dimension</th>
@@ -1273,16 +1327,16 @@
     </div>
 
     <!-- Mathematical Mechanics -->
-    <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:8px; padding:14px; margin-bottom:16px;">
+    <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:8px; padding:14px; margin-bottom:16px;">
       <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:8px;">
         ⚙️ The Mathematical Synthesis: From Qualitative Cents to Secondary Pricing Bands
       </div>
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:14px; font-size:11px; line-height:1.5;">
+      <div class="grid-2col" style="font-size:11px; line-height:1.5;">
         <div>
           <p style="color:#334155; margin-bottom:8px;">
             The engine sums the 4 qualitative sliders into a single <strong>Net Qualitative Adjustment (&Delta;<sub>qual</sub>)</strong>:
           </p>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:8px 12px; font-family:'JetBrains Mono',monospace; font-size:11px; color:#fbbf24; margin-bottom:8px;">
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:8px 12px; font-family:'JetBrains Mono',monospace; font-size:11px; color:#0f2942; font-weight:700; margin-bottom:8px;">
             &Delta;<sub>qual</sub> = &Delta;<sub>PXF</sub> + &Delta;<sub>Sovereign</sub> + &Delta;<sub>Shipping</sub> + &Delta;<sub>Governance</sub>
           </div>
           <p style="color:var(--text-muted); font-size:10.5px;">
@@ -1333,19 +1387,19 @@
     </div>
 
     <!-- 3-Column Comparative Architecture -->
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:14px; margin-bottom:16px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:14px; margin-bottom:16px;">
       
       <!-- COLUMN 1: CAPITAL STACK HIERARCHY -->
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:8px; padding:14px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; border-bottom:1px solid #1e293b; padding-bottom:6px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:8px; padding:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; border-bottom:1px solid #cbd5e1; padding-bottom:6px;">
           <span style="font-size:11.5px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase;">
             1. Capital Stack Hierarchy
           </span>
-          <span style="font-size:9.5px; background:rgba(56,189,248,0.15); color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:700;">
+          <span style="font-size:9.5px; background:#e0f2fe; color:var(--accent-cyan); border:1px solid #bae6fd; padding:2px 6px; border-radius:3px; font-weight:700;">
             STRUCTURAL PRIORITY
           </span>
         </div>
-        <p style="font-size:10.5px; color:#475569; line-height:1.5; margin-bottom:8px;">
+        <p style="font-size:10.5px; color:#334155; line-height:1.5; margin-bottom:8px;">
           HoldCo Eurobond investors are structurally subordinated to $267.6M of operating priority debt:
         </p>
         <ul style="font-size:10px; color:#334155; line-height:1.6; margin-left:14px; display:flex; flex-direction:column; gap:4px;">
@@ -1369,16 +1423,16 @@
       </div>
 
       <!-- COLUMN 2: PLAYBOOK FOR CREDITOR VIOLENCE -->
-      <div style="background:rgba(244,63,94,0.03); border:1px solid rgba(244,63,94,0.3); border-radius:8px; padding:14px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; border-bottom:1px solid rgba(244,63,94,0.2); padding-bottom:6px;">
+      <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; border-bottom:1px solid #fecaca; padding-bottom:6px;">
           <span style="font-size:11.5px; font-weight:800; color:var(--accent-rose); text-transform:uppercase;">
             2. Potential Creditor Violence
           </span>
-          <span style="font-size:9.5px; background:rgba(244,63,94,0.15); color:var(--accent-rose); padding:2px 6px; border-radius:3px; font-weight:700;">
+          <span style="font-size:9.5px; background:#fee2e2; color:var(--accent-rose); border:1px solid #fecaca; padding:2px 6px; border-radius:3px; font-weight:700;">
             DOWNGRADE THREATS
           </span>
         </div>
-        <p style="font-size:10.5px; color:#475569; line-height:1.5; margin-bottom:8px;">
+        <p style="font-size:10.5px; color:#334155; line-height:1.5; margin-bottom:8px;">
           How secured commodity lenders could aggressively pressure HoldCo Eurobond holders:
         </p>
         <ul style="font-size:10px; color:#334155; line-height:1.6; margin-left:14px; display:flex; flex-direction:column; gap:4px;">
@@ -1398,16 +1452,16 @@
       </div>
 
       <!-- COLUMN 3: GAME THEORY OF COOPERATION -->
-      <div style="background:rgba(16,185,129,0.03); border:1px solid rgba(16,185,129,0.3); border-radius:8px; padding:14px;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; border-bottom:1px solid rgba(16,185,129,0.2); padding-bottom:6px;">
+      <div style="background:#ecfdf5; border:1px solid #86efac; border-radius:8px; padding:14px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px; border-bottom:1px solid #86efac; padding-bottom:6px;">
           <span style="font-size:11.5px; font-weight:800; color:var(--accent-emerald); text-transform:uppercase;">
             3. Why Banks Choose Cooperation
           </span>
-          <span style="font-size:9.5px; background:rgba(16,185,129,0.15); color:var(--accent-emerald); padding:2px 6px; border-radius:3px; font-weight:700;">
+          <span style="font-size:9.5px; background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; padding:2px 6px; border-radius:3px; font-weight:700;">
             DOMINANT STRATEGY
           </span>
         </div>
-        <p style="font-size:10.5px; color:#475569; line-height:1.5; margin-bottom:8px;">
+        <p style="font-size:10.5px; color:#334155; line-height:1.5; margin-bottom:8px;">
           Four systemic forces compel commercial banks and DFIs to support a consensual maturity extension:
         </p>
         <ul style="font-size:10px; color:#334155; line-height:1.6; margin-left:14px; display:flex; flex-direction:column; gap:4px;">
@@ -1433,7 +1487,7 @@
     </div>
 
     <!-- Quantitative Cents Matrix of Creditor Dynamics -->
-    <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:8px; padding:14px; margin-bottom:14px;">
+    <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:8px; padding:14px; margin-bottom:14px;">
       <div style="font-size:11px; font-weight:800; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
         📊 Quantitative Cents Attribution Matrix: Translating Bank Dynamics into Secondary Bond Pricing
       </div>
@@ -1441,80 +1495,82 @@
         The desk models the net effect of creditor dynamics directly in cents per dollar of claim across Core Scenarios:
       </p>
 
-      <table class="data-table" style="font-size:10.5px;">
-        <thead>
-          <tr>
-            <th style="width:25%;">Risk Factor / Negotiation Lever</th>
-            <th style="width:15%; text-align:center;">🔴 Bear Case (Hostile)</th>
-            <th style="width:15%; text-align:center;">🟡 Base Case (Consensual A&amp;E)</th>
-            <th style="width:15%; text-align:center;">🟢 Bull Case (Strategic Recap)</th>
-            <th style="width:30%;">Bank Syndicate Interaction &amp; Transmission Channel</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>
-              <strong style="color:#0f172a; font-weight:700;">PXF Bank Cooperation vs Liquidity Freeze</strong><br>
-              <span style="color:var(--text-dim); font-size:9.5px;">Revolving Commodity Credit Lines</span>
-            </td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-4.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-1.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.5c</td>
-            <td>
-              In Bear, trade finance banks freeze $186.5M lines. In Base, banks consent to facility renewals upon bond maturity extension. In Bull, expanded $250M syndicated facility.
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <strong style="color:#0f172a; font-weight:700;">Structural Priming &amp; Asset Pledges</strong><br>
-              <span style="color:var(--text-dim); font-size:9.5px;">Țăndărei Romania &amp; Swiss Trading Arm</span>
-            </td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-3.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-0.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.0c</td>
-            <td>
-              In Bear, commercial banks take first liens over Țăndărei EU plant. In Base, Țăndărei is shared as credit enhancement for extended bonds. In Bull, clean balance sheet.
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <strong style="color:#0f172a; font-weight:700;">Danube &amp; Regional War Risk Transmission</strong><br>
-              <span style="color:var(--text-dim); font-size:9.5px;">Shipping Insurance &amp; Port Access</span>
-            </td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-4.0c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-1.0c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.5c</td>
-            <td>
-              In Bear, drone threats shut Giurgiulești for months. In Base, EU naval corridor guarantees navigation. In Bull, full peacetime Black Sea normalisation.
-            </td>
-          </tr>
-          <tr>
-            <td>
-              <strong style="color:#0f172a; font-weight:700;">Sponsor &amp; Strategic Equity Injection</strong><br>
-              <span style="color:var(--text-dim); font-size:9.5px;">Vaja Jhashi / Western Agribusiness Partner</span>
-            </td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-3.0c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-0.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+3.0c</td>
-            <td>
-              In Bear, sponsor resists equity dilution. In Base, sponsor commits $20M liquidity buffer. In Bull, global grain major injects $75M+ fresh equity.
-            </td>
-          </tr>
-          <tr style="background:rgba(255,255,255,0.03); border-top:1px solid #334155; font-weight:700;">
-            <td style="color:#0f172a;">NET QUALITATIVE ADJUSTMENT</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-size:12px;">-15.0c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); font-size:12px;">-3.5c</td>
-            <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-size:12px;">+7.0c</td>
-            <td style="font-family:'JetBrains Mono',monospace; color:var(--accent-cyan);">
-              Applied directly to Fundamental Par Asset Coverage (100.0c)
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll-wrap">
+        <table class="data-table" style="font-size:10.5px; min-width:650px;">
+          <thead>
+            <tr>
+              <th style="width:25%;">Risk Factor / Negotiation Lever</th>
+              <th style="width:15%; text-align:center;">🔴 Bear Case (Hostile)</th>
+              <th style="width:15%; text-align:center;">🟡 Base Case (Consensual A&amp;E)</th>
+              <th style="width:15%; text-align:center;">🟢 Bull Case (Strategic Recap)</th>
+              <th style="width:30%;">Bank Syndicate Interaction &amp; Transmission Channel</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong style="color:#0f172a; font-weight:700;">PXF Bank Cooperation vs Liquidity Freeze</strong><br>
+                <span style="color:var(--text-dim); font-size:9.5px;">Revolving Commodity Credit Lines</span>
+              </td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-4.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-1.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.5c</td>
+              <td>
+                In Bear, trade finance banks freeze $186.5M lines. In Base, banks consent to facility renewals upon bond maturity extension. In Bull, expanded $250M syndicated facility.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong style="color:#0f172a; font-weight:700;">Structural Priming &amp; Asset Pledges</strong><br>
+                <span style="color:var(--text-dim); font-size:9.5px;">Țăndărei Romania &amp; Swiss Trading Arm</span>
+              </td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-3.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-0.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.0c</td>
+              <td>
+                In Bear, commercial banks take first liens over Țăndărei EU plant. In Base, Țăndărei is shared as credit enhancement for extended bonds. In Bull, clean balance sheet.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong style="color:#0f172a; font-weight:700;">Danube &amp; Regional War Risk Transmission</strong><br>
+                <span style="color:var(--text-dim); font-size:9.5px;">Shipping Insurance &amp; Port Access</span>
+              </td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-4.0c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-1.0c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+1.5c</td>
+              <td>
+                In Bear, drone threats shut Giurgiulești for months. In Base, EU naval corridor guarantees navigation. In Bull, full peacetime Black Sea normalisation.
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <strong style="color:#0f172a; font-weight:700;">Sponsor &amp; Strategic Equity Injection</strong><br>
+                <span style="color:var(--text-dim); font-size:9.5px;">Vaja Jhashi / Western Agribusiness Partner</span>
+              </td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-3.0c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-weight:700;">-0.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700;">+3.0c</td>
+              <td>
+                In Bear, sponsor resists equity dilution. In Base, sponsor commits $20M liquidity buffer. In Bull, global grain major injects $75M+ fresh equity.
+              </td>
+            </tr>
+            <tr style="background:#f8fafc; border-top:2px solid #cbd5e1; font-weight:700;">
+              <td style="color:#0f172a;">NET QUALITATIVE ADJUSTMENT</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-rose); font-size:12px;">-15.0c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); font-size:12px;">-3.5c</td>
+              <td style="text-align:center; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-size:12px;">+7.0c</td>
+              <td style="font-family:'JetBrains Mono',monospace; color:var(--accent-cyan);">
+                Applied directly to Fundamental Par Asset Coverage (100.0c)
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <!-- Final Institutional Trading Synthesis -->
-    <div style="background:rgba(16,185,129,0.08); border:1px solid rgba(16,185,129,0.3); border-radius:6px; padding:12px 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+    <div style="background:#ecfdf5; border:1px solid #86efac; border-radius:6px; padding:12px 14px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
       <div>
         <div style="font-size:11.5px; font-weight:800; color:var(--accent-emerald); text-transform:uppercase; margin-bottom:3px;">
           ⚖️ Desk Strategic Takeaway on Bank Cooperation
@@ -1532,6 +1588,7 @@
     </div>
 
   </div>
+</main>
 
   <script>
     // Scenario definitions for Aragvi Holding
@@ -1541,35 +1598,40 @@
         name: "1. War Escalation / Danube Interruption",
         desc: "Regional conflict halts Danube port exports; PXF lines frozen; 45% debt cramdown.",
         exitPx: 55.0,
-        color: "#f43f5e"
+        color: "#dc2626",
+        textColor: "#b91c1c"
       },
       {
         id: "pxf_squeeze",
         name: "2. PXF Squeeze / 20% Haircut",
         desc: "Trade finance banks demand debt cut in exchange for seasonal working capital roll.",
         exitPx: 75.0,
-        color: "#f59e0b"
+        color: "#d97706",
+        textColor: "#b45309"
       },
       {
         id: "defensive_extend",
         name: "3. Defensive 3Y Amend & Extend",
         desc: "3-year maturity extension at unchanged 12.15% coupon; secondary trades at liquidity discount.",
         exitPx: 88.0,
-        color: "#fbbf24"
+        color: "#b45309",
+        textColor: "#92400e"
       },
       {
         id: "base_case_par",
         name: "4. Base Case: Consensual 4Y A&E Roll",
         desc: "Consensual 4Y maturity extension to 2030 at 12.50% coupon; paper trades at 97.0c fair value.",
         exitPx: 97.0,
-        color: "#10b981"
+        color: "#15803d",
+        textColor: "#166534"
       },
       {
         id: "eu_accession",
         name: "5. EU Accession / Strategic Stake",
         desc: "Global grain major buys 25%+ stake; notes redeemed at full 102.5c par tender call.",
         exitPx: 102.5,
-        color: "#38bdf8"
+        color: "#0369a1",
+        textColor: "#0369a1"
       }
     ];
 
@@ -1585,10 +1647,10 @@
       recalcPricingEngine();
     }
 
-    function setEntryPrice(px) {
+    function setEntryPrice(px, btnEl) {
       document.querySelectorAll(".quick-pill-btn").forEach(b => b.classList.remove("active"));
-      if (event && event.target) {
-        event.target.classList.add("active");
+      if (btnEl) {
+        btnEl.classList.add("active");
       }
       document.getElementById("slider-entry-price").value = px;
       onPriceSliderChange(px);
@@ -1681,11 +1743,11 @@
 
         let badge = "";
         if (totalReturnPct > 15.0) {
-          badge = '<span style="background:rgba(16,185,129,0.15); color:var(--accent-emerald); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">STRONG BUY</span>';
+          badge = '<span style="background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">STRONG BUY</span>';
         } else if (totalReturnPct >= 0.0) {
-          badge = '<span style="background:rgba(245,158,11,0.15); color:var(--accent-amber); border:1px solid rgba(245,158,11,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">ACCUMULATE</span>';
+          badge = '<span style="background:#fef3c7; color:var(--accent-amber); border:1px solid #fcd34d; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">ACCUMULATE</span>';
         } else {
-          badge = '<span style="background:rgba(244,63,94,0.15); color:var(--accent-rose); border:1px solid rgba(244,63,94,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">AVOID / RISK</span>';
+          badge = '<span style="background:#fee2e2; color:var(--accent-rose); border:1px solid #fecaca; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">AVOID / RISK</span>';
         }
 
         return {
@@ -1703,18 +1765,18 @@
       tbody.innerHTML = tableData.map(td => `
         <tr>
           <td>
-            <strong style="color:${td.color};">${td.name}</strong><br>
+            <strong style="color:${td.textColor};">${td.name}</strong><br>
             <span style="font-size:10px; color:var(--text-dim);">${td.desc}</span>
           </td>
           <td style="text-align:right; font-weight:700; color:#0f172a;" class="mono">${td.exitPx.toFixed(1)}c</td>
           <td style="text-align:right;" class="mono">$${Math.round(td.proceeds).toLocaleString()}</td>
           <td style="text-align:right; font-weight:700; color:${td.profit >= 0 ? 'var(--accent-emerald)' : 'var(--accent-rose)'};" class="mono">
-            ${td.profit >= 0 ? '+' : ''}$${Math.round(td.profit).toLocaleString()}
+            ${Math.round(td.profit) < 0 ? '-' : '+'}$${Math.abs(Math.round(td.profit)).toLocaleString()}
           </td>
           <td style="text-align:right; font-weight:800; font-size:12px; color:${td.totalReturnPct >= 0 ? 'var(--accent-emerald)' : 'var(--accent-rose)'};" class="mono">
             ${td.totalReturnPct >= 0 ? '+' : ''}${td.totalReturnPct.toFixed(1)}%
           </td>
-          <td style="text-align:right; font-weight:700; color:${td.irrPct >= 0 ? '#38bdf8' : 'var(--accent-rose)'};" class="mono">
+          <td style="text-align:right; font-weight:700; color:${td.irrPct >= 0 ? 'var(--accent-cyan)' : 'var(--accent-rose)'};" class="mono">
             ${td.irrPct >= 0 ? '+' : ''}${td.irrPct.toFixed(1)}%
           </td>
           <td style="text-align:center;">${td.badge}</td>
@@ -1757,15 +1819,15 @@
           },
           scales: {
             y: {
-              grid: { color: 'rgba(255,255,255,0.05)' },
+              grid: { color: 'rgba(15, 23, 42, 0.08)' },
               ticks: {
-                color: '#94a3b8',
+                color: '#334155',
                 callback: function(val) { return val + '%'; }
               }
             },
             x: {
               grid: { display: false },
-              ticks: { color: '#cbd5e1', font: { size: 9.5 } }
+              ticks: { color: '#334155', font: { size: 9.5 } }
             }
           }
         }
@@ -1783,8 +1845,8 @@
             {
               label: 'Par Refinance (100c)',
               data: testPrices.map(p => (((100 + (100 * 0.1215 * 1.0)) - p) / p) * 100),
-              borderColor: '#10b981',
-              backgroundColor: 'rgba(16,185,129,0.1)',
+              borderColor: '#166534',
+              backgroundColor: 'rgba(22,101,52,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -1792,8 +1854,8 @@
             {
               label: 'Base 4Y A&E (97c)',
               data: testPrices.map(p => (((97 + (100 * 0.1215 * 1.0)) - p) / p) * 100),
-              borderColor: '#38bdf8',
-              backgroundColor: 'rgba(56,189,248,0.1)',
+              borderColor: '#0369a1',
+              backgroundColor: 'rgba(3,105,161,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -1801,8 +1863,8 @@
             {
               label: 'Defensive Extend (88c)',
               data: testPrices.map(p => (((88 + (100 * 0.1215 * 1.0)) - p) / p) * 100),
-              borderColor: '#fbbf24',
-              backgroundColor: 'rgba(251,191,36,0.1)',
+              borderColor: '#92400e',
+              backgroundColor: 'rgba(146,64,14,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -1810,8 +1872,8 @@
             {
               label: 'PXF Squeeze (75c)',
               data: testPrices.map(p => (((75 + (100 * 0.06 * 1.0)) - p) / p) * 100),
-              borderColor: '#f59e0b',
-              backgroundColor: 'rgba(245,158,11,0.1)',
+              borderColor: '#d97706',
+              backgroundColor: 'rgba(217,119,6,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -1819,8 +1881,8 @@
             {
               label: 'War Cramdown (55c)',
               data: testPrices.map(p => ((55 - p) / p) * 100),
-              borderColor: '#f43f5e',
-              backgroundColor: 'rgba(244,63,94,0.1)',
+              borderColor: '#b91c1c',
+              backgroundColor: 'rgba(185,28,28,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -1832,7 +1894,7 @@
           maintainAspectRatio: false,
           plugins: {
             legend: {
-              labels: { color: '#94a3b8', font: { size: 9.5 } }
+              labels: { color: '#334155', font: { size: 9.5 } }
             },
             tooltip: {
               callbacks: {
@@ -1844,15 +1906,15 @@
           },
           scales: {
             y: {
-              grid: { color: 'rgba(255,255,255,0.05)' },
+              grid: { color: 'rgba(15, 23, 42, 0.08)' },
               ticks: {
-                color: '#94a3b8',
+                color: '#334155',
                 callback: function(val) { return val + '%'; }
               }
             },
             x: {
-              grid: { color: 'rgba(255,255,255,0.03)' },
-              ticks: { color: '#cbd5e1', font: { size: 9.5 } }
+              grid: { color: 'rgba(15, 23, 42, 0.06)' },
+              ticks: { color: '#334155', font: { size: 9.5 } }
             }
           }
         }

@@ -90,7 +90,7 @@
     "2029": 0.0,
     "2030_plus": 1334.0,
     "total_outstanding_usd_m": 1334.0,
-    "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
+    "source": "Jul-26 €1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
     "last_updated": "2026-11-29",
@@ -100,7 +100,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated."
+      "summary": "Naftogaz completed a landmark July 2026 restructuring of its €1.2bn Kondor Finance Eurobonds (>90% consent), pushing €695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated."
     },
     "positives": [
       "Jul-26 Eurobond restructuring cleared all principal maturities until Jan-2032 / Jan-2033.",
@@ -118,7 +118,7 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
-      "Jul-26: Closed \u20ac1.2bn Kondor Finance Eurobond restructuring extending XS2027394233 to Jan-32 and XS2027393938 to Jan-33 at 8.95%.",
+      "Jul-26: Closed €1.2bn Kondor Finance Eurobond restructuring extending XS2027394233 to Jan-32 and XS2027393938 to Jan-33 at 8.95%.",
       "2024A: FY24 rev UAH 256.36bn, NI UAH 37.9bn.",
       "2025A: FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; restructured UAH 2.9bn domestic loans to 2026-2029."
     ],
@@ -184,16 +184,16 @@
     {
       "issuer_id": "naftogaz",
       "sector": "Energy",
-      "topic": "Nov-26 Fitch CC Affirmation Post-\u20ac1.2bn Restructuring",
+      "topic": "Nov-26 Fitch CC Affirmation Post-€1.2bn Restructuring",
       "source": "Fitch / Interfax (Nov-26)",
-      "note": "Fitch maintains CC IDR reflecting infrastructure attack risks and gas import funding needs despite \u20ac1.2bn 2032/33 Eurobond restructuring."
+      "note": "Fitch maintains CC IDR reflecting infrastructure attack risks and gas import funding needs despite €1.2bn 2032/33 Eurobond restructuring."
     },
     {
       "issuer_id": "naftogaz",
       "sector": "Energy",
-      "topic": "Jul-26 \u20ac1.2bn Eurobond Restructuring Closed",
+      "topic": "Jul-26 €1.2bn Eurobond Restructuring Closed",
       "source": "Naftogaz / FinPoint (Jul-26)",
-      "note": "Extended \u20ac695m to Jan-32 and $584m to Jan-33 at 8.95% coupon; FY25 rev UAH 270.91bn, NI UAH 5.83bn."
+      "note": "Extended €695m to Jan-32 and $584m to Jan-33 at 8.95% coupon; FY25 rev UAH 270.91bn, NI UAH 5.83bn."
     }
   ],
   "next_earnings_release": {
@@ -216,7 +216,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -229,7 +230,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -242,7 +244,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -255,7 +258,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -268,7 +272,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -281,7 +286,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -294,7 +300,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -307,7 +314,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -317,7 +325,7 @@
     "recovery_base_pct": 68.0,
     "implied_stress_ev_multiple": 3.5,
     "restructuring_framework": "English Law / Ukraine Sovereign-Quasi",
-    "thesis": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
+    "thesis": "Naftogaz completed a landmark July 2026 restructuring of its €1.2bn Kondor Finance Eurobonds (>90% consent), pushing €695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
   },
   "historical_notes": [
     {
@@ -328,9 +336,9 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Naftogaz of Ukraine \u2014 Verified Filings & Credit Profile",
+      "title": "Naftogaz of Ukraine — Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Naftogaz FY2025 Audited Financials & Jul-26 Eurobond Restructuring Notice; quotes await [BBG]",
-      "summary": "Fitch maintains CC IDR reflecting infrastructure attack risks and gas import funding needs despite \u20ac1.2bn 2032/33 Eurobond restructuring."
+      "summary": "Fitch maintains CC IDR reflecting infrastructure attack risks and gas import funding needs despite €1.2bn 2032/33 Eurobond restructuring."
     }
   ],
   "covenant_analysis": {
@@ -374,6 +382,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

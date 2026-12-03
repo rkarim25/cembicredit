@@ -217,7 +217,7 @@
     },
     {
       "date": "2026-11-27",
-      "title": "Initiation \u2014 Karish Senior Secured Notes & FY25 Results",
+      "title": "Initiation — Karish Senior Secured Notes & FY25 Results",
       "source": "Energean FY25 Annual Report",
       "summary": "Added Energean Israel Finance: FY25 group EBITDAX $1.12bn, net debt $3.26bn, Mar-28/Mar-31 senior secured ISINs."
     }
@@ -234,7 +234,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -247,7 +248,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -260,7 +262,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -273,7 +276,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -286,7 +290,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -299,7 +304,8 @@
       "net_leverage": null,
       "ebitda": 1160.0,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -352,6 +358,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Project-level DSRA and group RCF liquidity support Karish cash flows."
+    "rcf_financial_covenants": "Project-level DSRA and group RCF liquidity support Karish cash flows.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

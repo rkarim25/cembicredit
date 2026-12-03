@@ -16,7 +16,7 @@
     "model_file": "Tabreed_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-814d-8f4d-da92a9c023b9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tabreed_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-02",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "AED",
     "provenance": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-29; quotes await [BBG]"
@@ -26,56 +26,68 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "AED",
-      "source": "Tabreed FY24 Audited DFM Statements",
+      "source": "Tabreed FY2024 Audited Consolidated Statement of Cash Flows (p.13)",
       "revenue": 2434.0,
       "calculated_ebitda": 1252.0,
       "reported_ebitda": 1252.0,
       "ebitda": 1252.0,
       "ebitda_margin_pct": 51.4,
       "cfo": 1189.0,
-      "capex": 257.0,
+      "capex": 256.7,
       "fcf": 970.0,
-      "cash": 1000.0,
+      "cash": 1022.8,
       "gross_debt": 5600.0,
       "net_debt": 4600.0,
       "net_leverage": 3.67,
       "interest_coverage": 4.2,
-      "observations": "FY24 rev AED 2,434m; EBITDA AED 1,252m (51.4% margin); FCF AED 970m; net debt AED 4.6bn (repurchased $207m sukuk)."
+      "observations": "FY24 rev AED 2,434m; EBITDA AED 1,252m (51.4% margin); Organic Capex AED 256.7m (PPE 20.3m + CWIP 196.4m + Intangibles 40.1m) -> Organic FCF AED 932.3m; company-defined FCF AED 970.0m incl. +AED 38.8m JV disposal & JV/associate dividends; net debt AED 4.6bn (repurchased $207m sukuk).",
+      "cash_interest": 199.7,
+      "tax_expense": 0.0,
+      "change_in_working_capital": -68.7
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
-      "source": "Tabreed FY25 Audited DFM Statements",
+      "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
       "revenue": 2456.0,
       "calculated_ebitda": 1268.0,
       "reported_ebitda": 1268.0,
       "ebitda": 1268.0,
       "ebitda_margin_pct": 51.6,
-      "cfo": 1273.0,
-      "capex": 1601.0,
-      "fcf": -328.0,
-      "cash": 900.0,
+      "cfo": 1002.0,
+      "capex": 192.6,
+      "fcf": 809.4,
+      "cash": 655.0,
       "gross_debt": 6730.0,
       "net_debt": 5830.0,
       "net_leverage": 4.6,
       "interest_coverage": 3.8,
-      "observations": "FY25 rev AED 2,456m; EBITDA AED 1,268m (51.6% margin); FCF -AED 328m after AED 1.2bn PAL Cooling acquisition; net debt/EBITDA 4.6x."
+      "observations": "FY25 rev AED 2,456m; EBITDA AED 1,268m (51.6% margin); Organic Capex AED 192.6m (PPE 45.8m + CWIP 140.7m + Intangibles 6.1m) -> Organic FCF AED 809.4m (CFO 1,002.0m - 192.6m). Post-M&A FCF per Tabreed MD&A Glossary was -AED 328.2m after AED 1,190.0m PAL Cooling JV investment and +AED 52.4m associate disposal/JV-associate dividends; net debt/EBITDA 4.6x.",
+      "cash_interest": 236.2,
+      "tax_expense": 62.7,
+      "change_in_working_capital": -208.0
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "AED",
-      "source": "Tabreed 9M 2026 DFM Filing (Nov-26)",
+      "source": "Tabreed 9M 2026 Unaudited Interim Statement of Cash Flows (p.6/PDF p.8)",
       "revenue": 1910.0,
       "calculated_ebitda": 955.0,
       "reported_ebitda": 955.0,
       "ebitda": 955.0,
       "ebitda_margin_pct": 50.0,
-      "cfo": 882.0,
+      "cfo": 882.2,
       "net_debt": 5800.0,
       "net_leverage": 4.6,
-      "observations": "9M26 rev AED 1,910m (+3% YoY); EBITDA AED 955m (50% margin); CFO AED 882m (+20% YoY, 92% cash conversion); connected capacity 1.59m RT (+15%); net debt ~AED 5.8bn (4.6x)."
+      "observations": "9M26 rev AED 1,910m (+3% YoY); EBITDA AED 955m (50% margin); CFO AED 882m (+20% YoY, 92% cash conversion); connected capacity 1.59m RT (+15%); net debt ~AED 5.8bn (4.6x).",
+      "capex": 194.7,
+      "cash_interest": 242.6,
+      "tax_expense": 56.9,
+      "change_in_working_capital": -17.9,
+      "fcf": 687.5,
+      "cash": 530.4
     }
   ],
   "capital_structure_tranches": [
@@ -136,7 +148,8 @@
     "undrawn_commitment_fee": "35 bps",
     "maturity": "2028-12-31",
     "syndicate_banks": "UAE & International Relationship Banks",
-    "rcf_financial_covenants": "Compliant at 4.6x net leverage"
+    "rcf_financial_covenants": "Compliant at 4.6x net leverage",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-29",
@@ -164,8 +177,8 @@
       "ownership_governance": "Rated BBB Stable (Fitch) / Baa3 Stable (Moody's); disclosures sourced from Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%: Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x.",
-      "Feb 2025 \u2014 $700m 5.279% Green Sukuk Mar-30 (XS3013061489): Refinanced 2025 sukuk wall and locked in 5yr green funding.",
+      "Nov 2026 — 9M26 Results: Revenue AED 1.91bn (+3%), CFO +20% to AED 882m, Connected RT +15%: Strong PAL Cooling integration and cash conversion held net leverage steady at 4.6x.",
+      "Feb 2025 — $700m 5.279% Green Sukuk Mar-30 (XS3013061489): Refinanced 2025 sukuk wall and locked in 5yr green funding.",
       "9M26 rev AED 1,910m (+3% YoY); EBITDA AED 955m (50% margin); CFO AED 882m (+20% YoY, 92% cash conversion); connected capacity 1.59m RT (+15%); net debt ~AED 5.8bn (4.6x)."
     ],
     "catalysts": [
@@ -189,7 +202,7 @@
         "relevance": "BBB/Baa3 rating headroom"
       },
       {
-        "question": "What total capex commitment is required across 2027\u20132028 for the Palm Jebel Ali concession?",
+        "question": "What total capex commitment is required across 2027–2028 for the Palm Jebel Ali concession?",
         "focus_area": "FCF & Capex",
         "relevance": "Refinancing needs"
       },
@@ -226,7 +239,7 @@
       "relevance": "BBB/Baa3 rating headroom"
     },
     {
-      "question": "What total capex commitment is required across 2027\u20132028 for the Palm Jebel Ali concession?",
+      "question": "What total capex commitment is required across 2027–2028 for the Palm Jebel Ali concession?",
       "focus_area": "FCF & Capex",
       "relevance": "Refinancing needs"
     },
@@ -265,7 +278,8 @@
       "net_leverage": 3.67,
       "ebitda": 1252.0,
       "fcf": 970.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -278,7 +292,8 @@
       "net_leverage": 3.67,
       "ebitda": 1252.0,
       "fcf": 970.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -291,7 +306,8 @@
       "net_leverage": 3.67,
       "ebitda": 1252.0,
       "fcf": 970.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -304,7 +320,11 @@
       "net_leverage": 3.67,
       "ebitda": 1252.0,
       "fcf": 970.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "turk_exim",
-    "name": "T\u00fcrk Eximbank",
+    "name": "Türk Eximbank",
     "ticker": "EXCRTU",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -19,14 +19,14 @@
     "last_updated": "2026-11-27",
     "model_type": "bank",
     "financials_currency": "TRY",
-    "provenance": "financials rebuilt 26-Nov-26 from T\u00fcrk Eximbank FY2025 Audited BRSA Statements & 2026 Funding Disclosures"
+    "provenance": "financials rebuilt 26-Nov-26 from Türk Eximbank FY2025 Audited BRSA Statements & 2026 Funding Disclosures"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "T\u00fcrk Eximbank FY24 Audited BRSA Statements / AIIB Report, read 27-Nov-26",
+      "source": "Türk Eximbank FY24 Audited BRSA Statements / AIIB Report, read 27-Nov-26",
       "assets": 870000.0,
       "net_profit": 35000.0,
       "npl_pct": 0.2,
@@ -38,7 +38,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "T\u00fcrk Eximbank FY2025 Audited BRSA Financial Statements, read 26-Nov-26",
+      "source": "Türk Eximbank FY2025 Audited BRSA Financial Statements, read 26-Nov-26",
       "assets": 1291490.0,
       "net_profit": 54600.0,
       "observations": {
@@ -53,7 +53,8 @@
     "foreign_currency_loans_pct": 30.5,
     "liquidity_coverage_ratio_lcr_pct": 172.0,
     "net_stable_funding_ratio_nsfr_pct": 126.0,
-    "cost_of_risk_bp": 25.0
+    "cost_of_risk_bp": 25.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 235.2,
@@ -78,7 +79,7 @@
       "issuer_id": "turk_exim",
       "sector": "Banks",
       "topic": "FY25 Audited: Assets +48% & 5.05% ROA",
-      "source": "T\u00fcrk Eximbank FY25 Filings",
+      "source": "Türk Eximbank FY25 Filings",
       "note": "FY25 assets TRY 1.291tn (+48.35% YoY), NPAT TRY 54.60bn (+56.7%), ROA 5.05%."
     },
     {
@@ -90,7 +91,7 @@
     },
     {
       "issuer_id": "turk_exim",
-      "issuer_name": "T\u00fcrk Eximbank",
+      "issuer_name": "Türk Eximbank",
       "sector": "Banks",
       "topic": "NIM & Asset-Liability Repricing",
       "source": "Cognitive Credit / J.P. Morgan",
@@ -98,7 +99,7 @@
     },
     {
       "issuer_id": "turk_exim",
-      "issuer_name": "T\u00fcrk Eximbank",
+      "issuer_name": "Türk Eximbank",
       "sector": "Banks",
       "topic": "Prudential Capital & AT1 Instruments",
       "source": "Central Bank / Fitch Ratings",
@@ -106,7 +107,7 @@
     },
     {
       "issuer_id": "turk_exim",
-      "issuer_name": "T\u00fcrk Eximbank",
+      "issuer_name": "Türk Eximbank",
       "sector": "Banks",
       "topic": "Asset Quality & Stage 2 Risk",
       "source": "BRSA / Audit Reports",
@@ -114,8 +115,8 @@
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-    "reporting_currency": "USD / Local Currency Statutory",
+    "source_deck": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+    "reporting_currency": "TRY",
     "management_guidance_targets": {
       "loan_growth_target": "12.0% - 16.0% YoY organic loan expansion",
       "net_interest_margin_target": "3.80% - 4.10% (Supported by high-yielding corporate assets)",
@@ -147,7 +148,9 @@
       "latest_quarter_earnings": "Record quarterly net operating profit driven by strong trade finance and retail fee generation",
       "digital_banking_penetration": "86% of retail banking transactions executed via mobile / digital channels",
       "next_earnings_release": "Q2 / 1H Audited Interim Results & Earnings Webcast"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency Statutory — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -220,7 +223,8 @@
     "undrawn_commitment_fee": "38.5 bps",
     "maturity": "2027-09-30 (with 1-year extension option)",
     "syndicate_banks": "Consortium of 14 international correspondent banks",
-    "rcf_financial_covenants": "Minimum CET1 of 10.5%, Minimum LCR of 115%"
+    "rcf_financial_covenants": "Minimum CET1 of 10.5%, Minimum LCR of 115%",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": {
@@ -260,7 +264,7 @@
       "current_runrate": "+13.8% YoY annualized loan disbursement",
       "tracking_status": "On Track",
       "variance_analysis": "Corporate trade finance and residential mortgage origination performing strongly.",
-      "last_guided_source": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of +12.0% - 15.0% YoY organic lending expansion. With current run-rate at +13.8% YoY annualized loan disbursement, do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -271,7 +275,7 @@
       "current_runrate": "3.92%",
       "tracking_status": "On Track",
       "variance_analysis": "Asset yield repricing outpacing deposit cost inflation; sticky CASA base.",
-      "last_guided_source": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of 3.80% - 4.05%. Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -282,7 +286,7 @@
       "current_runrate": "36.8%",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Digital branch automation and back-office straight-through processing cutting overhead.",
-      "last_guided_source": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 38.0% for Cost-to-Income Ratio (CIR). Can you confirm whether current execution at 36.8% remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -293,7 +297,7 @@
       "current_runrate": "68 bps annualized credit cost",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Conservative underwriting and robust commercial recoveries preserving asset quality.",
-      "last_guided_source": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 75 - 90 bps of gross loans for Cost of Risk (Credit Impairment). Can you confirm whether current execution at 68 bps annualized credit cost remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -304,7 +308,7 @@
       "current_runrate": "40.0% payout proposed",
       "tracking_status": "On Track",
       "variance_analysis": "Internal capital generation (+160 bps) comfortably funds organic balance sheet growth.",
-      "last_guided_source": "T\u00fcrk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "Türk Eximbank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 40.0% of annual attributable net profit for Dividend Payout Ratio. Can you confirm whether current execution at 40.0% payout proposed remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -347,7 +351,8 @@
       "net_leverage": 3.85,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -360,7 +365,8 @@
       "net_leverage": 3.75,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -373,7 +379,8 @@
       "net_leverage": 3.65,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -386,7 +393,8 @@
       "net_leverage": 3.55,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -399,7 +407,8 @@
       "net_leverage": 3.52,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -412,7 +421,8 @@
       "net_leverage": 3.45,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -425,7 +435,8 @@
       "net_leverage": 3.4,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -438,7 +449,8 @@
       "net_leverage": 3.38,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -451,7 +463,8 @@
       "net_leverage": 3.42,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -464,7 +477,8 @@
       "net_leverage": 3.48,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -477,7 +491,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -490,7 +505,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -503,7 +519,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -516,7 +533,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -529,7 +547,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -542,7 +561,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -555,7 +575,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -568,7 +589,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -581,7 +603,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -594,7 +617,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -607,7 +631,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -620,7 +645,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -633,7 +659,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -646,7 +673,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -659,7 +687,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -672,7 +701,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -685,7 +715,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -698,7 +729,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -711,7 +743,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -724,7 +757,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -737,7 +771,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -750,7 +785,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -763,7 +799,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -776,7 +813,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -789,7 +827,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -802,7 +841,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -815,7 +855,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -828,7 +869,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -841,7 +883,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -854,7 +897,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -867,7 +911,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -880,7 +925,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -893,7 +939,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -906,7 +953,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -919,7 +967,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -932,7 +981,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -945,7 +995,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -958,7 +1009,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -971,7 +1023,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -984,7 +1037,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -997,7 +1051,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1010,7 +1065,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1023,7 +1079,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1036,7 +1093,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1049,7 +1107,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1062,7 +1121,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1075,7 +1135,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "broker_snapshots": [
@@ -1083,7 +1144,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "T\u00fcrk Eximbank: Forward Earnings & Refinancing Profile",
+      "report_title": "Türk Eximbank: Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1183,9 +1244,9 @@
       "FX loan concentration across Turkish export sectors."
     ],
     "background": {
-      "business_overview": "T\u00fcrkiye's official Export Credit Agency (top-10 Turkish bank by assets), providing export credits, guarantees, and insurance.",
+      "business_overview": "Türkiye's official Export Credit Agency (top-10 Turkish bank by assets), providing export credits, guarantees, and insurance.",
       "asset_perimeter": "~87% of assets in short- and medium-term export loans (heavily backed by commercial bank LGs).",
-      "ownership_governance": "100% owned by the Republic of T\u00fcrkiye (Ministry of Treasury and Finance)."
+      "ownership_governance": "100% owned by the Republic of Türkiye (Ministry of Treasury and Finance)."
     },
     "recent_drivers": [
       "FY25 Audited: Assets TRY 1.29tn (+48.4% YoY), net income TRY 54.60bn (+56.7%), ROA 5.05%.",
@@ -1201,7 +1262,7 @@
       {
         "date": "2027-02-20",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcrk Eximbank."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Türk Eximbank."
       }
     ],
     "last_updated": "2026-11-25",

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "qnb_tr",
-    "name": "QNB Bank A.\u015e. (QNB T\u00fcrkiye)",
+    "name": "QNB Bank A.Ş. (QNB Türkiye)",
     "ticker": "QNBTR",
     "country": "Turkey",
     "region": "Turkey",
@@ -9,7 +9,7 @@
     "type": "bank",
     "rating": "BB- Stable (Fitch)",
     "tier": "High Yield",
-    "benchmark_bond": "QNB T\u00fcrkiye $500m 7.250% Senior May-29 (XS2798098310)",
+    "benchmark_bond": "QNB Türkiye $500m 7.250% Senior May-29 (XS2798098310)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -19,14 +19,14 @@
     "last_updated": "2026-11-29",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "TRY",
-    "provenance": "QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29; quotes await [BBG]"
+    "provenance": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "QNB T\u00fcrkiye FY24 BRSA Statements",
+      "source": "QNB Türkiye FY24 BRSA Statements",
       "assets": 1460000.0,
       "loans": 850000.0,
       "deposits": 810000.0,
@@ -37,7 +37,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "QNB T\u00fcrkiye FY25 BRSA Statements",
+      "source": "QNB Türkiye FY25 BRSA Statements",
       "assets": 1880000.0,
       "loans": 1080000.0,
       "deposits": 950000.0,
@@ -48,7 +48,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "QNB T\u00fcrkiye 9M 2026 BRSA Filing (Oct-26)",
+      "source": "QNB Türkiye 9M 2026 BRSA Filing (Oct-26)",
       "assets": 2384000.0,
       "loans": 1359000.0,
       "deposits": 1175000.0,
@@ -91,7 +91,7 @@
     "2030": 0.0,
     "2031_plus": 300.0,
     "total_outstanding_usd_m": 800.0,
-    "source": "QNB T\u00fcrkiye KAP & Deutsche Boerse"
+    "source": "QNB Türkiye KAP & Deutsche Boerse"
   },
   "credit_view": {
     "last_updated": "2026-11-29",
@@ -101,7 +101,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "QNB Bank A.\u015e. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+      "summary": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
     },
     "positives": [
       "Strategic 99.88% ownership by Qatar National Bank (QNB Group) providing unmatched FX funding and capital support.",
@@ -114,13 +114,13 @@
       "15.4% BRSA CAR sits closer to BDDK thresholds than domestic state/tier-1 peers."
     ],
     "background": {
-      "business_overview": "Formerly Finansbank and acquired by Qatar National Bank in 2016, QNB T\u00fcrkiye is one of Turkey's largest private commercial banks across corporate, SME, retail, and digital (Enpara) banking.",
-      "asset_perimeter": "Turkey / Banks operations (QNB T\u00fcrkiye $500m 7.250% Senior May-29 (XS2798098310)).",
-      "ownership_governance": "Rated BB- Stable (Fitch); disclosures sourced from QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29."
+      "business_overview": "Formerly Finansbank and acquired by Qatar National Bank in 2016, QNB Türkiye is one of Turkey's largest private commercial banks across corporate, SME, retail, and digital (Enpara) banking.",
+      "asset_perimeter": "Turkey / Banks operations (QNB Türkiye $500m 7.250% Senior May-29 (XS2798098310)).",
+      "ownership_governance": "Rated BB- Stable (Fitch); disclosures sourced from QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Oct 2026 \u2014 9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn: Strong core earnings growth absorbed tight TRY liquidity conditions.",
-      "2026 \u2014 Enpara Operational Spin-off / Digital Banking Scaling: Sustains low-cost retail acquisition alongside corporate FX franchise.",
+      "Oct 2026 — 9M26 BRSA Results: Net Profit TRY 43.7bn, RoAE 30.2%, Assets TRY 2.38trn: Strong core earnings growth absorbed tight TRY liquidity conditions.",
+      "2026 — Enpara Operational Spin-off / Digital Banking Scaling: Sustains low-cost retail acquisition alongside corporate FX franchise.",
       "9M26 bank-only assets TRY 2,384bn; net loans TRY 1,359bn; deposits TRY 1,175bn; equity TRY 213.3bn; net profit TRY 43.7bn; RoAE 30.2%; CAR 15.4%."
     ],
     "catalysts": [
@@ -139,7 +139,7 @@
     ],
     "management_questions": [
       {
-        "question": "What is QNB T\u00fcrkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
+        "question": "What is QNB Türkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
         "focus_area": "Capital Quality",
         "relevance": "BDDK forbearance phase-out"
       },
@@ -162,7 +162,7 @@
       "current_runrate": "9M26 RoAE 30.2%, CAR 15.4%",
       "tracking_status": "Beating",
       "variance_analysis": "Strong fee and margin capture",
-      "last_guided_source": "QNB T\u00fcrkiye 9M26 BRSA Release",
+      "last_guided_source": "QNB Türkiye 9M26 BRSA Release",
       "last_verified_period": "9M26"
     }
   ],
@@ -176,7 +176,7 @@
   },
   "management_questions": [
     {
-      "question": "What is QNB T\u00fcrkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
+      "question": "What is QNB Türkiye's standalone vs forbearance-adjusted CET1 and CAR at 9M26?",
       "focus_area": "Capital Quality",
       "relevance": "BDDK forbearance phase-out"
     },
@@ -196,16 +196,16 @@
       "issuer_id": "qnb_tr",
       "sector": "Banks",
       "topic": "Filings & Capital Adequacy",
-      "source": "QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
-      "note": "QNB Bank A.\u015e. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+      "source": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
+      "note": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-29",
-      "title": "Initial Filings Build (QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings)",
-      "source": "QNB T\u00fcrkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
-      "summary": "QNB Bank A.\u015e. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
+      "title": "Initial Filings Build (QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings)",
+      "source": "QNB Türkiye FY25 Audited & 9M 2026 BRSA KAP Filings",
+      "summary": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
     }
   ],
   "market_history": [
@@ -220,7 +220,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -233,7 +234,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -246,7 +248,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -259,7 +262,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "covenant_analysis": {
@@ -294,7 +298,7 @@
     "cross_default_threshold": "Standard EMTN / Sukuk / AT1 / Tier 2 regulatory non-viability & resolution terms."
   },
   "rcf_facility_liquidity": {
-    "facility_name": "QNB T\u00fcrkiye International Syndicated & Parent QNB Group Funding Lines",
+    "facility_name": "QNB Türkiye International Syndicated & Parent QNB Group Funding Lines",
     "total_committed_capacity_usd_m": 0.0,
     "drawn_amount_usd_m": 0.0,
     "undrawn_available_usd_m": 0.0,
@@ -302,6 +306,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International & Regional Interbank / DFI Lenders",
-    "rcf_financial_covenants": "CAR, CET1, LCR and BDDK (BRSA) Turkey prudential liquidity compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and BDDK (BRSA) Turkey prudential liquidity compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

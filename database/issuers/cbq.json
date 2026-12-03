@@ -208,7 +208,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -221,7 +222,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -234,7 +236,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -247,7 +250,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -260,7 +264,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -273,7 +278,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -286,13 +292,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier \u2014 Commercial Bank of Qatar (CBQ)",
+      "title": "Initial Filings Dossier — Commercial Bank of Qatar (CBQ)",
       "source": "financials built 26-Nov-26 from Commercial Bank of Qatar FY24/FY25 Audited & 9M 2026 QSE Statements; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
       "summary": "CBQ lifted CET1 to 12.8% and Total CAR to 18.9% in 9M26 despite Pillar Two taxes and Alternatif Bank (Turkey) IAS 29 drag pulling net profit to QAR 1.53bn. Elevated 5.8% NPLs (56.9% coverage) trail QNB, though Qatari sovereign support preserves A/A2/A- ratings."
@@ -338,6 +345,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Qatar Central Bank (QCB) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Qatar Central Bank (QCB) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

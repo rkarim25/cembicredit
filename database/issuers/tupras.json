@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "tupras",
-    "name": "T\u00fcpra\u015f (Turkish Petroleum)",
+    "name": "Tüpraş (Turkish Petroleum)",
     "ticker": "TUPRAS",
     "country": "Turkey",
     "region": "Turkey",
@@ -16,11 +16,11 @@
     "model_file": "Tupras_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81f7-91db-f79841d25390",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tupras_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "model_type": "corp",
     "fcf_2024a": -179.5,
     "net_leverage_2024a": 0.75,
-    "provenance": "financials rebuilt 24-Nov-26 from T\u00fcpra\u015f FY2025 & 9M 2026 KAP/IR IFRS filings (Nov-26)",
+    "provenance": "financials rebuilt 24-Nov-26 from Tüpraş FY2025 & 9M 2026 KAP/IR IFRS filings (Nov-26)",
     "financials_currency": "TRY"
   },
   "financials_multi_year": [
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "T\u00fcpra\u015f FY2025 Audited Consolidated Financial Statements (KAP / IR), read 24-Nov-26",
+      "source": "Tüpraş FY2025 Audited Consolidated Financial Statements (KAP / IR), read 24-Nov-26",
       "revenue": 830360.0,
       "ebitda": 64500.0,
       "reported_ebitda": 64500.0,
@@ -44,9 +44,9 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "T\u00fcpra\u015f 9M 2026 Consolidated Financial Statements (KAP / IR), read 24-Nov-26",
+      "source": "Tupras 9M 2026 Interim Activity Report (TRY m)",
       "revenue": 1174095.0,
-      "net_profit": 122118.0,
+      "net_profit": 121300.0,
       "net_debt": -165400.0,
       "net_leverage": 0.0,
       "observations": {
@@ -60,7 +60,8 @@
     "realized_price_usd_per_bbl": 78.0,
     "reserve_life_2p_years": 15.0,
     "offshore_escrow_routing_pct": 100.0,
-    "hedged_production_pct": 45.0
+    "hedged_production_pct": 45.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 162.0,
@@ -78,19 +79,19 @@
     "recovery_base_pct": 101.0,
     "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
     "restructuring_framework": "Turkey Commercial & Bankruptcy Code",
-    "thesis": "T\u00fcpra\u015f delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex. Structural recovery anchored by Turkey energy asset perimeter and TUPRAS 6.95% 2027 seniority."
+    "thesis": "Tüpraş delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex. Structural recovery anchored by Turkey energy asset perimeter and TUPRAS 6.95% 2027 seniority."
   },
   "annotations": [
     {
       "issuer_id": "tupras",
       "sector": "Energy",
       "topic": "9M26 Blockbuster Margins & Net Cash",
-      "source": "T\u00fcpra\u015f KAP / IR (Nov-26)",
+      "source": "Tüpraş KAP / IR (Nov-26)",
       "note": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25)."
     },
     {
       "issuer_id": "tupras",
-      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)",
+      "issuer_name": "Tüpraş (Turkish Petroleum)",
       "sector": "Energy",
       "topic": "Offshore Debt Escrow Routing",
       "source": "Cognitive Credit / Morgan Stanley",
@@ -98,7 +99,7 @@
     },
     {
       "issuer_id": "tupras",
-      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)",
+      "issuer_name": "Tüpraş (Turkish Petroleum)",
       "sector": "Energy",
       "topic": "Lifting Costs & Break-even Floor",
       "source": "Wood Mackenzie Benchmarking",
@@ -106,7 +107,7 @@
     },
     {
       "issuer_id": "tupras",
-      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)",
+      "issuer_name": "Tüpraş (Turkish Petroleum)",
       "sector": "Energy",
       "topic": "Commercial Reserve Life (1P/2P)",
       "source": "DeGolyer and MacNaughton / Ryder Scott",
@@ -116,13 +117,13 @@
       "issuer_id": "tupras",
       "sector": "Energy",
       "topic": "FY26 Guidance Hike ($20-22/bbl NRM)",
-      "source": "T\u00fcpra\u015f Q3/9M 2026 Release",
+      "source": "Tüpraş Q3/9M 2026 Release",
       "note": "Upgraded FY26 Net Refining Margin guidance to $20.0-$22.0/bbl (from $13.0-$15.0/bbl) after 9M NRM hit $23.0/bbl at 106% Q3 utilization; net cash intact."
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "source_deck": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+    "reporting_currency": "TRY",
     "management_guidance_targets": {
       "cost_curve_positioning": "First-quartile global cash cost producer ($/boe or $/tonne)",
       "through_cycle_net_leverage": "< 1.5x - 2.0x Net Debt / EBITDA at mid-cycle commodity pricing",
@@ -154,7 +155,9 @@
       "quarterly_operating_highlights": "Robust cash generation with disciplined unit cost containment absorbing inflation",
       "hedging_policy": "Selective hedging on near-term commodity volumes to lock in high-margin operating cash flows",
       "next_earnings_call": "Q2 / Interim Financial Disclosures & Capital Allocation Update"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -227,7 +230,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -259,7 +264,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -268,7 +274,7 @@
       "current_runrate": "$19702.5M (+6.5% YoY)",
       "tracking_status": "On Track",
       "variance_analysis": "Commercial volumes and contract deliveries progressing in line with FY budget.",
-      "last_guided_source": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of $19980.0M (+8.0% YoY growth). With current run-rate at $19702.5M (+6.5% YoY), do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -279,7 +285,7 @@
       "current_runrate": "$1944.0M",
       "tracking_status": "On Track",
       "variance_analysis": "Operating cost discipline and high capacity utilization protecting margin guidance.",
-      "last_guided_source": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of $1980.0M (9.9% margin). Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -290,7 +296,7 @@
       "current_runrate": "0.75x",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Deleveraging on track with 3.00x buffer below covenant limit.",
-      "last_guided_source": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You previously committed to a Net Leverage ceiling of < 3.25x Net Debt / EBITDA. Current actual leverage stands at 0.75x. What specific cash flow generation or debt paydown milestones will be executed before year-end to hit this target?",
       "relevance_to_credit": "Directly dictates credit rating agency downgrade thresholds, bond covenant headroom, and secondary Eurobond spread performance."
@@ -301,7 +307,7 @@
       "current_runrate": "$608.6M committed",
       "tracking_status": "On Track",
       "variance_analysis": "Phased capital deployment self-funded from operating cashflow with zero debt draw.",
-      "last_guided_source": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You guided a maximum capex envelope of $661.5M (Maximum growth and sustaining envelope). Current commitments stand at $608.6M committed. Can any uncommitted growth projects be paused if operating cash flow softens, or is this capex non-discretionary?",
       "relevance_to_credit": "Capex flexibility determines Free Cash Flow preservation during macro down-cycles; non-discretionary capex creates severe liquidity drains."
@@ -312,7 +318,7 @@
       "current_runrate": "35% payout policy maintained",
       "tracking_status": "On Track",
       "variance_analysis": "Dividend fully covered 2.4x by organic Free Cash Flow.",
-      "last_guided_source": "T\u00fcpra\u015f (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
+      "last_guided_source": "Tüpraş (Turkish Petroleum) FY2024 Earnings Conference Call & Strategy Day Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 30% - 40% payout of attributable net profit for Annual Dividend Payout Policy. Can you confirm whether current execution at 35% payout policy maintained remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -330,7 +336,7 @@
     {
       "question": "Confirm dividend distribution vs retained net cash buffer ahead of 2027 Eurobond maturity ($700m 2027s/curve).",
       "focus_area": "Liquidity & Payout",
-      "relevance": "High earnings often trigger large Ko\u00e7-group dividends.",
+      "relevance": "High earnings often trigger large Koç-group dividends.",
       "conviction_trigger": "Net cash >$1bn post dividend."
     },
     {
@@ -357,7 +363,8 @@
       "net_leverage": 1.1,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -370,7 +377,8 @@
       "net_leverage": 1.0,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -383,7 +391,8 @@
       "net_leverage": 0.9,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -396,7 +405,8 @@
       "net_leverage": 0.8,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -409,7 +419,8 @@
       "net_leverage": 0.77,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -422,7 +433,8 @@
       "net_leverage": 0.7,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -435,7 +447,8 @@
       "net_leverage": 0.65,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -448,7 +461,8 @@
       "net_leverage": 0.63,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -461,7 +475,8 @@
       "net_leverage": 0.67,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -474,7 +489,8 @@
       "net_leverage": 0.73,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -487,7 +503,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": 900.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -500,7 +517,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -513,7 +531,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -526,7 +545,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -539,7 +559,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -552,7 +573,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -565,7 +587,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -578,7 +601,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -591,7 +615,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -604,7 +629,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -617,7 +643,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -630,7 +657,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -643,7 +671,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -656,7 +685,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -669,7 +699,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -682,7 +713,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -695,7 +727,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -708,7 +741,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -721,7 +755,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -734,7 +769,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -747,7 +783,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -760,7 +797,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -773,7 +811,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -786,7 +825,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -799,7 +839,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -812,7 +853,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -825,7 +867,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -838,7 +881,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -851,7 +895,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -864,7 +909,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -877,7 +923,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -890,7 +937,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -903,7 +951,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -916,7 +965,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -929,7 +979,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -942,7 +993,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -955,7 +1007,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -968,7 +1021,8 @@
       "net_leverage": 0.75,
       "ebitda": 1800.0,
       "fcf": -179.5,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -981,7 +1035,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -994,7 +1049,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1007,7 +1063,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1020,7 +1077,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1033,7 +1091,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1046,7 +1105,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1059,7 +1119,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1072,7 +1133,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1085,7 +1147,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "commodity_drivers": {
@@ -1095,7 +1158,7 @@
     "volume_unit": "kboe/d",
     "volume_guidance": 777.0,
     "volume_guidance_range": "750 - 800 kboe/d",
-    "volume_guidance_source": "T\u00fcpra\u015f Annual Refinery Guidance",
+    "volume_guidance_source": "Tüpraş Annual Refinery Guidance",
     "price_metric_name": "Net Refining Margin Benchmark",
     "price_unit": "$/bbl net margin",
     "price_default": 11.5,
@@ -1111,7 +1174,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "T\u00fcpra\u015f (Turkish Petroleum): Forward Earnings & Refinancing Profile",
+      "report_title": "Tüpraş (Turkish Petroleum): Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1194,7 +1257,7 @@
   "credit_view": {
     "verdict": {
       "stance": "Overweight / Net-Cash Refining Leader on Record $36.3/bbl Q3 Cracks",
-      "summary": "T\u00fcpra\u015f delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex.",
+      "summary": "Tüpraş delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex.",
       "target_price": null,
       "current_price": 99.5,
       "ytm": 7.2,
@@ -1211,12 +1274,12 @@
       "IAS 29 hyperinflation accounting distorts nominal TRY YoY comparisons."
     ],
     "background": {
-      "business_overview": "T\u00fcrkiye's sole major oil refiner operating four refineries (\u0130zmit, \u0130zmir, K\u0131r\u0131kkale, Batman) with ~30 Mt annual capacity.",
-      "asset_perimeter": "Four domestic refineries, Entek renewables, Dita\u015f marine logistics, OPET stake.",
-      "ownership_governance": "Controlled by Ko\u00e7 Holding & Entek/partner; BIST-listed (TUPRS)."
+      "business_overview": "Türkiye's sole major oil refiner operating four refineries (İzmit, İzmir, Kırıkkale, Batman) with ~30 Mt annual capacity.",
+      "asset_perimeter": "Four domestic refineries, Entek renewables, Ditaş marine logistics, OPET stake.",
+      "ownership_governance": "Controlled by Koç Holding & Entek/partner; BIST-listed (TUPRS)."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 Q326 EBITDA TRY 88.73bn & Margin Guidance Raised to $13-15/bbl: Strong crack spreads anchor net-cash fortress balance sheet.",
+      "Nov 2026 — Q326 EBITDA TRY 88.73bn & Margin Guidance Raised to $13-15/bbl: Strong crack spreads anchor net-cash fortress balance sheet.",
       "9M26 (KAP): Revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 refining margin $36.3/bbl, net cash TRY 165.4bn, capex $532m.",
       "Early Nov-26 (Q3/9M 2026): 9M rev ~TL 1.17tn, 9M EBITDA TL 164bn (Q3 TL 88.7-90bn), 9M NI TL 121.3bn, NRM $23.0/bbl, net cash maintained; FY26 NRM guidance raised to $20-22/bbl."
     ],
@@ -1229,7 +1292,7 @@
       {
         "date": "2027-02-18",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcpra\u015f (Turkish Petroleum)."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Tüpraş (Turkish Petroleum)."
       }
     ],
     "last_updated": "2026-11-30",
@@ -1237,7 +1300,7 @@
       {
         "question": "Confirm dividend distribution vs retained net cash buffer ahead of 2027 Eurobond maturity ($700m 2027s/curve).",
         "focus_area": "Liquidity & Payout",
-        "relevance": "High earnings often trigger large Ko\u00e7-group dividends.",
+        "relevance": "High earnings often trigger large Koç-group dividends.",
         "conviction_trigger": "Net cash >$1bn post dividend."
       },
       {
@@ -1259,13 +1322,13 @@
       "title": "Q326 Standalone EBITDA TRY 88.7bn & FY26 Refining Margin Guidance Raised to $13-15/bbl",
       "source": "Official Filings & Late-Nov-26 Market Disclosures",
       "status": "Current Living View",
-      "summary": "T\u00fcpra\u015f posted Q326 standalone EBITDA of TRY 88,733m on surging middle-distillate cracks and raised full-year net refining margin guidance to $13-15/bbl alongside 9M26 sales of TRY 1,174.1bn and net income of TRY 122.1bn."
+      "summary": "Tüpraş posted Q326 standalone EBITDA of TRY 88,733m on surging middle-distillate cracks and raised full-year net refining margin guidance to $13-15/bbl alongside 9M26 sales of TRY 1,174.1bn and net income of TRY 122.1bn."
     },
     {
       "id": "tupras-filings-20261124",
       "date": "2026-11-24",
       "title": "Upgraded to Filings: FY25A & 9M26 KAP Results",
-      "source": "financials rebuilt 24-Nov-26 from T\u00fcpra\u015f FY2025 & 9M 2026 KAP/IR IFRS filings (Nov-26)",
+      "source": "financials rebuilt 24-Nov-26 from Tüpraş FY2025 & 9M 2026 KAP/IR IFRS filings (Nov-26)",
       "status": "Current / Verified Filings Upgrade",
       "summary": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25).",
       "details": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25)."
@@ -1273,7 +1336,7 @@
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: Record 106% Utilization, TL 164bn 9M EBITDA & NRM Guidance Hiked to $20-22/bbl",
-      "source": "T\u00fcpra\u015f Q3/9M 2026 Earnings Release",
+      "source": "Tüpraş Q3/9M 2026 Earnings Release",
       "status": "Q3/9M 2026 Credit Update",
       "summary": "9M26 EBITDA TL 164bn, NI TL 121.3bn, NRM $23.0/bbl; FY26 NRM guidance upgraded from $13-15/bbl to $20-22/bbl; net cash balance sheet preserved."
     }

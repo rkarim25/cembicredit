@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-braskem-financials-23-Sep-2026.xlsx",
-  "parsed_at": "2026-10-08T06:42:41.761943",
+  "parsed_at": "2026-12-02T21:46:55.196857",
   "sheets": {
     "Annual and Quarterly": {
       "currency_unit": "BRLmm, Dec year-end",
@@ -57,12 +57,24 @@
         "Q/o/Q",
         "Y/o/Y"
       ],
-      "row_count": 291,
+      "row_count": 292,
       "formula_count": 7843,
+      "uncached_formula_count": 0,
       "rows": [
         {
+          "row_index": 3,
+          "category": "Income Statement",
+          "label": "Gross Revenue",
+          "values": {
+            "1Q25": 22603,
+            "4Q25": 18296,
+            "1Q26": 18093
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 4,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Net revenue",
           "values": {
             "FY16": 47663.988,
@@ -133,7 +145,7 @@
         },
         {
           "row_index": 5,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Cost of products sold",
           "values": {
             "FY16": -34985.569,
@@ -204,7 +216,7 @@
         },
         {
           "row_index": 6,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Gross profit",
           "values": {
             "FY16": 12678.419,
@@ -315,7 +327,7 @@
         },
         {
           "row_index": 7,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Selling and distribution",
           "values": {
             "FY16": -1403.673,
@@ -386,7 +398,7 @@
         },
         {
           "row_index": 8,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Loss for impairment of trade accounts receivable and others from clients",
           "values": {
             "FY16": 0,
@@ -457,7 +469,7 @@
         },
         {
           "row_index": 9,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "General and administrative",
           "values": {
             "FY16": -1285.613,
@@ -528,7 +540,7 @@
         },
         {
           "row_index": 10,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Research and development",
           "values": {
             "FY16": -162.01,
@@ -599,7 +611,7 @@
         },
         {
           "row_index": 11,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Results from equity-accounted investees",
           "values": {
             "FY16": 30.078,
@@ -670,7 +682,7 @@
         },
         {
           "row_index": 12,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Other income",
           "values": {
             "FY16": -3905.954,
@@ -741,7 +753,7 @@
         },
         {
           "row_index": 13,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Other expenses",
           "values": {
             "FY16": 0,
@@ -812,7 +824,7 @@
         },
         {
           "row_index": 14,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit (loss) before financial results and taxes",
           "values": {
             "FY16": 5951.247,
@@ -923,7 +935,7 @@
         },
         {
           "row_index": 15,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Financial expenses",
           "values": {
             "FY16": -3570.962,
@@ -994,7 +1006,7 @@
         },
         {
           "row_index": 16,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Financial income",
           "values": {
             "FY16": 690.122,
@@ -1065,7 +1077,7 @@
         },
         {
           "row_index": 17,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Derivatives and exchange rate variations, net",
           "values": {
             "FY16": -3210.417,
@@ -1136,7 +1148,7 @@
         },
         {
           "row_index": 18,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit (loss) before income tax",
           "values": {
             "FY16": -140.01,
@@ -1247,7 +1259,7 @@
         },
         {
           "row_index": 19,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Current and deferred income tax and social contribution",
           "values": {
             "FY16": -616.046,
@@ -1318,7 +1330,7 @@
         },
         {
           "row_index": 20,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit for the year of continued operations",
           "values": {
             "FY16": -756.056,
@@ -1429,7 +1441,7 @@
         },
         {
           "row_index": 21,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit from discontinued operations",
           "values": {
             "FY16": 40.76,
@@ -1500,7 +1512,7 @@
         },
         {
           "row_index": 22,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Current and deferred income tax and social contribution",
           "values": {
             "FY16": -13.901,
@@ -1571,7 +1583,7 @@
         },
         {
           "row_index": 23,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Net profit (loss) for the period",
           "values": {
             "FY16": -729.197,
@@ -1682,7 +1694,7 @@
         },
         {
           "row_index": 24,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Company's shareholders",
           "values": {
             "FY16": -411.472,
@@ -1753,7 +1765,7 @@
         },
         {
           "row_index": 25,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Non-controlling interest in subsidiaries",
           "values": {
             "FY16": -317.725,
@@ -23355,12 +23367,23 @@
         "1Q26",
         "1H26"
       ],
-      "row_count": 291,
+      "row_count": 292,
       "formula_count": 3306,
+      "uncached_formula_count": 0,
       "rows": [
         {
+          "row_index": 3,
+          "category": "Income Statement",
+          "label": "Gross Revenue",
+          "values": {
+            "1Q25": 22603,
+            "1Q26": 18093
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 4,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Net revenue",
           "values": {
             "FY16": 47663.988,
@@ -23407,7 +23430,7 @@
         },
         {
           "row_index": 5,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Cost of products sold",
           "values": {
             "FY16": -34985.569,
@@ -23454,7 +23477,7 @@
         },
         {
           "row_index": 6,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Gross profit",
           "values": {
             "FY16": 12678.419,
@@ -23541,7 +23564,7 @@
         },
         {
           "row_index": 7,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Selling and distribution",
           "values": {
             "FY16": -1403.673,
@@ -23588,7 +23611,7 @@
         },
         {
           "row_index": 8,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Loss for impairment of trade accounts receivable and others from clients",
           "values": {
             "FY16": 0,
@@ -23635,7 +23658,7 @@
         },
         {
           "row_index": 9,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "General and administrative",
           "values": {
             "FY16": -1285.613,
@@ -23682,7 +23705,7 @@
         },
         {
           "row_index": 10,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Research and development",
           "values": {
             "FY16": -162.01,
@@ -23729,7 +23752,7 @@
         },
         {
           "row_index": 11,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Results from equity-accounted investees",
           "values": {
             "FY16": 30.078,
@@ -23776,7 +23799,7 @@
         },
         {
           "row_index": 12,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Other income",
           "values": {
             "FY16": -3905.954,
@@ -23823,7 +23846,7 @@
         },
         {
           "row_index": 13,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Other expenses",
           "values": {
             "FY16": 0,
@@ -23870,7 +23893,7 @@
         },
         {
           "row_index": 14,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit (loss) before financial results and taxes",
           "values": {
             "FY16": 5951.247,
@@ -23957,7 +23980,7 @@
         },
         {
           "row_index": 15,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Financial expenses",
           "values": {
             "FY16": -3570.962,
@@ -24004,7 +24027,7 @@
         },
         {
           "row_index": 16,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Financial income",
           "values": {
             "FY16": 690.122,
@@ -24051,7 +24074,7 @@
         },
         {
           "row_index": 17,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Derivatives and exchange rate variations, net",
           "values": {
             "FY16": -3210.417,
@@ -24098,7 +24121,7 @@
         },
         {
           "row_index": 18,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit (loss) before income tax",
           "values": {
             "FY16": -140.01,
@@ -24185,7 +24208,7 @@
         },
         {
           "row_index": 19,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Current and deferred income tax and social contribution",
           "values": {
             "FY16": -616.046,
@@ -24232,7 +24255,7 @@
         },
         {
           "row_index": 20,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit for the year of continued operations",
           "values": {
             "FY16": -756.056,
@@ -24319,7 +24342,7 @@
         },
         {
           "row_index": 21,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Profit from discontinued operations",
           "values": {
             "FY16": 40.76,
@@ -24366,7 +24389,7 @@
         },
         {
           "row_index": 22,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Current and deferred income tax and social contribution",
           "values": {
             "FY16": -13.901,
@@ -24413,7 +24436,7 @@
         },
         {
           "row_index": 23,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Net profit (loss) for the period",
           "values": {
             "FY16": -729.197,
@@ -24500,7 +24523,7 @@
         },
         {
           "row_index": 24,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Company's shareholders",
           "values": {
             "FY16": -411.472,
@@ -24547,7 +24570,7 @@
         },
         {
           "row_index": 25,
-          "category": "Gross Revenue",
+          "category": "Income Statement",
           "label": "Non-controlling interest in subsidiaries",
           "values": {
             "FY16": -317.725,
@@ -39079,6 +39102,7 @@
       ],
       "row_count": 291,
       "formula_count": 7446,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 4,

@@ -113,7 +113,8 @@
     "undrawn_commitment_fee": "40 bps",
     "maturity": "2028-08-31",
     "syndicate_banks": "Major South African Banks",
-    "rcf_financial_covenants": "LTV <=50% (38.8%) & ICR >=2.0x"
+    "rcf_financial_covenants": "LTV <=50% (38.8%) & ICR >=2.0x",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-29",
@@ -141,8 +142,8 @@
       "ownership_governance": "Rated Ba2 Stable (Moody's) / Aa2.za; disclosures sourced from Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%: Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics.",
-      "2026 \u2014 South Africa Sovereign Improvement & Rate Easing Cycle: Gradual tailwind to property cap rates and domestic interest coverage.",
+      "Nov 2026 — FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%: Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics.",
+      "2026 — South Africa Sovereign Improvement & Rate Easing Cycle: Gradual tailwind to property cap rates and domestic interest coverage.",
       "FY26 (ended Aug-26) revenue ZAR 11.30bn (+2.6%); NOP margin 77.0%; distributable income ZAR 3.9bn (+7.5%); SA REIT LTV improved to 38.8%; cash+undrawn ZAR 7.3bn; portfolio ZAR 102.1bn."
     ],
     "catalysts": [
@@ -242,7 +243,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -255,7 +257,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -268,7 +271,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -281,7 +285,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

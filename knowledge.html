@@ -5,32 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Knowledge Base | CEMBI Credit</title>
 <link rel="icon" href="favicon.svg">
-<link rel="stylesheet" href="css/style.css?v=202612020519">
+<script src="site-scroll-init.js"></script>
+<link rel="stylesheet" href="css/style.css?v=202612030652">
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script src="js/issuers_data.js?v=202612030652"></script>
+<script defer src="js/site-header.js?v=202612030652"></script>
 <style>
-  .kb-wrap { display: grid; grid-template-columns: 320px 1fr; gap: 24px; padding: 24px; max-width: 1500px; margin: 0 auto; }
-  @media (max-width: 900px) { .kb-wrap { grid-template-columns: 1fr; } }
-  .kb-section { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; margin: 14px 0 6px; }
-  .kb-list a { display: block; padding: 6px 10px; border-radius: 5px; text-decoration: none; color: inherit; border: 1px solid transparent; }
-  .kb-list a.active, .kb-list a:hover { border-color: #4f8cff; }
-  .kb-meta { font-size: 12px; opacity: .7; }
-  #kb-search { width: 100%; padding: 8px; margin-bottom: 8px; border-radius: 6px; border: 1px solid rgba(128,128,128,.4); background: transparent; color: inherit; }
-  #page { line-height: 1.55; max-width: 980px; }
-  #page table { border-collapse: collapse; font-size: 13px; }
-  #page td, #page th { border: 1px solid rgba(128,128,128,.35); padding: 4px 8px; vertical-align: top; }
-  #page code { font-size: 90%; }
+  .kb-wrap { display: grid; grid-template-columns: minmax(260px, 320px) minmax(0, 1fr); gap: 24px; padding: 20px 24px 48px; max-width: min(1760px, 100%); width: 100%; margin: 0 auto; color: var(--text-main, #0f172a); }
+  .kb-wrap > aside, .kb-wrap > main { min-width: 0; max-width: 100%; }
+  .kb-wrap aside h1 { margin: 0 0 8px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-main, #0f172a); }
+  @media (max-width: 900px) { .kb-wrap { grid-template-columns: minmax(0, 1fr); padding: 14px 12px 36px; gap: 16px; } }
+  .kb-section { font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted, #475569); opacity: 1; margin: 14px 0 6px; }
+  .kb-list a { display: block; padding: 6px 10px; border-radius: 6px; text-decoration: none; color: var(--text-main, #0f172a); border: 1px solid transparent; transition: border-color 0.15s ease, background 0.15s ease; }
+  .kb-list a.active, .kb-list a:hover { border-color: var(--accent-blue, #0071e3); background: #eff6ff; text-decoration: none; }
+  .kb-meta { font-size: 12px; color: var(--text-muted, #475569); opacity: 1; }
+  #kb-search { width: 100%; padding: 8px 10px; margin-bottom: 8px; border-radius: 6px; border: 1px solid #cbd5e1; background: var(--bg-card, #ffffff); color: var(--text-main, #0f172a); font: inherit; font-size: 13px; }
+  #kb-search:focus { outline: none; border-color: var(--accent-blue, #0071e3); }
+  #page { line-height: 1.55; min-width: 0; width: 100%; max-width: 100%; background: var(--bg-card, #ffffff); border: 1px solid var(--border-color, #e2e8f0); border-radius: 12px; padding: 20px 24px; box-shadow: var(--shadow-card); overflow-wrap: anywhere; }
+  @media (max-width: 768px) { #page { padding: 16px 14px; } }
+  #page h1 { margin: 0 0 12px; font-size: 22px; font-weight: 800; color: var(--text-main, #0f172a); }
+  #page h2 { margin: 20px 0 8px; font-size: 17px; font-weight: 700; color: var(--text-main, #0f172a); }
+  #page h3 { margin: 16px 0 6px; font-size: 15px; font-weight: 700; color: var(--text-main, #0f172a); }
+  #page p { margin: 0 0 12px; }
+  #page ul, #page ol { margin: 0 0 12px; padding-left: 22px; }
+  #page li { margin-bottom: 4px; }
+  #page blockquote { margin: 0 0 12px; padding: 8px 14px; border-left: 3px solid #cbd5e1; background: var(--bg-sub, #f8fafc); color: var(--text-muted, #475569); }
+  #page .table-scroll-wrap { margin: 12px 0; }
+  #page table { border-collapse: collapse; font-size: 13px; width: 100%; }
+  #page th { background: var(--bg-sub, #f8fafc); color: var(--text-main, #0f172a); white-space: nowrap; }
+  #page td, #page th { border: 1px solid var(--border-color, #e2e8f0); padding: 6px 9px; vertical-align: top; }
+  #page td { white-space: normal; }
+  #page code { font-size: 90%; background: #f1f5f9; color: #0f172a; padding: 2px 5px; border-radius: 4px; }
+  #page pre { max-width: 100%; overflow-x: auto; background: var(--bg-sub, #f8fafc); border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px; padding: 12px; margin: 0 0 12px; }
+  #page pre code { background: transparent; padding: 0; }
+  #page img { max-width: 100%; height: auto; }
+  #page a { overflow-wrap: anywhere; }
 </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
 </head>
 <body>
 <div class="kb-wrap">
   <aside>
-    <h2 style="margin-top:0">Knowledge base</h2>
-    <p class="kb-meta">Frameworks, sovereign pages, data sources. Dated facts; views live in <a href="reports.html">Reports</a>.</p>
+    <h1>Knowledge base</h1>
+    <p class="kb-meta" style="margin:0 0 10px">Frameworks, sovereign pages, data sources. Dated facts; views live in <a href="reports.html">Reports</a>.</p>
     <input id="kb-search" placeholder="Filter pages…">
     <div class="kb-list" id="list">Loading…</div>
-    <p class="kb-meta"><a href="index.html">← Screener</a></p>
+    <p class="kb-meta" style="margin:10px 0 0"><a href="index.html">← Screener</a></p>
   </aside>
   <main id="page"><p class="kb-meta">Select a page.</p></main>
 </div>
@@ -38,14 +57,15 @@
 <script>
 (async function () {
   const list = document.getElementById('list'), main = document.getElementById('page'), search = document.getElementById('kb-search');
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
   let items = [];
   try { items = await (await fetch('knowledge/index.json?ts=' + Date.now())).json(); } catch (e) { list.textContent = 'No pages yet.'; return; }
   function render(filter) {
     const f = (filter || '').toLowerCase();
     let html = '', last = null;
     items.filter(r => !f || (r.title + ' ' + r.section).toLowerCase().includes(f)).forEach(r => {
-      if (r.section !== last) { html += `<div class="kb-section">${r.section}</div>`; last = r.section; }
-      html += `<a href="#${r.path}" data-path="${r.path}">${r.title}<br><span class="kb-meta">${r.updated}</span></a>`;
+      if (r.section !== last) { html += `<div class="kb-section">${esc(r.section)}</div>`; last = r.section; }
+      html += `<a href="#${encodeURI(r.path)}" data-path="${esc(r.path)}">${esc(r.title)}<br><span class="kb-meta">${esc(r.updated)}</span></a>`;
     });
     list.innerHTML = html || '<p class="kb-meta">No match.</p>';
   }
@@ -56,11 +76,19 @@
     let md = await (await fetch(r.path + '?ts=' + Date.now())).text();
     md = md.replace(/^---[\s\S]*?---\s*/, '');
     main.innerHTML = marked.parse(md);
+    main.querySelectorAll('table').forEach(tbl => {
+      if (tbl.parentElement && tbl.parentElement.classList.contains('table-scroll-wrap')) return;
+      const wrap = document.createElement('div');
+      wrap.className = 'table-scroll-wrap';
+      tbl.parentNode.insertBefore(wrap, tbl);
+      wrap.appendChild(tbl);
+    });
   }
   render('');
   search.addEventListener('input', () => render(search.value));
-  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
-  show(location.hash.slice(1));
+  const safeDecode = s => { try { return decodeURIComponent(s); } catch (_) { return s; } };
+  window.addEventListener('hashchange', () => show(safeDecode(location.hash.slice(1))));
+  show(safeDecode(location.hash.slice(1)));
 })();
 </script>
 </body>

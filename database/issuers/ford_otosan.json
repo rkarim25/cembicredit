@@ -18,7 +18,7 @@
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ford_Otosan_Credit_Model.xlsx",
     "last_updated": "2026-11-29",
     "model_type": "corp",
-    "financials_currency": "USD",
+    "financials_currency": "TRY",
     "provenance": "financials rebuilt 29-Nov-26 from Ford Otosan FY24/FY25 Audited & 9M26 KAP IAS 29 Statements; quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
@@ -34,17 +34,6 @@
       "net_leverage": 2.5,
       "observations": {
         "notes": "FY24 revenue TRY 778.8bn (TRY terms), net debt TRY 97.8bn, net debt/EBITDA ~2.5x."
-      }
-    },
-    {
-      "period": "2025A",
-      "is_audited": true,
-      "currency": "USD",
-      "source": "Ford Otosan FY2025 Audited Results & Fitch BB+ Assessment (2026), read 26-Nov-26",
-      "revenue": 19400.0,
-      "net_leverage": 3.0,
-      "observations": {
-        "notes": "FY25 consolidated revenue $19.4bn ($11.5bn exports across 400k+ units; 4Q25 EBITDA TRY 13.77bn). H126 faced Turkish inflation/FX margin squeeze + $137m Ko\u00e7 Finans acquisition; Fitch estimates 2026 gross leverage ~3.0x (BB+ Stable). FY25 revenue TRY 830.8bn ($19.4bn), net debt TRY 99.0bn, FCF ~TRY 80bn; net debt/EBITDA improved to 1.9x."
       }
     },
     {
@@ -92,32 +81,32 @@
   "credit_view": {
     "last_updated": "2026-11-29",
     "verdict": {
-      "stance": "Overweight / Ko\u00e7-Ford Export Champion (BB+ Stable Fitch)",
+      "stance": "Overweight / Koç-Ford Export Champion (BB+ Stable Fitch)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Ko\u00e7 Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Ko\u00e7/Ford parentage anchors BB+ Stable."
+      "summary": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Koç Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Koç/Ford parentage anchors BB+ Stable."
     },
     "positives": [
       "$11.5bn+ EUR/USD export revenue base + Craiova Romania EV/commercial vehicle hub.",
-      "41%/41% Ford Motor & Ko\u00e7 Holding JV governance; rated BB+ Stable (above Turkish sovereign).",
+      "41%/41% Ford Motor & Koç Holding JV governance; rated BB+ Stable (above Turkish sovereign).",
       "Strategic Industrials market positioning in Turkey supporting resilient operating cash generation."
     ],
     "negatives": [
       "Turkish real TRY appreciation compressing domestic/export conversion margins in 2026.",
-      "Heavy EV transition capex and $137m Ko\u00e7 Finans acquisition funding.",
+      "Heavy EV transition capex and $137m Koç Finans acquisition funding.",
       "Exposure to Turkey macro/FX volatility and sovereign spread widening cycles."
     ],
     "background": {
       "business_overview": "Turkey's largest automotive exporter & Ford's European LCV hub.",
-      "asset_perimeter": "G\u00f6lc\u00fck, Yenik\u00f6y, Eski\u015fehir plants (Turkey) + Craiova plant (Romania).",
-      "ownership_governance": "41% Ford Motor, 41% Ko\u00e7 Holding; BIST listed (FROTO)."
+      "asset_perimeter": "Gölcük, Yeniköy, Eskişehir plants (Turkey) + Craiova plant (Romania).",
+      "ownership_governance": "41% Ford Motor, 41% Koç Holding; BIST listed (FROTO)."
     },
     "recent_drivers": [
-      "Nov 2026 \u2014 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
-      "Nov 2026 \u2014 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
-      "2026: Fitch affirmed BB+ Stable, projecting ~3.0x gross debt/EBITDA post-$137m Ko\u00e7 Finans acquisition.",
+      "Nov 2026 — 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
+      "Nov 2026 — 9M 2026 Results: Revenue TRY 679.8bn (-10% YoY), Adj. EBITDA TRY 33.47bn: Q3 standalone revenue TRY 228.9bn and 9M26 adj. EBITDA TRY 33.47bn reflected European LCV pricing/mix pressure and FX effects, cushioned by TRY 54bn cash.",
+      "2026: Fitch affirmed BB+ Stable, projecting ~3.0x gross debt/EBITDA post-$137m Koç Finans acquisition.",
       "2024A: FY24 revenue TRY 778.8bn (TRY terms), net debt TRY 97.8bn, net debt/EBITDA ~2.5x."
     ],
     "catalysts": [
@@ -207,7 +196,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -220,7 +210,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -233,7 +224,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -246,7 +238,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -259,7 +252,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -272,7 +266,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -285,7 +280,8 @@
       "net_leverage": 2.5,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
@@ -297,10 +293,10 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier \u2014 Ford Otomotiv Sanayi (Ford Otosan)",
+      "title": "Initial Filings Dossier — Ford Otomotiv Sanayi (Ford Otosan)",
       "source": "financials built 26-Nov-26 from Ford Otosan FY2025 Audited KAP/Investor Results, Fitch BB+ Review & XS2782775345; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
-      "summary": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Ko\u00e7 Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Ko\u00e7/Ford parentage anchors BB+ Stable."
+      "summary": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Koç Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Koç/Ford parentage anchors BB+ Stable."
     }
   ],
   "recovery_analysis": {
@@ -310,7 +306,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": 5.0,
     "restructuring_framework": "Turkey Commercial Law",
-    "thesis": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Ko\u00e7 Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Ko\u00e7/Ford parentage anchors BB+ Stable. Structural recovery anchored by Turkey industrials asset perimeter and FROTO 7.125% Apr 2029 ($500m, XS2782775345) seniority."
+    "thesis": "Ford Otosan generated $19.4bn FY25 revenue ($11.5bn hard-currency exports) as Ford's primary European commercial vehicle hub (Turkey + Craiova Romania). While H126 Turkish inflation outpacing FX and the $137m Koç Finans buyout pushed 2026E gross leverage toward ~3.0x, dual Koç/Ford parentage anchors BB+ Stable. Structural recovery anchored by Turkey industrials asset perimeter and FROTO 7.125% Apr 2029 ($500m, XS2782775345) seniority."
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -353,6 +349,23 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings."
+    "rcf_financial_covenants": "Liquidity tracked via balance sheet cash & short-term deposits; committed RCF details not granularly broken out in summary filings.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "alt_currency_financials": [
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Ford Otosan FY2025 Audited Results & Fitch BB+ Assessment (2026), read 26-Nov-26",
+        "revenue": 19400.0,
+        "net_leverage": 3.0,
+        "observations": {
+          "notes": "FY25 consolidated revenue $19.4bn ($11.5bn exports across 400k+ units; 4Q25 EBITDA TRY 13.77bn). H126 faced Turkish inflation/FX margin squeeze + $137m Koç Finans acquisition; Fitch estimates 2026 gross leverage ~3.0x (BB+ Stable). FY25 revenue TRY 830.8bn ($19.4bn), net debt TRY 99.0bn, FCF ~TRY 80bn; net debt/EBITDA improved to 1.9x."
+        }
+      }
+    ],
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

@@ -1,6 +1,6 @@
 {
   "source_file": "cognitive-credit-tullow-financials-07-Oct-2026.xlsx",
-  "parsed_at": "2026-10-08T06:44:46.873417",
+  "parsed_at": "2026-12-02T21:46:50.470213",
   "sheets": {
     "Annual and Half-Yearly": {
       "currency_unit": "$mm, Dec year-end",
@@ -41,8 +41,9 @@
         "H/o/H",
         "Y/o/Y"
       ],
-      "row_count": 252,
-      "formula_count": 4028,
+      "row_count": 255,
+      "formula_count": 4034,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -92,7 +93,7 @@
         {
           "row_index": 4,
           "category": "Income Statement",
-          "label": "Other operating income \u2013 insurance proceeds",
+          "label": "Other operating income – insurance proceeds",
           "values": {
             "FY15": 0,
             "FY16": 90.1,
@@ -1857,8 +1858,48 @@
           }
         },
         {
+          "row_index": 35,
+          "category": "Cash Flow Statement",
+          "label": "Profit/(loss) before tax from continuing operations",
+          "values": {
+            "FY24": 173.7,
+            "FY25": -62.7,
+            "LTM": 14,
+            "1H24": 254.3,
+            "2H24": -80.6,
+            "1H25": -49.9,
+            "2H25": -12.8,
+            "1H26": 26.8
+          },
+          "formulas": {
+            "LTM": "=L35+AH35-AF35",
+            "2H24": "=K35-AD35",
+            "2H25": "=L35-AF35"
+          }
+        },
+        {
+          "row_index": 36,
+          "category": "Cash Flow Statement",
+          "label": "Profit before tax from discontinued operations",
+          "values": {
+            "FY24": 147.8,
+            "FY25": 221.9,
+            "LTM": 174.8,
+            "1H24": 113.3,
+            "2H24": 34.5,
+            "1H25": 47.1,
+            "2H25": 174.8,
+            "1H26": 0
+          },
+          "formulas": {
+            "LTM": "=L36+AH36-AF36",
+            "2H24": "=K36-AD36",
+            "2H25": "=L36-AF36"
+          }
+        },
+        {
           "row_index": 37,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Profit/(loss) before tax",
           "values": {
             "FY15": -1297.3,
@@ -1916,7 +1957,7 @@
         },
         {
           "row_index": 38,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Depreciation, depletion and amortisation",
           "values": {
             "FY15": 580.1,
@@ -1969,7 +2010,7 @@
         },
         {
           "row_index": 39,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on bargain purchase",
           "values": {
             "FY15": 0,
@@ -2022,7 +2063,7 @@
         },
         {
           "row_index": 40,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Asset revaluation",
           "values": {
             "FY15": 0,
@@ -2075,7 +2116,7 @@
         },
         {
           "row_index": 41,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Other gains",
           "values": {
             "FY15": 0,
@@ -2128,7 +2169,7 @@
         },
         {
           "row_index": 42,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on disposals, net",
           "values": {
             "FY15": 56.5,
@@ -2181,7 +2222,7 @@
         },
         {
           "row_index": 43,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Goodwill impairment",
           "values": {
             "FY15": 53.7,
@@ -2234,7 +2275,7 @@
         },
         {
           "row_index": 44,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on lease modification",
           "values": {
             "FY15": 0,
@@ -2287,7 +2328,7 @@
         },
         {
           "row_index": 45,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Taxes paid in kind",
           "values": {
             "FY15": 0,
@@ -2340,7 +2381,7 @@
         },
         {
           "row_index": 46,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Exploration costs written off",
           "values": {
             "FY15": 748.9,
@@ -2393,7 +2434,7 @@
         },
         {
           "row_index": 47,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Impairment (reversal)/impairment of property, plant and equipment, net",
           "values": {
             "FY15": 406,
@@ -2446,7 +2487,7 @@
         },
         {
           "row_index": 48,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Restructuring and other provisions expense, net",
           "values": {
             "FY15": 185.5,
@@ -2499,7 +2540,7 @@
         },
         {
           "row_index": 49,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment for other provisions",
           "values": {
             "FY15": 0,
@@ -2552,7 +2593,7 @@
         },
         {
           "row_index": 50,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Provision for inventory",
           "values": {
             "FY15": 22.2,
@@ -2605,7 +2646,7 @@
         },
         {
           "row_index": 51,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decommissioning expenditure",
           "values": {
             "FY15": -40.8,
@@ -2658,7 +2699,7 @@
         },
         {
           "row_index": 52,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Share-based payment charge",
           "values": {
             "FY15": 48.7,
@@ -2711,7 +2752,7 @@
         },
         {
           "row_index": 53,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Loss on hedging instruments",
           "values": {
             "FY15": 58.8,
@@ -2764,7 +2805,7 @@
         },
         {
           "row_index": 54,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on bond buyback",
           "values": {
             "FY15": 0,
@@ -2817,7 +2858,7 @@
         },
         {
           "row_index": 55,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance income",
           "values": {
             "FY15": -4.2,
@@ -2870,7 +2911,7 @@
         },
         {
           "row_index": 56,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance costs",
           "values": {
             "FY15": 149,
@@ -2923,7 +2964,7 @@
         },
         {
           "row_index": 57,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Operating cash flow before working capital movements",
           "values": {
             "FY15": 967.1,
@@ -2997,7 +3038,7 @@
         },
         {
           "row_index": 58,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade and other receivables",
           "values": {
             "FY15": -26.5,
@@ -3050,7 +3091,7 @@
         },
         {
           "row_index": 59,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "(Increase)/decrease in inventories",
           "values": {
             "FY15": 9,
@@ -3103,7 +3144,7 @@
         },
         {
           "row_index": 60,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decrease in trade payables",
           "values": {
             "FY15": -6.3,
@@ -3156,7 +3197,7 @@
         },
         {
           "row_index": 61,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash generated from operating activities",
           "values": {
             "FY15": 943.3,
@@ -3230,7 +3271,7 @@
         },
         {
           "row_index": 62,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Income taxes paid",
           "values": {
             "FY15": 34.9,
@@ -3283,7 +3324,7 @@
         },
         {
           "row_index": 63,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash from operating activities",
           "values": {
             "FY15": 978.2,
@@ -3362,7 +3403,7 @@
         },
         {
           "row_index": 64,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Proceeds from disposals",
           "values": {
             "FY15": 55.8,
@@ -3415,7 +3456,7 @@
         },
         {
           "row_index": 65,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Proceeds from disposals, net of transaction costs",
           "values": {
             "FY15": 0,
@@ -3468,7 +3509,7 @@
         },
         {
           "row_index": 66,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of additional interest in joint operation",
           "values": {
             "FY15": 0,
@@ -3521,7 +3562,7 @@
         },
         {
           "row_index": 67,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of intangible exploration and evaluation assets",
           "values": {
             "FY15": -647.6,
@@ -3574,7 +3615,7 @@
         },
         {
           "row_index": 68,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of property, plant and equipment",
           "values": {
             "FY15": -1092,
@@ -3627,7 +3668,7 @@
         },
         {
           "row_index": 69,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Interest received",
           "values": {
             "FY15": 4.2,
@@ -3680,7 +3721,7 @@
         },
         {
           "row_index": 70,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash used in investing activities",
           "values": {
             "FY15": -1679.6,
@@ -3759,7 +3800,7 @@
         },
         {
           "row_index": 71,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net proceeds from issue of share capital",
           "values": {
             "FY15": 3.5,
@@ -3812,7 +3853,7 @@
         },
         {
           "row_index": 72,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Debt arrangement fees",
           "values": {
             "FY15": -25.7,
@@ -3865,7 +3906,7 @@
         },
         {
           "row_index": 73,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Repayment of borrowings",
           "values": {
             "FY15": -191.8,
@@ -3918,7 +3959,7 @@
         },
         {
           "row_index": 74,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment into trust for repayment of convertible bond",
           "values": {
             "FY15": 0,
@@ -3971,7 +4012,7 @@
         },
         {
           "row_index": 75,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Drawdown of borrowings",
           "values": {
             "FY15": 1168.8,
@@ -4024,7 +4065,7 @@
         },
         {
           "row_index": 76,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Issue of convertible bond",
           "values": {
             "FY15": 0,
@@ -4077,7 +4118,7 @@
         },
         {
           "row_index": 77,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment of obligations under leases",
           "values": {
             "FY15": -3.3,
@@ -4130,7 +4171,7 @@
         },
         {
           "row_index": 78,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance costs paid",
           "values": {
             "FY15": -203.6,
@@ -4183,7 +4224,7 @@
         },
         {
           "row_index": 79,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Distribution to non-controlling interests",
           "values": {
             "FY15": -2.4,
@@ -4236,7 +4277,7 @@
         },
         {
           "row_index": 80,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Dividends paid",
           "values": {
             "FY15": 0,
@@ -4289,7 +4330,7 @@
         },
         {
           "row_index": 81,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash used in financing activities",
           "values": {
             "FY15": 745.5,
@@ -4368,7 +4409,7 @@
         },
         {
           "row_index": 82,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net decrease in cash and cash equivalents",
           "values": {
             "FY15": 44.1,
@@ -4447,7 +4488,7 @@
         },
         {
           "row_index": 83,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash and cash equivalents at beginning of period",
           "values": {
             "FY15": 319,
@@ -4514,7 +4555,7 @@
         },
         {
           "row_index": 84,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Foreign exchange gain/(loss)",
           "values": {
             "FY15": -7.4,
@@ -4567,7 +4608,7 @@
         },
         {
           "row_index": 85,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash and cash equivalents at end of period",
           "values": {
             "FY15": 355.7,
@@ -6610,7 +6651,7 @@
         {
           "row_index": 125,
           "category": "Balance Sheet",
-          "label": "Hedge reserve \u2013 time value",
+          "label": "Hedge reserve – time value",
           "values": {
             "FY15": 0,
             "FY16": 0,
@@ -7034,7 +7075,7 @@
         {
           "row_index": 135,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 Revolving Norwegian exploration finance facility",
+          "label": "Bank borrowings – Revolving Norwegian exploration finance facility",
           "values": {
             "FY15": 59.6,
             "FY16": 83.4,
@@ -7073,7 +7114,7 @@
         {
           "row_index": 136,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 Reserves Based Lending credit facility",
+          "label": "Bank borrowings – Reserves Based Lending credit facility",
           "values": {
             "FY15": 14.2,
             "FY16": 508.1,
@@ -7112,7 +7153,7 @@
         {
           "row_index": 137,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after one year but within two years Reserves Based lending credit facility",
+          "label": "Bank borrowings – after one year but within two years Reserves Based lending credit facility",
           "values": {
             "FY15": 800,
             "FY16": 906.2,
@@ -7151,7 +7192,7 @@
         {
           "row_index": 138,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after one year but within two years Revolving credit facility",
+          "label": "Bank borrowings – after one year but within two years Revolving credit facility",
           "values": {
             "FY15": 0,
             "FY16": 364.6,
@@ -7190,7 +7231,7 @@
         {
           "row_index": 139,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after two years but within five years Reserves Based Lending credit facility",
+          "label": "Bank borrowings – after two years but within five years Reserves Based Lending credit facility",
           "values": {
             "FY15": 2165.6,
             "FY16": 1561.7,
@@ -7229,7 +7270,7 @@
         {
           "row_index": 140,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after two years but within five years 6.0% Senior Notes due 2020 ($650 million)",
+          "label": "Bank borrowings – after two years but within five years 6.0% Senior Notes due 2020 ($650 million)",
           "values": {
             "FY15": 646.4,
             "FY16": 647.6,
@@ -9181,7 +9222,7 @@
         {
           "row_index": 192,
           "category": "Geographic and Segmental Disclosure",
-          "label": "C\u00f4te d'Ivoire",
+          "label": "Côte d'Ivoire",
           "values": {
             "FY15": 91.8,
             "FY16": 61.3,
@@ -9728,7 +9769,7 @@
         {
           "row_index": 209,
           "category": "KPIs",
-          "label": "C\u00f4te d'Ivoire oil (thousands)",
+          "label": "Côte d'Ivoire oil (thousands)",
           "values": {
             "FY20": 2.1,
             "FY22": 1.8,
@@ -9739,8 +9780,17 @@
           "formulas": {}
         },
         {
+          "row_index": 210,
+          "category": "KPIs",
+          "label": "Gas production (thousands)",
+          "values": {
+            "FY23": 6.9
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 211,
-          "category": "Gas production (thousands)",
+          "category": "KPIs",
           "label": "Group (thousands)",
           "values": {
             "FY19": 86.8,
@@ -13975,8 +14025,9 @@
         "FY25",
         "1H26"
       ],
-      "row_count": 240,
-      "formula_count": 3116,
+      "row_count": 255,
+      "formula_count": 3155,
+      "uncached_formula_count": 0,
       "rows": [
         {
           "row_index": 3,
@@ -14010,7 +14061,7 @@
         {
           "row_index": 4,
           "category": "Income Statement",
-          "label": "Other operating income \u2013 insurance proceeds",
+          "label": "Other operating income – insurance proceeds",
           "values": {
             "FY15": 0,
             "FY16": 90.1,
@@ -15220,8 +15271,38 @@
           }
         },
         {
+          "row_index": 35,
+          "category": "Cash Flow Statement",
+          "label": "Profit/(loss) before tax from continuing operations",
+          "values": {
+            "FY24": 173.7,
+            "1H25": -130.5,
+            "FY25": -62.7,
+            "1H26": 14
+          },
+          "formulas": {
+            "1H25": "=T35+'Annual and Half-Yearly'!AF35-'Annual and Half-Yearly'!AD35",
+            "1H26": "=V35+'Annual and Half-Yearly'!AH35-'Annual and Half-Yearly'!AF35"
+          }
+        },
+        {
+          "row_index": 36,
+          "category": "Cash Flow Statement",
+          "label": "Profit before tax from discontinued operations",
+          "values": {
+            "FY24": 147.8,
+            "1H25": 81.6,
+            "FY25": 221.9,
+            "1H26": 174.8
+          },
+          "formulas": {
+            "1H25": "=T36+'Annual and Half-Yearly'!AF36-'Annual and Half-Yearly'!AD36",
+            "1H26": "=V36+'Annual and Half-Yearly'!AH36-'Annual and Half-Yearly'!AF36"
+          }
+        },
+        {
           "row_index": 37,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Profit/(loss) before tax",
           "values": {
             "FY15": -1297.3,
@@ -15263,7 +15344,7 @@
         },
         {
           "row_index": 38,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Depreciation, depletion and amortisation",
           "values": {
             "FY15": 580.1,
@@ -15303,7 +15384,7 @@
         },
         {
           "row_index": 39,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on bargain purchase",
           "values": {
             "FY15": 0,
@@ -15343,7 +15424,7 @@
         },
         {
           "row_index": 40,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Asset revaluation",
           "values": {
             "FY15": 0,
@@ -15383,7 +15464,7 @@
         },
         {
           "row_index": 41,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Other gains",
           "values": {
             "FY15": 0,
@@ -15423,7 +15504,7 @@
         },
         {
           "row_index": 42,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on disposals, net",
           "values": {
             "FY15": 56.5,
@@ -15463,7 +15544,7 @@
         },
         {
           "row_index": 43,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Goodwill impairment",
           "values": {
             "FY15": 53.7,
@@ -15503,7 +15584,7 @@
         },
         {
           "row_index": 44,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on lease modification",
           "values": {
             "FY15": 0,
@@ -15543,7 +15624,7 @@
         },
         {
           "row_index": 45,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Taxes paid in kind",
           "values": {
             "FY15": 0,
@@ -15583,7 +15664,7 @@
         },
         {
           "row_index": 46,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Exploration costs written off",
           "values": {
             "FY15": 748.9,
@@ -15623,7 +15704,7 @@
         },
         {
           "row_index": 47,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Impairment (reversal)/impairment of property, plant and equipment, net",
           "values": {
             "FY15": 406,
@@ -15663,7 +15744,7 @@
         },
         {
           "row_index": 48,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Restructuring and other provisions expense, net",
           "values": {
             "FY15": 185.5,
@@ -15703,7 +15784,7 @@
         },
         {
           "row_index": 49,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment for other provisions",
           "values": {
             "FY15": 0,
@@ -15743,7 +15824,7 @@
         },
         {
           "row_index": 50,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Provision for inventory",
           "values": {
             "FY15": 22.2,
@@ -15783,7 +15864,7 @@
         },
         {
           "row_index": 51,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decommissioning expenditure",
           "values": {
             "FY15": -40.8,
@@ -15823,7 +15904,7 @@
         },
         {
           "row_index": 52,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Share-based payment charge",
           "values": {
             "FY15": 48.7,
@@ -15863,7 +15944,7 @@
         },
         {
           "row_index": 53,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Loss on hedging instruments",
           "values": {
             "FY15": 58.8,
@@ -15903,7 +15984,7 @@
         },
         {
           "row_index": 54,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Gain on bond buyback",
           "values": {
             "FY15": 0,
@@ -15943,7 +16024,7 @@
         },
         {
           "row_index": 55,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance income",
           "values": {
             "FY15": -4.2,
@@ -15983,7 +16064,7 @@
         },
         {
           "row_index": 56,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance costs",
           "values": {
             "FY15": 149,
@@ -16023,7 +16104,7 @@
         },
         {
           "row_index": 57,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Operating cash flow before working capital movements",
           "values": {
             "FY15": 967.1,
@@ -16074,7 +16155,7 @@
         },
         {
           "row_index": 58,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decrease/(increase) in trade and other receivables",
           "values": {
             "FY15": -26.5,
@@ -16114,7 +16195,7 @@
         },
         {
           "row_index": 59,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "(Increase)/decrease in inventories",
           "values": {
             "FY15": 9,
@@ -16154,7 +16235,7 @@
         },
         {
           "row_index": 60,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Decrease in trade payables",
           "values": {
             "FY15": -6.3,
@@ -16194,7 +16275,7 @@
         },
         {
           "row_index": 61,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash generated from operating activities",
           "values": {
             "FY15": 943.3,
@@ -16245,7 +16326,7 @@
         },
         {
           "row_index": 62,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Income taxes paid",
           "values": {
             "FY15": 34.9,
@@ -16285,7 +16366,7 @@
         },
         {
           "row_index": 63,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash from operating activities",
           "values": {
             "FY15": 978.2,
@@ -16336,7 +16417,7 @@
         },
         {
           "row_index": 64,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Proceeds from disposals",
           "values": {
             "FY15": 55.8,
@@ -16376,7 +16457,7 @@
         },
         {
           "row_index": 65,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Proceeds from disposals, net of transaction costs",
           "values": {
             "FY15": 0,
@@ -16416,7 +16497,7 @@
         },
         {
           "row_index": 66,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of additional interest in joint operation",
           "values": {
             "FY15": 0,
@@ -16456,7 +16537,7 @@
         },
         {
           "row_index": 67,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of intangible exploration and evaluation assets",
           "values": {
             "FY15": -647.6,
@@ -16496,7 +16577,7 @@
         },
         {
           "row_index": 68,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Purchase of property, plant and equipment",
           "values": {
             "FY15": -1092,
@@ -16536,7 +16617,7 @@
         },
         {
           "row_index": 69,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Interest received",
           "values": {
             "FY15": 4.2,
@@ -16576,7 +16657,7 @@
         },
         {
           "row_index": 70,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash used in investing activities",
           "values": {
             "FY15": -1679.6,
@@ -16627,7 +16708,7 @@
         },
         {
           "row_index": 71,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net proceeds from issue of share capital",
           "values": {
             "FY15": 3.5,
@@ -16667,7 +16748,7 @@
         },
         {
           "row_index": 72,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Debt arrangement fees",
           "values": {
             "FY15": -25.7,
@@ -16707,7 +16788,7 @@
         },
         {
           "row_index": 73,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Repayment of borrowings",
           "values": {
             "FY15": -191.8,
@@ -16747,7 +16828,7 @@
         },
         {
           "row_index": 74,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment into trust for repayment of convertible bond",
           "values": {
             "FY15": 0,
@@ -16787,7 +16868,7 @@
         },
         {
           "row_index": 75,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Drawdown of borrowings",
           "values": {
             "FY15": 1168.8,
@@ -16827,7 +16908,7 @@
         },
         {
           "row_index": 76,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Issue of convertible bond",
           "values": {
             "FY15": 0,
@@ -16867,7 +16948,7 @@
         },
         {
           "row_index": 77,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Payment of obligations under leases",
           "values": {
             "FY15": -3.3,
@@ -16907,7 +16988,7 @@
         },
         {
           "row_index": 78,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Finance costs paid",
           "values": {
             "FY15": -203.6,
@@ -16947,7 +17028,7 @@
         },
         {
           "row_index": 79,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Distribution to non-controlling interests",
           "values": {
             "FY15": -2.4,
@@ -16987,7 +17068,7 @@
         },
         {
           "row_index": 80,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Dividends paid",
           "values": {
             "FY15": 0,
@@ -17027,7 +17108,7 @@
         },
         {
           "row_index": 81,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net cash used in financing activities",
           "values": {
             "FY15": 745.5,
@@ -17078,7 +17159,7 @@
         },
         {
           "row_index": 82,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Net decrease in cash and cash equivalents",
           "values": {
             "FY15": 44.1,
@@ -17129,7 +17210,7 @@
         },
         {
           "row_index": 83,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash and cash equivalents at beginning of period",
           "values": {
             "FY15": 319,
@@ -17170,7 +17251,7 @@
         },
         {
           "row_index": 84,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Foreign exchange gain/(loss)",
           "values": {
             "FY15": -7.4,
@@ -17210,7 +17291,7 @@
         },
         {
           "row_index": 85,
-          "category": "Profit before tax from discontinued operations",
+          "category": "Cash Flow Statement",
           "label": "Cash and cash equivalents at end of period",
           "values": {
             "FY15": 355.7,
@@ -18893,7 +18974,7 @@
         {
           "row_index": 125,
           "category": "Balance Sheet",
-          "label": "Hedge reserve \u2013 time value",
+          "label": "Hedge reserve – time value",
           "values": {
             "FY15": 0,
             "1H16": 0,
@@ -19235,7 +19316,7 @@
         {
           "row_index": 135,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 Revolving Norwegian exploration finance facility",
+          "label": "Bank borrowings – Revolving Norwegian exploration finance facility",
           "values": {
             "FY15": 59.6,
             "FY16": 83.4,
@@ -19269,7 +19350,7 @@
         {
           "row_index": 136,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 Reserves Based Lending credit facility",
+          "label": "Bank borrowings – Reserves Based Lending credit facility",
           "values": {
             "FY15": 14.2,
             "FY16": 508.1,
@@ -19303,7 +19384,7 @@
         {
           "row_index": 137,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after one year but within two years Reserves Based lending credit facility",
+          "label": "Bank borrowings – after one year but within two years Reserves Based lending credit facility",
           "values": {
             "FY15": 800,
             "FY16": 906.2,
@@ -19337,7 +19418,7 @@
         {
           "row_index": 138,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after one year but within two years Revolving credit facility",
+          "label": "Bank borrowings – after one year but within two years Revolving credit facility",
           "values": {
             "FY15": 0,
             "FY16": 364.6,
@@ -19371,7 +19452,7 @@
         {
           "row_index": 139,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after two years but within five years Reserves Based Lending credit facility",
+          "label": "Bank borrowings – after two years but within five years Reserves Based Lending credit facility",
           "values": {
             "FY15": 2165.6,
             "FY16": 1561.7,
@@ -19405,7 +19486,7 @@
         {
           "row_index": 140,
           "category": "Debt Note",
-          "label": "Bank borrowings \u2013 after two years but within five years 6.0% Senior Notes due 2020 ($650 million)",
+          "label": "Bank borrowings – after two years but within five years 6.0% Senior Notes due 2020 ($650 million)",
           "values": {
             "FY15": 646.4,
             "FY16": 647.6,
@@ -20613,8 +20694,135 @@
           }
         },
         {
+          "row_index": 182,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Ghana",
+          "values": {
+            "FY19": 1261.5,
+            "1H20": 1073.8,
+            "FY20": 963.5,
+            "1H21": 984.9,
+            "FY21": 1020.4,
+            "1H22": 1299.8,
+            "FY22": 1578.5,
+            "1H23": 1376.9,
+            "FY23": 1311.4,
+            "1H24": 1435,
+            "FY24": 1325.4,
+            "1H25": 1025.2,
+            "FY25": 833,
+            "1H26": 967.5
+          },
+          "formulas": {
+            "1H20": "=J182+'Annual and Half-Yearly'!V182-'Annual and Half-Yearly'!T182",
+            "1H21": "=L182+'Annual and Half-Yearly'!X182-'Annual and Half-Yearly'!V182",
+            "1H22": "=N182+'Annual and Half-Yearly'!Z182-'Annual and Half-Yearly'!X182",
+            "1H23": "=P182+'Annual and Half-Yearly'!AB182-'Annual and Half-Yearly'!Z182",
+            "1H24": "=R182+'Annual and Half-Yearly'!AD182-'Annual and Half-Yearly'!AB182",
+            "1H25": "=T182+'Annual and Half-Yearly'!AF182-'Annual and Half-Yearly'!AD182",
+            "1H26": "=V182+'Annual and Half-Yearly'!AH182-'Annual and Half-Yearly'!AF182"
+          }
+        },
+        {
+          "row_index": 183,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Non- Operated",
+          "values": {
+            "FY19": 421.1,
+            "1H20": 467.5,
+            "FY20": 432.6,
+            "1H21": 459.4,
+            "FY21": 417.9,
+            "1H22": 407.6,
+            "FY22": 524,
+            "1H23": 520.1,
+            "FY23": 461.8,
+            "1H24": 218.7,
+            "FY24": 35.4,
+            "1H25": 15.1,
+            "FY25": 0,
+            "1H26": 0
+          },
+          "formulas": {
+            "1H20": "=J183+'Annual and Half-Yearly'!V183-'Annual and Half-Yearly'!T183",
+            "1H21": "=L183+'Annual and Half-Yearly'!X183-'Annual and Half-Yearly'!V183",
+            "1H22": "=N183+'Annual and Half-Yearly'!Z183-'Annual and Half-Yearly'!X183",
+            "1H23": "=P183+'Annual and Half-Yearly'!AB183-'Annual and Half-Yearly'!Z183",
+            "1H24": "=R183+'Annual and Half-Yearly'!AD183-'Annual and Half-Yearly'!AB183",
+            "1H25": "=T183+'Annual and Half-Yearly'!AF183-'Annual and Half-Yearly'!AD183",
+            "1H26": "=V183+'Annual and Half-Yearly'!AH183-'Annual and Half-Yearly'!AF183"
+          }
+        },
+        {
+          "row_index": 184,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Sales revenue by origin (Corporate)",
+          "values": {
+            "FY19": 0,
+            "1H20": 0,
+            "FY20": 0,
+            "1H21": 0,
+            "FY21": 0,
+            "1H22": 0,
+            "FY22": -319.4,
+            "1H23": -319.4,
+            "FY23": -139.1,
+            "1H24": -139.1,
+            "FY24": -73.6,
+            "1H25": -73.6,
+            "FY25": 0,
+            "1H26": 0
+          },
+          "formulas": {
+            "1H20": "=J184+'Annual and Half-Yearly'!V184-'Annual and Half-Yearly'!T184",
+            "1H21": "=L184+'Annual and Half-Yearly'!X184-'Annual and Half-Yearly'!V184",
+            "1H22": "=N184+'Annual and Half-Yearly'!Z184-'Annual and Half-Yearly'!X184",
+            "1H23": "=P184+'Annual and Half-Yearly'!AB184-'Annual and Half-Yearly'!Z184",
+            "1H24": "=R184+'Annual and Half-Yearly'!AD184-'Annual and Half-Yearly'!AB184",
+            "1H25": "=T184+'Annual and Half-Yearly'!AF184-'Annual and Half-Yearly'!AD184",
+            "1H26": "=V184+'Annual and Half-Yearly'!AH184-'Annual and Half-Yearly'!AF184"
+          }
+        },
+        {
+          "row_index": 185,
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Total Revenue by Segment",
+          "values": {
+            "FY19": 1682.6,
+            "1H20": 1541.3,
+            "FY20": 1396.1,
+            "1H21": 1444.3,
+            "FY21": 1438.3,
+            "1H22": 1707.4,
+            "FY22": 1783.1,
+            "1H23": 1577.6,
+            "FY23": 1634.1,
+            "1H24": 1514.6,
+            "FY24": 1287.2,
+            "1H25": 966.7,
+            "FY25": 833,
+            "1H26": 967.5
+          },
+          "formulas": {
+            "FY19": "=SUM(J182:J183)",
+            "1H20": "=SUM(K182:K184)",
+            "FY20": "=SUM(L182:L183)",
+            "1H21": "=SUM(M182:M184)",
+            "FY21": "=SUM(N182:N183)",
+            "1H22": "=SUM(O182:O184)",
+            "FY22": "=SUM(P182:P184)",
+            "1H23": "=SUM(Q182:Q184)",
+            "FY23": "=SUM(R182:R184)",
+            "1H24": "=SUM(S182:S184)",
+            "FY24": "=SUM(T182:T184)",
+            "1H25": "=SUM(U182:U184)",
+            "FY25": "=V182",
+            "1H26": "=SUM(W182:W184)"
+          }
+        },
+        {
           "row_index": 186,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Ghana",
           "values": {
             "FY15": 869.1,
@@ -20654,7 +20862,7 @@
         },
         {
           "row_index": 187,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Mauritania",
           "values": {
             "FY15": 18.9,
@@ -20694,7 +20902,7 @@
         },
         {
           "row_index": 188,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Netherlands",
           "values": {
             "FY15": 57.5,
@@ -20734,7 +20942,7 @@
         },
         {
           "row_index": 189,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "UK",
           "values": {
             "FY15": 69.2,
@@ -20774,7 +20982,7 @@
         },
         {
           "row_index": 190,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Gabon",
           "values": {
             "FY15": 284.3,
@@ -20814,7 +21022,7 @@
         },
         {
           "row_index": 191,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Congo",
           "values": {
             "FY15": 39.7,
@@ -20854,8 +21062,8 @@
         },
         {
           "row_index": 192,
-          "category": "Total Revenue by Segment",
-          "label": "C\u00f4te d'Ivoire",
+          "category": "Geographic and Segmental Disclosure",
+          "label": "Côte d'Ivoire",
           "values": {
             "FY15": 91.8,
             "FY16": 61.3,
@@ -20894,7 +21102,7 @@
         },
         {
           "row_index": 193,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Equatorial Guinea",
           "values": {
             "FY15": 176.1,
@@ -20934,7 +21142,7 @@
         },
         {
           "row_index": 194,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Other",
           "values": {
             "FY15": 0,
@@ -20974,7 +21182,7 @@
         },
         {
           "row_index": 195,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Corporate",
           "values": {
             "FY15": 0,
@@ -21014,7 +21222,7 @@
         },
         {
           "row_index": 196,
-          "category": "Total Revenue by Segment",
+          "category": "Geographic and Segmental Disclosure",
           "label": "Total Revenue by Geography",
           "values": {
             "FY15": 1606.6,
@@ -21098,8 +21306,21 @@
           "formulas": {}
         },
         {
+          "row_index": 201,
+          "category": "KPIs",
+          "label": "DD&A before impairment charges ($/bbl)",
+          "values": {
+            "FY21": 16.7,
+            "FY22": 18.4,
+            "FY23": 18.8,
+            "FY24": 21.9,
+            "FY25": 25.3
+          },
+          "formulas": {}
+        },
+        {
           "row_index": 202,
-          "category": "DD&A before impairment charges ($/bbl)",
+          "category": "KPIs",
           "label": "Production (MMboe)",
           "values": {
             "FY16": 26.4,
@@ -21136,7 +21357,7 @@
         },
         {
           "row_index": 203,
-          "category": "DD&A before impairment charges ($/bbl)",
+          "category": "KPIs",
           "label": "Underlying cash operating costs per boe ($/boe)",
           "values": {
             "FY16": 14.3,
@@ -21149,6 +21370,97 @@
             "FY23": 12.8,
             "FY24": 10.5,
             "FY25": 13.8
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 204,
+          "category": "KPIs",
+          "label": "Normalised cash operating costs per boe ($/boe)",
+          "values": {
+            "FY20": 11.8,
+            "FY21": 12.1,
+            "FY22": 11.3,
+            "FY23": 11.7,
+            "FY24": 10,
+            "FY25": 12.1
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 205,
+          "category": "KPIs",
+          "label": "Ghana oil (thousands)",
+          "values": {
+            "FY19": 62,
+            "FY20": 52.4,
+            "FY21": 42.1,
+            "FY22": 44.4,
+            "FY23": 42.6
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 206,
+          "category": "KPIs",
+          "label": "Equatorial Guinea (thousands)",
+          "values": {
+            "FY20": 4.8
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 207,
+          "category": "KPIs",
+          "label": "Non-operated portfolio oil (thousands)",
+          "values": {
+            "FY19": 24.8,
+            "FY21": 17.2,
+            "FY23": 13.2
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 208,
+          "category": "KPIs",
+          "label": "Gabon oil (thousands)",
+          "values": {
+            "FY20": 15.5,
+            "FY22": 14.9,
+            "FY23": 12.2
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 209,
+          "category": "KPIs",
+          "label": "Côte d'Ivoire oil (thousands)",
+          "values": {
+            "FY20": 2.1,
+            "FY22": 1.8,
+            "FY23": 1
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 210,
+          "category": "KPIs",
+          "label": "Gas production (thousands)",
+          "values": {
+            "FY23": 6.9
+          },
+          "formulas": {}
+        },
+        {
+          "row_index": 211,
+          "category": "KPIs",
+          "label": "Group (thousands)",
+          "values": {
+            "FY19": 86.8,
+            "FY20": 74.9,
+            "FY21": 59.2,
+            "FY22": 61.1,
+            "FY23": 62.7
           },
           "formulas": {}
         },

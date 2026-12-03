@@ -196,7 +196,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Africa Finance Corporation (AFC) \u2014 Verified Filings & Credit Profile",
+      "title": "Africa Finance Corporation (AFC) — Verified Filings & Credit Profile",
       "source": "financials built 27-Nov-26 from AFC FY24/FY25 Annual Reports & 2026 DCM Announcements; quotes await [BBG]",
       "summary": "FY24 rev >$1.1bn, assets $14.4bn, LCR 194%; Jul-26 $500m 5.375% Jul-31 & $500m Perp Hybrid (XS2933422888)."
     }
@@ -213,7 +213,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -226,7 +227,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -239,7 +241,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -252,7 +255,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -265,7 +269,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -278,12 +283,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "supplementary_data": {
     "lcr_pct": 194.0,
-    "liquidity_horizon_months": 34
+    "liquidity_horizon_months": 34,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": {
@@ -325,6 +332,7 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Supranational MDB Statute / Basel III prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Supranational MDB Statute / Basel III prudential compliance.",
+    "data_quality": "legacy_template_unverified"
   }
 }

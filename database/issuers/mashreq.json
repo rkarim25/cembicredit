@@ -16,7 +16,7 @@
     "model_file": "Mashreqbank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8130-b1c9-e24d5e6f5d20",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mashreqbank_Credit_Model.xlsx",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-02",
     "model_type": "bank",
     "financials_currency": "AED",
     "provenance": "financials built 22-Nov-26 from Mashreq FY2025 audited results and Q3/9M 2026 release; quotes await [BBG] capture"
@@ -26,35 +26,67 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
-      "source": "Mashreqbank FY2025 Audited Financial Statements, read 22-Nov-26",
-      "assets": 335000.0,
-      "deposits": 205000.0,
+      "source": "Mashreqbank PSC EY Audited FY2025 Annual Report (AED m)",
+      "assets": 334633.9,
+      "deposits": 204895.4,
       "total_income": 12600.0,
-      "net_profit": 7000.0,
+      "net_profit": 6970.2,
       "npl_pct": 1.0,
       "observations": {
         "notes": "FY25 assets AED 335bn (+25% YoY), deposits AED 205bn (+27% YoY, 62% CASA), operating income AED 12.6bn, PBT AED 8.3bn, PAT AED 7.0bn, NPL 1.0%."
-      }
+      },
+      "nii": 8141.3,
+      "total_operating_income": 12576.4,
+      "ppop": 8705.1,
+      "loans": 164348.7,
+      "equity": 40576.6,
+      "cet1_pct": 12.3,
+      "car_pct": 14.51,
+      "roe_pct": 19.5,
+      "nim_pct": 3.1,
+      "ldr_pct": 80.2
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "AED",
-      "source": "Mashreqbank Q3/9M 2026 Financial Results, read 22-Nov-26",
-      "assets": 405600.0,
-      "loans": 190600.0,
-      "deposits": 237100.0,
-      "nii": 6500.0,
+      "source": "Mashreqbank PSC Q3/9M 2026 Unaudited FS & Investor Presentation (AED m)",
+      "assets": 405550.1,
+      "loans": 190618.2,
+      "deposits": 237089.6,
+      "nii": 6517.9,
       "fees": 3900.0,
       "total_income": 10400.0,
-      "net_profit": 6100.0,
+      "net_profit": 6122.0,
       "roe_pct": 20.4,
-      "ldr_pct": 80.0,
+      "ldr_pct": 80.4,
       "npl_pct": 0.7,
-      "car_pct": 16.7,
+      "car_pct": 16.74,
       "observations": {
         "notes": "9M26 assets surged +33% YoY to AED 405.6bn, loans AED 190.6bn (+33% YoY), deposits AED 237.1bn (+27% YoY), NPAT AED 6.1bn (+18% YoY; PBT AED 7.3bn), ROE 20.4%, NPL 0.7% (311% coverage, AED 116m net impairment release), CAR 16.7%, LCR 124%."
-      }
+      },
+      "total_operating_income": 10410.6,
+      "ppop": 7143.0,
+      "equity": 47281.2,
+      "cet1_pct": 13.19,
+      "nim_pct": 2.7
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Mashreqbank PSC EY Audited FY2025 Annual Report Comparative (AED m)",
+      "nii": 8388.1,
+      "total_operating_income": 13415.7,
+      "ppop": 9719.8,
+      "net_profit": 9017.4,
+      "assets": 267453.2,
+      "loans": 124758.4,
+      "deposits": 160939.7,
+      "equity": 37780.2,
+      "cet1_pct": 14.4,
+      "car_pct": 17.49,
+      "roe_pct": 29.0
     }
   ],
   "capital_structure_tranches": [
@@ -222,7 +254,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -235,7 +268,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -248,7 +282,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -261,7 +296,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -274,7 +310,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -287,7 +324,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -300,7 +338,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -313,7 +352,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -326,7 +366,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -339,7 +380,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -352,7 +394,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "management_guidance_tracker": [
@@ -415,6 +458,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of the UAE (CBUAE) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of the UAE (CBUAE) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

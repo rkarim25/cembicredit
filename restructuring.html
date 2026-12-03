@@ -4,19 +4,46 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Special Situations, Workouts &amp; Restructuring Hub | CEMBI Credit Master Platform</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css?v=202612020519">
-  <script src="js/issuers_data.js?v=202612020519"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612030652">
+  <script src="js/issuers_data.js?v=202612030652"></script>
   
   <style>
     :root {
-      --accent-restruct: #e11d48;
-      --accent-restruct-bg: rgba(225, 29, 72, 0.08);
-      --accent-restruct-border: rgba(225, 29, 72, 0.25);
+      --accent-restruct: #b91c1c;
+      --accent-restruct-bg: rgba(185, 28, 28, 0.08);
+      --accent-restruct-border: rgba(185, 28, 28, 0.25);
+    }
+
+    .btn-gold {
+      background: #92400e !important;
+      color: #ffffff !important;
+      font-weight: 700 !important;
+      border: 1px solid #78350f !important;
+      box-shadow: 0 2px 6px rgba(146, 64, 14, 0.22) !important;
+    }
+
+    .btn-gold:hover {
+      background: #78350f !important;
+      box-shadow: 0 4px 12px rgba(120, 53, 15, 0.3) !important;
+    }
+
+    a.btn-primary,
+    a.btn-primary:hover {
+      color: #ffffff;
+    }
+
+    .table-scroll-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
     }
     
     .hub-hero {
@@ -25,12 +52,13 @@
       border-radius: 12px;
       padding: 24px 28px;
       margin-bottom: 24px;
-      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.04);
+      box-shadow: 0 4px 12px rgba(185, 28, 28, 0.05);
     }
     
     .hub-hero-title {
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 12px;
       margin-bottom: 8px;
     }
@@ -45,7 +73,7 @@
     
     .hub-hero-desc {
       font-size: 13px;
-      color: #475569;
+      color: #334155;
       max-width: 900px;
       line-height: 1.6;
       margin-bottom: 18px;
@@ -53,16 +81,17 @@
     
     .hub-kpi-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
       gap: 14px;
     }
     
     .hub-kpi-card {
       background: #ffffff;
-      border: 1px solid #f1f5f9;
+      border: 1px solid #e2e8f0;
       border-radius: 8px;
       padding: 14px 16px;
-      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+      box-shadow: 0 2px 4px rgba(15, 23, 42, 0.03);
+      min-width: 0;
     }
     
     .hub-kpi-label {
@@ -70,7 +99,7 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.5px;
-      color: #64748b;
+      color: #475569;
       margin-bottom: 4px;
     }
     
@@ -83,16 +112,20 @@
     
     .hub-kpi-sub {
       font-size: 11px;
-      color: #94a3b8;
+      color: #475569;
       margin-top: 3px;
     }
     
     /* Interactive Sandboxes Grid */
     .sandbox-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
       gap: 18px;
       margin-bottom: 30px;
+    }
+
+    .sandbox-grid > * {
+      min-width: 0;
     }
     
     .sandbox-card {
@@ -106,11 +139,12 @@
       transition: all 0.2s ease;
       position: relative;
       overflow: hidden;
+      min-width: 0;
     }
     
     .sandbox-card:hover {
       border-color: #cbd5e1;
-      box-shadow: 0 6px 16px rgba(0,0,0,0.05);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
       transform: translateY(-2px);
     }
     
@@ -122,6 +156,8 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 10px;
       margin-bottom: 12px;
     }
     
@@ -134,7 +170,7 @@
     
     .sandbox-meta {
       font-size: 11.5px;
-      color: #64748b;
+      color: #475569;
       display: flex;
       gap: 8px;
       align-items: center;
@@ -143,7 +179,7 @@
     
     .sandbox-metrics {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 8px;
       background: #f8fafc;
       border: 1px solid #e2e8f0;
@@ -155,7 +191,7 @@
     
     .sandbox-metric-lbl {
       font-size: 10px;
-      color: #64748b;
+      color: #475569;
       font-weight: 600;
       text-transform: uppercase;
     }
@@ -170,7 +206,7 @@
     
     .sandbox-body {
       font-size: 12px;
-      color: #475569;
+      color: #334155;
       line-height: 1.5;
       margin-bottom: 16px;
     }
@@ -181,7 +217,7 @@
       flex-wrap: wrap;
       align-items: center;
       padding-top: 12px;
-      border-top: 1px solid #f1f5f9;
+      border-top: 1px solid #e2e8f0;
     }
     
     /* Ranking Table Section */
@@ -208,12 +244,77 @@
       color: #0f172a;
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
     }
+
+    .restruct-mode-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+      max-width: 100%;
+    }
+
+    .restruct-mode-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      color: #334155;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .restruct-mode-btn:hover {
+      background: #f1f5f9;
+      color: #0f172a;
+      border-color: #94a3b8;
+    }
+
+    .restruct-mode-btn.active {
+      background: #0f2942;
+      color: #ffffff;
+      border-color: #0f2942;
+    }
+
+    .rmt-count {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: #f1f5f9;
+      color: #334155;
+      border-radius: 999px;
+      padding: 1px 6px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .restruct-mode-btn.active .rmt-count {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    @media (max-width: 768px) {
+      .container { padding: 14px 12px 40px 12px; }
+      .hub-hero { padding: 16px; }
+      .sandbox-card { padding: 16px; }
+      .restruct-table-card { padding: 14px; }
+    }
+
+    @media (max-width: 420px) {
+      .sandbox-metrics { grid-template-columns: 1fr; }
+    }
   </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script defer src="js/site-header.js?v=202612030652"></script>
 </head>
 <body>
 
@@ -223,22 +324,22 @@
       <div class="brand-logo">CEMBI</div>
       <div>
         <div class="brand-title">Credit Master Platform</div>
-        <div class="brand-subtitle">85 Corporate Issuers &bull; Multi-Year Cash Flow Models &bull; Restructuring &amp; Workout Engines</div>
+        <div class="brand-subtitle" id="restruct-universe-sub">273 Corporate &amp; Bank Issuers &bull; Multi-Year Cash Flow Models &bull; Restructuring &amp; Workout Engines</div>
       </div>
     </div>
     <nav>
       <a href="index.html" class="nav-link">Comp Sheet &amp; Screener</a>
       <a href="company.html" class="nav-link">Company Page</a>
       <a href="restructuring.html" class="nav-link active" style="color:var(--accent-restruct); font-weight:800;" title="Special Situations, Workouts & Interactive Restructuring Sandboxes">⚖️ Restructuring Hub</a>
-      <a href="local_em.html" class="nav-link" style="color:#0284c7; font-weight:700;">🌐 GBI-EM Desk</a>
-      <a href="cdx.html" class="nav-link" style="color:#7c3aed; font-weight:700;">📊 CDX Desk</a>
-      <a href="ust.html" class="nav-link" style="color:#059669; font-weight:700;">📈 UST Curve</a>
+      <a href="local_em.html" class="nav-link" style="color:#0369a1; font-weight:700;">🌐 GBI-EM Desk</a>
+      <a href="cdx.html" class="nav-link" style="color:#6d28d9; font-weight:700;">📊 CDX Desk</a>
+      <a href="ust.html" class="nav-link" style="color:#166534; font-weight:700;">📈 UST Curve</a>
       <a href="trends.html" class="nav-link">Zero-AI Trends</a>
       <a href="notes.html" class="nav-link">Footnotes</a>
-      <a href="https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEMBI_Master_Comp_Sheet.xlsx" class="btn-action btn-primary" download>
-        📊 Comp Sheet (.xlsx)
+      <a href="index.html" class="btn-action btn-primary">
+        📊 Comp Sheet Screener
       </a>
-      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank">
+      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank" rel="noopener">
         GitHub Repo
       </a>
     </nav>
@@ -251,7 +352,7 @@
       <div class="hub-hero-title">
         <span style="font-size:24px;">⚖️</span>
         <h1>Special Situations, Workouts &amp; Restructuring Hub</h1>
-        <span class="badge badge-stress" style="font-size:11px; padding:3px 8px;">14 Distressed Issuers</span>
+        <span class="badge badge-stress" id="hero-distressed-badge" style="font-size:11px; padding:3px 8px;">-- Distressed Issuers</span>
       </div>
       <div class="hub-hero-desc">
         Dedicated workout and special situations command portal across CEMBI high-yield and distressed credit. Features interactive Sum-of-the-Parts (SOTP) asset valuation sandboxes, 15-step Absolute Priority Rule (APR) recovery waterfalls, debt-for-equity exchange pricing, and haircut calculators for special situation opportunities.
@@ -260,33 +361,33 @@
       <div class="hub-kpi-strip">
         <div class="hub-kpi-card">
           <div class="hub-kpi-label">Distressed Universe</div>
-          <div class="hub-kpi-val" style="color:#dc2626;" id="kpi-distressed-count">14 Issuers</div>
-          <div class="hub-kpi-sub">Spread &ge; 600 bp | CCC/D Rated</div>
+          <div class="hub-kpi-val" style="color:#b91c1c;" id="kpi-distressed-count">-- Issuers</div>
+          <div class="hub-kpi-sub" id="kpi-distressed-criteria">Spread &ge; 600 bp | CCC–D / Caa–Ca Rated</div>
         </div>
         <div class="hub-kpi-card">
           <div class="hub-kpi-label">Median Distressed Yield</div>
-          <div class="hub-kpi-val" style="color:var(--accent-gold);" id="kpi-distressed-ytm">16.58%</div>
-          <div class="hub-kpi-sub">Benchmark Clean Px: $82.50</div>
+          <div class="hub-kpi-val" style="color:#92400e;" id="kpi-distressed-ytm">--</div>
+          <div class="hub-kpi-sub" id="kpi-distressed-px-sub">Median Clean Px: n/a</div>
         </div>
         <div class="hub-kpi-card">
           <div class="hub-kpi-label">Average Base Case Recovery</div>
-          <div class="hub-kpi-val" style="color:#10b981;" id="kpi-distressed-recovery">86.4¢</div>
-          <div class="hub-kpi-sub">Stressed Liquidation Floor: 56.8¢</div>
+          <div class="hub-kpi-val" style="color:#166534;" id="kpi-distressed-recovery">--</div>
+          <div class="hub-kpi-sub" id="kpi-distressed-floor-sub">Stressed Liquidation Floor: n/a</div>
         </div>
         <div class="hub-kpi-card">
           <div class="hub-kpi-label">Interactive Sandboxes</div>
-          <div class="hub-kpi-val" style="color:#0284c7;">3 Live Engines</div>
+          <div class="hub-kpi-val" style="color:#0369a1;">3 Live Engines</div>
           <div class="hub-kpi-sub">Zorlu &bull; Braskem &bull; Aragvi</div>
         </div>
       </div>
     </div>
 
     <!-- Section 1: Interactive Restructuring Engines -->
-    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
       <h2 style="font-size:16px; font-weight:800; color:#0f172a; margin:0; display:flex; align-items:center; gap:8px;">
         <span>🧮</span> Interactive Restructuring Engines &amp; Haircut Calculators
       </h2>
-      <span style="font-size:11.5px; color:#64748b;">Calibrate SOTP asset values, legal priority charges, and exchange fair values</span>
+      <span style="font-size:11.5px; color:#475569;">Calibrate SOTP asset values, legal priority charges, and exchange fair values</span>
     </div>
 
     <div class="sandbox-grid">
@@ -300,7 +401,7 @@
               <div class="sandbox-meta">
                 <span>Turkey &bull; Utilities</span>
                 <span class="badge badge-stress">B- / CCC+</span>
-                <span style="color:#dc2626; font-weight:700;">+2,250 bp spread</span>
+                <span style="color:#b91c1c; font-weight:700;">+2,250 bp spread</span>
               </div>
             </div>
             <a href="zoren_calculator.html" class="btn-action btn-gold" style="font-weight:700; padding:6px 12px; font-size:11px;">
@@ -311,15 +412,15 @@
           <div class="sandbox-metrics">
             <div>
               <div class="sandbox-metric-lbl">Bond Price</div>
-              <div class="sandbox-metric-val" style="color:var(--accent-gold);">$63.50</div>
+              <div class="sandbox-metric-val" style="color:#92400e;">$63.50</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Par Floor PV</div>
-              <div class="sandbox-metric-val" style="color:#0284c7;">100.0¢</div>
+              <div class="sandbox-metric-val" style="color:#0369a1;">100.0¢</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Exchange FV</div>
-              <div class="sandbox-metric-val" style="color:#10b981;">95.3¢</div>
+              <div class="sandbox-metric-val" style="color:#166534;">95.3¢</div>
             </div>
           </div>
 
@@ -353,7 +454,7 @@
               <div class="sandbox-meta">
                 <span>Brazil &bull; Materials</span>
                 <span class="badge badge-stress">RD / D</span>
-                <span style="color:#dc2626; font-weight:700;">+1,580 bp spread</span>
+                <span style="color:#b91c1c; font-weight:700;">+1,580 bp spread</span>
               </div>
             </div>
             <a href="braskem_calculator.html" class="btn-action btn-gold" style="font-weight:700; padding:6px 12px; font-size:11px;">
@@ -364,15 +465,15 @@
           <div class="sandbox-metrics">
             <div>
               <div class="sandbox-metric-lbl">Bond Price</div>
-              <div class="sandbox-metric-val" style="color:var(--accent-gold);">$48.60</div>
+              <div class="sandbox-metric-val" style="color:#92400e;">$48.60</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Stress Floor</div>
-              <div class="sandbox-metric-val" style="color:#ef4444;">22.0¢</div>
+              <div class="sandbox-metric-val" style="color:#b91c1c;">22.0¢</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Base Recovery</div>
-              <div class="sandbox-metric-val" style="color:#10b981;">66.3¢</div>
+              <div class="sandbox-metric-val" style="color:#166534;">66.3¢</div>
             </div>
           </div>
 
@@ -403,7 +504,7 @@
               <div class="sandbox-meta">
                 <span>Moldova &bull; Consumer / Agribusiness</span>
                 <span class="badge badge-hy">B / B-</span>
-                <span style="color:#f59e0b; font-weight:700;">+780 bp spread</span>
+                <span style="color:#92400e; font-weight:700;">+780 bp spread</span>
               </div>
             </div>
             <a href="aragvi_calculator.html" class="btn-action btn-gold" style="font-weight:700; padding:6px 12px; font-size:11px;">
@@ -414,15 +515,15 @@
           <div class="sandbox-metrics">
             <div>
               <div class="sandbox-metric-lbl">Bond Price</div>
-              <div class="sandbox-metric-val" style="color:var(--accent-gold);">$89.00</div>
+              <div class="sandbox-metric-val" style="color:#92400e;">$89.00</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Senior Claims</div>
-              <div class="sandbox-metric-val" style="color:#64748b;">$398M</div>
+              <div class="sandbox-metric-val" style="color:#334155;">$398M</div>
             </div>
             <div>
               <div class="sandbox-metric-lbl">Asset Coverage</div>
-              <div class="sandbox-metric-val" style="color:#10b981;">219.0%</div>
+              <div class="sandbox-metric-val" style="color:#166534;">219.0%</div>
             </div>
           </div>
 
@@ -451,18 +552,34 @@
       <div class="restruct-table-header">
         <div>
           <div class="restruct-table-title">
-            <span>📊</span> Comprehensive Restructuring &amp; Recovery Universe
+            <span>📊</span>
+            <span>Comprehensive Restructuring &amp; Recovery Universe</span>
+            <span class="badge badge-sector" id="restruct-table-count" style="font-size:10.5px;">-- Issuers</span>
           </div>
-          <div style="font-size:11.5px; color:#64748b; margin-top:2px;">
-            All distressed, special situations, and high-spread issuers ranked by secondary spread with explicit recovery pricing and legal jurisdiction frameworks.
+          <div id="restruct-table-subtitle" style="font-size:11.5px; color:#475569; margin-top:2px;">
+            Distressed Core issuers (spread &ge; 600 bp or CCC–D / Caa–Ca rated) ranked by secondary spread with explicit recovery pricing and legal jurisdiction frameworks.
           </div>
         </div>
-        <div style="display:flex; gap:8px;">
-          <input type="text" id="restruct-search" placeholder="Search issuer, ticker, country..." oninput="filterRestructTable()" style="padding:6px 12px; font-size:11.5px; border:1px solid #cbd5e1; border-radius:6px; width:220px;">
+        <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center; max-width:100%;">
+          <div class="restruct-mode-tabs" id="restruct-mode-tabs" role="tablist" aria-label="Universe filter mode">
+            <button type="button" class="restruct-mode-btn active" data-mode="distressed" onclick="setRestructMode('distressed')">
+              <span>Distressed Core</span>
+              <span class="rmt-count" id="tab-count-distressed">--</span>
+            </button>
+            <button type="button" class="restruct-mode-btn" data-mode="stressed" onclick="setRestructMode('stressed')">
+              <span>Stressed HY &ge; 500 bp</span>
+              <span class="rmt-count" id="tab-count-stressed">--</span>
+            </button>
+            <button type="button" class="restruct-mode-btn" data-mode="recovery" onclick="setRestructMode('recovery')">
+              <span>All Recovery Models</span>
+              <span class="rmt-count" id="tab-count-recovery">--</span>
+            </button>
+          </div>
+          <input type="text" id="restruct-search" placeholder="Search issuer, ticker, country..." oninput="filterRestructTable()" style="padding:6px 12px; font-size:11.5px; border:1px solid #cbd5e1; border-radius:6px; width:min(240px, 100%); max-width:100%;">
         </div>
       </div>
 
-      <div style="overflow-x:auto;">
+      <div class="table-scroll-wrap">
         <table class="data-table" style="font-size:11.5px;">
           <thead>
             <tr>
@@ -477,7 +594,7 @@
               <th class="num">Spread</th>
               <th class="num">Stress Floor</th>
               <th class="num">Base Case</th>
-              <th class="num" style="color:#10b981;">Implied Upside</th>
+              <th class="num" style="color:#166534;">Implied Upside</th>
               <th>Legal Framework / Restructuring Mechanism</th>
               <th style="text-align:center;">Specialist Engine</th>
             </tr>
@@ -512,6 +629,51 @@
       'mhp': 'MHPSA'
     };
 
+    let currentRestructMode = 'distressed';
+
+    function isDistressedRating(rating) {
+      if (!rating) return false;
+      // Split on whitespace/punctuation excluding hyphen so 'D-SIB' never matches 'D'
+      const tokens = String(rating).split(/[\s\/(),;:]+/).filter(Boolean);
+      return tokens.some(tok => /^(CCC[+-]?|CC[+-]?|Caa[123]|Ca|C|RD|SD|D)$/i.test(tok));
+    }
+
+    function isDistressedIssuer(item) {
+      const m = item.metadata || {};
+      const spread = m.spread_bp != null ? Number(m.spread_bp) : NaN;
+      const tier = String(m.tier || '').toLowerCase();
+      return (Number.isFinite(spread) && spread >= 600)
+        || isDistressedRating(m.rating)
+        || tier === 'distressed'
+        || tier === 'ccc';
+    }
+
+    function isStressedIssuer(item) {
+      const m = item.metadata || {};
+      const spread = m.spread_bp != null ? Number(m.spread_bp) : NaN;
+      return isDistressedIssuer(item) || (Number.isFinite(spread) && spread >= 500);
+    }
+
+    function hasRecoveryModel(item) {
+      const r = item.recovery_analysis;
+      return Boolean(r && r.distressed_floor_px != null && Number.isFinite(Number(r.distressed_floor_px)));
+    }
+
+    function trueMedian(sortedNums) {
+      const n = sortedNums.length;
+      if (!n) return null;
+      const mid = Math.floor(n / 2);
+      return n % 2 === 1 ? sortedNums[mid] : (sortedNums[mid - 1] + sortedNums[mid]) / 2;
+    }
+
+    function setRestructMode(mode) {
+      currentRestructMode = mode;
+      document.querySelectorAll("#restruct-mode-tabs .restruct-mode-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mode === mode);
+      });
+      renderRestructTable();
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
       renderRestructTable();
       handleHashTarget();
@@ -522,9 +684,24 @@
     });
 
     function handleHashTarget() {
-      const rawHash = (window.location.hash || "").replace("#", "").trim().toLowerCase();
+      let rawHash = "";
+      try {
+        rawHash = decodeURIComponent((window.location.hash || "").replace(/^#/, "")).trim().toLowerCase();
+      } catch (_) {
+        rawHash = (window.location.hash || "").replace(/^#/, "").trim().toLowerCase();
+      }
       if (!rawHash) return;
       const targetTicker = ALIAS_MAP[rawHash] || rawHash.toUpperCase();
+
+      if (!document.getElementById(`card-${targetTicker}`) && !document.getElementById(`row-${targetTicker}`) && typeof MASTER_ISSUERS !== 'undefined') {
+        const matchIssuer = MASTER_ISSUERS.find(it => {
+          const m = it.metadata || {};
+          return String(m.id || '').toLowerCase() === rawHash || String(m.ticker || '').toUpperCase() === targetTicker;
+        });
+        if (matchIssuer && hasRecoveryModel(matchIssuer) && currentRestructMode !== 'recovery') {
+          setRestructMode('recovery');
+        }
+      }
 
       setTimeout(() => {
         const card = document.getElementById(`card-${targetTicker}`);
@@ -534,8 +711,8 @@
           el.scrollIntoView({ behavior: "smooth", block: "center" });
           el.style.transition = "all 0.4s ease";
           const origShadow = el.style.boxShadow;
-          el.style.outline = "2px solid #e11d48";
-          el.style.boxShadow = "0 0 16px rgba(225, 29, 72, 0.4)";
+          el.style.outline = "2px solid #b91c1c";
+          el.style.boxShadow = "0 0 16px rgba(185, 28, 28, 0.35)";
           setTimeout(() => {
             el.style.outline = "";
             el.style.boxShadow = origShadow || "";
@@ -544,52 +721,148 @@
       }, 200);
     }
 
+    function updateDistressedHeroKpis() {
+      if (typeof MASTER_ISSUERS === 'undefined') return;
+      const distressedUniverse = MASTER_ISSUERS.filter(isDistressedIssuer);
+      const stressedUniverse = MASTER_ISSUERS.filter(isStressedIssuer);
+      const recoveryUniverse = MASTER_ISSUERS.filter(hasRecoveryModel);
+
+      const heroBadge = document.getElementById("hero-distressed-badge");
+      const countEl = document.getElementById("kpi-distressed-count");
+      const critEl = document.getElementById("kpi-distressed-criteria");
+      const ytmEl = document.getElementById("kpi-distressed-ytm");
+      const pxSubEl = document.getElementById("kpi-distressed-px-sub");
+      const recEl = document.getElementById("kpi-distressed-recovery");
+      const floorSubEl = document.getElementById("kpi-distressed-floor-sub");
+
+      if (heroBadge) heroBadge.textContent = `${distressedUniverse.length} Distressed Issuers`;
+      if (countEl) countEl.textContent = `${distressedUniverse.length} Issuers`;
+      if (critEl) critEl.textContent = "Spread ≥ 600 bp | CCC–D / Caa–Ca Rated";
+
+      const ytms = distressedUniverse
+        .map(d => (d.metadata && d.metadata.ytm != null) ? Number(d.metadata.ytm) : NaN)
+        .filter(y => Number.isFinite(y) && y > 0)
+        .sort((a, b) => a - b);
+      const medianYtm = trueMedian(ytms);
+      if (ytmEl) ytmEl.textContent = medianYtm != null ? `${medianYtm.toFixed(2)}%` : "n/a";
+
+      const pxs = distressedUniverse
+        .map(d => (d.metadata && d.metadata.price != null) ? Number(d.metadata.price) : NaN)
+        .filter(p => Number.isFinite(p) && p > 0)
+        .sort((a, b) => a - b);
+      const medianPx = trueMedian(pxs);
+      if (pxSubEl) {
+        pxSubEl.textContent = medianPx != null
+          ? `Median Clean Px: $${medianPx.toFixed(2)} (${pxs.length} quoted)`
+          : "Median Clean Px: n/a";
+      }
+
+      const bases = distressedUniverse
+        .map(d => (d.recovery_analysis && d.recovery_analysis.base_case_px != null) ? Number(d.recovery_analysis.base_case_px) : NaN)
+        .filter(b => Number.isFinite(b) && b > 0);
+      const avgBase = bases.length ? (bases.reduce((s, v) => s + v, 0) / bases.length) : null;
+      if (recEl) recEl.textContent = avgBase != null ? `${avgBase.toFixed(1)}¢` : "n/a";
+
+      const floors = distressedUniverse
+        .map(d => (d.recovery_analysis && d.recovery_analysis.distressed_floor_px != null) ? Number(d.recovery_analysis.distressed_floor_px) : NaN)
+        .filter(f => Number.isFinite(f) && f > 0);
+      const avgFloor = floors.length ? (floors.reduce((s, v) => s + v, 0) / floors.length) : null;
+      if (floorSubEl) {
+        floorSubEl.textContent = avgFloor != null
+          ? `Stressed Liquidation Floor: ${avgFloor.toFixed(1)}¢`
+          : "Stressed Liquidation Floor: n/a";
+      }
+
+      const tabDist = document.getElementById("tab-count-distressed");
+      const tabStress = document.getElementById("tab-count-stressed");
+      const tabRec = document.getElementById("tab-count-recovery");
+      if (tabDist) tabDist.textContent = String(distressedUniverse.length);
+      if (tabStress) tabStress.textContent = String(stressedUniverse.length);
+      if (tabRec) tabRec.textContent = String(recoveryUniverse.length);
+    }
+
     function renderRestructTable() {
       const tbody = document.getElementById("restruct-tbody");
       if (!tbody || typeof MASTER_ISSUERS === 'undefined') return;
       tbody.innerHTML = "";
 
-      const q = (document.getElementById("restruct-search")?.value || "").toLowerCase();
+      const subEl = document.getElementById("restruct-universe-sub");
+      if (subEl && Array.isArray(MASTER_ISSUERS)) {
+        subEl.innerHTML = `${MASTER_ISSUERS.length} Corporate &amp; Bank Issuers &bull; Multi-Year Cash Flow Models &bull; Restructuring &amp; Workout Engines`;
+      }
 
-      // Filter issuers with spread >= 500bp or recovery analysis
-      const distressed = MASTER_ISSUERS.filter(item => {
-        const m = item.metadata;
-        const matchesQ = !q || m.ticker.toLowerCase().includes(q) || m.name.toLowerCase().includes(q) || m.country.toLowerCase().includes(q);
-        return matchesQ && (m.spread_bp >= 500 || (item.recovery_analysis && item.recovery_analysis.distressed_floor_px));
-      });
+      updateDistressedHeroKpis();
 
-      // Sort by spread descending
-      distressed.sort((a, b) => (b.metadata.spread_bp || 0) - (a.metadata.spread_bp || 0));
-
-      // Compute dynamic KPIs
-      if (distressed.length > 0) {
-        const countEl = document.getElementById("kpi-distressed-count");
-        const ytmEl = document.getElementById("kpi-distressed-ytm");
-        const recEl = document.getElementById("kpi-distressed-recovery");
-        
-        if (countEl) countEl.textContent = `${distressed.length} Issuers`;
-        
-        const ytms = distressed.map(d => Number(d.metadata.ytm || 0)).filter(y => y > 0).sort((a, b) => a - b);
-        if (ytmEl && ytms.length > 0) {
-          const medianYtm = ytms[Math.floor(ytms.length / 2)];
-          ytmEl.textContent = `${medianYtm.toFixed(2)}%`;
-        }
-
-        const bases = distressed.map(d => Number((d.recovery_analysis && d.recovery_analysis.base_case_px) || 0)).filter(b => b > 0);
-        if (recEl && bases.length > 0) {
-          const avgBase = bases.reduce((s, v) => s + v, 0) / bases.length;
-          recEl.textContent = `${avgBase.toFixed(1)}¢`;
+      const subtitleEl = document.getElementById("restruct-table-subtitle");
+      if (subtitleEl) {
+        if (currentRestructMode === 'distressed') {
+          subtitleEl.textContent = "Distressed Core issuers (spread ≥ 600 bp or CCC–D / Caa–Ca rated) ranked by secondary spread with explicit recovery pricing and legal jurisdiction frameworks.";
+        } else if (currentRestructMode === 'stressed') {
+          subtitleEl.textContent = "Stressed High Yield & Distressed issuers (spread ≥ 500 bp or CCC–D / Caa–Ca rated) ranked by secondary spread.";
+        } else {
+          subtitleEl.textContent = "Full recovery-model coverage across performing and stressed issuers with modeled liquidation floor & base-case recovery.";
         }
       }
 
-      distressed.forEach(item => {
-        const m = item.metadata;
+      const q = (document.getElementById("restruct-search")?.value || "").trim().toLowerCase();
+
+      const cohort = MASTER_ISSUERS.filter(item => {
+        if (currentRestructMode === 'distressed') return isDistressedIssuer(item);
+        if (currentRestructMode === 'stressed') return isStressedIssuer(item);
+        return hasRecoveryModel(item);
+      });
+
+      const rows = cohort.filter(item => {
+        if (!q) return true;
+        const m = item.metadata || {};
+        const t = (m.ticker || '').toLowerCase();
+        const n = (m.name || '').toLowerCase();
+        const c = (m.country || '').toLowerCase();
+        const s = (m.sector || '').toLowerCase();
+        return t.includes(q) || n.includes(q) || c.includes(q) || s.includes(q);
+      });
+
+      const tableCountEl = document.getElementById("restruct-table-count");
+      if (tableCountEl) {
+        tableCountEl.textContent = q ? `${rows.length} of ${cohort.length} Issuers` : `${rows.length} Issuers`;
+      }
+
+      // Sort by spread descending, with deterministic fallback for null-spread defaulted credits
+      rows.sort((a, b) => {
+        const sa = (a.metadata && a.metadata.spread_bp != null && Number.isFinite(Number(a.metadata.spread_bp))) ? Number(a.metadata.spread_bp) : -1;
+        const sb = (b.metadata && b.metadata.spread_bp != null && Number.isFinite(Number(b.metadata.spread_bp))) ? Number(b.metadata.spread_bp) : -1;
+        if (sb !== sa) return sb - sa;
+        const fa = (a.recovery_analysis && a.recovery_analysis.distressed_floor_px != null && Number.isFinite(Number(a.recovery_analysis.distressed_floor_px))) ? Number(a.recovery_analysis.distressed_floor_px) : 999;
+        const fb = (b.recovery_analysis && b.recovery_analysis.distressed_floor_px != null && Number.isFinite(Number(b.recovery_analysis.distressed_floor_px))) ? Number(b.recovery_analysis.distressed_floor_px) : 999;
+        if (fa !== fb) return fa - fb;
+        return String((a.metadata && a.metadata.name) || '').localeCompare(String((b.metadata && b.metadata.name) || ''));
+      });
+
+      if (rows.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="14" style="text-align:center; padding:24px; color:#475569;">No issuers match your current filter in this universe view.</td></tr>`;
+        return;
+      }
+
+      const escapeHtml = (str) => {
+        if (str === null || str === undefined) return '';
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      };
+
+      rows.forEach(item => {
+        const m = item.metadata || {};
         const rec = item.recovery_analysis || {};
-        const px = Number(m.price || 100);
-        const floor = Number(rec.distressed_floor_px || 50);
-        const base = Number(rec.base_case_px || 85);
-        const upside = px > 0 ? (((base - px) / px) * 100).toFixed(1) : '0.0';
-        const isPositive = Number(upside) >= 0;
+
+        const px = (m.price != null && Number.isFinite(Number(m.price)) && Number(m.price) > 0) ? Number(m.price) : null;
+        const ytm = (m.ytm != null && Number.isFinite(Number(m.ytm)) && Number(m.ytm) > 0) ? Number(m.ytm) : null;
+        const spread = (m.spread_bp != null && Number.isFinite(Number(m.spread_bp))) ? Number(m.spread_bp) : null;
+        const floor = (rec.distressed_floor_px != null && Number.isFinite(Number(rec.distressed_floor_px))) ? Number(rec.distressed_floor_px) : null;
+        const base = (rec.base_case_px != null && Number.isFinite(Number(rec.base_case_px))) ? Number(rec.base_case_px) : null;
+        const upside = (px != null && px > 0 && base != null) ? (((base - px) / px) * 100) : null;
 
         let sandboxLink = '';
         if (m.id === 'zorlu') {
@@ -599,35 +872,46 @@
         } else if (m.id === 'aragvi') {
           sandboxLink = `<a href="aragvi_calculator.html" class="btn-action btn-gold" style="font-size:10px; padding:2px 7px; font-weight:700;">🌻 ARAGVI Sandbox</a>`;
         } else {
-          sandboxLink = `<a href="company.html?id=${m.id}#debt" class="btn-action" style="font-size:10px; padding:2px 7px;">📑 Dossier</a>`;
+          sandboxLink = `<a href="company.html?id=${encodeURIComponent(m.id || '')}#debt" class="btn-action" style="font-size:10px; padding:2px 7px;">📑 Dossier</a>`;
         }
 
+        const fw = rec.restructuring_framework || 'n/a';
+        const fwEsc = escapeHtml(fw);
+        const isStressBadge = (spread != null && spread >= 700) || isDistressedRating(m.rating);
+
+        const pxHtml = px != null ? `$${px.toFixed(2)}` : `<span style="color:#475569;">n/a</span>`;
+        const ytmHtml = ytm != null ? `<strong>${ytm.toFixed(2)}%</strong>` : `<span style="color:#475569;">n/a</span>`;
+        const spreadHtml = spread != null ? `<span style="color:#b91c1c; font-weight:700;">+${spread}</span>` : `<span style="color:#475569;">n/a</span>`;
+        const floorHtml = floor != null ? `<span style="color:#b91c1c; font-weight:600;">$${floor.toFixed(2)}</span>` : `<span style="color:#475569;">n/a</span>`;
+        const baseHtml = base != null ? `<span style="color:#166534; font-weight:700;">$${base.toFixed(2)}</span>` : `<span style="color:#475569;">n/a</span>`;
+        const upsideHtml = upside != null
+          ? `<span style="color:${upside >= 0 ? '#166534' : '#b91c1c'}; font-weight:700;">${upside >= 0 ? '+' : ''}${upside.toFixed(1)}%</span>`
+          : `<span style="color:#475569;">n/a</span>`;
+
         const tr = document.createElement("tr");
-        tr.id = `row-${m.ticker}`;
+        tr.id = `row-${m.ticker || ''}`;
         tr.style.cursor = "pointer";
         tr.onclick = (e) => {
           if (e.target.tagName !== 'A' && e.target.tagName !== 'BUTTON') {
-            window.location.href = `company.html?id=${m.id}`;
+            window.location.href = `company.html?id=${encodeURIComponent(m.id || '')}`;
           }
         };
 
         tr.innerHTML = `
-          <td><strong>${m.ticker}</strong></td>
-          <td><a href="company.html?id=${m.id}" style="font-weight:600; text-decoration:none; color:var(--text-main);">${m.name}</a></td>
-          <td>${m.country}</td>
-          <td><span class="badge badge-sector" style="font-size:9.5px;">${m.sector}</span></td>
-          <td style="text-align:center;"><span class="badge ${m.spread_bp >= 700 ? 'badge-stress' : 'badge-hy'}" style="font-size:9.5px;">${m.rating}</span></td>
-          <td style="font-size:10.5px;">${m.benchmark_bond}</td>
-          <td class="num">$${px.toFixed(2)}</td>
-          <td class="num"><strong>${Number(m.ytm || 0).toFixed(2)}%</strong></td>
-          <td class="num" style="color:#e11d48; font-weight:700;">+${m.spread_bp}</td>
-          <td class="num" style="color:#ef4444; font-weight:600;">$${floor.toFixed(2)}</td>
-          <td class="num" style="color:#10b981; font-weight:700;">$${base.toFixed(2)}</td>
-          <td class="num" style="color:${isPositive ? '#10b981' : '#ef4444'}; font-weight:700;">
-            ${isPositive ? '+' : ''}${upside}%
-          </td>
-          <td style="font-size:10.5px; color:#475569; max-width:280px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${rec.restructuring_framework || 'Consensual Out-of-Court Workout'}">
-            ${rec.restructuring_framework || 'Consensual Out-of-Court Workout'}
+          <td><strong>${escapeHtml(m.ticker || '')}</strong></td>
+          <td><a href="company.html?id=${encodeURIComponent(m.id || '')}" style="font-weight:600; text-decoration:none; color:var(--text-main);">${escapeHtml(m.name || '')}</a></td>
+          <td>${escapeHtml(m.country || '')}</td>
+          <td><span class="badge badge-sector" style="font-size:9.5px;">${escapeHtml(m.sector || '')}</span></td>
+          <td style="text-align:center;"><span class="badge ${isStressBadge ? 'badge-stress' : 'badge-hy'}" style="font-size:9.5px;">${escapeHtml(m.rating || 'n/a')}</span></td>
+          <td style="font-size:10.5px;">${m.benchmark_bond ? escapeHtml(m.benchmark_bond) : '<span style="color:#475569;">n/a</span>'}</td>
+          <td class="num">${pxHtml}</td>
+          <td class="num">${ytmHtml}</td>
+          <td class="num">${spreadHtml}</td>
+          <td class="num">${floorHtml}</td>
+          <td class="num">${baseHtml}</td>
+          <td class="num">${upsideHtml}</td>
+          <td style="font-size:10.5px; color:#475569; max-width:280px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;" title="${fwEsc}">
+            ${fwEsc}
           </td>
           <td style="text-align:center; white-space:nowrap;">
             ${sandboxLink}

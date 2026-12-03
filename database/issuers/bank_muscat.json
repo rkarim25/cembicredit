@@ -203,7 +203,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -216,7 +217,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -229,7 +231,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -242,7 +245,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -255,7 +259,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -268,7 +273,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -281,13 +287,14 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier \u2014 Bank Muscat S.A.O.G.",
+      "title": "Initial Filings Dossier — Bank Muscat S.A.O.G.",
       "source": "financials built 26-Nov-26 from Bank Muscat FY24/FY25 Audited & 9M 2026 MSX Statements + XS3184474891; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
       "summary": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (XS3184474891) a high-quality GCC IG anchor."
@@ -333,6 +340,10 @@
     "undrawn_commitment_fee": "N/A (Bank Wholesale Funding)",
     "maturity": "Revolving / Multi-year",
     "syndicate_banks": "International Commercial Banks, DFIs & Central Bank Liquidity Window",
-    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Oman (CBO) prudential compliance."
+    "rcf_financial_covenants": "CAR, CET1, LCR and Central Bank of Oman (CBO) prudential compliance.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

@@ -16,7 +16,7 @@
     "model_file": "SAIB_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-81fc-bd8c-c92cfd33c820",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SAIB_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-02",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "SAR",
     "provenance": "SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30; quotes await [BBG]"
@@ -26,40 +26,62 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "SAIB FY24 Audited Tadawul Annual Report",
-      "assets": 151600.0,
-      "loans": 101100.0,
-      "deposits": 98000.0,
+      "source": "The Saudi Investment Bank FY2025 EY/Deloitte Audited FS Comparative (SAR m)",
+      "assets": 157069.4,
+      "loans": 99466.5,
+      "deposits": 94013.1,
       "net_profit": 1956.6,
       "car_pct": 19.71,
       "cet1_pct": 14.19,
-      "observations": "FY24 net profit SAR 1,956.6m; CAR 19.71%, Tier 1 19.09%, CET1 14.19%."
+      "observations": "FY24 net profit SAR 1,956.6m; CAR 19.71%, Tier 1 19.09%, CET1 14.19%.",
+      "nii": 3536.7,
+      "total_operating_income": 4178.0,
+      "ppop": 2443.5,
+      "provisions": 290.0,
+      "equity": 21131.4,
+      "ldr_pct": 105.8
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "SAIB FY25 Audited Tadawul Annual Report",
-      "assets": 172700.0,
-      "loans": 112100.0,
-      "deposits": 109600.0,
-      "net_profit": 2431.0,
-      "car_pct": 19.3,
-      "observations": "FY25 assets SAR 172.7bn (+10% YoY); loans SAR 112.1bn (+13%); deposits SAR 109.6bn (+17%); net profit SAR 2,431m (+24% YoY); CAR 19.3%, Tier 1 18.8%."
+      "source": "The Saudi Investment Bank FY2025 Audited FS & Pillar III KM1 (SAR m)",
+      "assets": 172825.0,
+      "loans": 112070.0,
+      "deposits": 109619.0,
+      "net_profit": 2431.5,
+      "car_pct": 19.32,
+      "observations": "FY25 assets SAR 172.7bn (+10% YoY); loans SAR 112.1bn (+13%); deposits SAR 109.6bn (+17%); net profit SAR 2,431m (+24% YoY); CAR 19.3%, Tier 1 18.8%.",
+      "nii": 3527.8,
+      "total_operating_income": 4794.2,
+      "ppop": 3070.7,
+      "provisions": 354.9,
+      "equity": 22433.5,
+      "cet1_pct": 14.31,
+      "npl_pct": 0.95,
+      "roe_pct": 14.76,
+      "ldr_pct": 102.2
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "SAR",
-      "source": "SAIB 9M 2026 Tadawul Filing (Oct-26)",
-      "assets": 189930.0,
-      "loans": 119040.0,
-      "deposits": 120760.0,
+      "source": "The Saudi Investment Bank Q3/9M 2026 Unaudited Interim FS & Sep-26 Pillar III KM1 (SAR m)",
+      "assets": 189928.1,
+      "loans": 119035.5,
+      "deposits": 120761.2,
       "revenue": 3210.0,
-      "nii": 2710.0,
-      "net_profit": 1550.0,
-      "car_pct": 19.4,
-      "observations": "9M26 assets SAR 189.93bn (+8.5% YoY); loans SAR 119.04bn (+7.65%); deposits SAR 120.76bn (+14.84%); net profit SAR 1.55bn (+2% YoY); CAR ~19.4%, Tier 1 ~18.7%."
+      "nii": 2705.4,
+      "net_profit": 1557.9,
+      "car_pct": 19.41,
+      "observations": "9M26 assets SAR 189.93bn (+8.5% YoY); loans SAR 119.04bn (+7.65%); deposits SAR 120.76bn (+14.84%); net profit SAR 1.55bn (+2% YoY); CAR ~19.4%, Tier 1 ~18.7%.",
+      "total_operating_income": 3211.9,
+      "ppop": 1918.3,
+      "provisions": 182.0,
+      "equity": 24620.3,
+      "cet1_pct": 13.28,
+      "npl_pct": 0.92,
+      "ldr_pct": 98.6
     }
   ],
   "capital_structure_tranches": [
@@ -110,7 +132,8 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2029-12-31",
     "syndicate_banks": "SAMA & GCC Correspondent Syndicate",
-    "rcf_financial_covenants": "SAMA Basel III CAR/LCR compliance"
+    "rcf_financial_covenants": "SAMA Basel III CAR/LCR compliance",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-30",
@@ -138,7 +161,7 @@
       "ownership_governance": "Rated A- Stable (Fitch) / A3 Stable (Moody's); disclosures sourced from SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 \u2014 9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY: Deposit inflow improved funding profile alongside SAR 189.9bn asset base.",
+      "Oct 2026 — 9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY: Deposit inflow improved funding profile alongside SAR 189.9bn asset base.",
       "9M26 assets SAR 189.93bn (+8.5% YoY); loans SAR 119.04bn (+7.65%); deposits SAR 120.76bn (+14.84%); net profit SAR 1.55bn (+2% YoY); CAR ~19.4%, Tier 1 ~18.7%.",
       "2025A: FY25 assets SAR 172.7bn (+10% YoY); loans SAR 112.1bn (+13%); deposits SAR 109.6bn (+17%); net profit SAR 2,431m (+24% YoY); CAR 19.3%, Tier 1 18.8%."
     ],
@@ -239,7 +262,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -252,7 +276,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -265,7 +290,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

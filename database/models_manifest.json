@@ -1,0 +1,3337 @@
+{
+  "generated_at": "2026-12-03T06:46:14Z",
+  "verified_count": 128,
+  "excluded_count": 145,
+  "issuers": {
+    "abb_az": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ABB_Azerbaijan_Credit_Model.xlsx",
+      "currency": "AZN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, car/cet1=0<1"
+    },
+    "absa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Absa_Group_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "access": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Access_Bank_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "acwa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ACWA_Power_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "ad_ports": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "AD_Ports_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "adcb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ADCB_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "adib": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ADIB_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "adm_elek": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ADM_Elektrik_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, debt_or_leverage=0<1"
+    },
+    "adnoc_dist": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ADNOC_Distribution_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "adnoc_drilling": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ADNOC_Drilling_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "adnoc_gas": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ADNOC_Gas_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "adnoc_ls": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ADNOC_LS_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "adnoc_murban": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ADNOC_Murban_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "afc": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Africa_Finance_Corporation_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, net_profit=1<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "afreximbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Afreximbank_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "africell": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "Africell_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_2Q26"
+      ],
+      "audit_passed": true
+    },
+    "air_astana": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Air_Astana_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "air_global": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Air_Global_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "airtel_africa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Airtel_Africa_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "FY26",
+        "H127"
+      ],
+      "audit_passed": true
+    },
+    "akbank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Akbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "alba": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Aluminium_Bahrain_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+    },
+    "aldar": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Aldar_Properties_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "alinma": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Alinma_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "almarai": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Almarai_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ameriabank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ameriabank_Credit_Model.xlsx",
+      "currency": "AMD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "anadolu_efes": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Anadolu_Efes_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "anb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Arab_National_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "anglogold": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "AngloGold_Ashanti_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "arada": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Arada_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "aragvi": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "Aragvi_Holding_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2016A",
+        "2017A",
+        "2018A",
+        "2019A",
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_1H26"
+      ],
+      "audit_passed": true
+    },
+    "arcelik": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Arcelik_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ardshinbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ardshinbank_Credit_Model.xlsx",
+      "currency": "AMD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "asg": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "ASG_Finance_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2018A",
+        "2019A",
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_2Q26"
+      ],
+      "audit_passed": true
+    },
+    "attijariwafa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Attijariwafa_Credit_Model.xlsx",
+      "currency": "MAD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "axian": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Axian_Telecom_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "aydem": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Aydem_Renewable_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "azrieli": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Azrieli_Group_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2025A",
+        "Q326"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "azule": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Azule_Energy_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "banca_transilvania": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Banca_Transilvania_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, net_profit=1<2, loans+deposits=0<1"
+    },
+    "bank_abc": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_ABC_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, net_profit=1<2, loans+deposits=0<1"
+    },
+    "bank_aljazira": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bank_AlJazira_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "bank_centercredit": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_CenterCredit_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "bank_dhofar": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_Dhofar_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "bank_muscat": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_Muscat_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "banque_misr": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Banque_Misr_Credit_Model.xlsx",
+      "currency": "EGP",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "bapco": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bapco_Energies_Credit_Model.xlsx",
+      "currency": "BHD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "bbk": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "BBK_Bahrain_Credit_Model.xlsx",
+      "currency": "BHD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "bcp_morocco": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "BCP_Morocco_Credit_Model.xlsx",
+      "currency": "MAD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "bcr": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "BCR_Romania_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "beh_bulgaria": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bulgarian_Energy_Holding_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, revenue=0<2, ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "bgeo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bank_of_Georgia_Credit_Model.xlsx",
+      "currency": "GEL",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "bidvest": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bidvest_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "binghatti": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Binghatti_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "boa_bmce": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_of_Africa_BMCE_Credit_Model.xlsx",
+      "currency": "MAD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "boad": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "BOAD_Credit_Model.xlsx",
+      "currency": "XOF",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "borouge": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Borouge_Group_International_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "9M26",
+        "2026E"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: audited_periods=0<1, revenue=0<2"
+    },
+    "boubyan": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Boubyan_Bank_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "braskem": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "Braskem_Credit_Model.xlsx",
+      "currency": "BRL",
+      "periods": [
+        "2016A",
+        "2017A",
+        "2018A",
+        "2019A",
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_2Q26"
+      ],
+      "audit_passed": true
+    },
+    "bsf": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Banque_Saudi_Fransi_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "burgan": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Burgan_Bank_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "cbd": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CBD_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "cbq": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "CBQ_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "cci": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Coca_Cola_Icecek_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "cenomi": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Cenomi_Centers_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ceska_sporitelna": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ceska_Sporitelna_Credit_Model.xlsx",
+      "currency": "CZK",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "cez": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CEZ_Group_Credit_Model.xlsx",
+      "currency": "CZK",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "cib_egypt": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "CIB_Egypt_Credit_Model.xlsx",
+      "currency": "EGP",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2"
+    },
+    "cimkoc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Cimko_Cimento_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "cpi_pg": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CPI_Property_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "dae": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Dubai_Aerospace_Enterprise_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "damac": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Damac_Properties_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "dangote_fert": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dangote_Fertiliser_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "2026E"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "dangote_ref": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dangote_Refinery_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "dar_arkan": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dar_Al_Arkan_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "dbk": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "DBK_Kazakhstan_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "dbsa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "DBSA_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "denizbank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "DenizBank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "dewa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "DEWA_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "dib": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dubai_Islamic_Bank_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, loans+deposits=0<1"
+    },
+    "digi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Digi_Communications_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "discount_bank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Israel_Discount_Bank_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "doha_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Doha_Bank_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "dp_world": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "DP_World_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "dtek": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "DTEK_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "dubai_holding": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dubai_Holding_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "dukhan_bank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Dukhan_Bank_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "ecobank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ecobank_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "edo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Energy_Development_Oman_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "elbit_systems": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Elbit_Systems_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "emaar": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Emaar_Properties_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "emaar_dev": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Emaar_Development_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "emirates": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Emirates_Group_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "emlak": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Emlak_Konut_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "enbd": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Emirates_NBD_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "endeavour_mining": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Endeavour_Mining_plc_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "energa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Energa_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "energean_israel": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Energean_Israel_Finance_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "enerjisa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Enerjisa_Enerji_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "epif": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "EP_Infrastructure_as_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "eppf_telecom": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "e_PPF_Telecom_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "equate": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "EQUATE_Petrochemical_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "equity_group": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Equity_Group_Credit_Model.xlsx",
+      "currency": "KES",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "erdemir": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Erdemir_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, audited_periods=0<1, revenue=1<2"
+    },
+    "eskom": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Eskom_Holdings_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26",
+        "H1_FY27"
+      ],
+      "audit_passed": true
+    },
+    "etisalat": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Etisalat_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "fab": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "FAB_Abu_Dhabi_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2"
+    },
+    "fibi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "FIBI_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1"
+    },
+    "fidelity_ng": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Fidelity_Bank_Nigeria_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, loans+deposits=0<1"
+    },
+    "first_holdco": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "First_HoldCo_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "firstrand": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "FirstRand_Bank_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "ford_otosan": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ford_Otosan_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "fortebank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "ForteBank_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "garanti": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Garanti_BBVA_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "gdz_elek": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "GDZ_Elektrik_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "georgia_capital": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Georgia_Capital_Credit_Model.xlsx",
+      "currency": "GEL",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "georgian_rail": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Georgian_Railway_JSC_Credit_Model.xlsx",
+      "currency": "GEL",
+      "periods": [
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, audited_periods=0<1, revenue=1<2"
+    },
+    "gib": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "GIB_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "globalworth": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Globalworth_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "golar": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Golar_LNG_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H125",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "goldfields": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Gold_Fields_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "growthpoint": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Growthpoint_Properties_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, debt_or_leverage=0<1"
+    },
+    "gulf_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Gulf_Bank_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "halkbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Halkbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "halyk": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Halyk_Bank_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "hapoalim": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_Hapoalim_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1"
+    },
+    "harmony": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Harmony_Gold_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+    },
+    "helios": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Helios_Towers_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "hidro": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Hidroelectrica_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "icl": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ICL_Group_Ltd_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "iec": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Israel_Electric_Corp_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "ihs": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "IHS_Towers_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "im_group": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "IM_Group_Credit_Model.xlsx",
+      "currency": "KES",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2"
+    },
+    "implats": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Implats_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": true
+    },
+    "inpost": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "InPost_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "investec": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Investec_Credit_Model.xlsx",
+      "currency": "GBP",
+      "periods": [
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, net_profit=0<2"
+    },
+    "ipoteka": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ipoteka_Bank_Credit_Model.xlsx",
+      "currency": "UZS",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, loans+deposits=0<1"
+    },
+    "isbank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Isbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ittihad": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ittihad_Investment_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "kapitalbank_uzb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Kapitalbank_Uzbekistan_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, net_profit=1<2, loans+deposits=0<1"
+    },
+    "kaspi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Kaspi_kz_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "kazakhtelecom": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Kazakhtelecom_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "kazatomprom": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Kazatomprom_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "kcb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "KCB_Group_Credit_Model.xlsx",
+      "currency": "KES",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "kegoc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "KEGOC_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "kfh": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Kuwait_Finance_House_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "kghm": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "KGHM_Polska_Miedz_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "kipco": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "KIPCO_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "kmg": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "KazMunayGas_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "koc": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Koc_Holding_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "komercni": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Komercni_Banka_Credit_Model.xlsx",
+      "currency": "CZK",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "kosmos": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Kosmos_Energy_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "kuveyt_turk": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Kuveyt_Turk_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "leumi": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bank_Leumi_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "leviathan": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Leviathan_Bond_Ltd_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "limak_cem": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Limak_Cement_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "limak_port": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Limak_Port_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, ebitda=0<1"
+    },
+    "limak_ren": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Limak_Renewable_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "liqtel": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Liquid_Telecom_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "2026A",
+        "Q1_FY27"
+      ],
+      "audit_passed": true
+    },
+    "maaden": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Maaden_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "maf": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Majid_Al_Futtaim_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "masdar": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Masdar_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+    },
+    "mashreq": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Mashreqbank_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "masraf_al_rayan": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Masraf_Al_Rayan_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2"
+    },
+    "mbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "mBank_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: car/cet1=0<1"
+    },
+    "mbh_bank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "MBH_Bank_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=0<2, loans+deposits=0<1"
+    },
+    "mcb_group": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "MCB_Group_Credit_Model.xlsx",
+      "currency": "MUR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "mersin_port": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Mersin_Port_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "metinvest": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Metinvest_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "mhp": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "MHP_SE_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "migros_tr": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Migros_Ticaret_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "mizrahi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Mizrahi_Tefahot_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2"
+    },
+    "mol": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "MOL_Group_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "mtn": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "MTN_Group_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "mubadala": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Mubadala_MDGH_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "mumtalakat": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bahrain_Mumtalakat_Credit_Model.xlsx",
+      "currency": "BHD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "mvm": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "MVM_Group_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "naftogaz": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Naftogaz_Credit_Model.xlsx",
+      "currency": "UAH",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "nakilat": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Nakilat_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "2026E"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "navoi_mining": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Navoi_Mining_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "nbb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "National_Bank_of_Bahrain_Credit_Model.xlsx",
+      "currency": "BHD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "nbk": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "NBK_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "nbo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "NBO_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "nbu_uzb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "NBU_Uzbekistan_Credit_Model.xlsx",
+      "currency": "UZS",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "nedbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Nedbank_Group_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, net_profit=0<2"
+    },
+    "nepi_rockcastle": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "NEPI_Rockcastle_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "nlb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "NLB_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1"
+    },
+    "ocp": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "OCP_Group_Credit_Model.xlsx",
+      "currency": "MAD",
+      "periods": [
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "oetc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "OETC_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "omantel": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Omantel_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "omv_petrom": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "OMV_Petrom_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "ooredoo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ooredoo_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "oq": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "OQ_SAOC_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "orlen": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "PKN_Orlen_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "otp": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "OTP_Bank_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2"
+    },
+    "pearl": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Pearl_Petroleum_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "Q125",
+        "Q126",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "pegasus": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Pegasus_Airlines_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "pekao": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Bank_Pekao_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "petkim": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Petkim_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "petra_diamonds": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Petra_Diamonds_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "2026A",
+        "Q1_FY27"
+      ],
+      "audit_passed": true
+    },
+    "pge": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "PGE_Poland_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "pif": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "PIF_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+    },
+    "pko_bp": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "PKO_BP_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=0<2, loans+deposits=0<1, car/cet1=0<1"
+    },
+    "prosus": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Prosus_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2026A",
+        "H127"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "qatarenergy": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "QatarEnergy_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "qazaqgaz": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "QazaqGaz_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+    },
+    "qib": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Qatar_Islamic_Bank_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "qiib": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "QIIB_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "qnb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Qatar_National_Bank_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "qnb_tr": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "QNB_Bank_Turkey_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "rajhi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Al_Rajhi_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, loans+deposits=0<1"
+    },
+    "rakbank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "RAKBANK_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "redefine": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Redefine_Properties_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "riyad": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Riyad_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "romgaz": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Romgaz_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "ronesans": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ronesans_Holding_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "sab": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Saudi_Awwal_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "sabic": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "SABIC_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "2Q26",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "saib": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "SAIB_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "sampa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Sampa_Otomotiv_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "samruk_energy": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Samruk_Energy_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "santander_pl": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Santander_Bank_Polska_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "sappi": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sappi_Limited_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": true
+    },
+    "sasa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "SASA_Polyester_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "sasol": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sasol_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "saudi_aramco": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Saudi_Aramco_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "sec": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Saudi_Electricity_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "seplat": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Seplat_Energy_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "shoprite": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Shoprite_Holdings_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "sib": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Sharjah_Islamic_Bank_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2"
+    },
+    "sibanye": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326"
+      ],
+      "audit_passed": true
+    },
+    "silknet": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Silknet_Credit_Model.xlsx",
+      "currency": "GEL",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "sisecam": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sisecam_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "snb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Saudi_National_Bank_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "sobha": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sobha_Realty_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "socar": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "SOCAR_Credit_Model.xlsx",
+      "currency": "AZN",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "sohar_int": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Sohar_International_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "sonangol": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sonangol_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "sqb_uzb": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "SQB_Uzbekistan_Credit_Model.xlsx",
+      "currency": "UZS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "standard_bank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Standard_Bank_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "stc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "STC_Credit_Model.xlsx",
+      "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tabreed": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Tabreed_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "taef_apicorp": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "TAEF_APICORP_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "taqa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "TAQA_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "tauron": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "TAURON_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tav": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "TAV_Airports_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tbc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "TBC_Bank_Credit_Model.xlsx",
+      "currency": "GEL",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tco": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Tengizchevroil_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "tdb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "TDB_Group_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, loans+deposits=0<1"
+    },
+    "teva": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Teva_Pharmaceutical_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tharisa": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Tharisa_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2026A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "thy": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Turkish_Airlines_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+    },
+    "transnet": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Transnet_SOC_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "FY26"
+      ],
+      "audit_passed": true
+    },
+    "tskb": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "TSKB_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, loans+deposits=0<1"
+    },
+    "ttkom": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Turk_Telekom_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "tullow": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "Tullow_Oil_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2015A",
+        "2016A",
+        "2017A",
+        "2018A",
+        "2019A",
+        "2020A",
+        "2021A",
+        "2022A",
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_1H26"
+      ],
+      "audit_passed": true
+    },
+    "tupras": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Tupras_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "turk_exim": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Turk_Eximbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+    },
+    "turkcell": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Turkcell_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "uba": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "UBA_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2"
+    },
+    "ukr_rail": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ukraine_Rail_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "Q126"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2, debt_or_leverage=0<1"
+    },
+    "ukrenergo": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ukrenergo_Credit_Model.xlsx",
+      "currency": "UAH",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, debt_or_leverage=0<1"
+    },
+    "ulker": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ulker_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "uzauto": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "UzAuto_Motors_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=1<2"
+    },
+    "uzbekneftegaz": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Uzbekneftegaz_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "LTM26"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, audited_periods=0<1, revenue=1<2"
+    },
+    "vakifbank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Vakifbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+    },
+    "vodacom": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Vodacom_Group_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "H1_FY27"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, audited_periods=0<1, revenue=1<2"
+    },
+    "vodafone_ukraine": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
+      "currency": "UAH",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "warba_bank": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Warba_Bank_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, car/cet1=0<1"
+    },
+    "wesoda": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "WE_Soda_Investments_Holding_plc_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "2026E"
+      ],
+      "audit_passed": false,
+      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+    },
+    "yapi_kredi": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Yapi_Kredi_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2"
+    },
+    "zenith": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Zenith_Bank_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: net_profit=1<2, car/cet1=0<1"
+    },
+    "ziraat": {
+      "verified": false,
+      "provenance": "Excluded-Insufficient",
+      "model_file": "Ziraat_Bank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": false,
+      "reason": "Bank filings insufficient for institutional model: assets=1<2, net_profit=1<2, loans+deposits=0<1"
+    },
+    "zorlu": {
+      "verified": true,
+      "provenance": "CC",
+      "model_file": "Zorlu_Enerji_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "H126",
+        "LTM_2Q26"
+      ],
+      "audit_passed": true
+    }
+  }
+}

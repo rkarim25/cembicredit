@@ -5,13 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Sovereign Dashboard | CEMBI Credit</title>
 <link rel="icon" href="favicon.svg">
-<link rel="stylesheet" href="css/style.css?v=202612020519">
+<script src="site-scroll-init.js"></script>
+<link rel="stylesheet" href="css/style.css?v=202612030652">
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script src="js/issuers_data.js?v=202612030652"></script>
+<script defer src="js/site-header.js?v=202612030652"></script>
 <style>
-  .sv-wrap { padding: 16px 24px; max-width: 1750px; margin: 0 auto; color: var(--text-main, #0f172a); }
-  .sv-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 8px 0 12px; }
-  .sv-bar select, .sv-bar input { padding: 6px 8px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: inherit; }
-  .sv-meta { font-size: 12px; color: var(--text-muted, #475569); }
-  .sv-table-wrap { overflow-x: auto; border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px; background: var(--bg-card, #fff); }
+  .sv-wrap { padding: 20px 24px 48px; max-width: min(1760px, 100%); width: 100%; margin: 0 auto; color: var(--text-main, #0f172a); }
+  .sv-wrap h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-main, #0f172a); }
+  .sv-bar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 10px 0 12px; }
+  .sv-bar select, .sv-bar input { padding: 6px 8px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: inherit; max-width: 100%; }
+  .sv-meta { font-size: 12.5px; color: var(--text-muted, #475569); }
+  .sv-table-wrap { width: 100%; max-width: 100%; overflow-x: auto; border: 1px solid var(--border-color, #e2e8f0); border-radius: 10px; background: var(--bg-card, #fff); box-shadow: var(--shadow-sm); }
   table.sv { border-collapse: separate; border-spacing: 0; font-size: 12.5px; white-space: nowrap; width: max-content; min-width: 100%; }
   table.sv th, table.sv td { border-bottom: 1px solid var(--border-color, #e2e8f0); padding: 6px 9px; text-align: right; vertical-align: middle; }
   table.sv th { position: sticky; top: 0; z-index: 2; background: var(--bg-sub, #f8fafc); color: var(--text-main, #0f172a); font-weight: 600; cursor: pointer; user-select: none; white-space: normal; min-width: 72px; line-height: 1.2; border-bottom: 2px solid var(--border-color, #e2e8f0); }
@@ -26,26 +31,28 @@
   table.sv tr:hover td.good { background-color: rgba(21,128,61,.24); }
   table.sv tr:hover td.mid { background-color: rgba(180,83,9,.2); }
   table.sv tr:hover td.bad { background-color: rgba(220,38,38,.26); }
-  table.sv td.name { font-weight: 600; cursor: pointer; color: var(--accent-blue, #0071e3); }
+  table.sv td.name { font-weight: 600; cursor: pointer; color: #0062c4; }
   table.sv td.name .sv-meta { font-weight: 400; }
-  .sv-detail { margin-top: 18px; padding: 14px; border: 1px solid var(--border-color, #e2e8f0); border-radius: 8px; background: var(--bg-card, #fff); }
-  .sv-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px; }
-  .sv-chart .sv-canvas { position: relative; height: 170px; }
-  .sv-canvas-wide { position: relative; height: 320px; }
+  .sv-detail { margin-top: 18px; padding: 14px; border: 1px solid var(--border-color, #e2e8f0); border-radius: 10px; background: var(--bg-card, #fff); box-shadow: var(--shadow-sm); min-width: 0; max-width: 100%; }
+  #detail pre { max-width: 100%; overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
+  .sv-charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 14px; }
+  .sv-chart { min-width: 0; max-width: 100%; }
+  .sv-chart .sv-canvas { position: relative; height: 170px; width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
+  .sv-canvas-wide { position: relative; height: 320px; width: 100%; max-width: 100%; min-width: 0; overflow: hidden; }
+  .sv-canvas canvas, .sv-canvas-wide canvas { max-width: 100% !important; }
   .sv-hist-bar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin: 10px 0 8px; }
-  .sv-hist-bar select, .sv-hist-bar input { padding: 4px 6px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: inherit; font: inherit; font-size: 12px; }
-  .sv-src2 { color: var(--text-dim, #64748b); font-weight: 400; }
-  .sv-asof { font-size: 10px; color: var(--text-dim, #64748b); font-weight: 400; }
+  .sv-hist-bar select, .sv-hist-bar input { padding: 4px 6px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: inherit; font: inherit; font-size: 12px; max-width: 100%; }
+  .sv-src2 { color: #334155; font-weight: 400; }
+  .sv-asof { font-size: 10px; color: #334155; font-weight: 400; }
   .sv-tag { display: inline-block; font-size: 11px; padding: 1px 7px; border: 1px solid currentColor; border-radius: 10px; margin-right: 6px; }
   .sv-src { font-size: 11px; color: var(--text-muted, #475569); }
+  @media (max-width: 768px) { .sv-wrap { padding: 14px 12px 36px; } }
+  @media (max-width: 600px) { table.sv th:first-child, table.sv td:first-child { min-width: 125px; } }
 </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
 </head>
 <body>
 <div class="sv-wrap">
-  <h2 style="margin:6px 0">Sovereign dashboard</h2>
+  <h1>Sovereign dashboard</h1>
   <p class="sv-meta">Comparable key data for the covered sovereigns. Every value is sourced and dated in <code>database/sovereigns/&lt;country&gt;.json</code>; derived ratios are computed. Colours: green good, amber middle, red weak, by the thresholds in the pipeline's indicator table. Under each value is its period or as-of date; hover for the source. Click a country for its history and links. Workbooks: <code>models/sovereigns/</code>.</p>
   <div class="sv-bar">
     <input id="q" placeholder="Filter countries…">
@@ -60,8 +67,28 @@
   <div class="sv-detail" id="detail" style="display:none"></div>
   <div class="sv-detail" id="compare"></div>
 </div>
-<script src="js/sovereigns_data.js?v=202612020519"></script>
+<script src="js/sovereigns_data.js?v=202612030652"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="js/sovereigns.js?v=202612020519"></script>
+<script src="js/sovereigns.js?v=202612030652"></script>
+<script>
+function safeDecodeHash(s) { try { return decodeURIComponent(s); } catch (_) { return s; } }
+window.addEventListener('hashchange', function () {
+  var slug = safeDecodeHash(location.hash.slice(1));
+  var detail = document.getElementById('detail');
+  if (!slug) {
+    if (detail) { detail.style.display = 'none'; detail.innerHTML = ''; }
+    return;
+  }
+  var td = document.querySelector('#tbl td.name[data-slug="' + CSS.escape(slug) + '"]');
+  if (!td) {
+    var regionSel = document.getElementById('region');
+    var qInp = document.getElementById('q');
+    if (regionSel && regionSel.value) { regionSel.value = ''; regionSel.dispatchEvent(new Event('input')); }
+    if (qInp && qInp.value) { qInp.value = ''; qInp.dispatchEvent(new Event('input')); }
+    td = document.querySelector('#tbl td.name[data-slug="' + CSS.escape(slug) + '"]');
+  }
+  if (td) td.click();
+});
+</script>
 </body>
 </html>

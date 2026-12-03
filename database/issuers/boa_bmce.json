@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "boa_bmce",
-    "name": "BANK OF AFRICA \u2014 BMCE Group",
+    "name": "BANK OF AFRICA — BMCE Group",
     "ticker": "BOA",
     "country": "Morocco",
     "region": "Africa",
@@ -89,7 +89,8 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2029-12-31",
     "syndicate_banks": "Bank Al-Maghrib, EIB, Proparco & AfDB",
-    "rcf_financial_covenants": "BAM CAR/LCR compliance"
+    "rcf_financial_covenants": "BAM CAR/LCR compliance",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -99,7 +100,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Bank of Africa \u2014 BMCE Group (MAD 438bn assets, MAD 275bn deposits at FY25) is Morocco's third-largest bank and operates across 30+ countries via BOA Group (~41% of Group net income). FY25 NBI rose +9% to MAD 20.3bn and Group PAT climbed +11% to MAD 3.8bn with NPL coverage lifting to 69.5%."
+      "summary": "Bank of Africa — BMCE Group (MAD 438bn assets, MAD 275bn deposits at FY25) is Morocco's third-largest bank and operates across 30+ countries via BOA Group (~41% of Group net income). FY25 NBI rose +9% to MAD 20.3bn and Group PAT climbed +11% to MAD 3.8bn with NPL coverage lifting to 69.5%."
     },
     "positives": [
       "Strong FY25 earnings momentum (NBI +9% to MAD 20.3bn; Group PAT +11% to MAD 3.8bn).",
@@ -190,7 +191,7 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: BANK OF AFRICA \u2014 BMCE Group (FY25 PAT +11% & MAD 438bn Assets)",
+      "title": "Initial Coverage: BANK OF AFRICA — BMCE Group (FY25 PAT +11% & MAD 438bn Assets)",
       "source": "Bank of Africa FY25 Audited CSE Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 assets MAD 438bn, NBI MAD 20.3bn (+9%), PAT MAD 3.8bn (+11%), coverage 69.5%; H126 parent loans +5.6% to MAD 157bn."
@@ -216,7 +217,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -229,7 +231,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

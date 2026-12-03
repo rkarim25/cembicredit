@@ -80,7 +80,8 @@
     "undrawn_commitment_fee": "25 bps",
     "maturity": "2029-06-30",
     "syndicate_banks": "ENBD, FAB, DIB",
-    "rcf_financial_covenants": "Net cash / conservative leverage"
+    "rcf_financial_covenants": "Net cash / conservative leverage",
+    "data_quality": "legacy_template_unverified"
   },
   "recovery_analysis": {
     "distressed_floor_px": 95.0,
@@ -217,7 +218,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

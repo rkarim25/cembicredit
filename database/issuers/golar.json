@@ -15,19 +15,92 @@
     "spread_bp": 420,
     "model_file": "Golar_LNG_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-8104-ab60-c609ed22a0d9",
-    "last_updated": "2026-12-01",
-    "fcf_2024a": null,
+    "last_updated": "2026-12-02",
+    "fcf_2024a": -80.0,
     "net_leverage_2024a": null,
     "ebitda_backlog_usd_b": 17.0,
     "financials_currency": "USD",
-    "provenance": "financials rebuilt from Golar LNG FY24/FY25 SEC 20-F & Q3 2026 Earnings Release (18-Nov-26); quotes await [BBG]"
+    "provenance": "financials rebuilt from Golar LNG FY24/FY25 SEC 20-F & Q3 2026 Earnings Release (18-Nov-26); quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Golar_LNG_Credit_Model.xlsx"
   },
   "financials_multi_year": [
+    {
+      "period": "2020A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Golar LNG 1H25 Interim Financials & Oct-25 $500m Unsecured Notes Offering Deck (SEC 20-F/6-K)",
+      "revenue": 261.0,
+      "ebitda": 162.0,
+      "reported_ebitda": 162.0,
+      "calculated_ebitda": 162.0,
+      "cfo": 54.0,
+      "change_in_working_capital": -61.0,
+      "capex": 298.0,
+      "cash_interest": 13.0,
+      "fcf": -258.0,
+      "interest_coverage": 12.5,
+      "ebitda_margin_pct": 62.1,
+      "fcf_conversion_pct": -159.3
+    },
+    {
+      "period": "2021A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Golar LNG 1H25 Interim Financials & Oct-25 $500m Unsecured Notes Offering Deck (SEC 20-F/6-K)",
+      "revenue": 260.0,
+      "ebitda": 182.0,
+      "reported_ebitda": 182.0,
+      "calculated_ebitda": 182.0,
+      "cfo": 121.0,
+      "change_in_working_capital": 39.0,
+      "capex": 213.0,
+      "cash_interest": 13.0,
+      "fcf": -106.0,
+      "interest_coverage": 14.0,
+      "ebitda_margin_pct": 70.0,
+      "fcf_conversion_pct": -58.2
+    },
+    {
+      "period": "2022A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Golar LNG 1H25 Interim Financials & Oct-25 $500m Unsecured Notes Offering Deck (SEC 20-F/6-K)",
+      "revenue": 268.0,
+      "ebitda": 363.0,
+      "reported_ebitda": 363.0,
+      "calculated_ebitda": 363.0,
+      "cfo": 279.0,
+      "change_in_working_capital": -66.0,
+      "capex": 249.0,
+      "cash_interest": 10.0,
+      "fcf": 20.0,
+      "interest_coverage": 36.3,
+      "ebitda_margin_pct": 135.4,
+      "fcf_conversion_pct": 5.5
+    },
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Golar LNG 1H25 Interim Financials & Oct-25 $500m Unsecured Notes Offering Deck (SEC 20-F/6-K)",
+      "revenue": 298.0,
+      "ebitda": 356.0,
+      "reported_ebitda": 356.0,
+      "calculated_ebitda": 356.0,
+      "cfo": 135.0,
+      "change_in_working_capital": -254.0,
+      "capex": 281.0,
+      "cash_interest": 10.0,
+      "fcf": -158.0,
+      "interest_coverage": 35.6,
+      "ebitda_margin_pct": 119.5,
+      "fcf_conversion_pct": -44.4
+    },
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Golar LNG FY2024 Audited Form 20-F (SEC), read 26-Nov-26",
+      "source": "Golar LNG Ltd FY2024 Form 20-F XBRL & Local Analysis",
       "revenue": 260.4,
       "ebitda": 240.5,
       "reported_ebitda": 240.5,
@@ -35,26 +108,62 @@
       "observations": {
         "notes": "FY24 operating rev $260.4m, Adjusted EBITDA $240.5m."
       },
-      "calculated_ebitda": 240.5
+      "calculated_ebitda": 240.5,
+      "cfo": 280.0,
+      "change_in_working_capital": 12.0,
+      "capex": 330.0,
+      "cash_interest": 29.8,
+      "fcf": -80.0,
+      "interest_coverage": 34.4,
+      "fcf_conversion_pct": -33.3,
+      "tax_expense": 0.8,
+      "cash": 566.4,
+      "gross_debt": 1973.5,
+      "net_profit": 50.8
+    },
+    {
+      "period": "H125",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Golar LNG 1H25 Interim Financials & Oct-25 $500m Unsecured Notes Offering Deck (SEC 20-F/6-K)",
+      "revenue": 138.0,
+      "ebitda": 90.0,
+      "reported_ebitda": 90.0,
+      "calculated_ebitda": 90.0,
+      "cfo": 192.0,
+      "change_in_working_capital": 86.0,
+      "capex": 425.0,
+      "cash_interest": 11.0,
+      "fcf": -244.0,
+      "gross_debt": 2242.0,
+      "cash": 907.0,
+      "net_debt": 1335.0,
+      "net_leverage": 6.4,
+      "interest_coverage": 8.2,
+      "observations": "1H25 gross cash $907m ($783m unrestricted); 1H25 capex $425m; LTM net leverage 6.4x.",
+      "ebitda_margin_pct": 65.2,
+      "fcf_conversion_pct": -271.1
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Golar LNG FY2025 Audited Form 20-F (SEC) & S&P B+ Profile, read 26-Nov-26",
+      "source": "Golar LNG Ltd FY2025 Form 20-F XBRL (SEC EDGAR)",
       "revenue": 393.5,
       "ebitda": 264.6,
       "reported_ebitda": 264.6,
       "ebitda_margin_pct": 67.2,
       "net_profit": 65.7,
-      "cash": 1200.0,
-      "gross_debt": 2730.0,
-      "net_debt": 1530.0,
-      "net_leverage": 5.78,
+      "cash": 1151.2,
+      "gross_debt": 2805.0,
+      "net_debt": 1653.8,
+      "net_leverage": 6.25,
       "observations": {
-        "notes": "FY25 operating rev $393.5m (+51% YoY), Adj EBITDA $264.6m, NI $65.7m, cash ~$1.2bn, contractual debt $2.73bn, net debt ~$1.53bn. Issued $500m 7.50% Oct-30 (USG4023LAD31) & Dec-31 (USG4023LAE14) senior notes."
+        "notes": "FY25 operating rev $393.5m (+51% YoY), Adj EBITDA $264.6m, NI $65.7m. Note 15 consolidated gross principal debt $2,805.0m (carrying value $2,758.0m = $301.2m current + $2,456.8m non-current, net of $47.0m deferred financing costs; $2,730.0m Golar-share contractual debt); unrestricted cash $1,151.2m ($1,215.4m incl. $64.2m restricted) -> consolidated net debt $1,653.8m (6.25x; ~$1.53bn / 5.78x on contractual debt less total cash). Issued $500m 7.50% Oct-30 (USG4023LAD31) & Dec-31 (USG4023LAE14) senior notes."
       },
-      "calculated_ebitda": 264.6
+      "calculated_ebitda": 264.6,
+      "cash_interest": 99.0,
+      "tax_expense": 3.5
     },
     {
       "period": "Q326",
@@ -70,6 +179,23 @@
       "gross_debt": 2657.9,
       "net_debt": 1947.3,
       "observations": "Q326 rev $83.7m (-32% YoY) & Adj. EBITDA $55.8m as FLNG Hilli completed Cameroon contract 27-Jul-26 for Argentina redeployment; 30-Sep-26 cash $710.6m, contractual debt $2,657.9m; post-Q3 $487m net proceeds from Oct-26 7.5% senior notes, $600m undrawn FLNG Esperanza RCF & ~$472m net liquidity from Hilli S&LB upsize (Dec-26) -> ~$2.27bn total liquidity."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Golar LNG Ltd Q3/9M 2026 Form 6-K & XBRL (19-Nov-26)",
+      "cfo": 231.1,
+      "net_profit": 144.5,
+      "cash": 672.3,
+      "gross_debt": 2679.3,
+      "revenue": 351.8,
+      "ebitda": 288.8,
+      "reported_ebitda": 288.8,
+      "calculated_ebitda": 288.8,
+      "ebitda_margin_pct": 82.1,
+      "net_debt": 2007.0,
+      "observations": "9M26 operating rev $351.8m, Adj. EBITDA $288.8m (82.1% margin), CFO $231.1m, NI attributable $144.5m; Note 15 consolidated gross principal debt $2,679.3m (carrying value $2,639.4m = $231.9m current + $2,407.4m non-current, net of $39.9m deferred financing costs; $2,657.9m Golar-share contractual debt); unrestricted cash $672.3m ($710.7m incl. $38.3m restricted) -> consolidated net debt $2,007.0m."
     }
   ],
   "capital_structure_pf": {
@@ -106,7 +232,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -119,7 +246,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -132,7 +260,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -145,7 +274,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -158,7 +288,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -171,7 +302,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -184,7 +316,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -197,7 +330,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -210,7 +344,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -223,7 +358,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -236,7 +372,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -249,7 +386,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -262,7 +400,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -275,7 +414,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -288,7 +428,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -301,7 +442,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -314,7 +456,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -327,7 +470,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -340,7 +484,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -353,7 +498,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -366,7 +512,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -379,7 +526,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -392,7 +540,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -405,7 +554,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -418,7 +568,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -431,7 +582,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -444,7 +596,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -457,7 +610,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -470,7 +624,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -483,7 +638,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -496,7 +652,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -509,7 +666,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -522,7 +680,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -535,7 +694,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -548,7 +708,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -561,7 +722,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -574,7 +736,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -587,7 +750,8 @@
       "net_leverage": 6.4,
       "ebitda": 241.0,
       "fcf": -80.0,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -600,7 +764,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -613,7 +778,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -626,7 +792,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -639,7 +806,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -652,7 +820,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -665,7 +834,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -678,7 +848,8 @@
       "net_leverage": null,
       "ebitda": 240.5,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "annotations": [
@@ -706,13 +877,13 @@
       "sector": "Energy",
       "topic": "FLNG Backlog & Hilli / Gimi Deployment",
       "source": "Audited Annual Reports & Earnings Calls",
-      "note": "Golar LNG holds  in contracted EBITDA backlog across FLNG Hilli (Cameroon) and FLNG Gimi (BP Greater Tortue Ahmeyim off Mauritania/Senegal), providing multi-decade infrastructure annuity cash flows."
+      "note": "Golar LNG holds ~$17bn in contracted EBITDA backlog across FLNG Hilli (Cameroon/Argentina) and FLNG Gimi (BP Greater Tortue Ahmeyim off Mauritania/Senegal), providing multi-decade infrastructure annuity cash flows."
     },
     {
       "sector": "Energy",
       "topic": "Mark II FLNG Growth & Liquidity Buffer",
       "source": "Commercial Shipping Intelligence",
-      "note": "Cash position of ~+ and unencumbered equity provide substantial liquidity to fund the MK II FLNG conversion at CIMC Raffles shipyard before debt financing drawdown."
+      "note": "Cash position of ~$1,151m+ (FY25 unrestricted; ~$711m 30-Sep-26 pre-Oct-26 bond) and unencumbered equity provide substantial liquidity to fund the MK II FLNG conversion at CIMC Raffles shipyard."
     }
   ],
   "recovery_analysis": {
@@ -737,7 +908,9 @@
       "maturity": "2038-06-01",
       "seniority": "Asset-Level Leaseback",
       "instrument_type": "Sale & Leaseback",
-      "governing_law": "English"
+      "governing_law": "English",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     },
     {
       "instrument": "FLNG Gimi Senior Secured Term Loan due 2032 (70% GLNG share)",
@@ -751,7 +924,9 @@
       "maturity": "2032-01-01",
       "seniority": "Asset-Level Senior Secured",
       "instrument_type": "Project Term Loan",
-      "governing_law": "English"
+      "governing_law": "English",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     },
     {
       "instrument": "Golar LNG 7.000% Senior Unsecured Notes due 2029",
@@ -765,7 +940,9 @@
       "maturity": "2029-01-01",
       "seniority": "Senior Unsecured",
       "instrument_type": "Senior Unsecured Bond",
-      "governing_law": "New York"
+      "governing_law": "New York",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     },
     {
       "instrument": "Golar LNG 2.750% Convertible Bonds due 2030",
@@ -779,7 +956,9 @@
       "maturity": "2030-01-01",
       "seniority": "Senior Unsecured Convertible",
       "instrument_type": "Convertible Bond",
-      "governing_law": "New York"
+      "governing_law": "New York",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     },
     {
       "instrument": "Golar LNG 7.500% Senior Unsecured Notes due 2030",
@@ -793,7 +972,9 @@
       "maturity": "2030-01-01",
       "seniority": "Senior Unsecured",
       "instrument_type": "Senior Unsecured Bond",
-      "governing_law": "New York"
+      "governing_law": "New York",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     },
     {
       "instrument": "Golar LNG 7.500% Senior Unsecured Notes due Dec 2031 (Oct-26)",
@@ -807,29 +988,9 @@
       "maturity": "2031-12-15",
       "seniority": "Senior Unsecured",
       "instrument_type": "Senior Unsecured Bond",
-      "governing_law": "New York"
-    },
-    {
-      "tranche_name": "GLNG  Senior Unsecured Notes 2029",
-      "instrument_type": "Senior Notes",
-      "currency": "USD",
-      "amount_outstanding_usd_m": 500.0,
-      "coupon": "7.75%",
-      "clean_price": 99.5,
-      "ytm": 7.85,
-      "seniority": "Senior Unsecured",
-      "governing_law": "NY Law"
-    },
-    {
-      "tranche_name": "FLNG Gimi Project Financing Debt",
-      "instrument_type": "Secured Project Loan",
-      "currency": "USD",
-      "amount_outstanding_usd_m": 680.0,
-      "coupon": "SOFR + 300 bps",
-      "clean_price": 100.0,
-      "ytm": 7.6,
-      "seniority": "Senior Secured Asset",
-      "governing_law": "English Law"
+      "governing_law": "New York",
+      "source": "Golar LNG Q3 2026 Earnings Release (18-Nov-26) & Oct-26 Bond Docs",
+      "as_of": "Q326 / Oct-26"
     }
   ],
   "rcf_facility_liquidity": {
@@ -838,7 +999,8 @@
     "drawn_amount_usd_m": 0.0,
     "undrawn_available_usd_m": 150.0,
     "drawn_margin": "SOFR + 275 bps",
-    "maturity": "2027-09-30"
+    "maturity": "2027-09-30",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -868,7 +1030,7 @@
       "tracking_status": "On Track",
       "variance_analysis": "Pre-commissioning LNG cargo cooling in progress; triggers 20-year daily charter rate.",
       "verification_question": "What is the current timeline for Commercial Operation Date (COD) acceptance by BP?",
-      "relevance_to_credit": "Triggers ~ annual net EBITDA run-rate."
+      "relevance_to_credit": "Triggers ~$150m+ annual net EBITDA run-rate (70% GLNG share of FLNG Gimi)."
     }
   ],
   "management_questions": [
@@ -889,7 +1051,7 @@
     }
   ],
   "supplementary_data": {
-    "contracted_ebitda_backlog": ".0 Billion",
+    "contracted_ebitda_backlog": "$17.0 Billion",
     "flng_hilli_capacity": "2.4 MTPA",
     "flng_gimi_capacity": "2.7 MTPA"
   },
@@ -972,7 +1134,7 @@
     },
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 Golar LNG Limited",
+      "title": "26-Nov-26 Filings Rebuild — Golar LNG Limited",
       "source": "financials rebuilt 26-Nov-26 from Golar LNG FY2024 & FY2025 Audited Form 20-F Filings + 2026 Bond Disclosures",
       "status": "Archived / Previous Note Run",
       "summary": "financials rebuilt 26-Nov-26 from Golar LNG FY2024 & FY2025 Audited Form 20-F Filings + 2026 Bond Disclosures"

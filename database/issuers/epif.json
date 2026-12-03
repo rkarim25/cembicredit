@@ -30,7 +30,7 @@
       "ebitda": 990.0,
       "net_leverage": 4.3,
       "observations": {
-        "notes": "FY25 consolidated revenue \u20ac2,857m, Adjusted EBITDA ~\u20ac990m, proportional capex ~\u20ac170m, total net financial debt \u20ac2,551m (4.3x prop. net leverage); ~77% regulated/quasi-regulated utility networks."
+        "notes": "FY25 consolidated revenue €2,857m, Adjusted EBITDA ~€990m, proportional capex ~€170m, total net financial debt €2,551m (4.3x prop. net leverage); ~77% regulated/quasi-regulated utility networks."
       },
       "revenue": 2857.0,
       "capex": 170.0,
@@ -45,7 +45,7 @@
       "ebitda": 550.0,
       "net_leverage": 4.3,
       "observations": {
-        "notes": "H126 Adjusted EBITDA \u20ac550m (+5% YoY); TTM Jun-26 Adjusted EBITDA \u20ac1,044m. Jul-26 \u20ac600m notes (XS2034622048) matured; Jan-34 \u20ac4.375% notes (XS3281145691) issued."
+        "notes": "H126 Adjusted EBITDA €550m (+5% YoY); TTM Jun-26 Adjusted EBITDA €1,044m. Jul-26 €600m notes (XS2034622048) matured; Jan-34 €4.375% notes (XS3281145691) issued."
       },
       "calculated_ebitda": 550.0
     }
@@ -102,12 +102,12 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "EPIF operates critical Czech & Slovak regulated gas/power distribution, storage, and heating networks (~77% regulated EBITDA; \u20ac1,044m TTM Jun-26 EBITDA). Proportional net leverage is pinned to a 4.2x-4.5x policy ceiling under shareholder agreement (EPH 69% / Macquarie 31%), keeping IG ratings anchored at BBB/BBB-."
+      "summary": "EPIF operates critical Czech & Slovak regulated gas/power distribution, storage, and heating networks (~77% regulated EBITDA; €1,044m TTM Jun-26 EBITDA). Proportional net leverage is pinned to a 4.2x-4.5x policy ceiling under shareholder agreement (EPH 69% / Macquarie 31%), keeping IG ratings anchored at BBB/BBB-."
     },
     "positives": [
-      "~77% regulated/quasi-regulated Central European energy networks generating \u20ac1,044m TTM Jun-26 EBITDA.",
+      "~77% regulated/quasi-regulated Central European energy networks generating €1,044m TTM Jun-26 EBITDA.",
       "Disciplined financial policy covenant capping proportional net debt/EBITDA at <=4.5x before distributions.",
-      "Smooth EUR maturity profile after repaying Jul-26 \u20ac600m notes and issuing Jan-34 4.375% notes."
+      "Smooth EUR maturity profile after repaying Jul-26 €600m notes and issuing Jan-34 4.375% notes."
     ],
     "negatives": [
       "Structural subordination at HoldCo below operating utility subsidiaries (eustream, SPP-D, Stredoslovenska Energetika).",
@@ -116,13 +116,13 @@
     ],
     "background": {
       "business_overview": "Central European energy infrastructure group across gas transmission, gas/power distribution, storage, and district heating.",
-      "asset_perimeter": "SPP-distribucia, Stredoslovenska Energetika, eustream (Slovakia), Pra\u017esk\u00e1 tepl\u00e1rensk\u00e1 & NAFTA.",
-      "ownership_governance": "EPH (69% controlled by Daniel K\u0159et\u00ednsk\u00fd) and Macquarie Infrastructure (31%)."
+      "asset_perimeter": "SPP-distribucia, Stredoslovenska Energetika, eustream (Slovakia), Pražská teplárenská & NAFTA.",
+      "ownership_governance": "EPH (69% controlled by Daniel Křetínský) and Macquarie Infrastructure (31%)."
     },
     "recent_drivers": [
-      "H126: Adjusted EBITDA \u20ac550m (+5% YoY); TTM Jun-26 EBITDA \u20ac1,044m; Jul-26 \u20ac600m bond repaid, Jan-34 4.375% bond placed.",
-      "FY25 Audited: Consolidated revenue \u20ac2,857m, proportional capex ~\u20ac170m, total net debt \u20ac2,551m.",
-      "H126 Adjusted EBITDA \u20ac550m (+5% YoY); TTM Jun-26 Adjusted EBITDA \u20ac1,044m. Jul-26 \u20ac600m notes (XS2034622048) matured; Jan-34 \u20ac4.375% notes (XS3281145691) issued."
+      "H126: Adjusted EBITDA €550m (+5% YoY); TTM Jun-26 EBITDA €1,044m; Jul-26 €600m bond repaid, Jan-34 4.375% bond placed.",
+      "FY25 Audited: Consolidated revenue €2,857m, proportional capex ~€170m, total net debt €2,551m.",
+      "H126 Adjusted EBITDA €550m (+5% YoY); TTM Jun-26 Adjusted EBITDA €1,044m. Jul-26 €600m notes (XS2034622048) matured; Jan-34 €4.375% notes (XS3281145691) issued."
     ],
     "catalysts": [
       {
@@ -158,7 +158,7 @@
     {
       "guidance_metric": "Proportionate Net Leverage",
       "management_target": "<=4.5x Proportionate Net Debt/EBITDA",
-      "current_runrate": "4.2x-4.5x Policy Target; \u20ac1,044m TTM Jun-26 EBITDA",
+      "current_runrate": "4.2x-4.5x Policy Target; €1,044m TTM Jun-26 EBITDA",
       "tracking_status": "On Track",
       "variance_analysis": "Distribution/storage growth offset transit volume decline.",
       "last_guided_source": "EPIF H126 Report",
@@ -194,30 +194,30 @@
     {
       "issuer_id": "epif",
       "sector": "Utilities",
-      "topic": "FY25 Audited Revenue \u20ac2,857m & Net Debt \u20ac2,551m",
+      "topic": "FY25 Audited Revenue €2,857m & Net Debt €2,551m",
       "source": "EPIF FY25 Audited Annual Report & H126 Filing",
-      "note": "FY25 rev \u20ac2,857m, Adj EBITDA \u20ac990m, capex \u20ac170m, net debt \u20ac2,551m; H126 EBITDA \u20ac550m (\u20ac1,044m TTM)."
+      "note": "FY25 rev €2,857m, Adj EBITDA €990m, capex €170m, net debt €2,551m; H126 EBITDA €550m (€1,044m TTM)."
     },
     {
       "issuer_id": "epif",
       "sector": "Utilities",
-      "topic": "H126 EBITDA \u20ac550m (\u20ac1,044m TTM) & Jan-34 Eurobond",
+      "topic": "H126 EBITDA €550m (€1,044m TTM) & Jan-34 Eurobond",
       "source": "EPIF / S&P / Fitch (2026)",
-      "note": "H126 Adj EBITDA \u20ac550m (+5% YoY), TTM \u20ac1,044m; XS2062490649 Oct-28, XS2304675791 2031, XS3281145691 Jan-34."
+      "note": "H126 Adj EBITDA €550m (+5% YoY), TTM €1,044m; XS2062490649 Oct-28, XS2304675791 2031, XS3281145691 Jan-34."
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "FY25 Audited Revenue (\u20ac2.86bn) & Filings Provenance Upgrade",
+      "title": "FY25 Audited Revenue (€2.86bn) & Filings Provenance Upgrade",
       "source": "EPIF FY25 Audited Annual Report & H126 Filing",
-      "summary": "Enriched EPIF with audited FY25 revenue \u20ac2,857m, capex \u20ac170m, net financial debt \u20ac2,551m; upgraded to 100% Filings provenance."
+      "summary": "Enriched EPIF with audited FY25 revenue €2,857m, capex €170m, net financial debt €2,551m; upgraded to 100% Filings provenance."
     },
     {
       "date": "2026-11-27",
-      "title": "Initiation \u2014 H126 Results & Jan-34 EUR Curve",
+      "title": "Initiation — H126 Results & Jan-34 EUR Curve",
       "source": "EPIF H126 Interim Report",
-      "summary": "Added EPIF (BBB/BBB-): TTM Jun-26 EBITDA \u20ac1,044m, 4.5x distribution lock-up, 2028/2031/2034 EUR ISINs."
+      "summary": "Added EPIF (BBB/BBB-): TTM Jun-26 EBITDA €1,044m, 4.5x distribution lock-up, 2028/2031/2034 EUR ISINs."
     }
   ],
   "market_history": [
@@ -232,7 +232,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -245,7 +246,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -258,7 +260,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -271,7 +274,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -284,7 +288,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -297,7 +302,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -307,7 +313,7 @@
     "recovery_base_pct": null,
     "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
     "restructuring_framework": "Czech Republic Insolvency & Restructuring Framework",
-    "thesis": "EPIF operates critical Czech & Slovak regulated gas/power distribution, storage, and heating networks (~77% regulated EBITDA; \u20ac1,044m TTM Jun-26 EBITDA). Proportional net leverage is pinned to a 4.2x-4.5x policy ceiling under shareholder agreement (EPH 69% / Macquarie 31%), keeping IG ratings anchored at BBB/BBB-."
+    "thesis": "EPIF operates critical Czech & Slovak regulated gas/power distribution, storage, and heating networks (~77% regulated EBITDA; €1,044m TTM Jun-26 EBITDA). Proportional net leverage is pinned to a 4.2x-4.5x policy ceiling under shareholder agreement (EPH 69% / Macquarie 31%), keeping IG ratings anchored at BBB/BBB-."
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -350,6 +356,10 @@
     "undrawn_commitment_fee": "Not disclosed",
     "maturity": "See debt maturity schedule",
     "syndicate_banks": "International & Regional Relationship Banks",
-    "rcf_financial_covenants": "Liquidity supported by OpCo/HoldCo cash reserves and committed syndicated bank facilities."
+    "rcf_financial_covenants": "Liquidity supported by OpCo/HoldCo cash reserves and committed syndicated bank facilities.",
+    "data_quality": "legacy_template_unverified"
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

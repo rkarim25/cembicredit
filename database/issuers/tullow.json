@@ -22,7 +22,7 @@
     "model_type": "corp",
     "fcf_2024a": 141.8,
     "net_leverage_2024a": 1.41,
-    "ltm_fcf": -219.6,
+    "ltm_fcf": -6.5,
     "ltm_net_leverage": 2.3,
     "isin": "USG91237AA19 / XS2342247926",
     "coupon": 10.25,
@@ -33,21 +33,29 @@
     "unrestricted_cash_1h26": 188.0,
     "net_leverage_1h26": 2.9,
     "gross_leverage_1h26": 3.1,
-    "ltm_ebitda": 747.0,
+    "ltm_ebitda": 560.4,
     "cognitive_credit": {
       "file": "cognitive-credit-tullow-financials-07-Oct-2026.xlsx",
-      "ingested": "2026-10-08",
+      "ingested": "2026-12-02",
       "archive": "tullow_cognitive_credit.json",
       "currency": "USD"
     },
-    "provenance": "financials reconciled to the Cognitive Credit workbook (USD); 0 unsourced legacy rows removed",
-    "financials_currency": "USD"
+    "provenance": "financials reconciled to the Cognitive Credit workbook (USD); 13 CC periods + 0 IR interim rows",
+    "financials_currency": "USD",
+    "latest_audited_period": "2025A",
+    "net_leverage_latest_audited": 2.26,
+    "net_leverage_2025a": 2.26,
+    "fcf_latest_audited": -219.6,
+    "fcf_2025a": -219.6,
+    "ltm_revenue": 932.7,
+    "ltm_net_debt": 1356.4,
+    "current_net_leverage": 2.42
   },
   "financials_multi_year": [
     {
       "period": "2015A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY15",
       "revenue": 1606.6,
@@ -56,34 +64,29 @@
       "gross_debt": 4336.2,
       "net_debt": 3980.5,
       "cash": 355.7,
-      "capex": -1739.6,
+      "cfo": 978.2,
+      "capex": 1739.6,
       "fcf": -968.3,
-      "cash_interest": 131.1,
+      "cash_interest": 199.4,
+      "tax_expense": -34.9,
+      "change_in_working_capital": -23.8,
+      "net_profit": -1036.9,
+      "total_assets": 11347.8,
+      "total_equity": 3174.7,
       "net_leverage_cc": 5.727,
       "gross_leverage_cc": 6.239,
       "ebitda": 1048.7,
       "ebitda_margin_pct": 65.3,
       "net_leverage": 3.8,
       "interest_coverage": 5.3,
+      "fcf_conversion_pct": -92.3,
       "ebitda_reconciliation_variance": 353.7,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 3218.5,
-      "tax_expense": 53.3,
-      "fcf_conversion_pct": -139.3,
-      "fcf_bridge": {
-        "calculated_ebitda": 695.0,
-        "capex": -1739.6,
-        "cash_interest": 131.1,
-        "change_in_working_capital": 3218.5,
-        "tax": 53.3,
-        "fcf": -968.3,
-        "formula_check": "695.0 - -1739.6 - 131.1 - (3218.5) - 53.3 = -968.3"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2016A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY16",
       "revenue": 1269.9,
@@ -92,34 +95,29 @@
       "gross_debt": 4979.9,
       "net_debt": 4698.0,
       "cash": 281.9,
-      "capex": -1031.2,
+      "cfo": 512.5,
+      "capex": 1031.2,
       "fcf": -806.0,
-      "cash_interest": 232.4,
+      "cash_interest": 282.8,
+      "tax_expense": 84.5,
+      "change_in_working_capital": -177.0,
+      "net_profit": -597.3,
+      "total_assets": 10801.7,
+      "total_equity": 2242.5,
       "net_leverage_cc": 6.127,
       "gross_leverage_cc": 6.494,
       "ebitda": 941.3,
       "ebitda_margin_pct": 74.1,
       "net_leverage": 4.99,
       "interest_coverage": 3.3,
+      "fcf_conversion_pct": -85.6,
       "ebitda_reconciliation_variance": 174.5,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 2325.9,
-      "tax_expense": 45.7,
-      "fcf_conversion_pct": -105.1,
-      "fcf_bridge": {
-        "calculated_ebitda": 766.8,
-        "capex": -1031.2,
-        "cash_interest": 232.4,
-        "change_in_working_capital": 2325.9,
-        "tax": 45.7,
-        "fcf": -806.0,
-        "formula_check": "766.8 - -1031.2 - 232.4 - (2325.9) - 45.7 = -806.0"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2017A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY17",
       "revenue": 1722.5,
@@ -128,34 +126,29 @@
       "gross_debt": 3606.4,
       "net_debt": 3322.4,
       "cash": 284.0,
-      "capex": -307.5,
+      "cfo": 1222.9,
+      "capex": 307.5,
       "fcf": 587.4,
-      "cash_interest": 254.7,
+      "cash_interest": 262.3,
+      "tax_expense": -65.2,
+      "change_in_working_capital": -150.2,
+      "net_profit": -175.3,
+      "total_assets": 11028.5,
+      "total_equity": 2716.4,
       "net_leverage_cc": 2.557,
       "gross_leverage_cc": 2.776,
       "ebitda": 1346.1,
       "ebitda_margin_pct": 78.1,
       "net_leverage": 2.47,
       "interest_coverage": 5.1,
+      "fcf_conversion_pct": 43.6,
       "ebitda_reconciliation_variance": 47.0,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 666.3,
-      "tax_expense": 98.2,
-      "fcf_conversion_pct": 45.2,
-      "fcf_bridge": {
-        "calculated_ebitda": 1299.1,
-        "capex": -307.5,
-        "cash_interest": 254.7,
-        "change_in_working_capital": 666.3,
-        "tax": 98.2,
-        "fcf": 587.4,
-        "formula_check": "1299.1 - -307.5 - 254.7 - (666.3) - 98.2 = 587.4"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2018A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY18",
       "revenue": 1859.2,
@@ -164,34 +157,29 @@
       "gross_debt": 3219.1,
       "net_debt": 3039.3,
       "cash": 179.8,
-      "capex": -440.5,
+      "cfo": 1204.0,
+      "capex": 440.5,
       "fcf": 411.6,
-      "cash_interest": 206.7,
+      "cash_interest": 231.6,
+      "tax_expense": 103.3,
+      "change_in_working_capital": 19.2,
+      "net_profit": 85.4,
+      "total_assets": 10635.4,
+      "total_equity": 2893.2,
       "net_leverage_cc": 2.131,
       "gross_leverage_cc": 2.258,
       "ebitda": 1600.3,
       "ebitda_margin_pct": 86.1,
       "net_leverage": 1.9,
       "interest_coverage": 6.9,
+      "fcf_conversion_pct": 25.7,
       "ebitda_reconciliation_variance": 174.4,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 1129.4,
-      "tax_expense": 118.7,
-      "fcf_conversion_pct": 28.9,
-      "fcf_bridge": {
-        "calculated_ebitda": 1425.9,
-        "capex": -440.5,
-        "cash_interest": 206.7,
-        "change_in_working_capital": 1129.4,
-        "tax": 118.7,
-        "fcf": 411.6,
-        "formula_check": "1425.9 - -440.5 - 206.7 - (1129.4) - 118.7 = 411.6"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2019A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY19",
       "revenue": 1682.6,
@@ -200,34 +188,29 @@
       "gross_debt": 3071.7,
       "net_debt": 2782.9,
       "cash": 288.8,
-      "capex": -520.9,
+      "cfo": 1258.7,
+      "capex": 520.9,
       "fcf": 350.3,
-      "cash_interest": 211.4,
+      "cash_interest": 213.5,
+      "tax_expense": 91.0,
+      "change_in_working_capital": 53.3,
+      "net_profit": -1694.1,
+      "total_assets": 8291.2,
+      "total_equity": 983.6,
       "net_leverage_cc": 2.025,
       "gross_leverage_cc": 2.235,
       "ebitda": 1397.5,
       "ebitda_margin_pct": 83.1,
       "net_leverage": 1.99,
       "interest_coverage": 6.5,
+      "fcf_conversion_pct": 25.1,
       "ebitda_reconciliation_variance": 23.4,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 1220.7,
-      "tax_expense": 112.6,
-      "fcf_conversion_pct": 25.5,
-      "fcf_bridge": {
-        "calculated_ebitda": 1374.1,
-        "capex": -520.9,
-        "cash_interest": 211.4,
-        "change_in_working_capital": 1220.7,
-        "tax": 112.6,
-        "fcf": 350.3,
-        "formula_check": "1374.1 - -520.9 - 211.4 - (1220.7) - 112.6 = 350.3"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2020A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY20",
       "revenue": 1396.1,
@@ -236,34 +219,29 @@
       "gross_debt": 3170.5,
       "net_debt": 2365.1,
       "cash": 805.4,
-      "capex": -430.9,
+      "cfo": 698.6,
+      "capex": 430.9,
       "fcf": -89.0,
-      "cash_interest": 167.5,
+      "cash_interest": 196.7,
+      "tax_expense": 107.5,
+      "change_in_working_capital": 118.4,
+      "net_profit": -1221.5,
+      "total_assets": 6557.2,
+      "total_equity": -210.0,
       "net_leverage_cc": 3.444,
       "gross_leverage_cc": 4.617,
       "ebitda": 803.9,
       "ebitda_margin_pct": 57.6,
       "net_leverage": 2.94,
       "interest_coverage": 4.1,
+      "fcf_conversion_pct": -11.1,
       "ebitda_reconciliation_variance": 117.2,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 992.1,
-      "tax_expense": 47.0,
-      "fcf_conversion_pct": -13.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 686.7,
-        "capex": -430.9,
-        "cash_interest": 167.5,
-        "change_in_working_capital": 992.1,
-        "tax": 47.0,
-        "fcf": -89.0,
-        "formula_check": "686.7 - -430.9 - 167.5 - (992.1) - 47.0 = -89.0"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2021A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY21",
       "calculated_ebitda": 1019.8,
@@ -271,33 +249,28 @@
       "gross_debt": 2568.7,
       "net_debt": 2099.6,
       "cash": 469.1,
-      "capex": -236.5,
+      "cfo": 786.9,
+      "capex": 236.5,
       "fcf": 159.6,
-      "cash_interest": 242.8,
+      "cash_interest": 232.9,
+      "tax_expense": 56.1,
+      "change_in_working_capital": -52.3,
+      "net_profit": -80.7,
+      "total_assets": 5540.6,
+      "total_equity": -466.1,
       "net_leverage_cc": 2.059,
       "gross_leverage_cc": 2.519,
       "ebitda": 972.9,
       "net_leverage": 2.16,
       "interest_coverage": 4.2,
+      "fcf_conversion_pct": 16.4,
       "ebitda_reconciliation_variance": -46.9,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 783.2,
-      "tax_expense": 70.7,
-      "fcf_conversion_pct": 15.7,
-      "fcf_bridge": {
-        "calculated_ebitda": 1019.8,
-        "capex": -236.5,
-        "cash_interest": 242.8,
-        "change_in_working_capital": 783.2,
-        "tax": 70.7,
-        "fcf": 159.6,
-        "formula_check": "1019.8 - -236.5 - 242.8 - (783.2) - 70.7 = 159.6"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2022A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY22",
       "calculated_ebitda": 1656.1,
@@ -305,33 +278,28 @@
       "gross_debt": 2472.8,
       "net_debt": 1836.5,
       "cash": 636.3,
-      "capex": -306.4,
+      "cfo": 1077.8,
+      "capex": 306.4,
       "fcf": 318.6,
-      "cash_interest": 271.5,
+      "cash_interest": 240.1,
+      "tax_expense": 229.3,
+      "change_in_working_capital": 47.3,
+      "net_profit": 49.1,
+      "total_assets": 5039.6,
+      "total_equity": -459.5,
       "net_leverage_cc": 1.109,
       "gross_leverage_cc": 1.493,
       "ebitda": 1468.9,
       "net_leverage": 1.25,
       "interest_coverage": 6.1,
+      "fcf_conversion_pct": 21.7,
       "ebitda_reconciliation_variance": -187.2,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 1239.2,
-      "tax_expense": 133.2,
-      "fcf_conversion_pct": 19.2,
-      "fcf_bridge": {
-        "calculated_ebitda": 1656.1,
-        "capex": -306.4,
-        "cash_interest": 271.5,
-        "change_in_working_capital": 1239.2,
-        "tax": 133.2,
-        "fcf": 318.6,
-        "formula_check": "1656.1 - -306.4 - 271.5 - (1239.2) - 133.2 = 318.6"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2023A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY23",
       "calculated_ebitda": 1167.6,
@@ -339,33 +307,28 @@
       "gross_debt": 2084.6,
       "net_debt": 1585.6,
       "cash": 499.0,
-      "capex": -292.5,
+      "cfo": 876.2,
+      "capex": 292.5,
       "fcf": 148.7,
-      "cash_interest": 220.3,
+      "cash_interest": 216.7,
+      "tax_expense": 274.5,
+      "change_in_working_capital": 89.0,
+      "net_profit": -109.6,
+      "total_assets": 4458.6,
+      "total_equity": -359.4,
       "net_leverage_cc": 1.358,
       "gross_leverage_cc": 1.785,
       "ebitda": 1151.4,
       "net_leverage": 1.38,
       "interest_coverage": 5.3,
+      "fcf_conversion_pct": 12.9,
       "ebitda_reconciliation_variance": -16.2,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 1001.5,
-      "tax_expense": 89.6,
-      "fcf_conversion_pct": 12.7,
-      "fcf_bridge": {
-        "calculated_ebitda": 1167.6,
-        "capex": -292.5,
-        "cash_interest": 220.3,
-        "change_in_working_capital": 1001.5,
-        "tax": 89.6,
-        "fcf": 148.7,
-        "formula_check": "1167.6 - -292.5 - 220.3 - (1001.5) - 89.6 = 148.7"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2024A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY24",
       "revenue": 1287.2,
@@ -374,34 +337,29 @@
       "gross_debt": 1975.8,
       "net_debt": 1420.7,
       "cash": 555.1,
-      "capex": -224.5,
+      "cfo": 758.5,
+      "capex": 224.5,
       "fcf": 141.8,
-      "cash_interest": 223.2,
+      "cash_interest": 203.7,
+      "tax_expense": 360.3,
+      "change_in_working_capital": 25.5,
+      "net_profit": 54.6,
+      "total_assets": 4051.5,
+      "total_equity": -272.7,
       "net_leverage_cc": 1.299,
       "gross_leverage_cc": 1.807,
       "ebitda": 1008.1,
       "ebitda_margin_pct": 78.3,
       "net_leverage": 1.41,
       "interest_coverage": 4.9,
+      "fcf_conversion_pct": 14.1,
       "ebitda_reconciliation_variance": -85.6,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 871.8,
-      "tax_expense": 81.4,
-      "fcf_conversion_pct": 13.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 1093.7,
-        "capex": -224.5,
-        "cash_interest": 223.2,
-        "change_in_working_capital": 871.8,
-        "tax": 81.4,
-        "fcf": 141.8,
-        "formula_check": "1093.7 - -224.5 - 223.2 - (871.8) - 81.4 = 141.8"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     },
     {
       "period": "2025A",
       "is_audited": true,
-      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-10-08",
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
       "currency": "USD",
       "fiscal_year_label": "FY25",
       "revenue": 847.0,
@@ -410,29 +368,83 @@
       "gross_debt": 1658.9,
       "net_debt": 1326.7,
       "cash": 332.2,
-      "capex": -195.6,
+      "cfo": 334.3,
+      "capex": 195.6,
       "fcf": -219.6,
-      "cash_interest": 199.5,
+      "cash_interest": 205.3,
+      "tax_expense": 127.3,
+      "change_in_working_capital": -133.8,
+      "net_profit": 6.5,
+      "total_assets": 3278.8,
+      "total_equity": -252.9,
       "net_leverage_cc": 2.293,
       "gross_leverage_cc": 2.868,
       "ebitda": 586.0,
       "ebitda_margin_pct": 69.2,
       "net_leverage": 2.26,
       "interest_coverage": 2.9,
+      "fcf_conversion_pct": -37.5,
       "ebitda_reconciliation_variance": 7.5,
-      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments.",
-      "change_in_working_capital": 763.4,
-      "tax_expense": 30.8,
-      "fcf_conversion_pct": -38.0,
-      "fcf_bridge": {
-        "calculated_ebitda": 578.5,
-        "capex": -195.6,
-        "cash_interest": 199.5,
-        "change_in_working_capital": 763.4,
-        "tax": 30.8,
-        "fcf": -219.6,
-        "formula_check": "578.5 - -195.6 - 199.5 - (763.4) - 30.8 = -219.6"
-      }
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Annual and Half-Yearly' ($mm, Dec year-end), ingested 2026-12-02",
+      "currency": "USD",
+      "revenue": 496.3,
+      "calculated_ebitda": 455.9,
+      "reported_ebitda": 742.6,
+      "gross_debt": 1543.9,
+      "net_debt": 1356.4,
+      "cash": 187.5,
+      "cfo": 276.7,
+      "capex": 117.7,
+      "fcf": 26.8,
+      "cash_interest": 59.3,
+      "tax_expense": 74.9,
+      "change_in_working_capital": -108.2,
+      "net_profit": -100.6,
+      "total_assets": 2864.9,
+      "total_equity": -358.2,
+      "net_leverage_cc": 1.838,
+      "gross_leverage_cc": 2.092,
+      "ebitda": 742.6,
+      "ebitda_margin_pct": 149.6,
+      "interest_coverage": 12.5,
+      "fcf_conversion_pct": 3.6,
+      "ebitda_reconciliation_variance": 286.7,
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
+    },
+    {
+      "period": "LTM_1H26",
+      "is_audited": false,
+      "source": "Cognitive Credit workbook cognitive-credit-tullow-financials-07-Oct-2026.xlsx, sheet 'Rolling LTM' ($mm, Dec year-end), ingested 2026-12-02",
+      "currency": "USD",
+      "revenue": 932.7,
+      "calculated_ebitda": 738.1,
+      "reported_ebitda": 560.4,
+      "gross_debt": 1543.9,
+      "net_debt": 1356.4,
+      "cash": 187.5,
+      "cfo": 526.0,
+      "capex": 217.6,
+      "fcf": -6.5,
+      "cash_interest": 168.7,
+      "tax_expense": 99.1,
+      "change_in_working_capital": -90.7,
+      "net_profit": -33.4,
+      "total_assets": 2864.9,
+      "total_equity": -358.2,
+      "net_leverage_cc": 1.838,
+      "gross_leverage_cc": 2.092,
+      "ebitda": 560.4,
+      "ebitda_margin_pct": 60.1,
+      "net_leverage": 2.42,
+      "interest_coverage": 3.3,
+      "fcf_conversion_pct": -1.2,
+      "ebitda_reconciliation_variance": -177.7,
+      "ebitda_reconciliation_comment": "Cognitive Credit derived EBITDA versus company-reported (adjusted) EBITDA; difference = company adjustments."
     }
   ],
   "supplementary_data": {
@@ -441,7 +453,8 @@
     "realized_price_usd_per_bbl": 78,
     "reserve_life_2p_years": 15,
     "offshore_escrow_routing_pct": 100,
-    "hedged_production_pct": 45
+    "hedged_production_pct": 45,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
     "2025": 226.3,
@@ -517,7 +530,7 @@
   ],
   "earnings_presentation_intelligence": {
     "source_deck": "Tullow Oil FY2024 Earnings Conference Call & Strategy Day Deck",
-    "reporting_currency": "USD / Local Currency",
+    "reporting_currency": "USD",
     "management_guidance_targets": {
       "cost_curve_positioning": "First-quartile global cash cost producer ($/boe or $/tonne)",
       "through_cycle_net_leverage": "< 1.5x - 2.0x Net Debt / EBITDA at mid-cycle commodity pricing",
@@ -549,7 +562,9 @@
       "quarterly_operating_highlights": "Robust cash generation with disciplined unit cost containment absorbing inflation",
       "hedging_policy": "Selective hedging on near-term commodity volumes to lock in high-margin operating cash flows",
       "next_earnings_call": "Q2 / Interim Financial Disclosures & Capital Allocation Update"
-    }
+    },
+    "reporting_basis_note": "USD / Local Currency",
+    "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
     {
@@ -622,7 +637,9 @@
     "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
     "maturity": "2028-06-30 (with two 1-year extension options)",
     "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest"
+    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
+    "data_quality": "legacy_template_unverified",
+    "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -654,7 +671,8 @@
       "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
       "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
     },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans."
+    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
+    "data_quality": "legacy_template_unverified"
   },
   "management_guidance_tracker": [
     {
@@ -754,7 +772,8 @@
       "net_leverage": 2.65,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-06-30",
@@ -767,7 +786,8 @@
       "net_leverage": 2.55,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-09-30",
@@ -780,7 +800,8 @@
       "net_leverage": 2.45,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2024-12-31",
@@ -793,7 +814,8 @@
       "net_leverage": 2.35,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-03-31",
@@ -806,7 +828,8 @@
       "net_leverage": 2.32,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-06-30",
@@ -819,7 +842,8 @@
       "net_leverage": 2.25,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-09-30",
@@ -832,7 +856,8 @@
       "net_leverage": 2.2,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2025-12-31",
@@ -845,7 +870,8 @@
       "net_leverage": 2.18,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-03-31",
@@ -858,7 +884,8 @@
       "net_leverage": 2.22,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-06-30",
@@ -871,7 +898,8 @@
       "net_leverage": 2.28,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-20",
@@ -884,7 +912,8 @@
       "net_leverage": 2.3,
       "ebitda": 820.0,
       "fcf": 410.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-21",
@@ -897,7 +926,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-24",
@@ -910,7 +940,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-25",
@@ -923,7 +954,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-27",
@@ -936,7 +968,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-28",
@@ -949,7 +982,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-29",
@@ -962,7 +996,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-09-30",
@@ -975,7 +1010,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-01",
@@ -988,7 +1024,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-04",
@@ -1001,7 +1038,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-05",
@@ -1014,7 +1052,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-06",
@@ -1027,7 +1066,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-07",
@@ -1040,7 +1080,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-08",
@@ -1053,7 +1094,8 @@
       "net_leverage": 1.3,
       "ebitda": 1093.7,
       "fcf": 152.0,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-15",
@@ -1066,7 +1108,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-16",
@@ -1079,7 +1122,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-23",
@@ -1092,7 +1136,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-24",
@@ -1105,7 +1150,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-25",
@@ -1118,7 +1164,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-26",
@@ -1131,7 +1178,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-27",
@@ -1144,7 +1192,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-28",
@@ -1157,7 +1206,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-29",
@@ -1170,7 +1220,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-30",
@@ -1183,7 +1234,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-10-31",
@@ -1196,7 +1248,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-07",
@@ -1209,7 +1262,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-08",
@@ -1222,7 +1276,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-09",
@@ -1235,7 +1290,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-10",
@@ -1248,7 +1304,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-11",
@@ -1261,7 +1318,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-14",
@@ -1274,7 +1332,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-15",
@@ -1287,7 +1346,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-16",
@@ -1300,7 +1360,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-17",
@@ -1313,7 +1374,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-18",
@@ -1326,7 +1388,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-21",
@@ -1339,7 +1402,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-22",
@@ -1352,7 +1416,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-23",
@@ -1365,7 +1430,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-24",
@@ -1378,7 +1444,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-25",
@@ -1391,7 +1458,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-26",
@@ -1404,7 +1472,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -1417,7 +1486,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -1430,7 +1500,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -1443,7 +1514,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -1456,7 +1528,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -1469,7 +1542,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -1482,7 +1556,8 @@
       "net_leverage": 1.41,
       "ebitda": 1008.1,
       "fcf": 141.8,
-      "guidance_status": "Ahead of Target"
+      "guidance_status": "Ahead of Target",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "commodity_drivers": {
@@ -1708,7 +1783,7 @@
     },
     "recent_drivers": [
       "Late-Nov-26 Trading Update: Tullow guided FY26 production to exceed the upper end of 34-42 kboepd on strong Jubilee/TEN Ghana well performance alongside steady debt reduction post 2026 restructuring.",
-      "26 Nov 2026 \u2014 Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
+      "26 Nov 2026 — Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
       "Late-Nov 26: Raised FY26 production guidance on strong Jubilee & TEN performance in Ghana, reinforcing $160m-$210m FY26 FCF guidance alongside the $387m Ghana ICC tax settlement.",
       "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing.",
       "Nov-26: Post-restructuring (maturities extended to Nov-28; S&P/Fitch lifted from D to CCC+), executed ~$48m open-market senior secured note paydown from crude cargo proceeds while Ghana $393m ICC tax award settlement remains key.",
@@ -1764,16 +1839,16 @@
     },
     {
       "date": "2026-10-07",
-      "title": "Tullow Oil (TLWLN 28) \u2014 1H26 Earnings Review, Tax Arbitration Assessment & Scenario Analysis",
+      "title": "Tullow Oil (TLWLN 28) — 1H26 Earnings Review, Tax Arbitration Assessment & Scenario Analysis",
       "author": "Gustavo Campos, Peter Bowley (Analysts), Khurrum Sheikh (Trader)",
       "recommendation": "Add in Small Size at ~97pt (Carry Cushion: 15.00% All-in Rate)",
-      "content": "### Overview & Market Background\nTLWLN (CCC+/CCC+/Caa2) 1H26 results last Monday (28/09) were largely in line with expectations outlined in the August trading statement. Positive surprises included reserve expansion and legacy Ghana receivables collection. Tullow also signalled preliminary prospects of a bond 'trader-led' refinancing solution as early as this year (the 2028 bonds were already above the 101pt call).\n\nHowever, this was followed by the ICC ruling against Tullow on Wednesday (30/09), which found the company liable for a $196.5m tax assessment. Regardless of payment terms (which remain uncertain), the liability largely erases the gain from the FCF'26 guidance of $170-250m, which was expected to materialize almost entirely in 2H26 due to working capital, fees, and capex timing specifics (FCF guidance supported by strong Jubilee field performance). TLWLN 28s dropped ~5pt (and stock -60%) since headlines emerged, raising questions about bond refinancing timing.\n\n### The Tax Arbitration Case & Sovereign Context\nThe ICC concluded that:\n(a) The $196.5m Business Interruption Insurance Policy tax assessment does not breach Tullow's Petroleum Agreement.\n(b) The assessment of 100% penalties falls outside the scope of contractual protections in Tullow's Petroleum Agreements.\nTogether, (a) and (b) bring the total tax award to $393m; Tullow may still challenge the penalty portion (b).\n\nGhana's Minister of Finance issued an explicit statement noting discussions are ongoing to resolve tax matters 'amicably' and with 'due regard to the continuity of operations in the Jubilee and TEN fields and Tullow\u2019s capacity to sustain required investments in those fields'; stating 'It\u2019s in the national interest that this relationship endures'. Constructive relations are evidenced by the extension of TEN and Jubilee licences to 2040.\n\nElsewhere, an ongoing loan interest deductions dispute (tribunal hearings postponed to 2027) involves $190.5m plus penalties. The Group also contests a ~$170m Kenyan tax assessment from the Kenya asset sale, viewed as wholly without merit with no expected cash outflow.\n\n### Key Takeaways & Refinancing Window\nAn amicable resolution could result in a more favourable payment schedule and/or allow offsets against receivables balances and future gas sales, helping accommodate the financial burden. Management previously discussed working on a trader-led refinancing solution for 2H26 aimed at implementing a European E&P capital structure at lower cost (e.g. PXF/RBL facility). Imminent refinancing is now more uncertain.\n\n### 1H26 Operational Results & Cash Flow Breakdown\n\u2022 **EBITDA:** $464m (vs $303m in 1H25), driven by (a) higher Jubilee production (gross ~71kboepd / net ~28kboepd, +16% YoY) with FPSO uptime >99%, and (b) average realized oil price after hedging of $86/bbl (+23% YoY).\n\u2022 **Free Cash Flow:** $4m generated in 1H26. Higher EBITDA was offset by:\n  - Working capital outflows: ~$105m (primarily decline in trade payables)\n  - Cash capex: ~$118m\n  - Taxes: ~$75m\n  - Interest and lease payments: ~$130m\n  - Debt arrangement fees: ~$70m\n  - Benefited from second Kenya tranche: +$40m.\n\u2022 **2P Reserves:** Increased to ~122mmboe (vs ~100mmboe at YE25) via licence extensions, project maturation, and strong well performance (reserve replacement ratio >380%).\n\n### Guidance & Drilling Execution\n\u2022 2026 W.I. production expected at upper end of 34-42 kboepd guidance.\n\u2022 FCF guidance upgraded to $170-250m at $70-100/bbl in Aug-26 trading statement, supported by Jubilee drilling campaign: J72-P (Jul-25), J74-P (Jan-26), J75-P (Mar-26), J76-P (Jun-26), J77-P (Jul-26), J73-WI (Sep-26), aided by 4D seismic.\n\u2022 Kosmos highlighted Jubilee gross production should reach upper end of 70-80kboepd guidance, implying 2H26 production of ~82-87kboepd (supported by 85kboepd 2Q exit rate).\n\u2022 Ghana gas receivables declined from $165m at YE25 to $65m in 1H26 ($73m historic receivables collected in 1H26, remaining balance collected by end-September).\n\u2022 Rig contract for 2027-28 Ghana drilling programme (Campaign 2) signed for up to 10 wells (arriving mid-2027).\n\u2022 Feb-2026 SPA signed to acquire TEN FPSO for net cost of ~$126m payable on completion (1Q27E), saving ~$120m in annual lease payments.\n\n### Capital Structure & Leverage (1H26)\nTotal debt stands at ~$2.3bn:\n\u2022 TLWLN 28 note: $1,162m (10.25% cash + 3.00% PIK + 1.75% PIYC, paid quarterly)\n\u2022 Glencore junior notes: $423m (SOFR + 12.75% PIK; step-up to 13.5% if crude >$65)\n\u2022 TEN FPSO net lease: $351m\n\u2022 Tax assessment (ICC ruling incl. 100% penalties): $393m\n\u2022 Cash: $188m unrestricted cash | Additional super-senior RCF from Glencore: $100m (SOFR + 4.50%)\n\u2022 Net leverage: ~2.3x ex-tax assessment, ~2.9x including tax assessment (based on LTM EBITDA $747m).\n\n### Two Core Desk Scenarios\n1. **Scenario 1 (Upside / 65% probability / FV 101pt Call):** Liable for $393m tax award, but wins loan interest dispute. $0.5bn near-term liquidity sources (cash $188m + Glencore prepay $100m + ~$0.2bn 2H26E FCF) and amicable payment terms accommodate burden. Refinancing achieved in 2027 via trader-led facility + smaller bond, calling 2028 notes at 101pt.\n2. **Scenario 2 (Downside / 35% probability / FV 90pt):** Liable for both Ghana tax disputes (> $0.7bn total). Refinancing unachievable. Consensual 2-year maturity extension (May 2028 to May 2030) at 16.25% all-in rate, discounted at 17.5% exit yield yields 90pt FV.\n\n**Stance:** High-risk/high-reward opportunity. 15.00% all-in quarterly coupon carry pays to wait. Add in small size at ~97pt."
+      "content": "### Overview & Market Background\nTLWLN (CCC+/CCC+/Caa2) 1H26 results last Monday (28/09) were largely in line with expectations outlined in the August trading statement. Positive surprises included reserve expansion and legacy Ghana receivables collection. Tullow also signalled preliminary prospects of a bond 'trader-led' refinancing solution as early as this year (the 2028 bonds were already above the 101pt call).\n\nHowever, this was followed by the ICC ruling against Tullow on Wednesday (30/09), which found the company liable for a $196.5m tax assessment. Regardless of payment terms (which remain uncertain), the liability largely erases the gain from the FCF'26 guidance of $170-250m, which was expected to materialize almost entirely in 2H26 due to working capital, fees, and capex timing specifics (FCF guidance supported by strong Jubilee field performance). TLWLN 28s dropped ~5pt (and stock -60%) since headlines emerged, raising questions about bond refinancing timing.\n\n### The Tax Arbitration Case & Sovereign Context\nThe ICC concluded that:\n(a) The $196.5m Business Interruption Insurance Policy tax assessment does not breach Tullow's Petroleum Agreement.\n(b) The assessment of 100% penalties falls outside the scope of contractual protections in Tullow's Petroleum Agreements.\nTogether, (a) and (b) bring the total tax award to $393m; Tullow may still challenge the penalty portion (b).\n\nGhana's Minister of Finance issued an explicit statement noting discussions are ongoing to resolve tax matters 'amicably' and with 'due regard to the continuity of operations in the Jubilee and TEN fields and Tullow’s capacity to sustain required investments in those fields'; stating 'It’s in the national interest that this relationship endures'. Constructive relations are evidenced by the extension of TEN and Jubilee licences to 2040.\n\nElsewhere, an ongoing loan interest deductions dispute (tribunal hearings postponed to 2027) involves $190.5m plus penalties. The Group also contests a ~$170m Kenyan tax assessment from the Kenya asset sale, viewed as wholly without merit with no expected cash outflow.\n\n### Key Takeaways & Refinancing Window\nAn amicable resolution could result in a more favourable payment schedule and/or allow offsets against receivables balances and future gas sales, helping accommodate the financial burden. Management previously discussed working on a trader-led refinancing solution for 2H26 aimed at implementing a European E&P capital structure at lower cost (e.g. PXF/RBL facility). Imminent refinancing is now more uncertain.\n\n### 1H26 Operational Results & Cash Flow Breakdown\n• **EBITDA:** $464m (vs $303m in 1H25), driven by (a) higher Jubilee production (gross ~71kboepd / net ~28kboepd, +16% YoY) with FPSO uptime >99%, and (b) average realized oil price after hedging of $86/bbl (+23% YoY).\n• **Free Cash Flow:** $4m generated in 1H26. Higher EBITDA was offset by:\n  - Working capital outflows: ~$105m (primarily decline in trade payables)\n  - Cash capex: ~$118m\n  - Taxes: ~$75m\n  - Interest and lease payments: ~$130m\n  - Debt arrangement fees: ~$70m\n  - Benefited from second Kenya tranche: +$40m.\n• **2P Reserves:** Increased to ~122mmboe (vs ~100mmboe at YE25) via licence extensions, project maturation, and strong well performance (reserve replacement ratio >380%).\n\n### Guidance & Drilling Execution\n• 2026 W.I. production expected at upper end of 34-42 kboepd guidance.\n• FCF guidance upgraded to $170-250m at $70-100/bbl in Aug-26 trading statement, supported by Jubilee drilling campaign: J72-P (Jul-25), J74-P (Jan-26), J75-P (Mar-26), J76-P (Jun-26), J77-P (Jul-26), J73-WI (Sep-26), aided by 4D seismic.\n• Kosmos highlighted Jubilee gross production should reach upper end of 70-80kboepd guidance, implying 2H26 production of ~82-87kboepd (supported by 85kboepd 2Q exit rate).\n• Ghana gas receivables declined from $165m at YE25 to $65m in 1H26 ($73m historic receivables collected in 1H26, remaining balance collected by end-September).\n• Rig contract for 2027-28 Ghana drilling programme (Campaign 2) signed for up to 10 wells (arriving mid-2027).\n• Feb-2026 SPA signed to acquire TEN FPSO for net cost of ~$126m payable on completion (1Q27E), saving ~$120m in annual lease payments.\n\n### Capital Structure & Leverage (1H26)\nTotal debt stands at ~$2.3bn:\n• TLWLN 28 note: $1,162m (10.25% cash + 3.00% PIK + 1.75% PIYC, paid quarterly)\n• Glencore junior notes: $423m (SOFR + 12.75% PIK; step-up to 13.5% if crude >$65)\n• TEN FPSO net lease: $351m\n• Tax assessment (ICC ruling incl. 100% penalties): $393m\n• Cash: $188m unrestricted cash | Additional super-senior RCF from Glencore: $100m (SOFR + 4.50%)\n• Net leverage: ~2.3x ex-tax assessment, ~2.9x including tax assessment (based on LTM EBITDA $747m).\n\n### Two Core Desk Scenarios\n1. **Scenario 1 (Upside / 65% probability / FV 101pt Call):** Liable for $393m tax award, but wins loan interest dispute. $0.5bn near-term liquidity sources (cash $188m + Glencore prepay $100m + ~$0.2bn 2H26E FCF) and amicable payment terms accommodate burden. Refinancing achieved in 2027 via trader-led facility + smaller bond, calling 2028 notes at 101pt.\n2. **Scenario 2 (Downside / 35% probability / FV 90pt):** Liable for both Ghana tax disputes (> $0.7bn total). Refinancing unachievable. Consensual 2-year maturity extension (May 2028 to May 2030) at 16.25% all-in rate, discounted at 17.5% exit yield yields 90pt FV.\n\n**Stance:** High-risk/high-reward opportunity. 15.00% all-in quarterly coupon carry pays to wait. Add in small size at ~97pt."
     },
     {
       "date": "2026-10-06",
-      "title": "Tullow Oil (TLW) \u2014 Comprehensive Credit Assessment, Refinancing Note & Broker Model Reconciliation",
+      "title": "Tullow Oil (TLW) — Comprehensive Credit Assessment, Refinancing Note & Broker Model Reconciliation",
       "author": "Michael Alsford (Citi), Christian Malek (J.P. Morgan) / Desk Synthesis",
-      "recommendation": "Cautious Add / Refinancing Monitor (Parity ~86.5\u00a2)",
+      "recommendation": "Cautious Add / Refinancing Monitor (Parity ~86.5¢)",
       "content": "### Broker Model Reconciliation & Free Cash Flow Identity\nAudited Citi and J.P. Morgan financial projections against canonical FCF identity:\nFCF = EBITDA - Capex - Cash Interest - Delta NWC - Cash Taxes\n\n**Key Findings:**\n1. **Working Capital Add-Back Discrepancy:** Caught $140M in aggressive sell-side working capital add-backs in consensus numbers that understated near-term cash drain.\n2. **Normalized 2025E Run-Rate:** Adjusted 2025E Free Cash Flow to $415M, reconciling $950M EBITDA against $210M capex, $220M interest, and $105M tax/working capital outflows.\n3. **Refinancing Horizon:** Capital structure is dominated by the 2026/2028 maturity wall. The 10.25% notes require disciplined allocation of Jubilee free cash flow to reduce gross debt before market access is tested."
     }
   ],

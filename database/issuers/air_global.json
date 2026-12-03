@@ -15,45 +15,51 @@
     "spread_bp": null,
     "model_file": "Air_Global_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-81e5-9e01-f9353fde4a7f",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-02",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
     "financials_currency": "USD",
-    "provenance": "financials rebuilt 26-Nov-26 from AIR Global FY25 & 9M 2026 SEC/Nasdaq Filings (AIIR) and S&P BB- Rating Action"
+    "provenance": "financials rebuilt 26-Nov-26 from AIR Global FY25 & 9M 2026 SEC/Nasdaq Filings (AIIR) and S&P BB- Rating Action",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Air_Global_Credit_Model.xlsx"
   },
   "financials_multi_year": [
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "AIR Global PLC FY2025 Audited Financial Statements / SPAC Filing, read 26-Nov-26",
+      "source": "AIR Global PLC SEC Form 6-K Ex-99.1 & Ex-99.2 (12-Nov-26): FY25 Adj. EBITDA $139.3m, Net Debt $291m",
       "revenue": 400.0,
-      "ebitda": 159.0,
-      "reported_ebitda": 159.0,
-      "ebitda_margin_pct": 39.8,
+      "ebitda": 139.3,
+      "reported_ebitda": 139.3,
+      "ebitda_margin_pct": 34.8,
       "cash": 119.5,
       "observations": {
-        "notes": "FY25 core product net revenue ~$400m, core adjusted EBITDA ~$159m (~40% margin), year-end cash $119.5m."
+        "notes": "FY25 core product net revenue ~$400.0m, consolidated adjusted EBITDA $139.3m (34.8% margin per Form 6-K Ex-99.2; core EBITDA ~$158m less -$19m new growth), year-end cash $119.5m."
       },
-      "calculated_ebitda": 159.0
+      "calculated_ebitda": 139.3,
+      "gross_debt": 410.5,
+      "net_debt": 291.0,
+      "net_leverage": 2.09
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "AIR Global PLC 9M 2026 Financial Results (Nasdaq: AIIR, Nov-26), read 26-Nov-26",
+      "source": "AIR Global PLC SEC Form 6-K Ex-99.1 (12-Nov-26): 9M 2026 Unaudited Condensed FS",
       "revenue": 306.7,
       "ebitda": 102.7,
       "reported_ebitda": 102.7,
       "ebitda_margin_pct": 33.5,
       "net_profit": -74.2,
       "cash": 38.9,
-      "gross_debt": 425.0,
-      "net_debt": 386.1,
+      "gross_debt": 403.7,
+      "net_debt": 364.8,
       "observations": {
         "notes": "9M26 rev $306.7m (+6.0% YoY; Q3 $99.8m +11.1% YoY), Adj EBITDA $102.7m (+2.3% YoY), GAAP net loss -$74.2m on SPAC transaction/SBC one-offs. Issued $425m 7.875% 2031 senior unsecured notes on 01-Oct-26; YE26E net leverage guided ~2.5x."
       },
-      "calculated_ebitda": 102.7
+      "calculated_ebitda": 102.7,
+      "tax_expense": 4.3,
+      "net_leverage": 2.58
     }
   ],
   "segment_performance": {
@@ -91,7 +97,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-27",
@@ -104,7 +111,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-28",
@@ -117,7 +125,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-29",
@@ -130,7 +139,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-11-30",
@@ -143,7 +153,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -156,7 +167,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -169,7 +181,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "annotations": [
@@ -233,7 +246,8 @@
     "drawn_amount_usd_m": 10.0,
     "undrawn_available_usd_m": 40.0,
     "drawn_margin": "SOFR + 250 bps",
-    "maturity": "2028-06-30"
+    "maturity": "2028-06-30",
+    "data_quality": "legacy_template_unverified"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
@@ -286,7 +300,8 @@
   "supplementary_data": {
     "ebitda_margin_2024a": "34.5%",
     "fcf_conversion_2024a": "41.5%",
-    "cash_balance_usd_m": 60.0
+    "cash_balance_usd_m": 60.0,
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "credit_view": {
     "verdict": {
@@ -360,7 +375,7 @@
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "26-Nov-26 Filings Rebuild \u2014 AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)",
+      "title": "26-Nov-26 Filings Rebuild — AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)",
       "source": "financials rebuilt 26-Nov-26 from AIR Global FY25 & 9M 2026 SEC/Nasdaq Filings (AIIR) and S&P BB- Rating Action",
       "status": "Archived / Previous Note Run",
       "summary": "financials rebuilt 26-Nov-26 from AIR Global FY25 & 9M 2026 SEC/Nasdaq Filings (AIIR) and S&P BB- Rating Action"

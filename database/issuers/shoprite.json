@@ -85,7 +85,8 @@
     "undrawn_commitment_fee": "30 bps",
     "maturity": "2029-06-30",
     "syndicate_banks": "Standard Bank, FirstRand, Absa, Nedbank",
-    "rcf_financial_covenants": "Net Leverage <=2.5x"
+    "rcf_financial_covenants": "Net Leverage <=2.5x",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-12-01",
@@ -212,7 +213,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -225,7 +227,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
   ],
   "recovery_analysis": {
@@ -236,5 +239,8 @@
     "implied_stress_ev_multiple": "7.0x-8.0x Defensive Grocery Retail EBITDA",
     "restructuring_framework": "South African Companies Act (JSE Blue-Chip)",
     "thesis": "Africa's largest grocery retailer (R274.8bn revenue, R25.8bn EBITDA, 19.8% ROIC) with ~20% D/E and dominant RSA supermarket moat (Checkers/Shoprite)."
+  },
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   }
 }

@@ -97,7 +97,8 @@
     "undrawn_commitment_fee": "N/A",
     "maturity": "2029-12-31",
     "syndicate_banks": "Bank Al-Maghrib, Proparco, EIB & European Banks",
-    "rcf_financial_covenants": "BAM Basel III CAR/LCR compliance"
+    "rcf_financial_covenants": "BAM Basel III CAR/LCR compliance",
+    "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
     "last_updated": "2026-11-30",
@@ -125,7 +126,7 @@
       "ownership_governance": "Rated Ba1 / BB+ (Aligned with Morocco Sovereign); disclosures sourced from BCP Group FY25 Audited Casablanca Report & H1 2026 Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Sep 2026 \u2014 H126 Results: Deposits +9% YoY, Loans +5.7% YoY, NBI MAD 13.5bn: Strong commercial deposit inflow plus 11x-covered MAD 1.2bn perp bond.",
+      "Sep 2026 — H126 Results: Deposits +9% YoY, Loans +5.7% YoY, NBI MAD 13.5bn: Strong commercial deposit inflow plus 11x-covered MAD 1.2bn perp bond.",
       "H126 NBI MAD 13.5bn (-3.2% YoY vs high trading base); deposits +9% YoY, loans +5.7% YoY; issued 11x-oversubscribed MAD 1.2bn perp subordinated bond.",
       "2025A: FY25 NBI MAD 27.0bn (+5.4% YoY, $2.7bn); net profit MAD 5.6bn (+13.2% YoY, cost of risk -13.5%); deposits MAD 411.9bn (~24% Moroccan market share)."
     ],
@@ -226,7 +227,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-01",
@@ -239,7 +241,8 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     },
     {
       "date": "2026-12-02",
@@ -252,7 +255,11 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track"
+      "guidance_status": "On Track",
+      "data_quality": "legacy_template_unverified"
     }
-  ]
+  ],
+  "supplementary_data": {
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+  }
 }

@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Braskem S.A. — Asset Footprint, EV Volatility & Interactive Pricing Engine | CEMBI</title>
+  <title>Braskem S.A. — Asset Footprint, EV Volatility &amp; Interactive Pricing Engine | CEMBI</title>
+  <link rel="icon" href="favicon.svg">
+  <script src="site-scroll-init.js"></script>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,18 +20,18 @@
       --bg-main: #f8fafc;
       --bg-card: #ffffff;
       --bg-card-sub: #f8fafc;
-      --bg-hover: #e2e8f0;
-      --border-color: var(--text-muted);
-      --border-highlight: #94a3b8;
+      --bg-hover: #f1f5f9;
+      --border-color: #e2e8f0;
+      --border-highlight: #cbd5e1;
       --text-main: #0f172a;
       --text-muted: #334155;
-      --text-dim: #64748b;
-      --accent-cyan: #0071e3;
-      --accent-emerald: #15803d;
-      --accent-rose: #dc2626;
-      --accent-amber: #b45309;
-      --accent-gold: #b45309;
-      --accent-purple: #7c3aed;
+      --text-dim: #475569;
+      --accent-cyan: #0369a1;
+      --accent-emerald: #166534;
+      --accent-rose: #b91c1c;
+      --accent-amber: #92400e;
+      --accent-gold: #92400e;
+      --accent-purple: #6d28d9;
     }
 
     * {
@@ -42,20 +44,43 @@
       background-color: var(--bg-main);
       color: var(--text-main);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      padding: 12px 18px 40px;
+      padding: 0;
+      margin: 0;
       line-height: 1.4;
       font-size: 12px;
-      overflow-x: hidden;
     }
 
-    /* Top Sticky Navigation Bar */
+    .page-shell {
+      max-width: min(1760px, 100%);
+      margin: 0 auto;
+      padding: 14px 20px 48px;
+    }
+
+    .table-scroll-wrap {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .calc-engine-grid > *,
+    .asset-cards-grid > *,
+    [style*="display:grid"] > *,
+    [style*="display: grid"] > * {
+      min-width: 0;
+    }
+
+    .grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    /* Case Sub-Navigation Bar */
     .sticky-bar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(12px);
-      border: 1px solid var(--border-color);
+      position: static;
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 10px 16px;
       margin-bottom: 14px;
@@ -64,7 +89,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
     }
 
     .brand-section {
@@ -80,6 +105,7 @@
       color: var(--text-main);
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 8px;
     }
 
@@ -92,7 +118,7 @@
 
     .nav-btn {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       color: var(--text-main);
       padding: 5px 11px;
       border-radius: 5px;
@@ -108,22 +134,23 @@
     .nav-btn:hover {
       border-color: var(--accent-cyan);
       color: var(--accent-cyan);
+      background: #f0f9ff;
     }
 
     .nav-btn.gold {
-      background: rgba(251, 191, 36, 0.12);
-      border-color: rgba(251, 191, 36, 0.4);
+      background: #fef3c7;
+      border-color: #d97706;
       color: var(--accent-gold);
     }
     .nav-btn.gold:hover {
-      background: rgba(251, 191, 36, 0.22);
+      background: #fde68a;
       border-color: var(--accent-gold);
     }
 
     /* Hero Banner */
     .hero-banner {
-      background: linear-gradient(135deg, rgba(15, 23, 42, 0.8) 0%, rgba(11, 17, 32, 0.95) 100%);
-      border: 1px solid var(--border-color);
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      border: 1px solid #cbd5e1;
       border-radius: 10px;
       padding: 18px 20px;
       margin-bottom: 16px;
@@ -132,6 +159,7 @@
       align-items: center;
       flex-wrap: wrap;
       gap: 16px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
     }
 
     .hero-title-wrap h1 {
@@ -140,13 +168,14 @@
       color: var(--text-main);
       display: flex;
       align-items: center;
+      flex-wrap: wrap;
       gap: 10px;
       letter-spacing: -0.3px;
     }
 
     .ticker-pill {
-      background:#f1f5f9; border:1px solid #cbd5e1;
-      border:1px solid #cbd5e1;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
       padding: 2px 8px;
       border-radius: 4px;
       font-family: 'JetBrains Mono', monospace;
@@ -155,9 +184,9 @@
     }
 
     .badge-rd {
-      background: rgba(244, 63, 94, 0.15);
+      background: #fee2e2;
       color: var(--accent-rose);
-      border: 1px solid rgba(244, 63, 94, 0.4);
+      border: 1px solid #fecaca;
       padding: 2px 8px;
       border-radius: 4px;
       font-size: 10px;
@@ -181,8 +210,8 @@
     }
 
     .hero-kpi-pill {
-      background: rgba(255,255,255,0.03);
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 5px;
       padding: 4px 9px;
       font-size: 10.5px;
@@ -202,9 +231,10 @@
 
     .card {
       background: var(--bg-card);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
 
     .card-title {
@@ -217,7 +247,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
       padding-bottom: 8px;
     }
 
@@ -237,24 +269,24 @@
 
     .data-table th {
       text-align: left;
-      color: var(--text-muted);
-      font-weight: 600;
+      color: #0f172a;
+      font-weight: 700;
       padding: 8px 10px;
       font-size: 10px;
       text-transform: uppercase;
-      border-bottom: 1px solid var(--border-color);
-      background:#f8fafc; border:1px solid #cbd5e1;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
     }
 
     .data-table td {
       padding: 8px 10px;
-      border-bottom: 1px solid rgba(255,255,255,0.04);
+      border-bottom: 1px solid #e2e8f0;
       vertical-align: top;
       line-height: 1.4;
     }
 
     .data-table tr:hover {
-      background: rgba(255,255,255,0.02);
+      background: #f8fafc;
     }
 
     .mono {
@@ -264,31 +296,34 @@
     /* Asset Grid Cards */
     .asset-cards-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
       gap: 12px;
       margin-top: 10px;
     }
 
     .asset-detail-card {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px 14px;
       transition: all 0.2s;
+      min-width: 0;
     }
 
     .asset-detail-card:hover {
-      border-color: var(--border-highlight);
-      box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+      border-color: #94a3b8;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
     }
 
     .asset-card-header {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-bottom: 8px;
       padding-bottom: 6px;
-      border-bottom: 1px solid rgba(255,255,255,0.05);
+      border-bottom: 1px solid #e2e8f0;
     }
 
     .asset-name {
@@ -308,21 +343,21 @@
       font-size: 11px;
       font-weight: 700;
       color: var(--accent-emerald);
-      background: rgba(16, 185, 129, 0.1);
-      border: 1px solid rgba(16, 185, 129, 0.3);
+      background: #dcfce7;
+      border: 1px solid #86efac;
       padding: 2px 6px;
       border-radius: 4px;
     }
 
     .in-out-row {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
       margin-top: 8px;
-      background:#f8fafc;
+      background: #ffffff;
       padding: 8px;
       border-radius: 5px;
-      border: 1px solid rgba(255,255,255,0.03);
+      border: 1px solid #e2e8f0;
     }
 
     .in-out-col-title {
@@ -333,8 +368,8 @@
       letter-spacing: 0.5px;
     }
 
-    .in-col { color: #f87171; }
-    .out-col { color: #38bdf8; }
+    .in-col { color: var(--accent-rose); }
+    .out-col { color: var(--accent-cyan); }
 
     .in-out-col-body {
       font-size: 10.5px;
@@ -345,7 +380,7 @@
     .asset-moat-box {
       margin-top: 8px;
       font-size: 10.5px;
-      color: #475569;
+      color: #334155;
       line-height: 1.4;
       border-left: 2px solid var(--accent-cyan);
       padding-left: 6px;
@@ -354,16 +389,17 @@
     /* Volatility Framework Metrics */
     .vol-kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
       gap: 10px;
       margin-bottom: 14px;
     }
 
     .vol-kpi-card {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 6px;
       padding: 10px 12px;
+      min-width: 0;
     }
 
     .vol-kpi-title {
@@ -390,7 +426,7 @@
     /* Interactive Pricing Calculator */
     .calc-engine-grid {
       display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
       gap: 14px;
     }
 
@@ -402,16 +438,19 @@
 
     .control-box {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px;
       margin-bottom: 12px;
+      min-width: 0;
     }
 
     .control-label-row {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
       margin-bottom: 6px;
     }
 
@@ -432,7 +471,8 @@
       width: 100%;
       height: 6px;
       border-radius: 3px;
-      background:#f1f5f9; border:1px solid #cbd5e1;
+      background: #e2e8f0;
+      border: 1px solid #cbd5e1;
       outline: none;
       -webkit-appearance: none;
       cursor: pointer;
@@ -445,13 +485,13 @@
       border-radius: 50%;
       background: var(--accent-cyan);
       cursor: pointer;
-      border: 2px solid #0f172a;
-      box-shadow: 0 0 6px rgba(56, 189, 248, 0.6);
+      border: 2px solid #ffffff;
+      box-shadow: 0 1px 4px rgba(15, 23, 42, 0.3);
     }
 
     .quick-pill-btn {
-      background: rgba(255,255,255,0.04);
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       color: var(--text-muted);
       font-size: 10px;
       font-weight: 600;
@@ -462,23 +502,25 @@
     }
 
     .quick-pill-btn:hover, .quick-pill-btn.active {
-      color: var(--accent-cyan); font-weight: 700;
+      color: var(--accent-cyan);
+      font-weight: 700;
       border-color: var(--accent-cyan);
-      background: rgba(56,189,248,0.15);
+      background: #e0f2fe;
     }
 
     .diagnostics-banner {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr));
       gap: 8px;
       margin-top: 10px;
     }
 
     .diag-card {
-      background:#f8fafc; border:1px solid #cbd5e1;
-      border: 1px solid var(--border-color);
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
       border-radius: 5px;
       padding: 8px 10px;
+      min-width: 0;
     }
 
     .diag-label {
@@ -505,19 +547,27 @@
     /* Chart Container */
     .chart-box {
       background: var(--bg-card-sub);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 7px;
       padding: 12px;
       margin-bottom: 12px;
       height: 260px;
       position: relative;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+    }
+
+    canvas {
+      max-width: 100% !important;
     }
 
     .content-card {
       background: var(--bg-card);
-      border: 1px solid var(--border-color);
+      border: 1px solid #cbd5e1;
       border-radius: 8px;
       padding: 16px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
     }
 
     .section-title {
@@ -530,7 +580,9 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      border-bottom: 1px solid rgba(255,255,255,0.06);
+      flex-wrap: wrap;
+      gap: 6px;
+      border-bottom: 1px solid #e2e8f0;
       padding-bottom: 8px;
     }
 
@@ -543,17 +595,31 @@
 
     .recovery-formula-strip {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
       gap: 10px;
     }
+
+    .grid-2col > *, .calc-engine-grid > *, .vol-kpi-grid > *, .diagnostics-banner > * {
+      min-width: 0;
+    }
+
+    @media (max-width: 768px) {
+      .page-shell { padding: 10px 12px 36px; }
+      .grid-2col { grid-template-columns: minmax(0, 1fr); }
+    }
+
+    @media (max-width: 520px) {
+      .in-out-row { grid-template-columns: 1fr; }
+    }
   </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612020519">
-<script defer src="js/site-header.js?v=202612020519"></script>
-<meta name="site-updated" content="08-Oct-26">
+<script src="js/issuers_data.js?v=202612030652"></script>
+<link rel="stylesheet" href="css/site-header.css?v=202612030652">
+<script defer src="js/site-header.js?v=202612030652"></script>
 </head>
 <body>
+<main class="page-shell">
 
-  <!-- Top Sticky Bar -->
+  <!-- Case Sub-Navigation Bar -->
   <div class="sticky-bar">
     <div class="brand-section">
       <div class="brand-title">
@@ -564,13 +630,13 @@
         <a href="#asset-blueprint" class="nav-btn">🏭 Asset Inputs &amp; Outputs</a>
         <a href="#ev-volatility" class="nav-btn">📊 EV Volatility Framework</a>
         <a href="#pricing-in-engine" class="nav-btn gold">🎯 "What's Priced In?" Engine</a>
-        <a href="#qualitative-guide" class="nav-btn" style="color:var(--accent-purple); border-color:rgba(192,132,252,0.4);">📘 Qualitative % Guide</a>
+        <a href="#qualitative-guide" class="nav-btn" style="color:var(--accent-purple); border-color:#d8b4fe;">📘 Qualitative % Guide</a>
       </div>
     </div>
 
     <div class="nav-links-wrap">
       <a href="braskem_calculator.html" class="nav-btn gold">⚖️ Restructuring Sandbox</a>
-      <a href="restructuring.html" class="nav-btn" style="background:#fff1f2; color:#e11d48; border-color:#fecdd3; font-weight:700;">⚖️ Restructuring Hub</a>
+      <a href="restructuring.html" class="nav-btn" style="background:#ffe4e6; color:#9f1239; border-color:#fecdd3; font-weight:700;">⚖️ Restructuring Hub</a>
       <a href="company.html?id=braskem" class="nav-btn">🏛️ Master Dossier</a>
       <a href="index.html" class="nav-btn">← Master Screener</a>
     </div>
@@ -614,8 +680,8 @@
     </div>
 
     <!-- Comparative Asset Matrix Table -->
-    <div style="overflow-x:auto; margin-bottom:16px;">
-      <table class="data-table">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
+      <table class="data-table" style="min-width:720px;">
         <thead>
           <tr>
             <th style="width:16%;">Asset Cluster</th>
@@ -932,7 +998,7 @@
       </div>
     </div>
 
-    <div style="display:grid; grid-template-columns: 1fr 1fr; gap:14px; margin-bottom:14px;">
+    <div class="grid-2col" style="margin-bottom:14px;">
       <div>
         <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:6px;">
           The 4 Primary Drivers of Braskem's EV Volatility
@@ -960,8 +1026,8 @@
         <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:6px;">
           Historical EV Percentile Distribution Matrix
         </div>
-        <div style="overflow-x:auto;">
-          <table class="data-table" style="font-size:11px;">
+        <div class="table-scroll-wrap">
+          <table class="data-table" style="font-size:11px; min-width:480px;">
             <thead>
               <tr>
                 <th>Cycle Regime</th>
@@ -972,7 +1038,7 @@
               </tr>
             </thead>
             <tbody>
-              <tr style="background:rgba(244,63,94,0.06);">
+              <tr style="background:#fef2f2;">
                 <td><strong>P10: Severe Distress / Trough</strong></td>
                 <td style="text-align:right;" class="mono">$800M</td>
                 <td style="text-align:right;" class="mono">3.5x</td>
@@ -983,10 +1049,10 @@
                 <td><strong>P25: Downside Trough Cycle</strong></td>
                 <td style="text-align:right;" class="mono">$1,050M</td>
                 <td style="text-align:right;" class="mono">4.2x</td>
-                <td style="text-align:right; font-weight:700; color:#fbbf24;" class="mono">$4,410M</td>
-                <td style="text-align:right; font-weight:700; color:#fbbf24;" class="mono">38c</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-amber);" class="mono">$4,410M</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-amber);" class="mono">38c</td>
               </tr>
-              <tr style="background:rgba(16,185,129,0.06);">
+              <tr style="background:#ecfdf5;">
                 <td><strong>P50: Normalized Mid-Cycle (Base)</strong></td>
                 <td style="text-align:right;" class="mono">$1,400M</td>
                 <td style="text-align:right;" class="mono">5.0x</td>
@@ -997,15 +1063,15 @@
                 <td><strong>P75: Cyclical Rebound</strong></td>
                 <td style="text-align:right;" class="mono">$1,750M</td>
                 <td style="text-align:right;" class="mono">5.5x</td>
-                <td style="text-align:right; font-weight:700; color:#38bdf8;" class="mono">$9,625M</td>
-                <td style="text-align:right; font-weight:700; color:#38bdf8;" class="mono">95c</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-cyan);" class="mono">$9,625M</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-cyan);" class="mono">95c</td>
               </tr>
-              <tr style="background:rgba(56,189,248,0.06);">
+              <tr style="background:#f0f9ff;">
                 <td><strong>P90: Peak Petrochemical Boom</strong></td>
                 <td style="text-align:right;" class="mono">$2,150M</td>
                 <td style="text-align:right;" class="mono">6.0x</td>
-                <td style="text-align:right; font-weight:700; color:#38bdf8;" class="mono">$12,900M</td>
-                <td style="text-align:right; font-weight:700; color:#38bdf8;" class="mono">100c (Par+)</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-cyan);" class="mono">$12,900M</td>
+                <td style="text-align:right; font-weight:700; color:var(--accent-cyan);" class="mono">100c (Par+)</td>
               </tr>
             </tbody>
           </table>
@@ -1032,12 +1098,12 @@
             Step 1: Select Bond Tranche Preset or Enter Custom Price
           </div>
           <div style="display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px;">
-            <button class="quick-pill-btn active" onclick="selectTranche('b2030', 48.6)">2030s @ 48.6c</button>
-            <button class="quick-pill-btn" onclick="selectTranche('b2033', 56.3)">2033s @ 56.3c</button>
-            <button class="quick-pill-btn" onclick="selectTranche('b2050', 44.7)">2050s @ 44.7c</button>
-            <button class="quick-pill-btn" onclick="selectTranche('b2034', 57.5)">2034s @ 57.5c</button>
-            <button class="quick-pill-btn" onclick="selectTranche('debentures', 52.0)">Debentures @ 52.0c</button>
-            <button class="quick-pill-btn" onclick="selectTranche('b2081', 31.8)">2081 Hybrid @ 31.8c</button>
+            <button class="quick-pill-btn active" onclick="selectTranche('b2030', 48.6, this)">2030s @ 48.6c</button>
+            <button class="quick-pill-btn" onclick="selectTranche('b2033', 56.3, this)">2033s @ 56.3c</button>
+            <button class="quick-pill-btn" onclick="selectTranche('b2050', 44.7, this)">2050s @ 44.7c</button>
+            <button class="quick-pill-btn" onclick="selectTranche('b2034', 57.5, this)">2034s @ 57.5c</button>
+            <button class="quick-pill-btn" onclick="selectTranche('debentures', 52.0, this)">Debentures @ 52.0c</button>
+            <button class="quick-pill-btn" onclick="selectTranche('b2081', 31.8, this)">2081 Hybrid @ 31.8c</button>
           </div>
 
           <!-- Price Slider -->
@@ -1055,7 +1121,7 @@
         </div>
 
         <!-- Position Notional & Restructuring Horizon -->
-        <div style="display:grid; grid-template-columns: 1fr 1fr; gap:10px;">
+        <div class="grid-2col" style="gap:10px;">
           <div class="control-box">
             <div class="control-label-row">
               <span class="control-label">Position Face Value:</span>
@@ -1111,7 +1177,7 @@
       <!-- RIGHT COLUMN: Interactive Charts -->
       <div>
         <div class="chart-box">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
             <span style="font-size:10.5px; font-weight:700; color:var(--accent-gold); text-transform:uppercase;">
               Scenario Total Return &amp; PnL vs Entry Price (<span id="chart-entry-px-lbl">48.6c</span>)
             </span>
@@ -1121,7 +1187,7 @@
         </div>
 
         <div class="chart-box" style="height:230px;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:4px;">
             <span style="font-size:10.5px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase;">
               Payoff Sensitivity Curve Across Entry Prices (20c to 80c)
             </span>
@@ -1133,12 +1199,12 @@
     </div>
 
     <!-- Scenario Return Table -->
-    <div style="margin-top:16px; padding-top:12px; border-top:1px solid rgba(255,255,255,0.06);">
+    <div style="margin-top:16px; padding-top:12px; border-top:1px solid #e2e8f0;">
       <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
         Detailed Scenario Payoff Matrix &amp; Annualized IRR Table (Calibrated to <span id="table-entry-px-lbl">48.60c</span> Entry)
       </div>
-      <div style="overflow-x:auto;">
-        <table class="data-table" id="scenario-return-table">
+      <div class="table-scroll-wrap">
+        <table class="data-table" id="scenario-return-table" style="min-width:650px;">
           <thead>
             <tr>
               <th style="width:24%;">Restructuring Scenario</th>
@@ -1170,27 +1236,27 @@
     <div style="font-size:11.5px; color:#334155; line-height:1.5; margin-bottom:12px;">
       In an extrajudicial or Chapter 11 restructuring, senior creditors do not receive a single static cash recovery. 
       Instead, consideration is paid in a package of <strong>reinstated exit notes</strong> and <strong>reorganized equity</strong>. 
-      The fair market value of that package depends on four dynamic, interacting variables: the <strong>Exit Yield ($Y_{\text{exit}}$)</strong>, 
-      the <strong>Extension Tenor ($T_{\text{ext}}$)</strong>, the <strong>Senior Principal Haircut ($H$) &amp; Equitization ($E_{\text{swap}}$)</strong>, 
-      and the <strong>Standstill Negotiation Duration ($T_{\text{nego}}$)</strong>. 
+      The fair market value of that package depends on four dynamic, interacting variables: the <strong>Exit Yield (Y<sub>exit</sub>)</strong>, 
+      the <strong>Extension Tenor (T<sub>ext</sub>)</strong>, the <strong>Senior Principal Haircut (H) &amp; Equitization (E<sub>swap</sub>)</strong>, 
+      and the <strong>Standstill Negotiation Duration (T<sub>nego</sub>)</strong>. 
       Every shift in exit yield or restructuring delay directly reprices every bond in the capital structure.
     </div>
 
     <!-- Live Base Case Decomposition Strip -->
-    <div class="recovery-formula-strip" style="background:#f8fafc; border:1px solid #cbd5e1; border:1px solid #cbd5e1; border-radius:6px; padding:10px 14px; margin-bottom:14px; font-size:11px;">
+    <div class="recovery-formula-strip" style="background:#f8fafc; border:1px solid #cbd5e1; border-radius:6px; padding:10px 14px; margin-bottom:14px; font-size:11px;">
       <div>
         <div style="color:var(--text-muted); font-size:9.5px; text-transform:uppercase; font-weight:600;">Pillar 1: Exit Paper Px (P<sub>new</sub>)</div>
-        <div style="font-weight:700; color:#fbbf24; font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">87.7c (-12.3% Disct)</div>
+        <div style="font-weight:700; color:var(--accent-amber); font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">87.7c (-12.3% Disct)</div>
         <div style="color:var(--text-dim); font-size:9.5px;">8Y 7.50% note @ 9.75% Y<sub>exit</sub></div>
       </div>
       <div>
         <div style="color:var(--text-muted); font-size:9.5px; text-transform:uppercase; font-weight:600;">Pillar 2: Emergence Pot (Rec<sub>emergence</sub>)</div>
-        <div style="font-weight:700; color:#38bdf8; font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">59.4c Undiscounted</div>
+        <div style="font-weight:700; color:var(--accent-cyan); font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">59.4c Undiscounted</div>
         <div style="color:var(--text-dim); font-size:9.5px;">Debt: 39.9c | Equity: 19.5c</div>
       </div>
       <div>
         <div style="color:var(--text-muted); font-size:9.5px; text-transform:uppercase; font-weight:600;">Pillar 3: Standstill Time Drag (DF<sub>nego</sub>)</div>
-        <div style="font-weight:700; color:#f87171; font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">-9.08% Time Drag</div>
+        <div style="font-weight:700; color:var(--accent-rose); font-family:'JetBrains Mono',monospace; font-size:13px; margin-top:2px;">-9.08% Time Drag</div>
         <div style="color:var(--text-dim); font-size:9.5px;">12M carrying bleed (DF = 0.9092)</div>
       </div>
       <div>
@@ -1201,40 +1267,40 @@
     </div>
 
     <!-- Mathematical Mechanics Box -->
-    <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:8px; padding:14px; margin-bottom:14px;">
+    <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:8px; padding:14px; margin-bottom:14px;">
       <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:8px;">
         ⚙️ The Closed-Loop Mathematical Framework
       </div>
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:14px; font-size:11px; line-height:1.5;">
+      <div class="grid-2col" style="font-size:11px; line-height:1.5;">
         <div>
-          <div style="color:#334155; margin-bottom:4px;"><strong>1. Reinstated Exit Debt Pricing ($P_{\text{new}}$):</strong></div>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#fbbf24; margin-bottom:6px;">
+          <div style="color:#334155; margin-bottom:4px;"><strong>1. Reinstated Exit Debt Pricing (P<sub>new</sub>):</strong></div>
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#0f2942; font-weight:700; margin-bottom:6px;">
             P<sub>new</sub> = &sum; [ (C/2) / (1 + Y<sub>exit</sub>/2)<sup>t</sup> ] + [ 100 / (1 + Y<sub>exit</sub>/2)<sup>2&times;T<sub>ext</sub></sup> ]
           </div>
           <p style="color:var(--text-muted); font-size:10px;">
-            Exit debt issued with coupon $C$ below the market clearing yield $Y_{\text{exit}}$ trades at an immediate day-one discount. At Base ($C = 7.50\%$, $Y_{\text{exit}} = 9.75\%$, $T_{\text{ext}} = 8\text{Y}$), the new paper trades at <strong>87.7c</strong>.
+            Exit debt issued with coupon C below the market clearing yield Y<sub>exit</sub> trades at an immediate day-one discount. At Base (C = 7.50%, Y<sub>exit</sub> = 9.75%, T<sub>ext</sub> = 8Y), the new paper trades at <strong>87.7c</strong>.
           </p>
 
-          <div style="color:#334155; margin-top:8px; margin-bottom:4px;"><strong>2. Plan Emergence Pot ($\text{Rec}_{\text{emergence}}$):</strong></div>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#38bdf8; margin-bottom:6px;">
+          <div style="color:#334155; margin-top:8px; margin-bottom:4px;"><strong>2. Plan Emergence Pot (Rec<sub>emergence</sub>):</strong></div>
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#0369a1; font-weight:700; margin-bottom:6px;">
             Rec<sub>emergence</sub> = [ (1 - H) &middot; (1 - E<sub>swap</sub>) &middot; P<sub>new</sub> ] + [ (1 - H) &middot; E<sub>swap</sub> &middot; 100 &middot; &mu;<sub>eq</sub> ]
           </div>
           <p style="color:var(--text-muted); font-size:10px;">
-            After a 35% haircut ($H = 0.35$) and 30% equitization ($E_{\text{swap}} = 0.30$), senior creditors receive 45.5c in reinstated debt (worth $45.5 \times 0.877 = 39.9\text{c}$) + 19.5c in reorganized equity = <strong>59.4c total emergence pot</strong>.
+            After a 35% haircut (H = 0.35) and 30% equitization (E<sub>swap</sub> = 0.30), senior creditors receive 45.5c in reinstated debt (worth 45.5 &times; 0.877 = 39.9c) + 19.5c in reorganized equity = <strong>59.4c total emergence pot</strong>.
           </p>
         </div>
 
         <div>
-          <div style="color:#334155; margin-bottom:4px;"><strong>3. Standstill Negotiation Time Drag ($\text{DF}_{\text{nego}}$):</strong></div>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#f87171; margin-bottom:6px;">
+          <div style="color:#334155; margin-bottom:4px;"><strong>3. Standstill Negotiation Time Drag (DF<sub>nego</sub>):</strong></div>
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#b91c1c; font-weight:700; margin-bottom:6px;">
             DF<sub>nego</sub> = 1 / (1 + Y<sub>exit</sub> / 2)<sup>2 &times; (T<sub>nego</sub> / 12)</sup>
           </div>
           <p style="color:var(--text-muted); font-size:10px;">
-            Creditors suffer zero coupon flow during negotiations while legal fees bleed -$15M/month. A 12-month standstill discounts emergence proceeds by <strong>-9.08% ($\text{DF} = 0.9092$)</strong>.
+            Creditors suffer zero coupon flow during negotiations while legal fees bleed -$15M/month. A 12-month standstill discounts emergence proceeds by <strong>-9.08% (DF = 0.9092)</strong>.
           </p>
 
-          <div style="color:#334155; margin-top:8px; margin-bottom:4px;"><strong>4. Present Economic Recovery ($\text{Rec}_{\text{PV}}$):</strong></div>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:var(--accent-emerald); margin-bottom:6px;">
+          <div style="color:#334155; margin-top:8px; margin-bottom:4px;"><strong>4. Present Economic Recovery (Rec<sub>PV</sub>):</strong></div>
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:6px 10px; font-family:'JetBrains Mono',monospace; font-size:10.5px; color:#166534; font-weight:700; margin-bottom:6px;">
             Rec<sub>PV</sub> = Rec<sub>emergence</sub> &times; DF<sub>nego</sub> = 59.4c &times; 0.9092 = 54.0c Net PV
           </div>
           <p style="color:var(--text-muted); font-size:10px;">
@@ -1245,37 +1311,37 @@
     </div>
 
     <!-- Pillar 5: PIK Coupon & Principal Accretion Framework -->
-    <div style="background:var(--bg-card-sub); border:1px solid rgba(192, 132, 252, 0.3); border-radius:8px; padding:14px; margin-bottom:14px;">
+    <div style="background:var(--bg-card-sub); border:1px solid #d8b4fe; border-radius:8px; padding:14px; margin-bottom:14px;">
       <div style="font-size:11px; font-weight:700; color:var(--accent-purple); text-transform:uppercase; margin-bottom:6px; display:flex; align-items:center; gap:6px;">
         <span>⚡</span> 5. Senior PIK (Payment-in-Kind) Provision &amp; Compounding Accretion Framework
       </div>
       <div style="font-size:11px; color:#334155; line-height:1.5; margin-bottom:8px;">
         In stressed restructurings, debtors often negotiate a <strong>Payment-in-Kind (PIK)</strong> toggle to preserve precious liquidity while plant margins recover. Our valuation engine explicitly models both sides of the PIK contract:
       </div>
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; font-size:10.5px; line-height:1.45;">
-        <div style="background:#060913; border:1px solid #cbd5e1; border-radius:6px; padding:10px;">
+      <div class="grid-2col" style="gap:12px; font-size:10.5px; line-height:1.45;">
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:6px; padding:10px;">
           <div style="color:var(--accent-emerald); font-weight:700; margin-bottom:4px;">A. Debtor Liquidity Relief &amp; FCF Expansion:</div>
           <div style="color:var(--text-muted); margin-bottom:6px;">
-            During the PIK window ($T_{\text{pik}}$ years), the company capitalizes the PIK rate ($C_{\text{pik}}$) onto face value rather than distributing cash from its treasury:
+            During the PIK window (T<sub>pik</sub> years), the company capitalizes the PIK rate (C<sub>pik</sub>) onto face value rather than distributing cash from its treasury:
           </div>
-          <div style="background:rgba(16,185,129,0.08); border-left:2px solid var(--accent-emerald); padding:4px 8px; font-family:'JetBrains Mono',monospace; color:#34d399; margin-bottom:6px;">
-            \text{Annual Cash Saved} = \text{Senior Reinstated Debt} \times C_{\text{pik}}
+          <div style="background:#ecfdf5; border-left:2px solid var(--accent-emerald); padding:4px 8px; font-family:'JetBrains Mono',monospace; color:var(--accent-emerald); font-weight:700; margin-bottom:6px;">
+            Annual Cash Saved = Senior Reinstated Debt &times; C<sub>pik</sub>
           </div>
           <div style="color:var(--text-muted);">
             For Braskem, a 2.50% PIK on $4.18B reinstated debt saves <strong>+$105M/year in cash</strong>, directly expanding pro-forma interest coverage from 2.2x to 2.8x and preventing re-default.
           </div>
         </div>
 
-        <div style="background:#060913; border:1px solid #cbd5e1; border-radius:6px; padding:10px;">
-          <div style="color:#fbbf24; font-weight:700; margin-bottom:4px;">B. Creditor Principal Accretion &amp; Valuation:</div>
+        <div style="background:#ffffff; border:1px solid #cbd5e1; border-radius:6px; padding:10px;">
+          <div style="color:var(--accent-gold); font-weight:700; margin-bottom:4px;">B. Creditor Principal Accretion &amp; Valuation:</div>
           <div style="color:var(--text-muted); margin-bottom:6px;">
-            Creditors suffer lower initial cash inflow in exchange for semi-annual principal compounding at the rate $C_{\text{pik}}/2$:
+            Creditors suffer lower initial cash inflow in exchange for semi-annual principal compounding at the rate C<sub>pik</sub> / 2:
           </div>
-          <div style="background:rgba(251,191,36,0.08); border-left:2px solid #fbbf24; padding:4px 8px; font-family:'JetBrains Mono',monospace; color:#fbbf24; margin-bottom:6px;">
-            F_{\text{exit}} = 100 \times \left(1 + \frac{C_{\text{pik}}}{2}\right)^{2 \cdot T_{\text{pik}}}
+          <div style="background:#fffbeb; border-left:2px solid var(--accent-gold); padding:4px 8px; font-family:'JetBrains Mono',monospace; color:var(--accent-gold); font-weight:700; margin-bottom:6px;">
+            F<sub>exit</sub> = 100 &times; (1 + C<sub>pik</sub> / 2)<sup>2 &times; T<sub>pik</sub></sup>
           </div>
           <div style="color:var(--text-muted);">
-            A 2.50% PIK over 2 years compounds par face value to <strong>105.1c</strong>. Post-PIK, full cash coupon is paid on 105.1c, and 105.1c is redeemed at maturity, expanding discounted exit value ($P_{\text{new}}$).
+            A 2.50% PIK over 2 years compounds par face value to <strong>105.1c</strong>. Post-PIK, full cash coupon is paid on 105.1c, and 105.1c is redeemed at maturity, expanding discounted exit value (P<sub>new</sub>).
           </div>
         </div>
       </div>
@@ -1285,7 +1351,7 @@
     <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
       Exit Yield Sensitivity Matrix: Post-Emergence Paper &amp; True Economic Value
     </div>
-    <div style="overflow-x:auto; margin-bottom:16px;">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
       <table class="data-table" style="min-width:750px;">
         <thead>
           <tr>
@@ -1301,11 +1367,11 @@
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight:700; color:#38bdf8;">8.50% (Tight / Bull)</td>
+            <td style="font-weight:700; color:var(--accent-cyan);">8.50% (Tight / Bull)</td>
             <td style="text-align:right;" class="mono">+475 bps</td>
-            <td style="text-align:right; color:#fbbf24; font-weight:700;" class="mono">94.3c</td>
-            <td style="text-align:right; color:#93c5fd;" class="mono">62.4c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">-8.0% (0.9201)</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700;" class="mono">94.3c</td>
+            <td style="text-align:right; color:var(--accent-cyan); font-weight:600;" class="mono">62.4c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">-8.0% (0.9201)</td>
             <td style="text-align:right; color:var(--accent-emerald); font-weight:800;" class="mono">57.4c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-8.9c</td>
             <td style="text-align:center;"><span style="color:var(--accent-emerald); font-weight:700; font-size:10px;">CONVICTION BUY</span></td>
@@ -1313,19 +1379,19 @@
           <tr>
             <td style="font-weight:700; color:#0f172a;">9.25% (Base Tight)</td>
             <td style="text-align:right;" class="mono">+550 bps</td>
-            <td style="text-align:right; color:#fbbf24; font-weight:700;" class="mono">90.3c</td>
-            <td style="text-align:right; color:#93c5fd;" class="mono">60.6c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">-8.6% (0.9135)</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700;" class="mono">90.3c</td>
+            <td style="text-align:right; color:var(--accent-cyan); font-weight:600;" class="mono">60.6c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">-8.6% (0.9135)</td>
             <td style="text-align:right; color:var(--accent-emerald); font-weight:800;" class="mono">55.4c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-10.9c</td>
             <td style="text-align:center;"><span style="color:var(--accent-emerald); font-weight:700; font-size:10px;">BUY</span></td>
           </tr>
-          <tr style="background:rgba(56,189,248,0.1); font-weight:700;">
+          <tr style="background:#e0f2fe; font-weight:700;">
             <td style="color:var(--accent-cyan);">9.75% (Desk Base Case)</td>
             <td style="text-align:right;" class="mono">+600 bps</td>
-            <td style="text-align:right; color:#fbbf24; font-weight:700;" class="mono">87.7c</td>
-            <td style="text-align:right; color:#93c5fd;" class="mono">59.4c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">-9.1% (0.9092)</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700;" class="mono">87.7c</td>
+            <td style="text-align:right; color:var(--accent-cyan); font-weight:700;" class="mono">59.4c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">-9.1% (0.9092)</td>
             <td style="text-align:right; color:var(--accent-emerald); font-weight:800;" class="mono">54.0c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-12.3c</td>
             <td style="text-align:center;"><span style="color:var(--accent-amber); font-weight:700; font-size:10px;">HOLD / FAIR</span></td>
@@ -1333,9 +1399,9 @@
           <tr>
             <td style="font-weight:700; color:#0f172a;">10.50% (Stress Exit)</td>
             <td style="text-align:right;" class="mono">+675 bps</td>
-            <td style="text-align:right; color:#fbbf24; font-weight:700;" class="mono">84.0c</td>
-            <td style="text-align:right; color:#93c5fd;" class="mono">57.7c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">-9.7% (0.9027)</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700;" class="mono">84.0c</td>
+            <td style="text-align:right; color:var(--accent-cyan); font-weight:600;" class="mono">57.7c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">-9.7% (0.9027)</td>
             <td style="text-align:right; color:var(--accent-amber); font-weight:800;" class="mono">52.1c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-14.2c</td>
             <td style="text-align:center;"><span style="color:var(--accent-amber); font-weight:700; font-size:10px;">NEUTRAL / TRIM</span></td>
@@ -1343,9 +1409,9 @@
           <tr>
             <td style="font-weight:700; color:var(--accent-rose);">11.25% (Distressed Exit)</td>
             <td style="text-align:right;" class="mono">+750 bps</td>
-            <td style="text-align:right; color:#fbbf24; font-weight:700;" class="mono">80.6c</td>
-            <td style="text-align:right; color:#93c5fd;" class="mono">56.2c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">-10.4% (0.8963)</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700;" class="mono">80.6c</td>
+            <td style="text-align:right; color:var(--accent-cyan); font-weight:600;" class="mono">56.2c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">-10.4% (0.8963)</td>
             <td style="text-align:right; color:var(--accent-rose); font-weight:800;" class="mono">50.4c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">-15.9c</td>
             <td style="text-align:center;"><span style="color:var(--accent-rose); font-weight:700; font-size:10px;">UNDERWEIGHT</span></td>
@@ -1358,7 +1424,7 @@
     <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
       Tranche Indenture Transmission: Why All Traded Bonds Move Differently
     </div>
-    <div style="overflow-x:auto; margin-bottom:16px;">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
       <table class="data-table" style="min-width:800px;">
         <thead>
           <tr>
@@ -1383,7 +1449,7 @@
             <td style="text-align:right; color:var(--accent-emerald); font-weight:700;" class="mono">+7.4%</td>
             <td style="text-align:center;"><span style="color:var(--accent-emerald); font-weight:700; font-size:10px;">BUY (Top Pick)</span></td>
           </tr>
-          <tr style="background:rgba(255,255,255,0.02);">
+          <tr style="background:#f8fafc;">
             <td><strong style="color:#0f172a; font-weight:700;">BRASKM 8.500% 2033</strong><br><span style="color:var(--text-dim); font-size:10px;">Senior Unsecured (USD)</span></td>
             <td style="font-size:10.5px; color:#334155;">Liquid desk benchmark; reference tranche; <strong style="color:var(--accent-cyan);">0.0c base delta</strong></td>
             <td style="text-align:right;" class="mono">56.30c</td>
@@ -1403,7 +1469,7 @@
             <td style="text-align:right; color:var(--accent-emerald); font-weight:700;" class="mono">+6.7%</td>
             <td style="text-align:center;"><span style="color:var(--accent-emerald); font-weight:700; font-size:10px;">BUY (Duration Upside)</span></td>
           </tr>
-          <tr style="background:rgba(255,255,255,0.02);">
+          <tr style="background:#f8fafc;">
             <td><strong style="color:#0f172a; font-weight:700;">BRASKM 7.125% 2034</strong><br><span style="color:var(--text-dim); font-size:10px;">Senior Unsecured (USD)</span></td>
             <td style="font-size:10.5px; color:#334155;">High running coupon carry; intermediate maturity; <strong style="color:var(--accent-emerald);">+1.5c carry delta</strong></td>
             <td style="text-align:right;" class="mono">49.50c</td>
@@ -1423,9 +1489,9 @@
             <td style="text-align:right; color:var(--accent-rose); font-weight:700;" class="mono">-4.4%</td>
             <td style="text-align:center;"><span style="color:var(--accent-amber); font-weight:700; font-size:10px;">HOLD / FAIR</span></td>
           </tr>
-          <tr style="background:rgba(244,63,94,0.06);">
+          <tr style="background:#fef2f2;">
             <td><strong style="color:var(--accent-rose);">BRASKM 8.250% 2081 Hybrid</strong><br><span style="color:var(--text-dim); font-size:10px;">Subordinated Perpetual</span></td>
-            <td style="font-size:10.5px; color:#fca5a5;">Absolute Priority Rule cramdown; wiped out in RJ; warrants in Base; <strong style="color:var(--accent-rose);">APR Cramdown</strong></td>
+            <td style="font-size:10.5px; color:#7f1d1d;">Absolute Priority Rule cramdown; wiped out in RJ; warrants in Base; <strong style="color:var(--accent-rose);">APR Cramdown</strong></td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">31.80c</td>
             <td style="text-align:right; color:var(--accent-rose);" class="mono">0.0c</td>
             <td style="text-align:right; color:var(--accent-gold); font-weight:700;" class="mono">12.0c</td>
@@ -1441,51 +1507,51 @@
     <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
       2D Cross-Sensitivity: True Net PV Recovery Across Exit Yield &amp; Standstill Duration
     </div>
-    <div style="overflow-x:auto;">
+    <div class="table-scroll-wrap">
       <table class="data-table" style="min-width:650px;">
         <thead>
           <tr>
             <th style="text-align:left;">Exit Yield (Y<sub>exit</sub>)</th>
             <th style="text-align:right;">6 Months Standstill</th>
-            <th style="text-align:right; background:rgba(56,189,248,0.15); color:var(--accent-cyan);">12 Months (Base)</th>
+            <th style="text-align:right; background:#e0f2fe; color:var(--accent-cyan);">12 Months (Base)</th>
             <th style="text-align:right;">18 Months Standstill</th>
             <th style="text-align:right;">24 Months (In-Court RJ)</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td style="font-weight:700; color:#38bdf8;">8.50% (Tight Exit)</td>
+            <td style="font-weight:700; color:var(--accent-cyan);">8.50% (Tight Exit)</td>
             <td style="text-align:right; color:#0f172a;" class="mono">59.8c</td>
-            <td style="text-align:right; color:var(--accent-emerald); font-weight:700; background:rgba(56,189,248,0.08);" class="mono">57.4c</td>
+            <td style="text-align:right; color:var(--accent-emerald); font-weight:700; background:#f0f9ff;" class="mono">57.4c</td>
             <td style="text-align:right; color:#334155;" class="mono">55.1c</td>
             <td style="text-align:right; color:#475569;" class="mono">52.8c</td>
           </tr>
           <tr>
             <td style="font-weight:700; color:#0f172a;">9.25% (Base Tight)</td>
             <td style="text-align:right; color:#0f172a;" class="mono">57.9c</td>
-            <td style="text-align:right; color:var(--accent-emerald); font-weight:700; background:rgba(56,189,248,0.08);" class="mono">55.4c</td>
+            <td style="text-align:right; color:var(--accent-emerald); font-weight:700; background:#f0f9ff;" class="mono">55.4c</td>
             <td style="text-align:right; color:#334155;" class="mono">52.9c</td>
             <td style="text-align:right; color:#475569;" class="mono">50.6c</td>
           </tr>
-          <tr style="background:rgba(251,191,36,0.08); font-weight:700;">
+          <tr style="background:#fef3c7; font-weight:700;">
             <td style="color:var(--accent-gold);">9.75% (Desk Base Case)</td>
             <td style="text-align:right; color:#0f172a;" class="mono">56.6c</td>
-            <td style="text-align:right; color:var(--accent-emerald); font-weight:800; font-size:12px; background:rgba(56,189,248,0.18);" class="mono">54.0c</td>
+            <td style="text-align:right; color:var(--accent-emerald); font-weight:800; font-size:12px; background:#e0f2fe;" class="mono">54.0c</td>
             <td style="text-align:right; color:#334155;" class="mono">51.5c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">49.1c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">49.1c</td>
           </tr>
           <tr>
             <td style="font-weight:700; color:#0f172a;">10.50% (Stress Exit)</td>
             <td style="text-align:right; color:#0f172a;" class="mono">54.8c</td>
-            <td style="text-align:right; color:var(--accent-amber); font-weight:700; background:rgba(56,189,248,0.08);" class="mono">52.1c</td>
+            <td style="text-align:right; color:var(--accent-amber); font-weight:700; background:#f0f9ff;" class="mono">52.1c</td>
             <td style="text-align:right; color:#334155;" class="mono">49.5c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">47.0c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">47.0c</td>
           </tr>
           <tr>
             <td style="font-weight:700; color:var(--accent-rose);">11.25% (Distressed Exit)</td>
             <td style="text-align:right; color:#0f172a;" class="mono">53.2c</td>
-            <td style="text-align:right; color:var(--accent-rose); font-weight:700; background:rgba(56,189,248,0.08);" class="mono">50.4c</td>
-            <td style="text-align:right; color:#f87171;" class="mono">47.7c</td>
+            <td style="text-align:right; color:var(--accent-rose); font-weight:700; background:#f0f9ff;" class="mono">50.4c</td>
+            <td style="text-align:right; color:var(--accent-rose);" class="mono">47.7c</td>
             <td style="text-align:right; color:var(--accent-rose); font-weight:700;" class="mono">45.2c</td>
           </tr>
         </tbody>
@@ -1502,13 +1568,13 @@
       <span class="sub">Detailed Fundamental Triggers, Sponsor Actions, Legal Pathways &amp; Final Payoff</span>
     </div>
 
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap:12px; margin-top:8px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:12px; margin-top:8px;">
       
       <!-- BEAR CARD -->
-      <div id="scenario-bear" style="background:rgba(244, 63, 94, 0.05); border:1px solid rgba(244, 63, 94, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-bear" style="background:#fef2f2; border:1px solid #fecaca; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-rose); letter-spacing:0.5px; text-transform:uppercase;">🔴 Bear / Distressed Floor</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-rose); background:rgba(244,63,94,0.15); padding:2px 6px; border-radius:4px;">17.0c – 22.0c Senior</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-rose); background:#fee2e2; border:1px solid #fecaca; padding:2px 6px; border-radius:4px;">17.0c – 22.0c Senior</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.5;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $800.0M (Global resin spreads crushed at $150/t by China supply dumping).</div>
@@ -1521,10 +1587,10 @@
       </div>
 
       <!-- BASE CARD -->
-      <div id="scenario-base" style="background:rgba(245, 158, 11, 0.05); border:1px solid rgba(245, 158, 11, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-base" style="background:#fffbeb; border:1px solid #fde68a; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-gold); letter-spacing:0.5px; text-transform:uppercase;">🟡 Base Case Reorg</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-emerald); background:rgba(16,185,129,0.15); padding:2px 6px; border-radius:4px;">61.8c – 66.3c Senior</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-emerald); background:#dcfce7; border:1px solid #86efac; padding:2px 6px; border-radius:4px;">61.8c – 66.3c Senior</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.5;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $1,400.0M (Normalized mid-cycle spreads $350–$400/t; Brazilian domestic demand stable).</div>
@@ -1537,10 +1603,10 @@
       </div>
 
       <!-- BULL CARD -->
-      <div id="scenario-bull" style="background:rgba(56, 189, 248, 0.05); border:1px solid rgba(56, 189, 248, 0.3); border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
-        <div style="display:flex; justify-content:space-between; align-items:center;">
+      <div id="scenario-bull" style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:8px; padding:14px; display:flex; flex-direction:column; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
           <span style="font-size:12px; font-weight:800; color:var(--accent-cyan); letter-spacing:0.5px; text-transform:uppercase;">🟢 Bull / Strategic Buyout</span>
-          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:#38bdf8; background:rgba(56,189,248,0.15); padding:2px 6px; border-radius:4px;">95.0c – 100.0c Par</span>
+          <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:800; color:var(--accent-cyan); background:#e0f2fe; border:1px solid #bae6fd; padding:2px 6px; border-radius:4px;">95.0c – 100.0c Par</span>
         </div>
         <div style="font-size:11px; color:#334155; line-height:1.5;">
           <div style="margin-bottom:4px;"><strong>• Cash EBITDA:</strong> $1,800.0M–$2,150.0M (Petrochemical super-cycle spike; PE cash spreads &gt;$600/t).</div>
@@ -1572,8 +1638,8 @@
     </div>
 
     <!-- The 4 Cents Dimensions Deep Dive Table -->
-    <div style="overflow-x:auto; margin-bottom:16px;">
-      <table class="data-table" style="font-size:11px;">
+    <div class="table-scroll-wrap" style="margin-bottom:16px;">
+      <table class="data-table" style="font-size:11px; min-width:650px;">
         <thead>
           <tr>
             <th style="width:22%;">Qualitative Risk Dimension</th>
@@ -1647,16 +1713,16 @@
     </div>
 
     <!-- Mathematical Mechanics: How the Pricing Bands are Generated -->
-    <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:8px; padding:14px; margin-bottom:16px;">
+    <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:8px; padding:14px; margin-bottom:16px;">
       <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:8px;">
         ⚙️ The Mathematical Synthesis: From Qualitative Cents to Secondary Pricing Bands
       </div>
-      <div style="display:grid; grid-template-columns: 1fr 1fr; gap:14px; font-size:11px; line-height:1.5;">
+      <div class="grid-2col" style="font-size:11px; line-height:1.5;">
         <div>
           <p style="color:#334155; margin-bottom:8px;">
             The engine sums the 4 qualitative sliders into a single <strong>Net Qualitative Adjustment (&Delta;<sub>qual</sub>)</strong>:
           </p>
-          <div style="background:#060913; border:1px solid #cbd5e1; border-radius:5px; padding:8px 12px; font-family:'JetBrains Mono',monospace; font-size:11px; color:#fbbf24; margin-bottom:8px;">
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:5px; padding:8px 12px; font-family:'JetBrains Mono',monospace; font-size:11px; color:#0f2942; font-weight:700; margin-bottom:8px;">
             &Delta;<sub>qual</sub> = &Delta;<sub>Petrobras</sub> + &Delta;<sub>Maceió</sub> + &Delta;<sub>RJ</sub> + &Delta;<sub>Liquidity</sub>
           </div>
           <p style="color:var(--text-muted); font-size:10.5px;">
@@ -1693,10 +1759,10 @@
     <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
       🎯 Scenario Anatomy: What Concrete Triggers Drive Bear, Base, and Bull?
     </div>
-    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:12px;">
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:12px;">
       
       <!-- Bear Details -->
-      <div style="background:rgba(244, 63, 94, 0.05); border:1px solid rgba(244, 63, 94, 0.3); border-radius:6px; padding:12px;">
+      <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:6px; padding:12px;">
         <div style="font-size:11.5px; font-weight:800; color:var(--accent-rose); text-transform:uppercase; margin-bottom:6px;">
           🔴 What Gets You Bear (17c–22c Recovery)
         </div>
@@ -1711,7 +1777,7 @@
       </div>
 
       <!-- Base Details -->
-      <div style="background:rgba(245, 158, 11, 0.05); border:1px solid rgba(245, 158, 11, 0.3); border-radius:6px; padding:12px;">
+      <div style="background:#fffbeb; border:1px solid #fde68a; border-radius:6px; padding:12px;">
         <div style="font-size:11.5px; font-weight:800; color:var(--accent-gold); text-transform:uppercase; margin-bottom:6px;">
           🟡 What Gets You Base (62c–66c Recovery)
         </div>
@@ -1726,7 +1792,7 @@
       </div>
 
       <!-- Bull Details -->
-      <div style="background:rgba(56, 189, 248, 0.05); border:1px solid rgba(56, 189, 248, 0.3); border-radius:6px; padding:12px;">
+      <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:12px;">
         <div style="font-size:11.5px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:6px;">
           🟢 What Gets You Bull (95c–100c Par)
         </div>
@@ -1743,12 +1809,12 @@
     </div>
 
     <!-- Two-Methodology Valuation Architecture & Buy/Sell Framework -->
-    <div style="margin-top:24px; border-top:1px solid var(--border-color); padding-top:20px;">
+    <div style="margin-top:24px; border-top:1px solid #e2e8f0; padding-top:20px;">
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:12px;">
         <div style="font-size:13px; font-weight:800; color:var(--accent-purple); text-transform:uppercase; letter-spacing:0.5px; display:flex; align-items:center; gap:8px;">
           <span>⚖️ Two-Methodology Valuation Framework: Fundamental EV Recovery vs. Market-Based Exchange Pricing</span>
         </div>
-        <span style="font-size:10px; background:rgba(192, 132, 252, 0.15); color:var(--accent-purple); border:1px solid rgba(192, 132, 252, 0.3); padding:2px 8px; border-radius:4px; font-family:'JetBrains Mono', monospace; font-weight:700;">
+        <span style="font-size:10px; background:#f3e8ff; color:var(--accent-purple); border:1px solid #ddd6fe; padding:2px 8px; border-radius:4px; font-family:'JetBrains Mono', monospace; font-weight:700;">
           RECONCILIATION ENGINE
         </span>
       </div>
@@ -1758,17 +1824,17 @@
       </p>
 
       <!-- Grid comparing Stream 1 vs Stream 2 -->
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:14px; margin-bottom:16px;">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:14px; margin-bottom:16px;">
         
         <!-- Methodology 1 Card -->
-        <div style="background:rgba(56, 189, 248, 0.04); border:1px solid rgba(56, 189, 248, 0.3); border-radius:6px; padding:14px;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <div style="background:#f0f9ff; border:1px solid #bae6fd; border-radius:6px; padding:14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
             <span style="font-size:11.5px; font-weight:800; color:var(--accent-cyan); text-transform:uppercase;">
               Methodology 1: Fundamental EV Recovery Engine
             </span>
-            <span style="font-size:9px; background:rgba(56, 189, 248, 0.2); color:var(--accent-cyan); padding:2px 6px; border-radius:3px; font-weight:700;">ASSET-BACKED</span>
+            <span style="font-size:9px; background:#e0f2fe; color:var(--accent-cyan); border:1px solid #bae6fd; padding:2px 6px; border-radius:3px; font-weight:700;">ASSET-BACKED</span>
           </div>
-          <div style="font-size:11px; color:#475569; line-height:1.5; margin-bottom:10px;">
+          <div style="font-size:11px; color:#334155; line-height:1.5; margin-bottom:10px;">
             <strong>Core Question:</strong> <em>"If Braskem were liquidated or reorganized strictly on operational enterprise value, what is the maximum economic asset coverage available to senior noteholders?"</em>
           </div>
           <ul style="font-size:10.5px; color:#334155; line-height:1.5; margin-left:14px; display:flex; flex-direction:column; gap:5px;">
@@ -1782,14 +1848,14 @@
         </div>
 
         <!-- Methodology 2 Card -->
-        <div style="background:rgba(16, 185, 129, 0.04); border:1px solid rgba(16, 185, 129, 0.3); border-radius:6px; padding:14px;">
-          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+        <div style="background:#ecfdf5; border:1px solid #86efac; border-radius:6px; padding:14px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px; margin-bottom:8px;">
             <span style="font-size:11.5px; font-weight:800; color:var(--accent-emerald); text-transform:uppercase;">
               Methodology 2: Market-Based Instrument Pricing
             </span>
-            <span style="font-size:9px; background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:2px 6px; border-radius:3px; font-weight:700;">EXCHANGE TERMS</span>
+            <span style="font-size:9px; background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; padding:2px 6px; border-radius:3px; font-weight:700;">EXCHANGE TERMS</span>
           </div>
-          <div style="font-size:11px; color:#475569; line-height:1.5; margin-bottom:10px;">
+          <div style="font-size:11px; color:#334155; line-height:1.5; margin-bottom:10px;">
             <strong>Core Question:</strong> <em>"If noteholders accept a debt-for-equity swap and principal haircut in an Extrajudicial Plan, what will the newly issued paper trade at in the secondary market on Day 1?"</em>
           </div>
           <ul style="font-size:10.5px; color:#334155; line-height:1.5; margin-left:14px; display:flex; flex-direction:column; gap:5px;">
@@ -1806,94 +1872,96 @@
       </div>
 
       <!-- Explicit Taxonomy Table -->
-      <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px; margin-bottom:16px;">
+      <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px; margin-bottom:16px;">
         <div style="font-size:11px; font-weight:700; color:var(--accent-gold); text-transform:uppercase; margin-bottom:8px;">
           📋 Parameter Classification: Assumption vs. Calculation Taxonomy
         </div>
-        <table style="width:100%; border-collapse:collapse; font-size:10.5px; text-align:left;">
-          <thead>
-            <tr style="border-bottom:1px solid var(--border-color); color:#475569;">
-              <th style="padding:5px 8px;">Parameter</th>
-              <th style="padding:5px 8px;">Type</th>
-              <th style="padding:5px 8px;">Methodology</th>
-              <th style="padding:5px 8px;">Methodology &amp; Economic Source</th>
-            </tr>
-          </thead>
-          <tbody style="color:#334155; font-family:'JetBrains Mono', monospace; font-size:10px;">
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Operating EBITDA</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(245, 158, 11, 0.2); color:var(--accent-amber); padding:1px 5px; border-radius:3px;">ASSUMPTION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Mid-cycle margin run-rate ($800M Bear, $1,400M Base, $2,100M Bull)</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">EV Multiple</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(245, 158, 11, 0.2); color:var(--accent-amber); padding:1px 5px; border-radius:3px;">ASSUMPTION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Global petrochemical M&amp;A replacement comps (3.5x liquidation to 6.0x monopoly)</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Priority Carve-Outs</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(245, 158, 11, 0.2); color:var(--accent-amber); padding:1px 5px; border-radius:3px;">ASSUMPTION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Court-approved Maceió environmental reserves + local bank secured working capital lines</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Distributable Senior Pool</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:1px 5px; border-radius:3px;">CALCULATION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">max(0, Total Enterprise Value - Priority Secured Claims)</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Haircut / Swap / PIK Terms</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(245, 158, 11, 0.2); color:var(--accent-amber); padding:1px 5px; border-radius:3px;">ASSUMPTION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Negotiated plan terms (35% haircut, 30% debt-for-equity swap, 7.50% cash coupon)</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Pro-Forma Net Leverage</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:1px 5px; border-radius:3px;">CALCULATION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">(Total Restructured Debt - Operating Cash) / Operating EBITDA</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Dynamic Exit Yield</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:1px 5px; border-radius:3px;">CALCULATION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">3.75% Benchmark + [150 bps + (Net Leverage &times; 135 bps)], clamped [3.75%, 14.25%]</td>
-            </tr>
-            <tr style="border-bottom:1px solid rgba(255,255,255,0.03);">
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">New Paper Day-1 Price</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:1px 5px; border-radius:3px;">CALCULATION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Discounted cash flow of coupon stream + bullet principal discounted at Exit Yield</td>
-            </tr>
-            <tr>
-              <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Time Discount Factor</td>
-              <td style="padding:5px 8px;"><span style="background:rgba(16, 185, 129, 0.2); color:var(--accent-emerald); padding:1px 5px; border-radius:3px;">CALCULATION</span></td>
-              <td style="padding:5px 8px; color:var(--accent-purple);">Both</td>
-              <td style="padding:5px 8px; font-family:'Inter', sans-serif;">1 / [1 + (Exit Yield / 2)] ^ (2 &times; Negotiation Months / 12)</td>
-            </tr>
-          </tbody>
-        </table>
+        <div class="table-scroll-wrap">
+          <table class="data-table" style="width:100%; border-collapse:collapse; font-size:10.5px; text-align:left; min-width:600px;">
+            <thead>
+              <tr style="border-bottom:1px solid #cbd5e1; color:#0f172a;">
+                <th style="padding:5px 8px;">Parameter</th>
+                <th style="padding:5px 8px;">Type</th>
+                <th style="padding:5px 8px;">Methodology</th>
+                <th style="padding:5px 8px;">Methodology &amp; Economic Source</th>
+              </tr>
+            </thead>
+            <tbody style="color:#334155; font-family:'JetBrains Mono', monospace; font-size:10px;">
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Operating EBITDA</td>
+                <td style="padding:5px 8px;"><span style="background:#fef3c7; color:var(--accent-amber); padding:1px 5px; border-radius:3px; font-weight:700;">ASSUMPTION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Mid-cycle margin run-rate ($800M Bear, $1,400M Base, $2,100M Bull)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">EV Multiple</td>
+                <td style="padding:5px 8px;"><span style="background:#fef3c7; color:var(--accent-amber); padding:1px 5px; border-radius:3px; font-weight:700;">ASSUMPTION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Global petrochemical M&amp;A replacement comps (3.5x liquidation to 6.0x monopoly)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Priority Carve-Outs</td>
+                <td style="padding:5px 8px;"><span style="background:#fef3c7; color:var(--accent-amber); padding:1px 5px; border-radius:3px; font-weight:700;">ASSUMPTION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Court-approved Maceió environmental reserves + local bank secured working capital lines</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Distributable Senior Pool</td>
+                <td style="padding:5px 8px;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:1px 5px; border-radius:3px; font-weight:700;">CALCULATION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-cyan);">Methodology 1</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">max(0, Total Enterprise Value - Priority Secured Claims)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Haircut / Swap / PIK Terms</td>
+                <td style="padding:5px 8px;"><span style="background:#fef3c7; color:var(--accent-amber); padding:1px 5px; border-radius:3px; font-weight:700;">ASSUMPTION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Negotiated plan terms (35% haircut, 30% debt-for-equity swap, 7.50% cash coupon)</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Pro-Forma Net Leverage</td>
+                <td style="padding:5px 8px;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:1px 5px; border-radius:3px; font-weight:700;">CALCULATION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">(Total Restructured Debt - Operating Cash) / Operating EBITDA</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Dynamic Exit Yield</td>
+                <td style="padding:5px 8px;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:1px 5px; border-radius:3px; font-weight:700;">CALCULATION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">3.75% Benchmark + [150 bps + (Net Leverage &times; 135 bps)], clamped [3.75%, 14.25%]</td>
+              </tr>
+              <tr style="border-bottom:1px solid #e2e8f0;">
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">New Paper Day-1 Price</td>
+                <td style="padding:5px 8px;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:1px 5px; border-radius:3px; font-weight:700;">CALCULATION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-emerald);">Methodology 2</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">Discounted cash flow of coupon stream + bullet principal discounted at Exit Yield</td>
+              </tr>
+              <tr>
+                <td style="padding:5px 8px; color:#0f172a; font-weight:600;">Time Discount Factor</td>
+                <td style="padding:5px 8px;"><span style="background:#dcfce7; color:var(--accent-emerald); padding:1px 5px; border-radius:3px; font-weight:700;">CALCULATION</span></td>
+                <td style="padding:5px 8px; color:var(--accent-purple);">Both</td>
+                <td style="padding:5px 8px; font-family:'Inter', sans-serif;">1 / [1 + (Exit Yield / 2)] ^ (2 &times; Negotiation Months / 12)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
       <!-- Dynamic Leverage Linkage & Buy/Sell Decision Matrix -->
-      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:14px;">
+      <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:14px;">
         
         <!-- Leverage Linkage Card -->
-        <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
+        <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
           <div style="font-size:11px; font-weight:700; color:var(--accent-cyan); text-transform:uppercase; margin-bottom:8px;">
             🔗 The Dynamic Leverage-to-Exit-Yield Transmission Mechanism
           </div>
           <p style="font-size:10.5px; color:#334155; line-height:1.5; margin-bottom:8px;">
             In market-based restructuring, you cannot arbitrarily assume a high haircut AND a high exit yield simultaneously. When noteholders suffer a larger haircut or swap debt into equity, <strong>the remaining company emerges with low net leverage</strong>, commanding tighter credit spreads and higher bond dollar prices:
           </p>
-          <div style="background:#f8fafc; border-radius:4px; padding:8px; font-family:'JetBrains Mono', monospace; font-size:9.5px; color:#38bdf8; margin-bottom:8px;">
+          <div style="background:#f1f5f9; border:1px solid #cbd5e1; border-radius:4px; padding:8px; font-family:'JetBrains Mono', monospace; font-size:9.5px; color:#0369a1; font-weight:700; margin-bottom:8px;">
             Spread (bps) = 150 + (Pro-Forma Net Leverage &times; 135 bps)<br>
             Exit Yield = 3.75% (US 5Y) + Spread
           </div>
-          <ul style="font-size:10px; color:#475569; line-height:1.5; margin-left:14px;">
+          <ul style="font-size:10px; color:#334155; line-height:1.5; margin-left:14px;">
             <li><strong>Low Leverage (2.2x):</strong> BB+ Rating &rarr; 8.00% Exit Yield &rarr; New Paper = 96.5c</li>
             <li><strong>Base Leverage (3.4x):</strong> BB- Rating &rarr; 9.75% Exit Yield &rarr; New Paper = 87.7c</li>
             <li><strong>Uncut Leverage (6.0x):</strong> CCC Rating &rarr; 13.75% Exit Yield &rarr; New Paper = 68.2c</li>
@@ -1901,7 +1969,7 @@
         </div>
 
         <!-- Buy/Sell Signal Matrix Card -->
-        <div style="background:var(--bg-card-sub); border:1px solid var(--border-color); border-radius:6px; padding:12px;">
+        <div style="background:var(--bg-card-sub); border:1px solid #cbd5e1; border-radius:6px; padding:12px;">
           <div style="font-size:11px; font-weight:700; color:var(--accent-emerald); text-transform:uppercase; margin-bottom:8px;">
             🎯 Buy / Sell / Hold Decision Matrix
           </div>
@@ -1909,15 +1977,15 @@
             By comparing Methodology 1 (Asset Backing PV) and Methodology 2 (Exchange Package PV) through the Qualitative Bridge against Secondary Market Price (54.0c) across the Secondary Bond Pricing Band, we derive unambiguous trader guidance:
           </p>
           <div style="display:flex; flex-direction:column; gap:6px;">
-            <div style="background:rgba(16, 185, 129, 0.1); border:1px solid rgba(16, 185, 129, 0.3); border-radius:4px; padding:6px 8px;">
+            <div style="background:#ecfdf5; border:1px solid #86efac; border-radius:4px; padding:6px 8px;">
               <span style="font-size:10px; font-weight:800; color:var(--accent-emerald);">STRONG BUY:</span>
               <span style="font-size:10px; color:#334155;"> Methodology 2 PV &gt; Secondary Price AND Methodology 1 PV &gt; Secondary Price. (High margin of safety + immediate upside upon emergence).</span>
             </div>
-            <div style="background:rgba(245, 158, 11, 0.1); border:1px solid rgba(245, 158, 11, 0.3); border-radius:4px; padding:6px 8px;">
+            <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:4px; padding:6px 8px;">
               <span style="font-size:10px; font-weight:800; color:var(--accent-gold);">HOLD / ACCUMULATE ON DIPS (Current Braskem 2033):</span>
               <span style="font-size:10px; color:#334155;"> Methodology 1 PV (71.5c) &gt; Market (54.0c), but Methodology 2 PV (54.0c) &approx; Market. Asset backing protects downside, but Day-1 paper fair value equals current market price. Accumulate sub-48c; trim above 60c.</span>
             </div>
-            <div style="background:rgba(244, 63, 94, 0.1); border:1px solid rgba(244, 63, 94, 0.3); border-radius:4px; padding:6px 8px;">
+            <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:4px; padding:6px 8px;">
               <span style="font-size:10px; font-weight:800; color:var(--accent-rose);">SELL / UNDERWEIGHT:</span>
               <span style="font-size:10px; color:#334155;"> Methodology 2 PV &lt; Secondary Price AND Methodology 1 PV &lt; Secondary Price. (Overvalued on both operational asset coverage and exchange realization).</span>
             </div>
@@ -1928,6 +1996,7 @@
 
     </div>
   </div>
+</main>
 
   <script>
     // Scenario definitions
@@ -1937,35 +2006,40 @@
         name: "1. Hostile In-Court RJ Cramdown",
         desc: "Breakdown into formal Brazilian bankruptcy; aggressive debtor plan with 70%+ haircut and 25-year extension.",
         exitPx: 19.5,
-        color: "#f43f5e"
+        color: "#dc2626",
+        textColor: "#b91c1c"
       },
       {
         id: "firesale",
         name: "2. Distressed Floor / M&A Fire-Sale",
         desc: "Distressed sale of US/European assets under pressure; floor recovery without sponsor equity.",
         exitPx: 32.0,
-        color: "#f59e0b"
+        color: "#d97706",
+        textColor: "#b45309"
       },
       {
         id: "conservative",
         name: "3. Standstill Plan (No Sponsor Equity)",
         desc: "Consensual extrajudicial plan; maturity extended by 6 years, coupon reduced to 7.0%, 35% haircut.",
         exitPx: 55.0,
-        color: "#fbbf24"
+        color: "#b45309",
+        textColor: "#92400e"
       },
       {
         id: "base_case",
         name: "4. Desk Base Case (Fair APR Reorg)",
         desc: "5.0x EV multiple on $1,400M mid-cycle EBITDA ($7,000M EV); senior claims recover 66.3c under APR.",
         exitPx: 66.3,
-        color: "#10b981"
+        color: "#15803d",
+        textColor: "#166534"
       },
       {
         id: "bull_parity",
         name: "5. Petrobras Recapitalization & Bull Par",
         desc: "Petrobras injects $2.5B cash equity; chemical margins rebound to peak; senior debt refinanced near par.",
         exitPx: 98.0,
-        color: "#38bdf8"
+        color: "#0369a1",
+        textColor: "#0369a1"
       }
     ];
 
@@ -1981,9 +2055,11 @@
       recalcPricingEngine();
     }
 
-    function selectTranche(id, px) {
+    function selectTranche(id, px, btnEl) {
       document.querySelectorAll(".quick-pill-btn").forEach(b => b.classList.remove("active"));
-      event.target.classList.add("active");
+      if (btnEl) {
+        btnEl.classList.add("active");
+      }
       document.getElementById("slider-entry-price").value = px;
       onPriceSliderChange(px);
     }
@@ -2072,11 +2148,11 @@
 
         let badge = "";
         if (totalReturnPct > 25.0) {
-          badge = '<span style="background:rgba(16,185,129,0.15); color:var(--accent-emerald); border:1px solid rgba(16,185,129,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">STRONG BUY</span>';
+          badge = '<span style="background:#dcfce7; color:var(--accent-emerald); border:1px solid #86efac; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">STRONG BUY</span>';
         } else if (totalReturnPct >= -5.0) {
-          badge = '<span style="background:rgba(245,158,11,0.15); color:var(--accent-amber); border:1px solid rgba(245,158,11,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">HOLD / FAIR</span>';
+          badge = '<span style="background:#fef3c7; color:var(--accent-amber); border:1px solid #fcd34d; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">HOLD / FAIR</span>';
         } else {
-          badge = '<span style="background:rgba(244,63,94,0.15); color:var(--accent-rose); border:1px solid rgba(244,63,94,0.3); padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">AVOID / LOSS</span>';
+          badge = '<span style="background:#fee2e2; color:var(--accent-rose); border:1px solid #fecaca; padding:2px 7px; border-radius:4px; font-weight:700; font-size:10px;">AVOID / LOSS</span>';
         }
 
         return {
@@ -2094,18 +2170,18 @@
       tbody.innerHTML = tableData.map(td => `
         <tr>
           <td>
-            <strong style="color:${td.color};">${td.name}</strong><br>
+            <strong style="color:${td.textColor};">${td.name}</strong><br>
             <span style="font-size:10px; color:var(--text-dim);">${td.desc}</span>
           </td>
           <td style="text-align:right; font-weight:700; color:#0f172a;" class="mono">${td.exitPx.toFixed(1)}c</td>
           <td style="text-align:right;" class="mono">$${Math.round(td.proceeds).toLocaleString()}</td>
           <td style="text-align:right; font-weight:700; color:${td.profit >= 0 ? 'var(--accent-emerald)' : 'var(--accent-rose)'};" class="mono">
-            ${td.profit >= 0 ? '+' : ''}$${Math.round(td.profit).toLocaleString()}
+            ${Math.round(td.profit) < 0 ? '-' : '+'}$${Math.abs(Math.round(td.profit)).toLocaleString()}
           </td>
           <td style="text-align:right; font-weight:800; font-size:12px; color:${td.totalReturnPct >= 0 ? 'var(--accent-emerald)' : 'var(--accent-rose)'};" class="mono">
             ${td.totalReturnPct >= 0 ? '+' : ''}${td.totalReturnPct.toFixed(1)}%
           </td>
-          <td style="text-align:right; font-weight:700; color:${td.irrPct >= 0 ? '#38bdf8' : 'var(--accent-rose)'};" class="mono">
+          <td style="text-align:right; font-weight:700; color:${td.irrPct >= 0 ? 'var(--accent-cyan)' : 'var(--accent-rose)'};" class="mono">
             ${td.irrPct >= 0 ? '+' : ''}${td.irrPct.toFixed(1)}%
           </td>
           <td style="text-align:center;">${td.badge}</td>
@@ -2148,15 +2224,15 @@
           },
           scales: {
             y: {
-              grid: { color: 'rgba(255,255,255,0.05)' },
+              grid: { color: 'rgba(15, 23, 42, 0.08)' },
               ticks: {
-                color: '#94a3b8',
+                color: '#334155',
                 callback: function(val) { return val + '%'; }
               }
             },
             x: {
               grid: { display: false },
-              ticks: { color: '#cbd5e1', font: { size: 10 } }
+              ticks: { color: '#334155', font: { size: 10 } }
             }
           }
         }
@@ -2174,8 +2250,8 @@
             {
               label: 'Base Case (66.3c)',
               data: testPrices.map(p => ((66.3 - p) / p) * 100),
-              borderColor: '#10b981',
-              backgroundColor: 'rgba(16,185,129,0.1)',
+              borderColor: '#166534',
+              backgroundColor: 'rgba(22,101,52,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -2183,8 +2259,8 @@
             {
               label: 'Hostile RJ (19.5c)',
               data: testPrices.map(p => ((19.5 - p) / p) * 100),
-              borderColor: '#f43f5e',
-              backgroundColor: 'rgba(244,63,94,0.1)',
+              borderColor: '#b91c1c',
+              backgroundColor: 'rgba(185,28,28,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -2192,8 +2268,8 @@
             {
               label: 'Standstill (55.0c)',
               data: testPrices.map(p => ((55.0 - p) / p) * 100),
-              borderColor: '#fbbf24',
-              backgroundColor: 'rgba(251,191,36,0.1)',
+              borderColor: '#92400e',
+              backgroundColor: 'rgba(146,64,14,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -2201,8 +2277,8 @@
             {
               label: 'Bull Parity (98.0c)',
               data: testPrices.map(p => ((98.0 - p) / p) * 100),
-              borderColor: '#38bdf8',
-              backgroundColor: 'rgba(56,189,248,0.1)',
+              borderColor: '#0369a1',
+              backgroundColor: 'rgba(3,105,161,0.1)',
               tension: 0.3,
               pointRadius: 2,
               fill: false
@@ -2214,7 +2290,7 @@
           maintainAspectRatio: false,
           plugins: {
             legend: {
-              labels: { color: '#94a3b8', font: { size: 9.5 } }
+              labels: { color: '#334155', font: { size: 9.5 } }
             },
             tooltip: {
               callbacks: {
@@ -2226,15 +2302,15 @@
           },
           scales: {
             y: {
-              grid: { color: 'rgba(255,255,255,0.05)' },
+              grid: { color: 'rgba(15, 23, 42, 0.08)' },
               ticks: {
-                color: '#94a3b8',
+                color: '#334155',
                 callback: function(val) { return val + '%'; }
               }
             },
             x: {
-              grid: { color: 'rgba(255,255,255,0.03)' },
-              ticks: { color: '#cbd5e1', font: { size: 9.5 } }
+              grid: { color: 'rgba(15, 23, 42, 0.06)' },
+              ticks: { color: '#334155', font: { size: 9.5 } }
             }
           }
         }
