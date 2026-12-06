@@ -4,13 +4,14 @@ _Page created 22-Nov-26 from `database/issuers/mashreq.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A (Fitch) / A3 (Moody's) / A (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  | 12600.0 |  |  | 1.0 |
+| 2024A |  |  | 14.4 | 17.49 |  |
+| 2025A |  | 12600.0 | 12.3 | 14.51 | 1.0 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mashreq) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mashreq.json)
 <!-- auto-data-end -->

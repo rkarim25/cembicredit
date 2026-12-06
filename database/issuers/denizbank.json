@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "denizbank",
-    "name": "DenizBank A.Ş.",
+    "name": "DenizBank A.\u015e.",
     "ticker": "DENIZ",
     "country": "Turkey",
     "region": "Turkey",
@@ -105,8 +105,8 @@
       "ownership_governance": "Rated BB- Stable (Fitch, VR bb-); disclosures sourced from DenizBank FY24/FY25 Annual Reports & 9M 2026 BRSA Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M26 Results: Assets >TRY 2.6trn, Net Profit TRY 46.7bn (+15% YoY): Strong loan/deposit momentum (+34%/+27% YTD) and 149.6% LCR.",
-      "Mar 2026 — Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-'): Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity.",
+      "Nov 2026 \u2014 9M26 Results: Assets >TRY 2.6trn, Net Profit TRY 46.7bn (+15% YoY): Strong loan/deposit momentum (+34%/+27% YTD) and 149.6% LCR.",
+      "Mar 2026 \u2014 Fitch Upgrades DenizBank Viability Rating to 'bb-' (IDR 'BB-'): Recognized improved standalone asset quality (NPL 4.4%) and FX liquidity.",
       "9M26 assets >TRY 2.60trn; cash loans TRY 1,504bn (total lending TRY 1,998bn, +34% YTD); deposits TRY 1,614bn (+27% YTD); net profit TRY 46.7bn (+15% YoY); RoAE 26.2%; NPL 4.4% (65% coverage); CAR 14.0%, T1 12.1%, LCR 149.6%."
     ],
     "catalysts": [
@@ -206,8 +206,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -220,8 +219,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -234,8 +232,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -248,8 +245,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- Stable (Fitch, VR bb-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "covenant_analysis": {

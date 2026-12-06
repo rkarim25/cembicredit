@@ -4,13 +4,14 @@ _Page created 28-Nov-26 from `database/issuers/harmony.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 74000.0 |  | 11100.0 |  |  |  |
+| 2024A | 61379.0 | 16318.0 |  | -2899.0 | -0.18 |  |
+| 2025A | 73896.0 | 25199.0 | 11100.0 | -11148.0 | -0.44 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=harmony) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/harmony.json)

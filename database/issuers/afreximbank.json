@@ -210,8 +210,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -224,8 +223,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -238,8 +236,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -252,8 +249,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -266,8 +262,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -280,8 +275,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -294,8 +288,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -308,14 +301,26 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa2 (Moody's) / BBB (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "Afreximbank — Verified Filings & Credit Profile",
+      "title": "Afreximbank \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Afreximbank FY2025 Audited & 9M 2026 IFRS Financial Statements; quotes await [BBG]",
       "summary": "9M26 NI $813.5m (+24%), assets & contingencies $54.1bn, equity $9.0bn; priced $1.5bn dual-tranche Eurobond Jul-26."
     }

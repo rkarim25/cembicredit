@@ -227,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -241,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -255,8 +253,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -269,8 +266,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -283,8 +279,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -297,8 +292,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -311,8 +305,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -325,8 +318,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -347,7 +352,7 @@
     },
     {
       "date": "2026-11-27",
-      "title": "ADNOC Murban — Verified Filings & Credit Profile",
+      "title": "ADNOC Murban \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from ADNOC Murban LSE filings & Fitch AA affirmation (Aug-26); quotes await [BBG]",
       "summary": "Fitch affirmed AA Stable on ADNOC Murban RSC Ltd (~$5.5bn raised across 2029/2035/2054 USD bonds & sukuk)."
     }

@@ -16,7 +16,7 @@
     "model_file": "OTP_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8131-979f-d4fa7c86e0c7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OTP_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "HUF",
     "provenance": "financials built 22-Nov-26 from OTP Group FY2025 audited filings and Q3/9M 2026 results; quotes await [BBG] capture"
@@ -28,8 +28,8 @@
       "currency": "HUF",
       "source": "OTP Group FY2025 Audited Annual Report, read 22-Nov-26",
       "assets": 45427144.0,
-      "loans": 24904092.0,
-      "deposits": 32522659.0,
+      "loans": 24900000.0,
+      "deposits": 32500000.0,
       "equity": 5625616.0,
       "observations": {
         "notes": "FY25 consolidated assets HUF 45.43tn, net loans HUF 24.90tn, deposits HUF 32.52tn, equity HUF 5.63tn."
@@ -41,8 +41,8 @@
       "currency": "HUF",
       "source": "OTP Group Q3/9M 2026 Financial Report, read 22-Nov-26",
       "assets": 48854471.0,
-      "loans": 27968062.0,
-      "deposits": 35088096.0,
+      "loans": 28000000.0,
+      "deposits": 35100000.0,
       "equity": 5928576.0,
       "nii": 1619900.0,
       "net_profit": 934500.0,
@@ -123,10 +123,10 @@
     "2029": 0.0,
     "2030_plus": 3290.0,
     "total_outstanding_usd_m": 3290.0,
-    "source": "Major USD Tier 2 ($1.4B) + EUR EMTN (€1.75B converted ~$1.89B) benchmarks; long-dated maturity profile."
+    "source": "Major USD Tier 2 ($1.4B) + EUR EMTN (\u20ac1.75B converted ~$1.89B) benchmarks; long-dated maturity profile."
   },
   "credit_view": {
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Overweight / Fortress-Capital CEE Banking Champion (Positive Outlook)",
       "target_price": null,
@@ -151,6 +151,7 @@
       "ownership_governance": "Listed on Budapest Stock Exchange; widely held institutional base (MOL/public)."
     },
     "recent_drivers": [
+      "9M26 & Capital: Redeemed EUR 650m Senior Preferred Notes on 05-Oct-26 ahead of 2027 maturity; 9M26 PAT HUF 934.5bn (adj. HUF 887bn), NII +19% FX-adj., CET1 17.8%.",
       "9M/Q3 2026 Results: PAT HUF 934.5bn, NII HUF 1,619.9bn (+13.1% YoY), Adj ROE 19.9% (Q3 24.7%), CET1 17.8%, Stage 3 NPL 3.2%.",
       "Jul-26 Moody's Action: Affirmed Baa1 deposits / Baa3 senior unsecured and revised Outlook to Positive from Stable on Luminor acquisition.",
       "9M26 PAT HUF 934.5bn, NII HUF 1,619.9bn (+13.1% YoY / +19% FX-adj), Adj ROE 19.9% (Q3 24.7%), CET1 17.8% (+2.9pp organic generation in 9M), Stage 3 NPL down to 3.2% (-0.3pp YTD), CoR 74bp."
@@ -208,6 +209,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "9M26 Earnings & EUR 650m Senior Preferred Early Redemption",
+      "source": "OTP Group BSE Release (Nov-26)",
+      "status": "Current Desk Update",
+      "summary": "9M26 consolidated PAT HUF 934.5bn, CET1 17.8%, net loans HUF 28.0trn (+12% YTD), deposits HUF 35.1trn (+8% YTD); redeemed EUR 650m SP notes early on 05-Oct-26."
+    },
+    {
       "date": "2026-11-22",
       "title": "Coverage Initiated: OTP Group 9M 2026 Results & Moody's Positive Outlook",
       "source": "OTP Group 9M26 Report / Moody's (Jul-26)",
@@ -251,8 +259,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-23",
@@ -265,8 +272,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-24",
@@ -279,8 +285,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -293,8 +298,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -307,8 +311,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -321,8 +324,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -335,8 +337,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -349,8 +350,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -363,8 +363,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -377,8 +376,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -391,8 +389,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [

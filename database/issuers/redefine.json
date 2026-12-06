@@ -142,8 +142,8 @@
       "ownership_governance": "Rated Ba2 Stable (Moody's) / Aa2.za; disclosures sourced from Redefine Properties FY25 & FY26 (Ended 31-Aug-26) JSE Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Nov 2026 — FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%: Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics.",
-      "2026 — South Africa Sovereign Improvement & Rate Easing Cycle: Gradual tailwind to property cap rates and domestic interest coverage.",
+      "Nov 2026 \u2014 FY26 Results (Ended Aug-26): LTV Down to 38.8%, Distributable Income +7.5%: Strong operational margin (77.0%) and liquidity build (ZAR 7.3bn) fortified credit metrics.",
+      "2026 \u2014 South Africa Sovereign Improvement & Rate Easing Cycle: Gradual tailwind to property cap rates and domestic interest coverage.",
       "FY26 (ended Aug-26) revenue ZAR 11.30bn (+2.6%); NOP margin 77.0%; distributable income ZAR 3.9bn (+7.5%); SA REIT LTV improved to 38.8%; cash+undrawn ZAR 7.3bn; portfolio ZAR 102.1bn."
     ],
     "catalysts": [
@@ -243,8 +243,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -257,8 +256,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -271,8 +269,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -285,8 +282,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Ba2 Stable (Moody's) / Aa2.za",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

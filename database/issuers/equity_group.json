@@ -107,8 +107,8 @@
       "ownership_governance": "Rated B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch); disclosures sourced from Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M26 Results: Assets Pass KES 2.15trn, PAT +32% YoY to KES 71.5bn, NPL 9.3%: Strong regional subsidiary growth and NPL compression lifted earnings and capital generation.",
-      "2026 — Moody's Upgrade of Top Kenyan Banks to B3 Stable (from Caa1): Tracked Kenya's improved external buffers and reduced near-term sovereign default risk.",
+      "Nov 2026 \u2014 9M26 Results: Assets Pass KES 2.15trn, PAT +32% YoY to KES 71.5bn, NPL 9.3%: Strong regional subsidiary growth and NPL compression lifted earnings and capital generation.",
+      "2026 \u2014 Moody's Upgrade of Top Kenyan Banks to B3 Stable (from Caa1): Tracked Kenya's improved external buffers and reduced near-term sovereign default risk.",
       "9M26 assets crossed KES 2.15trn (+18% YoY; >55% regional subsidiaries); net loans KES 1.01trn (+17%); deposits KES 1.58trn (+19%); PAT KES 71.5bn (+32% YoY); NPL dropped to 9.3% w/ 71% coverage."
     ],
     "catalysts": [
@@ -127,7 +127,7 @@
     ],
     "management_questions": [
       {
-        "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 — recoveries or rapid loan denominator growth?",
+        "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 \u2014 recoveries or rapid loan denominator growth?",
         "focus_area": "Asset Quality",
         "relevance": "Credit quality sustainability"
       },
@@ -164,7 +164,7 @@
   },
   "management_questions": [
     {
-      "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 — recoveries or rapid loan denominator growth?",
+      "question": "What drove the 280 bps YoY drop in NPL ratio to 9.3% at 9M26 \u2014 recoveries or rapid loan denominator growth?",
       "focus_area": "Asset Quality",
       "relevance": "Credit quality sustainability"
     },
@@ -208,8 +208,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -222,8 +221,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -236,8 +234,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -250,8 +247,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "covenant_analysis": {

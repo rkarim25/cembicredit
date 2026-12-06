@@ -7,7 +7,7 @@
     "region": "Middle East",
     "sector": "Energy",
     "type": "corp",
-    "rating": "AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)",
+    "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
     "tier": "IG",
     "benchmark_bond": "QATARE 2.25% Jul 2031 ($3.5B, XS2357494322)",
     "price": null,
@@ -16,7 +16,7 @@
     "model_file": "QatarEnergy_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8171-a278-f54528025488",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/QatarEnergy_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "QAR",
     "provenance": "financials built 24-Nov-26 from QatarEnergy FY2024/FY2025 LSE filings & H1 2026 interim financial statements (Oct-26); quotes await [BBG] capture",
@@ -129,7 +129,7 @@
     "source": "$1.5bn Sep-2026 matured; $11.0bn long-dated USD curve ($3.5bn Jul-31 XS2357494322, $3.5bn Jul-41 XS2359548935, $4.0bn Jul-51 XS2357494751)."
   },
   "credit_view": {
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Neutral / Fortress-Balance-Sheet LNG Giant Amid Hormuz & Ras Laffan Shock (AA Neg)",
       "target_price": null,
@@ -140,7 +140,7 @@
     },
     "positives": [
       "Fortress balance sheet: QAR 704bn assets vs QAR 184bn total liabilities (SCP aa+ at Fitch) and $1.5bn Sep-26 bond cleanly retired.",
-      "World's lowest-cost North Field LNG reserve base with $11bn bond curve locked in at 2.25%–3.30% through 2031–2051.",
+      "World's lowest-cost North Field LNG reserve base with $11bn bond curve locked in at 2.25%\u20133.30% through 2031\u20132051.",
       "H126 operating cash flow resilient at QAR 21bn despite severe operational shock."
     ],
     "negatives": [
@@ -154,6 +154,7 @@
       "ownership_governance": "100% State of Qatar; LSE NSM reporting."
     },
     "recent_drivers": [
+      "Late-26 Credit Watch: $1.5bn 1.375% senior notes (XS2357493860) matured 12-Sep-26; Fitch affirmed QatarEnergy & QEnergy LNG S(2)/S(3) at 'AA' with Negative outlook.",
       "Oct-26 (H126): Revenue QAR 87bn (-35% YoY), NPAT QAR 15bn (-69% YoY), CFO QAR 21bn; assets QAR 704bn vs liabilities QAR 184bn.",
       "2026: Fitch affirmed AA but revised outlook to Negative (SCP aa+) after March-26 Ras Laffan & Strait of Hormuz disruptions.",
       "H126 revenue fell 35% YoY to QAR 87bn (~$23.9bn) and NPAT dropped 69% to QAR 15bn (~$4.1bn) following Mar-26 Iranian missile strike on Ras Laffan LNG & Strait of Hormuz disruptions. CFO rose to QAR 21bn; total assets QAR 704bn vs total liabilities QAR 184bn."
@@ -234,8 +235,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -248,8 +248,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -262,8 +261,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -276,8 +274,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -290,8 +287,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -304,8 +300,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -318,8 +313,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -332,8 +326,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -346,8 +339,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -381,8 +386,15 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "Sep-26 $1.5bn Bond Maturity & Fitch 'AA' Negative Affirmation",
+      "source": "Fitch Ratings / Cbonds (Nov/Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Matured $1.5bn 1.375% notes on 12-Sep-26; Fitch affirmed 'AA' Negative outlook mirroring sovereign/regional Ras Laffan LNG logistics review."
+    },
+    {
       "date": "2026-11-24",
-      "title": "QatarEnergy — Verified Filings & Credit Profile",
+      "title": "QatarEnergy \u2014 Verified Filings & Credit Profile",
       "source": "financials built 24-Nov-26 from QatarEnergy FY2024/FY2025 LSE filings & H1 2026 interim financial statements (Oct-26); quotes await [BBG] capture",
       "summary": "H126 rev QAR 87bn (-35% YoY), NPAT QAR 15bn (-69%) post-Mar-26 Ras Laffan strike; assets QAR 704bn vs liabilities QAR 184bn. Fitch AA Negative (SCP aa+). $11bn 2031/41/51 bonds."
     }

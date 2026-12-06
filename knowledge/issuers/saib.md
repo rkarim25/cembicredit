@@ -4,14 +4,14 @@ _Page created 30-Nov-26 from `database/issuers/saib.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A- Stable (Fitch) / A3 Stable (Moody's).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
 | 2024A |  |  | 14.19 | 19.71 |  |
-| 2025A |  |  |  | 19.3 |  |
+| 2025A |  |  | 14.31 | 19.32 | 0.95 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=saib) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/saib.json)
 <!-- auto-data-end -->

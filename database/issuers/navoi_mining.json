@@ -260,8 +260,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -274,8 +273,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -288,8 +286,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -302,8 +299,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -316,8 +312,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -330,8 +325,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -344,8 +338,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -358,8 +351,7 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -372,8 +364,20 @@
       "net_leverage": 0.55,
       "ebitda": 4561.0,
       "fcf": 1788.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 4561.0,
+      "fcf": 1788.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -408,7 +412,7 @@
   "historical_notes": [
     {
       "date": "2026-11-24",
-      "title": "Navoi Mining & Metallurgical Company (NMMC) — Verified Filings & Credit Profile",
+      "title": "Navoi Mining & Metallurgical Company (NMMC) \u2014 Verified Filings & Credit Profile",
       "source": "financials built 24-Nov-26 from NMMC FY2024/FY2025 audited IFRS & H1 2026 filings; quotes await [BBG] capture",
       "summary": "H126 rev $7.07bn (+50% YoY), Adj EBITDA $4.89bn (69.2% margin), net debt/EBITDA 0.3x. $1.5bn Eurobonds (2028/2030/2031); Fitch BB Positive (SCP bb+)."
     }

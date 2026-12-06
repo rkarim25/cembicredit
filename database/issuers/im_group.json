@@ -111,7 +111,7 @@
       "ownership_governance": "Rated B / B- (Capped by Kenya Sovereign); disclosures sourced from I&M Group H125, H126 & Q3/9M 2026 NSE Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M26 Results: Assets KES 807bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%: Exceptional balance sheet growth with falling credit risk.",
+      "Nov 2026 \u2014 9M26 Results: Assets KES 807bn (+26%), PAT KES 15.78bn (+24.5%), NPL 7.6%: Exceptional balance sheet growth with falling credit risk.",
       "9M26 assets crossed KES 806.95bn (+26% YoY); net loans KES 356.87bn (+18.2%); deposits KES 570.27bn (+25.1%); PAT KES 15.78bn (+24.5% YoY); gross NPL improved to 7.6% (vs 10.4%); CAR ~22%.",
       "2025A: HY25 assets KES 589bn; CAR ~20%; gross NPL ~10.4%."
     ],
@@ -212,8 +212,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -226,8 +225,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -240,8 +238,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B / B- (Capped by Kenya Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

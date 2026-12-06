@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/kapitalbank_uzb.json`. Dated, sou
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+).
 

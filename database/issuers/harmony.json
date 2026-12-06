@@ -16,7 +16,7 @@
     "model_file": "Harmony_Gold_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81cf-9ec1-d8db8f468cb3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Harmony_Gold_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "ZAR",
     "provenance": "Harmony Gold FY26 Audited Results (ended 30-Jun-26), Sep-26 $500m CB & Fitch Filing, read 28-Nov-26"
@@ -26,14 +26,26 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "Harmony Gold Mining Co Ltd FY2025 Form 20-F XBRL (SEC EDGAR)",
-      "revenue": 74000.0,
+      "source": "Harmony Gold Mining Co Ltd FY2025 Form 20-F XBRL (SEC EDGAR, CIK 0001023514), read 06-Dec-26",
+      "revenue": 73896.0,
       "fcf": 11100.0,
       "observations": {
         "notes": "FY25 revenue ~R74.0bn, adjusted FCF ~R11.1bn."
       },
       "net_profit": 14548.0,
-      "cfo": 22647.0
+      "cfo": 22647.0,
+      "calculated_ebitda": 25199.0,
+      "reported_ebitda": 25199.0,
+      "ebitda": 25199.0,
+      "ebitda_margin_pct": 34.1,
+      "cash": 13101.0,
+      "gross_debt": 1953.0,
+      "net_debt": -11148.0,
+      "net_leverage": -0.44,
+      "capex": 11855.0,
+      "cash_interest": 258.0,
+      "tax_expense": 4289.0,
+      "ebitda_reconciliation_comment": "Calculated EBITDA = SEC 20-F Operating Profit (ZAR 20,357m) + D&A (ZAR 4,842m) = ZAR 25,199m."
     },
     {
       "period": "FY26",
@@ -53,9 +65,22 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "Harmony Gold Mining Co Ltd FY2024 Form 20-F XBRL (SEC EDGAR)",
+      "source": "Harmony Gold Mining Co Ltd FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001023514), read 06-Dec-26",
       "net_profit": 8688.0,
-      "cfo": 15650.0
+      "cfo": 15650.0,
+      "revenue": 61379.0,
+      "calculated_ebitda": 16318.0,
+      "reported_ebitda": 16318.0,
+      "ebitda": 16318.0,
+      "ebitda_margin_pct": 26.6,
+      "cash": 4693.0,
+      "gross_debt": 1794.0,
+      "net_debt": -2899.0,
+      "net_leverage": -0.18,
+      "capex": 8398.0,
+      "cash_interest": 507.0,
+      "tax_expense": 2388.0,
+      "ebitda_reconciliation_comment": "Calculated EBITDA = SEC 20-F Operating Profit (ZAR 11,676m) + D&A (ZAR 4,642m) = ZAR 16,318m."
     }
   ],
   "capital_structure_tranches": [
@@ -80,7 +105,7 @@
     "source": "Zero long-term bank debt at 30-Jun-26; $500m 2031 convertible bond placed Sep-26 to fund Eva Copper & MAC/CSA integration."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Overweight / Near-Net-Cash Gold & Copper Producer (BB Stable)",
       "target_price": null,
@@ -105,6 +130,7 @@
       "ownership_governance": "JSE/NYSE listed (HAR / HMY); African Rainbow Minerals strategic ~12% shareholder."
     },
     "recent_drivers": [
+      "SEC 20-F audited reconciliation: FY25 Operating Profit R20.36bn + D&A R4.84bn = R25.20bn EBITDA; FY26 net leverage 0.02x post-$500m 2031 convert.",
       "FY26 (Jun-26): Revenue R99.24bn ($5.88bn, +34%), Adj FCF R17.1bn ($1.01bn, +54%), net debt $52m (0.02x).",
       "Sep-26: Priced $500m guaranteed senior unsecured convertible bond due 2031; Fitch affirmed BB Stable.",
       "FY26: Record FY26 (ended Jun-26): Revenue R99.24bn ($5.88bn, +34% YoY), Adj FCF R17.1bn ($1.01bn, +54% YoY), cash $526.1m (~R8.8bn), total liquidity R17.1bn (~$1.04bn), net debt R852m ($52m), Net Debt/EBITDA 0.02x. Issued $500m 2031 convertible bond in Sep-26."
@@ -187,7 +213,7 @@
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation — FY26 Record Results & Sep-26 $500m Convertible Bond",
+      "title": "Initiation \u2014 FY26 Record Results & Sep-26 $500m Convertible Bond",
       "source": "Harmony Gold FY26 Audited Results (ended 30-Jun-26), Sep-26 $500m CB & Fitch Filing, read 28-Nov-26",
       "summary": "Added Harmony Gold (BB): FY26 FCF $1.01bn, 0.02x net leverage, Sep-26 $500m 2031 CB."
     }
@@ -204,8 +230,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-29",
@@ -218,8 +243,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-30",
@@ -232,8 +256,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-01",
@@ -246,8 +269,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-02",
@@ -260,8 +282,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.18,
+      "ebitda": 16318.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "recovery_analysis": {

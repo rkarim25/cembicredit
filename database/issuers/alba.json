@@ -16,7 +16,7 @@
     "model_file": "Aluminium_Bahrain_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681afbac5df83e4de2a3d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aluminium_Bahrain_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from Alba FY24/FY25 Annual Reports & 9M26 Bahrain Bourse Release; quotes await [BBG]"
@@ -32,7 +32,10 @@
       "net_leverage": 1.17,
       "observations": {
         "notes": "FY24 revenue ~$4.36bn (BHD 1.64bn), net profit $490.8m (BHD 184.5m), net debt/EBITDA 1.17x."
-      }
+      },
+      "calculated_ebitda": 939.0,
+      "reported_ebitda": 939.0,
+      "ebitda": 939.0
     },
     {
       "period": "2025A",
@@ -44,7 +47,10 @@
       "net_leverage": 0.52,
       "observations": {
         "notes": "FY25 revenue ~$4.56bn (BHD 1.72bn), net profit $581.6m (BHD 218.7m, +18.5% YoY), net debt/EBITDA halved to 0.52x via strong FCF and e-Al Hassalah savings."
-      }
+      },
+      "calculated_ebitda": 1078.0,
+      "reported_ebitda": 1078.0,
+      "ebitda": 1078.0
     },
     {
       "period": "9M26",
@@ -187,7 +193,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Initiation — 9M26 Profit Surge & 0.52x Leverage",
+      "title": "Initiation \u2014 9M26 Profit Surge & 0.52x Leverage",
       "source": "Alba FY24-9M26 Filings",
       "summary": "Initiated Alba: FY25 revenue $4.56bn, net profit $581.6m, net leverage 0.52x; 9M26 net profit $422m (+44.3% YoY)."
     }
@@ -204,8 +210,7 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -218,8 +223,7 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -232,8 +236,7 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -246,8 +249,7 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -260,8 +262,7 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -274,8 +275,20 @@
       "net_leverage": 1.17,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.17,
+      "ebitda": 939.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

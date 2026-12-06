@@ -4,14 +4,14 @@ _Page created 30-Nov-26 from `database/issuers/omv_petrom.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A3 / A- (Aligned with OMV Group) / Romania BBB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 35880.0 |  |  |  |  |  |
-| 2025A | 36592.0 | 6480.0 |  |  |  |  |
+| 2024A | 35880.0 |  |  | -8076.0 |  |  |
+| 2025A | 36592.0 | 6480.0 |  | -5176.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=omv_petrom) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/omv_petrom.json)

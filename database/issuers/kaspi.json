@@ -16,7 +16,7 @@
     "model_file": "Kaspi_kz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-814a-87de-d589e71215cc",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kaspi_kz_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "JSC Kaspi.kz FY2025 Form 20-F XBRL & Q3-26 6-K Comparative BS/Notes (SEC EDGAR)",
+      "source": "JSC Kaspi.kz FY2025 Form 20-F XBRL (SEC EDGAR, CIK 0001985487), read 06-Dec-26",
       "assets": 11081748.0,
       "equity": 2601577.0,
       "net_profit": 1067707.0,
@@ -39,7 +39,14 @@
       "loans": 7172162.0,
       "deposits": 7531286.0,
       "npl_pct": 9.32,
-      "ldr_pct": 95.2
+      "ldr_pct": 95.2,
+      "calculated_ebitda": 1410170.0,
+      "ebitda": 1410170.0,
+      "cash": 903143.0,
+      "gross_debt": 331992.0,
+      "cfo": 673611.0,
+      "tax_expense": 260908.0,
+      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,331,918m) + D&A (KZT 78,252m) = KZT 1,410,170m; Gross debt = DebtSecurities issued (includes $650m 6.25% 2030 Eurobond)."
     },
     {
       "period": "9M26",
@@ -50,7 +57,7 @@
       "cfo": 1240000.0,
       "net_profit": 791780.0,
       "observations": {
-        "notes": "9M26 revenue KZT 3.31tn (vs 2.90tn 9M25), net income KZT 791.8bn (flat YoY vs 790.7bn reflecting Hepsiburada/Türkiye expansion investment), net operating cash flow KZT 1.24tn; gross NPLs KZT 533.4bn (74% coverage)."
+        "notes": "9M26 revenue KZT 3.31tn (vs 2.90tn 9M25), net income KZT 791.8bn (flat YoY vs 790.7bn reflecting Hepsiburada/T\u00fcrkiye expansion investment), net operating cash flow KZT 1.24tn; gross NPLs KZT 533.4bn (74% coverage)."
       },
       "nii": 599416.0,
       "provisions": 161078.0,
@@ -65,10 +72,17 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "JSC Kaspi.kz FY2024 Form 20-F XBRL (SEC EDGAR)",
+      "source": "JSC Kaspi.kz FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001985487), read 06-Dec-26",
       "revenue": 2532156.0,
       "net_profit": 1056834.0,
-      "deposits": 6561950.0
+      "deposits": 6561950.0,
+      "calculated_ebitda": 1311123.0,
+      "ebitda": 1311123.0,
+      "cash": 619470.0,
+      "gross_debt": 51050.0,
+      "cfo": 581892.0,
+      "tax_expense": 218060.0,
+      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,282,289m) + D&A (KZT 28,834m) = KZT 1,311,123m; Gross debt = DebtSecurities issued (excluding customer deposits)."
     }
   ],
   "capital_structure_tranches": [
@@ -97,14 +111,14 @@
     "source": "5Y USD Senior Unsecured Eurobond (funding diversified beyond local KZT Super App retail/merchant deposits)."
   },
   "credit_view": {
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Overweight / High-Margin IG Kazakhstan Super-App Cash Machine (BBB-/Baa3)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep KZT 2.60tn equity and retail deposit funding keep corporate leverage negligible."
+      "summary": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing T\u00fcrkiye (Hepsiburada/Hepsi Bank) integration investments. Deep KZT 2.60tn equity and retail deposit funding keep corporate leverage negligible."
     },
     "positives": [
       "Exceptional cash generation: 9M26 net operating cash flow KZT 1.24tn and net margin ~24% (NPAT KZT 791.8bn on KZT 3.31tn revenue).",
@@ -118,19 +132,20 @@
     ],
     "background": {
       "business_overview": "Kazakhstan's dominant Super App ecosystem (Nasdaq: KSPI / KASE) integrating Payments, Marketplace, and Fintech (Kaspi Bank).",
-      "asset_perimeter": "Kaspi Bank, Kaspi Pay, Kaspi Marketplace in Kazakhstan plus controlling stake in Hepsiburada (Türkiye).",
+      "asset_perimeter": "Kaspi Bank, Kaspi Pay, Kaspi Marketplace in Kazakhstan plus controlling stake in Hepsiburada (T\u00fcrkiye).",
       "ownership_governance": "Nasdaq-listed (KSPI); founders Vyacheslav Kim & Mikheil Lomtadze + Baring Vostok institutional base."
     },
     "recent_drivers": [
+      "SEC 20-F audited reconciliation: FY25 DebtSecurities KZT 332.0bn (incl. $650m 2030 Eurobond) vs Cash KZT 903.1bn; PBT + D&A KZT 1,410.2bn.",
       "9M26 (Nasdaq/KASE): Revenue KZT 3.31tn (vs 2.90tn), NPAT KZT 791.8bn, net operating cash flow KZT 1.24tn, gross NPLs KZT 533.4bn (74% coverage).",
-      "2025-2026: FY25 assets KZT 11.08tn, equity KZT 2.60tn, NPAT KZT 1.068tn; integration of Hepsiburada Türkiye.",
-      "9M26 revenue KZT 3.31tn (vs 2.90tn 9M25), net income KZT 791.8bn (flat YoY vs 790.7bn reflecting Hepsiburada/Türkiye expansion investment), net operating cash flow KZT 1.24tn; gross NPLs KZT 533.4bn (74% coverage)."
+      "2025-2026: FY25 assets KZT 11.08tn, equity KZT 2.60tn, NPAT KZT 1.068tn; integration of Hepsiburada T\u00fcrkiye.",
+      "9M26 revenue KZT 3.31tn (vs 2.90tn 9M25), net income KZT 791.8bn (flat YoY vs 790.7bn reflecting Hepsiburada/T\u00fcrkiye expansion investment), net operating cash flow KZT 1.24tn; gross NPLs KZT 533.4bn (74% coverage)."
     ],
     "catalysts": [
       {
         "date": "Feb 2027",
-        "event": "FY2026 Audited 20-F & Hepsiburada Türkiye Breakeven Trajectory",
-        "impact": "Tests consolidated margin drag from Türkiye and Kazakhstan fintech growth."
+        "event": "FY2026 Audited 20-F & Hepsiburada T\u00fcrkiye Breakeven Trajectory",
+        "impact": "Tests consolidated margin drag from T\u00fcrkiye and Kazakhstan fintech growth."
       },
       {
         "date": "2027-03-10",
@@ -140,7 +155,7 @@
     ],
     "management_questions": [
       {
-        "question": "Detail 2027 capital injection and breakeven timeline for Hepsiburada / Hepsi Bank in Türkiye.",
+        "question": "Detail 2027 capital injection and breakeven timeline for Hepsiburada / Hepsi Bank in T\u00fcrkiye.",
         "focus_area": "M&A Execution",
         "relevance": "Flattened 9M26 consolidated NPAT growth."
       },
@@ -158,7 +173,7 @@
   },
   "management_questions": [
     {
-      "question": "Detail 2027 capital injection and breakeven timeline for Hepsiburada / Hepsi Bank in Türkiye.",
+      "question": "Detail 2027 capital injection and breakeven timeline for Hepsiburada / Hepsi Bank in T\u00fcrkiye.",
       "focus_area": "M&A Execution",
       "relevance": "Flattened 9M26 consolidated NPAT growth."
     },
@@ -194,8 +209,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-24",
@@ -208,8 +222,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -222,8 +235,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -236,8 +248,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -250,8 +261,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -264,8 +274,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -278,8 +287,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -292,8 +300,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -306,8 +313,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -320,8 +326,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1311123.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -331,7 +349,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": "IG Fintech (KZT 1.24tn 9M26 CFO)",
     "restructuring_framework": "Kazakhstan / English Law",
-    "thesis": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep KZT 2.60tn equity and retail deposit funding keep corporate leverage negligible. Structural recovery anchored by Kazakhstan technology asset perimeter and KSPI 5Y Senior Unsecured USD Notes seniority."
+    "thesis": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing T\u00fcrkiye (Hepsiburada/Hepsi Bank) integration investments. Deep KZT 2.60tn equity and retail deposit funding keep corporate leverage negligible. Structural recovery anchored by Kazakhstan technology asset perimeter and KSPI 5Y Senior Unsecured USD Notes seniority."
   },
   "management_guidance_tracker": [
     {
@@ -339,13 +357,13 @@
       "management_target": "Preserve debt-service coverage and manage refinancing wall",
       "current_runrate": "See latest filing",
       "tracking_status": "On Track",
-      "variance_analysis": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/He",
+      "variance_analysis": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing T\u00fcrkiye (Hepsiburada/He",
       "last_guided_source": "JSC Kaspi.kz 9M 2026 Financial Results (Nasdaq / StockTitan), read 23-Nov-26",
       "last_verified_period": "9M26"
     },
     {
-      "guidance_metric": "Key Milestone: FY2026 Audited 20-F & Hepsiburada Türkiye Breakeven Trajectory",
-      "management_target": "Tests consolidated margin drag from Türkiye and Kazakhstan fintech growth.",
+      "guidance_metric": "Key Milestone: FY2026 Audited 20-F & Hepsiburada T\u00fcrkiye Breakeven Trajectory",
+      "management_target": "Tests consolidated margin drag from T\u00fcrkiye and Kazakhstan fintech growth.",
       "current_runrate": "Scheduled Feb 2027",
       "tracking_status": "On Track",
       "variance_analysis": "9M26 (Nasdaq/KASE): Revenue KZT 3.31tn (vs 2.90tn), NPAT KZT 791.8bn, net operating cash flow KZT 1.24tn, gross NPLs KZT 533.4bn (74% coverage).",
@@ -364,7 +382,7 @@
   "historical_notes": [
     {
       "date": "2026-11-23",
-      "title": "Joint Stock Company Kaspi.kz — Verified Filings & Credit Profile",
+      "title": "Joint Stock Company Kaspi.kz \u2014 Verified Filings & Credit Profile",
       "source": "financials built 23-Nov-26 from Kaspi.kz FY2025 audited & 9M 2026 Nasdaq/KASE filings (Nov-26); quotes await [BBG] capture",
       "summary": "FY25 assets KZT 11.08tn, equity KZT 2.60tn, NPAT KZT 1,068bn. 9M26 rev KZT 3.31tn, NPAT KZT 791.8bn, OCF KZT 1.24tn, gross NPLs KZT 533.4bn (74% cov). Fitch BBB- / Moody's Baa3."
     }

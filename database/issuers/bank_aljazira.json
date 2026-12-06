@@ -108,7 +108,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Bank AlJazira grew 9M26 net profit +15.4% YoY to SAR 1,319.4m as financing rose +14.4% to SAR 123.37bn and NPLs improved below 1% to 0.96% (28 bps CoR). Active capital management—calling its $500m 3.95% AT1 in Jun-26 and issuing fresh Tier 1 sukuk—supports a 19.3% CAR."
+      "summary": "Bank AlJazira grew 9M26 net profit +15.4% YoY to SAR 1,319.4m as financing rose +14.4% to SAR 123.37bn and NPLs improved below 1% to 0.96% (28 bps CoR). Active capital management\u2014calling its $500m 3.95% AT1 in Jun-26 and issuing fresh Tier 1 sukuk\u2014supports a 19.3% CAR."
     },
     "positives": [
       "Clean asset quality with 9M26 NPL ratio down to 0.96% and cost of risk 28 bps.",
@@ -226,8 +226,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

@@ -4,15 +4,16 @@ _Page created 08-Oct-26 from `database/issuers/golar.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- GLNG 7.50% Oct 2030 ($500m, USG4023LAD31) / Dec 2031 ($500m, USG4023LAE14): price 99.5, YTM 7.85%, spread 420bp (as of 2026-12-01).
+- GLNG 7.50% Oct 2030 ($500m, USG4023LAD31) / Dec 2031 ($500m, USG4023LAE14): price 99.5, YTM 7.85%, spread 420bp (as of 2026-12-02).
 - Rating as recorded: B+ (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 260.4 | 240.5 |  |  |  |  |
-| 2025A | 393.5 | 264.6 |  | 1530.0 | 5.78 |  |
+| 2023A | 298.0 | 356.0 | -158.0 |  |  | 35.6 |
+| 2024A | 260.4 | 240.5 | -80.0 |  |  | 34.4 |
+| 2025A | 393.5 | 264.6 |  | 1653.8 | 6.25 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=golar) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/golar.json)

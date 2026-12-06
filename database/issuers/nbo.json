@@ -16,7 +16,7 @@
     "model_file": "NBO_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-81a9-b15d-e43335197a3b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBO_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-06",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "OMR",
     "provenance": "NBO FY24 Annual Report, Nov-25 AT1 Prospectus & 9M 2026 MSX Filings, read 2026-11-30; quotes await [BBG]"
@@ -109,7 +109,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Constructive / Rising-Star Omani Bank Beneficiary (Ba1/BB+)",
       "target_price": null,
@@ -134,8 +134,9 @@
       "ownership_governance": "Rated Ba1 Stable (Moody's) / BB+ Positive (Fitch); disclosures sourced from NBO FY24 Annual Report, Nov-25 AT1 Prospectus & 9M 2026 MSX Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 Results: PAT OMR 57.58m (+11.2% YoY), Assets OMR 6.07bn: Strong balance sheet expansion (+12.9% YoY) funded by +9.5% deposit growth.",
-      "Nov 2025 — $450m 6.625% AT1 Issuance (XS3215636435): Refinanced legacy AT1 and locked in perpetual call structure to Nov-2030.",
+      "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
+      "Oct 2026 \u2014 9M26 Results: PAT OMR 57.58m (+11.2% YoY), Assets OMR 6.07bn: Strong balance sheet expansion (+12.9% YoY) funded by +9.5% deposit growth.",
+      "Nov 2025 \u2014 $450m 6.625% AT1 Issuance (XS3215636435): Refinanced legacy AT1 and locked in perpetual call structure to Nov-2030.",
       "9M26 net profit OMR 57.58m (+11.2% YoY vs OMR 51.77m); assets OMR 6,072m (+12.9% YoY); deposits OMR 4,459m (+9.5% YoY); equity OMR 928m (incl. OMR 283m AT1)."
     ],
     "catalysts": [
@@ -208,6 +209,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "Oman Fitch Outlook Revised to Positive (04-Dec-26)",
+      "source": "Fitch Ratings (04-Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Fitch affirmed Oman at 'BBB-' and revised the outlook to Positive from Stable on fiscal prudence and declining sovereign debt (29.9% of GDP in 2026), reinforcing sovereign-support ceilings and tightening spread potential across Omani GREs and banks."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: National Bank of Oman (FY24-9M26 & $450m AT1)",
       "source": "NBO FY24 Annual Report, Nov-25 AT1 Prospectus & 9M 2026 MSX Filings, read 2026-11-30; quotes await [BBG]",
@@ -235,8 +243,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -249,8 +256,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -263,8 +269,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

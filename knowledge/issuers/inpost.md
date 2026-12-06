@@ -4,13 +4,13 @@ _Page created 29-Nov-26 from `database/issuers/inpost.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ Stable (Fitch) / BB (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 10920.0 | 3600.0 | 1000.0 | 6840.0 | 1.9 | 6.5 |
+| 2024A | 10920.0 | 3600.0 | 900.0 | 6840.0 | 1.9 | 6.5 |
 | 2025A | 14710.0 | 4100.0 |  | 10250.0 | 2.5 | 5.5 |
 _USD m unless the record says otherwise; audited years only._
 

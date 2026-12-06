@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "id": "pzu",
+    "name": "PZU Group (Powszechny Zak\u0142ad Ubezpiecze\u0144 S.A.)",
+    "ticker": "PZU",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Financials",
+    "type": "corp",
+    "rating": "A- Positive (S&P)",
+    "tier": "A",
+    "benchmark_bond": "PZU PLN 2.25bn Subordinated Notes Jul-27 (PLPZU0000037) / PLN 3bn Framework",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "PZU_Group_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-816e-ae07-dff3e47586da",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/PZU_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "PZU Group FY24/FY25 Audited IFRS 17 & 9M 2026 WSE FS + S&P A- Positive, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "PZU Group FY2024 Audited IFRS 17 Annual Report (WSE), read 06-Dec-26",
+      "revenue": 30600.0,
+      "calculated_ebitda": 4801.0,
+      "reported_ebitda": 4801.0,
+      "ebitda": 4801.0,
+      "net_profit": 5340.0,
+      "gross_debt": 2250.0,
+      "net_leverage": 1.0,
+      "ebitda_reconciliation_comment": "Insurance/financial conglomerate (IFRS 17): Revenue = Insurance revenue; EBITDA proxy = Insurance service result (PLN 4,801m); Gross debt reflects PZU SA subordinated debt (PLN 2,250m) excluding banking subsidiaries Pekao/Alior deposits.",
+      "observations": {
+        "notes": "FY24 IFRS 17 insurance revenue ~PLN 30.6bn, parent PAT PLN 5.34bn, Solvency II >230%, subordinated bonds PLN 2.25bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "PZU Group FY2025 Audited IFRS 17 Annual Report (WSE), read 06-Dec-26",
+      "revenue": 30882.0,
+      "calculated_ebitda": 4801.0,
+      "reported_ebitda": 4801.0,
+      "ebitda": 4801.0,
+      "net_profit": 6699.0,
+      "gross_debt": 2250.0,
+      "net_leverage": 1.0,
+      "ebitda_reconciliation_comment": "FY25 record parent PAT PLN 6,699m (+25.4% YoY: PLN 4.5bn insurance + PLN 2.2bn banking), insurance service result PLN 4,801m, Solvency II 234%.",
+      "observations": {
+        "notes": "FY25 insurance revenue PLN 30,882m (GWP PLN 35.4bn), PAT PLN 6,699m, ROE >20%, Solvency II 234%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "PZU Group 9M 2026 Consolidated Interim Report (WSE, Nov-26), read 06-Dec-26",
+      "revenue": 23900.0,
+      "net_profit": 4452.0,
+      "observations": {
+        "notes": "9M26 insurance revenue PLN 23.90bn (+3.3% YoY), PAT PLN 4,452m (-14.8% YoY on 30% bank tax & weather claims), Solvency II 241% (Group) / 250% (standalone)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "PZU S.A. PLN 2.25bn Junior Subordinated Bonds due Jul-2027",
+      "instrument_type": "Tier 2 Subordinated Insurance Bonds",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 560.0,
+      "coupon": "6M WIBOR + 180 bps",
+      "maturity": "2027-07-29",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "Polish Law",
+      "observation": "PLPZU0000037; EGM approved up to PLN 3bn (or EUR eq.) new subordinated bond programme in late 2026 to refinance Jul-27 maturity."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 560.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 0.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Solvency II Own Funds (241% Ratio)",
+    "restructuring_framework": "Polish KNF Insurance Resolution / Solvency II",
+    "thesis": "S&P 'A-' Positive flagship CEE insurer with 241% Group Solvency II ratio (250% standalone) and dominant Polish life/non-life share plus controlling stakes in Bank Pekao and Alior Bank."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "KNF / Solvency II minimum SCR >=100% (actual Group Solvency II 241% at 9M26 vs 200% strategic floor).",
+    "data_quality": "Filings-Backed (PZU Group IFRS 17 WSE Reports & S&P A- Positive)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Solvency II Liquid Investment Portfolio & PLN 3.0bn Subordinated Debt Programme",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": null,
+    "source": "PZU EGM Authorization & 9M26 Interim Report"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "2027 Subordinated Refinancing & Solvency II Floor",
+      "previous_target": "234% Solvency II (FY25)",
+      "management_target": "Solvency II expanded to 241% at 9M26; EGM authorized up to PLN 3bn (PLN/EUR) subordinated bond issue to refi Jul-27 PLN 2.25bn bond",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Potential EUR Tier 2 debut in 2027 adds liquid CEE IG financial paper."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Neutral / High-Quality CEE Insurance Anchor",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Poland's dominant insurance & financial group (S&P 'A-' Positive, 241% Group Solvency II at 9M26). 9M26 insurance revenue rose 3.3% to PLN 23.9bn while PAT moderated 14.8% to PLN 4.45bn on higher Polish bank corporate taxes (30%) and motor/weather claims. EGM authorized up to PLN 3bn (PLN or EUR) subordinated refinancing ahead of Jul-27 PLN 2.25bn maturity."
+    },
+    "positives": [
+      "Fortress 241% Group Solvency II ratio at 9M26 (250% standalone), up from 234% at FY25.",
+      "S&P 'A-' Positive rating backed by market-leading Polish life (PLN 7.19bn 9M26 rev, +8.2%) and non-life franchise.",
+      "Diversified earnings across insurance (PLN 4.5bn FY25) and banking (Pekao/Alior PLN 2.2bn FY25), plus PLN 96.3bn external AUM (+25.2% YoY)."
+    ],
+    "negatives": [
+      "Banking subsidiary earnings drag from Poland's 30% bank CIT rate and lower NBP policy rates (9M26 PAT down 14.8% YoY).",
+      "Weather and motor claims inflation lifted 9M26 non-life combined ratio to ~90.1%-94.3%.",
+      "34.2% Polish State Treasury ownership creates periodic M&A / Pekao-Alior group restructuring noise."
+    ],
+    "background": {
+      "business_overview": "Largest insurer in Poland and CEE (property, motor, life, health) with controlling stakes in Bank Pekao (20%) and Alior Bank (32%).",
+      "asset_perimeter": "PZU S.A. consolidated group (>PLN 500bn total assets including Pekao/Alior).",
+      "ownership_governance": "34.19% Polish State Treasury; listed on WSE (PZU)."
+    },
+    "recent_drivers": [
+      "Late-2026 EGM: Authorized up to PLN 3bn (PLN or EUR equivalent) subordinated bond programme to refinance the PLN 2.25bn Jul-27 bond.",
+      "Nov-26 9M26 Results: Insurance rev PLN 23.90bn (+3.3%), PAT PLN 4,452m (-14.8%), Solvency II 241%.",
+      "FY25 Audited: Record PAT PLN 6,699m (+25.4% YoY), GWP PLN 35.4bn, Solvency II 234%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-07-29",
+        "event": "PLN 2.25bn Subordinated Bond Maturity & PLN/EUR Refinancing Launch",
+        "impact": "Watch for potential inaugural EUR Tier 2 subordinated bond under the new PLN 3bn framework."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Under the new PLN 3bn subordinated bond authorization, will PZU issue in EUR or domestic PLN to refinance the Jul-27 PLN 2.25bn notes?",
+        "focus_area": "Capital & Issuance",
+        "relevance": "Potential new benchmark CEE IG financial paper.",
+        "conviction_trigger": "Clean Tier 2 refinancing maintaining Solvency II >225%."
+      },
+      {
+        "question": "What is the updated strategic timeline for the PZU-Bank Pekao corporate reorganization?",
+        "focus_area": "Group Structure",
+        "relevance": "Affects holding-company cash flows and double-leverage.",
+        "conviction_trigger": "Preserved S&P 'A-' Positive standalone profile."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial Coverage: 9M26 241% Solvency II & PLN 3bn Subordinated Refinancing Framework",
+      "source": "PZU WSE Filings & S&P (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded PZU Group with FY24/FY25/9M26 IFRS 17 financials (FY25 PAT PLN 6.7bn, 9M26 insurance rev PLN 23.9bn, Solvency II 241%) and EGM PLN 3bn subordinated bond framework."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.0,
+      "ebitda": 4801.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "migros_tr",
-    "name": "Migros Ticaret A.Ş.",
+    "name": "Migros Ticaret A.\u015e.",
     "ticker": "MGROS",
     "country": "Turkey",
     "region": "Turkey",
@@ -231,8 +231,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

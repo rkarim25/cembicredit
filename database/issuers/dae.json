@@ -217,7 +217,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Initiation — 9M26 Results & $9bn MAF Acquisition",
+      "title": "Initiation \u2014 9M26 Results & $9bn MAF Acquisition",
       "source": "DAE FY24-FY25 / 9M26 Reports",
       "summary": "Added DAE (Baa2/BBB): 9M26 revenue $1.45bn, net debt $16.75bn (2.60x D/E), $5.6bn liquidity post-MAF."
     }
@@ -234,8 +234,7 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -248,8 +247,7 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -262,8 +260,7 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -276,8 +273,7 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -290,8 +286,7 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -304,8 +299,20 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1272.7,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

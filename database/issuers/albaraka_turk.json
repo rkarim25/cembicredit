@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "id": "albaraka_turk",
+    "name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "ticker": "ALBRK",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B+ Stable (Fitch Jan-26) / BB (IIRA)",
+    "tier": "B",
+    "benchmark_bond": "Albaraka Turk Participation Banking / Sukuk Curve",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Albaraka_Turk_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-81f1-b39a-fd0e4009c584",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Albaraka_Turk_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "TRY",
+    "provenance": "Albaraka Turk FY24/FY25 Audited & 9M 2026 BRSA KAP Filings + Fitch Jan-26, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Albaraka Turk FY2024 Audited BRSA Financial Statements (KAP), read 06-Dec-26",
+      "assets": 307300.0,
+      "loans": 148500.0,
+      "deposits": 205000.0,
+      "net_profit": 4300.0,
+      "npl_pct": 1.36,
+      "observations": {
+        "notes": "FY24 assets TRY 307.3bn (+33% YoY), cash financing TRY 148.5bn, funds collected TRY 205.0bn, unconsolidated PAT TRY 4.3bn, NPL 1.36%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Albaraka Turk FY2025 Audited BRSA Financial Statements (KAP), read 06-Dec-26",
+      "assets": 471000.0,
+      "loans": 237000.0,
+      "deposits": 278000.0,
+      "net_profit": 15000.0,
+      "car_pct": 21.2,
+      "npl_pct": 1.7,
+      "observations": {
+        "notes": "FY25 assets TRY 471bn (+51% YoY), funded credits TRY 237bn, deposits TRY 278bn (+36% YoY), PAT TRY 15.0bn, CAR 21.2%, NPL 1.70%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Albaraka Turk 9M 2026 BRSA Results Release (KAP, Nov-26), read 06-Dec-26",
+      "assets": 589000.0,
+      "deposits": 392000.0,
+      "net_profit": 5800.0,
+      "car_pct": 17.6,
+      "npl_pct": 2.2,
+      "observations": {
+        "notes": "9M26 assets TRY 589bn, funds collected TRY 392bn (+41% YTD), cash+non-cash support TRY 398.6bn, PAT TRY 5.8bn, CAR 17.6%, NPL 2.20%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Albaraka Turk Domestic Sukuk & Wakala/Murabaha Funding Facilities",
+      "instrument_type": "Islamic Sukuk & Syndicated Murabaha",
+      "currency": "TRY",
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "TLREF / Murabaha benchmark",
+      "maturity": "2027-2029",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish / English Law",
+      "observation": "Prior $250m Tier 2 sukuk matured Nov-2025; CAR remains healthy at 17.6% at 9M26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "BRSA minimum total CAR 12.0% (actual 17.6% at 9M26; 21.2% FY25).",
+    "liquidity_coverage_covenant": "BRSA LCR >=100% total / >=80% FX.",
+    "data_quality": "Filings-Backed (Albaraka Turk BRSA KAP & Fitch Jan-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Albaraka Turk Syndicated Murabaha & Sukuk Funding Programme",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Albaraka Turk KAP Disclosures ($250m Tier 2 sukuk redeemed Nov-25)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capital Adequacy & Deposit Growth",
+      "previous_target": "FY25 CAR 21.2%, NPL 1.70%",
+      "management_target": "9M26 deposits +41% YTD to TRY 392bn; CAR 17.6% post-Nov-25 $250m Tier 2 redemption; NPL 2.2% below sector average",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Fitch upgraded IDR to B+ Stable in Jan-26; watch 2026-27 asset quality normalization."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Neutral / High-Beta Turkish Participation Bank",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Turkey's pioneer participation bank (Fitch B+ Stable, Jan-26 upgrade) majority-owned by Albaraka Group (Bahrain). 9M26 assets reached TRY 589bn with 17.6% CAR and 2.2% NPL ratio after redeeming its $250m Tier 2 sukuk in Nov-25."
+    },
+    "positives": [
+      "Fitch upgraded Long-Term IDR to 'B+' Stable in Jan-26 reflecting Turkey macro stabilization & improved FX reserves.",
+      "Strong 9M26 deposit/funds collected growth (+41% YTD to TRY 392bn) with high special current account share.",
+      "Solid 17.6% CAR at 9M26 even after retiring the $250m Tier 2 sukuk at Nov-25 maturity.",
+      "NPL ratio of 2.2% at 9M26 remains manageable and below Turkish sector peer averages."
+    ],
+    "negatives": [
+      "9M26 PAT declined to TRY 5.8bn vs FY25 TRY 15.0bn (which included free-provision reversals and one-offs).",
+      "High SME/commercial financing concentration exposes asset quality to elevated Turkish policy rates.",
+      "Smaller franchise scale (~1-2% Turkish banking share) compared to Vakif Katilim or Kuveyt Turk."
+    ],
+    "background": {
+      "business_overview": "Turkey's first Islamic (participation) bank focusing on SME corporate Murabaha/leasing financing and retail current/participation accounts.",
+      "asset_perimeter": "Consolidated Albaraka Turk Katilim Bankasi A.S. (BIST: ALBRK).",
+      "ownership_governance": "Albaraka Group B.S.C. (~45%) and Islamic Development Bank (~7.8%) are core strategic shareholders."
+    },
+    "recent_drivers": [
+      "9M26 Results: Assets TRY 589bn, deposits TRY 392bn (+41% YTD), PAT TRY 5.8bn, CAR 17.6%, NPL 2.2%.",
+      "Jan-26 Rating Action: Fitch upgraded LT FC/LC IDRs to 'B+' Stable.",
+      "Nov-25 Maturity: Redeemed USD 250m Tier 2 hybrid sukuk on 30-Nov-25."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-20",
+        "event": "FY2026 Audited BRSA Financials",
+        "impact": "Tests core net profit margin as TCMB rate-cut cycle progresses and NPL seasoning unfolds."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Does Albaraka Turk plan a benchmark USD senior or Tier 2 sukuk issuance in 2027 to replenish Tier 2 buffers?",
+        "focus_area": "Capital & Supply",
+        "relevance": "Determines external market re-entry and CAR buffer above 17%.",
+        "conviction_trigger": "Benchmark Tier 2 sukuk restoring CAR >19%."
+      },
+      {
+        "question": "How much of the 9M26 NPL uptick (1.7% -> 2.2%) stems from SME/textile vs real estate portfolios?",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests credit cost run-rate into 2027.",
+        "conviction_trigger": "NPL stabilization <2.5% with >70% Stage 3 coverage."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial Coverage: 9M26 BRSA Financials & Fitch B+ Stable Upgrade",
+      "source": "Albaraka Turk KAP & Fitch (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Albaraka Turk with 2024A/2025A/9M26 BRSA metrics (9M26 assets TRY 589bn, CAR 17.6%, NPL 2.2%) and Fitch 'B+' Stable upgrade context."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B+ Stable (Fitch Jan-26) / BB (IIRA)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

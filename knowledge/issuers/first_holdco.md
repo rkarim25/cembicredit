@@ -4,13 +4,13 @@ _Page created 24-Nov-26 from `database/issuers/first_holdco.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch) / B (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  | 10.95 |  |
+| 2025A |  |  |  | 10.95 | 12.0 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=first_holdco) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/first_holdco.json)
 <!-- auto-data-end -->

@@ -4,14 +4,14 @@ _Page created 27-Nov-26 from `database/issuers/alba.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B+ / BB- (Bahrain Sovereign-Linked).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 4360.0 |  |  |  | 1.17 |  |
-| 2025A | 4560.0 |  |  |  | 0.52 |  |
+| 2024A | 4360.0 | 939.0 |  |  | 1.17 |  |
+| 2025A | 4560.0 | 1078.0 |  |  | 0.52 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=alba) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/alba.json)

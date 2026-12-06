@@ -140,7 +140,7 @@
     },
     "recent_drivers": [
       "H1 2026 Results: Revenue GEL 314.7m (+5.7% YoY), Adj. EBITDA GEL 205.9m (+6.7% YoY, 65.4% margin), Net Profit GEL 112.8m.",
-      "Oct 2026 — $400m 7.50% 2030 Bond Named CEE/CIS HY Deal of the Year: Reopened Georgian corporate Eurobond market and pushed maturity wall to 2030.",
+      "Oct 2026 \u2014 $400m 7.50% 2030 Bond Named CEE/CIS HY Deal of the Year: Reopened Georgian corporate Eurobond market and pushed maturity wall to 2030.",
       "H126 total rev GEL 314.7m (vs GEL 297.6m H125; mobile GEL 170.9m, broadband GEL 80.1m, pay-TV GEL 32.0m); Adj. EBITDA GEL 205.9m (65.4% margin vs GEL 193.0m H125); net profit GEL 112.8m."
     ],
     "catalysts": [
@@ -247,8 +247,7 @@
       "net_leverage": 1.11,
       "ebitda": 370.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -261,8 +260,7 @@
       "net_leverage": 1.11,
       "ebitda": 370.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -275,8 +273,20 @@
       "net_leverage": 1.11,
       "ebitda": 370.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.11,
+      "ebitda": 370.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

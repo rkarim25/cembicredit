@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/romgaz.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ROMGAZ 4.75% Oct 2029 (€500m, XS2914558593): price 98.5, YTM 5.75%, spread 170bp (as of 2026-11-26).
+- ROMGAZ 4.75% Oct 2029 (€500m, XS2914558593): price 98.5, YTM 5.75%, spread 170bp (as of 2026-12-06).
 - Rating as recorded: BBB- Stable (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 7929.4 | 4243.0 |  |  |  |  |
-| 2025A | 8025.6 | 4401.0 |  |  |  |  |
+| 2025A | 8025.6 | 4401.0 |  | -564.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=romgaz) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/romgaz.json)

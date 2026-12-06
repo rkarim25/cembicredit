@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "sasa",
-    "name": "SASA Polyester Sanayi A.Ş.",
+    "name": "SASA Polyester Sanayi A.\u015e.",
     "ticker": "SASA",
     "country": "Turkey",
     "region": "Turkey",
@@ -16,7 +16,7 @@
     "model_file": "SASA_Polyester_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-810a-bdb0-d07af35546c4",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SASA_Polyester_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-06",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "TRY",
     "provenance": "SASA FY25 Audited KAP IAS 29 Statements, Jan-26 Convertible Bond & 9M26 Deleveraging Disclosures, read 2026-12-01; quotes await [BBG]"
@@ -27,7 +27,7 @@
       "is_audited": true,
       "currency": "TRY",
       "source": "SASA FY25 Audited KAP IAS 29 Report",
-      "revenue": 53119.0,
+      "revenue": 53120.0,
       "calculated_ebitda": 7463.0,
       "reported_ebitda": 7463.0,
       "ebitda": 7463.0,
@@ -44,7 +44,15 @@
       "source": "SASA 9M 2026 KAP & Investor Disclosures (Fitch/S&P B-)",
       "net_debt": 132300.0,
       "net_leverage": 8.7,
-      "observations": "9M26 net debt TRY 132.3bn, but LTM EBITDA recovery post-PTA/polymerization ramp & EUR 115.9m Mar-26 convertible equity conversion cut Net Debt/EBITDA from 16.2x to ~8.7x; EUR 415m 4.75% Jan-31 convertible issued Jan-26 (EUR 299.1m active after Mar-26 conversion)."
+      "observations": "9M26 net debt TRY 132.3bn, but LTM EBITDA recovery post-PTA/polymerization ramp & EUR 115.9m Mar-26 convertible equity conversion cut Net Debt/EBITDA from 16.2x to ~8.7x; EUR 415m 4.75% Jan-31 convertible issued Jan-26 (EUR 299.1m active after Mar-26 conversion).",
+      "revenue": 66340.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "SASA Polyester FY2024 Audited TMS 29 Results (KAP), read 06-Dec-26",
+      "revenue": 63590.0
     }
   ],
   "capital_structure_tranches": [
@@ -84,7 +92,7 @@
   "covenant_analysis": {
     "debt_incurrence_covenant": "Bank/ECA project DSCR and leverage step-downs as Adana PTA plant ramps",
     "restricted_payments_covenant": "Dividend restrictions during deleveraging phase",
-    "change_of_control_put": "Erdemoğlu Holding majority ownership & convertible CoC adjustments",
+    "change_of_control_put": "Erdemo\u011flu Holding majority ownership & convertible CoC adjustments",
     "negative_pledge": "Senior unsecured convertible negative pledge (subordinated to ECA-secured assets)"
   },
   "rcf_facility_liquidity": {
@@ -112,7 +120,7 @@
     "positives": [
       "Deleveraging inflection underway: Net Debt/EBITDA fell from 16.2x (FY25) to ~8.7x (9M26) as PTA capacity ramps.",
       "EUR 115.9m Mar-26 convertible bond equity conversion directly reduced debt (EUR 299.1m remaining).",
-      "Domestic Turkish PTA import-substitution moat backed by anti-dumping tariffs & Erdemoğlu support."
+      "Domestic Turkish PTA import-substitution moat backed by anti-dumping tariffs & Erdemo\u011flu support."
     ],
     "negatives": [
       "Still-elevated TRY 132.3bn net debt (~8.7x leverage) vulnerable to global polyester margin troughs.",
@@ -121,8 +129,8 @@
     ],
     "background": {
       "business_overview": "Turkey's leading producer of polyester staple fibers, filament yarn, PET resin, and PTA.",
-      "asset_perimeter": "Integrated Adana petrochemical complex (new PTA & polymerization lines) + Yumurtalık port site.",
-      "ownership_governance": "Listed on BIST (SASA); majority controlled by Erdemoğlu Holding."
+      "asset_perimeter": "Integrated Adana petrochemical complex (new PTA & polymerization lines) + Yumurtal\u0131k port site.",
+      "ownership_governance": "Listed on BIST (SASA); majority controlled by Erdemo\u011flu Holding."
     },
     "recent_drivers": [
       "2026 Inflection: Issued EUR 415m 4.75% 2031 convertible (EUR 115.9m converted Mar-26); 9M26 Net Debt/EBITDA cut to ~8.7x (from 16.2x FY25).",
@@ -198,7 +206,7 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: SASA Polyester Sanayi A.Ş. (Deleveraging 16.2x->8.7x & EUR Convertible)",
+      "title": "Initial Coverage: SASA Polyester Sanayi A.\u015e. (Deleveraging 16.2x->8.7x & EUR Convertible)",
       "source": "SASA FY25 Audited KAP IAS 29 Statements, Jan-26 Convertible Bond & 9M26 Deleveraging Disclosures, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 lev 16.2x fell to ~8.7x at 9M26 (net debt TRY 132.3bn); issued EUR 415m 4.75% Jan-31 conv (XS3243825851, EUR 115.9m converted Mar-26)."
@@ -224,8 +232,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -238,8 +245,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B- Stable (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

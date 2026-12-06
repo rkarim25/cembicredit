@@ -1,10 +1,10 @@
 {
-  "generated_at": "03-Dec-26",
+  "generated_at": "06-Dec-26",
   "summary": {
-    "improving": 128,
+    "improving": 131,
     "deteriorating": 51,
-    "watch": 20,
-    "total_flagged": 199
+    "watch": 21,
+    "total_flagged": 203
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Issuer carries distressed/default rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
         },
         {
@@ -326,7 +326,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -1033,6 +1033,72 @@
         }
       ]
     },
+    "telkom_sa": {
+      "id": "telkom_sa",
+      "name": "Telkom SA SOC Ltd",
+      "ticker": "TKG",
+      "sector": "Telecommunications",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Positive (S&P) / zaAAA",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-81bc-b47f-f28c9e3b2c9e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 3068.0,
+          "period": "2026A",
+          "source": "Telkom SA SOC Ltd FY2026 Audited Annual Financial Statements (ended 31-Mar-26, JSE), read 06-Dec-26",
+          "explanation": "Generated ZAR 3,068.0m of positive free cash flow in 2026A (25% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.5,
+          "period": "2026A",
+          "source": "Telkom SA SOC Ltd FY2026 Audited Annual Financial Statements (ended 31-Mar-26, JSE), read 06-Dec-26",
+          "explanation": "Conservative 2026A net leverage of 0.50x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "H1_FY27",
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (BB Positive (S&P) / zaAAA) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H1_FY27",
+          "source": "Desk Credit View (2026-12-06)",
+          "explanation": "S&P 'BB' Positive outlook (mirroring South Africa's Nov-26 upgrade to BB+) with transformed balance sheet post-Swiftnet tower disposal: FY26 EBITDA R12.48bn (28.1% margin), FCF R3.07bn, and 0.5x-0.6x net leverage."
+        }
+      ]
+    },
     "equate": {
       "id": "equate",
       "name": "EQUATE Petrochemical",
@@ -1082,7 +1148,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -1136,7 +1202,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-25)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BB Negative (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -1354,6 +1420,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    "harmony": {
+      "id": "harmony",
+      "name": "Harmony Gold Mining Company Ltd.",
+      "ticker": "HAR",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81cf-9ec1-d8db8f468cb3",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 17100.0,
+          "period": "FY26",
+          "source": "Harmony Gold FY26 Audited Results (ended 30-Jun-26, JSE/SEC Filing), read 28-Nov-26",
+          "explanation": "Generated ZAR 17,100.0m of positive free cash flow in FY26, supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 7.5,
+          "period": "2025A",
+          "source": "Harmony Gold Mining Co Ltd FY2025 Form 20-F XBRL (SEC EDGAR, CIK 0001023514), read 06-Dec-26",
+          "explanation": "EBITDA margin expanded by +7.5pp from 26.6% (2024A) to 34.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-12-06)",
+          "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
         }
       ]
     },
@@ -1598,7 +1718,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-22)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -1610,7 +1730,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-22)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Standout CEE banking credit combining 17.8% CET1 (+2.9pp organic 9M generation), 19.9% 9M26 Adj ROE (24.7% Q3), and falling Stage 3 NPLs (3.2%). Moody's revised outlook to Positive (Baa1 dep / Baa3 sr) in Jul-26 following Luminor acquisition agreement; $1.4bn"
         }
       ]
@@ -2762,7 +2882,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (X"
         }
       ]
@@ -3115,48 +3235,6 @@
         }
       ]
     },
-    "harmony": {
-      "id": "harmony",
-      "name": "Harmony Gold Mining Company Ltd.",
-      "ticker": "HAR",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB Stable (Fitch)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81cf-9ec1-d8db8f468cb3",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "fcf_strong_generation",
-          "category": "fcf",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Strong Free Cash Flow Conversion",
-          "metric_label": "FCF (ZAR M)",
-          "metric_value": 17100.0,
-          "period": "FY26",
-          "source": "Harmony Gold FY26 Audited Results (ended 30-Jun-26, JSE/SEC Filing), read 28-Nov-26",
-          "explanation": "Generated ZAR 17,100.0m of positive free cash flow in FY26, supporting organic deleveraging and bondholder carry."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "FY26",
-          "source": "Desk Credit View (2026-11-28)",
-          "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
-        }
-      ]
-    },
     "iec": {
       "id": "iec",
       "name": "Israel Electric Corporation Ltd.",
@@ -3448,6 +3526,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+        }
+      ]
+    },
+    "prosus": {
+      "id": "prosus",
+      "name": "Prosus N.V. (Naspers Group)",
+      "ticker": "PRX",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BBB (S&P) / Baa2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81f6-b3e1-c036f4190f90",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.04,
+          "period": "2026A",
+          "source": "Prosus N.V. FY2026 Audited Annual Report (ended 31-Mar-26), read 26-Nov-26",
+          "explanation": "Conservative 2026A net leverage of 0.04x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H127",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "Prosus grew H1 FY27 ecosystem revenue 16% LFL to $5.7bn (~$496m Adj EBITDA; FY27 revenue guided $12.0-12.3bn) after $7.3bn rev / $1.1bn EBITDA in FY26. Proactive $1.65bn 2033/2036 issuance pre-funded 2027 maturities, leaving vast Tencent/e-commerce NAV asset c"
         }
       ]
     },
@@ -4072,48 +4192,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-22)",
           "explanation": "Standout growth and profitability among GCC A-rated private banks: 9M26 NPAT +18% YoY to AED 6.1bn (20.4% ROE) as assets surpassed AED 405.6bn (+33% YoY) with 0.7% NPLs and 311% coverage. Rapid 33% loan expansion is backed by 16.7% CAR (boosted by Feb-26 $500m"
-        }
-      ]
-    },
-    "mbank": {
-      "id": "mbank",
-      "name": "mBank S.A.",
-      "ticker": "MBK",
-      "sector": "Banks",
-      "region": "CEE",
-      "country": "Poland",
-      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 20,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 20.8,
-          "period": "2025A",
-          "source": "mBank FY25 Annual Report",
-          "explanation": "Return on equity of 20.8% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-29)",
-          "explanation": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Gre"
         }
       ]
     },
@@ -4897,6 +4975,36 @@
         }
       ]
     },
+    "enea": {
+      "id": "enea",
+      "name": "Enea S.A.",
+      "ticker": "ENA",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-8173-b9d8-dca07b5c1f75",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.48,
+          "period": "2025A",
+          "source": "Enea Group FY2025 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
+          "explanation": "Conservative 2025A net leverage of 0.48x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
     "fidelity_ng": {
       "id": "fidelity_ng",
       "name": "Fidelity Bank Plc",
@@ -5246,7 +5354,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-30)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Ba1 Stable (Moody's) / BB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -5311,6 +5419,36 @@
         }
       ]
     },
+    "pzu": {
+      "id": "pzu",
+      "name": "PZU Group (Powszechny Zakład Ubezpieczeń S.A.)",
+      "ticker": "PZU",
+      "sector": "Financials",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A- Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-816e-ae07-dff3e47586da",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (A- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
     "qatarenergy": {
       "id": "qatarenergy",
       "name": "QatarEnergy",
@@ -5318,7 +5456,7 @@
       "sector": "Energy",
       "region": "Middle East",
       "country": "Qatar",
-      "rating": "AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)",
+      "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
@@ -5336,8 +5474,8 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-24)",
-          "explanation": "Agency rating (AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -5804,7 +5942,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         },
         {
@@ -6410,7 +6548,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-11-27)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "EDO holds Oman's 60% stake in Block 6 (PDO oil & gas) generating $14.77bn FY25 revenue and ~$8.3bn S&P-adjusted EBITDA. The 2025 conversion of $3.31bn shareholder loans into equity lifted equity to $11.63bn and kept leverage below 1.0x, offering spread pickup"
         }
       ]
@@ -6896,7 +7034,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-23)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep"
         }
       ]
@@ -6991,6 +7129,36 @@
         }
       ]
     },
+    "mbank": {
+      "id": "mbank",
+      "name": "mBank S.A.",
+      "ticker": "MBK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-29)",
+          "explanation": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Gre"
+        }
+      ]
+    },
     "migros_tr": {
       "id": "migros_tr",
       "name": "Migros Ticaret A.Ş.",
@@ -7076,7 +7244,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "H126",
-          "source": "Desk Credit View (2026-11-25)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Group revenue grew 11.4% to OMR 3.41bn and EBITDA reached OMR 1.16bn in FY25, with H126 net profit surging 73.5% YoY to OMR 292.8m on Zain Group momentum and Omani domestic stability. Sovereign majority ownership (51% OIA) and Omani sovereign rising-star traje"
         }
       ]
@@ -7108,36 +7276,6 @@
           "period": "Q126",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "OMV Petrom is Romania's largest integrated oil, gas, and power company (51.2% owned by OMV AG, 20.7% Romanian State). Generates ~RON 6.5bn+ annual EBITDA with minimal financial debt (14% group leverage ratio) while advancing the strategic Neptun Deep offshore"
-        }
-      ]
-    },
-    "prosus": {
-      "id": "prosus",
-      "name": "Prosus N.V. (Naspers Group)",
-      "ticker": "PRX",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BBB (S&P) / Baa2 (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81f6-b3e1-c036f4190f90",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "H127",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "Prosus grew H1 FY27 ecosystem revenue 16% LFL to $5.7bn (~$496m Adj EBITDA; FY27 revenue guided $12.0-12.3bn) after $7.3bn rev / $1.1bn EBITDA in FY26. Proactive $1.65bn 2033/2036 issuance pre-funded 2027 maturities, leaving vast Tencent/e-commerce NAV asset c"
         }
       ]
     },
@@ -7256,7 +7394,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-11-25)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -7502,7 +7640,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -7675,6 +7813,48 @@
         }
       ]
     },
+    "asakabank": {
+      "id": "asakabank",
+      "name": "JSC Asakabank",
+      "ticker": "ASAKA",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Uzbekistan",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-81d4-ba0e-d416a0b943be",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 14.2,
+          "period": "2024A",
+          "source": "Asakabank FY2024 Audited Report & Fitch/S&P Disclosures, read 06-Dec-26",
+          "explanation": "Strong 2024A cet1 ratio (%) of 14.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_car_tight",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Tight Total Capital Adequacy Ratio",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 13.5,
+          "period": "2025A",
+          "source": "Asakabank FY2025 Audited Consolidated IFRS Statements & Fitch Report, read 06-Dec-26",
+          "explanation": "Reported 2025A Total CAR of 13.50% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
     "banca_transilvania": {
       "id": "banca_transilvania",
       "name": "Banca Transilvania S.A.",
@@ -7796,7 +7976,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (A2 Stable (Moody's) / A Negative (Fitch)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -7838,7 +8018,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BBB+ Stable (Fitch) / A- Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -8002,7 +8182,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -8038,7 +8218,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -8146,7 +8326,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Issuer carries distressed/default rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -8182,7 +8362,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
         },
         {
@@ -8206,7 +8386,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -8914,6 +9094,72 @@
       ]
     },
     {
+      "id": "telkom_sa",
+      "name": "Telkom SA SOC Ltd",
+      "ticker": "TKG",
+      "sector": "Telecommunications",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Positive (S&P) / zaAAA",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-81bc-b47f-f28c9e3b2c9e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 3068.0,
+          "period": "2026A",
+          "source": "Telkom SA SOC Ltd FY2026 Audited Annual Financial Statements (ended 31-Mar-26, JSE), read 06-Dec-26",
+          "explanation": "Generated ZAR 3,068.0m of positive free cash flow in 2026A (25% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.5,
+          "period": "2026A",
+          "source": "Telkom SA SOC Ltd FY2026 Audited Annual Financial Statements (ended 31-Mar-26, JSE), read 06-Dec-26",
+          "explanation": "Conservative 2026A net leverage of 0.50x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "H1_FY27",
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (BB Positive (S&P) / zaAAA) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H1_FY27",
+          "source": "Desk Credit View (2026-12-06)",
+          "explanation": "S&P 'BB' Positive outlook (mirroring South Africa's Nov-26 upgrade to BB+) with transformed balance sheet post-Swiftnet tower disposal: FY26 EBITDA R12.48bn (28.1% margin), FCF R3.07bn, and 0.5x-0.6x net leverage."
+        }
+      ]
+    },
+    {
       "id": "equate",
       "name": "EQUATE Petrochemical",
       "ticker": "EQUATE",
@@ -8962,7 +9208,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -9016,7 +9262,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-25)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BB Negative (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -9234,6 +9480,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    {
+      "id": "harmony",
+      "name": "Harmony Gold Mining Company Ltd.",
+      "ticker": "HAR",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81cf-9ec1-d8db8f468cb3",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 17100.0,
+          "period": "FY26",
+          "source": "Harmony Gold FY26 Audited Results (ended 30-Jun-26, JSE/SEC Filing), read 28-Nov-26",
+          "explanation": "Generated ZAR 17,100.0m of positive free cash flow in FY26, supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 7.5,
+          "period": "2025A",
+          "source": "Harmony Gold Mining Co Ltd FY2025 Form 20-F XBRL (SEC EDGAR, CIK 0001023514), read 06-Dec-26",
+          "explanation": "EBITDA margin expanded by +7.5pp from 26.6% (2024A) to 34.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-12-06)",
+          "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
         }
       ]
     },
@@ -9478,7 +9778,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-22)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -9490,7 +9790,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-22)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Standout CEE banking credit combining 17.8% CET1 (+2.9pp organic 9M generation), 19.9% 9M26 Adj ROE (24.7% Q3), and falling Stage 3 NPLs (3.2%). Moody's revised outlook to Positive (Baa1 dep / Baa3 sr) in Jul-26 following Luminor acquisition agreement; $1.4bn"
         }
       ]
@@ -10642,7 +10942,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (X"
         }
       ]
@@ -10996,48 +11296,6 @@
       ]
     },
     {
-      "id": "harmony",
-      "name": "Harmony Gold Mining Company Ltd.",
-      "ticker": "HAR",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB Stable (Fitch)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81cf-9ec1-d8db8f468cb3",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "fcf_strong_generation",
-          "category": "fcf",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Strong Free Cash Flow Conversion",
-          "metric_label": "FCF (ZAR M)",
-          "metric_value": 17100.0,
-          "period": "FY26",
-          "source": "Harmony Gold FY26 Audited Results (ended 30-Jun-26, JSE/SEC Filing), read 28-Nov-26",
-          "explanation": "Generated ZAR 17,100.0m of positive free cash flow in FY26, supporting organic deleveraging and bondholder carry."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "FY26",
-          "source": "Desk Credit View (2026-11-28)",
-          "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
-        }
-      ]
-    },
-    {
       "id": "iec",
       "name": "Israel Electric Corporation Ltd.",
       "ticker": "IEC",
@@ -11328,6 +11586,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+        }
+      ]
+    },
+    {
+      "id": "prosus",
+      "name": "Prosus N.V. (Naspers Group)",
+      "ticker": "PRX",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BBB (S&P) / Baa2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81f6-b3e1-c036f4190f90",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.04,
+          "period": "2026A",
+          "source": "Prosus N.V. FY2026 Audited Annual Report (ended 31-Mar-26), read 26-Nov-26",
+          "explanation": "Conservative 2026A net leverage of 0.04x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H127",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "Prosus grew H1 FY27 ecosystem revenue 16% LFL to $5.7bn (~$496m Adj EBITDA; FY27 revenue guided $12.0-12.3bn) after $7.3bn rev / $1.1bn EBITDA in FY26. Proactive $1.65bn 2033/2036 issuance pre-funded 2027 maturities, leaving vast Tencent/e-commerce NAV asset c"
         }
       ]
     },
@@ -11952,48 +12252,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-22)",
           "explanation": "Standout growth and profitability among GCC A-rated private banks: 9M26 NPAT +18% YoY to AED 6.1bn (20.4% ROE) as assets surpassed AED 405.6bn (+33% YoY) with 0.7% NPLs and 311% coverage. Rapid 33% loan expansion is backed by 16.7% CAR (boosted by Feb-26 $500m"
-        }
-      ]
-    },
-    {
-      "id": "mbank",
-      "name": "mBank S.A.",
-      "ticker": "MBK",
-      "sector": "Banks",
-      "region": "CEE",
-      "country": "Poland",
-      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 20,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 20.8,
-          "period": "2025A",
-          "source": "mBank FY25 Annual Report",
-          "explanation": "Return on equity of 20.8% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-29)",
-          "explanation": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Gre"
         }
       ]
     },
@@ -12778,6 +13036,36 @@
       ]
     },
     {
+      "id": "enea",
+      "name": "Enea S.A.",
+      "ticker": "ENA",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-8173-b9d8-dca07b5c1f75",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.48,
+          "period": "2025A",
+          "source": "Enea Group FY2025 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
+          "explanation": "Conservative 2025A net leverage of 0.48x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
+    {
       "id": "fidelity_ng",
       "name": "Fidelity Bank Plc",
       "ticker": "FIDELITY",
@@ -13126,7 +13414,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-30)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (Ba1 Stable (Moody's) / BB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -13192,13 +13480,43 @@
       ]
     },
     {
+      "id": "pzu",
+      "name": "PZU Group (Powszechny Zakład Ubezpieczeń S.A.)",
+      "ticker": "PZU",
+      "sector": "Financials",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A- Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-816e-ae07-dff3e47586da",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (A- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    {
       "id": "qatarenergy",
       "name": "QatarEnergy",
       "ticker": "QATARE",
       "sector": "Energy",
       "region": "Middle East",
       "country": "Qatar",
-      "rating": "AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)",
+      "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
@@ -13216,8 +13534,8 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-24)",
-          "explanation": "Agency rating (AA Negative (Fitch, SCP aa+) / Aa2 (Moody's eq) / AA (S&P eq)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+          "source": "Issuer Credit Rating (2026-12-06)",
+          "explanation": "Agency rating (AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -13684,7 +14002,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         },
         {
@@ -14290,7 +14608,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-11-27)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "EDO holds Oman's 60% stake in Block 6 (PDO oil & gas) generating $14.77bn FY25 revenue and ~$8.3bn S&P-adjusted EBITDA. The 2025 conversion of $3.31bn shareholder loans into equity lifted equity to $11.63bn and kept leverage below 1.0x, offering spread pickup"
         }
       ]
@@ -14776,7 +15094,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-23)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep"
         }
       ]
@@ -14872,6 +15190,36 @@
       ]
     },
     {
+      "id": "mbank",
+      "name": "mBank S.A.",
+      "ticker": "MBK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-29)",
+          "explanation": "mBank (69% owned by Commerzbank AG) has turned the corner on legacy CHF mortgage litigation, posting record 9M26 net profit of PLN 3.10bn (+23.8% YoY), 21.3% ROTE, and 2.9% NPL ratio. A 64.5% LDR, +330 bps CET1 surplus over KNF requirements, and active EUR Gre"
+        }
+      ]
+    },
+    {
       "id": "migros_tr",
       "name": "Migros Ticaret A.Ş.",
       "ticker": "MGROS",
@@ -14956,7 +15304,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "H126",
-          "source": "Desk Credit View (2026-11-25)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Group revenue grew 11.4% to OMR 3.41bn and EBITDA reached OMR 1.16bn in FY25, with H126 net profit surging 73.5% YoY to OMR 292.8m on Zain Group momentum and Omani domestic stability. Sovereign majority ownership (51% OIA) and Omani sovereign rising-star traje"
         }
       ]
@@ -14988,36 +15336,6 @@
           "period": "Q126",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "OMV Petrom is Romania's largest integrated oil, gas, and power company (51.2% owned by OMV AG, 20.7% Romanian State). Generates ~RON 6.5bn+ annual EBITDA with minimal financial debt (14% group leverage ratio) while advancing the strategic Neptun Deep offshore"
-        }
-      ]
-    },
-    {
-      "id": "prosus",
-      "name": "Prosus N.V. (Naspers Group)",
-      "ticker": "PRX",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BBB (S&P) / Baa2 (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81f6-b3e1-c036f4190f90",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "H127",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "Prosus grew H1 FY27 ecosystem revenue 16% LFL to $5.7bn (~$496m Adj EBITDA; FY27 revenue guided $12.0-12.3bn) after $7.3bn rev / $1.1bn EBITDA in FY26. Proactive $1.65bn 2033/2036 issuance pre-funded 2027 maturities, leaving vast Tencent/e-commerce NAV asset c"
         }
       ]
     },
@@ -15136,7 +15454,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-11-25)",
+          "source": "Desk Credit View (2026-12-06)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -15382,7 +15700,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -15556,6 +15874,48 @@
       ]
     },
     {
+      "id": "asakabank",
+      "name": "JSC Asakabank",
+      "ticker": "ASAKA",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Uzbekistan",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42e1d0ad-68c6-81d4-ba0e-d416a0b943be",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 14.2,
+          "period": "2024A",
+          "source": "Asakabank FY2024 Audited Report & Fitch/S&P Disclosures, read 06-Dec-26",
+          "explanation": "Strong 2024A cet1 ratio (%) of 14.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_car_tight",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Tight Total Capital Adequacy Ratio",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 13.5,
+          "period": "2025A",
+          "source": "Asakabank FY2025 Audited Consolidated IFRS Statements & Fitch Report, read 06-Dec-26",
+          "explanation": "Reported 2025A Total CAR of 13.50% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
+    {
       "id": "banca_transilvania",
       "name": "Banca Transilvania S.A.",
       "ticker": "TLV",
@@ -15676,7 +16036,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (A2 Stable (Moody's) / A Negative (Fitch)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -15718,7 +16078,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-06)",
           "explanation": "Agency rating (BBB+ Stable (Fitch) / A- Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]

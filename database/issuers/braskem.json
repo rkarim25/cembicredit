@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -448,9 +448,9 @@
     "recovery_base_pct": 66.3,
     "senior_debt_coverage_pct": 66.3,
     "implied_stress_ev_multiple": "3.5x - 5.0x EV/EBITDA",
-    "restructuring_framework": "Recuperação Extrajudicial (Brazilian Law No. 11,101) & US Chapter 15",
-    "thesis": "Braskem's irreplaceable domestic infrastructure (4 integrated petrochemical complexes, 70% Brazilian resin share) and strategic feedstock integration with Petrobras provide an unbreachable operational floor. Under our Base Case recovery analysis (5.0x mid-cycle EBITDA of $1,400M = $7,000M EV + $900M cash), Senior Unsecured Eurobonds and Debentures recover 66.3 cents on the dollar ($63–$70c range). Trading at 45–56c, Senior Unsecured notes offer compelling +35% to +45% asymmetric upside. Conversely, Subordinated 2081 Hybrid notes (trading at 31.8c) face severe impairment (10–18c) under absolute priority, making the 2081 an attractive funding short or underweight.",
-    "recovery_commentary": "Base Case Distributable Value Waterfall: Total Enterprise Value ($7,000M) + Unrestricted Cash ($900M) = $7,900M. Deduct Priority Claims: Admin/legal costs ($100M), Senior Secured / PPE Bank Facilities ($1,100M at 100% par), and Maceió settlement NPV provisions ($600M) = $1,800M. Net value distributable to General Senior Unsecured claims ($9,200M total claims across Eurobonds and local Debentures) is $6,100M, yielding exactly 66.3% recovery (~63–70 cents on the dollar). Consideration expected as 35% new 8-year senior secured notes + 30% reorganised equity. Subordinated Hybrid 2081s receive out-of-the-money warrants/stub equity valued at 10–18c.",
+    "restructuring_framework": "Recupera\u00e7\u00e3o Extrajudicial (Brazilian Law No. 11,101) & US Chapter 15",
+    "thesis": "Braskem's irreplaceable domestic infrastructure (4 integrated petrochemical complexes, 70% Brazilian resin share) and strategic feedstock integration with Petrobras provide an unbreachable operational floor. Under our Base Case recovery analysis (5.0x mid-cycle EBITDA of $1,400M = $7,000M EV + $900M cash), Senior Unsecured Eurobonds and Debentures recover 66.3 cents on the dollar ($63\u2013$70c range). Trading at 45\u201356c, Senior Unsecured notes offer compelling +35% to +45% asymmetric upside. Conversely, Subordinated 2081 Hybrid notes (trading at 31.8c) face severe impairment (10\u201318c) under absolute priority, making the 2081 an attractive funding short or underweight.",
+    "recovery_commentary": "Base Case Distributable Value Waterfall: Total Enterprise Value ($7,000M) + Unrestricted Cash ($900M) = $7,900M. Deduct Priority Claims: Admin/legal costs ($100M), Senior Secured / PPE Bank Facilities ($1,100M at 100% par), and Macei\u00f3 settlement NPV provisions ($600M) = $1,800M. Net value distributable to General Senior Unsecured claims ($9,200M total claims across Eurobonds and local Debentures) is $6,100M, yielding exactly 66.3% recovery (~63\u201370 cents on the dollar). Consideration expected as 35% new 8-year senior secured notes + 30% reorganised equity. Subordinated Hybrid 2081s receive out-of-the-money warrants/stub equity valued at 10\u201318c.",
     "scenarios": [
       {
         "tranche": "Export Pre-Payment & Priority Bank Facilities",
@@ -575,7 +575,7 @@
         "is_subtotal": false
       },
       {
-        "step": "9. Less: Maceió Settlement NPV Obligations",
+        "step": "9. Less: Macei\u00f3 Settlement NPV Obligations",
         "floor": "-$850.0M (Escalated claims)",
         "base": "-$600.0M (Scheduled)",
         "bull": "-$500.0M (State cap)",
@@ -749,14 +749,14 @@
       "maturity_date": "2081-01-23",
       "seniority": "Junior Subordinated",
       "governing_law": "New York Law",
-      "observation": "Deeply junior capital instrument with coupon deferral rights. Heavily overvalued at ~31.8c relative to 10–18c recovery under absolute priority."
+      "observation": "Deeply junior capital instrument with coupon deferral rights. Heavily overvalued at ~31.8c relative to 10\u201318c recovery under absolute priority."
     }
   ],
   "covenant_analysis": {
     "debt_incurrence_covenant": "Consolidated Net Debt / EBITDA < 3.50x (Suspended / Breached under Restructuring Standstill)",
     "restricted_payments_covenant": "Dividends and shareholder distributions prohibited until Net Debt / EBITDA < 2.50x and default cured",
     "change_of_control_put": "Put at 101% triggered upon Change of Control accompanied by rating downgrade below Investment Grade",
-    "negative_pledge": "Restricts liens on core petrochemical complexes (Camaçari, Triunfo) with standard export financing carve-outs"
+    "negative_pledge": "Restricts liens on core petrochemical complexes (Cama\u00e7ari, Triunfo) with standard export financing carve-outs"
   },
   "management_guidance_tracker": [
     {
@@ -764,7 +764,7 @@
       "management_target": "$1,300M - $1,500M normalized mid-cycle EBITDA",
       "current_runrate": "$1,043M in 2Q26 annualized (~$1,200M run-rate)",
       "tracking_status": "On Track",
-      "variance_analysis": "Polymer spreads in South America and US recovering from historic 2023–2024 lows, driven by Asian supply discipline.",
+      "variance_analysis": "Polymer spreads in South America and US recovering from historic 2023\u20132024 lows, driven by Asian supply discipline.",
       "forecasting_impact": "Directly anchors desk Base Case Enterprise Valuation of $7,000M at 5.0x EV/EBITDA."
     },
     {
@@ -776,17 +776,17 @@
       "forecasting_impact": "Protects post-reorganization cash flow conversion; ensures positive FCF generation of +$170M in 2026E."
     },
     {
-      "guidance_metric": "Maceió Environmental Provisions Settlement Program",
+      "guidance_metric": "Macei\u00f3 Environmental Provisions Settlement Program",
       "management_target": "Complete PCF program and execute Alagoas State settlement",
       "current_runrate": "99.6% PCF claims disbursed; R$3.5B provisions remaining",
       "tracking_status": "Ahead of Target",
-      "variance_analysis": "Primary relocation completed; remaining obligations scheduled as R$80M–$120M annual disbursements through 2030+.",
+      "variance_analysis": "Primary relocation completed; remaining obligations scheduled as R$80M\u2013$120M annual disbursements through 2030+.",
       "forecasting_impact": "Deducts $600M NPV from total enterprise value in recovery waterfall."
     },
     {
       "guidance_metric": "Debt Deleveraging & Balance Sheet Right-Sizing",
       "management_target": "Reduce gross debt from $10.4B to < $5.5B via restructuring",
-      "current_runrate": "Recuperação Extrajudicial negotiations ongoing with bondholder committees",
+      "current_runrate": "Recupera\u00e7\u00e3o Extrajudicial negotiations ongoing with bondholder committees",
       "tracking_status": "Under Watch",
       "variance_analysis": "Creditors rejected initial $2B tender plan, demanding $3B sponsor equity check from Petrobras/Novonor.",
       "forecasting_impact": "Binds post-reorganization capital structure to 3.20x Net Leverage ceiling."
@@ -825,13 +825,13 @@
       "sector": "Materials / Chemicals",
       "topic": "Restructuring & Creditor Impasse",
       "source": "Desk Distressed Credit Strategy",
-      "note": "Braskem's filing for Recuperação Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45–56c are fundamentally backed by 66.3c Base Case recovery value."
+      "note": "Braskem's filing for Recupera\u00e7\u00e3o Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45\u201356c are fundamentally backed by 66.3c Base Case recovery value."
     },
     {
       "sector": "Materials / Chemicals",
       "topic": "Capital Structure Arbitrage (Long Senior / Short Hybrid)",
       "source": "Desk Distressed Credit Strategy",
-      "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10–18c recovery). The market is severely under-pricing the subordination risk of the 2081s."
+      "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10\u201318c recovery). The market is severely under-pricing the subordination risk of the 2081s."
     },
     {
       "sector": "Materials / Chemicals",
@@ -841,15 +841,15 @@
     },
     {
       "sector": "Materials / Chemicals",
-      "topic": "Maceió Liabilities De-risking",
+      "topic": "Macei\u00f3 Liabilities De-risking",
       "source": "Fitch Ratings",
-      "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Maceió relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises."
+      "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Macei\u00f3 relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises."
     }
   ],
   "diligence_questions": [
     {
       "id": "Q1",
-      "question": "What is the minimum cash equity check Petrobras and Novonor/IG4 are prepared to commit to avoid conversion of the Recuperação Extrajudicial into a formal in-court Recuperação Judicial (RJ)?"
+      "question": "What is the minimum cash equity check Petrobras and Novonor/IG4 are prepared to commit to avoid conversion of the Recupera\u00e7\u00e3o Extrajudicial into a formal in-court Recupera\u00e7\u00e3o Judicial (RJ)?"
     },
     {
       "id": "Q2",
@@ -916,7 +916,7 @@
         }
       },
       "restructuring_assumptions": {
-        "process": "Recuperação Extrajudicial (Lei 11.101)",
+        "process": "Recupera\u00e7\u00e3o Extrajudicial (Lei 11.101)",
         "approval_threshold": "50% plus one of subject creditors",
         "current_signatory_support_pct": 39.6,
         "agreement_in_principle_target": "2026-10-09",
@@ -1168,8 +1168,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-09-25",
@@ -1182,8 +1181,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-09-27",
@@ -1196,8 +1194,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-09-28",
@@ -1210,8 +1207,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-09-29",
@@ -1224,8 +1220,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-09-30",
@@ -1238,8 +1233,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-01",
@@ -1252,8 +1246,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-04",
@@ -1266,8 +1259,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-05",
@@ -1280,8 +1272,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-06",
@@ -1294,8 +1285,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-07",
@@ -1308,8 +1298,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-08",
@@ -1322,8 +1311,7 @@
       "net_leverage": 6.74,
       "ebitda": 850.0,
       "fcf": -480.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-15",
@@ -1336,8 +1324,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-16",
@@ -1350,8 +1337,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-23",
@@ -1364,8 +1350,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-24",
@@ -1378,8 +1363,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-25",
@@ -1392,8 +1376,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-26",
@@ -1406,8 +1389,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-27",
@@ -1420,8 +1402,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-28",
@@ -1434,8 +1415,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-29",
@@ -1448,8 +1428,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-30",
@@ -1462,8 +1441,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-10-31",
@@ -1476,8 +1454,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-07",
@@ -1490,8 +1467,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-08",
@@ -1504,8 +1480,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-09",
@@ -1518,8 +1493,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-10",
@@ -1532,8 +1506,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-11",
@@ -1546,8 +1519,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-14",
@@ -1560,8 +1532,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-15",
@@ -1574,8 +1545,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-16",
@@ -1588,8 +1558,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-17",
@@ -1602,8 +1571,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-18",
@@ -1616,8 +1584,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-21",
@@ -1630,8 +1597,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-22",
@@ -1644,8 +1610,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-23",
@@ -1658,8 +1623,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-24",
@@ -1672,8 +1636,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-25",
@@ -1686,8 +1649,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-26",
@@ -1700,8 +1662,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-27",
@@ -1714,8 +1675,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-28",
@@ -1728,8 +1688,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-29",
@@ -1742,8 +1701,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-11-30",
@@ -1756,8 +1714,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-12-01",
@@ -1770,8 +1727,7 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
     },
     {
       "date": "2026-12-02",
@@ -1784,12 +1740,24 @@
       "net_leverage": 10.2,
       "ebitda": 5759.0,
       "fcf": -2330.0,
-      "guidance_status": "Under Watch",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1815,18 +1783,12 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
-      "Dec-26 Court Calendar: NY Chapter 15 (Case No. 26-11522, Judge Wiles) critical recognition hearing set for 08-Dec-26 with dissenting funds opposing recognition for Braskem America Finance; São Paulo court keeps 120-day extrajudicial stay in force.",
+      "08-Dec-26 Court Catalyst: SDNY Ch.15 recognition hearing (Case 26-11522) with dissenting funds opposing Braskem America Finance recognition; Sao Paulo 120-day EJ stay remains active.",
+      "Dec-26 Court Calendar: NY Chapter 15 (Case No. 26-11522, Judge Wiles) critical recognition hearing set for 08-Dec-26 with dissenting funds opposing recognition for Braskem America Finance; S\u00e3o Paulo court keeps 120-day extrajudicial stay in force.",
       "Late-Nov/Dec-26 Restructuring Execution: Braskem sought Brazil court extension to formalize 24-Nov $4.9bn deal ($1.3bn Petrobras-backed equity + up to $3.6bn D2E + 10.5% 2031+ takeback w/ PIK to Dec-28) alongside NY Chapter 15 recognition.",
-      "24 Nov 2026 — Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt: Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders.",
-      "Nov 2026 — Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
-      "Nov 2026 — Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
-      "24-Nov-26: Formalized agreement in principle ($10.9bn+ claims, $4.9bn recap: $2.25bn rights issue with $1.3bn anchor backstop, up to $3.6bn D2E, >=2031 secured takeback debt at 10.5% weighted avg with PIK toggle through Dec-28); court extension sought.",
-      "Late-Nov 2026: Non-binding out-of-court agreement in principle ($10.9bn+ claims; $2.25bn rights issue, $3.6bn D2E, 2031 takeback debt at 10.5%).",
-      "Late-Nov 2026: Agreed $4.9bn out-of-court rescue deal ($1.3bn Petrobras/IG4 equity injection + $3.6bn creditor D/E swap), averting RJ bankruptcy ahead of deadline.",
-      "16-Nov-26: Earlier creditor rejection triggered RD/D/Ca ratings before revised terms cleared.",
-      "16-Nov-26: Creditors formally rejected Braskem's extrajudicial restructuring plan ($1.1B-$1.4B equity + $2.9B-$3.8B D2E on $10.9B unsecured debt); stock fell 14%.",
-      "Q3 2026 earnings: Recurring EBITDA dropped 63% sequentially to $382M on compressed global petrochemical spreads; net loss $206M with auditor going-concern doubts.",
-      "Jun-Aug 2026: Court-ordered 60-day standstill and expired interest grace periods triggered S&P D, Fitch RD, and Moody's Ca downgrades."
+      "24 Nov 2026 \u2014 Restructuring Term Sheet: $2.25bn Equity ($1.3bn Petrobras) & 10.5% 2031+ Takeback Debt: Averts RJ liquidation while imposing up to $3.6bn D2E haircuts on unsecured bondholders.",
+      "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders.",
+      "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
     ],
     "catalysts": [
       {
@@ -1882,6 +1844,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Braskem 08-Dec-26 SDNY Ch.15 Hearing Ahead of ~$11bn EJ Filing",
+      "source": "SDNY / SEC 6-K (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Ahead of the 08-Dec-26 SDNY Ch.15 hearing, Brazilian court stays remain intact while Braskem finalizes documentation for its ~$10.9bn-$11bn extrajudicial restructuring ($2.25bn rights / $3.6bn D2E / 10.5% 2031+ takeback debt)."
+    },
     {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: NY Chapter 15 Recognition Hearing Set 08-Dec-26 Amid Creditor Opposition",

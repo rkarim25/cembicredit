@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/emaar_dev.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ / Baa1 Parent Ecosystem (Emaar Properties).
 

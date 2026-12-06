@@ -16,7 +16,7 @@
     "model_file": "Bank_Muscat_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f6-8679-d02412a75853",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Muscat_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "OMR",
     "provenance": "financials built 26-Nov-26 from Bank Muscat FY24/FY25 Audited & 9M 2026 MSX Statements + XS3184474891; quotes await [BBG]",
@@ -44,7 +44,9 @@
       "car_pct": 19.66,
       "observations": {
         "notes": "FY25 NPAT OMR 255.54m (+13.3% YoY), deposits >OMR 10.4bn, Basel III CAR 19.66%. Issued $750m 4.846% Oct-30 EMTN (XS3184474891)."
-      }
+      },
+      "loans": 10731.0,
+      "deposits": 10430.0
     },
     {
       "period": "9M26",
@@ -55,7 +57,9 @@
       "net_profit": 209.2,
       "observations": {
         "notes": "9M26 NPAT OMR 209.18m (+9.2% YoY vs OMR 191.57m), assets OMR 15.998bn (+9.9% YoY), net impairment charges fell 25% YoY to OMR 32.76m."
-      }
+      },
+      "loans": 11552.0,
+      "deposits": 10919.0
     }
   ],
   "capital_structure_tranches": [
@@ -87,7 +91,7 @@
     "source": "Bank Muscat $750m 4.846% Oct-30 EMTN (XS3184474891)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Overweight / Oman Sovereign Proxy with 19.66% CAR (BBB- / Baa3)",
       "target_price": null,
@@ -112,6 +116,7 @@
       "ownership_governance": "Royal Court Affairs / OIA-linked shareholders; MSX listed."
     },
     "recent_drivers": [
+      "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "9M26: NPAT OMR 209.2m (+9.2% YoY), assets OMR 16.0bn (+9.9%), impairments down 25%.",
       "2025A: FY25 NPAT OMR 255.54m (+13.3% YoY), deposits >OMR 10.4bn, Basel III CAR 19.66%. Issued $750m 4.846% Oct-30 EMTN (XS3184474891).",
       "9M26 NPAT OMR 209.18m (+9.2% YoY vs OMR 191.57m), assets OMR 15.998bn (+9.9% YoY), net impairment charges fell 25% YoY to OMR 32.76m."
@@ -203,8 +208,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -217,8 +221,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -231,8 +234,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -245,8 +247,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -259,8 +260,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -273,8 +273,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -287,14 +286,33 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "Oman Fitch Outlook Revised to Positive (04-Dec-26)",
+      "source": "Fitch Ratings (04-Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Fitch affirmed Oman at 'BBB-' and revised the outlook to Positive from Stable on fiscal prudence and declining sovereign debt (29.9% of GDP in 2026), reinforcing sovereign-support ceilings and tightening spread potential across Omani GREs and banks."
+    },
+    {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier — Bank Muscat S.A.O.G.",
+      "title": "Initial Filings Dossier \u2014 Bank Muscat S.A.O.G.",
       "source": "financials built 26-Nov-26 from Bank Muscat FY24/FY25 Audited & 9M 2026 MSX Statements + XS3184474891; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
       "summary": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (XS3184474891) a high-quality GCC IG anchor."

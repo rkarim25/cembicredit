@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "cci",
-    "name": "Coca-Cola İçecek (CCI)",
+    "name": "Coca-Cola \u0130\u00e7ecek (CCI)",
     "ticker": "CCOLA",
     "country": "Turkey",
     "region": "Turkey",
@@ -20,7 +20,7 @@
     "model_type": "corp",
     "fcf_2024a": 150.1,
     "net_leverage_2024a": 1.05,
-    "provenance": "financials rebuilt 25-Nov-26 from Coca-Cola İçecek FY2025 Audited & 9M 2026 IAS 29 Statements (KAP / IR, Nov-26)",
+    "provenance": "financials rebuilt 25-Nov-26 from Coca-Cola \u0130\u00e7ecek FY2025 Audited & 9M 2026 IAS 29 Statements (KAP / IR, Nov-26)",
     "financials_currency": "TRY"
   },
   "financials_multi_year": [
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Coca-Cola İçecek FY2025 Audited Consolidated Statements (KAP / IR), read 25-Nov-26",
+      "source": "Coca-Cola \u0130\u00e7ecek FY2025 Audited Consolidated Statements (KAP / IR), read 25-Nov-26",
       "revenue": 187200.0,
       "ebitda": 33197.0,
       "reported_ebitda": 33197.0,
@@ -44,7 +44,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Coca-Cola İçecek 9M 2026 Unaudited Consolidated Statements (KAP / IR, Nov-26), read 25-Nov-26",
+      "source": "Coca-Cola \u0130\u00e7ecek 9M 2026 Unaudited Consolidated Statements (KAP / IR, Nov-26), read 25-Nov-26",
       "revenue": 198500.0,
       "net_leverage": 0.3,
       "observations": {
@@ -87,7 +87,7 @@
     },
     {
       "issuer_id": "cci",
-      "issuer_name": "Coca-Cola İçecek (CCI)",
+      "issuer_name": "Coca-Cola \u0130\u00e7ecek (CCI)",
       "sector": "Consumer",
       "topic": "Retail Footprint & Concession Moat",
       "source": "Cognitive Credit / Broker Consensus",
@@ -95,7 +95,7 @@
     },
     {
       "issuer_id": "cci",
-      "issuer_name": "Coca-Cola İçecek (CCI)",
+      "issuer_name": "Coca-Cola \u0130\u00e7ecek (CCI)",
       "sector": "Consumer",
       "topic": "Working Capital & Free Cash Flow",
       "source": "Financial Statements",
@@ -103,7 +103,7 @@
     },
     {
       "issuer_id": "cci",
-      "issuer_name": "Coca-Cola İçecek (CCI)",
+      "issuer_name": "Coca-Cola \u0130\u00e7ecek (CCI)",
       "sector": "Consumer",
       "topic": "Geographic Diversification",
       "source": "Investor Presentations",
@@ -118,7 +118,7 @@
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+    "source_deck": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
     "reporting_currency": "TRY",
     "management_guidance_targets": {
       "sales_growth_target": "+10.0% - 15.0% YoY revenue expansion",
@@ -148,7 +148,7 @@
       "recent_quarterly_run_rate": "Resilient double-digit top-line momentum with stable gross margins",
       "next_earnings_event": "Q2 / 1H Financial Performance & Capital Allocation Presentation"
     },
-    "reporting_basis_note": "USD / Local Currency — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "reporting_basis_note": "USD / Local Currency \u2014 Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
     "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
@@ -266,7 +266,7 @@
       "current_runrate": "$4047.0M (+6.5% YoY)",
       "tracking_status": "On Track",
       "variance_analysis": "Commercial volumes and contract deliveries progressing in line with FY budget.",
-      "last_guided_source": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+      "last_guided_source": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of $4104.0M (+8.0% YoY growth). With current run-rate at $4047.0M (+6.5% YoY), do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -277,7 +277,7 @@
       "current_runrate": "$777.6M",
       "tracking_status": "On Track",
       "variance_analysis": "Operating cost discipline and high capacity utilization protecting margin guidance.",
-      "last_guided_source": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+      "last_guided_source": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of $792.0M (19.3% margin). Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -288,7 +288,7 @@
       "current_runrate": "1.05x",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Deleveraging on track with 2.70x buffer below covenant limit.",
-      "last_guided_source": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+      "last_guided_source": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You previously committed to a Net Leverage ceiling of < 3.25x Net Debt / EBITDA. Current actual leverage stands at 1.05x. What specific cash flow generation or debt paydown milestones will be executed before year-end to hit this target?",
       "relevance_to_credit": "Directly dictates credit rating agency downgrade thresholds, bond covenant headroom, and secondary Eurobond spread performance."
@@ -299,7 +299,7 @@
       "current_runrate": "$243.4M committed",
       "tracking_status": "On Track",
       "variance_analysis": "Phased capital deployment self-funded from operating cashflow with zero debt draw.",
-      "last_guided_source": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+      "last_guided_source": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "You guided a maximum capex envelope of $264.6M (Maximum growth and sustaining envelope). Current commitments stand at $243.4M committed. Can any uncommitted growth projects be paused if operating cash flow softens, or is this capex non-discretionary?",
       "relevance_to_credit": "Capex flexibility determines Free Cash Flow preservation during macro down-cycles; non-discretionary capex creates severe liquidity drains."
@@ -310,7 +310,7 @@
       "current_runrate": "35% payout policy maintained",
       "tracking_status": "On Track",
       "variance_analysis": "Dividend fully covered 2.4x by organic Free Cash Flow.",
-      "last_guided_source": "Coca-Cola İçecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
+      "last_guided_source": "Coca-Cola \u0130\u00e7ecek (CCI) FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 30% - 40% payout of attributable net profit for Annual Dividend Payout Policy. Can you confirm whether current execution at 35% payout policy maintained remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -326,7 +326,7 @@
   },
   "management_questions": [
     {
-      "question": "Detail 2027 Türkiye price/mix recovery vs sweetener/packaging cost hedges and net leverage trajectory.",
+      "question": "Detail 2027 T\u00fcrkiye price/mix recovery vs sweetener/packaging cost hedges and net leverage trajectory.",
       "focus_area": "Margins",
       "relevance": "Q3 EBITDA fell 17.1% YoY despite +8.3% volume growth.",
       "conviction_trigger": "EBITDA margin stabilization >18%."
@@ -354,8 +354,7 @@
       "net_leverage": 1.4,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-06-30",
@@ -368,8 +367,7 @@
       "net_leverage": 1.3,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-09-30",
@@ -382,8 +380,7 @@
       "net_leverage": 1.2,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-12-31",
@@ -396,8 +393,7 @@
       "net_leverage": 1.1,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-03-31",
@@ -410,8 +406,7 @@
       "net_leverage": 1.07,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-06-30",
@@ -424,8 +419,7 @@
       "net_leverage": 1.0,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-09-30",
@@ -438,8 +432,7 @@
       "net_leverage": 0.95,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-12-31",
@@ -452,8 +445,7 @@
       "net_leverage": 0.93,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-03-31",
@@ -466,8 +458,7 @@
       "net_leverage": 0.97,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-06-30",
@@ -480,8 +471,7 @@
       "net_leverage": 1.03,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-20",
@@ -494,8 +484,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 360.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-21",
@@ -508,8 +497,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-24",
@@ -522,8 +510,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-25",
@@ -536,8 +523,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-27",
@@ -550,8 +536,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-28",
@@ -564,8 +549,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-29",
@@ -578,8 +562,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-30",
@@ -592,8 +575,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-01",
@@ -606,8 +588,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-04",
@@ -620,8 +601,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-05",
@@ -634,8 +614,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-06",
@@ -648,8 +627,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-07",
@@ -662,8 +640,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-08",
@@ -676,8 +653,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-15",
@@ -690,8 +666,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-16",
@@ -704,8 +679,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-23",
@@ -718,8 +692,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-24",
@@ -732,8 +705,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-25",
@@ -746,8 +718,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-26",
@@ -760,8 +731,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-27",
@@ -774,8 +744,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-28",
@@ -788,8 +757,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-29",
@@ -802,8 +770,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-30",
@@ -816,8 +783,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-31",
@@ -830,8 +796,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-07",
@@ -844,8 +809,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-08",
@@ -858,8 +822,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-09",
@@ -872,8 +835,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-10",
@@ -886,8 +848,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-11",
@@ -900,8 +861,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-14",
@@ -914,8 +874,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-15",
@@ -928,8 +887,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-16",
@@ -942,8 +900,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-17",
@@ -956,8 +913,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-18",
@@ -970,8 +926,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-21",
@@ -984,8 +939,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-22",
@@ -998,8 +952,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-23",
@@ -1012,8 +965,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-24",
@@ -1026,8 +978,7 @@
       "net_leverage": 1.05,
       "ebitda": 720.0,
       "fcf": 150.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-25",
@@ -1040,8 +991,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-26",
@@ -1054,8 +1004,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-27",
@@ -1068,8 +1017,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-28",
@@ -1082,8 +1030,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-29",
@@ -1096,8 +1043,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-30",
@@ -1110,8 +1056,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-01",
@@ -1124,8 +1069,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-02",
@@ -1138,8 +1082,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- / BBB",
+      "price": 97.2,
+      "ytm": 5.35,
+      "spread_bp": 130,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1147,7 +1103,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "Coca-Cola İçecek (CCI): Forward Earnings & Refinancing Profile",
+      "report_title": "Coca-Cola \u0130\u00e7ecek (CCI): Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1242,36 +1198,36 @@
       "Coca-Cola System bottling moat across 12 countries."
     ],
     "negatives": [
-      "Q326 EBITDA fell 17.1% YoY to TRY 12.6bn (TAS 29) on Türkiye margin compression and input costs.",
+      "Q326 EBITDA fell 17.1% YoY to TRY 12.6bn (TAS 29) on T\u00fcrkiye margin compression and input costs.",
       "FX & repatriation risks in Pakistan, Iraq, and Central Asia.",
-      "Sovereign/macro volatility in core Türkiye market."
+      "Sovereign/macro volatility in core T\u00fcrkiye market."
     ],
     "background": {
-      "business_overview": "5th largest Coca-Cola bottler globally by volume, operating across Türkiye, Central Asia, Pakistan, and Iraq.",
-      "asset_perimeter": "Türkiye, Pakistan, Kazakhstan, Uzbekistan, Azerbaijan, Iraq, Jordan, Kyrgyzstan, Tajikistan, Turkmenistan.",
+      "business_overview": "5th largest Coca-Cola bottler globally by volume, operating across T\u00fcrkiye, Central Asia, Pakistan, and Iraq.",
+      "asset_perimeter": "T\u00fcrkiye, Pakistan, Kazakhstan, Uzbekistan, Azerbaijan, Iraq, Jordan, Kyrgyzstan, Tajikistan, Turkmenistan.",
       "ownership_governance": "50.3% Anadolu Efes, 20.1% The Coca-Cola Company; BIST-listed (CCOLA)."
     },
     "recent_drivers": [
       "9M26 (Nov-26): Net sales TRY 198.5bn (+5.4%), EBIT TRY 31.0bn (+14.3%), NI +23.1%, net leverage cut to 0.3x.",
-      "Q3 2026 Results: Volume 516m unit cases (+8.3% YoY), TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on Türkiye softness and raw material costs.",
+      "Q3 2026 Results: Volume 516m unit cases (+8.3% YoY), TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on T\u00fcrkiye softness and raw material costs.",
       "9M26 net sales TRY 198.5bn (+5.4% reported) led by Pakistan/Uzbekistan volume growth; 9M EBIT TRY 31.0bn (+14.3% YoY, 15.6% margin +121bps), NI +23.1% YoY, net debt/EBITDA deleveraged sharply to 0.3x."
     ],
     "catalysts": [
       {
         "date": "Mar 2027",
-        "event": "FY2026 Audited Results & 2027 Türkiye Pricing Outlook",
-        "impact": "Tests margin stabilization in Türkiye."
+        "event": "FY2026 Audited Results & 2027 T\u00fcrkiye Pricing Outlook",
+        "impact": "Tests margin stabilization in T\u00fcrkiye."
       },
       {
         "date": "2027-03-03",
         "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Coca-Cola İçecek (CCI)."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Coca-Cola \u0130\u00e7ecek (CCI)."
       }
     ],
     "last_updated": "2026-11-25",
     "management_questions": [
       {
-        "question": "Detail 2027 Türkiye price/mix recovery vs sweetener/packaging cost hedges and net leverage trajectory.",
+        "question": "Detail 2027 T\u00fcrkiye price/mix recovery vs sweetener/packaging cost hedges and net leverage trajectory.",
         "focus_area": "Margins",
         "relevance": "Q3 EBITDA fell 17.1% YoY despite +8.3% volume growth.",
         "conviction_trigger": "EBITDA margin stabilization >18%."
@@ -1294,7 +1250,7 @@
       "title": "Q3 2026 Results: +8.3% Volume Growth Offset by -17.1% TAS 29 EBITDA Compression",
       "source": "CCI Q3 2026 Release",
       "status": "Q3/9M 2026 Credit Update",
-      "summary": "Q326 sales volume 516m unit cases (+8.3% YoY) led by Pakistan/Uzbekistan; Q3 TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on Türkiye pricing & input costs."
+      "summary": "Q326 sales volume 516m unit cases (+8.3% YoY) led by Pakistan/Uzbekistan; Q3 TAS 29 EBITDA TRY 12.6bn (-17.1% YoY) on T\u00fcrkiye pricing & input costs."
     }
   ]
 }

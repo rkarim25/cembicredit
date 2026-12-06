@@ -16,7 +16,7 @@
     "model_file": "Globalworth_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8143-ab7e-c57ee0e5159a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Globalworth_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "Globalworth FY25 Audited & H1 2026 LSE Results / Fitch Affirmation, read 2026-12-02; quotes await [BBG]"
@@ -32,14 +32,22 @@
       "reported_ebitda": 137.0,
       "ebitda": 137.0,
       "net_debt": 968.0,
-      "observations": "FY25 rev €236.3m (-0.8% YoY on industrial sales), NOI €137.0m (LFL €138.6m, +1%), net debt €968.0m (vs €989m FY24), LTV 37.0%, portfolio €2.6bn."
+      "observations": "FY25 rev \u20ac236.3m (-0.8% YoY on industrial sales), NOI \u20ac137.0m (LFL \u20ac138.6m, +1%), net debt \u20ac968.0m (vs \u20ac989m FY24), LTV 37.0%, portfolio \u20ac2.6bn."
     },
     {
       "period": "H126",
       "is_audited": false,
       "currency": "EUR",
       "source": "Globalworth H1 2026 Interim Results (LSE)",
-      "observations": "H126 portfolio €2.6bn (+0.4% vs Dec-25), contracted rent €195.5m (+3.2%), occupancy 86.6%, EPRA earnings €24.0m (+35.6% YoY); total debt cut €133.4m incl. Feb-26 €125m partial redemption of 6.25% 2029 notes; post-redemption liquidity ~€279.1m."
+      "observations": "H126 portfolio \u20ac2.6bn (+0.4% vs Dec-25), contracted rent \u20ac195.5m (+3.2%), occupancy 86.6%, EPRA earnings \u20ac24.0m (+35.6% YoY); total debt cut \u20ac133.4m incl. Feb-26 \u20ac125m partial redemption of 6.25% 2029 notes; post-redemption liquidity ~\u20ac279.1m.",
+      "revenue": 119.9
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Globalworth Real Estate Investments FY2024 Annual Report, read 06-Dec-26",
+      "revenue": 238.3
     }
   ],
   "capital_structure_tranches": [
@@ -52,7 +60,7 @@
       "maturity": "2029-03-31",
       "seniority": "Senior Unsecured",
       "governing_law": "English Law",
-      "observation": "€125m partial redemption executed in Feb-2026"
+      "observation": "\u20ac125m partial redemption executed in Feb-2026"
     },
     {
       "tranche_name": "Globalworth 6.250% Senior Unsecured Eurobonds due 2030 & Secured Bank Debt",
@@ -63,7 +71,7 @@
       "maturity": "2030-03-31",
       "seniority": "Senior Unsecured / Secured",
       "governing_law": "English / CEE Law",
-      "observation": "Backstopped by ~€279.1m post-redemption liquidity & 37.0% LTV"
+      "observation": "Backstopped by ~\u20ac279.1m post-redemption liquidity & 37.0% LTV"
     }
   ],
   "debt_maturities": {
@@ -76,8 +84,8 @@
     "source": "Globalworth H126 & Fitch Disclosures"
   },
   "covenant_analysis": {
-    "debt_incurrence_covenant": "EMTN LTV <=60% (actual 37.0% FY25, improving in H126 post €133.4m debt reduction)",
-    "restricted_payments_covenant": "Disciplined scrip/cash dividend policy preserving ~€279m liquidity",
+    "debt_incurrence_covenant": "EMTN LTV <=60% (actual 37.0% FY25, improving in H126 post \u20ac133.4m debt reduction)",
+    "restricted_payments_covenant": "Disciplined scrip/cash dividend policy preserving ~\u20ac279m liquidity",
     "change_of_control_put": "CPIPG & Aroundtown (~60.6% Zakiono consortium) co-control",
     "negative_pledge": "EMTN unencumbered asset and priority debt tests"
   },
@@ -100,7 +108,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": 14.0,
     "restructuring_framework": "Guernsey / English Law",
-    "thesis": "Low 37.0% LTV against €2.6bn Grade-A Polish/Romanian office portfolio and €133.4m H126 debt reduction support Fitch BBB-."
+    "thesis": "Low 37.0% LTV against \u20ac2.6bn Grade-A Polish/Romanian office portfolio and \u20ac133.4m H126 debt reduction support Fitch BBB-."
   },
   "credit_view": {
     "last_updated": "2026-12-02",
@@ -110,12 +118,12 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Globalworth retained its Fitch 'BBB-' Stable investment-grade rating (vs S&P 'BB') after executing a €125m partial redemption of its 6.25% 2029 notes in Feb-26 and cutting total debt by €133.4m in H126. H126 EPRA earnings jumped +35.6% YoY to €24.0m with occupancy up to 86.6% and ~€279m liquidity."
+      "summary": "Globalworth retained its Fitch 'BBB-' Stable investment-grade rating (vs S&P 'BB') after executing a \u20ac125m partial redemption of its 6.25% 2029 notes in Feb-26 and cutting total debt by \u20ac133.4m in H126. H126 EPRA earnings jumped +35.6% YoY to \u20ac24.0m with occupancy up to 86.6% and ~\u20ac279m liquidity."
     },
     "positives": [
-      "Fitch 'BBB-' Stable rating preserved on conservative 37.0% LTV and €2.6bn Grade-A portfolio.",
-      "Proactive deleveraging: €133.4m H126 debt paydown incl. €125m partial redemption of 6.25% 2029 notes.",
-      "H126 EPRA earnings +35.6% YoY to €24.0m with inflation-linked rents (+3.2% contracted rent)."
+      "Fitch 'BBB-' Stable rating preserved on conservative 37.0% LTV and \u20ac2.6bn Grade-A portfolio.",
+      "Proactive deleveraging: \u20ac133.4m H126 debt paydown incl. \u20ac125m partial redemption of 6.25% 2029 notes.",
+      "H126 EPRA earnings +35.6% YoY to \u20ac24.0m with inflation-linked rents (+3.2% contracted rent)."
     ],
     "negatives": [
       "Split IG/HY rating (Fitch BBB- vs S&P BB) limiting crossover IG buyer base.",
@@ -124,13 +132,13 @@
     ],
     "background": {
       "business_overview": "Leading Grade-A office investor in Poland and Romania.",
-      "asset_perimeter": "€2.6bn commercial real estate portfolio; €195.5m annualized contracted rent.",
+      "asset_perimeter": "\u20ac2.6bn commercial real estate portfolio; \u20ac195.5m annualized contracted rent.",
       "ownership_governance": "AIM-listed (GWI); majority owned by Zakiono Enterprises (CPIPG & Aroundtown)."
     },
     "recent_drivers": [
-      "H126: EPRA earnings €24.0m (+35.6% YoY), occupancy 86.6%, contracted rent €195.5m (+3.2%), total debt cut €133.4m.",
-      "Feb-26: Executed €125m partial redemption of 6.25% 2029 Eurobonds; post-redemption liquidity €279.1m.",
-      "Fitch affirmed 'BBB-' Stable; FY25 LTV improved to 37.0% (vs 38.1% FY24), NOI €137.0m."
+      "H126: EPRA earnings \u20ac24.0m (+35.6% YoY), occupancy 86.6%, contracted rent \u20ac195.5m (+3.2%), total debt cut \u20ac133.4m.",
+      "Feb-26: Executed \u20ac125m partial redemption of 6.25% 2029 Eurobonds; post-redemption liquidity \u20ac279.1m.",
+      "Fitch affirmed 'BBB-' Stable; FY25 LTV improved to 37.0% (vs 38.1% FY24), NOI \u20ac137.0m."
     ],
     "catalysts": [
       {
@@ -146,7 +154,7 @@
     ],
     "management_questions": [
       {
-        "question": "Confirm exact H126 net LTV and unencumbered asset ratio post €133.4m debt reduction.",
+        "question": "Confirm exact H126 net LTV and unencumbered asset ratio post \u20ac133.4m debt reduction.",
         "focus_area": "Leverage",
         "relevance": "BBB- defense"
       },
@@ -166,7 +174,7 @@
     {
       "guidance_metric": "Deleveraging & Occupancy",
       "management_target": "Maintain LTV <40% & defend Fitch BBB- IG rating",
-      "current_runrate": "H126 debt -€133.4m, EPRA earnings +35.6%, LTV <=37%",
+      "current_runrate": "H126 debt -\u20ac133.4m, EPRA earnings +35.6%, LTV <=37%",
       "tracking_status": "On Track",
       "variance_analysis": "Proactive Feb-26 tender cut gross debt",
       "last_guided_source": "Globalworth H126 LSE",
@@ -183,7 +191,7 @@
   },
   "management_questions": [
     {
-      "question": "Confirm exact H126 net LTV and unencumbered asset ratio post €133.4m debt reduction.",
+      "question": "Confirm exact H126 net LTV and unencumbered asset ratio post \u20ac133.4m debt reduction.",
       "focus_area": "Leverage",
       "relevance": "BBB- defense"
     },
@@ -201,10 +209,10 @@
   "historical_notes": [
     {
       "date": "2026-12-02",
-      "title": "Initial Coverage: Globalworth (Fitch BBB-, H126 Debt -€133.4m, EPRA +35.6%)",
+      "title": "Initial Coverage: Globalworth (Fitch BBB-, H126 Debt -\u20ac133.4m, EPRA +35.6%)",
       "source": "Globalworth FY25 Audited & H1 2026 LSE Results / Fitch Affirmation, read 2026-12-02; quotes await [BBG]",
       "status": "Current Living View",
-      "summary": "Fitch BBB- Stable; H126 EPRA +35.6% to €24.0m, debt -€133.4m (incl. €125m 2029 redemption), LTV 37.0%."
+      "summary": "Fitch BBB- Stable; H126 EPRA +35.6% to \u20ac24.0m, debt -\u20ac133.4m (incl. \u20ac125m 2029 redemption), LTV 37.0%."
     }
   ],
   "annotations": [
@@ -213,7 +221,7 @@
       "sector": "Real Estate",
       "topic": "Feb-26 Note Redemption & H126 Earnings",
       "source": "Globalworth FY25 Audited & H1 2026 LSE Results / Fitch Affirmation, read 2026-12-02",
-      "note": "Fitch BBB- Stable / S&P BB; H126 debt cut €133.4m (incl. €125m 6.25% 2029 redemption), EPRA +35.6% to €24m."
+      "note": "Fitch BBB- Stable / S&P BB; H126 debt cut \u20ac133.4m (incl. \u20ac125m 6.25% 2029 redemption), EPRA +35.6% to \u20ac24m."
     }
   ],
   "market_history": [
@@ -228,8 +236,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- Stable (Fitch) / BB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

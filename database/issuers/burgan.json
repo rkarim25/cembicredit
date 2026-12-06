@@ -16,7 +16,7 @@
     "model_file": "Burgan_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-819e-b6a9-f0323e0cc483",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Burgan_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-23",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "KWD",
     "provenance": "financials built 23-Nov-26 from Burgan Bank FY2025 & 9M 2026 Boursa Kuwait filings (Nov-26); quotes await [BBG] capture"
@@ -44,7 +44,9 @@
       "net_profit": 22.0,
       "observations": {
         "notes": "9M26 assets KWD 9.4bn (vs 8.9bn 9M25), deposits KWD 5.5bn (+6% YoY; Kuwait +5%), loans KWD 5.1bn (+8% YoY), attributable NPAT KWD 22m (vs 32m 9M25 due to Turkey IAS 29 hyperinflation & cautious provisioning), cost of credit eased to 50bp."
-      }
+      },
+      "car_pct": 16.3,
+      "cet1_pct": 10.9
     }
   ],
   "capital_structure_tranches": [
@@ -186,8 +188,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-24",
@@ -200,8 +201,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -214,8 +214,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -228,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -242,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -256,8 +253,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -270,8 +266,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -284,8 +279,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -298,8 +292,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -312,8 +305,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A+ (Fitch) / BBB+ (CI)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -347,7 +352,7 @@
   "historical_notes": [
     {
       "date": "2026-11-23",
-      "title": "Burgan Bank K.P.S.C. — Verified Filings & Credit Profile",
+      "title": "Burgan Bank K.P.S.C. \u2014 Verified Filings & Credit Profile",
       "source": "financials built 23-Nov-26 from Burgan Bank FY2025 & 9M 2026 Boursa Kuwait filings (Nov-26); quotes await [BBG] capture",
       "summary": "9M26 assets KWD 9.4bn, deposits KWD 5.5bn (+6%), loans KWD 5.1bn (+8%), NPAT KWD 22m (Turkey IAS 29 drag), CoR 50bp. $500m 2.75% T2 Dec-31 (XS2265369491) & $500m 5.7492% Perp AT1 (XS2019231823)."
     }

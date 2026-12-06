@@ -16,7 +16,7 @@
     "model_file": "Anadolu_Efes_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81a3-8695-f269a47788e3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Anadolu_Efes_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "financials built 25-Nov-26 from Anadolu Efes FY2025 Audited IAS 29 Filings & Fitch Nov-26 Rating Action; quotes await [BBG]",
@@ -47,7 +47,10 @@
       "observations": {
         "notes": "FY25 proforma rev TRY 243,847.1m (+2.5%), BNRI EBITDA TRY 40,509.5m (16.6% margin), FCF -TRY 4,179.6m on heavy capex & interest."
       },
-      "calculated_ebitda": 40509.5
+      "calculated_ebitda": 40509.5,
+      "gross_debt": 101602.4,
+      "net_debt": 49652.8,
+      "net_leverage": 1.23
     },
     {
       "period": "9M26",
@@ -56,7 +59,9 @@
       "source": "Anadolu Efes 9M 2026 Results & Fitch Nov-26 Review, read 25-Nov-26",
       "observations": {
         "notes": "9M26 domestic beer volumes fell ~15% YoY amid Turkish inflation; Fitch affirmed BB with Negative Outlook in Nov-26 forecasting YE26 gross leverage ~4.7x."
-      }
+      },
+      "gross_debt": 101602.4,
+      "net_debt": 49652.8
     }
   ],
   "capital_structure_tranches": [
@@ -94,10 +99,10 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Fitch affirmed Anadolu Efes at BB with Negative Outlook in Nov-26 as 9M26 domestic beer volumes dropped ~15% YoY and loss of Russian JV dividends leaves Beer Group carrying elevated standalone debt (Fitch projects ~4.7x YE26 gross leverage). 50.3% control of Coca-Cola İçecek (CCI) remains the core credit anchor."
+      "summary": "Fitch affirmed Anadolu Efes at BB with Negative Outlook in Nov-26 as 9M26 domestic beer volumes dropped ~15% YoY and loss of Russian JV dividends leaves Beer Group carrying elevated standalone debt (Fitch projects ~4.7x YE26 gross leverage). 50.3% control of Coca-Cola \u0130\u00e7ecek (CCI) remains the core credit anchor."
     },
     "positives": [
-      "Controlling 50.3% ownership of high-margin, low-leverage Coca-Cola İçecek (CCI, 0.3x net leverage at 9M26).",
+      "Controlling 50.3% ownership of high-margin, low-leverage Coca-Cola \u0130\u00e7ecek (CCI, 0.3x net leverage at 9M26).",
       "Leading market shares in Turkey, Kazakhstan, Georgia, and Moldova beer markets.",
       "2028 USD Eurobond maturity provides medium-term runway."
     ],
@@ -107,7 +112,7 @@
       "Negative FY25 consolidated FCF (-TRY 4.18bn) due to capex and interest costs."
     ],
     "background": {
-      "business_overview": "Turkish beverage conglomerate operating Beer Group across Turkey/CIS and consolidating Coca-Cola İçecek (50.3%).",
+      "business_overview": "Turkish beverage conglomerate operating Beer Group across Turkey/CIS and consolidating Coca-Cola \u0130\u00e7ecek (50.3%).",
       "asset_perimeter": "Beer operations in Turkey, Kazakhstan, Georgia, Moldova + 50.3% stake in CCI.",
       "ownership_governance": "Anadolu Group (43%) and AB InBev (24%); Borsa Istanbul listed (AEFES)."
     },
@@ -203,8 +208,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-11-26",
@@ -217,8 +221,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-11-27",
@@ -231,8 +234,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-11-28",
@@ -245,8 +247,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-11-29",
@@ -259,8 +260,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-11-30",
@@ -273,8 +273,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-12-01",
@@ -287,8 +286,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
     },
     {
       "date": "2026-12-02",
@@ -301,8 +299,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Lagging",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Negative (Fitch, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -312,12 +322,12 @@
     "recovery_base_pct": 94.0,
     "implied_stress_ev_multiple": 5.5,
     "restructuring_framework": "Turkey Commercial Law",
-    "thesis": "Fitch affirmed Anadolu Efes at BB with Negative Outlook in Nov-26 as 9M26 domestic beer volumes dropped ~15% YoY and loss of Russian JV dividends leaves Beer Group carrying elevated standalone debt (Fitch projects ~4.7x YE26 gross leverage). 50.3% control of Coca-Cola İçecek (CCI) remains the core credit anchor. Structural recovery anchored by Turkey consumer & retail asset perimeter and AEFES 3.375% Jun 2028 ($500M, XS2355105292) seniority."
+    "thesis": "Fitch affirmed Anadolu Efes at BB with Negative Outlook in Nov-26 as 9M26 domestic beer volumes dropped ~15% YoY and loss of Russian JV dividends leaves Beer Group carrying elevated standalone debt (Fitch projects ~4.7x YE26 gross leverage). 50.3% control of Coca-Cola \u0130\u00e7ecek (CCI) remains the core credit anchor. Structural recovery anchored by Turkey consumer & retail asset perimeter and AEFES 3.375% Jun 2028 ($500M, XS2355105292) seniority."
   },
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "Anadolu Efes — Verified Filings & Credit Profile",
+      "title": "Anadolu Efes \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Anadolu Efes FY2025 Audited IAS 29 Filings & Fitch Nov-26 Rating Action; quotes await [BBG]",
       "summary": "Fitch affirmed BB / Negative Outlook in Nov-26 on 9M26 -15% Turkish beer volumes and ~4.7x projected YE26 gross leverage."
     }

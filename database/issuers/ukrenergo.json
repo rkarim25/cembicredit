@@ -217,8 +217,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -231,8 +230,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -245,8 +243,7 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -259,8 +256,7 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -273,8 +269,7 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -287,8 +282,7 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -301,8 +295,7 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -315,8 +308,20 @@
       "net_leverage": null,
       "ebitda": -500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": -500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -337,7 +342,7 @@
     },
     {
       "date": "2026-11-27",
-      "title": "NPC Ukrenergo — Verified Filings & Credit Profile",
+      "title": "NPC Ukrenergo \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Ukrenergo Fitch Oct-26 Post-Restructuring Review & Mavka Finance Exchange Docs; quotes await [BBG]",
       "summary": "Fitch upgraded Ukrenergo to CCC from RD following completion of $825m guaranteed Eurobond debt-for-energy swap and DFC-backed notes."
     }

@@ -9,7 +9,7 @@
     "type": "bank",
     "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
     "tier": "BBB",
-    "benchmark_bond": "Banca Transilvania €1bn Sr Pref 2032 & €500m Tier 2 (Sep-26)",
+    "benchmark_bond": "Banca Transilvania \u20ac1bn Sr Pref 2032 & \u20ac500m Tier 2 (Sep-26)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -31,7 +31,7 @@
       "car_pct": 21.2,
       "npl_pct": 2.6,
       "observations": {
-        "notes": "FY25 CET1 ~17.3%, Total CAR ~21.2%, NPL ~2.4%-2.8%; issued landmark €600m AT1 in Nov-25."
+        "notes": "FY25 CET1 ~17.3%, Total CAR ~21.2%, NPL ~2.4%-2.8%; issued landmark \u20ac600m AT1 in Nov-25."
       }
     },
     {
@@ -44,13 +44,13 @@
       "car_pct": 21.5,
       "npl_pct": 2.8,
       "observations": {
-        "notes": "9M26 group net profit RON 3.8bn (+18% YoY), operating income +17% YoY, LCR 238%; issued €1bn Sr Pref 2032 (Apr-26) & €500m Tier 2 (Sep-26)."
+        "notes": "9M26 group net profit RON 3.8bn (+18% YoY), operating income +17% YoY, LCR 238%; issued \u20ac1bn Sr Pref 2032 (Apr-26) & \u20ac500m Tier 2 (Sep-26)."
       }
     }
   ],
   "capital_structure_tranches": [
     {
-      "tranche_name": "Banca Transilvania €1bn Senior Preferred Eurobond due 2032",
+      "tranche_name": "Banca Transilvania \u20ac1bn Senior Preferred Eurobond due 2032",
       "instrument_type": "Senior Preferred Eurobond",
       "currency": "EUR",
       "amount_outstanding_usd_m": 1080.0,
@@ -60,7 +60,7 @@
       "governing_law": "English"
     },
     {
-      "tranche_name": "Banca Transilvania €500m Tier 2 Subordinated Notes (Sep-26)",
+      "tranche_name": "Banca Transilvania \u20ac500m Tier 2 Subordinated Notes (Sep-26)",
       "instrument_type": "Tier 2 Subordinated",
       "currency": "EUR",
       "amount_outstanding_usd_m": 540.0,
@@ -70,7 +70,7 @@
       "governing_law": "English"
     },
     {
-      "tranche_name": "Banca Transilvania €600m AT1 Perpetual Notes (Nov-25)",
+      "tranche_name": "Banca Transilvania \u20ac600m AT1 Perpetual Notes (Nov-25)",
       "instrument_type": "Additional Tier 1 Perpetual",
       "currency": "EUR",
       "amount_outstanding_usd_m": 650.0,
@@ -87,7 +87,7 @@
     "2029": 400.0,
     "2030_plus": 1570.0,
     "total_outstanding_usd_m": 2270.0,
-    "source": "Banca Transilvania €1bn 2032 Sr Pref (Apr-26), €500m Tier 2 (Sep-26), €600m AT1 (Nov-25) & SNP curve."
+    "source": "Banca Transilvania \u20ac1bn 2032 Sr Pref (Apr-26), \u20ac500m Tier 2 (Sep-26), \u20ac600m AT1 (Nov-25) & SNP curve."
   },
   "credit_view": {
     "last_updated": "2026-11-28",
@@ -97,11 +97,11 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Romania's largest lender delivered 9M26 group net profit of RON 3.8bn (+18% YoY), +17% operating income growth, 238% LCR, ~21.5% CAR, and ~2.8% NPLs. BT raised €1bn Senior Preferred 2032s (Apr-26) and €500m Tier 2 (Sep-26), building robust MREL/subordination cushions ahead of sovereign fiscal noise (Fitch BBB Negative)."
+      "summary": "Romania's largest lender delivered 9M26 group net profit of RON 3.8bn (+18% YoY), +17% operating income growth, 238% LCR, ~21.5% CAR, and ~2.8% NPLs. BT raised \u20ac1bn Senior Preferred 2032s (Apr-26) and \u20ac500m Tier 2 (Sep-26), building robust MREL/subordination cushions ahead of sovereign fiscal noise (Fitch BBB Negative)."
     },
     "positives": [
       "Undisputed #1 Romanian banking franchise (>20% market share) posting +18% YoY 9M26 net profit (RON 3.8bn).",
-      "Exceptional 238% LCR liquidity and ~21.5% CAR bolstered by €500m Tier 2 (Sep-26) and €600m AT1 (Nov-25).",
+      "Exceptional 238% LCR liquidity and ~21.5% CAR bolstered by \u20ac500m Tier 2 (Sep-26) and \u20ac600m AT1 (Nov-25).",
       "Strong organic earnings generation absorbs OTP Romania integration."
     ],
     "negatives": [
@@ -116,8 +116,8 @@
     },
     "recent_drivers": [
       "9M26: Group net profit RON 3.8bn (+18% YoY), operating income +17% YoY, LCR 238%.",
-      "2026 Issuance: €1bn Senior Preferred 2032 (Apr-26, inaugural IG bond) and €500m Tier 2 (Sep-26).",
-      "9M26 group net profit RON 3.8bn (+18% YoY), operating income +17% YoY, LCR 238%; issued €1bn Sr Pref 2032 (Apr-26) & €500m Tier 2 (Sep-26)."
+      "2026 Issuance: \u20ac1bn Senior Preferred 2032 (Apr-26, inaugural IG bond) and \u20ac500m Tier 2 (Sep-26).",
+      "9M26 group net profit RON 3.8bn (+18% YoY), operating income +17% YoY, LCR 238%; issued \u20ac1bn Sr Pref 2032 (Apr-26) & \u20ac500m Tier 2 (Sep-26)."
     ],
     "catalysts": [
       {
@@ -138,7 +138,7 @@
         "relevance": "Drives post-merger operating leverage."
       },
       {
-        "question": "Detail MREL surplus post-€1bn Sr Pref and €500m Tier 2 issuances and 2027 supply plans.",
+        "question": "Detail MREL surplus post-\u20ac1bn Sr Pref and \u20ac500m Tier 2 issuances and 2027 supply plans.",
         "focus_area": "MREL Supply",
         "relevance": "Gauges EUR bond issuance."
       },
@@ -155,7 +155,7 @@
       "management_target": "Sustain ROE >20%, LCR >200% & full MREL buffer",
       "current_runrate": "9M26 profit RON 3.8bn (+18%); LCR 238%; CAR ~21.5%",
       "tracking_status": "Ahead of Target",
-      "variance_analysis": "Apr/Sep-26 €1.5bn issuances fully covered MREL.",
+      "variance_analysis": "Apr/Sep-26 \u20ac1.5bn issuances fully covered MREL.",
       "last_guided_source": "BT 9M26 Release",
       "last_verified_period": "9M26"
     }
@@ -175,7 +175,7 @@
       "relevance": "Drives post-merger operating leverage."
     },
     {
-      "question": "Detail MREL surplus post-€1bn Sr Pref and €500m Tier 2 issuances and 2027 supply plans.",
+      "question": "Detail MREL surplus post-\u20ac1bn Sr Pref and \u20ac500m Tier 2 issuances and 2027 supply plans.",
       "focus_area": "MREL Supply",
       "relevance": "Gauges EUR bond issuance."
     },
@@ -189,17 +189,17 @@
     {
       "issuer_id": "banca_transilvania",
       "sector": "Banks",
-      "topic": "9M26 Profit RON 3.8bn (+18%) & €1.5bn 2026 Issuance",
+      "topic": "9M26 Profit RON 3.8bn (+18%) & \u20ac1.5bn 2026 Issuance",
       "source": "Banca Transilvania FY25 Audited Report & 9M26 BVB Filing, read 28-Nov-26",
-      "note": "9M26 profit RON 3.8bn (+18%), LCR 238%, CAR ~21.5%, NPL ~2.8%; €1bn 2032 Sr Pref (Apr-26) + €500m Tier 2 (Sep-26)."
+      "note": "9M26 profit RON 3.8bn (+18%), LCR 238%, CAR ~21.5%, NPL ~2.8%; \u20ac1bn 2032 Sr Pref (Apr-26) + \u20ac500m Tier 2 (Sep-26)."
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation — 9M26 BVB Results & 2026 EUR1.5bn Senior/T2 Issuance",
+      "title": "Initiation \u2014 9M26 BVB Results & 2026 EUR1.5bn Senior/T2 Issuance",
       "source": "Banca Transilvania FY25 Audited Report & 9M26 BVB Filing, read 28-Nov-26",
-      "summary": "Added Banca Transilvania (BBB Neg/Baa2): 9M26 profit RON 3.8bn (+18%), €1bn 2032 Sr Pref + €500m T2."
+      "summary": "Added Banca Transilvania (BBB Neg/Baa2): 9M26 profit RON 3.8bn (+18%), \u20ac1bn 2032 Sr Pref + \u20ac500m T2."
     }
   ],
   "market_history": [
@@ -214,8 +214,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-29",
@@ -228,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-30",
@@ -242,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-01",
@@ -256,8 +253,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-02",
@@ -270,8 +266,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "covenant_analysis": {

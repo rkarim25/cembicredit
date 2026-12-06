@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/tabreed.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB Stable (Fitch) / Baa3 Stable (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 2434.0 | 1252.0 | 970.0 | 4600.0 | 3.67 | 4.2 |
-| 2025A | 2456.0 | 1268.0 | -328.0 | 5830.0 | 4.6 | 3.8 |
+| 2025A | 2456.0 | 1268.0 | 809.4 | 5830.0 | 4.6 | 3.8 |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=tabreed) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/tabreed.json)

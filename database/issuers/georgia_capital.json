@@ -31,7 +31,7 @@
       "source": "Georgia Capital PLC FY2025 Audited Annual Report (LSE), read 25-Nov-26",
       "equity": 5190.0,
       "observations": {
-        "notes": "YE25 total NAV GEL 5.19bn (~$1.92bn, +44% YoY; NAV/share +61.2% YoY to GEL 154.68 / £42.44) driven by Lion Finance (BGEO) rally and GEL 700m capital return/deleveraging program."
+        "notes": "YE25 total NAV GEL 5.19bn (~$1.92bn, +44% YoY; NAV/share +61.2% YoY to GEL 154.68 / \u00a342.44) driven by Lion Finance (BGEO) rally and GEL 700m capital return/deleveraging program."
       }
     },
     {
@@ -188,8 +188,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -202,8 +201,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -216,8 +214,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -230,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -244,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -258,8 +253,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -272,8 +266,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -286,8 +279,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -300,8 +292,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (S&P, Jun-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -336,7 +340,7 @@
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "Georgia Capital PLC — Verified Filings & Credit Profile",
+      "title": "Georgia Capital PLC \u2014 Verified Filings & Credit Profile",
       "source": "financials rebuilt 25-Nov-26 from Georgia Capital FY24/FY25 Audited & H1/9M 2026 LSE Reports (S&P BB)",
       "summary": "YE25 NAV GEL 5.19bn (GEL 154.68/sh, +61.2% YoY); Q226 private portfolio rev +19.1%; S&P upgraded to BB."
     }

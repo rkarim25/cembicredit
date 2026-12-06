@@ -4,13 +4,13 @@ _Page created 28-Nov-26 from `database/issuers/samruk_energy.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 Stable (Moody's) / BB+ Stable (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  | 226241.0 |  |  |  |  |
+| 2024A | 573500.0 | 226241.0 |  |  |  |  |
 | 2025A | 752800.0 | 265000.0 |  | 495700.0 | 1.87 |  |
 _USD m unless the record says otherwise; audited years only._
 

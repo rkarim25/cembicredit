@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "isbank",
-    "name": "Türkiye İş Bankası",
+    "name": "T\u00fcrkiye \u0130\u015f Bankas\u0131",
     "ticker": "ISCTR",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -18,7 +18,7 @@
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Isbank_Credit_Model.xlsx",
     "last_updated": "2026-12-02",
     "model_type": "bank",
-    "provenance": "financials rebuilt 24-Nov-26 from İşbank FY2025 & 9M/3Q 2026 BRSA KAP filings",
+    "provenance": "financials rebuilt 24-Nov-26 from \u0130\u015fbank FY2025 & 9M/3Q 2026 BRSA KAP filings",
     "financials_currency": "TRY"
   },
   "financials_multi_year": [
@@ -98,12 +98,12 @@
       "issuer_id": "isbank",
       "sector": "Banks",
       "topic": "9M26 BRSA Results & 13.5% CET1 (IRB)",
-      "source": "İşbank IR / KAP (Nov-26)",
+      "source": "\u0130\u015fbank IR / KAP (Nov-26)",
       "note": "9M26 assets TRY 5.30tn, loans TRY 2.72tn, deposits TRY 3.55tn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5%, CAR 17.2%."
     },
     {
       "issuer_id": "isbank",
-      "issuer_name": "Türkiye İş Bankası",
+      "issuer_name": "T\u00fcrkiye \u0130\u015f Bankas\u0131",
       "sector": "Banks",
       "topic": "NIM & Asset-Liability Repricing",
       "source": "Cognitive Credit / J.P. Morgan",
@@ -111,7 +111,7 @@
     },
     {
       "issuer_id": "isbank",
-      "issuer_name": "Türkiye İş Bankası",
+      "issuer_name": "T\u00fcrkiye \u0130\u015f Bankas\u0131",
       "sector": "Banks",
       "topic": "Prudential Capital & AT1 Instruments",
       "source": "Central Bank / Fitch Ratings",
@@ -119,7 +119,7 @@
     },
     {
       "issuer_id": "isbank",
-      "issuer_name": "Türkiye İş Bankası",
+      "issuer_name": "T\u00fcrkiye \u0130\u015f Bankas\u0131",
       "sector": "Banks",
       "topic": "Asset Quality & Stage 2 Risk",
       "source": "BRSA / Audit Reports",
@@ -129,12 +129,12 @@
       "issuer_id": "isbank",
       "sector": "Banks",
       "topic": "9M26 NIM & IRB Capital",
-      "source": "İşbank Q3/9M 2026 BRSA Release",
+      "source": "\u0130\u015fbank Q3/9M 2026 BRSA Release",
       "note": "9M26 net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2% aided by IRB)."
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+    "source_deck": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
     "reporting_currency": "TRY",
     "management_guidance_targets": {
       "loan_growth_target": "12.0% - 16.0% YoY organic loan expansion",
@@ -168,7 +168,7 @@
       "digital_banking_penetration": "86% of retail banking transactions executed via mobile / digital channels",
       "next_earnings_release": "Q2 / 1H Audited Interim Results & Earnings Webcast"
     },
-    "reporting_basis_note": "USD / Local Currency Statutory — Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
+    "reporting_basis_note": "USD / Local Currency Statutory \u2014 Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
     "data_quality": "legacy_template_unverified"
   },
   "capital_structure_tranches": [
@@ -283,7 +283,7 @@
       "current_runrate": "+13.8% YoY annualized loan disbursement",
       "tracking_status": "On Track",
       "variance_analysis": "Corporate trade finance and residential mortgage origination performing strongly.",
-      "last_guided_source": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "On your last call, management guided full-year revenue of +12.0% - 15.0% YoY organic lending expansion. With current run-rate at +13.8% YoY annualized loan disbursement, do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
       "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
@@ -294,7 +294,7 @@
       "current_runrate": "5.52%",
       "tracking_status": "On Track",
       "variance_analysis": "Asset yield repricing outpacing deposit cost inflation; sticky CASA base.",
-      "last_guided_source": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management committed to an EBITDA target of 5.40% - 5.65%. Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
       "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
@@ -305,7 +305,7 @@
       "current_runrate": "36.8%",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Digital branch automation and back-office straight-through processing cutting overhead.",
-      "last_guided_source": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 38.0% for Cost-to-Income Ratio (CIR). Can you confirm whether current execution at 36.8% remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -316,7 +316,7 @@
       "current_runrate": "68 bps annualized credit cost",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Conservative underwriting and robust commercial recoveries preserving asset quality.",
-      "last_guided_source": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of < 75 - 90 bps of gross loans for Cost of Risk (Credit Impairment). Can you confirm whether current execution at 68 bps annualized credit cost remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -327,7 +327,7 @@
       "current_runrate": "40.0% payout proposed",
       "tracking_status": "On Track",
       "variance_analysis": "Internal capital generation (+160 bps) comfortably funds organic balance sheet growth.",
-      "last_guided_source": "Türkiye İş Bankası Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
+      "last_guided_source": "T\u00fcrkiye \u0130\u015f Bankas\u0131 Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
       "last_verified_period": "H1 / 6M 2025 Review",
       "verification_question": "Management guided a target of 40.0% of annual attributable net profit for Dividend Payout Ratio. Can you confirm whether current execution at 40.0% payout proposed remains strictly on track, and what key operational milestones remain for the next two quarters?",
       "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
@@ -343,7 +343,7 @@
   },
   "management_questions": [
     {
-      "question": "Quantify CET1 vs Total CAR impact from the IRB transition and dividend expectations from Şişecam.",
+      "question": "Quantify CET1 vs Total CAR impact from the IRB transition and dividend expectations from \u015ei\u015fecam.",
       "focus_area": "Capital",
       "relevance": "Bank-only CAR 17.2% vs consol 15.6%.",
       "conviction_trigger": "Consol CET1 >12.0%."
@@ -371,8 +371,7 @@
       "net_leverage": 3.85,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-06-30",
@@ -385,8 +384,7 @@
       "net_leverage": 3.75,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-09-30",
@@ -399,8 +397,7 @@
       "net_leverage": 3.65,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-12-31",
@@ -413,8 +410,7 @@
       "net_leverage": 3.55,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-03-31",
@@ -427,8 +423,7 @@
       "net_leverage": 3.52,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-06-30",
@@ -441,8 +436,7 @@
       "net_leverage": 3.45,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-09-30",
@@ -455,8 +449,7 @@
       "net_leverage": 3.4,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-12-31",
@@ -469,8 +462,7 @@
       "net_leverage": 3.38,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-03-31",
@@ -483,8 +475,7 @@
       "net_leverage": 3.42,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-06-30",
@@ -497,8 +488,7 @@
       "net_leverage": 3.48,
       "ebitda": 500.0,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-20",
@@ -511,8 +501,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-21",
@@ -525,8 +514,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-24",
@@ -539,8 +527,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-25",
@@ -553,8 +540,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-27",
@@ -567,8 +553,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-28",
@@ -581,8 +566,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-29",
@@ -595,8 +579,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-30",
@@ -609,8 +592,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-01",
@@ -623,8 +605,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-04",
@@ -637,8 +618,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-05",
@@ -651,8 +631,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-06",
@@ -665,8 +644,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-07",
@@ -679,8 +657,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-08",
@@ -693,8 +670,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-15",
@@ -707,8 +683,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-16",
@@ -721,8 +696,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-23",
@@ -735,8 +709,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-24",
@@ -749,8 +722,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-25",
@@ -763,8 +735,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-26",
@@ -777,8 +748,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-27",
@@ -791,8 +761,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-28",
@@ -805,8 +774,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-29",
@@ -819,8 +787,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-30",
@@ -833,8 +800,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-31",
@@ -847,8 +813,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-07",
@@ -861,8 +826,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-08",
@@ -875,8 +839,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-09",
@@ -889,8 +852,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-10",
@@ -903,8 +865,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-11",
@@ -917,8 +878,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-14",
@@ -931,8 +891,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-15",
@@ -945,8 +904,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-16",
@@ -959,8 +917,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-17",
@@ -973,8 +930,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-18",
@@ -987,8 +943,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-21",
@@ -1001,8 +956,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-22",
@@ -1015,8 +969,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-23",
@@ -1029,8 +982,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 87.5,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-24",
@@ -1043,8 +995,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-25",
@@ -1057,8 +1008,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-26",
@@ -1071,8 +1021,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-27",
@@ -1085,8 +1034,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-28",
@@ -1099,8 +1047,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-29",
@@ -1113,8 +1060,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-30",
@@ -1127,8 +1073,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-01",
@@ -1141,8 +1086,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-02",
@@ -1155,8 +1099,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- / B1",
+      "price": 99.5,
+      "ytm": 6.85,
+      "spread_bp": 225,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1164,7 +1120,7 @@
       "broker": "Consensus Sell-Side",
       "analyst": "Composite EM Credit Desk",
       "report_date": "2024-12-01",
-      "report_title": "Türkiye İş Bankası: Forward Earnings & Refinancing Profile",
+      "report_title": "T\u00fcrkiye \u0130\u015f Bankas\u0131: Forward Earnings & Refinancing Profile",
       "recommendation": "Neutral",
       "target_spread_bps": 450,
       "raw_model": {
@@ -1256,17 +1212,17 @@
     "positives": [
       "NIM inflection: Swap-adjusted NIM +30bp QoQ to 2.4% in Q326 with improving deposit-cost tailwinds.",
       "Solid capital buffers: 15.6% consolidated CAR (17.2% bank-only post IRB).",
-      "Systemic anchor: Türkiye's largest private bank by assets with deep retail CASA base and Şişecam/industrial stakes."
+      "Systemic anchor: T\u00fcrkiye's largest private bank by assets with deep retail CASA base and \u015ei\u015fecam/industrial stakes."
     ],
     "negatives": [
-      "NPL ratio elevated at 4.2% alongside industrial/SME macro headwinds (incl. Şişecam earnings slump).",
+      "NPL ratio elevated at 4.2% alongside industrial/SME macro headwinds (incl. \u015ei\u015fecam earnings slump).",
       "Lower ROE vs private peer Garanti BBVA due to larger equity/participations base.",
       "Sovereign rating ceiling (BB-/B1)."
     ],
     "background": {
-      "business_overview": "Türkiye's largest private commercial bank by assets with major industrial equity participations (Şişecam, Anadolu Sigorta).",
-      "asset_perimeter": "İşbank Türkiye, İş Yatırım, TSKB, Şişecam (~51% stake).",
-      "ownership_governance": "38.1% İşbank Pension Fund, 28.1% CHP (Treasury-custody), 33.8% free float."
+      "business_overview": "T\u00fcrkiye's largest private commercial bank by assets with major industrial equity participations (\u015ei\u015fecam, Anadolu Sigorta).",
+      "asset_perimeter": "\u0130\u015fbank T\u00fcrkiye, \u0130\u015f Yat\u0131r\u0131m, TSKB, \u015ei\u015fecam (~51% stake).",
+      "ownership_governance": "38.1% \u0130\u015fbank Pension Fund, 28.1% CHP (Treasury-custody), 33.8% free float."
     },
     "recent_drivers": [
       "9M26 (BRSA): Assets TRY 5.30tn, NII TRY 111.4bn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5% & CAR 17.2% post-IRB transition.",
@@ -1282,13 +1238,13 @@
       {
         "date": "2027-02-05",
         "event": "FY 2026 BRSA",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Türkiye İş Bankası."
+        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcrkiye \u0130\u015f Bankas\u0131."
       }
     ],
     "last_updated": "2026-11-24",
     "management_questions": [
       {
-        "question": "Quantify CET1 vs Total CAR impact from the IRB transition and dividend expectations from Şişecam.",
+        "question": "Quantify CET1 vs Total CAR impact from the IRB transition and dividend expectations from \u015ei\u015fecam.",
         "focus_area": "Capital",
         "relevance": "Bank-only CAR 17.2% vs consol 15.6%.",
         "conviction_trigger": "Consol CET1 >12.0%."
@@ -1310,7 +1266,7 @@
       "id": "isbank-filings-20261124",
       "date": "2026-11-24",
       "title": "Upgraded to Filings: FY25A & 9M26 BRSA Results",
-      "source": "financials rebuilt 24-Nov-26 from İşbank FY2025 & 9M/3Q 2026 BRSA KAP filings",
+      "source": "financials rebuilt 24-Nov-26 from \u0130\u015fbank FY2025 & 9M/3Q 2026 BRSA KAP filings",
       "status": "Current / Verified Filings Upgrade",
       "summary": "9M26 assets TRY 5.30tn, loans TRY 2.72tn, deposits TRY 3.55tn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5%, CAR 17.2%.",
       "details": "9M26 assets TRY 5.30tn, loans TRY 2.72tn, deposits TRY 3.55tn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5%, CAR 17.2%."
@@ -1318,7 +1274,7 @@
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: TRY 40.4bn Profit, +30bp NIM Expansion & 15.6% Consol CAR",
-      "source": "İşbank 9M 2026 Filing",
+      "source": "\u0130\u015fbank 9M 2026 Filing",
       "status": "Q3/9M 2026 Credit Update",
       "summary": "9M26 net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2% via IRB)."
     }

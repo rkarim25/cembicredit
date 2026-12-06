@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -28,7 +28,7 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Index: EMBI GD membership and weight, GBI-EM membership: to be filled.
 - Outstanding Eurobonds (ISIN, coupon, maturity, size, governing law, CAC type): to be filled.
 - IMF: programme type, size, approval and review dates, or none: to be filled.
-- Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Stable, 08-Dec-25) (Rating Agencies, Dec-25). [08-Oct-26]
+- Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Positive, 04-Dec-26 — revised from Stable on fiscal prudence and debt falling toward 29.9% of GDP) (Rating Agencies, Dec-26). [06-Dec-26]
 
 ## 1. External position
 - Central Bank of Oman gross foreign assets and gold stood at OMR 7.068bn ($18.38bn) at end-2024, providing ~5 months of import cover (Central Bank of Oman, Dec-24). [08-Oct-26]
@@ -81,3 +81,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 01-Jan-28 Enactment of 5% Personal Income Tax under Royal Decree No. 56/2025 (Official Gazette, Jul-25).
 - [Calendar] 17-Jan-28 Maturity of $1.75bn OMAN 5.625% Eurobond (Ministry of Finance, Sep-26).
 - [Calendar] 25-Jan-31 Maturity of $1.75bn OMAN 6.250% Eurobond (Ministry of Finance, Sep-26).
+
+### 06-Dec-26 (CEMBI credit & news pass)
+- [Snapshot] Fitch Ratings affirmed Oman's Long-Term IDR at `BBB-` and revised the Outlook to Positive from Stable on 04-Dec-26, citing fiscal prudence, a projected 0.8% of GDP budget surplus in 2026, and government debt declining toward 29.9% of GDP (Fitch Ratings, 04-Dec-26).

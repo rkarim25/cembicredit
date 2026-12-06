@@ -4,14 +4,14 @@ _Page created 30-Nov-26 from `database/issuers/tav.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ / Baa3 (Groupe ADP Subsidiary).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 1660.0 | 489.4 |  | 1720.0 | 3.52 |  |
-| 2025A | 1823.0 | 560.0 | 223.0 | 1620.0 | 2.89 |  |
+| 2024A | 1660.0 | 489.4 | 154.4 | 1722.8 | 3.52 |  |
+| 2025A | 1823.2 | 560.2 | 222.6 | 1619.3 | 2.89 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=tav) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/tav.json)

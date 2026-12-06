@@ -4,12 +4,13 @@ _Page created 27-Nov-26 from `database/issuers/leviathan.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB (Fitch) / Ba3 (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2024A | 955.0 |  |  |  |  |  |
 | 2025A | 1090.0 | 1013.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 

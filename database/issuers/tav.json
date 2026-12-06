@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "tav",
-    "name": "TAV Havalimanları Holding A.Ş. (TAV Airports)",
+    "name": "TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports)",
     "ticker": "TAVHL",
     "country": "Turkey",
     "region": "Turkey",
@@ -182,7 +182,7 @@
       "ownership_governance": "Rated BB+ / Baa3 (Groupe ADP Subsidiary); disclosures sourced from TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 Results: Revenue EUR 1,461m (+5%), EBITDA EUR 502m (+7%): Net profit doubled to EUR 173m; duty-free spend/pax +21% to EUR 10.00.",
+      "Oct 2026 \u2014 9M26 Results: Revenue EUR 1,461m (+5%), EBITDA EUR 502m (+7%): Net profit doubled to EUR 173m; duty-free spend/pax +21% to EUR 10.00.",
       "9M26 revenue EUR 1,461m (+5% YoY); EBITDA EUR 502m (+7% YoY); net profit doubled to EUR 173m; duty-free spend/pax EUR 10.00 (+21% YoY).",
       "2025A: FY25 revenue EUR 1.823bn (+10%); EBITDA EUR 560m (+14%); FCF EUR 223m (+44%); net debt fell 6% to EUR 1.62bn (2.89x)."
     ],
@@ -195,7 +195,7 @@
       },
       {
         "date": "2027-02-18",
-        "event": "TAV Havalimanları Holding A.Ş. (TAV Airports) FY 2026 Financial Release",
+        "event": "TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports) FY 2026 Financial Release",
         "impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance.",
         "credit_impact": "Verifies full-year cash flow conversion, capital structure headroom, and updated 2027 guidance."
       }
@@ -212,7 +212,7 @@
         "relevance": "Asset durability"
       },
       {
-        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanları Holding A.Ş. (TAV Airports).",
+        "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports).",
         "focus_area": "FCF & EBITDA Quality",
         "relevance": "Deleveraging capacity"
       }
@@ -249,7 +249,7 @@
       "relevance": "Asset durability"
     },
     {
-      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanları Holding A.Ş. (TAV Airports).",
+      "question": "Reconcile reported vs cash EBITDA and detail 2027 capex/working capital FCF conversion for TAV Havalimanlar\u0131 Holding A.\u015e. (TAV Airports).",
       "focus_area": "FCF & EBITDA Quality",
       "relevance": "Deleveraging capacity"
     }
@@ -283,8 +283,7 @@
       "net_leverage": 3.52,
       "ebitda": 489.4,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -297,8 +296,7 @@
       "net_leverage": 3.52,
       "ebitda": 489.4,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -311,8 +309,20 @@
       "net_leverage": 3.52,
       "ebitda": 489.4,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.52,
+      "ebitda": 489.4,
+      "fcf": 154.4,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/kmg.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- KZOK 5.375% 2030: price 88.5, YTM 6.75%, spread 270bp (as of 2026-11-24).
+- KZOK 5.375% 2030: price 88.5, YTM 6.75%, spread 270bp (as of 2026-12-02).
 - Rating as recorded: BBB (S&P) / Baa1 (Moody's) / BBB (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 8330000.0 | 2001000.0 | 1199000.0 | 1163000.0 | 0.58 |  |
-| 2025A | 9371000.0 | 2598000.0 |  | 375000.0 | 0.14 |  |
+| 2024A | 8330261.0 | 2001000.0 | 1199100.0 | 1163000.0 | 0.58 |  |
+| 2025A | 9371488.0 | 2598000.0 | 1232846.0 | 375000.0 | 0.14 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=kmg) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/kmg.json)

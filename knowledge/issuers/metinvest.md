@@ -4,15 +4,16 @@ _Page created 08-Oct-26 from `database/issuers/metinvest.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - METINV 7.65% 2027 ($322-332m): price 93.27, YTM 14.98%, spread 1022bp (as of 2026-12-02).
 - Rating as recorded: CCC+ (S&P) / CCC- (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 8050.0 | 1009.0 |  | 1335.0 | 1.32 |  |
-| 2025A | 7242.0 | 765.0 |  | 1065.0 | 1.39 |  |
+| 2023A | 7397.0 | 861.0 | 402.0 | 1335.0 | 1.6 | 5.2 |
+| 2024A | 8050.0 | 957.0 | 252.0 | 1048.0 | 1.1 | 5.9 |
+| 2025A | 7242.0 | 765.0 | -1.0 | 1065.0 | 1.4 | 5.5 |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=metinvest) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/metinvest.json)

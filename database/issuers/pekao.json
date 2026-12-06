@@ -9,14 +9,14 @@
     "type": "bank",
     "rating": "A- (S&P) / BBB+ Stable (Fitch)",
     "tier": "IG",
-    "benchmark_bond": "PEOPOL 4.276% Jul 2037c32 Tier 2 (€500m, XS3438593926)",
+    "benchmark_bond": "PEOPOL 4.276% Jul 2037c32 Tier 2 (\u20ac500m, XS3438593926)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
     "model_file": "Bank_Pekao_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8101-a8a9-e5b2b0e01430",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Pekao_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "PLN",
     "provenance": "financials built 26-Nov-26 from Bank Pekao FY24/FY25 Audited & Q3 2026 WSE Statements + Tier 2 Bond Filings; quotes await [BBG]",
@@ -45,11 +45,13 @@
       "total_income": 17165.0,
       "ppop": 11635.0,
       "net_profit": 7015.0,
-      "assets": 337858.0,
+      "assets": 352200.0,
       "car_pct": 19.4,
       "observations": {
-        "notes": "FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued €500m Tier 2 due Feb-36 (XS3238272572) in Nov-25."
-      }
+        "notes": "FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued \u20ac500m Tier 2 due Feb-36 (XS3238272572) in Nov-25."
+      },
+      "loans": 197300.0,
+      "deposits": 268500.0
     },
     {
       "period": "9M26",
@@ -58,8 +60,11 @@
       "source": "Bank Pekao Q3 2026 Capital & Jul-26 Tier 2 Issuance Disclosures, read 26-Nov-26",
       "car_pct": 20.2,
       "observations": {
-        "notes": "Total Capital Ratio (TCR) rose to ~20.2% by Q3 2026 following €500m Sustainable Tier 2 issuance in Jul-26 (4.276% due Jul-37c32, XS3438593926)."
-      }
+        "notes": "Total Capital Ratio (TCR) rose to ~20.2% by Q3 2026 following \u20ac500m Sustainable Tier 2 issuance in Jul-26 (4.276% due Jul-37c32, XS3438593926)."
+      },
+      "loans": 219800.0,
+      "deposits": 288100.0,
+      "net_profit": 4264.0
     }
   ],
   "capital_structure_tranches": [
@@ -78,7 +83,7 @@
       "seniority": "Tier 2 Subordinated",
       "governing_law": "English / Polish",
       "isin": "XS3438593926",
-      "observation": "€500m issued Jul-26; fixed 4.276% for 6Y then 3M Euribor+margin."
+      "observation": "\u20ac500m issued Jul-26; fixed 4.276% for 6Y then 3M Euribor+margin."
     },
     {
       "instrument": "Bank Pekao 4.0101% Tier 2 due Feb 2036",
@@ -95,7 +100,7 @@
       "seniority": "Tier 2 Subordinated",
       "governing_law": "English / Polish",
       "isin": "XS3238272572",
-      "observation": "€500m issued Nov-25."
+      "observation": "\u20ac500m issued Nov-25."
     }
   ],
   "debt_maturities": {
@@ -105,7 +110,7 @@
     "2029": 0.0,
     "2030_plus": 1080.0,
     "total_outstanding_usd_m": 1080.0,
-    "source": "Bank Pekao €1.0bn Tier 2 EMTN tranches (XS3238272572 & XS3438593926)."
+    "source": "Bank Pekao \u20ac1.0bn Tier 2 EMTN tranches (XS3238272572 & XS3438593926)."
   },
   "credit_view": {
     "last_updated": "2026-11-26",
@@ -115,7 +120,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+      "summary": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two \u20ac500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
     },
     "positives": [
       "~20.2% Q3 2026 Total Capital Ratio and PLN 7.0bn+ earnings power.",
@@ -133,9 +138,9 @@
       "ownership_governance": "PZU & Polish Development Fund (PFR) strategic shareholders; WSE listed."
     },
     "recent_drivers": [
-      "Q3/Jul-26: TCR rose to 20.2% following €500m 4.276% Tier 2 issue (XS3438593926).",
-      "2025A: FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued €500m Tier 2 due Feb-36 (XS3238272572) in Nov-25.",
-      "9M26: Total Capital Ratio (TCR) rose to ~20.2% by Q3 2026 following €500m Sustainable Tier 2 issuance in Jul-26 (4.276% due Jul-37c32, XS3438593926)."
+      "Q3/Jul-26: TCR rose to 20.2% following \u20ac500m 4.276% Tier 2 issue (XS3438593926).",
+      "2025A: FY25 operating income PLN 17,165m, gross operating profit PLN 11,635m, NPAT PLN 7,015m (+10% YoY), assets PLN 337.86bn, TCR ~19.4%. Issued \u20ac500m Tier 2 due Feb-36 (XS3238272572) in Nov-25.",
+      "9M26: Total Capital Ratio (TCR) rose to ~20.2% by Q3 2026 following \u20ac500m Sustainable Tier 2 issuance in Jul-26 (4.276% due Jul-37c32, XS3438593926)."
     ],
     "catalysts": [
       {
@@ -173,7 +178,7 @@
       "management_target": "TCR >17% & high-teens ROE",
       "current_runrate": "Q3-26 TCR ~20.2%; FY25 NPAT PLN 7.02bn",
       "tracking_status": "Beating Target",
-      "variance_analysis": "Twin €500m Tier 2 issuances fortified total capital.",
+      "variance_analysis": "Twin \u20ac500m Tier 2 issuances fortified total capital.",
       "last_guided_source": "Bank Pekao Q3-26 Release",
       "last_verified_period": "Q3 2026"
     }
@@ -199,9 +204,9 @@
     {
       "issuer_id": "pekao",
       "sector": "Banks",
-      "topic": "Q3-26 20.2% TCR & Dual €500m Tier 2 Issues (XS3438593926)",
+      "topic": "Q3-26 20.2% TCR & Dual \u20ac500m Tier 2 Issues (XS3438593926)",
       "source": "Bank Pekao WSE / Bondblox (2026)",
-      "note": "FY25 NPAT PLN 7.02bn, assets PLN 337.9bn; Q3-26 TCR 20.2%; €500m Tier 2 XS3238272572 & XS3438593926."
+      "note": "FY25 NPAT PLN 7.02bn, assets PLN 337.9bn; Q3-26 TCR 20.2%; \u20ac500m Tier 2 XS3238272572 & XS3438593926."
     }
   ],
   "next_earnings_release": {
@@ -224,8 +229,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -238,8 +242,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -252,8 +255,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -266,8 +268,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -280,8 +281,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -294,8 +294,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -308,17 +307,29 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A- (S&P) / BBB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier — Bank Pekao S.A.",
+      "title": "Initial Filings Dossier \u2014 Bank Pekao S.A.",
       "source": "financials built 26-Nov-26 from Bank Pekao FY24/FY25 Audited & Q3 2026 WSE Statements + Tier 2 Bond Filings; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
-      "summary": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+      "summary": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two \u20ac500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
     }
   ],
   "covenant_analysis": {

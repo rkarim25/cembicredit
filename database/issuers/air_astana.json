@@ -16,7 +16,7 @@
     "model_file": "Air_Astana_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-811e-93e6-f8b8355db263",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Air_Astana_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-06",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "USD",
     "provenance": "Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30; quotes await [BBG]"
@@ -28,7 +28,8 @@
       "currency": "USD",
       "source": "Air Astana FY25 Audited LSE/KASE Report",
       "net_leverage": 1.3,
-      "observations": "YE25 Net Debt/EBITDAR ~1.3x prior to 2026 fleet expansion."
+      "observations": "YE25 Net Debt/EBITDAR ~1.3x prior to 2026 fleet expansion.",
+      "revenue": 1453.9
     },
     {
       "period": "9M26",
@@ -42,6 +43,13 @@
       "ebitda_margin_pct": 19.1,
       "net_leverage": 1.89,
       "observations": "9M26 revenue & other income $1,293m (+17.9% YoY; Q3 $529.1m +20.6%); EBITDAR $247.3m (-5.7% YoY); 9M26 net loss -$2.7m (Q3 net profit +$18.5m); fleet 63-65 aircraft; Net Debt/EBITDAR 1.89x (below <3.0x ceiling)."
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Air Astana Group FY2024 Audited Results (LSE/AIX), read 06-Dec-26",
+      "revenue": 1304.9
     }
   ],
   "capital_structure_tranches": [
@@ -118,7 +126,7 @@
       "ownership_governance": "Rated BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%); disclosures sourced from Air Astana FY25 KASE/LSE Annual Report & 9M 2026 Financial Results, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x: Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet.",
+      "Nov 2026 \u2014 9M26 Results: Rev $1,293m (+17.9%), EBITDAR $247.3m, Net Lev 1.89x: Strong Q3 profit ($18.5m) nearly erased H1 loss while funding 63-65 aircraft fleet.",
       "9M26 revenue & other income $1,293m (+17.9% YoY; Q3 $529.1m +20.6%); EBITDAR $247.3m (-5.7% YoY); 9M26 net loss -$2.7m (Q3 net profit +$18.5m); fleet 63-65 aircraft; Net Debt/EBITDAR 1.89x (below <3.0x ceiling).",
       "2025A: YE25 Net Debt/EBITDAR ~1.3x prior to 2026 fleet expansion."
     ],
@@ -219,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -233,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -247,8 +253,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

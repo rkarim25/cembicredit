@@ -4,13 +4,14 @@ _Page created 30-Nov-26 from `database/issuers/air_astana.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  | 1.3 |  |
+| 2024A | 1304.9 |  |  |  |  |  |
+| 2025A | 1453.9 |  |  |  | 1.3 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=air_astana) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/air_astana.json)

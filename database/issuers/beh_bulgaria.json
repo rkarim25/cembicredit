@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
     "tier": "BB",
-    "benchmark_bond": "BEH €800m Senior Unsecured Eurobond (Euronext Dublin)",
+    "benchmark_bond": "BEH \u20ac800m Senior Unsecured Eurobond (Euronext Dublin)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -32,7 +32,7 @@
   ],
   "capital_structure_tranches": [
     {
-      "tranche_name": "BEH €800m 5-Year Senior Unsecured Eurobond (Euronext Dublin)",
+      "tranche_name": "BEH \u20ac800m 5-Year Senior Unsecured Eurobond (Euronext Dublin)",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "EUR",
       "amount_outstanding_usd_m": 870.0,
@@ -181,7 +181,7 @@
       "title": "Initial Coverage: Bulgarian Energy Holding (Fitch BB+ Positive, Moody's Ba1, IG Rising-Star)",
       "source": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02; quotes await [BBG]",
       "status": "Current Living View",
-      "summary": "100% Bulgarian state utility; Fitch BB+ Positive (IG catalyst on sovereign upgrade), Moody's Ba1 Stable; €800m 5Y Eurobond."
+      "summary": "100% Bulgarian state utility; Fitch BB+ Positive (IG catalyst on sovereign upgrade), Moody's Ba1 Stable; \u20ac800m 5Y Eurobond."
     }
   ],
   "annotations": [
@@ -190,7 +190,7 @@
       "sector": "Utilities",
       "topic": "Fitch BB+ Positive & IG Rising-Star Catalyst",
       "source": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02",
-      "note": "Fitch BB+ Positive (SCP bb, +2 uplift to BBB- on sovereign upgrade) / Moody's Ba1 Stable; €800m Eurobond."
+      "note": "Fitch BB+ Positive (SCP bb, +2 uplift to BBB- on sovereign upgrade) / Moody's Ba1 Stable; \u20ac800m Eurobond."
     }
   ],
   "market_history": [
@@ -205,8 +205,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

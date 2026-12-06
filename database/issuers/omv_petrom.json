@@ -16,7 +16,7 @@
     "model_file": "OMV_Petrom_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-8148-a825-ea85a5c06bdf",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OMV_Petrom_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-06",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "RON",
     "provenance": "OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30; quotes await [BBG]"
@@ -28,7 +28,8 @@
       "currency": "RON",
       "source": "OMV Petrom FY24 Audited BVB Annual Report",
       "revenue": 35880.0,
-      "observations": "FY24 sales revenues RON 35.88bn; Clean CCS Operating Result RON 11,175m; net income RON 3,634m; OMV Group leverage ratio 12%."
+      "observations": "FY24 sales revenues RON 35.88bn; Clean CCS Operating Result RON 11,175m; net income RON 3,634m; OMV Group leverage ratio 12%.",
+      "net_debt": -8076.0
     },
     {
       "period": "2025A",
@@ -40,7 +41,8 @@
       "reported_ebitda": 6480.0,
       "ebitda": 6480.0,
       "ebitda_margin_pct": 17.7,
-      "observations": "FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn."
+      "observations": "FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn.",
+      "net_debt": -5176.0
     },
     {
       "period": "Q126",
@@ -50,7 +52,8 @@
       "calculated_ebitda": 2390.0,
       "reported_ebitda": 2390.0,
       "ebitda": 2390.0,
-      "observations": "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes."
+      "observations": "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes.",
+      "net_debt": -2782.0
     }
   ],
   "capital_structure_tranches": [
@@ -127,7 +130,7 @@
       "ownership_governance": "Rated A3 / A- (Aligned with OMV Group) / Romania BBB-; disclosures sourced from OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 — 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding.",
+      "Nov 2026 \u2014 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding.",
       "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes.",
       "2025A: FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn."
     ],
@@ -228,8 +231,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -242,8 +244,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -256,8 +257,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

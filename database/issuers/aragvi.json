@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -622,7 +622,7 @@
       "sector": "Consumer",
       "topic": "Nov-26 Consent Mechanics (30-Nov Deadline, 0.75% Fee)",
       "source": "Fitch (23-Nov-26) & S&P Global Ratings",
-      "note": "Missed 20-Nov €450m coupon (10d grace to 30-Nov) + 26-Nov $300m coupon; defer ~$44m to Mar-27 w/ 0.75% fee; Fitch C / S&P CCC-."
+      "note": "Missed 20-Nov \u20ac450m coupon (10d grace to 30-Nov) + 26-Nov $300m coupon; defer ~$44m to Mar-27 w/ 0.75% fee; Fitch C / S&P CCC-."
     },
     {
       "issuer_id": "aragvi",
@@ -895,8 +895,7 @@
       "net_leverage": 2.98,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-06-30",
@@ -909,8 +908,7 @@
       "net_leverage": 2.88,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-09-30",
@@ -923,8 +921,7 @@
       "net_leverage": 2.78,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2024-12-31",
@@ -937,8 +934,7 @@
       "net_leverage": 2.68,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-03-31",
@@ -951,8 +947,7 @@
       "net_leverage": 2.65,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-06-30",
@@ -965,8 +960,7 @@
       "net_leverage": 2.58,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-09-30",
@@ -979,8 +973,7 @@
       "net_leverage": 2.53,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2025-12-31",
@@ -993,8 +986,7 @@
       "net_leverage": 2.51,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-03-31",
@@ -1007,8 +999,7 @@
       "net_leverage": 2.55,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-06-30",
@@ -1021,8 +1012,7 @@
       "net_leverage": 2.61,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-20",
@@ -1035,8 +1025,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": 80.0,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-21",
@@ -1049,8 +1038,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-24",
@@ -1063,8 +1051,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-25",
@@ -1077,8 +1064,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-27",
@@ -1091,8 +1077,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-28",
@@ -1105,8 +1090,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-29",
@@ -1119,8 +1103,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-09-30",
@@ -1133,8 +1116,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-01",
@@ -1147,8 +1129,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-04",
@@ -1161,8 +1142,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-05",
@@ -1175,8 +1155,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-06",
@@ -1189,8 +1168,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-07",
@@ -1203,8 +1181,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-08",
@@ -1217,8 +1194,7 @@
       "net_leverage": 2.63,
       "ebitda": 160.0,
       "fcf": -15.1,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-15",
@@ -1231,8 +1207,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-16",
@@ -1245,8 +1220,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-23",
@@ -1259,8 +1233,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-24",
@@ -1273,8 +1246,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-25",
@@ -1287,8 +1259,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-26",
@@ -1301,8 +1272,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-27",
@@ -1315,8 +1285,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-28",
@@ -1329,8 +1298,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-29",
@@ -1343,8 +1311,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-30",
@@ -1357,8 +1324,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-10-31",
@@ -1371,8 +1337,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-07",
@@ -1385,8 +1350,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-08",
@@ -1399,8 +1363,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-09",
@@ -1413,8 +1376,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-10",
@@ -1427,8 +1389,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-11",
@@ -1441,8 +1402,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-14",
@@ -1455,8 +1415,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-15",
@@ -1469,8 +1428,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-16",
@@ -1483,8 +1441,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-17",
@@ -1497,8 +1454,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-18",
@@ -1511,8 +1467,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-21",
@@ -1525,8 +1480,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-22",
@@ -1539,8 +1493,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-23",
@@ -1553,8 +1506,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-24",
@@ -1567,8 +1519,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-25",
@@ -1581,8 +1532,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-26",
@@ -1595,8 +1545,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-27",
@@ -1609,8 +1558,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-28",
@@ -1623,8 +1571,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-29",
@@ -1637,8 +1584,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-11-30",
@@ -1651,8 +1597,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-01",
@@ -1665,8 +1610,7 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
     },
     {
       "date": "2026-12-02",
@@ -1679,8 +1623,20 @@
       "net_leverage": 3.47,
       "ebitda": 212.5,
       "fcf": -52.2,
-      "guidance_status": "Ahead of Target",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1842,7 +1798,7 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)",
       "target_price": null,
@@ -1867,15 +1823,12 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "07-Dec-26 Deadline: Extended consent solicitation to defer ~$44m coupons on $450m 2029 & $300m 2031 notes through late Feb-27 under $1.342bn debt cap & RP freeze; S&P/Fitch SD/C watch.",
       "Late-Nov/Dec-26 Revised Consent Terms: Shortened coupon deferral target from March to February 2027, added $1.342bn debt cap, dividend halt, shareholder loan subordination, interest on deferred coupons, rolling 3-month cash flows from mid-Dec; consent deadline extended to 07-Dec-26.",
-      "29 Nov 2026 — Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
-      "Nov 2026 — Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
-      "Nov 2026 — Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
-      "20-26 Nov 26: Missed 20-Nov coupon on €450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD).",
-      "Nov-26: Launched consent solicitation to defer ~$44m coupons to Mar-27 after missing payment; S&P cut to CCC-, Fitch to C.",
-      "Nov 2026: S&P downgraded Aragvi to B- with Negative outlook citing weakened cash flow, ~$165M EBITDA vs ~$148M financing charges, and covenant waivers.",
-      "PXF Extension: Seeking extension of $247M pre-export working capital facility toward Jun-27 while lining up a $400M RCF for 2027.",
-      "Coupon servicing: Prioritizing semi-annual coupon payments on the 11.125% 2029 notes amid Black Sea freight/margin pressure."
+      "29 Nov 2026 \u2014 Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
+      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
+      "Nov 2026 \u2014 Emergency Deferral Package & Strict Creditor Covenants (20-29 Nov 2026): Following missed 20-Nov coupon, Trans-Oil brought forward the coupon deferral deadline to late Feb-27 and accepted a $1.342bn total debt cap, dividend/RP suspension, and mandatory monthly rolling cash-flow reporting; Fitch downgraded to 'C', S&P 'CCC-' CreditWatch Negative.",
+      "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD)."
     ],
     "catalysts": [
       {
@@ -1914,6 +1867,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "Aragvi 07-Dec-26 Extended Consent Solicitation Watch",
+      "source": "Aragvi Consent Notice / S&P / Fitch (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Bondholders vote by 07-Dec-26 on the tightened deferral package (late Feb-27 deferral, $1.342bn gross debt cap, shareholder loan subordination, rolling 3M cash flows from mid-Dec)."
+    },
+    {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: Consent Extended to 07-Dec-26 Under Tighter Feb-27 Terms",
       "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
@@ -1935,9 +1895,9 @@
     },
     {
       "date": "2026-11-28",
-      "title": "20-30 Nov 26 Grace Period & Consent Mechanics (0.75% Fee, €450m/29 & $300m/31)",
+      "title": "20-30 Nov 26 Grace Period & Consent Mechanics (0.75% Fee, \u20ac450m/29 & $300m/31)",
       "source": "Fitch (23-Nov-26) & S&P Global Ratings",
-      "summary": "Missed 20-Nov-26 coupon on €450m 11.125% Nov-29s (grace expires 30-Nov) + 26-Nov coupon on $300m 12.75% May-31s; 0.75% fee to defer ~$44m to Mar-27; Fitch C (RD watch), S&P CCC- (SD watch)."
+      "summary": "Missed 20-Nov-26 coupon on \u20ac450m 11.125% Nov-29s (grace expires 30-Nov) + 26-Nov coupon on $300m 12.75% May-31s; 0.75% fee to defer ~$44m to Mar-27; Fitch C (RD watch), S&P CCC- (SD watch)."
     },
     {
       "date": "2026-11-26",

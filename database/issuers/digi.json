@@ -9,14 +9,14 @@
     "type": "corp",
     "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
     "tier": "BB",
-    "benchmark_bond": "Digi €600m 4.625% Sr Sec 2031 (XS3216614084)",
+    "benchmark_bond": "Digi \u20ac600m 4.625% Sr Sec 2031 (XS3216614084)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
     "model_file": "Digi_Communications_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8123-abce-d7fe6b23679d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Digi_Communications_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26"
@@ -30,8 +30,9 @@
       "fcf": -337.0,
       "net_leverage": 4.3,
       "observations": {
-        "notes": "FY25 FOCF after leases -€337m on Spain/Portugal fiber rollout capex; Fitch EBITDA net leverage ~4.3x."
-      }
+        "notes": "FY25 FOCF after leases -\u20ac337m on Spain/Portugal fiber rollout capex; Fitch EBITDA net leverage ~4.3x."
+      },
+      "revenue": 2216.5
     },
     {
       "period": "9M26",
@@ -46,9 +47,16 @@
       "net_debt": 1800.0,
       "net_leverage": 2.7,
       "observations": {
-        "notes": "9M26 revenue €1.8bn (+11% YoY; Q3 €633m-€640m), Adj EBITDA ex-leases €528m (+21% YoY; Q3 €197m), Q326 capex €207m, net debt ~€1.8bn (co. leverage 2.7x)."
+        "notes": "9M26 revenue \u20ac1.8bn (+11% YoY; Q3 \u20ac633m-\u20ac640m), Adj EBITDA ex-leases \u20ac528m (+21% YoY; Q3 \u20ac197m), Q326 capex \u20ac207m, net debt ~\u20ac1.8bn (co. leverage 2.7x)."
       },
       "calculated_ebitda": 528.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Digi Communications N.V. FY2024 Annual Report (BVB), read 06-Dec-26",
+      "revenue": 1924.3
     }
   ],
   "capital_structure_tranches": [
@@ -81,7 +89,7 @@
     "2029": 400.0,
     "2030_plus": 900.0,
     "total_outstanding_usd_m": 1950.0,
-    "source": "Digi ~€1.8bn net debt incl. €600m 4.625% 2031 notes (XS3216614084) and senior secured bank debt."
+    "source": "Digi ~\u20ac1.8bn net debt incl. \u20ac600m 4.625% 2031 notes (XS3216614084) and senior secured bank debt."
   },
   "credit_view": {
     "last_updated": "2026-11-28",
@@ -91,15 +99,15 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Digi Communications delivered 9M26 revenue of €1.8bn (+11% YoY) and Adj EBITDA (ex-leases) of €528m (+21% YoY) on dominant Romanian fiber/mobile cash flows and rapid Spanish/Portuguese subscriber growth. Net debt stands at ~€1.8bn (company net leverage improved to 2.7x), while €600m 4.625% 2031 notes (BB+ / RR3) fund capex rollouts."
+      "summary": "Digi Communications delivered 9M26 revenue of \u20ac1.8bn (+11% YoY) and Adj EBITDA (ex-leases) of \u20ac528m (+21% YoY) on dominant Romanian fiber/mobile cash flows and rapid Spanish/Portuguese subscriber growth. Net debt stands at ~\u20ac1.8bn (company net leverage improved to 2.7x), while \u20ac600m 4.625% 2031 notes (BB+ / RR3) fund capex rollouts."
     },
     "positives": [
-      "Strong +21% YoY Adj EBITDA growth in 9M26 (€528m) driven by Romania market leadership and Spain scale-up.",
-      "Company-reported net leverage improved to 2.7x at 30-Sep-26 with €600m 2031 senior secured refinancing.",
+      "Strong +21% YoY Adj EBITDA growth in 9M26 (\u20ac528m) driven by Romania market leadership and Spain scale-up.",
+      "Company-reported net leverage improved to 2.7x at 30-Sep-26 with \u20ac600m 2031 senior secured refinancing.",
       "Senior secured notes rated BB+ / RR3 (one notch above Fitch BB IDR) on strong asset coverage."
     ],
     "negatives": [
-      "Elevated network rollout capex (Q326 alone €207m; FY25 FOCF -€337m) delays consolidated positive FCF.",
+      "Elevated network rollout capex (Q326 alone \u20ac207m; FY25 FOCF -\u20ac337m) delays consolidated positive FCF.",
       "Portuguese startup losses and competitive mobile pricing in Spain require ongoing capex.",
       "Founder control (RCS Management) with multi-jurisdiction subsidiary structure."
     ],
@@ -109,9 +117,9 @@
       "ownership_governance": "Controlled by Zoltan Teszari (RCS Management), listed on Bucharest Stock Exchange (DIGI)."
     },
     "recent_drivers": [
-      "9M26: Revenue €1.8bn (+11% YoY), Adj EBITDA ex-leases €528m (+21% YoY), net debt €1.8bn (2.7x co. leverage).",
-      "2031 Notes: Upsized €600m 4.625% Senior Secured Notes due 2031 (XS3216614084) rated BB+/RR3 by Fitch.",
-      "9M26 revenue €1.8bn (+11% YoY; Q3 €633m-€640m), Adj EBITDA ex-leases €528m (+21% YoY; Q3 €197m), Q326 capex €207m, net debt ~€1.8bn (co. leverage 2.7x)."
+      "9M26: Revenue \u20ac1.8bn (+11% YoY), Adj EBITDA ex-leases \u20ac528m (+21% YoY), net debt \u20ac1.8bn (2.7x co. leverage).",
+      "2031 Notes: Upsized \u20ac600m 4.625% Senior Secured Notes due 2031 (XS3216614084) rated BB+/RR3 by Fitch.",
+      "9M26 revenue \u20ac1.8bn (+11% YoY; Q3 \u20ac633m-\u20ac640m), Adj EBITDA ex-leases \u20ac528m (+21% YoY; Q3 \u20ac197m), Q326 capex \u20ac207m, net debt ~\u20ac1.8bn (co. leverage 2.7x)."
     ],
     "catalysts": [
       {
@@ -147,7 +155,7 @@
     {
       "guidance_metric": "EBITDA Growth & Capex Moderation",
       "management_target": "Sustain double-digit EBITDA growth while tapering peak Iberian capex",
-      "current_runrate": "9M26 EBITDA €528m (+21%); Q3 capex €207m; net lev 2.7x",
+      "current_runrate": "9M26 EBITDA \u20ac528m (+21%); Q3 capex \u20ac207m; net lev 2.7x",
       "tracking_status": "On Track",
       "variance_analysis": "Spain momentum offsetting Portugal startup costs.",
       "last_guided_source": "Digi 9M26 Release",
@@ -183,17 +191,17 @@
     {
       "issuer_id": "digi",
       "sector": "Technology",
-      "topic": "9M26 EBITDA €528m (+21%) & €600m 2031 Notes",
+      "topic": "9M26 EBITDA \u20ac528m (+21%) & \u20ac600m 2031 Notes",
       "source": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26",
-      "note": "9M26 rev €1.8bn (+11%), Adj EBITDA €528m (+21%), net debt €1.8bn (2.7x); XS3216614084 €600m 4.625% 2031 (Fitch BB+ / RR3)."
+      "note": "9M26 rev \u20ac1.8bn (+11%), Adj EBITDA \u20ac528m (+21%), net debt \u20ac1.8bn (2.7x); XS3216614084 \u20ac600m 4.625% 2031 (Fitch BB+ / RR3)."
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation — 9M26 Earnings & €600m 2031 Senior Secured Notes",
+      "title": "Initiation \u2014 9M26 Earnings & \u20ac600m 2031 Senior Secured Notes",
       "source": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26",
-      "summary": "Added Digi Communications (BB / BB+ Sr Sec): 9M26 EBITDA €528m (+21%), net debt €1.8bn, XS3216614084."
+      "summary": "Added Digi Communications (BB / BB+ Sr Sec): 9M26 EBITDA \u20ac528m (+21%), net debt \u20ac1.8bn, XS3216614084."
     }
   ],
   "market_history": [
@@ -208,8 +216,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -222,8 +229,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -236,8 +242,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -250,8 +255,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -264,8 +268,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

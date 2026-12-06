@@ -4,7 +4,7 @@ _Page created 30-Nov-26 from `database/issuers/im_group.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B / B- (Capped by Kenya Sovereign).
 

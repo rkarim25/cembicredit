@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/kegoc.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch).
 

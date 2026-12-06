@@ -16,7 +16,7 @@
     "model_file": "Energy_Development_Oman_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681c9a16befe772ff1d64",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energy_Development_Oman_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-06",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from EDO FY24/FY25 Financial Statements & Sukuk Prospectuses; quotes await [BBG]"
@@ -97,7 +97,7 @@
     "source": "EDO Sukuk Ltd USD trust certificate curve (XS2852997993, XS2689095086, XS3037926865) + Block 6 bank facilities."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Overweight / Oman National Block 6 Oil & Gas Anchor (<1x Leverage)",
       "target_price": null,
@@ -122,6 +122,7 @@
       "ownership_governance": "100% owned by the Government of the Sultanate of Oman."
     },
     "recent_drivers": [
+      "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "FY25: Revenue $14.77bn, EBIT $3.72bn, equity up to $11.63bn post-$3.31bn shareholder loan equity conversion.",
       "Jan-26: Priced 5.14% Sukuk due Jan-2036 (XS3037926865) extending debt maturity curve.",
       "2025A: FY25 revenue $14.77bn, EBIT $3.72bn (after $5.2bn royalties & $4.12bn DD&A), net profit $523m. Total equity rose to $11.63bn after $3.31bn shareholder loan converted to equity; leverage <1.0x."
@@ -203,8 +204,15 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "Oman Fitch Outlook Revised to Positive (04-Dec-26)",
+      "source": "Fitch Ratings (04-Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Fitch affirmed Oman at 'BBB-' and revised the outlook to Positive from Stable on fiscal prudence and declining sovereign debt (29.9% of GDP in 2026), reinforcing sovereign-support ceilings and tightening spread potential across Omani GREs and banks."
+    },
+    {
       "date": "2026-11-27",
-      "title": "Initiation — Oman Block 6 Anchor & Sukuk Curve",
+      "title": "Initiation \u2014 Oman Block 6 Anchor & Sukuk Curve",
       "source": "EDO FY24-FY25 Statements",
       "summary": "Added EDO (BBB-/BBB+) with FY24-FY25 financials, $3.31bn shareholder loan conversion, and 2031/2033/2036 sukuk ISINs."
     }
@@ -221,8 +229,7 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -235,8 +242,7 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -249,8 +255,7 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -263,8 +268,7 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -277,8 +281,7 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -291,8 +294,20 @@
       "net_leverage": 0.95,
       "ebitda": 8500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- (S&P) / BBB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.95,
+      "ebitda": 8500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

@@ -16,7 +16,7 @@
     "model_file": "mBank_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-8102-b812-eb832fc55fe0",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/mBank_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-06",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "PLN",
     "provenance": "mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings, read 2026-11-29; quotes await [BBG]"
@@ -41,8 +41,8 @@
       "currency": "PLN",
       "source": "mBank FY25 Annual Report",
       "assets": 280250.0,
-      "loans": 133220.0,
-      "deposits": 229150.0,
+      "loans": 133217.0,
+      "deposits": 229146.0,
       "equity": 21410.0,
       "net_profit": 3544.0,
       "roe_pct": 20.8,
@@ -59,7 +59,9 @@
       "net_profit": 3098.0,
       "npl_pct": 2.9,
       "roe_pct": 21.3,
-      "observations": "9M26 net profit PLN 3,098m (+23.8% YoY; Q3 record PLN 1,085m); gross loans PLN 164.4bn (+17.7% YoY); deposits PLN 254.7bn (+19.0%); NPL 2.9%; 9M ROTE 21.3%; CET1 +330 bps over KNF req."
+      "observations": "9M26 net profit PLN 3,098m (+23.8% YoY; Q3 record PLN 1,085m); gross loans PLN 164.4bn (+17.7% YoY); deposits PLN 254.7bn (+19.0%); NPL 2.9%; 9M ROTE 21.3%; CET1 +330 bps over KNF req.",
+      "cet1_pct": 12.7,
+      "car_pct": 14.5
     }
   ],
   "capital_structure_tranches": [
@@ -133,8 +135,8 @@
       "ownership_governance": "Rated BBB+ / A- (Commerzbank-Owned Polish D-SIB); disclosures sourced from mBank FY24/FY25 Annual Reports & 9M 2026 WSE Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 Results: Record Q3 Profit PLN 1,085m, 9M Profit PLN 3,098m (+23.8% YoY): Strong loan (+17.7%) and deposit (+19.0%) expansion with NPL improving to 2.9%.",
-      "Mid-2026 — EUR 750m May-2033 Green Bond Issuance: Pre-funded MREL requirements and extended debt profile into 2033.",
+      "Oct 2026 \u2014 9M26 Results: Record Q3 Profit PLN 1,085m, 9M Profit PLN 3,098m (+23.8% YoY): Strong loan (+17.7%) and deposit (+19.0%) expansion with NPL improving to 2.9%.",
+      "Mid-2026 \u2014 EUR 750m May-2033 Green Bond Issuance: Pre-funded MREL requirements and extended debt profile into 2033.",
       "9M26 net profit PLN 3,098m (+23.8% YoY; Q3 record PLN 1,085m); gross loans PLN 164.4bn (+17.7% YoY); deposits PLN 254.7bn (+19.0%); NPL 2.9%; 9M ROTE 21.3%; CET1 +330 bps over KNF req."
     ],
     "catalysts": [
@@ -234,8 +236,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -248,8 +249,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -262,8 +262,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -276,8 +275,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "covenant_analysis": {

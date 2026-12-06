@@ -131,7 +131,7 @@
         "relevance": "Key driver of FCF retention."
       },
       {
-        "question": "Detail Uzbekistan GTL utilization rate and FY26–27 upstream reserve-replacement capex.",
+        "question": "Detail Uzbekistan GTL utilization rate and FY26\u201327 upstream reserve-replacement capex.",
         "focus_area": "Operations",
         "relevance": "Natural gas decline curve management."
       },
@@ -149,7 +149,7 @@
       "relevance": "Key driver of FCF retention."
     },
     {
-      "question": "Detail Uzbekistan GTL utilization rate and FY26–27 upstream reserve-replacement capex.",
+      "question": "Detail Uzbekistan GTL utilization rate and FY26\u201327 upstream reserve-replacement capex.",
       "focus_area": "Operations",
       "relevance": "Natural gas decline curve management."
     },
@@ -195,8 +195,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -209,8 +208,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -223,8 +221,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -237,8 +234,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -251,8 +247,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -265,8 +260,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -279,8 +273,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -293,8 +286,7 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -307,8 +299,20 @@
       "net_leverage": 2.57,
       "ebitda": 16154000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -343,7 +347,7 @@
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "JSC Uzbekneftegaz (UNG) — Verified Filings & Credit Profile",
+      "title": "JSC Uzbekneftegaz (UNG) \u2014 Verified Filings & Credit Profile",
       "source": "financials rebuilt 25-Nov-26 from Uzbekneftegaz FY2024 Audited & HY2025 LTM Results + Fitch BB Positive",
       "summary": "FY24 rev UZS 34.13tn, adj EBITDA UZS 16.15tn, net debt 2.57x; LTM HY25 EBITDA UZS 16.69tn (~2.7x); Fitch BB Positive."
     }

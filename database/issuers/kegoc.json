@@ -117,8 +117,8 @@
       "ownership_governance": "Samruk-Kazyna (~85%), minority public float listed on KASE/AIX."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
-      "Nov 2026 — 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
+      "Nov 2026 \u2014 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
+      "Nov 2026 \u2014 9M 2026 Tariff-Driven Earnings Surge: Revenue KZT 355.7bn, Net Income KZT 84.7bn: Favorable national transmission tariff revisions lifted H126 revenue +31.1% YoY to KZT 240.1bn and 9M26 net income to KZT 84.7bn while keeping net leverage conservative at ~0.53x.",
       "Apr-26: S&P upgraded KEGOC to BBB- Stable (SACP bb+) on >45% FFO/debt visibility.",
       "FY25: Revenue KZT 397bn (~$736m), S&P Adj EBITDA KZT 152bn (38.3% margin)."
     ],
@@ -206,7 +206,7 @@
     },
     {
       "date": "2026-11-28",
-      "title": "Initiation — S&P BBB- Upgrade & FY25 Audited Results",
+      "title": "Initiation \u2014 S&P BBB- Upgrade & FY25 Audited Results",
       "source": "KEGOC FY25 Audited Financial Statements & S&P Apr-26 Upgrade Filing, read 28-Nov-26",
       "summary": "Added KEGOC (BBB-/Baa1/BBB): FY25 EBITDA KZT 152bn, FFO/debt >45%, KASE bond curve."
     }
@@ -223,8 +223,7 @@
       "net_leverage": null,
       "ebitda": 115000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -237,8 +236,7 @@
       "net_leverage": null,
       "ebitda": 115000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -251,8 +249,7 @@
       "net_leverage": null,
       "ebitda": 115000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -265,8 +262,7 @@
       "net_leverage": null,
       "ebitda": 115000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -279,8 +275,20 @@
       "net_leverage": null,
       "ebitda": 115000.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 115000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

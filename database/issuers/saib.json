@@ -161,7 +161,7 @@
       "ownership_governance": "Rated A- Stable (Fitch) / A3 Stable (Moody's); disclosures sourced from SAIB FY24/FY25 Audited Annual Reports & 9M 2026 Tadawul Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY: Deposit inflow improved funding profile alongside SAR 189.9bn asset base.",
+      "Oct 2026 \u2014 9M26 Results: PAT SAR 1.55bn (+2% YoY), Deposits +14.8% YoY: Deposit inflow improved funding profile alongside SAR 189.9bn asset base.",
       "9M26 assets SAR 189.93bn (+8.5% YoY); loans SAR 119.04bn (+7.65%); deposits SAR 120.76bn (+14.84%); net profit SAR 1.55bn (+2% YoY); CAR ~19.4%, Tier 1 ~18.7%.",
       "2025A: FY25 assets SAR 172.7bn (+10% YoY); loans SAR 112.1bn (+13%); deposits SAR 109.6bn (+17%); net profit SAR 2,431m (+24% YoY); CAR 19.3%, Tier 1 18.8%."
     ],
@@ -262,8 +262,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -276,8 +275,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -290,8 +288,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

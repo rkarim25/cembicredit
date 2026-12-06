@@ -16,7 +16,7 @@
     "model_file": "Saudi_Awwal_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8172-b9c7-c96f5d1769bc",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Saudi_Awwal_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "SAR",
     "provenance": "Saudi Awwal Bank FY25 Audited Financial Statements & 9M26 Tadawul Filing, read 28-Nov-26"
@@ -41,7 +41,7 @@
       "source": "SAB FY25 Audited Financial Statements (Tadawul Filing), read 28-Nov-26",
       "net_profit": 8450.0,
       "assets": 454450.0,
-      "loans": 298630.0,
+      "loans": 298600.0,
       "nii": 11500.0,
       "net_interest_income": 11500.0,
       "cet1_pct": 14.5,
@@ -49,7 +49,8 @@
       "npl_pct": 2.6,
       "observations": {
         "notes": "FY25 net profit SAR 8.45bn (+4.7% YoY), assets SAR 454.45bn (+13.4%), loans SAR 298.63bn (+15.2%)."
-      }
+      },
+      "deposits": 323300.0
     },
     {
       "period": "9M26",
@@ -196,7 +197,7 @@
   "historical_notes": [
     {
       "date": "2026-11-28",
-      "title": "Initiation — FY25 Audited & 9M26 Tadawul Results",
+      "title": "Initiation \u2014 FY25 Audited & 9M26 Tadawul Results",
       "source": "Saudi Awwal Bank FY25 Audited Financial Statements & 9M26 Tadawul Filing, read 28-Nov-26",
       "summary": "Added Saudi Awwal Bank (A-/A2): FY25 profit SAR 8.45bn, assets SAR 454.5bn, 9M26 operating income SAR 11.12bn."
     }
@@ -213,8 +214,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -227,8 +227,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -241,8 +240,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -255,8 +253,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -269,8 +266,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "covenant_analysis": {

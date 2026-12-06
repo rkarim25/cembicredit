@@ -4,14 +4,14 @@ _Page created 21-Nov-26 from `database/issuers/teva.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa3 / BBB- / BBB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 16540.0 | 4600.0 | 2068.0 | 14306.0 | 3.11 |  |
-| 2025A | 17260.0 | 4750.0 | 1500.0 | 13500.0 | 2.84 |  |
+| 2025A | 17260.0 | 4750.0 | 2396.0 | 13500.0 | 2.84 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=teva) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/teva.json)

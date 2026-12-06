@@ -44,7 +44,7 @@
       "roe_pct": 19.0,
       "tier1_pct": 15.28,
       "observations": {
-        "notes": "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions — sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
+        "notes": "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions \u2014 sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
       }
     }
   ],
@@ -103,7 +103,7 @@
     "recent_drivers": [
       "Nov-26 (9M26): NI PLN 8.22bn, ROE 19.0%, C/I 31.0%, Tier 1 15.28%, CoR 27-30bps, CHF provisions down to PLN 1.1bn.",
       "2025A: FY25 net profit PLN 10.7bn after absorbing PLN 4.4bn CHF mortgage legal risk provisions; total assets ~$162.3bn.",
-      "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions — sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
+      "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions \u2014 sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
     ],
     "catalysts": [
       {
@@ -192,8 +192,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -206,8 +205,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -220,8 +218,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -234,8 +231,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -248,8 +244,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -262,8 +257,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -276,8 +270,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -290,14 +283,26 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A2 (Moody's) / A- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-11-25",
-      "title": "PKO Bank Polski — Verified Filings & Credit Profile",
+      "title": "PKO Bank Polski \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from PKO BP FY2025 Audited & 9M 2026 WSE Financial Statements (Nov-26); quotes await [BBG]",
       "summary": "9M26 NI PLN 8.22bn, ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%; CHF provisions down to PLN 1.1bn."
     }

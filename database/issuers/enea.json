@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "id": "enea",
+    "name": "Enea S.A.",
+    "ticker": "ENA",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+    "tier": "BBB",
+    "benchmark_bond": "ENEA1236 PLN 2.5bn Subordinated Hybrid (6M WIBOR+225bps, Dec-36)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Enea_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-8173-b9d8-dca07b5c1f75",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Enea_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "Enea Group FY24/FY25 Annual Reports, 9M 2026 WSE FS & Fitch Dec-26 Hybrid Rating, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Enea Group FY2024 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
+      "revenue": 32975.0,
+      "calculated_ebitda": 6806.0,
+      "reported_ebitda": 6806.0,
+      "ebitda": 6806.0,
+      "ebitda_margin_pct": 20.6,
+      "cash": 3600.0,
+      "net_debt": 3131.0,
+      "net_leverage": 0.46,
+      "observations": {
+        "notes": "FY24 sales & other income PLN 32,975m (net sales PLN 31,235m), EBITDA PLN 6,806m, Net Debt/LTM EBITDA 0.46x."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Enea Group FY2025 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
+      "revenue": 28137.0,
+      "calculated_ebitda": 5641.0,
+      "reported_ebitda": 5641.0,
+      "ebitda": 5641.0,
+      "ebitda_margin_pct": 20.0,
+      "net_profit": 1782.0,
+      "capex": 7069.0,
+      "net_debt": 2708.0,
+      "net_leverage": 0.48,
+      "observations": {
+        "notes": "FY25 revenue PLN 28,137m, EBITDA PLN 5,641m, PAT PLN 1,782m, capex PLN 7,069m, Net Debt/LTM EBITDA 0.48x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "Enea Group 9M/3Q 2026 Consolidated Interim Report (WSE, Nov-26), read 06-Dec-26",
+      "revenue": 18896.0,
+      "calculated_ebitda": 3891.0,
+      "reported_ebitda": 3891.0,
+      "ebitda": 3891.0,
+      "ebitda_margin_pct": 20.6,
+      "net_profit": 2053.0,
+      "capex": 5472.0,
+      "net_leverage": 0.57,
+      "observations": {
+        "notes": "9M26 revenue PLN 18,896m, EBITDA PLN 3,891m (Distribution PLN 2,218m, Generation PLN 1,126m, Mining PLN 189m, RES PLN 181m), capex PLN 5,472m, Net Debt/LTM EBITDA 0.57x."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Enea S.A. Series ENEA1236 Subordinated Hybrid Bonds due Dec-2036",
+      "instrument_type": "Subordinated Hybrid Notes (50% Fitch Equity Credit)",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 625.0,
+      "coupon": "6M WIBOR + 225 bps",
+      "maturity": "2036-12-01",
+      "seniority": "Subordinated Hybrid",
+      "governing_law": "Polish Law",
+      "observation": "PLN 2.5bn issued Nov/Dec-26 (book ~PLN 4bn); first call Dec-2031; rated BB+ by Fitch"
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 625.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 80.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Polish Insolvency / State-Controlled Utility Support",
+    "thesis": "52.3% Polish Treasury-owned integrated power utility anchored by regulated Distribution RAB (57% of 9M26 EBITDA) and ultra-low 0.57x net leverage; Dec-26 PLN 2.5bn hybrid (50% equity credit) preserves IG senior headroom during coal-to-grid capex cycle."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Bank & bond maintenance leverage covenants typically <=3.5x Net Debt/EBITDA (actual 0.57x at 9M26).",
+    "interest_coverage_ratio": "Standard Polish corporate facility DSCR/ICR floors.",
+    "change_of_control_put": "State ownership maintenance / CoC put clauses in syndicated and institutional facilities.",
+    "cross_default_threshold": "Standard EUR 25m-50m cross-default across EIB/EBRD and domestic bond docs.",
+    "data_quality": "Filings-Backed (Enea Annual & Interim WSE Reports + Fitch Dec-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Enea Committed Bank Credit Lines & EIB/BGK Facilities (undrawn headroom undisclosed in 9M26 release)",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Enea Group 9M26 Report & Fitch Dec-26"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Distribution Grid & Transition Capex",
+      "previous_target": "FY25 capex PLN 7,069m",
+      "management_target": "9M26 capex PLN 5,472m funded via cash flow + Dec-26 PLN 2.5bn hybrid notes (50% equity credit)",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Keeps Fitch Net Debt/EBITDA well below 2.0x despite peak grid investment."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Neutral / Defensive Polish IG Utility",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "BBB (Fitch Stable) Polish state-controlled (52.3%) utility with ultra-low 0.57x net leverage at 9M26 and 57% of EBITDA from regulated power distribution (PLN 2.22bn of PLN 3.89bn 9M26 EBITDA). Dec-26 PLN 2.5bn 10NC5 subordinated hybrid (Fitch BB+, 50% equity credit, 6M WIBOR+225bps) cushions heavy grid/RES capex."
+    },
+    "positives": [
+      "Conservative balance sheet: Net Debt / LTM EBITDA of just 0.57x at 9M26 (0.48x FY25, 0.46x FY24).",
+      "Regulated cash flow anchor: Power Distribution delivered PLN 2,218m (57%) of 9M26 consolidated EBITDA.",
+      "Proactive hybrid capitalization: Priced PLN 2.5bn 10NC5 subordinated hybrid in Nov/Dec-26 (PLN ~4bn book, BB+ Fitch with 50% equity credit).",
+      "52.3% Polish State Treasury ownership provides strong institutional backing."
+    ],
+    "negatives": [
+      "Rising transition capex (PLN 7.1bn FY25; PLN 5.5bn 9M26) turns free cash flow negative before hybrid/project financing.",
+      "Legacy coal generation (Kozienice/Polaniec) and Bogdanka coal mining exposure creates medium-term decarbonization and carbon-cost sensitivity.",
+      "Absence of formal NABE coal carve-out leaves thermal asset ring-fencing and EU capacity market extensions key watch items."
+    ],
+    "background": {
+      "business_overview": "One of Poland's top integrated electricity groups spanning distribution (2.8m customers), conventional & renewable generation, Bogdanka coal mining, and retail trading.",
+      "asset_perimeter": "Enea S.A. parent and regulated distribution unit Enea Operator, plus generation subsidiaries and LW Bogdanka.",
+      "ownership_governance": "52.29% owned by the Polish State Treasury; listed on Warsaw Stock Exchange (WSE: ENA)."
+    },
+    "recent_drivers": [
+      "04-Dec-26 / Late Nov-26: Fitch assigned final 'BB+' rating (50% equity credit) to Enea's PLN 2.5bn ENEA1236 hybrid bonds (6M WIBOR+225bps, due Dec-36) alongside 'BBB' Stable IDR affirmation.",
+      "9M26 Results: Revenue PLN 18,896m, EBITDA PLN 3,891m, PAT PLN 2,053m, capex PLN 5,472m, Net Debt/LTM EBITDA 0.57x.",
+      "FY25 Audited: Revenue PLN 28,137m, EBITDA PLN 5,641m, PAT PLN 1,782m, Net Debt/EBITDA 0.48x."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-25",
+        "event": "FY2026 Audited Annual Results",
+        "impact": "Tests full-year capex execution, distribution tariff WACC reset, and post-hybrid leverage."
+      },
+      {
+        "date": "2027-H1",
+        "event": "Poland Energy Transition / Coal Asset Mechanism Updates",
+        "impact": "Clarifies long-term thermal generation cash flow support post-2025 capacity market."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected multi-year capex peak (2027-2028) for distribution grid modernization vs CCGT/RES buildout?",
+        "focus_area": "Capex & FCF",
+        "relevance": "Determines net leverage trajectory toward Fitch's IG tolerance.",
+        "conviction_trigger": "Peak Net Debt/EBITDA held below 2.0x."
+      },
+      {
+        "question": "Will Enea tap EUR senior Eurobond markets in 2027 following the PLN 2.5bn domestic hybrid issue?",
+        "focus_area": "Funding Mix",
+        "relevance": "Signals hard-currency supply potential for CEMBI/CEE investors.",
+        "conviction_trigger": "Benchmark EUR senior green issuance at tight spreads."
+      },
+      {
+        "question": "How are Kozienice/Polaniec coal unit economics protected under Polish capacity market auctions beyond 2026?",
+        "focus_area": "Asset Perimeter",
+        "relevance": "Tests generation EBITDA stability.",
+        "conviction_trigger": "Extended capacity auction coverage through 2028+."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial CEMBI CEE Coverage: 9M26 Results & PLN 2.5bn Hybrid Issue (Fitch BBB/BB+)",
+      "source": "Enea WSE Filings & Fitch Ratings (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Enea S.A. with 2024A/2025A/9M26 financials (9M26 EBITDA PLN 3,891m, 0.57x Net Debt/EBITDA) and Dec-26 PLN 2.5bn 10NC5 subordinated hybrid issuance (BB+ Fitch, 50% equity credit)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.46,
+      "ebitda": 6806.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

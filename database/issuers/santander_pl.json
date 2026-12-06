@@ -34,7 +34,7 @@
       "car_pct": 20.0,
       "cet1_pct": 19.51,
       "npl_pct": 3.7,
-      "observations": "FY25 assets PLN 308.15bn (€72.91bn), gross loans ~PLN 183bn, deposits PLN 230.14bn (€54.45bn), continuing PAT PLN 6.463bn, TCR 20.00%, Tier 1 19.51%, NPL 3.7%."
+      "observations": "FY25 assets PLN 308.15bn (\u20ac72.91bn), gross loans ~PLN 183bn, deposits PLN 230.14bn (\u20ac54.45bn), continuing PAT PLN 6.463bn, TCR 20.00%, Tier 1 19.51%, NPL 3.7%."
     },
     {
       "period": "9M26",
@@ -46,7 +46,7 @@
       "deposits": 252360.0,
       "net_profit": 3691.0,
       "car_pct": 18.75,
-      "observations": "9M26 assets PLN 330.09bn (€75.58bn), gross loans +11% YoY (~PLN 183-185bn), deposits PLN 252.36bn (+14% YoY), attributable PAT PLN 3.691bn, TCR 18.75%, LCR 187.3%."
+      "observations": "9M26 assets PLN 330.09bn (\u20ac75.58bn), gross loans +11% YoY (~PLN 183-185bn), deposits PLN 252.36bn (+14% YoY), attributable PAT PLN 3.691bn, TCR 18.75%, LCR 187.3%."
     }
   ],
   "capital_structure_tranches": [
@@ -97,7 +97,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Poland's #3 bank grew assets to PLN 330.09bn (€75.58bn) and deposits +14% YoY to PLN 252.36bn in 9M26, posting PLN 3.691bn net profit alongside an exceptional 187.3% LCR and 18.75% TCR. Strategic integration following Erste Group's 49% stake acquisition anchors long-term CEE institutional backing."
+      "summary": "Poland's #3 bank grew assets to PLN 330.09bn (\u20ac75.58bn) and deposits +14% YoY to PLN 252.36bn in 9M26, posting PLN 3.691bn net profit alongside an exceptional 187.3% LCR and 18.75% TCR. Strategic integration following Erste Group's 49% stake acquisition anchors long-term CEE institutional backing."
     },
     "positives": [
       "Strong deposit franchise (PLN 252.36bn, +14% YoY) and 187.3% LCR.",
@@ -106,16 +106,16 @@
     ],
     "negatives": [
       "Polish CHF mortgage legal provisioning and NBP rate cut sensitivity.",
-      "Polish bank tax and transition/rebranding integration costs in 2026–2027.",
+      "Polish bank tax and transition/rebranding integration costs in 2026\u20132027.",
       "MREL issuance requirements on TREA expansion."
     ],
     "background": {
       "business_overview": "Third-largest universal bank in Poland across retail, SME, corporate, and wealth management.",
-      "asset_perimeter": "PLN 330.09bn (€75.58bn) consolidated assets across Poland.",
+      "asset_perimeter": "PLN 330.09bn (\u20ac75.58bn) consolidated assets across Poland.",
       "ownership_governance": "Listed on WSE (SPL); transitioning from Banco Santander toward Erste Group Bank AG (49% stake acquired 2026)."
     },
     "recent_drivers": [
-      "9M26 WSE: Assets PLN 330.09bn (€75.58bn), deposits PLN 252.36bn (+14% YoY), loans +11% YoY, PAT PLN 3.691bn, TCR 18.75%, LCR 187.3%.",
+      "9M26 WSE: Assets PLN 330.09bn (\u20ac75.58bn), deposits PLN 252.36bn (+14% YoY), loans +11% YoY, PAT PLN 3.691bn, TCR 18.75%, LCR 187.3%.",
       "2026 Strategic Ownership Shift: Erste Group acquired 49% stake as bank transitions toward Erste Bank Polska.",
       "FY25 Audited: Assets PLN 308.15bn, continuing PAT PLN 6.463bn, TCR 20.00%, Tier 1 19.51%, NPL 3.7%."
     ],
@@ -215,8 +215,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/adcb.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ADCBUH 5.50% Jan 2029 (XS2677030194): price 99.8, YTM 5.05%, spread 85bp (as of 2026-11-25).
+- ADCBUH 5.50% Jan 2029 (XS2677030194): price 99.8, YTM 5.05%, spread 85bp (as of 2026-12-06).
 - Rating as recorded: A1 / A.
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |

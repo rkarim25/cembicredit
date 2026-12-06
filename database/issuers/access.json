@@ -16,7 +16,7 @@
     "model_file": "Access_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81c5-834c-f38ad952329f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Access_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-06",
     "model_type": "bank",
     "financials_currency": "NGN",
     "provenance": "financials built 22-Nov-26 from Access Holdings FY2025 audited results and 9M 2026 NGX filings; quotes await [BBG] capture"
@@ -104,7 +104,7 @@
     "source": "Sep-2026 full redemption of $500m 6.125% Senior Eurobond from internal FC liquidity; $500m Perp AT1 remains."
   },
   "credit_view": {
-    "last_updated": "2026-11-22",
+    "last_updated": "2026-12-06",
     "verdict": {
       "stance": "Neutral / Nigeria Banking Scale Anchor Post-2026 Bond Payoff",
       "target_price": null,
@@ -129,6 +129,7 @@
       "ownership_governance": "NGX-listed Access Holdings Plc; regulated by Central Bank of Nigeria."
     },
     "recent_drivers": [
+      "9M26 Release: PBT rose 8.3% YoY to N667.4bn (PAT N474.2bn) on a 73.5% drop in impairment charges, following Sep-26 $500m Access Bank Eurobond redemption.",
       "9M 2026 Results: PBT NGN 667.4bn (+8.3% YoY), PAT NGN 474.2bn (+5.9% YoY), impairments -73.5% YoY, Assets NGN 52.6tn, Deposits NGN 36.8tn.",
       "Sep-26 Debt Milestone: Redeemed $500m 6.125% Senior Eurobond at maturity using internal FC liquidity; Oct AT1 call window in focus.",
       "9M26 PBT NGN 667.4bn (+8.3% YoY), PAT NGN 474.2bn (+5.9% YoY). Impairment charges plunged 73.5% YoY to NGN 92.9bn (CoR 0.9% vs 3.8%). Assets NGN 52.6tn, loans NGN 14.3tn, deposits NGN 36.8tn, equity NGN 4.5tn; CAR ~17.4% (Fitch)."
@@ -186,6 +187,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-06",
+      "title": "9M26 Results & Sep-26 $500m Eurobond Settlement",
+      "source": "Access Holdings NGX Filing (Nov-26)",
+      "status": "Current Desk Update",
+      "summary": "9M26 PBT N667.4bn (+8.3% YoY), PAT N474.2bn aided by 73.5% impairment drop; subsidiary Access Bank settled its $500m senior Eurobond at maturity in Sep-26."
+    },
+    {
       "date": "2026-11-22",
       "title": "Coverage Initiated: Access Holdings 9M 2026 & $500m Sep-26 Eurobond Redemption",
       "source": "Access Holdings NGX 9M26 Filing / Fitch",
@@ -229,8 +237,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-23",
@@ -243,8 +250,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-24",
@@ -257,8 +263,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-25",
@@ -271,8 +276,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -285,8 +289,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -299,8 +302,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -313,8 +315,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -327,8 +328,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -341,8 +341,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -355,8 +354,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -369,8 +367,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B (Fitch) / AA-(nga)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [

@@ -1,0 +1,182 @@
+{
+  "metadata": {
+    "id": "asakabank",
+    "name": "JSC Asakabank",
+    "ticker": "ASAKA",
+    "country": "Uzbekistan",
+    "region": "Central Asia",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+    "tier": "BB",
+    "benchmark_bond": "Asakabank Domestic & International Bond Programme",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Asakabank_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-81d4-ba0e-d416a0b943be",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Asakabank_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "UZS",
+    "provenance": "Asakabank FY24/FY25 Audited IFRS, 9M26 Results & CBU Nov-26 Data, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "UZS",
+      "source": "Asakabank FY2024 Audited Report & Fitch/S&P Disclosures, read 06-Dec-26",
+      "net_profit": 41600.0,
+      "cet1_pct": 14.2,
+      "observations": {
+        "notes": "FY24 national GAAP PAT UZS 41.6bn; Tier 1 ratio lifted to 14.2% via UZS 1.3trn Dec-24 MoF capital injection."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "UZS",
+      "source": "Asakabank FY2025 Audited Consolidated IFRS Statements & Fitch Report, read 06-Dec-26",
+      "assets": 61020000.0,
+      "loans": 43070000.0,
+      "deposits": 19510000.0,
+      "net_profit": 20800.0,
+      "car_pct": 13.5,
+      "observations": {
+        "notes": "FY25 IFRS assets UZS 61.02trn (+7.0% YoY), loans UZS 43.07trn, customer deposits UZS 19.51trn (+42.8% YoY), PAT UZS 20.8bn (provisioning drag), equity UZS 6.88trn."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "UZS",
+      "source": "Asakabank 9M26 Results (Spot.uz) & CBU 01-Nov-26 Banking Statistics (UzDaily), read 06-Dec-26",
+      "assets": 63000000.0,
+      "loans": 40900000.0,
+      "deposits": 21500000.0,
+      "net_profit": 229400.0,
+      "npl_pct": 4.3,
+      "observations": {
+        "notes": "9M26 PAT jumped to UZS 229.4bn; CBU Nov-26 assets UZS 63.0trn (#5 in Uzbekistan), loans UZS 40.9trn, deposits UZS 21.5trn, equity UZS 9.68trn (post May-26 UZS 1.2trn injection), NPL 4.3%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Asakabank Domestic Corporate Bonds & Multilateral / IFI Credit Lines",
+      "instrument_type": "Senior Unsecured Domestic Bonds & IFI Facilities",
+      "currency": "UZS",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "Fixed / SOFR + margin",
+      "maturity": "2027-2030",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Uzbek / English Law",
+      "observation": "Heavy wholesale/IFI funding (~190% LDR) offset by 99.4% state ownership and EBRD pre-privatization mandate."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBU minimum CAR 13.0% / Tier 1 10.0% (May-26 UZS 1.2trn equity injection lifted total equity to UZS 9.68trn).",
+    "liquidity_coverage_covenant": "CBU LCR & NSFR regulatory floors; wholesale IFI facilities carry standard CAR >=13% & NPL covenants.",
+    "data_quality": "Filings-Backed (Asakabank IFRS / CBU Statistics / Fitch & S&P)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Uzbekistan State Capital Backstop & IFI Credit Lines (EBRD / ADB)",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Asakabank IFRS & Fitch/S&P Reports"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Pre-Privatization Commercial Transformation & Capital Injections",
+      "previous_target": "UZS 1.3trn state Tier 1 injection (Dec-24)",
+      "management_target": "Executed additional UZS 1.2trn capital injection in May-26; 9M26 PAT rebounded to UZS 229.4bn",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Prepares bank for EBRD minority investment and potential international Eurobond issuance."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Neutral / Sovereign-Backed Uzbek Transformation Bank",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Uzbekistan's #5 bank by assets (UZS 63.0trn, ~6% market share), 99.4% state-owned (FRDU 61.8%, MoEF 37.6%), rated BB Stable (Fitch) / BB- Stable (S&P). Backed by UZS 2.5trn of state equity injections (Dec-24 & May-26) as it cleans up legacy directed loans and targets EBRD privatization."
+    },
+    "positives": [
+      "99.4% Republic of Uzbekistan sovereign ownership driving Fitch 'BB' / S&P 'BB-' ratings and repeated capital injections (UZS 1.3trn Dec-24 + UZS 1.2trn May-26).",
+      "9M26 profitability rebound to UZS 229.4bn vs near-breakeven UZS 20.8bn in FY25.",
+      "Rapid customer deposit growth (+42.8% in FY25 to UZS 19.51trn; UZS 21.5trn Nov-26)."
+    ],
+    "negatives": [
+      "High ~190% Loans-to-Deposits ratio relies heavily on wholesale IFI and state funding lines.",
+      "Elevated legacy Stage 3 / NPL burden (~4.3% statutory NPLs; higher IFRS Stage 3 incl. textile/auto legacy exposures).",
+      "Subdued standalone Fitch Viability Rating ('b') reflects weak historical organic capital generation."
+    ],
+    "background": {
+      "business_overview": "Top-5 Uzbek state commercial bank transitioning from legacy auto/industrial directed lending to SME and retail banking.",
+      "asset_perimeter": "JSC Asakabank consolidated Uzbek banking operations.",
+      "ownership_governance": "61.8% Fund for Reconstruction & Development (FRDU), 37.6% Ministry of Economy & Finance; slated for EBRD stake / privatization."
+    },
+    "recent_drivers": [
+      "9M26 / Nov-26 Data: 9M26 PAT UZS 229.4bn; Nov-26 assets UZS 63.0trn, loans UZS 40.9trn, deposits UZS 21.5trn, equity UZS 9.68trn, NPL 4.3%.",
+      "May-26 Capitalization: Received UZS 1.2trn equity injection from Uzbek government to buffer legacy NPLs.",
+      "FY25 IFRS: Assets UZS 61.02trn, loans UZS 43.07trn, deposits UZS 19.51trn (+42.8%), PAT UZS 20.8bn."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-H1",
+        "event": "EBRD Minority Stake / Privatization & Potential Inaugural USD Eurobond",
+        "impact": "Governance uplift and sovereign-spread anchor if Eurobond debuts."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the timeline for closing the EBRD pre-privatization equity investment and reducing state ownership below 50%?",
+        "focus_area": "Ownership & Support",
+        "relevance": "Fitch 'BB' rating relies heavily on state support.",
+        "conviction_trigger": "Orderly privatization with retained sovereign support framework."
+      },
+      {
+        "question": "What is the true IFRS 9 Stage 3 ratio vs the 4.3% statutory NPL figure as of 9M26?",
+        "focus_area": "Asset Quality",
+        "relevance": "Tests adequacy of the May-26 UZS 1.2trn capital injection.",
+        "conviction_trigger": "Stage 3 trending below 8% with >75% coverage."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial Coverage: FY25 IFRS, May-26 UZS 1.2trn Injection & 9M26 Profit Rebound",
+      "source": "Asakabank IFRS / CBU / Fitch & S&P (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded JSC Asakabank with FY24-9M26 financials (Nov-26 assets UZS 63.0trn, loans UZS 40.9trn, deposits UZS 21.5trn, 9M26 PAT UZS 229.4bn) and Fitch BB / S&P BB- Stable ratings."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "metadata": {
+    "id": "telkom_sa",
+    "name": "Telkom SA SOC Ltd",
+    "ticker": "TKG",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Telecommunications",
+    "type": "corp",
+    "rating": "BB Positive (S&P) / zaAAA",
+    "tier": "BB",
+    "benchmark_bond": "Telkom SA ZAR Senior Unsecured DMTN Programme",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Telkom_SA_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-81bc-b47f-f28c9e3b2c9e",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Telkom_SA_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Telkom SA FY25/FY26 Audited AFS & H1 FY27 (30-Sep-26) JSE Results, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Telkom SA SOC Ltd FY2025 Audited Annual Financial Statements (ended 31-Mar-25, JSE), read 06-Dec-26",
+      "revenue": 43880.0,
+      "calculated_ebitda": 11792.0,
+      "reported_ebitda": 11014.0,
+      "ebitda": 11792.0,
+      "ebitda_margin_pct": 26.9,
+      "gross_debt": 11617.0,
+      "net_leverage": 0.6,
+      "capex": 5827.0,
+      "cash_interest": 2023.0,
+      "tax_expense": 396.0,
+      "fcf": 2778.0,
+      "ebitda_reconciliation_comment": "Group Adjusted EBITDA ZAR 11,792m (+25.1% YoY) vs continuing reported EBITDA ZAR 11,014m; Swiftnet tower unit disposed 31-Jan-25.",
+      "observations": {
+        "notes": "FY25 (ended Mar-25): Rev R43,880m, Adj EBITDA R11,792m, Gross Debt R11,617m (+R5,100m leases), Capex R5,827m, FCF R2,778m, Net Debt/EBITDA 0.6x."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Telkom SA SOC Ltd FY2026 Audited Annual Financial Statements (ended 31-Mar-26, JSE), read 06-Dec-26",
+      "revenue": 44477.0,
+      "calculated_ebitda": 12480.0,
+      "reported_ebitda": 12480.0,
+      "ebitda": 12480.0,
+      "ebitda_margin_pct": 28.1,
+      "gross_debt": 6593.0,
+      "net_debt": 6366.0,
+      "net_leverage": 0.5,
+      "capex": 6434.0,
+      "cash_interest": 1518.0,
+      "tax_expense": 297.0,
+      "fcf": 3068.0,
+      "observations": {
+        "notes": "FY26 (ended Mar-26): Rev R44,477m (+1.4% YoY), EBITDA R12,480m (+5.8%, 28.1% margin), Gross interest-bearing debt R6,593m (+R5,357m leases), Net Debt R6,366m (0.5x), Capex R6,434m, FCF R3,068m."
+      }
+    },
+    {
+      "period": "H1_FY27",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Telkom SA SOC Ltd H1 FY2027 Interim Results (6M ended 30-Sep-26, JSE, Nov-26), read 06-Dec-26",
+      "revenue": 22537.0,
+      "calculated_ebitda": 6375.0,
+      "reported_ebitda": 6375.0,
+      "ebitda": 6375.0,
+      "ebitda_margin_pct": 28.3,
+      "net_leverage": 0.6,
+      "capex": 2200.0,
+      "fcf": 998.0,
+      "observations": {
+        "notes": "H1 FY27 (ended 30-Sep-26): Rev R22,537m (+2.0% YoY), EBITDA R6,375m (+5.8% YoY, 28.3% margin), Capex ~R2,200m (9.9% intensity), FCF R998m (+37.8% YoY), Net Debt/EBITDA 0.6x."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Telkom SA Term Loans & ZAR DMTN Facilities",
+      "instrument_type": "Senior Unsecured Bank Debt & DMTN Notes",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 370.0,
+      "coupon": "JIBAR + margin / Fixed ZAR",
+      "maturity": "2027-2029",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "R6,593m interest-bearing debt at Mar-26 (excl. R5,357m leases) after Swiftnet proceeds deleveraging and Apr-25 TL28 bond maturity."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 115.0,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "South African Companies Act",
+    "thesis": "Full senior recovery underpinned by 0.5x-0.6x net leverage following Swiftnet tower sale, R3.07bn annual FCF generation, and South Africa's largest fixed-fibre network (Openserve) plus mobile data growth."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Bank syndicated leverage covenant <=2.5x Net Debt/EBITDA (actual 0.5x-0.6x).",
+    "interest_coverage_ratio": "Minimum EBITDA/Net Interest >=3.5x (actual >8x).",
+    "data_quality": "Filings-Backed (Telkom SA FY26 Audited AFS & H1 FY27 Interim Release)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Telkom SA Committed ZAR Credit Facilities (exact undrawn headroom not itemized in summary)",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Telkom SA FY26 AFS (R2,069m current / R4,524m non-current debt)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "FY27 Capex Intensity & FCF Expansion",
+      "previous_target": "FY26 Capex R6,434m (14.5% intensity); FCF R3,068m",
+      "management_target": "FY27 capex guidance R5.5bn-R6.0bn (network-fill discipline); H1 FY27 FCF up +37.8% YoY to R998m",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "Supports sustained 0.5x-0.6x net leverage and positive outlook conversion."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Overweight / Improving Deleveraged Telecom Credit",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "S&P 'BB' Positive outlook (mirroring South Africa's Nov-26 upgrade to BB+) with transformed balance sheet post-Swiftnet tower disposal: FY26 EBITDA R12.48bn (28.1% margin), FCF R3.07bn, and 0.5x-0.6x net leverage."
+    },
+    "positives": [
+      "Transformational deleveraging: Gross interest-bearing debt cut from R11.62bn (FY25) to R6.59bn (FY26), holding Net Debt/EBITDA at 0.5x-0.6x.",
+      "Strong FCF trajectory: FY26 FCF R3,068m (+10.4% YoY) and H1 FY27 FCF R998m (+37.8% YoY) as capex intensity moderated to 9.9%.",
+      "S&P 'BB' Positive outlook aligned with South Africa's sovereign upgrade momentum.",
+      "Irreplaceable Openserve national fibre backbone paired with growing Telkom Mobile data base."
+    ],
+    "negatives": [
+      "Legacy fixed-line copper voice revenue runoff offsets portion of mobile/fibre data expansion.",
+      "Intense South African mobile competition from Vodacom and MTN caps ARPU upside.",
+      "Government (~40.5% state stake) dividend resumption / spectrum capex could moderate cash accumulation."
+    ],
+    "background": {
+      "business_overview": "South Africa's integrated fixed-line, fibre-optic (Openserve), mobile (Telkom Mobile), and enterprise ICT (BCX) operator.",
+      "asset_perimeter": "Telkom SA SOC Ltd consolidated operations (excluding divested Swiftnet towers, sold Jan-25).",
+      "ownership_governance": "South African Government holds ~40.5% stake; JSE-listed (TKG)."
+    },
+    "recent_drivers": [
+      "Nov-26 H1 FY27 Results: Revenue R22,537m (+2.0%), EBITDA R6,375m (+5.8%, 28.3% margin), FCF R998m (+37.8%), Net Debt/EBITDA 0.6x.",
+      "Nov-26 Rating Tailwind: S&P maintains 'BB' Positive outlook alongside South Africa's sovereign upgrade to BB+.",
+      "FY26 Audited (ended Mar-26): EBITDA R12,480m, Net Debt R6,366m (0.5x), FCF R3,068m."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-06-10",
+        "event": "FY2027 Audited Annual Results (ended Mar-27)",
+        "impact": "Potential S&P 'BB+' rising-star convergence if 0.5x-0.7x leverage & >R3bn FCF hold."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "With Net Debt/EBITDA at 0.5x-0.6x, what is the target steady-state capital structure and dividend vs debt-paydown split?",
+        "focus_area": "Financial Policy",
+        "relevance": "Gauges whether excess FCF goes to shareholder returns or cash buffers.",
+        "conviction_trigger": "Formal leverage ceiling <=1.0x."
+      },
+      {
+        "question": "How sustainable is H1 FY27's 9.9% capex intensity against FY27 R5.5bn-R6.0bn guidance?",
+        "focus_area": "FCF Conversion",
+        "relevance": "Tests H2 capex catch-up.",
+        "conviction_trigger": "Full-year FCF >=R3.0bn."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial Coverage: Post-Swiftnet Deleveraging & H1 FY27 FCF Beat",
+      "source": "Telkom SA FY26 AFS & H1 FY27 Release / S&P (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Telkom SA with FY25/FY26/H1_FY27 audited & interim data; Net Debt/EBITDA down to 0.5x-0.6x with R3.07bn FY26 FCF and S&P BB Positive outlook."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Positive (S&P) / zaAAA",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "metadata": {
+    "id": "newmed_energy",
+    "name": "NewMed Energy LP",
+    "ticker": "NWMD",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+    "tier": "BB",
+    "benchmark_bond": "Leviathan Bond 6.50% Jun-27 (45.34% Partner Issuer)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "NewMed_Energy_Credit_Model.xlsx",
+    "notion_id": "42e1d0ad-68c6-8196-bb70-c4855169d7af",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NewMed_Energy_Credit_Model.xlsx",
+    "last_updated": "2026-12-06",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "NewMed Energy LP FY24/FY25 Audited & 9M 2026 TASE Interim FS, read 06-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "NewMed Energy LP FY2024 Audited Consolidated Financial Statements (TASE), read 06-Dec-26",
+      "revenue": 973.1,
+      "net_profit": 524.6,
+      "fcf": 463.3,
+      "observations": {
+        "notes": "FY24 net revenues $973.1m, operating income $701.2m, net income $524.6m, FCF $463.3m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "NewMed Energy LP FY2025 Financial Statements & Fitch/Quartr Filings, read 06-Dec-26",
+      "revenue": 866.6,
+      "net_profit": 343.0,
+      "cash": 240.0,
+      "gross_debt": 1530.0,
+      "net_debt": 1176.0,
+      "observations": {
+        "notes": "FY25 net revenue $866.6m, net income $343.0m, cash ~$240m, gross debt ~$1,530m, net debt $1,176m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "NewMed Energy LP 9M/3Q 2026 Interim Financial Statements (TASE, Nov-26), read 06-Dec-26",
+      "revenue": 839.3,
+      "calculated_ebitda": 260.6,
+      "reported_ebitda": 260.6,
+      "ebitda": 260.6,
+      "net_profit": 279.9,
+      "cfo": 372.2,
+      "ebitda_reconciliation_comment": "9M26 EBITDA cell reflects disclosed Q3 2026 standalone EBITDA ($260.6m, up from $187m Q325); 9M26 sales revenue $839.3m (net after royalties $701.5m), CFO $372.2m.",
+      "observations": {
+        "notes": "9M26 sales rev $839.3m (Q3 record $382.2m), Q326 standalone EBITDA $260.6m, 9M26 PAT $279.9m (incl. Bulgaria dry-hole charge), CFO $372.2m; $80m Nov-26 distribution."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Leviathan Bond Ltd Senior Secured Notes (NewMed 45.34% Share)",
+      "instrument_type": "Senior Secured Project Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1530.0,
+      "coupon": "6.500% / 6.750%",
+      "maturity": "2027-06-30",
+      "seniority": "Senior Secured (Project Ring-Fenced)",
+      "governing_law": "New York / Israeli Law",
+      "observation": "Next $600m project tranche due Jun-2027 ($272m NewMed attributable share) funded by Leviathan cash generation; final maturity 2030."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 272.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 245.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 78.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 78.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Israeli Partnership / NY Law Project Waterfall",
+    "thesis": "45.34% flagship stake in East Med's tier-1 Leviathan gas field (~22 TCF reserves) with long-term take-or-pay contracts to Israel, Egypt, and Jordan; 1.8x-2.6x gross leverage and strong cash reserves support full recovery."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Leviathan Bond SPV cash-sweep & DSCR distribution lock-up covenants; NewMed LP maintains ~1.8x-2.6x gross leverage corridor.",
+    "interest_coverage_ratio": "Minimum project DSCR 1.30x distribution lock-up.",
+    "data_quality": "Filings-Backed (NewMed Energy TASE Reports & Leviathan Bond Indenture)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Leviathan Project DSRF & Partnership Cash ($240m FY25)",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": null,
+    "source": "NewMed Energy 9M26 & Fitch Reports"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "FY2026 Leviathan 100% Sales Revenue Outlook",
+      "previous_target": "Earlier 2026 baseline post-regional shutdowns",
+      "management_target": "Upgraded FY26 Leviathan 100% gross revenue outlook to ~$2.69bn on $6.16/MMBTU 9M gas pricing & higher Egypt exports",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "Q326 record $382.2m NewMed sales & $260.6m EBITDA underpin Jun-27 $600m bond repayment without external refi."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-06",
+    "verdict": {
+      "stance": "Neutral / Carry Anchor on East Med Gas",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "45.34% partner and operator-aligned sponsor of the giant Leviathan gas field (Fitch BB Stable / S&P BB- Stable). Q326 delivered record $382.2m sales and $260.6m EBITDA ($6.16/MMBTU realized), keeping the Jun-27 $600m Leviathan tranche well covered internally."
+    },
+    "positives": [
+      "Record Q326 operational rebound: $382.2m sales and $260.6m Q3 standalone EBITDA as Egypt pipeline capacity expanded.",
+      "Upgraded FY26 gross Leviathan field revenue outlook to ~$2.69bn.",
+      "Strong visibility on servicing the Jun-27 $600m Leviathan Bond bullet without forced capital markets reliance."
+    ],
+    "negatives": [
+      "Middle East geopolitical and security shutdown risk (regional conflict disruptions & export route vulnerability).",
+      "Significant Phase 1B Leviathan expansion capex & Aphrodite (Cyprus) development commitments ahead.",
+      "Regular unitholder distributions ($80m declared Nov-26) limit net cash retention at the LP level."
+    ],
+    "background": {
+      "business_overview": "Israel's largest natural gas exploration and production partnership holding 45.34% of Leviathan and 30% of Aphrodite (Cyprus).",
+      "asset_perimeter": "NewMed Energy LP consolidated interests; main debt sits at ring-fenced Leviathan Bond Ltd.",
+      "ownership_governance": "Delek Group (~54.7% GP/LP control); TASE-listed (NWMD)."
+    },
+    "recent_drivers": [
+      "Nov-26 9M26 Results: Sales rev $839.3m (vs $758.3m 9M25), record Q326 rev $382.2m & Q3 EBITDA $260.6m, CFO $372.2m; FY26 Leviathan gross rev raised to ~$2.69bn.",
+      "Nov-26 Distribution: Declared $80m profit distribution while holding ~$1.18bn net debt."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-06-30",
+        "event": "Leviathan Bond Ltd $600m 6.50% Senior Secured Maturity",
+        "impact": "Major gross deleveraging milestone funded via internal cash & reserves."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm the exact funding mix (cash vs debt) for the $600m Jun-27 Leviathan Bond maturity and Phase 1B expansion capex.",
+        "focus_area": "Refinancing & Capex",
+        "relevance": "Tests whether NewMed issues new 2031+ project bonds or repays from cash.",
+        "conviction_trigger": "Net debt <=$1.2bn post-Phase 1B FID."
+      },
+      {
+        "question": "How resilient were Egypt gas export volumes in Q426 and what is the 2027 contracted floor price?",
+        "focus_area": "Cash Flow Visibility",
+        "relevance": "Egypt export reliability drives upside above domestic contracts.",
+        "conviction_trigger": ">12 BCM/yr run-rate."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-06",
+      "title": "Initial Coverage: Record Q326 Gas Pricing & Upgraded FY26 Leviathan Outlook",
+      "source": "NewMed Energy 9M26 TASE FS / Fitch / S&P (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded NewMed Energy LP (45.34% Leviathan partner) with FY24/FY25/9M26 financials (9M26 sales $839.3m, Q3 EBITDA $260.6m, FY25 net debt $1,176m) and Jun-27 maturity coverage view."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 463.3,
+      "guidance_status": "On Track"
+    }
+  ]
+}

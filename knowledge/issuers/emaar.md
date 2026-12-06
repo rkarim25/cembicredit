@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/emaar.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ / Baa1.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2023A | 7282.8 | 4669.1 | None | -3635.7 | -0.78 | 16.5 |
-| 2024A | 9666.5 | 5217.8 | None | -7880.6 | -1.51 | 20.4 |
-| 2025A | 13505.8 | 6970.7 |  | -11844.8 | -1.7 |  |
+| 2024A | 9666.5 | 5217.8 | 6316.1 | -7880.6 | -1.51 | 20.4 |
+| 2025A | 13492.3 | 6970.7 | 8579.0 | -11659.9 | -1.67 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=emaar) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/emaar.json)

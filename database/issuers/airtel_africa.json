@@ -131,7 +131,7 @@
       "ownership_governance": "Rated BBB- / Ba1 (Strong IG-Adjacent Profile); disclosures sourced from Airtel Africa FY25/FY26 Annual Reports (Mar-YE) & H1 2027 Results (Sep-26), read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 — H1 FY27 (Sep-26): Revenue $3,823m, 50.3% Underlying EBITDA Margin: Continued margin expansion and Airtel Money growth (60.9m users).",
+      "Oct 2026 \u2014 H1 FY27 (Sep-26): Revenue $3,823m, 50.3% Underlying EBITDA Margin: Continued margin expansion and Airtel Money growth (60.9m users).",
       "H127: H1 FY27 (ended Sep-26) rev $3,823m; underlying EBITDA margin expanded to 50.3% (50.4% in Q2); mobile money users hit 60.9m.",
       "FY26 (YE Mar-26) rev $6,415m (+29.5%); underlying EBITDA $3,162m (+37.2%, 49.3% margin); PAT $813m; net leverage 1.8x (0.5x ex-leases; net debt ex-leases $1.37bn)."
     ],
@@ -232,8 +232,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -246,8 +245,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -260,8 +258,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

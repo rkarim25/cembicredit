@@ -218,7 +218,7 @@
   "historical_notes": [
     {
       "date": "2026-11-27",
-      "title": "Initiation — Notion Parity & FY26 Trough Guidance",
+      "title": "Initiation \u2014 Notion Parity & FY26 Trough Guidance",
       "source": "WE Soda IR / Notion",
       "summary": "Synced existing Notion dossier (3e81d0ad-68c6-8124-b897-e7f40fe2a2fd) to website: FY25 proforma EBITDA $710m, FY26G $540m (~4.4x)."
     }
@@ -235,8 +235,7 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -249,8 +248,7 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -263,8 +261,7 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -277,8 +274,7 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -291,8 +287,7 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -305,8 +300,20 @@
       "net_leverage": null,
       "ebitda": 500.0,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- / B+ (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

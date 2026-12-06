@@ -155,8 +155,8 @@
       "ownership_governance": "Rated BBB+ Stable (Fitch) / Baa1 Stable (Moody's); disclosures sourced from RAKBANK FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%: Core earnings plus AED 473m divestment gain boosted capital.",
-      "Jun 2026 — $600m 5Y Senior Bond Placement: First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31.",
+      "Oct 2026 \u2014 9M26 PAT AED 2.5bn (+21.3% YoY), CAR 18.4%: Core earnings plus AED 473m divestment gain boosted capital.",
+      "Jun 2026 \u2014 $600m 5Y Senior Bond Placement: First Middle East public FIG issuer post-regional volatility; extended curve to Jun-31.",
       "9M26 PAT AED 2.5bn (+21.3% YoY, incl. AED 473m merchant acquiring sale gain); CAR 18.4% (Q126 CET1 14.2%)."
     ],
     "catalysts": [
@@ -180,7 +180,7 @@
         "relevance": "SME credit sensitivity"
       },
       {
-        "question": "Use of proceeds from the AED 473m merchant acquiring sale — capital retention or dividend?",
+        "question": "Use of proceeds from the AED 473m merchant acquiring sale \u2014 capital retention or dividend?",
         "focus_area": "Capital Allocation",
         "relevance": "CET1 buffer"
       },
@@ -217,7 +217,7 @@
       "relevance": "SME credit sensitivity"
     },
     {
-      "question": "Use of proceeds from the AED 473m merchant acquiring sale — capital retention or dividend?",
+      "question": "Use of proceeds from the AED 473m merchant acquiring sale \u2014 capital retention or dividend?",
       "focus_area": "Capital Allocation",
       "relevance": "CET1 buffer"
     },
@@ -256,8 +256,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -270,8 +269,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -284,8 +282,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

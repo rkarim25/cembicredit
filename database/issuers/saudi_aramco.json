@@ -262,8 +262,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-26",
@@ -276,8 +275,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -290,8 +288,7 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -304,8 +301,7 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -318,8 +314,7 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -332,8 +327,7 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -346,8 +340,7 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -360,8 +353,20 @@
       "net_leverage": 0.2,
       "ebitda": 232600.0,
       "fcf": 85300.0,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Aa3 (Moody's) / A+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.2,
+      "ebitda": 232600.0,
+      "fcf": 85300.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -383,13 +388,13 @@
     },
     {
       "date": "2026-11-28",
-      "title": "Late-Nov 26 Saudi Exchange Filing — Limited DMTT Tax Impact",
+      "title": "Late-Nov 26 Saudi Exchange Filing \u2014 Limited DMTT Tax Impact",
       "source": "Saudi Aramco Tadawul Filing (Late-Nov 26)",
       "summary": "Disclosed incoming domestic minimum top-up tax legislation is expected to have limited financial impact; Jan-26 $4bn GMTN & $3bn Sukuk curves remain tight."
     },
     {
       "date": "2026-11-27",
-      "title": "Saudi Aramco — Verified Filings & Credit Profile",
+      "title": "Saudi Aramco \u2014 Verified Filings & Credit Profile",
       "source": "financials built 25-Nov-26 from Saudi Aramco FY24/FY25 Annual Reports & Q3/9M 2026 IFRS Results (Tadawul / IR, Nov-26); quotes await [BBG]",
       "summary": "9M26 rev $404.23bn (+20.8%), NI $101.07bn (+36%), Q3 FCF $28.2bn, gearing improved to 5.5% from 6.2% in Q2."
     }

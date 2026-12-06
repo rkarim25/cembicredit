@@ -16,7 +16,7 @@
     "model_file": "Sharjah_Islamic_Bank_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-819a-b096-e0853d03ca0f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sharjah_Islamic_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-06",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "AED",
     "provenance": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-29; quotes await [BBG]"
@@ -134,7 +134,7 @@
     "negatives": [
       "S&P 'A-' carries a Negative outlook tied to rapid financing growth (+18.9% YTD in 9M26) testing risk-adjusted capital.",
       "Substantial single-emirate Sharjah government & real-estate exposure (lower fiscal headroom than Abu Dhabi).",
-      "Heavy 2029–2030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
+      "Heavy 2029\u20132030 sukuk maturity concentration ($1.5bn across Jul-29, Feb-30, Nov-30)."
     ],
     "background": {
       "business_overview": "Headquartered in Sharjah and listed on ADX, SIB is a leading UAE Shari'ah-compliant bank offering retail, corporate, and investment banking with $2.0bn in active international sukuk including senior and AT1 tranches.",
@@ -142,8 +142,8 @@
       "ownership_governance": "Rated BBB+ Stable (Fitch) / A- Negative (S&P); disclosures sourced from Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings, read 2026-11-29."
     },
     "recent_drivers": [
-      "Oct 2026 — 9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%: Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%.",
-      "2026 — Rapid Balance Sheet Expansion Toward AED 100bn Milestone: Total assets hit AED 99.7bn on 18.9% Islamic financing expansion.",
+      "Oct 2026 \u2014 9M26 Results: Net Profit AED 1.21bn (+9%), CAR Jumps to 19.37%: Capital reinforcement lifted CAR +320 bps YTD while NPF fell to 3.2%.",
+      "2026 \u2014 Rapid Balance Sheet Expansion Toward AED 100bn Milestone: Total assets hit AED 99.7bn on 18.9% Islamic financing expansion.",
       "9M26 net profit AED 1.21bn (+9.0% YoY); operating income AED 2.1bn (+13.6%); assets AED 99.7bn (+10.4% YTD); financing AED 54.1bn (+18.9%); deposits AED 60.4bn; CAR surged to 19.37% post-capital raise; NPF 3.2% w/ 108% coverage."
     ],
     "catalysts": [
@@ -172,7 +172,7 @@
         "relevance": "Sectoral risk"
       },
       {
-        "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029–2030 sukuk cluster?",
+        "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029\u20132030 sukuk cluster?",
         "focus_area": "Refinancing",
         "relevance": "Supply cadence"
       }
@@ -209,7 +209,7 @@
       "relevance": "Sectoral risk"
     },
     {
-      "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029–2030 sukuk cluster?",
+      "question": "How will SIB stagger refinancing ahead of the $1.5bn 2029\u20132030 sukuk cluster?",
       "focus_area": "Refinancing",
       "relevance": "Supply cadence"
     }
@@ -243,8 +243,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -257,8 +256,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -271,8 +269,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -285,8 +282,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "covenant_analysis": {

@@ -205,8 +205,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-27",
@@ -219,8 +218,7 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-28",
@@ -233,8 +231,7 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-29",
@@ -247,8 +244,7 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-11-30",
@@ -261,8 +257,7 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -275,8 +270,7 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -289,8 +283,20 @@
       "net_leverage": 2.0,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.0,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
@@ -302,7 +308,7 @@
     },
     {
       "date": "2026-11-26",
-      "title": "Initial Filings Dossier — Mersin International Port (MIP)",
+      "title": "Initial Filings Dossier \u2014 Mersin International Port (MIP)",
       "source": "financials built 26-Nov-26 from Fitch BB- Positive & S&P B Ratings Disclosures + XS2696793012 Prospectus; quotes await [BBG]",
       "status": "Archived / Previous Note Run",
       "summary": "Operated by PSA International (51%) and Akfen (49%), Mersin Port collects unregulated USD-denominated tariffs supporting 60-70% EBITDA margins. Fitch maintains BB- Positive on the $600m 8.25% Nov-28 notes (XS2696793012), contrasting favorably with LimakPort's volume struggles."

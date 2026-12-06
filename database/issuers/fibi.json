@@ -106,7 +106,7 @@
       "ownership_governance": "Rated A / A2 (Israel's 5th-Largest Banking Group); disclosures sourced from FIBI 9M 2026 TASE Financial Statements & Investor Filings, read 2026-11-30."
     },
     "recent_drivers": [
-      "Nov 2026 — 9M26 Results: Credit ILS 172.4bn (+21.9%), PAT ILS 1.57bn (-10.1%): Strong volume expansion partially offset rate cuts and special bank levy.",
+      "Nov 2026 \u2014 9M26 Results: Credit ILS 172.4bn (+21.9%), PAT ILS 1.57bn (-10.1%): Strong volume expansion partially offset rate cuts and special bank levy.",
       "9M26 public credit jumped +21.9% YoY to ILS 172.4bn; customer assets under custody/management ILS 1.26tn (+16.9% YoY); 9M26 PAT ILS 1,570m (-10.1% YoY on rate cuts & special bank tax levy); Q326 PAT ILS 581m.",
       "2025A: 9M25 PAT ILS 1,748m; CET1 ratio historically ~10.9%+ well above Bank of Israel requirements."
     ],
@@ -207,8 +207,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-01",
@@ -221,8 +220,7 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
@@ -235,8 +233,20 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

@@ -4,13 +4,13 @@ _Page created 01-Dec-26 from `database/issuers/shoprite.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 02-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ / Sovereign-Capped Blue-Chip JSE Retailer.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 256600.0 | 23955.0 |  |  |  |  |
+| 2025A | 256600.0 | 23955.0 |  | -8088.0 |  |  |
 | 2026A | 274800.0 | 25800.0 |  |  |  | 3.3 |
 _USD m unless the record says otherwise; audited years only._
 

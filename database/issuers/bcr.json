@@ -1,13 +1,13 @@
 {
   "metadata": {
     "id": "bcr",
-    "name": "Banca Comercială Română S.A. (BCR Group)",
+    "name": "Banca Comercial\u0103 Rom\u00e2n\u0103 S.A. (BCR Group)",
     "ticker": "BCR",
     "country": "Romania",
     "region": "CEE",
     "sector": "Banks",
     "type": "bank",
-    "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+    "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
     "tier": "BBB",
     "benchmark_bond": "BCR Senior Preferred RON & EUR EMTN MREL Notes",
     "price": null,
@@ -184,7 +184,7 @@
   "historical_notes": [
     {
       "date": "2026-12-01",
-      "title": "Initial Coverage: Banca Comercială Română S.A. (BCR Group) (20.1% ROE, >24% TCR & Erste Support)",
+      "title": "Initial Coverage: Banca Comercial\u0103 Rom\u00e2n\u0103 S.A. (BCR Group) (20.1% ROE, >24% TCR & Erste Support)",
       "source": "BCR FY25 Audited Report, 9M 2026 BVB Results & Fitch BBB+ Review, read 2026-12-01; quotes await [BBG]",
       "status": "Current Living View",
       "summary": "FY25 PAT EUR 631m (20.1% ROE, 36.5% CIR); 9M26 loans +10.9% YoY, PAT EUR 388m, NPL 2.8%, TCR >24%; Fitch BBB+ Neg."
@@ -203,29 +203,40 @@
       "date": "2026-12-01",
       "period_name": "2026-12-01",
       "timestamp": "2026-12-01T05:11:27.833574",
-      "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+      "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
       "price": null,
       "ytm": null,
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
     },
     {
       "date": "2026-12-02",
       "period_name": "2026-12-02",
       "timestamp": "2026-12-02T05:12:44.600859",
-      "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+      "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
       "price": null,
       "ytm": null,
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
-      "guidance_status": "On Track",
-      "data_quality": "legacy_template_unverified"
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {
