@@ -16,7 +16,7 @@
     "model_file": "Petra_Diamonds_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petra_Diamonds_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Petra Diamonds FY25/FY26 Reports, S&P SD Action (Jul-26) & Nov-26 LSE Suspension; quotes await [BBG]",
@@ -90,7 +90,7 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline",
       "target_price": null,
@@ -115,6 +115,7 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
+      "Dec-26 Distressed Exchange Confirmation: S&P cut to 'SD' ('D' on 2L notes) post DDE extending 2L notes (10.5%-11.5% cash/equity toggle) to Mar-2030 alongside $20m advance offtake and 12m bank extension.",
       "Late-Nov-26 Liquidity Crisis: 30-Sep-26 net debt reached $348m with unrestricted cash at $7m and RCFs fully drawn; CEO Vivek Gadodia stepped down amid strategic review & Cullinan offtake talks.",
       "25 Nov 2026 \u2014 CEO Resignation Notice & $20m Offtake / 12M Lender Forbearance: Buys runway for strategic review amidst ~$348m net debt and FCA trading suspension.",
       "Nov-26: CEO Vivek Gadodia resigned to focus exclusively on the strategic review (including potential Cullinan mine sale) alongside $20m Cullinan advance-payment offtake, 12m lender extension, and LSE share suspension.",
@@ -320,6 +321,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
       "price": null,
       "ytm": null,

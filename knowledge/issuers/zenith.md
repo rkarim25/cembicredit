@@ -4,13 +4,14 @@ _Page created 23-Nov-26 from `database/issuers/zenith.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch) / B3 Stable (Moody's).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2024A |  |  |  | 25.6 |  |
+| 2025A |  |  |  | 25.3 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=zenith) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/zenith.json)
 <!-- auto-data-end -->

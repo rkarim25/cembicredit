@@ -16,7 +16,7 @@
     "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sibanye_Stillwater_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Sibanye-Stillwater FY24/FY25 Audited & Q3 2026 Releases (Nov-26); quotes await [BBG]",
@@ -128,7 +128,7 @@
     "source": "Nov-26 early redemption accelerates $500m 2028 CB elimination (equity conversion/cash) by Dec-26, leaving 2029 & 2031 senior notes."
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Overweight / Rapid Deleveraging via $500m CB Early Redemption & Precious Metals Surge",
       "target_price": null,
@@ -153,6 +153,7 @@
       "ownership_governance": "JSE & NYSE listed (SSW / SBSW)."
     },
     "recent_drivers": [
+      "Dec-26 Rating & Convert Update: Fitch affirmed 'BB' Stable before voluntary withdrawal (S&P 'BB' Stable remains); $500m 4.25% 2028 convert conversion deadline sits 11-Dec-26 ahead of 21-Dec cash redemption.",
       "Nov/Dec-26 Deleveraging: Exercised early optional redemption on $500m 4.25% 2028 convertible bond (Dec-11 conversion deadline / Dec-21 cash redemption), cutting gross debt via ~399m equity conversion shares.",
       "Nov-26: Announced early redemption of $500m 4.25% 2028 CB (XS2725834043) by late Dec-26; Q326 adj EBITDA $662m (+9% YoY).",
       "2025A: FY25 rev ~$7.3bn (R129.7bn), adj EBITDA ~$2.1bn (R37.8bn, +189% YoY), reported net debt/adj EBITDA 0.59x, cash ~$1.0bn.",
@@ -342,6 +343,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "Ba3 (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

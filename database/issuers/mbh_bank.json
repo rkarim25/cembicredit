@@ -16,7 +16,7 @@
     "model_file": "MBH_Bank_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-81e8-87e4-dbeab575370b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MBH_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "HUF",
     "provenance": "MBH Bank FY25 Audited BSE Report & 3Q/9M 2026 Disclosures, read 2026-12-01; quotes await [BBG]"
@@ -30,7 +30,10 @@
       "assets": 12890000.0,
       "cet1_pct": 18.6,
       "car_pct": 22.6,
-      "observations": "FY25 total assets ~HUF 12.89trn (~EUR 32-33bn), CET1 ~18.6%, CAR ~22.6%; issued EUR 750m 5.25% MREL (Jan-25) & EUR 200m Tier 2 (May-25)."
+      "observations": "FY25 total assets ~HUF 12.89trn (~EUR 32-33bn), CET1 ~18.6%, CAR ~22.6%; issued EUR 750m 5.25% MREL (Jan-25) & EUR 200m Tier 2 (May-25).",
+      "loans": 5446100.0,
+      "deposits": 8343000.0,
+      "net_profit": 165100.0
     },
     {
       "period": "9M26",
@@ -42,7 +45,10 @@
       "npl_pct": 3.8,
       "cet1_pct": 18.6,
       "car_pct": 20.8,
-      "observations": "3Q26 total assets HUF 13.04trn (+6.2% YoY), 9M26 gross operating income HUF 425.7bn (+3.5% YoY), NII HUF 312.5bn; CET1 18.6%, CAR 20.8%, NPL 3.8%; issued two EUR 500m Senior Preferred MREL bonds in Feb-26 & Jul-26."
+      "observations": {
+        "notes": "9M26 accounting PAT HUF 24.8bn (-78.8% YoY due to extra-profit bank taxes & rate cap adjustments); adjusted PAT HUF 117.8bn; CAR 20.8%."
+      },
+      "net_profit": 24800.0
     }
   ],
   "capital_structure_tranches": [
@@ -109,7 +115,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Neutral / Hungary #2 Bank With Strong 18.6% CET1 Facing Windfall Tax Drag",
       "target_price": null,
@@ -134,6 +140,7 @@
       "ownership_governance": "Listed on Budapest Stock Exchange (BSE); Hungarian state (~20%+) & private consortium ownership."
     },
     "recent_drivers": [
+      "9M26 Results: Accounting PAT dropped 78.8% YoY to HUF 24.8bn on Hungarian windfall bank taxes & rate cap adjustments (adjusted PAT HUF 117.8bn); CAR 20.8%.",
       "3Q/9M26 BSE Results: Assets HUF 13.04trn (+6.2% YoY), CET1 18.6%, CAR 20.8%, NPL 3.8%; EUR 1bn MREL issued Feb/Jul-26.",
       "9M26: 3Q26 total assets HUF 13.04trn (+6.2% YoY), 9M26 gross operating income HUF 425.7bn (+3.5% YoY), NII HUF 312.5bn; CET1 18.6%, CAR 20.8%, NPL 3.8%; issued two EUR 500m Senior Preferred MREL bonds in Feb-26 & Jul-26.",
       "2025A: FY25 total assets ~HUF 12.89trn (~EUR 32-33bn), CET1 ~18.6%, CAR ~22.6%; issued EUR 750m 5.25% MREL (Jan-25) & EUR 200m Tier 2 (May-25)."
@@ -206,6 +213,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: MBH Bank FY25 Loans/Deposits/PAT & 9M26 Accounting PAT (HUF 24.8bn)",
+      "source": "MBH Bank BSE / mbhbank.hu Reports",
+      "status": "Current Desk Update",
+      "summary": "Added FY25 loans, deposits, PAT (HUF 165.1bn accounting / HUF 204.4bn adjusted) and 9M26 PAT (HUF 24.8bn accounting / HUF 117.8bn adjusted), unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-12-01",
       "title": "Initial Coverage: MBH Bank Nyrt. (18.6% CET1 & EUR 1.95bn EMTN Issuances)",
       "source": "MBH Bank FY25 Audited BSE Report & 3Q/9M 2026 Disclosures, read 2026-12-01; quotes await [BBG]",
@@ -252,6 +266,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
       "price": null,
       "ytm": null,

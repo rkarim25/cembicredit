@@ -331,6 +331,19 @@
       "ebitda": 26000.0,
       "fcf": -11400.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 26000.0,
+      "fcf": -11400.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "recovery_analysis": {

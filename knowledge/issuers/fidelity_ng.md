@@ -4,14 +4,14 @@ _Page created 28-Nov-26 from `database/issuers/fidelity_ng.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  | 3.1 |
-| 2025A |  | 1520000.0 |  | 16.2 | 2.4 |
+| 2024A |  |  |  | 23.47 | 3.1 |
+| 2025A |  | 1520000.0 |  | 30.94 | 2.4 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=fidelity_ng) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/fidelity_ng.json)
 <!-- auto-data-end -->

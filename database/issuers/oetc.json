@@ -16,7 +16,7 @@
     "model_file": "OETC_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-8173-9183-c6caa027c633",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OETC_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "OMR",
     "provenance": "OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures, read 2026-11-29; quotes await [BBG]"
@@ -118,7 +118,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Overweight IG Quasi-Sovereign / Monopoly Oman Grid Upgraded to Fitch 'BBB-'",
       "target_price": null,
@@ -143,6 +143,7 @@
       "ownership_governance": "Rated BBB- Stable (Fitch); disclosures sourced from OETC FY24/FY25 Annual Reports & H1 2026 Financial Disclosures, read 2026-11-29."
     },
     "recent_drivers": [
+      "04-Dec-26 Sovereign Catalyst: Fitch affirmed Oman at 'BBB-' and revised Outlook to Positive (rising-star trajectory supporting Omani sovereign/GRE spreads).",
       "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "2026 \u2014 Fitch Upgrade to 'BBB-' Stable & H126 Covenant Compliance (Net Debt/Equity 1.64x): IG status achieved on strengthened shareholder support and Rabt Phase 2 grid execution.",
       "Oct 2025 \u2014 $750m 4.662% Green Sukuk Oct-30 (XS3199474852): Diversified green funding base ahead of multi-year capex.",
@@ -297,6 +298,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BBB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 6.26,
+      "ebitda": 143.2,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "BBB- Stable (Fitch)",
       "price": null,
       "ytm": null,

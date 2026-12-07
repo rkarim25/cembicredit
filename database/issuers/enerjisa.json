@@ -16,7 +16,7 @@
     "model_file": "Enerjisa_Enerji_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-81d6-8380-c11b87b5c111",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Enerjisa_Enerji_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "TRY",
     "provenance": "Enerjisa Enerji FY25 Audited KAP & 9M 2026 Results, read 2026-12-01; quotes await [BBG]"
@@ -32,7 +32,8 @@
       "ebitda": 58000.0,
       "net_leverage": 1.1,
       "net_profit": 9500.0,
-      "observations": "FY25 operational earnings TRY 58bn (+8% YoY real), underlying net income TRY 9.5bn (+73% YoY real), RAB +42% to ~TRY 84bn, Net Debt/LTM Op. Earnings 1.1x; 5th Reg Period WACC raised from 12.30% to 13.49%."
+      "observations": "FY25 operational earnings TRY 58bn (+8% YoY real), underlying net income TRY 9.5bn (+73% YoY real), RAB +42% to ~TRY 84bn, Net Debt/LTM Op. Earnings 1.1x; 5th Reg Period WACC raised from 12.30% to 13.49%.",
+      "revenue": 233065.0
     },
     {
       "period": "9M26",
@@ -44,7 +45,8 @@
       "ebitda": 62100.0,
       "net_profit": 11600.0,
       "net_leverage": 1.1,
-      "observations": "9M26 real operational earnings +12% YoY to TRY 62.1bn, underlying net income +58% YoY to TRY 11.6bn, tracking upper end of FY26 TRY 80-85bn guidance."
+      "observations": "9M26 real operational earnings +12% YoY to TRY 62.1bn, underlying net income +58% YoY to TRY 11.6bn, tracking upper end of FY26 TRY 80-85bn guidance.",
+      "revenue": 199365.0
     }
   ],
   "capital_structure_tranches": [
@@ -185,6 +187,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY25 (TRY 233,065m) & 9M26 (TRY 199,365m) TMS 29 Revenue",
+      "source": "Enerjisa Enerji KAP FY25 & 9M26 Financial Statements",
+      "status": "Current Desk Update",
+      "summary": "Added TMS 29 consolidated revenues for FY25 and 9M26, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-12-01",
       "title": "Initial Coverage: Enerjisa Enerji A.\u015e. (9M26 Op. Earnings +12% & 1.1x Leverage)",
       "source": "Enerjisa Enerji FY25 Audited KAP & 9M 2026 Results, read 2026-12-01; quotes await [BBG]",
@@ -231,6 +240,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
       "price": null,
       "ytm": null,

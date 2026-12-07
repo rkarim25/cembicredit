@@ -16,7 +16,7 @@
     "model_file": "Mizrahi_Tefahot_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8163-b6a0-cb27d1612bb2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mizrahi_Tefahot_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "ILS",
     "provenance": "financials built 23-Nov-26 from Mizrahi Tefahot Q3/9M 2026 financial filings (Nov-26); quotes await [BBG] capture"
@@ -34,7 +34,8 @@
       "roe_pct": 18.5,
       "observations": {
         "notes": "FY24 net profit ILS 5.45bn, ROE 18.5%, loans ILS 358.0bn, deposits ILS 393.4bn, equity ILS 31.3bn."
-      }
+      },
+      "assets": 485643.0
     },
     {
       "period": "2025A",
@@ -48,7 +49,8 @@
       "roe_pct": 17.0,
       "observations": {
         "notes": "FY25 net profit ILS 5.63bn (+3.2% YoY), ROE 17.0%, loans ILS 400.5bn (+11.9%), deposits ILS 448.4bn (+14.0%), equity ILS 34.8bn (+11.1%), leverage ratio 5.88%."
-      }
+      },
+      "assets": 551173.0
     },
     {
       "period": "9M26",
@@ -65,7 +67,8 @@
       "cet1_pct": 10.1,
       "observations": {
         "notes": "9M26 net profit NIS 4,032m (adj. NIS 4.6bn ex-special bank tax & relief), Q3 NPAT NIS 1,366m (adj. NIS 1,570m), ROE 15.0% reported / 17.1% adj. (17.2% Q3 adj.), Q3 CIR 35.3%. Loans +11.4% YoY to NIS 436bn (business +18% YoY; >36% Israel mortgage share), Deposits +11.1% YoY to NIS 468bn, NPL 0.82%, CoR 6bp, CET1 10.10%."
-      }
+      },
+      "assets": 575227.0
     }
   ],
   "capital_structure_tranches": [
@@ -323,6 +326,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -354,6 +370,13 @@
     "days_to_earnings": 86
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24-9M26 Total Assets (ILS 575.2bn at 9M26)",
+      "source": "Mizrahi Tefahot TASE Financial Statements",
+      "status": "Current Desk Update",
+      "summary": "Added consolidated total assets across FY24 (ILS 485.6bn), FY25 (ILS 551.2bn), and 9M26 (ILS 575.2bn), unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-24",
       "title": "Mizrahi Tefahot Bank Ltd. \u2014 Verified Filings & Credit Profile",

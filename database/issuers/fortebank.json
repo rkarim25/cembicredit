@@ -16,7 +16,7 @@
     "model_file": "ForteBank_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-81e6-a2ba-e4a969c00512",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ForteBank_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "KZT",
     "provenance": "ForteBank FY25 Audited Report, 2025 Bond Prospectuses & Fitch BB Review (2026), read 2026-12-01; quotes await [BBG]"
@@ -29,7 +29,8 @@
       "source": "ForteBank FY24 Audited IFRS Report",
       "assets": 4094000.0,
       "net_profit": 160300.0,
-      "observations": "FY24 net profit KZT 160.3bn; pre-Home Credit Bank acquisition baseline."
+      "observations": "FY24 net profit KZT 160.3bn; pre-Home Credit Bank acquisition baseline.",
+      "loans": 1820100.0
     },
     {
       "period": "2025A",
@@ -44,7 +45,16 @@
       "npl_pct": 4.7,
       "car_pct": 21.4,
       "cet1_pct": 15.5,
-      "observations": "FY25 assets +49% YoY to KZT 6.1trn (Home Credit Bank KZ acquisition); NII KZT 313.9bn (+19.5%); record PAT KZT 191.0bn (ROE 32.9%); NPL 4.7% (86-90% coverage); Tier 1 ~15.5%, CAR k2 ~21.4%; retained 100% FY25 profit + KZT 46.1bn 2026 capital injection."
+      "observations": "FY25 assets +49% YoY to KZT 6.1trn (Home Credit Bank KZ acquisition); NII KZT 313.9bn (+19.5%); record PAT KZT 191.0bn (ROE 32.9%); NPL 4.7% (86-90% coverage); Tier 1 ~15.5%, CAR k2 ~21.4%; retained 100% FY25 profit + KZT 46.1bn 2026 capital injection.",
+      "loans": 3686800.0
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KZT",
+      "source": "ForteBank 9M 2026 Consolidated Filing (KASE / Cbonds), read 07-Dec-26",
+      "loans": 4182800.0,
+      "deposits": 4558900.0
     }
   ],
   "capital_structure_tranches": [
@@ -197,6 +207,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24-9M26 Net Loans (KZT 4.18trn) & 9M26 Deposits (KZT 4.56trn)",
+      "source": "ForteBank KASE / Cbonds Filings",
+      "status": "Current Desk Update",
+      "summary": "Added net loans and 9M26 customer deposits post-Home Credit Bank integration, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-12-01",
       "title": "Initial Coverage: ForteBank JSC (Home Credit M&A & $800m Eurobonds)",
       "source": "ForteBank FY25 Audited Report, 2025 Bond Prospectuses & Fitch BB Review (2026), read 2026-12-01; quotes await [BBG]",
@@ -243,6 +260,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
       "price": null,
       "ytm": null,

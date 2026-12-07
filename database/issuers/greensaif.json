@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "id": "greensaif",
+    "name": "GreenSaif Pipelines Bidco S.à r.l.",
+    "ticker": "GRNSAF",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+    "tier": "A",
+    "benchmark_bond": "TMS Issuer / GreenSaif $1.5bn Senior Secured Sukuk & 6.129% 2038 / 6.510% 2042 Bonds ($11.5bn GMTN)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "GreenSaif_Pipelines_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-8164-b998-f4b493457775",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/GreenSaif_Pipelines_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "GreenSaif Pipelines Bidco FY24/FY25 LSE Financial Statements + Fitch A+ / Moody's Aa2, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "GreenSaif Pipelines Bidco S.à r.l. FY2024 Audited Financial Statements (LSE), read 07-Dec-26",
+      "revenue": 672.3,
+      "gross_debt": 12153.05,
+      "observations": {
+        "notes": "SPV holding 49% of Aramco Gas Pipelines Co (AGPC). FY24 FVTPL gain $672.3m; cash distributions received from AGPC $777.2m; financial liabilities $12,153.05m ($11,257.98m non-current + $895.07m current); retained earnings $1,991m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "GreenSaif Pipelines Bidco S.à r.l. FY2025 Audited Financial Statements (LSE), read 07-Dec-26",
+      "revenue": 998.95,
+      "gross_debt": 12241.79,
+      "observations": {
+        "notes": "FY25 FVTPL net gain $998.95m; retained earnings $2,315.15m; pro forma financial liabilities ~$12,241.79m ($11,347.88m non-current + $893.91m current) ahead of Apr-26 refinancing."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "GreenSaif / TMS Issuer $11.5bn GMTN Senior Secured Bonds & $1.5bn Sukuk (2036-2042)",
+      "instrument_type": "Senior Secured Project Bonds & Sukuk (144A/RegS)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 12241.8,
+      "coupon": "6.129% (2038) / 6.510% (2042) / Sukuk",
+      "maturity": "2036-2042",
+      "seniority": "Senior Secured (49% AGPC Share Pledge & TOMA Cash Waterfall)",
+      "governing_law": "English / NY / Luxembourg Law",
+      "observation": "Rated A+ Stable (Fitch) / Aa2 (Moody's); cash flows backed by 20-year Saudi Aramco TOMA minimum volume commitments."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 12241.8
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": null,
+    "restructuring_framework": "Luxembourg Bidco / Saudi Aramco 20-Year TOMA Concession Waterfall",
+    "thesis": "Quasi-sovereign-linked pipeline financing SPV holding 49% of Aramco Gas Pipelines Co (AGPC). Cash flow waterfall is insulated by a 20-year Usage Lease and Transportation, Operation & Maintenance Agreement (TOMA) with Saudi Aramco featuring Minimum Volume Commitments (MVC) and fixed tariffs, supporting Fitch A+ / Moody's Aa2 ratings."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Project finance DSCR lock-up & distribution test waterfall governed by $11.5bn GMTN / TOMA trust deed.",
+    "interest_coverage_ratio": "Minimum DSCR distribution lock-up covenants ensuring senior debt service ahead of equity payouts.",
+    "change_of_control_put": "BlackRock / Hassana / consortium ownership & Aramco concession protections.",
+    "cross_default_threshold": "Standard project finance GMTN event-of-default & cross-default triggers.",
+    "data_quality": "Filings-Backed (GreenSaif LSE Financial Statements + Fitch A+ / Moody's Aa2)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "GreenSaif Debt Service Reserve Account (DSRA) & TOMA Cash Waterfall",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "GreenSaif / Fitch Ratings GMTN Documentation"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Aramco Gas Pipeline TOMA Distributions & Refinancing",
+      "previous_target": "FY24 AGPC distributions $777.2m; $12.15bn debt",
+      "management_target": "Completed Apr-26 refinancing aligning ~$12.2bn pro forma GMTN/Sukuk/bank debt; Fitch A+ Stable affirmed",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Contracted MVC tariff payments from Saudi Aramco provide sovereign-adjacent cash visibility."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Overweight / High-Grade Aramco Pipeline Spread Pick-Up",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Core CEMBI/EMBI GCC benchmark infrastructure issuer (Aa2 Moody's / A+ Stable Fitch) holding 49% of Aramco Gas Pipelines Co. Total debt (~$12.24bn across $11.5bn GMTN, $1.5bn sukuk, and bank debt) is serviced via Saudi Aramco's 20-year TOMA minimum volume commitment tariff."
+    },
+    "positives": [
+      "Cash flows backed directly by Saudi Aramco's 20-year TOMA with Minimum Volume Commitments and zero commodity price exposure.",
+      "Top-tier credit ratings (Moody's Aa2 / Fitch A+ Stable) trading wider than direct Saudi Aramco senior curve for spread pick-up.",
+      "Amortizing/sculpted debt service profile supported by predictable quarterly AGPC distributions ($777.2m in FY24)."
+    ],
+    "negatives": [
+      "Structurally subordinated to Saudi Aramco direct obligations with zero direct Aramco guarantee (purely TOMA contractual payment).",
+      "Long-duration 2038-2042 weighted average life creates high US Treasury rate sensitivity.",
+      "SPV accounting (FVTPL equity valuation rather than consolidated EBITDA) requires cash distribution DSCR monitoring."
+    ],
+    "background": {
+      "business_overview": "Luxembourg SPV formed by BlackRock, Hassana Investment Co., and institutional consortium to hold 49% of Aramco Gas Pipelines Company (AGPC) under a 20-year lease/leaseback over Aramco's domestic gas pipeline network.",
+      "asset_perimeter": "GreenSaif Pipelines Bidco S.à r.l. and TMS Issuer S.à r.l. ($1.5bn sukuk).",
+      "ownership_governance": "Consortium led by BlackRock Real Assets and Hassana (51% of AGPC retained by Saudi Aramco)."
+    },
+    "recent_drivers": [
+      "Apr-26 Refinancing & Fitch A+ Affirmation: Pro forma debt aligned at ~$12.2bn across $11.5bn GMTN bonds, $1.5bn sukuk, and bank debt.",
+      "FY25 LSE Accounts: FVTPL net gain $998.95m, retained earnings $2,315.15m."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited Financial Statements & AGPC Distribution Print",
+        "impact": "Confirms post-refinancing DSCR and quarterly Aramco TOMA cash distributions."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much remaining bridge bank debt sits outside the $11.5bn GMTN / $1.5bn sukuk take-out tranches for potential 2027 bond supply?",
+        "focus_area": "Supply & Refinancing",
+        "relevance": "Determines secondary spread supply pressure on 2038/2042 bonds.",
+        "conviction_trigger": "Full bank takeout completed without increasing total ~$12.2bn debt cap."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "GreenSaif Pipelines Bidco FY24/FY25 LSE Financial Statements + Fitch A+ / Moody's Aa2, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded GreenSaif Pipelines Bidco S.à r.l. (GRNSAF) with primary-filing financials (USD), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/bbk.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B2 Stable (Moody's).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
-| 2025A |  |  |  |  |  |
+| 2024A |  |  |  | 26.5 |  |
+| 2025A |  |  | 19.0 | 19.8 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=bbk) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/bbk.json)
 <!-- auto-data-end -->

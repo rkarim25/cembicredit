@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -77,3 +77,4 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 12-Oct-28 Maturity of $660m USD 7.850% Eurobond (XS2701166717). (Luxembourg Stock Exchange, 08-Oct-26)
 - [Calendar] 25-Feb-29 Maturity of €500m EUR 5.100% Eurobond (XS3008639810). (Luxembourg Stock Exchange, 08-Oct-26)
 - [Calendar] 25-Nov-30 Maturity of $555m USD 3.700% Eurobond (XS2263765856). (Luxembourg Stock Exchange, 08-Oct-26)
+- [Snapshot] S&P upgraded Uzbekistan to 'BB+' (Stable) in Nov-26; Moody's Ba2 (Stable), Fitch BB (Positive) (S&P / Moody's / Fitch, Nov-26)

@@ -1,10 +1,10 @@
 {
-  "generated_at": "06-Dec-26",
+  "generated_at": "07-Dec-26",
   "summary": {
-    "improving": 131,
-    "deteriorating": 51,
+    "improving": 141,
+    "deteriorating": 53,
     "watch": 21,
-    "total_flagged": 203
+    "total_flagged": 215
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -248,7 +248,7 @@
       "sector": "Consumer",
       "region": "CEEMEA",
       "country": "Moldova",
-      "rating": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
       "spread_bp": 780,
       "ytm": 12.15,
       "price": 89.0,
@@ -264,10 +264,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
+          "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-06)",
-          "explanation": "Issuer carries distressed/default rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "source": "Issuer Credit Rating (2026-12-07)",
+          "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "fcf_burn_concern",
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
         },
         {
@@ -316,18 +316,6 @@
           "period": "LTM_1H26",
           "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Rolling LTM' ($mm, Jun year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_1H26 net leverage stands at 5.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
-        },
-        {
-          "code": "outlook_negative",
-          "category": "rating_outlook",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Agency Rating Outlook / Watch",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Negative Outlook",
-          "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-06)",
-          "explanation": "Agency rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -500,7 +488,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -524,7 +512,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-01)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1406,7 +1394,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB- Positive (Fitch) / Ba3 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -1420,6 +1408,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    "first_quantum": {
+      "id": "first_quantum",
+      "name": "First Quantum Minerals Ltd.",
+      "ticker": "FMCN",
+      "sector": "Metals & Mining",
+      "region": "Africa",
+      "country": "Zambia",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.75,
+          "period": "2025A",
+          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "explanation": "Net leverage improved by 0.75x from 3.83x (2024A) to 3.08x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 2.1,
+          "period": "2025A",
+          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "explanation": "EBITDA margin expanded by +2.1pp from 30.1% (2024A) to 32.2% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "Q326",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
         }
       ]
     },
@@ -1608,10 +1650,10 @@
           "severity": "medium",
           "title": "Fortress Bank Capital Cushion",
           "metric_label": "CET1 Ratio (%)",
-          "metric_value": 15.0,
-          "period": "H126",
-          "source": "NLB Group Q2/H1 2026 Release & Nov-26 AT1 Filing, read 28-Nov-26",
-          "explanation": "Strong H126 cet1 ratio (%) of 15.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+          "metric_value": 14.4,
+          "period": "9M26",
+          "source": "NLB Group 9M 2026 Interim Report (LJSE / nlbgroup.com), read 07-Dec-26",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 14.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
           "code": "outlook_positive",
@@ -1621,8 +1663,8 @@
           "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
-          "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-28)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (A2 Stable (Moody's) / BBB+ Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -1633,7 +1675,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "H126",
+          "period": "9M26",
           "source": "Desk Credit View (2026-11-28)",
           "explanation": "NLB Group (Slovenia & Western Balkans leader) achieved €503.1m FY25 PAT (29 bps CoR) and ~10%+ loan growth in 2026, prompting Moody's upgrade to A2 (Mar-26) and S&P Positive outlook on BBB+ (Jun-26). Its 17-Nov-26 €350m 7.40% AT1 issuance (XS3565258764) streng"
         }
@@ -1718,7 +1760,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -1966,6 +2008,60 @@
           "period": "2025A",
           "source": "Issuer Credit Rating (2026-11-26)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    "halyk": {
+      "id": "halyk",
+      "name": "Halyk Bank",
+      "ticker": "HSBKK",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "Baa1 / BBB-",
+      "spread_bp": 215,
+      "ytm": 6.2,
+      "price": 99.0,
+      "notion_id": "3e01d0ad-68c6-8168-94d7-c577967683b6",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 23.5,
+          "period": "2024A",
+          "source": "Halyk Bank FY2024 Audited IFRS Statements (KASE/LSE), read 26-Nov-26",
+          "explanation": "Strong 2024A total car (%) of 23.50% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 26.8,
+          "period": "9M26",
+          "source": "Halyk Bank 9M 2026 Unaudited IFRS Consolidated Statements (Nov-26), read 25-Nov-26",
+          "explanation": "Return on equity of 26.8% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "Kazakhstan's largest bank delivered KZT 727.46bn 9M26 IFRS net profit with 26.8% ROAE and 6.9% NIM; 10.2% YoY earnings dip reflects tighter NBK reserve requirements and higher funding costs rather than asset quality stress."
         }
       ]
     },
@@ -2224,6 +2320,102 @@
           "period": "2025A",
           "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash SAR 3,610.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
+    "ades_holding": {
+      "id": "ades_holding",
+      "name": "ADES Holding Company",
+      "ticker": "ADES",
+      "sector": "Oil & Gas",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -30,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.58,
+          "period": "2025A",
+          "source": "ADES Holding FY2025 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+          "explanation": "Net leverage expanded by +1.58x from 3.73x (2024A) to 5.31x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.31,
+          "period": "2025A",
+          "source": "ADES Holding FY2025 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+          "explanation": "Reported 2025A net leverage stands at 5.31x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 540.0,
+          "period": "9M26",
+          "source": "ADES Holding 9M26 Release (Cash SAR 2,024m / ~$540m on balance sheet)",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 540.0m (ADES Syndicated RCF & Acquisition Facilities) reinforces near-term liquidity."
+        }
+      ]
+    },
+    "fidelity_ng": {
+      "id": "fidelity_ng",
+      "name": "Fidelity Bank Plc",
+      "ticker": "FIDELITY",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 30.94,
+          "period": "2025A",
+          "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements (Filing), read 28-Nov-26",
+          "explanation": "Strong 2025A total car (%) of 30.94% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "2025A",
+          "source": "Issuer Credit Rating (2026-12-07)",
+          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -2882,7 +3074,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (X"
         }
       ]
@@ -3232,6 +3424,48 @@
           "period": "2025A",
           "source": "ForteBank FY25 Audited Report & Fitch BB Review",
           "explanation": "Return on equity of 32.9% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
+        }
+      ]
+    },
+    "gtco": {
+      "id": "gtco",
+      "name": "Guaranty Trust Holding Company Plc",
+      "ticker": "GTCO",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 43.8,
+          "period": "2025A",
+          "source": "GTCO Plc FY2025 Audited Annual Report (LSE/NGX, Mar-26), read 07-Dec-26",
+          "explanation": "Strong 2025A total car (%) of 43.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "LSE & NGX-listed premier Nigerian Tier-1 banking group (FY25 assets NGN 17.8trn / $12.9bn). Holds an exceptional 43.8% CAR and ultra-conservative 24.3% Loan-to-Deposit Ratio (NGN 3.13trn loans vs NGN 12.87trn deposits), generating NGN 614.6bn 9M26 PAT."
         }
       ]
     },
@@ -3955,6 +4189,90 @@
         }
       ]
     },
+    "wizz_air": {
+      "id": "wizz_air",
+      "name": "Wizz Air Holdings Plc",
+      "ticker": "WIZZ",
+      "sector": "Transportation",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.62,
+          "period": "2026A",
+          "source": "Wizz Air Holdings Plc FY2026 Audited Annual Report (YE 31-Mar-26, LSE RNS), read 07-Dec-26",
+          "explanation": "Net leverage improved by 0.62x from 4.37x (2025A) to 3.75x (2026A) in EUR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 2586.0,
+          "period": "H1_FY27",
+          "source": "Wizz Air H1 FY27 RNS (€2,394.7m total cash on balance sheet at 30-Sep-26)",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 2,586.0m (Wizz Air Cash Reserves & Aircraft Sale-and-Leaseback Lines) reinforces near-term liquidity."
+        }
+      ]
+    },
+    "zenith": {
+      "id": "zenith",
+      "name": "Zenith Bank Plc",
+      "ticker": "ZENITH",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8197-b9df-c2a8fe83baf1",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 25.3,
+          "period": "2025A",
+          "source": "Zenith Bank Plc FY2025 Audited Financial Statements (NGX), read 23-Nov-26",
+          "explanation": "Strong 2025A total car (%) of 25.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 23.0,
+          "period": "9M26",
+          "source": "Zenith Bank Plc 9M 2026 Financial Statements (NGX), read 23-Nov-26",
+          "explanation": "Return on equity of 23.0% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
+        }
+      ]
+    },
     "firstrand": {
       "id": "firstrand",
       "name": "FirstRand Bank",
@@ -4024,48 +4342,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-25)",
           "explanation": "Credit desk maintains a cautious positioning (Underweight / Severe Soda Ash & Glass Margin Contraction (5.2% Q3 Margin)) due to fundamental or liquidity headwinds."
-        }
-      ]
-    },
-    "halyk": {
-      "id": "halyk",
-      "name": "Halyk Bank",
-      "ticker": "HSBKK",
-      "sector": "Banks",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "Baa1 / BBB-",
-      "spread_bp": 215,
-      "ytm": 6.2,
-      "price": 99.0,
-      "notion_id": "3e01d0ad-68c6-8168-94d7-c577967683b6",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 20,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 26.8,
-          "period": "9M26",
-          "source": "Halyk Bank 9M 2026 Unaudited IFRS Consolidated Statements (Nov-26), read 25-Nov-26",
-          "explanation": "Return on equity of 26.8% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "Kazakhstan's largest bank delivered KZT 727.46bn 9M26 IFRS net profit with 26.8% ROAE and 6.9% NIM; 10.2% YoY earnings dip reflects tighter NBK reserve requirements and higher funding costs rather than asset quality stress."
         }
       ]
     },
@@ -4561,6 +4837,36 @@
         }
       ]
     },
+    "riyad": {
+      "id": "riyad",
+      "name": "Riyad Bank",
+      "ticker": "RIBL",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "A2 / A",
+      "spread_bp": 95,
+      "ytm": 5.15,
+      "price": 99.6,
+      "notion_id": "3df1d0ad68c681638bc7f769eb59d81d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.8,
+          "period": "2025A",
+          "source": "Riyad Bank FY2025 Audited Consolidated Financial Statements (Saudi Exchange / IR), read 25-Nov-26",
+          "explanation": "Strong 2025A cet1 ratio (%) of 15.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
     "dib": {
       "id": "dib",
       "name": "Dubai Islamic Bank",
@@ -4681,6 +4987,36 @@
         }
       ]
     },
+    "ahli_bank_qatar": {
+      "id": "ahli_bank_qatar",
+      "name": "Ahli Bank Q.P.S.C.",
+      "ticker": "ABQK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Qatar",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 19.6,
+          "period": "2025A",
+          "source": "Ahli Bank Q.P.S.C. FY2025 Audited Annual Report (QSE), read 07-Dec-26",
+          "explanation": "Strong 2025A total car (%) of 19.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
     "alba": {
       "id": "alba",
       "name": "Aluminium Bahrain (Alba)",
@@ -4708,6 +5044,66 @@
           "period": "2025A",
           "source": "Alba FY25 Audited Statements (Bahrain Bourse / LSE), read 27-Nov-26",
           "explanation": "Net leverage improved by 0.65x from 1.17x (2024A) to 0.52x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        }
+      ]
+    },
+    "alinma": {
+      "id": "alinma",
+      "name": "Alinma Bank",
+      "ticker": "ALINMA",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A- (Fitch) / A2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6819e9c9ed95bdea0af1d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.88,
+          "period": "9M26",
+          "source": "Alinma Bank 9M26 Tadawul Financial Results, read 27-Nov-26",
+          "explanation": "Strong 9M26 total car (%) of 20.88% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    "anb": {
+      "id": "anb",
+      "name": "Arab National Bank",
+      "ticker": "ANB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8198-8460-cde60efc650e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.4,
+          "period": "2025A",
+          "source": "ANB FY25 Tadawul Annual Report",
+          "explanation": "Strong 2025A cet1 ratio (%) of 16.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -4768,6 +5164,36 @@
           "period": "2025A",
           "source": "Axian Telecom 9M25/FY25 Disclosures",
           "explanation": "EBITDA margin contracted by -2.3pp from 44.9% (2024A) to 42.6% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    "bbk": {
+      "id": "bbk",
+      "name": "Bank of Bahrain and Kuwait B.S.C.",
+      "ticker": "BBK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B2 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8177-bd09-ecaac794ce3a",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 19.0,
+          "period": "2025A",
+          "source": "BBK FY25 Annual Report",
+          "explanation": "Strong 2025A cet1 ratio (%) of 19.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -5002,36 +5428,6 @@
           "period": "2025A",
           "source": "Enea Group FY2025 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
           "explanation": "Conservative 2025A net leverage of 0.48x provides exceptional financial flexibility and insulation against higher funding costs."
-        }
-      ]
-    },
-    "fidelity_ng": {
-      "id": "fidelity_ng",
-      "name": "Fidelity Bank Plc",
-      "ticker": "FIDELITY",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-02)",
-          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -5354,7 +5750,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (Ba1 Stable (Moody's) / BB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -5384,7 +5780,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-23)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -5416,6 +5812,36 @@
           "period": "2025A",
           "source": "NEPI Rockcastle FY25 Audited Annual Report & Fitch",
           "explanation": "Reported 2025A net leverage stands at 4.70x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    "pko_bp": {
+      "id": "pko_bp",
+      "name": "PKO Bank Polski",
+      "ticker": "PKOBP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A2 (Moody's) / A- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81f6-aefa-eb4d59f82ef9",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.55,
+          "period": "H126",
+          "source": "PKO Bank Polski H1 2026 Consolidated Financial Report (WSE), read 07-Dec-26",
+          "explanation": "Strong H126 cet1 ratio (%) of 15.55% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -6379,6 +6805,36 @@
         }
       ]
     },
+    "bank_dhofar": {
+      "id": "bank_dhofar",
+      "name": "Bank Dhofar S.A.O.G.",
+      "ticker": "BKDB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4291d0ad-68c6-8119-a3b8-f6633fc84d3c",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -10,
+      "flags": [
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -1.24,
+          "period": "9M26",
+          "source": "Bank Dhofar 9M 2026 MSX Results",
+          "explanation": "CET1 ratio declined by -1.24pp from 12.43% (2024A) to 11.19% (9M26)."
+        }
+      ]
+    },
     "bcr": {
       "id": "bcr",
       "name": "Banca Comercială Română S.A. (BCR Group)",
@@ -6416,7 +6872,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         },
         {
@@ -6548,7 +7004,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "EDO holds Oman's 60% stake in Block 6 (PDO oil & gas) generating $14.77bn FY25 revenue and ~$8.3bn S&P-adjusted EBITDA. The 2025 conversion of $3.31bn shareholder loans into equity lifted equity to $11.63bn and kept leverage below 1.0x, offering spread pickup"
         }
       ]
@@ -6907,6 +7363,36 @@
         }
       ]
     },
+    "greensaif": {
+      "id": "greensaif",
+      "name": "GreenSaif Pipelines Bidco S.à r.l.",
+      "ticker": "GRNSAF",
+      "sector": "Oil & Gas",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "Core CEMBI/EMBI GCC benchmark infrastructure issuer (Aa2 Moody's / A+ Stable Fitch) holding 49% of Aramco Gas Pipelines Co. Total debt (~$12.24bn across $11.5bn GMTN, $1.5bn sukuk, and bank debt) is serviced via Saudi Aramco's 20-year TOMA minimum volume commi"
+        }
+      ]
+    },
     "im_group": {
       "id": "im_group",
       "name": "I&M Group PLC",
@@ -7244,7 +7730,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Group revenue grew 11.4% to OMR 3.41bn and EBITDA reached OMR 1.16bn in FY25, with H126 net profit surging 73.5% YoY to OMR 292.8m on Zain Group momentum and Omani domestic stability. Sovereign majority ownership (51% OIA) and Omani sovereign rising-star traje"
         }
       ]
@@ -7394,7 +7880,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -7540,36 +8026,6 @@
           "period": "H1_FY27",
           "source": "Desk Credit View (2026-12-02)",
           "explanation": "Vodacom consolidated Safaricom from 30-Jun-26, lifting H1 FY27 revenue +25.6% to R102.5bn and EBITDA +40.0% to R42.7bn (41.6% margin). Despite net debt jumping to R135.6bn (from R56.8bn) on R35bn acquisition funding and Safaricom's R18.1bn debt, pro-forma net"
-        }
-      ]
-    },
-    "zenith": {
-      "id": "zenith",
-      "name": "Zenith Bank Plc",
-      "ticker": "ZENITH",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-8197-b9df-c2a8fe83baf1",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 23.0,
-          "period": "9M26",
-          "source": "Zenith Bank Plc 9M 2026 Financial Statements (NGX), read 23-Nov-26",
-          "explanation": "Return on equity of 23.0% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
         }
       ]
     },
@@ -7766,7 +8222,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-26)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Pos (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -7892,7 +8348,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-28)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB Neg (Fitch) / Baa2 (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -8018,7 +8474,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB+ Stable (Fitch) / A- Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -8182,7 +8638,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -8218,7 +8674,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -8308,7 +8764,7 @@
       "sector": "Consumer",
       "region": "CEEMEA",
       "country": "Moldova",
-      "rating": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
       "spread_bp": 780,
       "ytm": 12.15,
       "price": 89.0,
@@ -8324,10 +8780,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
+          "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-06)",
-          "explanation": "Issuer carries distressed/default rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "source": "Issuer Credit Rating (2026-12-07)",
+          "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "fcf_burn_concern",
@@ -8362,7 +8818,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
         },
         {
@@ -8376,18 +8832,6 @@
           "period": "LTM_1H26",
           "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Rolling LTM' ($mm, Jun year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_1H26 net leverage stands at 5.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
-        },
-        {
-          "code": "outlook_negative",
-          "category": "rating_outlook",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Agency Rating Outlook / Watch",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Negative Outlook",
-          "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-06)",
-          "explanation": "Agency rating (CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -8560,7 +9004,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -8584,7 +9028,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-01)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -9466,7 +9910,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-29)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB- Positive (Fitch) / Ba3 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -9480,6 +9924,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    {
+      "id": "first_quantum",
+      "name": "First Quantum Minerals Ltd.",
+      "ticker": "FMCN",
+      "sector": "Metals & Mining",
+      "region": "Africa",
+      "country": "Zambia",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.75,
+          "period": "2025A",
+          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "explanation": "Net leverage improved by 0.75x from 3.83x (2024A) to 3.08x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 2.1,
+          "period": "2025A",
+          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "explanation": "EBITDA margin expanded by +2.1pp from 30.1% (2024A) to 32.2% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "Q326",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
         }
       ]
     },
@@ -9668,10 +10166,10 @@
           "severity": "medium",
           "title": "Fortress Bank Capital Cushion",
           "metric_label": "CET1 Ratio (%)",
-          "metric_value": 15.0,
-          "period": "H126",
-          "source": "NLB Group Q2/H1 2026 Release & Nov-26 AT1 Filing, read 28-Nov-26",
-          "explanation": "Strong H126 cet1 ratio (%) of 15.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+          "metric_value": 14.4,
+          "period": "9M26",
+          "source": "NLB Group 9M 2026 Interim Report (LJSE / nlbgroup.com), read 07-Dec-26",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 14.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
           "code": "outlook_positive",
@@ -9681,8 +10179,8 @@
           "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
-          "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-28)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (A2 Stable (Moody's) / BBB+ Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -9693,7 +10191,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "H126",
+          "period": "9M26",
           "source": "Desk Credit View (2026-11-28)",
           "explanation": "NLB Group (Slovenia & Western Balkans leader) achieved €503.1m FY25 PAT (29 bps CoR) and ~10%+ loan growth in 2026, prompting Moody's upgrade to A2 (Mar-26) and S&P Positive outlook on BBB+ (Jun-26). Its 17-Nov-26 €350m 7.40% AT1 issuance (XS3565258764) streng"
         }
@@ -9778,7 +10276,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -10026,6 +10524,60 @@
           "period": "2025A",
           "source": "Issuer Credit Rating (2026-11-26)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    {
+      "id": "halyk",
+      "name": "Halyk Bank",
+      "ticker": "HSBKK",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "Baa1 / BBB-",
+      "spread_bp": 215,
+      "ytm": 6.2,
+      "price": 99.0,
+      "notion_id": "3e01d0ad-68c6-8168-94d7-c577967683b6",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 23.5,
+          "period": "2024A",
+          "source": "Halyk Bank FY2024 Audited IFRS Statements (KASE/LSE), read 26-Nov-26",
+          "explanation": "Strong 2024A total car (%) of 23.50% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 26.8,
+          "period": "9M26",
+          "source": "Halyk Bank 9M 2026 Unaudited IFRS Consolidated Statements (Nov-26), read 25-Nov-26",
+          "explanation": "Return on equity of 26.8% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "Kazakhstan's largest bank delivered KZT 727.46bn 9M26 IFRS net profit with 26.8% ROAE and 6.9% NIM; 10.2% YoY earnings dip reflects tighter NBK reserve requirements and higher funding costs rather than asset quality stress."
         }
       ]
     },
@@ -10284,6 +10836,102 @@
           "period": "2025A",
           "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash SAR 3,610.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
+    {
+      "id": "ades_holding",
+      "name": "ADES Holding Company",
+      "ticker": "ADES",
+      "sector": "Oil & Gas",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -30,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.58,
+          "period": "2025A",
+          "source": "ADES Holding FY2025 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+          "explanation": "Net leverage expanded by +1.58x from 3.73x (2024A) to 5.31x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.31,
+          "period": "2025A",
+          "source": "ADES Holding FY2025 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+          "explanation": "Reported 2025A net leverage stands at 5.31x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 540.0,
+          "period": "9M26",
+          "source": "ADES Holding 9M26 Release (Cash SAR 2,024m / ~$540m on balance sheet)",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 540.0m (ADES Syndicated RCF & Acquisition Facilities) reinforces near-term liquidity."
+        }
+      ]
+    },
+    {
+      "id": "fidelity_ng",
+      "name": "Fidelity Bank Plc",
+      "ticker": "FIDELITY",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 30.94,
+          "period": "2025A",
+          "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements (Filing), read 28-Nov-26",
+          "explanation": "Strong 2025A total car (%) of 30.94% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "2025A",
+          "source": "Issuer Credit Rating (2026-12-07)",
+          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -10942,7 +11590,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Bank Muscat (~35%+ Oman banking market share) posted 9.2% YoY net profit growth to OMR 209.2m in 9M26 as assets reached OMR 16.0bn (+9.9%) and impairments fell 25%. Oman's return to IG (BBB-/Baa3) and a 19.66% Basel III CAR make the $750m 4.846% Oct-30 bond (X"
         }
       ]
@@ -11292,6 +11940,48 @@
           "period": "2025A",
           "source": "ForteBank FY25 Audited Report & Fitch BB Review",
           "explanation": "Return on equity of 32.9% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
+        }
+      ]
+    },
+    {
+      "id": "gtco",
+      "name": "Guaranty Trust Holding Company Plc",
+      "ticker": "GTCO",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 43.8,
+          "period": "2025A",
+          "source": "GTCO Plc FY2025 Audited Annual Report (LSE/NGX, Mar-26), read 07-Dec-26",
+          "explanation": "Strong 2025A total car (%) of 43.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "LSE & NGX-listed premier Nigerian Tier-1 banking group (FY25 assets NGN 17.8trn / $12.9bn). Holds an exceptional 43.8% CAR and ultra-conservative 24.3% Loan-to-Deposit Ratio (NGN 3.13trn loans vs NGN 12.87trn deposits), generating NGN 614.6bn 9M26 PAT."
         }
       ]
     },
@@ -12016,6 +12706,90 @@
       ]
     },
     {
+      "id": "wizz_air",
+      "name": "Wizz Air Holdings Plc",
+      "ticker": "WIZZ",
+      "sector": "Transportation",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.62,
+          "period": "2026A",
+          "source": "Wizz Air Holdings Plc FY2026 Audited Annual Report (YE 31-Mar-26, LSE RNS), read 07-Dec-26",
+          "explanation": "Net leverage improved by 0.62x from 4.37x (2025A) to 3.75x (2026A) in EUR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 2586.0,
+          "period": "H1_FY27",
+          "source": "Wizz Air H1 FY27 RNS (€2,394.7m total cash on balance sheet at 30-Sep-26)",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 2,586.0m (Wizz Air Cash Reserves & Aircraft Sale-and-Leaseback Lines) reinforces near-term liquidity."
+        }
+      ]
+    },
+    {
+      "id": "zenith",
+      "name": "Zenith Bank Plc",
+      "ticker": "ZENITH",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8197-b9df-c2a8fe83baf1",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 25.3,
+          "period": "2025A",
+          "source": "Zenith Bank Plc FY2025 Audited Financial Statements (NGX), read 23-Nov-26",
+          "explanation": "Strong 2025A total car (%) of 25.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 23.0,
+          "period": "9M26",
+          "source": "Zenith Bank Plc 9M 2026 Financial Statements (NGX), read 23-Nov-26",
+          "explanation": "Return on equity of 23.0% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
+        }
+      ]
+    },
+    {
       "id": "firstrand",
       "name": "FirstRand Bank",
       "ticker": "FIRSTR",
@@ -12084,48 +12858,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-25)",
           "explanation": "Credit desk maintains a cautious positioning (Underweight / Severe Soda Ash & Glass Margin Contraction (5.2% Q3 Margin)) due to fundamental or liquidity headwinds."
-        }
-      ]
-    },
-    {
-      "id": "halyk",
-      "name": "Halyk Bank",
-      "ticker": "HSBKK",
-      "sector": "Banks",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "Baa1 / BBB-",
-      "spread_bp": 215,
-      "ytm": 6.2,
-      "price": 99.0,
-      "notion_id": "3e01d0ad-68c6-8168-94d7-c577967683b6",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 20,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 26.8,
-          "period": "9M26",
-          "source": "Halyk Bank 9M 2026 Unaudited IFRS Consolidated Statements (Nov-26), read 25-Nov-26",
-          "explanation": "Return on equity of 26.8% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "Kazakhstan's largest bank delivered KZT 727.46bn 9M26 IFRS net profit with 26.8% ROAE and 6.9% NIM; 10.2% YoY earnings dip reflects tighter NBK reserve requirements and higher funding costs rather than asset quality stress."
         }
       ]
     },
@@ -12622,6 +13354,36 @@
       ]
     },
     {
+      "id": "riyad",
+      "name": "Riyad Bank",
+      "ticker": "RIBL",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "A2 / A",
+      "spread_bp": 95,
+      "ytm": 5.15,
+      "price": 99.6,
+      "notion_id": "3df1d0ad68c681638bc7f769eb59d81d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.8,
+          "period": "2025A",
+          "source": "Riyad Bank FY2025 Audited Consolidated Financial Statements (Saudi Exchange / IR), read 25-Nov-26",
+          "explanation": "Strong 2025A cet1 ratio (%) of 15.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
       "id": "dib",
       "name": "Dubai Islamic Bank",
       "ticker": "DIBUH",
@@ -12742,6 +13504,36 @@
       ]
     },
     {
+      "id": "ahli_bank_qatar",
+      "name": "Ahli Bank Q.P.S.C.",
+      "ticker": "ABQK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Qatar",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 19.6,
+          "period": "2025A",
+          "source": "Ahli Bank Q.P.S.C. FY2025 Audited Annual Report (QSE), read 07-Dec-26",
+          "explanation": "Strong 2025A total car (%) of 19.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
       "id": "alba",
       "name": "Aluminium Bahrain (Alba)",
       "ticker": "ALBH",
@@ -12768,6 +13560,66 @@
           "period": "2025A",
           "source": "Alba FY25 Audited Statements (Bahrain Bourse / LSE), read 27-Nov-26",
           "explanation": "Net leverage improved by 0.65x from 1.17x (2024A) to 0.52x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        }
+      ]
+    },
+    {
+      "id": "alinma",
+      "name": "Alinma Bank",
+      "ticker": "ALINMA",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A- (Fitch) / A2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6819e9c9ed95bdea0af1d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.88,
+          "period": "9M26",
+          "source": "Alinma Bank 9M26 Tadawul Financial Results, read 27-Nov-26",
+          "explanation": "Strong 9M26 total car (%) of 20.88% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
+      "id": "anb",
+      "name": "Arab National Bank",
+      "ticker": "ANB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8198-8460-cde60efc650e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.4,
+          "period": "2025A",
+          "source": "ANB FY25 Tadawul Annual Report",
+          "explanation": "Strong 2025A cet1 ratio (%) of 16.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -12828,6 +13680,36 @@
           "period": "2025A",
           "source": "Axian Telecom 9M25/FY25 Disclosures",
           "explanation": "EBITDA margin contracted by -2.3pp from 44.9% (2024A) to 42.6% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    {
+      "id": "bbk",
+      "name": "Bank of Bahrain and Kuwait B.S.C.",
+      "ticker": "BBK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B2 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-8177-bd09-ecaac794ce3a",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 19.0,
+          "period": "2025A",
+          "source": "BBK FY25 Annual Report",
+          "explanation": "Strong 2025A cet1 ratio (%) of 19.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -13062,36 +13944,6 @@
           "period": "2025A",
           "source": "Enea Group FY2025 Audited Consolidated Annual Report (WSE), read 06-Dec-26",
           "explanation": "Conservative 2025A net leverage of 0.48x provides exceptional financial flexibility and insulation against higher funding costs."
-        }
-      ]
-    },
-    {
-      "id": "fidelity_ng",
-      "name": "Fidelity Bank Plc",
-      "ticker": "FIDELITY",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-02)",
-          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -13414,7 +14266,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (Ba1 Stable (Moody's) / BB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -13444,7 +14296,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-23)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -13476,6 +14328,36 @@
           "period": "2025A",
           "source": "NEPI Rockcastle FY25 Audited Annual Report & Fitch",
           "explanation": "Reported 2025A net leverage stands at 4.70x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
+      "id": "pko_bp",
+      "name": "PKO Bank Polski",
+      "ticker": "PKOBP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A2 (Moody's) / A- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81f6-aefa-eb4d59f82ef9",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.55,
+          "period": "H126",
+          "source": "PKO Bank Polski H1 2026 Consolidated Financial Report (WSE), read 07-Dec-26",
+          "explanation": "Strong H126 cet1 ratio (%) of 15.55% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -14440,6 +15322,36 @@
       ]
     },
     {
+      "id": "bank_dhofar",
+      "name": "Bank Dhofar S.A.O.G.",
+      "ticker": "BKDB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4291d0ad-68c6-8119-a3b8-f6633fc84d3c",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -10,
+      "flags": [
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -1.24,
+          "period": "9M26",
+          "source": "Bank Dhofar 9M 2026 MSX Results",
+          "explanation": "CET1 ratio declined by -1.24pp from 12.43% (2024A) to 11.19% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "bcr",
       "name": "Banca Comercială Română S.A. (BCR Group)",
       "ticker": "BCR",
@@ -14476,7 +15388,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-01)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         },
         {
@@ -14608,7 +15520,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "EDO holds Oman's 60% stake in Block 6 (PDO oil & gas) generating $14.77bn FY25 revenue and ~$8.3bn S&P-adjusted EBITDA. The 2025 conversion of $3.31bn shareholder loans into equity lifted equity to $11.63bn and kept leverage below 1.0x, offering spread pickup"
         }
       ]
@@ -14968,6 +15880,36 @@
       ]
     },
     {
+      "id": "greensaif",
+      "name": "GreenSaif Pipelines Bidco S.à r.l.",
+      "ticker": "GRNSAF",
+      "sector": "Oil & Gas",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-07)",
+          "explanation": "Core CEMBI/EMBI GCC benchmark infrastructure issuer (Aa2 Moody's / A+ Stable Fitch) holding 49% of Aramco Gas Pipelines Co. Total debt (~$12.24bn across $11.5bn GMTN, $1.5bn sukuk, and bank debt) is serviced via Saudi Aramco's 20-year TOMA minimum volume commi"
+        }
+      ]
+    },
+    {
       "id": "im_group",
       "name": "I&M Group PLC",
       "ticker": "IMH",
@@ -15304,7 +16246,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Group revenue grew 11.4% to OMR 3.41bn and EBITDA reached OMR 1.16bn in FY25, with H126 net profit surging 73.5% YoY to OMR 292.8m on Zain Group momentum and Omani domestic stability. Sovereign majority ownership (51% OIA) and Omani sovereign rising-star traje"
         }
       ]
@@ -15454,7 +16396,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-07)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -15600,36 +16542,6 @@
           "period": "H1_FY27",
           "source": "Desk Credit View (2026-12-02)",
           "explanation": "Vodacom consolidated Safaricom from 30-Jun-26, lifting H1 FY27 revenue +25.6% to R102.5bn and EBITDA +40.0% to R42.7bn (41.6% margin). Despite net debt jumping to R135.6bn (from R56.8bn) on R35bn acquisition funding and Safaricom's R18.1bn debt, pro-forma net"
-        }
-      ]
-    },
-    {
-      "id": "zenith",
-      "name": "Zenith Bank Plc",
-      "ticker": "ZENITH",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-8197-b9df-c2a8fe83baf1",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 23.0,
-          "period": "9M26",
-          "source": "Zenith Bank Plc 9M 2026 Financial Statements (NGX), read 23-Nov-26",
-          "explanation": "Return on equity of 23.0% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
         }
       ]
     },
@@ -15826,7 +16738,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-26)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Pos (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -15952,7 +16864,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-28)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB Neg (Fitch) / Baa2 (Moody's)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -16078,7 +16990,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (BBB+ Stable (Fitch) / A- Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]

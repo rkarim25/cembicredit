@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -188,3 +188,4 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Snapshot] BofA sees Moody's as most likely to upgrade, to Ba1, with S&P to BB+ a closer call; Morgan Stanley expects S&P to move in Nov-26 and Moody's in early 2027 (Engineering News, 20-Oct-26)
 - [Snapshot] Fitch upgraded South Africa to BB from BB-, Stable, on 05-Jun-26, the first upgrade since 2005 (Africanews, 06-Jun-26; National Treasury statement)
 - [Monetary] SARB held at 7.00% on 23-Jul-26 with a 4–2 vote, two for a hike (EWN, 23-Jul-26)
+- [Snapshot] S&P upgraded South Africa FC to 'BB+' and LC to 'BBB-' (Stable) in Nov-26; Moody's maintained 'Ba2' (S&P / BusinessTech, Nov-26)

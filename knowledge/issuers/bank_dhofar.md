@@ -4,13 +4,13 @@ _Page created 01-Dec-26 from `database/issuers/bank_dhofar.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
+| 2024A |  |  | 12.43 | 16.51 |  |
 | 2025A |  |  |  |  |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=bank_dhofar) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/bank_dhofar.json)

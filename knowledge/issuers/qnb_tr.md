@@ -4,7 +4,7 @@ _Page created 29-Nov-26 from `database/issuers/qnb_tr.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- Stable (Fitch).
 

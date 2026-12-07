@@ -4,12 +4,13 @@ _Page created 30-Nov-26 from `database/issuers/fibi.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A / A2 (Israel's 5th-Largest Banking Group).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  |  |  |
 | 2025A |  |  | 10.9 |  |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=fibi) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/fibi.json)

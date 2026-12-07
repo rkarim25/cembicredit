@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/ocp.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - OCP 6.45% 2034: price 99.5, YTM 6.45%, spread 155bp (as of 2026-12-06).
 - Rating as recorded: Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+).

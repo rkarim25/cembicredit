@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials built 27-Nov-26 from VF Ukraine FY24/FY25 Annual Reports & H126 Results; quotes await [BBG]"
@@ -71,7 +71,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -96,6 +96,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "Dec-26 Refinancing Catalyst: Announced plan to deploy up to $350m US DFC financing to redeem the entire $271m 9.625% Feb-2027 Eurobond at par ahead of maturity.",
       "H126: Cash hit $262m (~28% FX), net debt $294m (0.9x LTM EBITDA); Q226 EBITDA $87m.",
       "Nov-26: Feb 11, 2027 ~$280m bond maturity window imminent; bondholder consent/NBU exemption watched closely.",
       "H126: Q226 revenue $173m / EBITDA $87m (~50% margin); mid-2026 cash & ST investments hit decade-high $262m (~28% in FX) vs $294m net debt (0.9x LTM EBITDA); ~$280m-$300m Eurobond due Feb-27 faces NBU FX control watch."
@@ -176,6 +177,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Dec-26 News: Up to $350m US DFC Facility to Redeem $271m Feb-27 Eurobonds at Par",
+      "source": "Vodafone Ukraine / Dragon Capital / Interfax (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Vodafone Ukraine plans to utilize up to $350m in US International Development Finance Corporation (DFC) funding to redeem its entire $271m 9.625% Feb-2027 Eurobond (XS2114201622) at par ahead of schedule."
+    },
     {
       "date": "2026-11-27",
       "title": "Initiation \u2014 Imminent Feb-27 Maturity Watch",
@@ -266,6 +274,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

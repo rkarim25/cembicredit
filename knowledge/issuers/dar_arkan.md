@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/dar_arkan.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- DARARK 7.25% May 2031 Sukuk ($600m): price 99.5, YTM 8.15%, spread 410bp (as of 2026-11-26).
+- DARARK 7.25% May 2031 Sukuk ($600m): price 99.5, YTM 8.15%, spread 410bp (as of 2026-12-07).
 - Rating as recorded: BB- / Ba3 / B+.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 3760.0 |  |  |  |  |  |
-| 2025A | 3900.0 | 1590.0 |  |  |  |  |
+| 2024A | 3760.0 |  |  | 4720.0 |  |  |
+| 2025A | 3900.0 | 1590.0 |  | 8380.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=dar_arkan) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/dar_arkan.json)

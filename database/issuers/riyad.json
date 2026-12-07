@@ -16,7 +16,7 @@
     "model_file": "Riyad_Bank_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681638bc7f769eb59d81d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Riyad_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "provenance": "financials rebuilt 25-Nov-26 from Riyad Bank FY2025 Audited & 9M 2026 Interim Financial Statements (Tadawul / IR, Nov-26)",
     "financials_currency": "SAR"
@@ -32,7 +32,11 @@
       "net_profit": 10410.0,
       "observations": {
         "notes": "FY25 assets SAR 519.48bn (+15.1% YoY), financing income SAR 12.09bn, NPAT SAR 10.41bn."
-      }
+      },
+      "loans": 373300.0,
+      "deposits": 331720.0,
+      "cet1_pct": 15.8,
+      "car_pct": 19.0
     },
     {
       "period": "9M26",
@@ -1068,6 +1072,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A2 / A",
+      "price": 99.6,
+      "ytm": 5.15,
+      "spread_bp": 95,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1217,6 +1234,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Riyad Bank FY25 Loans (SAR 373.3bn), Deposits (SAR 331.7bn), CAR 19.0%",
+      "source": "Riyad Bank FY2025 Tadawul Financial Statements",
+      "status": "Current Desk Update",
+      "summary": "Added FY25 net loans, deposits, CET1 15.8%, and CAR 19.0%, unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: Profit +4.6% to SAR 8.13bn & Record 28.7% Cost-to-Income",

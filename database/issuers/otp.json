@@ -16,7 +16,7 @@
     "model_file": "OTP_Bank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8131-979f-d4fa7c86e0c7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OTP_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "HUF",
     "provenance": "financials built 22-Nov-26 from OTP Group FY2025 audited filings and Q3/9M 2026 results; quotes await [BBG] capture"
@@ -33,7 +33,8 @@
       "equity": 5625616.0,
       "observations": {
         "notes": "FY25 consolidated assets HUF 45.43tn, net loans HUF 24.90tn, deposits HUF 32.52tn, equity HUF 5.63tn."
-      }
+      },
+      "net_profit": 1146000.0
     },
     {
       "period": "9M26",
@@ -208,6 +209,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY25 Audited Net Profit HUF 1,146bn",
+      "source": "OTP Group FY2025 Audited Annual Report",
+      "status": "Current Desk Update",
+      "summary": "Added FY25 profit after tax HUF 1,146,000m (+7% YoY), upgrading OTP to verified Filings-Full model."
+    },
     {
       "date": "2026-12-06",
       "title": "9M26 Earnings & EUR 650m Senior Preferred Early Redemption",
@@ -395,6 +403,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
       "price": null,
       "ytm": null,

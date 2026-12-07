@@ -16,7 +16,7 @@
     "model_file": "Ceska_Sporitelna_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8107-b3c3-cc643f80ef91",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ceska_Sporitelna_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "CZK",
     "provenance": "\u010cesk\u00e1 spo\u0159itelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02; quotes await [BBG]"
@@ -31,7 +31,9 @@
       "ppop": 33900.0,
       "net_profit": 27800.0,
       "car_pct": 20.5,
-      "observations": "FY25 assets CZK 2.04trn (~\u20ac80.7bn), operating result CZK 33.9bn, PAT CZK 27.8bn (~\u20ac1.04bn), unconsolidated CAR 20.5%, mortgage book >CZK 500bn."
+      "observations": "FY25 assets CZK 2.04trn (~\u20ac80.7bn), operating result CZK 33.9bn, PAT CZK 27.8bn (~\u20ac1.04bn), unconsolidated CAR 20.5%, mortgage book >CZK 500bn.",
+      "loans": 1178900.0,
+      "deposits": 1529800.0
     },
     {
       "period": "9M26",
@@ -40,7 +42,8 @@
       "source": "\u010cesk\u00e1 spo\u0159itelna 9M 2026 IFRS Results",
       "ppop": 28200.0,
       "net_profit": 22200.0,
-      "observations": "9M26 operating profit CZK 28.2bn (+13.8% YoY), PAT CZK 22.2bn (+16.7% YoY)."
+      "observations": "9M26 operating profit CZK 28.2bn (+13.8% YoY), PAT CZK 22.2bn (+16.7% YoY).",
+      "assets": 2228000.0
     }
   ],
   "capital_structure_tranches": [
@@ -192,6 +195,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Ceska Sporitelna FY25 Loans/Deposits & 9M26 Assets (CZK 2,228bn)",
+      "source": "Ceska Sporitelna Annual & 9M26 Reports (csas.cz)",
+      "status": "Current Desk Update",
+      "summary": "Added FY25 loans/deposits and 9M26 assets, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-12-02",
       "title": "Initial Coverage: \u010cesk\u00e1 spo\u0159itelna (CZK 2.04trn Assets, 9M26 PAT +16.7%, CAR 20.5%)",
       "source": "\u010cesk\u00e1 spo\u0159itelna FY25 Audited & 9M 2026 IFRS Results, read 2026-12-02; quotes await [BBG]",
@@ -226,6 +236,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A+ / A1 (Erste Group Core Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "A+ / A1 (Erste Group Core Subsidiary)",
       "price": null,
       "ytm": null,

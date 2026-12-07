@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -57,3 +57,4 @@ _(levels from Reza via [BBG]; never from memory)_
 Verify a URL the first time it is used; replace it here if it has moved.
 
 ## Dated facts log
+- [Snapshot] Fitch affirmed Hungary at 'BBB' and revised outlook to Stable in Dec-26, following Nov-26 outlook revisions to Stable by Moody's (Baa2) and S&P (BBB-) (Fitch / Moody's / S&P, Dec-26)

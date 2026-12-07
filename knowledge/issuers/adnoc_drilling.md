@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/adnoc_drilling.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA- / Aa3 Parent Ecosystem (ADNOC Group).
 

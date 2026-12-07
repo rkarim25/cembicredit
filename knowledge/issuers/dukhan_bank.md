@@ -4,7 +4,7 @@ _Page created 01-Dec-26 from `database/issuers/dukhan_bank.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A2 Stable (Moody's) / A Negative (Fitch).
 

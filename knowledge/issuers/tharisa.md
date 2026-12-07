@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/tharisa.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ARXOFN 11.00% Sep 2031 ($300m) / THARISA 2027: price 98.0, YTM 9.85%, spread 550bp (as of 2026-11-26).
+- ARXOFN 11.00% Sep 2031 ($300m) / THARISA 2027: price 98.0, YTM 9.85%, spread 550bp (as of 2026-12-07).
 - Rating as recorded: B Stable (S&P, Sep-26) / Ba3 Implied.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026A |  |  |  | 51.0 |  |  |
+| 2025A | 602.9 |  |  |  |  |  |
+| 2026A | 730.5 |  |  | 51.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=tharisa) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/tharisa.json)

@@ -16,7 +16,7 @@
     "model_file": "Tharisa_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6815aa0c2e66138027562",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tharisa_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -49,7 +49,15 @@
       "net_debt": 51.0,
       "observations": {
         "notes": "YE FY26 (30-Sep-26) cash $123.6m (excl Karo escrow), total debt $462.8m, net debt $51.0m as Tharisa underground & Karo Platinum capex ramped."
-      }
+      },
+      "revenue": 730.5
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Tharisa plc FY2026 Annual Results (FY25 comparative), tharisa.com, read 07-Dec-26",
+      "revenue": 602.9
     }
   ],
   "supplementary_data": {
@@ -1112,6 +1120,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
+      "price": 98.0,
+      "ytm": 9.85,
+      "spread_bp": 550,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1278,6 +1299,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY25 ($602.9m) & FY26 ($730.5m) Audited Revenue",
+      "source": "Tharisa plc FY2026 Annual Results",
+      "status": "Current Desk Update",
+      "summary": "Populated FY25 and FY26 revenue (+21.2% YoY), unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 Tharisa plc",

@@ -4,7 +4,7 @@ _Page created 30-Nov-26 from `database/issuers/masraf_al_rayan.json`. Dated, sou
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A1 Stable (Moody's) / A Stable (Fitch).
 

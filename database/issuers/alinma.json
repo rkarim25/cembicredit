@@ -16,7 +16,7 @@
     "model_file": "Alinma_Bank_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6819e9c9ed95bdea0af1d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Alinma_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "SAR",
     "provenance": "financials built 27-Nov-26 from Alinma Bank FY24/FY25 Annual Reports & 9M26 Tadawul Results; quotes await [BBG]"
@@ -47,7 +47,10 @@
       "npl_pct": 0.92,
       "observations": {
         "notes": "FY25 assets SAR 311.07bn (+12.4%), financing SAR 229.75bn (+13.6%), deposits SAR 227.37bn (+8.0%), net profit SAR 6,397m (+9.7%), NPL 0.92% (150.3% coverage)."
-      }
+      },
+      "cet1_pct": 13.54,
+      "tier1_pct": 18.28,
+      "car_pct": 19.89
     },
     {
       "period": "9M26",
@@ -62,7 +65,10 @@
       "npl_pct": 0.92,
       "observations": {
         "notes": "9M26 assets SAR 341.4bn (+11.1% YoY), financing SAR 252.7bn (+12.0% YoY), deposits SAR 251.9bn (+7.4% YoY), NII SAR 7,607.1m (+9.9% YoY), net profit SAR 4,862.0m (+4.0% YoY), CoR ~64 bps."
-      }
+      },
+      "cet1_pct": 13.64,
+      "tier1_pct": 18.77,
+      "car_pct": 20.88
     }
   ],
   "capital_structure_tranches": [
@@ -216,6 +222,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Alinma Pillar 3 Capital Ratios (9M26 CAR 20.88%, CET1 13.64%)",
+      "source": "Alinma Bank Pillar 3 Disclosure (30-Sep-26 & 31-Dec-25)",
+      "status": "Current Desk Update",
+      "summary": "Added FY25 (CET1 13.54%, Tier 1 18.28%, CAR 19.89%) and 9M26 (CET1 13.64%, Tier 1 18.77%, CAR 20.88%) capital ratios."
+    },
+    {
       "date": "2026-11-27",
       "title": "Alinma Bank \u2014 Verified Filings & Credit Profile",
       "source": "financials built 27-Nov-26 from Alinma Bank FY24/FY25 Annual Reports & 9M26 Tadawul Results; quotes await [BBG]",
@@ -305,6 +318,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A- (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "A- (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

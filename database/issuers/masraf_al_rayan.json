@@ -16,7 +16,7 @@
     "model_file": "Masraf_Al_Rayan_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-8127-a97b-c4bce4a0862a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Masraf_Al_Rayan_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "QAR",
     "provenance": "Masraf Al Rayan FY25 QSE Report, 9M 2026 Results & Nov-26 Sukuk Settlement, read 2026-11-30; quotes await [BBG]"
@@ -28,7 +28,8 @@
       "currency": "QAR",
       "source": "Masraf Al Rayan FY24 QSE Annual Report",
       "net_profit": 1507.0,
-      "observations": "FY24 net profit QAR 1,507m."
+      "observations": "FY24 net profit QAR 1,507m.",
+      "assets": 171100.0
     },
     {
       "period": "2025A",
@@ -36,7 +37,8 @@
       "currency": "QAR",
       "source": "Masraf Al Rayan FY25 QSE Annual Report",
       "net_profit": 1530.0,
-      "observations": "FY25 net profit QAR 1,530m (+1.54% YoY); issued $500m 4.875% 5Y sukuk in May-25."
+      "observations": "FY25 net profit QAR 1,530m (+1.54% YoY); issued $500m 4.875% 5Y sukuk in May-25.",
+      "assets": 181300.0
     },
     {
       "period": "9M26",
@@ -215,6 +217,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24 (QAR 171.1bn) & FY25 (QAR 181.3bn) Audited Assets",
+      "source": "AlRayan Bank (Masraf Al Rayan) FY24 & FY25 QSE Annual Reports",
+      "status": "Current Desk Update",
+      "summary": "Populated FY24 & FY25 total assets, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: Masraf Al Rayan (9M26 & 19-Nov-26 $500m Sukuk)",
       "source": "Masraf Al Rayan FY25 QSE Report, 9M 2026 Results & Nov-26 Sukuk Settlement, read 2026-11-30; quotes await [BBG]",
@@ -274,6 +283,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
       "price": null,
       "ytm": null,

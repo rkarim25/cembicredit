@@ -16,7 +16,7 @@
     "model_file": "Ecobank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8120-89b2-f48344371878",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ecobank_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "USD",
     "provenance": "financials built 26-Nov-26 from ETI FY2024 Audited & 9M 2026 NGX Statements + S&P Nov-26 Stable Outlook; quotes await [BBG]",
@@ -50,7 +50,23 @@
       "net_profit": 510.0,
       "observations": {
         "notes": "9M26 gross earnings $2,551.2m (+11% YoY), revenue $1,962.1m (+12% YoY), PBT $736.9m (+12% YoY), assets $36.0bn. Subsidiary Ecobank Nigeria repaid $300m Eurobond in Feb-26; S&P revised ETI Outlook to Stable (B-/B) in Nov-26."
-      }
+      },
+      "loans": 12000.0,
+      "deposits": 27500.0,
+      "cet1_pct": 12.9,
+      "tier1_pct": 13.5,
+      "car_pct": 16.9
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ecobank Transnational Inc (ETI) FY2025 Audited Annual Report (NGX / BRVM), read 07-Dec-26",
+      "assets": 32000.0,
+      "loans": 12800.0,
+      "deposits": 25300.0,
+      "net_profit": 407.1,
+      "car_pct": 16.7
     }
   ],
   "capital_structure_tranches": [
@@ -289,9 +305,29 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B- Stable (S&P, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: ETI FY25 ($32.0bn Assets, $407.1m PAT) & 9M26 CAR (16.9%)",
+      "source": "Ecobank Transnational Inc NGX Filings",
+      "status": "Current Desk Update",
+      "summary": "Populated FY25 audited and 9M26 interim loans, deposits, and capital adequacy ratios, unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 Ecobank Transnational Inc. (ETI)",

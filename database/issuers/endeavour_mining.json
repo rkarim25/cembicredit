@@ -16,7 +16,7 @@
     "model_file": "Endeavour_Mining_plc_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-8143-9022-fa4c5d31497a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Endeavour_Mining_plc_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from Endeavour Mining FY24/FY25 Annual Reports & Q326 Results (LSE/TSX); quotes await [BBG]"
@@ -33,7 +33,8 @@
       "observations": {
         "notes": "FY24 Adjusted EBITDA ~$1.33bn, net debt ~$732m, net debt/Adj EBITDA 0.55x."
       },
-      "calculated_ebitda": 1330.0
+      "calculated_ebitda": 1330.0,
+      "revenue": 2675.9
     },
     {
       "period": "2025A",
@@ -47,7 +48,8 @@
       "net_leverage": 0.07,
       "observations": {
         "notes": "FY25 production 1,209 koz at $1,433/oz AISC; Adj EBITDA $2,316m (+75% YoY), record FCF $1,156m, net debt slashed to $158m (0.07x leverage)."
-      }
+      },
+      "revenue": 4233.9
     },
     {
       "period": "9M26",
@@ -194,6 +196,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24 ($2,675.9m) & FY25 ($4,233.9m) Audited Revenue",
+      "source": "Endeavour Mining FY24 & FY25 LSE Audited Results",
+      "status": "Current Desk Update",
+      "summary": "Added audited FY24 and FY25 consolidated revenue, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-11-27",
       "title": "Initiation \u2014 Q326 Net Cash & Notion Parity",
       "source": "Endeavour Mining LSE / Notion",
@@ -283,6 +292,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "BB- / Ba3 (S&P / Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 1330.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "BB- / Ba3 (S&P / Moody's)",
       "price": null,
       "ytm": null,

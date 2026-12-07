@@ -16,7 +16,7 @@
     "model_file": "Ameriabank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81bf-ba26-c5a9354dd290",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ameriabank_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "AMD",
     "provenance": "Ameriabank FY25 Audited Financial Statements & Q1/Q2 2026 Disclosures, read 28-Nov-26"
@@ -32,7 +32,8 @@
       "loans": 1374000.0,
       "observations": {
         "notes": "FY24 net profit ~AMD 60.0bn, assets ~AMD 1,883bn."
-      }
+      },
+      "deposits": 1280000.0
     },
     {
       "period": "2025A",
@@ -48,7 +49,8 @@
       "car_pct": 16.6,
       "observations": {
         "notes": "FY25 net profit AMD 72.6bn (+21% YoY), assets AMD 2,335bn (+24%), loans AMD 1,672bn (+21.7%), ROE 25.0%, Stage 3 NPL 2.1%, Total CAR 16.6%."
-      }
+      },
+      "deposits": 1530000.0
     },
     {
       "period": "H126",
@@ -201,6 +203,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24 (AMD 1.28trn) & FY25 (AMD 1.53trn) Deposits",
+      "source": "Ameriabank FY24 & FY25 Annual Financial Statements (ameriabank.am)",
+      "status": "Current Desk Update",
+      "summary": "Added customer deposits for FY24 and FY25, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-11-28",
       "title": "Initiation \u2014 FY25 Audited Results & Debut $100m AT1",
       "source": "Ameriabank FY25 Audited Financial Statements & Q1/Q2 2026 Disclosures, read 28-Nov-26",
@@ -277,6 +286,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

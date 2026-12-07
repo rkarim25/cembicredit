@@ -1,0 +1,199 @@
+{
+  "metadata": {
+    "id": "wizz_air",
+    "name": "Wizz Air Holdings Plc",
+    "ticker": "WIZZ",
+    "country": "Hungary",
+    "region": "CEE",
+    "sector": "Transportation",
+    "type": "corp",
+    "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
+    "tier": "BB",
+    "benchmark_bond": "Wizz Air €3.0bn EMTN Programme (€500m 1.000% Jan-26 repaid at maturity)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Wizz_Air_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-815c-90ea-d2711aa21edf",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Wizz_Air_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "Wizz Air FY25/FY26 Audited & H1 FY27 (Sep-26) LSE RNS Filings, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Wizz Air Holdings Plc FY2025 Audited Annual Report (YE 31-Mar-25, LSE RNS), read 07-Dec-26",
+      "revenue": 5267.6,
+      "calculated_ebitda": 1134.3,
+      "reported_ebitda": 1134.3,
+      "ebitda": 1134.3,
+      "ebitda_margin_pct": 21.53,
+      "cash": 1736.0,
+      "net_debt": 4956.3,
+      "net_leverage": 4.37,
+      "observations": {
+        "notes": "FY25 (YE Mar-25) revenue €5,267.6m, EBITDA €1,134.3m, total cash €1,736.0m, net debt €4,956.3m (4.37x)."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Wizz Air Holdings Plc FY2026 Audited Annual Report (YE 31-Mar-26, LSE RNS), read 07-Dec-26",
+      "revenue": 5691.4,
+      "calculated_ebitda": 1318.3,
+      "reported_ebitda": 1318.3,
+      "ebitda": 1318.3,
+      "ebitda_margin_pct": 23.16,
+      "cash": 2126.4,
+      "net_debt": 4941.5,
+      "net_leverage": 3.75,
+      "observations": {
+        "notes": "FY26 (YE Mar-26) revenue €5,691.4m, EBITDA €1,318.3m, total cash €2,126.4m, net debt €4,941.5m (3.75x). Repaid €500m 1.000% EMTN bond in Jan-26."
+      }
+    },
+    {
+      "period": "H1_FY27",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Wizz Air Holdings Plc H1 FY27 Interim Results (6M ended 30-Sep-26, LSE RNS 12-Nov-26), read 07-Dec-26",
+      "revenue": 3801.8,
+      "calculated_ebitda": 922.4,
+      "reported_ebitda": 922.4,
+      "ebitda": 922.4,
+      "ebitda_margin_pct": 24.26,
+      "net_profit": 108.1,
+      "cash": 2394.7,
+      "net_debt": 5157.3,
+      "net_leverage": 4.1,
+      "observations": {
+        "notes": "H1 FY27 revenue €3,801.8m (+13.8% YoY), EBITDA €922.4m (-6.0% YoY, 24.3% margin), EBIT €264.5m, PAT €108.1m, total cash €2,394.7m, net debt €5,157.3m (4.1x LTM EBITDA); fleet 276 aircraft."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Wizz Air Finance B.V. €3.0bn EMTN Programme & Aircraft Lease Obligations",
+      "instrument_type": "Aircraft Leases & EMTN Programme",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 5570.0,
+      "coupon": "Lease / EMTN market rates",
+      "maturity": "2027-2035",
+      "seniority": "Senior Unsecured / Lease Secured",
+      "governing_law": "English Law",
+      "observation": "€500m 1.000% EMTN notes (XS2433361719) repaid in full at Jan-26 maturity; H1 FY27 total cash €2,394.7m vs net debt €5,157.3m."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 98.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 98.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "UK / Jersey / Hungarian Aviation Lease Perimeter",
+    "thesis": "CEE ultra-low-cost carrier leader (276 aircraft) backed by €2.39bn total cash at Sep-26 after retiring its €500m Jan-26 EMTN bond. Leverage sits at 4.1x LTM EBITDA (€5.16bn net debt, predominantly aircraft leases) as Pratt & Whitney GTF groundings gradually normalize toward late 2027."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Lease & EMTN negative pledge / minimum liquidity frameworks (€2.39bn cash buffer at Sep-26).",
+    "interest_coverage_ratio": "Standard aviation lease & facility covenants.",
+    "change_of_control_put": "EMTN programme Change of Control put provisions.",
+    "cross_default_threshold": "Standard EMTN cross-default.",
+    "data_quality": "Filings-Backed (Wizz Air LSE RNS Filings, read 07-Dec-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Wizz Air Cash Reserves & Aircraft Sale-and-Leaseback Lines",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 2586.0,
+    "source": "Wizz Air H1 FY27 RNS (€2,394.7m total cash on balance sheet at 30-Sep-26)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "GTF Engine Groundings & Leverage Normalization",
+      "previous_target": "FY26 net leverage 3.75x (€4,941.5m net debt)",
+      "management_target": "H1 FY27 net leverage 4.1x LTM on €2.39bn cash; P&W GTF groundings expected to normalize by late 2027",
+      "tracking_status": "WATCH",
+      "forecasting_impact": "Q2 FY27 EBIT rebound (€447.8m) offset Q1 Middle East disruption; watch FY27 H2 capacity & yields."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Neutral / High-Liquidity CEE Aviation",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Central & Eastern Europe's premier ultra-low-cost carrier (Budapest operating base, LSE-listed; 276 aircraft). Repaid its €500m Jan-26 EMTN bond cleanly from internal liquidity and holds €2,394.7m cash at 30-Sep-26 against €5,157.3m net debt (4.1x LTM EBITDA)."
+    },
+    "positives": [
+      "Substantial €2,394.7m cash buffer at 30-Sep-26 (up from €2,126.4m FY26 and €1,736.0m FY25) after full repayment of €500m Jan-26 bond.",
+      "Strong Q2 FY27 operational rebound (€447.8m EBIT) drove H1 FY27 revenue up 13.8% YoY to €3,801.8m (46.1m passengers).",
+      "Leading CEE market share and ultra-low unit cost base with fuel hedging and Airbus A321neo fleet efficiency."
+    ],
+    "negatives": [
+      "Leverage ticked up to 4.1x LTM EBITDA at H1 FY27 (vs 3.75x FY26) as H1 EBITDA slipped 6.0% YoY to €922.4m on Q1 Middle East airspace/fuel shocks.",
+      "Pratt & Whitney GTF engine groundings remain a drag on fleet productivity until late 2027 normalization.",
+      "Heavy structural aircraft lease obligations (~€7.55bn gross debt) require sustained yield and load-factor discipline."
+    ],
+    "background": {
+      "business_overview": "Ultra-low-cost airline operating across Central and Eastern Europe, UK, Western Europe, and Middle East corridors with 276 Airbus aircraft.",
+      "asset_perimeter": "Wizz Air Holdings Plc (LSE: WIZZ) and financing vehicle Wizz Air Finance Company B.V.",
+      "ownership_governance": "LSE-listed (FTSE 250) with Indigo Partners as anchor strategic investor."
+    },
+    "recent_drivers": [
+      "12-Nov-26 H1 FY27 Results: Revenue €3,801.8m (+13.8%), EBITDA €922.4m (24.3%), PAT €108.1m, cash €2,394.7m, net debt €5,157.3m (4.1x LTM).",
+      "FY26 Audited (YE Mar-26): Revenue €5,691.4m, EBITDA €1,318.3m, net debt €4,941.5m (3.75x); €500m Jan-26 EMTN bond retired."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-28",
+        "event": "Q3 FY27 Trading Update",
+        "impact": "Tests winter yield resilience, fuel cost pass-through, and GTF ungrounding schedule."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Will Wizz Air tap its renewed €3.0bn EMTN programme in 2027 for senior unsecured refinancing or rely solely on sale-and-leaseback/cash?",
+        "focus_area": "Capital Markets Supply",
+        "relevance": "Determines potential new EUR CEE bond supply.",
+        "conviction_trigger": "Benchmark unsecured issuance priced tight with net leverage trending <3.5x."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "Wizz Air FY25/FY26 Audited & H1 FY27 (Sep-26) LSE RNS Filings, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Wizz Air Holdings Plc (WIZZ) with primary-filing financials (EUR), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

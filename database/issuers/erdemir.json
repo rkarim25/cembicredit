@@ -16,7 +16,7 @@
     "model_file": "Erdemir_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681f8b554cf9edd7b8f1c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Erdemir_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "fcf_2024a": -162.4,
     "net_leverage_2024a": 2.12,
@@ -39,6 +39,22 @@
         "notes": "9M26 USD revenue $4.3bn (+12% YoY vs $3.84bn), EBITDA surged to $490m (11.4% margin vs 8.9% prior year), net debt $1,002m (1.54x net leverage, improved from 1.92x YE25)."
       },
       "calculated_ebitda": 490.0
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Erdemir FY2025 Integrated Annual Report & IR Presentation, erdemir.com.tr, read 07-Dec-26",
+      "revenue": 5300.0,
+      "calculated_ebitda": 501.0,
+      "reported_ebitda": 501.0,
+      "ebitda": 501.0,
+      "ebitda_margin_pct": 9.45,
+      "net_debt": 963.0,
+      "net_leverage": 1.92,
+      "observations": {
+        "notes": "FY25 integrated report sales revenue $5.3bn (TRY 208.91bn), EBITDA $501m, net debt $963m (1.92x)."
+      }
     }
   ],
   "supplementary_data": {
@@ -1103,6 +1119,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB- / B1",
+      "price": 98.5,
+      "ytm": 7.95,
+      "spread_bp": 355,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1270,6 +1299,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Erdemir FY25 Audited Revenue ($5.3bn), EBITDA ($501m) & Net Debt ($963m)",
+      "source": "Erdemir FY2025 Integrated Annual Report",
+      "status": "Current Desk Update",
+      "summary": "Added audited FY25 USD financials (1.92x net leverage improving to 1.54x at 9M26), unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: 9M EBITDA +70% YoY & Q3 Rebounds to $100/t",

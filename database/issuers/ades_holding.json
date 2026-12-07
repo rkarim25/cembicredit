@@ -1,0 +1,207 @@
+{
+  "metadata": {
+    "id": "ades_holding",
+    "name": "ADES Holding Company",
+    "ticker": "ADES",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+    "tier": "BB",
+    "benchmark_bond": "ADES Syndicated Conventional & Islamic Facilities (SAR 19.66bn Net Debt at 9M26)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ADES_Holding_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-8127-ad82-d4ded74dea91",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADES_Holding_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "SAR",
+    "provenance": "ADES Holding FY24/FY25 Audited & 9M 2026 Tadawul Filings, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "ADES Holding FY2024 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+      "revenue": 6199.0,
+      "calculated_ebitda": 3036.8,
+      "reported_ebitda": 3036.8,
+      "ebitda": 3036.8,
+      "ebitda_margin_pct": 49.0,
+      "capex": 3088.4,
+      "net_debt": 11313.0,
+      "net_leverage": 3.73,
+      "observations": {
+        "notes": "FY24 revenue SAR 6,199.0m (+43.1% YoY), EBITDA SAR 3,036.8m (49.0% margin), total capex SAR 3,088.4m (incl. SAR 712.1m Vantage rigs, SAR 444.1m maintenance), net debt SAR 11,313m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "ADES Holding FY2025 Audited Consolidated Financial Statements (Tadawul), read 07-Dec-26",
+      "revenue": 6685.0,
+      "calculated_ebitda": 3350.0,
+      "reported_ebitda": 3350.0,
+      "ebitda": 3350.0,
+      "ebitda_margin_pct": 50.1,
+      "capex": 2919.0,
+      "cash": 2458.0,
+      "net_debt": 17791.2,
+      "net_leverage": 5.31,
+      "observations": {
+        "notes": "FY25 revenue ~SAR 6,685m (+7.9% YoY), EBITDA >SAR 3,350m, capex SAR 2,919m, cash SAR 2,458m, net debt SAR 17,791.2m reflecting Shelf Drilling acquisition debt."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "ADES Holding Q3 & 9M 2026 Financial Results Release (Tadawul, Nov-26), read 07-Dec-26",
+      "revenue": 6770.0,
+      "calculated_ebitda": 3200.0,
+      "reported_ebitda": 3200.0,
+      "ebitda": 3200.0,
+      "ebitda_margin_pct": 46.8,
+      "capex": 2343.3,
+      "fcf": 1218.0,
+      "cash": 2024.0,
+      "net_debt": 19664.3,
+      "observations": {
+        "notes": "9M26 revenue SAR 6.77bn (+44% YoY), EBITDA SAR 3.20bn (+25.1% YoY, 46.8% margin), capex SAR 2,343.3m (SAR 540m maintenance + Saipem rigs), FCF SAR 1,218m, cash SAR 2,024m, net debt SAR 19,664.3m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ADES Holding Syndicated Conventional & Islamic Term / Murabaha Facilities",
+      "instrument_type": "Senior Syndicated Term & Islamic Facilities",
+      "currency": "SAR",
+      "amount_outstanding_usd_m": 5780.0,
+      "coupon": "SAIBOR / SOFR + margin",
+      "maturity": "2027-2031",
+      "seniority": "Senior Secured / Syndicated",
+      "governing_law": "Saudi / English Law",
+      "observation": "Net debt SAR 19,664.3m (~$5.24bn) plus cash SAR 2,024m as of 30-Sep-26 following Shelf Drilling & Saipem shallow-water rig acquisitions."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 95.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 95.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Saudi Commercial Law / Aramco-Anchored Rig Collateral",
+    "thesis": "Backlog-heavy offshore and onshore drilling platform anchored by Saudi Aramco, Kuwait, and international NOC contracts. Rapid debt expansion for Shelf Drilling and Saipem rigs pushed net debt to SAR 19.66bn (~$5.24bn), but 9M26 generated SAR 1.22bn FCF and FY26 EBITDA guidance remains SAR 4.5-4.87bn."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Syndicated facility maintenance leverage & DSCR covenants tied to contracted rig backlog.",
+    "interest_coverage_ratio": "Standard EBITDA / net interest coverage tests under GCC bank syndications.",
+    "change_of_control_put": "PIF / ADES Investments Holding majority ownership maintenance clauses.",
+    "cross_default_threshold": "Standard cross-default across Islamic and conventional syndication tranches.",
+    "data_quality": "Filings-Backed (ADES Holding Tadawul Filings, read 07-Dec-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ADES Syndicated RCF & Acquisition Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 540.0,
+    "source": "ADES Holding 9M26 Release (Cash SAR 2,024m / ~$540m on balance sheet)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "FY2026 Adjusted EBITDA",
+      "previous_target": "FY25 EBITDA >SAR 3,350m",
+      "management_target": "SAR 4,500m - SAR 4,870m FY2026 adjusted EBITDA (9M26 actual SAR 3,200m)",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Implies ~4.0x-4.4x FY26E net leverage on SAR 19.66bn net debt, testing post-M&A deleveraging."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Neutral / Saudi Backlog-Backed Deleveraging Watch",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Leading Saudi/MENA offshore & onshore driller (Tadawul: 2382; PIF-backed) scaling rapidly via Shelf Drilling and Saipem shallow-water rig acquisitions. 9M26 revenue jumped 44% YoY to SAR 6.77bn with SAR 3.20bn EBITDA and SAR 1.22bn FCF, while net debt rose to SAR 19.66bn (~$5.24bn)."
+    },
+    "positives": [
+      "9M26 revenue +44% YoY to SAR 6.77bn and EBITDA +25.1% YoY to SAR 3.20bn; FY26 adjusted EBITDA guidance reiterated at SAR 4.50bn-4.87bn.",
+      "Positive 9M26 Free Cash Flow of SAR 1,218m despite SAR 2,343m capex (only SAR 540m recurring maintenance capex).",
+      "Deep contracted backlog anchored by Saudi Aramco and regional NOCs provides multi-year utilization visibility.",
+      "Strong institutional sponsorship from PIF and ADES Investments Holding facilitates GCC bank syndication access."
+    ],
+    "negatives": [
+      "Debt-funded M&A (Shelf Drilling & Saipem rigs) lifted net debt from SAR 11.3bn (FY24) to SAR 17.8bn (FY25) and SAR 19.66bn at 9M26.",
+      "9M26 EBITDA margin compressed to 46.8% (vs 50.1% FY25) on integration of lower-margin acquired international rigs.",
+      "Potential regional rig suspension or Middle East geopolitical disruption risk can pressure working capital and utilization."
+    ],
+    "background": {
+      "business_overview": "Al Khobar-headquartered international oil and gas drilling contractor operating offshore jackup and onshore rigs across MENA, India, SE Asia, and West Africa.",
+      "asset_perimeter": "ADES Holding Company (Tadawul: 2382) consolidated fleet including Shelf Drilling and acquired Saipem shallow-water jackups.",
+      "ownership_governance": "Publicly listed on Tadawul; backed by Public Investment Fund (PIF) and ADES Investments Holding."
+    },
+    "recent_drivers": [
+      "9M26 Results (Nov-26): Revenue SAR 6.77bn (+44% YoY), EBITDA SAR 3.20bn (46.8%), FCF SAR 1,218m, net debt SAR 19.66bn; FY26 EBITDA guidance SAR 4.50-4.87bn reiterated.",
+      "FY25 Audited: Revenue SAR 6,685m, EBITDA >SAR 3,350m, net debt SAR 17,791m post Shelf Drilling acquisition."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-15",
+        "event": "FY2026 Audited Annual Results & Deleveraging Trajectory",
+        "impact": "Verifies achievement of SAR 4.50-4.87bn EBITDA guidance and post-Saipem net leverage peak."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Does ADES plan a debut USD international sukuk or Eurobond in 2027 to term out bank acquisition facilities?",
+        "focus_area": "Capital Markets & Maturity Extension",
+        "relevance": "Determines potential new Saudi corporate supply into CEMBI and bank debt refinancing.",
+        "conviction_trigger": "5-7Y benchmark sukuk lengthening average debt maturity >4.5 years."
+      },
+      {
+        "question": "What is the target net debt/EBITDA ceiling once Saipem rig synergies normalize in 2027?",
+        "focus_area": "Deleveraging",
+        "relevance": "Measures FCF allocation between capex, dividends (SAR 265m 2H25), and debt paydown.",
+        "conviction_trigger": "Clear commitment to deleverage below 3.0x Net Debt/EBITDA."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "ADES Holding FY24/FY25 Audited & 9M 2026 Tadawul Filings, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded ADES Holding Company (ADES) with primary-filing financials (SAR), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.73,
+      "ebitda": 3036.8,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

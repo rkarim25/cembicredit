@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "id": "ahli_bank_qatar",
+    "name": "Ahli Bank Q.P.S.C.",
+    "ticker": "ABQK",
+    "country": "Qatar",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A2 Stable (Moody's Nov-26)",
+    "tier": "A",
+    "benchmark_bond": "ABQK $500m 6.125% Senior EMTN due Nov-2031 & $500m 4.950% due Mar-2030",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ahli_Bank_Qatar_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-81b5-8f25-f10c503e95a2",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ahli_Bank_Qatar_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "QAR",
+    "provenance": "Ahli Bank Qatar FY24/FY25 Audited & 9M 2026 QSE Filings + Nov-26 $500m EMTN, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "Ahli Bank Q.P.S.C. FY2024 Audited Annual Report (QSE), read 07-Dec-26",
+      "assets": 59591.0,
+      "loans": 35663.0,
+      "deposits": 32154.0,
+      "net_profit": 892.0,
+      "car_pct": 21.2,
+      "observations": {
+        "notes": "FY24 assets QAR 59,591m, net loans QAR 35,663m, deposits QAR 32,154m, PAT QAR 892m, Basel III CAR 21.2%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "Ahli Bank Q.P.S.C. FY2025 Audited Annual Report (QSE), read 07-Dec-26",
+      "assets": 62695.0,
+      "loans": 39599.0,
+      "deposits": 35010.0,
+      "net_profit": 932.0,
+      "car_pct": 19.6,
+      "observations": {
+        "notes": "FY25 assets QAR 62,695m, net loans QAR 39,599m (+11.0% YoY), deposits QAR 35,010m (+8.9% YoY), PAT QAR 932m (+4.6% YoY), CAR 19.6%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "QAR",
+      "source": "Ahli Bank Q.P.S.C. 9M 2026 Interim Financial Results (QSE, Oct-26), read 07-Dec-26",
+      "net_profit": 677.0,
+      "observations": {
+        "notes": "9M26 PAT QAR 677m (vs QAR 676m 9M25); priced $500m 6.125% 5Y senior RegS Eurobond due Nov-2031 (Moody's A2)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Ahli Bank Qatar $500m 6.125% Senior Unsecured EMTN due Nov-2031",
+      "instrument_type": "Senior Unsecured EMTN (RegS)",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.125%",
+      "maturity": "2031-11-18",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Issued Nov-26 under EMTN programme; rated A2 by Moody's."
+    },
+    {
+      "tranche_name": "Ahli Bank Qatar $500m 4.950% Senior Unsecured EMTN due Mar-2030",
+      "instrument_type": "Senior Unsecured EMTN (RegS)",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "4.950%",
+      "maturity": "2030-03-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Issued Mar-25; rated A2 by Moody's."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 1000.0
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "QCB minimum total CAR 12.5% + D-SIB/CCyB buffers (actual CAR 19.6% at FY25, 21.2% at FY24).",
+    "liquidity_coverage_covenant": "QCB LCR >=100% and NSFR >=100%.",
+    "data_quality": "Filings-Backed (Ahli Bank QSE Annual & Interim Filings + Nov-26 EMTN)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Ahli Bank EMTN Programme & QCB Repo Liquidity",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Ahli Bank QSE Filings ($1.0bn senior EMTNs due 2030/2031)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet Funding & Capital Buffer",
+      "previous_target": "FY25 CAR 19.6%, LDR 113.1%",
+      "management_target": "Termed out wholesale funding via Nov-26 $500m 6.125% 2031 senior EMTN; 9M26 PAT stable at QAR 677m",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Extends USD liability duration to 2030-2031 while sustaining ~19.6% CAR."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Neutral / High-CAR Qatari Senior Bank",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Well-capitalized mid-tier Qatari commercial bank (Moody's A2; FY25 assets QAR 62.7bn, CAR 19.6%) backed by QIA (~47.7% stake). Active CEMBI USD issuer with $500m 4.95% 2030 and newly priced Nov-26 $500m 6.125% 2031 senior EMTNs."
+    },
+    "positives": [
+      "Strong 19.6% Basel III CAR at FY25 (21.2% FY24), providing ample cushion over QCB minimums.",
+      "Implicit Qatari sovereign support (Moody's Aa2) reinforced by Qatar Investment Authority (QIA) ~47.7% shareholding.",
+      "Consistent profitability (FY25 PAT QAR 932m +4.6% YoY; 9M26 QAR 677m) and proactive EMTN maturity term-out."
+    ],
+    "negatives": [
+      "Elevated Loan-to-Deposit Ratio (113.1% at FY25: QAR 39.6bn loans vs QAR 35.0bn deposits) creates structural reliance on wholesale EMTN/interbank funding.",
+      "High real estate & domestic contracting concentration typical of Qatari mid-tier banks."
+    ],
+    "background": {
+      "business_overview": "Established Qatari commercial bank offering corporate, retail, private banking, and treasury services.",
+      "asset_perimeter": "Ahli Bank Q.P.S.C. (QSE: ABQK) and EMTN issuing vehicle ABQ Finance Ltd.",
+      "ownership_governance": "QSE-listed with Qatar Investment Authority (QIA) as ~47.7% anchor shareholder."
+    },
+    "recent_drivers": [
+      "Nov-26 New Issue: Priced $500m 6.125% 5Y senior unsecured RegS EMTN due Nov-2031 (Moody's A2).",
+      "9M26 Results: PAT steady at QAR 677m (+0.1% YoY); FY25 assets QAR 62.7bn, CAR 19.6%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-25",
+        "event": "FY2026 Audited Results & Dividend / CAR Disclosure",
+        "impact": "Verifies full-year 2026 asset quality, LDR trend post-Nov-26 bond, and CET1/CAR levels."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is management's target Loan-to-Deposit Ratio following the Nov-26 $500m 2031 senior EMTN issue?",
+        "focus_area": "Wholesale Funding",
+        "relevance": "Tests deposit mobilization vs wholesale EMTN dependence.",
+        "conviction_trigger": "LDR trending toward <=105% with stable NIM."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "Ahli Bank Qatar FY24/FY25 Audited & 9M 2026 QSE Filings + Nov-26 $500m EMTN, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Ahli Bank Q.P.S.C. (ABQK) with primary-filing financials (QAR), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

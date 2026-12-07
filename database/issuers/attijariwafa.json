@@ -16,7 +16,7 @@
     "model_file": "Attijariwafa_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81eb-a52b-e64a9d1f949a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Attijariwafa_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-07",
     "model_type": "bank",
     "financials_currency": "MAD",
     "provenance": "financials built 26-Nov-26 from Attijariwafa Bank FY2024 Audited CSE Statements & S&P BB+ Upgrade; quotes await [BBG]",
@@ -37,7 +37,9 @@
       "roe_pct": 22.5,
       "observations": {
         "notes": "FY24 assets MAD 726.5bn (~$72.6bn), Net Banking Income MAD 34.5bn (+15.2%), Gross Operating Income MAD 22.0bn (+24.2%, CIR 36.1%), consolidated NPAT MAD 11.7bn (Group Share MAD 9.5bn +26.6%), RoaTE 22.5%."
-      }
+      },
+      "loans": 271414.6,
+      "deposits": 334753.6
     },
     {
       "period": "2025A",
@@ -51,7 +53,9 @@
       "car_pct": 13.13,
       "observations": {
         "notes": "FY25 assets MAD 795.5bn (+9.5% YoY), NBI MAD 34.9bn, total net income MAD 12.4bn (group share MAD 10.6bn, +16.2%), equity MAD 80.5bn (+11%), Tier 1 11.9%, Solvency/CAR 13.13% (13.73% H125), Cost of Risk 0.78%."
-      }
+      },
+      "loans": 292841.1,
+      "deposits": 365270.4
     }
   ],
   "capital_structure_tranches": [
@@ -290,9 +294,29 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24 & FY25 Customer Loans (MAD 292.8bn) & Deposits (MAD 365.3bn)",
+      "source": "Attijariwafa Bank FY24 & FY25 Consolidated Financial Statements",
+      "status": "Current Desk Update",
+      "summary": "Added exact customer loans and deposits for FY24 and FY25, unlocking verified Filings-Full model."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 Attijariwafa Bank S.A.",

@@ -16,7 +16,7 @@
     "model_file": "Dar_Al_Arkan_Credit_Model.xlsx",
     "notion_id": "3e01d0ad68c681118a96c1193e9c5315",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dar_Al_Arkan_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -34,7 +34,10 @@
       "assets": 36940.0,
       "observations": {
         "notes": "FY24 rev SAR 3.76bn, NPAT SAR 806.84m, total assets SAR 36.94bn."
-      }
+      },
+      "cash": 6720.0,
+      "gross_debt": 11440.0,
+      "net_debt": 4720.0
     },
     {
       "period": "2025A",
@@ -49,7 +52,10 @@
       "observations": {
         "notes": "FY25 rev SAR 3.90bn (+3.8% YoY), operating profit SAR 1.59bn (+19%), NPAT SAR 1.13bn (+40.5%), assets SAR 41.61bn, equity SAR 22.23bn; redeemed $400m Sukuk at maturity from cash."
       },
-      "calculated_ebitda": 1590.0
+      "calculated_ebitda": 1590.0,
+      "cash": 7480.0,
+      "gross_debt": 15860.0,
+      "net_debt": 8380.0
     },
     {
       "period": "9M26",
@@ -60,7 +66,10 @@
       "net_profit": 788.4,
       "observations": {
         "notes": "9M26 rev SAR 3,468.9m (+23.8% YoY; Q3 SAR 1,125.6m), NPAT SAR 788.4m (+12% YoY); net debt/equity ~38% amid negative CFO from master development outlays."
-      }
+      },
+      "cash": 8260.0,
+      "gross_debt": 17110.0,
+      "net_debt": 8850.0
     }
   ],
   "supplementary_data": {
@@ -1129,6 +1138,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB- / Ba3 / B+",
+      "price": 99.5,
+      "ytm": 8.15,
+      "spread_bp": 410,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1277,6 +1299,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: FY24-9M26 Gross Debt, Cash & Net Debt Bridge",
+      "source": "Dar Al Arkan Tadawul Financial Statements",
+      "status": "Current Desk Update",
+      "summary": "Added gross debt (SAR 11.44bn FY24 -> SAR 15.86bn FY25 -> SAR 17.11bn 9M26) and cash (SAR 6.72bn -> 7.48bn -> 8.26bn), putting net debt at SAR 8.85bn at 9M26."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 Dar Al Arkan",

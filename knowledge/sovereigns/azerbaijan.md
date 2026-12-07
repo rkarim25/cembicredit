@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -77,3 +77,4 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Growth] Real GDP grew 1.2% y/y in Jan–Aug 2026, with non-oil sector growing +2.1% and oil/gas contracting -0.8%. (State Statistical Committee, Sep-26)
 - [Calendar] 01-Sep-29 Maturity of $310.7m USD 5.125% Eurobond (XS1678623064). (Luxembourg Stock Exchange, 08-Oct-26)
 - [Calendar] 01-Sep-32 Maturity of $1,076.0m USD 3.500% Eurobond (XS1678623734). (Luxembourg Stock Exchange, 08-Oct-26)
+- [Snapshot] Fitch affirmed Azerbaijan Long-Term IDR at 'BBB-' with Stable Outlook in Dec-26 (Moody's Baa3) (Fitch Ratings, Dec-26)

@@ -7,8 +7,8 @@
     "region": "CEEMEA",
     "sector": "Consumer",
     "type": "corp",
-    "rating": "CCC- Watch Neg (S&P, Nov-26) / C (Fitch, Nov-26)",
-    "tier": "Distressed",
+    "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+    "tier": "D",
     "benchmark_bond": "ARAGVI 11.125% 2029",
     "price": 89.0,
     "ytm": 12.15,
@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -1637,6 +1637,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1798,14 +1811,14 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)",
       "target_price": null,
       "current_price": 89.0,
       "ytm": 12.15,
       "spread_bp": 780,
-      "summary": "Aragvi/Trans-Oil missed its 20-Nov coupon on the EUR 450m 2029 notes and negotiated an emergency deferral package moving the deferral deadline forward to late Feb-27 while conceding strict creditor covenants: a $1.342bn total debt cap, suspension of dividend/RP baskets, and mandatory monthly rolling cash-flow forecasts. Fitch cut to 'C' and S&P placed 'CCC-' on CreditWatch Negative."
+      "summary": "In selective/restricted default (Fitch 'RD' 04-Dec-26; S&P 'SD' / notes 'D') following expiration of the 30-Nov grace period on its EUR 450m 2029 notes' 20-Nov coupon. Extended consent solicitation deadline sits TODAY (07-Dec-26) under tightened terms: coupon deferral capped at Feb-27, $1.342bn debt cap, monthly rolling 3-month CFs from 18-Dec-26, FY27 business plan by 31-Jan-27, and parallel $247m PXF extension."
     },
     "positives": [
       "Strategic Black Sea / Danube grain and oilseed origination and port export infrastructure (Giurgiulesti, Reni, Chornomorsk).",
@@ -1823,6 +1836,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "04-Dec-26 / 07-Dec-26: Fitch downgraded IDR to 'RD' (04-Dec) and S&P cut to 'SD' (notes 'D') after 30-Nov grace expiry; extended consent solicitation closes 07-Dec-26 with 18-Dec-26 monthly CF reporting & $247m PXF renewal talks.",
       "07-Dec-26 Deadline: Extended consent solicitation to defer ~$44m coupons on $450m 2029 & $300m 2031 notes through late Feb-27 under $1.342bn debt cap & RP freeze; S&P/Fitch SD/C watch.",
       "Late-Nov/Dec-26 Revised Consent Terms: Shortened coupon deferral target from March to February 2027, added $1.342bn debt cap, dividend halt, shareholder loan subordination, interest on deferred coupons, rolling 3-month cash flows from mid-Dec; consent deadline extended to 07-Dec-26.",
       "29 Nov 2026 \u2014 Modified Consent Terms: Late-Feb-27 Deferral & Monthly Cash Monitoring: Creditors tightened covenant ring-fencing ahead of S&P distressed/default review.",
@@ -1866,6 +1880,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "07-Dec-26 Restructuring Update: Fitch 'RD' (04-Dec), S&P 'SD' & 07-Dec Consent Deadline",
+      "source": "Fitch Ratings (04-Dec-26), S&P Global Ratings & Consent Notice",
+      "status": "Current Desk Update",
+      "summary": "Fitch cut IDR to 'RD' on 04-Dec-26 and S&P downgraded to 'SD' (notes 'D') post grace-period expiry. Extended consent voting closes 07-Dec-26 ahead of 18-Dec-26 rolling 3M cash flow reporting and $247m PXF extension."
+    },
     {
       "date": "2026-12-06",
       "title": "Aragvi 07-Dec-26 Extended Consent Solicitation Watch",

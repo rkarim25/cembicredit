@@ -4,14 +4,14 @@ _Page created 27-Nov-26 from `database/issuers/endeavour_mining.json`. Dated, so
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- / Ba3 (S&P / Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  | 1330.0 |  | 732.0 | 0.55 |  |
-| 2025A |  | 2316.0 | 1156.0 | 158.0 | 0.07 |  |
+| 2024A | 2675.9 | 1330.0 |  | 732.0 | 0.55 |  |
+| 2025A | 4233.9 | 2316.0 | 1156.0 | 158.0 | 0.07 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=endeavour_mining) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/endeavour_mining.json)

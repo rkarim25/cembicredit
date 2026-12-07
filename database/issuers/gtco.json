@@ -1,0 +1,171 @@
+{
+  "metadata": {
+    "id": "gtco",
+    "name": "Guaranty Trust Holding Company Plc",
+    "ticker": "GTCO",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+    "tier": "B",
+    "benchmark_bond": "GTCO / Guaranty Trust Bank Tier-1 Nigerian Bank Complex",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "GTCO_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-818f-844e-da2334a1d426",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/GTCO_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "NGN",
+    "provenance": "GTCO FY24/FY25 Audited & 9M 2026 LSE/NGX Filings, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "GTCO Plc FY2024 Audited Annual Report (LSE/NGX), read 07-Dec-26",
+      "loans": 2790000.0,
+      "deposits": 10400000.0,
+      "net_profit": 1017800.0,
+      "observations": {
+        "notes": "FY24 audited net loans NGN 2.79trn, deposits NGN 10.40trn, PAT NGN 1,017.8bn (PBT NGN 1.266trn)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "GTCO Plc FY2025 Audited Annual Report (LSE/NGX, Mar-26), read 07-Dec-26",
+      "assets": 17800000.0,
+      "loans": 3130000.0,
+      "deposits": 12870000.0,
+      "net_profit": 865750.0,
+      "car_pct": 43.8,
+      "observations": {
+        "notes": "FY25 audited assets NGN 17.8trn ($12.9bn), net loans NGN 3.13trn (+12.4%), deposits NGN 12.87trn (+23.8%), PAT NGN 865.75bn (PBT NGN 1.231trn), exceptional CAR 43.8%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "GTCO Plc Q3 & 9M 2026 Unaudited Results (LSE RNS, Nov-26), read 07-Dec-26",
+      "net_profit": 614600.0,
+      "observations": {
+        "notes": "9M26 unaudited PBT NGN 879.9bn and PAT NGN 614.6bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "GTCO / Guaranty Trust Bank Wholesale & Trade Finance Lines",
+      "instrument_type": "Deposits & Institutional Funding Lines",
+      "currency": "NGN",
+      "amount_outstanding_usd_m": null,
+      "coupon": "Market / SOFR",
+      "maturity": "2026-2029",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Nigerian / English Law",
+      "observation": "Low 24.3% LDR (NGN 3.13trn loans vs NGN 12.87trn deposits) and 43.8% CAR at FY25 provide exceptional liquidity and capitalization."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBN minimum 15.0% CAR for international banks + NGN 500bn paid-up capital rule (actual CAR 43.8% at FY25).",
+    "liquidity_coverage_covenant": "CBN minimum 30% liquidity ratio; 24.3% LDR provides huge liquidity cushion.",
+    "data_quality": "Filings-Backed (GTCO LSE/NGX Filings, read 07-Dec-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "GTCO Deposit Franchise & CBN / DFI Trade Lines",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "GTCO FY25 Audited Report (Deposits NGN 12.87trn vs Loans NGN 3.13trn)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capital Adequacy & Post-LSE Equity Buffer",
+      "previous_target": "FY25 CAR 43.8%, PAT NGN 865.75bn",
+      "management_target": "Sustaining sector-leading capital adequacy (~43.8%) and low LDR (24.3%) with 9M26 PAT NGN 614.6bn",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Top-tier Nigerian bank credit quality alongside Zenith."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Overweight / Highest-Quality Nigerian Tier-1 Bank Peer",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "LSE & NGX-listed premier Nigerian Tier-1 banking group (FY25 assets NGN 17.8trn / $12.9bn). Holds an exceptional 43.8% CAR and ultra-conservative 24.3% Loan-to-Deposit Ratio (NGN 3.13trn loans vs NGN 12.87trn deposits), generating NGN 614.6bn 9M26 PAT."
+    },
+    "positives": [
+      "Fortress-grade capitalization: 43.8% CAR at FY25 comfortably clears CBN's 15% international minimum.",
+      "Ultra-low 24.3% LDR (NGN 3.13trn loans vs NGN 12.87trn deposits) creates massive balance sheet liquidity.",
+      "Strong core profitability: FY25 PAT NGN 865.75bn and 9M26 PAT NGN 614.6bn."
+    ],
+    "negatives": [
+      "Nigerian sovereign risk ceiling, FX volatility, and elevated CBN Cash Reserve Ratio (CRR) requirements.",
+      "Earnings normalization vs FY24 (NGN 1,017.8bn) as non-recurring FX revaluation gains fade."
+    ],
+    "background": {
+      "business_overview": "Nigeria's leading retail/corporate banking and fintech/payments holding company (Guaranty Trust Bank, HabariPay, pension & asset management).",
+      "asset_perimeter": "Guaranty Trust Holding Company Plc consolidated group (LSE: GTH / NGX: GTCO).",
+      "ownership_governance": "Widely held LSE & NGX listed institutional bank."
+    },
+    "recent_drivers": [
+      "9M26 Results (Nov-26): PBT NGN 879.9bn, PAT NGN 614.6bn.",
+      "FY25 Audited (Mar-26): Assets NGN 17.8trn, deposits NGN 12.87trn, loans NGN 3.13trn, PAT NGN 865.75bn, CAR 43.8%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Results & Dividend / Asset Quality Print",
+        "impact": "Tests core net interest income growth and Stage 3 NPL trends as CBN policy evolves."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Does GTCO contemplate opportunistic USD Tier 2 or senior Eurobond issuance to support West/East African expansion?",
+        "focus_area": "Capital & Funding",
+        "relevance": "Tests potential new Nigerian Tier-1 bank bond supply.",
+        "conviction_trigger": "CAR maintained >30% post-growth."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "GTCO FY24/FY25 Audited & 9M 2026 LSE/NGX Filings, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Guaranty Trust Holding Company Plc (GTCO) with primary-filing financials (NGN), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

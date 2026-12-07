@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -311,3 +311,4 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Politics] SPK ordered 131 funds (about USD 18.3bn, TL890bn) into liquidation on 17-18 Sep-26; 17 settled 08-Oct-26; payout cap TL1m per investor (Daily Sabah, 12-Oct-26)
 - [Politics] Fitch flags a possible early election in late 2027 (Fitch via Voice of Emirates, 18-Jul-26)
 - [Calendar] 10-Dec-26 MPC, the last of 2026 (Intellinews, Sep-26; one position cites 11-Dec-26, unconfirmed)
+- [Monetary] Nov-26 CPI ticked up to 30.08% y/y (+1.11% m/m) from 29.77% in Oct-26 ahead of the 10-Dec-26 TCMB MPC meeting (TurkStat / Anadolu Agency, Dec-26)

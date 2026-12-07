@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/isbank.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - ISCTR 6.85% 2029: price 99.5, YTM 6.85%, spread 225bp (as of 2026-12-02).
 - Rating as recorded: BB- / B1.

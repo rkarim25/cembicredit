@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "id": "first_quantum",
+    "name": "First Quantum Minerals Ltd.",
+    "ticker": "FMCN",
+    "country": "Zambia",
+    "region": "Africa",
+    "sector": "Metals & Mining",
+    "type": "corp",
+    "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+    "tier": "B",
+    "benchmark_bond": "FMCN $1.0bn 7.250% Senior Notes due 2034 (issued Aug-25)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "First_Quantum_Credit_Model.xlsx",
+    "notion_id": "42f1d0ad-68c6-81cd-a667-ec0c0042b8ba",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/First_Quantum_Credit_Model.xlsx",
+    "last_updated": "2026-12-07",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "First Quantum Minerals FY24/FY25 Audited & Q3 2026 Filings + Fitch, read 07-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "First Quantum Minerals FY2024 Audited Annual Report, read 07-Dec-26",
+      "revenue": 4802.0,
+      "calculated_ebitda": 1443.0,
+      "reported_ebitda": 1443.0,
+      "ebitda": 1443.0,
+      "ebitda_margin_pct": 30.05,
+      "capex": 1286.0,
+      "net_debt": 5530.0,
+      "net_leverage": 3.83,
+      "observations": {
+        "notes": "FY24 revenue $4,802m, EBITDA $1,443m, capex $1,286m, net debt $5,530m (3.83x) during Cobre Panama preservation."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+      "revenue": 5237.0,
+      "calculated_ebitda": 1684.0,
+      "reported_ebitda": 1684.0,
+      "ebitda": 1684.0,
+      "ebitda_margin_pct": 32.16,
+      "capex": 1134.0,
+      "net_debt": 5192.0,
+      "net_leverage": 3.08,
+      "observations": {
+        "notes": "FY25 revenue $5,237m, EBITDA $1,684m, capex $1,134m, net debt cut to $5,192m (3.08x) bolstered by $1bn 7.25% 2034 notes & $1bn gold stream."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "First Quantum Minerals Q3 2026 Financial Results Release (Oct/Nov-26), read 07-Dec-26",
+      "revenue": 2086.0,
+      "calculated_ebitda": 844.0,
+      "reported_ebitda": 844.0,
+      "ebitda": 844.0,
+      "ebitda_margin_pct": 40.46,
+      "net_debt": 5300.0,
+      "observations": {
+        "notes": "Q326 standalone revenue surged to $2,086m and EBITDA to $844m (vs $400m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; net debt ~$5.3bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "First Quantum Minerals 7.250% Senior Notes due 2034",
+      "instrument_type": "Senior Notes (144A/RegS)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "7.250%",
+      "maturity": "2034-08-15",
+      "seniority": "Senior Unsecured / Guaranteed",
+      "governing_law": "New York Law",
+      "observation": "Issued Aug-25 to redeem 2027 notes in full and partially pay down 2029 notes."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": 0.0,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 1000.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 78.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 78.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "Canadian / Zambian / Panamanian Multi-Jurisdiction Mining Perimeter",
+    "thesis": "Zambian tier-1 copper complex (Kansanshi S3 + Sentinel) delivers >$1.6bn base EBITDA even with Cobre Panama suspended. Aug-25 $1bn 7.25% 2034 issue cleared 2027 maturities and Q326 EBITDA surged to $844m (annualized >$3bn run-rate)."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Amended bank Net Debt/EBITDA covenant step-down: 5.00x (through Dec-25), 4.25x (H126), 3.75x (from H226 onward).",
+    "interest_coverage_ratio": "Standard RCF/Term Loan interest cover covenants.",
+    "change_of_control_put": "101% CoC put on Senior Notes.",
+    "cross_default_threshold": "Standard $50m-$75m cross-default.",
+    "data_quality": "Filings-Backed (FQM Annual & Q326 Reports, read 07-Dec-26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "First Quantum Revolving Credit & Term Loan Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "First Quantum Filings & Covenant Disclosures (2025/2026)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Kansanshi S3 Expansion & Covenant Deleveraging",
+      "previous_target": "5.00x bank leverage covenant at YE25 (actual 3.08x)",
+      "management_target": "Bank net leverage step-down to <=3.75x in H226 as Kansanshi S3 ramps and Q326 EBITDA hit $844m",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "S3 ramp + Cobre Panama stockpile monetization sharply accelerates FCF deleveraging."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-07",
+    "verdict": {
+      "stance": "Overweight / High-Beta CEMBI Copper Deleveraging",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
+    },
+    "positives": [
+      "Q326 operational inflection: revenue $2,086m and EBITDA $844m (+111% QoQ vs Q226 $400m) as Kansanshi S3 ramps up.",
+      "Proactive liability management: Aug-25 $1.0bn 7.25% 2034 issue retired 2027 notes and pushed maturities out.",
+      "Covenant headroom improved sharply (FY25 3.08x vs 5.00x limit; H226 limit 3.75x).",
+      "Zero upside priced for full Cobre Panama restart (already generating partial cash from stockpile processing)."
+    ],
+    "negatives": [
+      "Elevated gross/net debt (~$5.3bn net debt at Q326) keeps credit sensitive to copper price cycles.",
+      "Zambian power/fiscal regime and Panama political/legal resolution remain structural jurisdiction risks."
+    ],
+    "background": {
+      "business_overview": "Global copper and gold mining company anchored by the Kansanshi (including S3 expansion) and Sentinel mines in Zambia, plus Cobre Panama (in preservation/stockpile processing).",
+      "asset_perimeter": "First Quantum Minerals Ltd. consolidated mining operations across Zambia, Panama, Spain, and Australia.",
+      "ownership_governance": "TSX-listed (FM) with Jiangxi Copper as strategic minority shareholder."
+    },
+    "recent_drivers": [
+      "Q326 Results: Revenue $2,086m, gross profit $678m, EBITDA $844m, net debt ~$5.3bn on Kansanshi S3 ramp & Cobre Panama stockpiles.",
+      "FY25 Audited: Revenue $5,237m, EBITDA $1,684m, capex $1,134m, net debt $5,192m (3.08x)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-20",
+        "event": "FY2026 Audited Results & 2027 Production/Capex Guidance",
+        "impact": "Quantifies post-S3 FCF inflection and net debt reduction pace toward <2.5x."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much free cash flow is Kansanshi S3 expected to generate at $4.00-$4.50/lb copper now that peak expansion capex has passed?",
+        "focus_area": "FCF Inflection",
+        "relevance": "Drives gross debt paydown across 2027-2029 maturities.",
+        "conviction_trigger": "Annualized FCF >$800m accelerating net debt below $4.0bn."
+      },
+      {
+        "question": "What is the timeline and legal framework for any definitive Cobre Panama agreement with the Panamanian government?",
+        "focus_area": "Panama Optionality",
+        "relevance": "A formal restart settlement would trigger multi-notch credit upside.",
+        "conviction_trigger": "Ratified preservation/restart accord removing arbitration overhang."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-07",
+      "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
+      "source": "First Quantum Minerals FY24/FY25 Audited & Q3 2026 Filings + Fitch, read 07-Dec-26; quotes await [BBG]",
+      "status": "Current Desk Update",
+      "summary": "Onboarded First Quantum Minerals Ltd. (FMCN) with primary-filing financials (USD), debt tranches, and full 7-section credit assessment."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.83,
+      "ebitda": 1443.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

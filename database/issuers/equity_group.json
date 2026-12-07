@@ -16,7 +16,7 @@
     "model_file": "Equity_Group_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-8131-ab4f-d6bd653d028b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Equity_Group_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "KES",
     "provenance": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings, read 2026-11-29; quotes await [BBG]"
@@ -57,6 +57,17 @@
       "net_profit": 71500.0,
       "npl_pct": 9.3,
       "observations": "9M26 assets crossed KES 2.15trn (+18% YoY; >55% regional subsidiaries); net loans KES 1.01trn (+17%); deposits KES 1.58trn (+19%); PAT KES 71.5bn (+32% YoY); NPL dropped to 9.3% w/ 71% coverage."
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "KES",
+      "source": "Equity Group Holdings H1 2026 Investor Release / Cytonn, read 07-Dec-26",
+      "cet1_pct": 17.3,
+      "car_pct": 18.7,
+      "observations": {
+        "notes": "H126 Group core capital/RWA 17.3% (vs 10.5% statutory min) and total CAR 18.7% (vs 14.5% min)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -190,6 +201,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Equity Group H126 Group CET1 17.3% & CAR 18.7%",
+      "source": "Equity Group Holdings H1 2026 Release",
+      "status": "Current Desk Update",
+      "summary": "Added H126 Group CET1 17.3% & Total CAR 18.7%, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-11-29",
       "title": "Initial Filings Build (Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings)",
       "source": "Equity Group FY24/FY25 Annual Reports & 9M 2026 NSE Filings",
@@ -253,6 +271,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
       "price": null,
       "ytm": null,

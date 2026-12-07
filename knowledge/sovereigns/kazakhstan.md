@@ -4,7 +4,7 @@ _Page created 09-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 06-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -84,3 +84,4 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Monetary] NBK base rate 18% (Mar-26), 17.00% (Jun-26), 16.75% (Jul-26) (ING; Interfax 24-Jul-26)
 - [Market] USD/KZT 464.55 (Aug-26), range 464.55–489.31 Mar–Aug-26 (BIS, 09-Oct-26)
 - [Snapshot] Banking FSI 2025-Q4: CAR 20.77%, NPL 3.63%, provisions/NPL 60.6%, ROE 28.41%, FX open position 1.29% of capital (IMF FSI, 09-Oct-26)
+- [Monetary] NBK held base rate unchanged at 15.75% (+/- 1pp corridor) on 04-Dec-26 as Nov-26 CPI stayed at 9.2% y/y (target 5% by 2028) (Interfax / Trading Economics, 04-Dec-26)

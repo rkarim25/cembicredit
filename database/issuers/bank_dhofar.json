@@ -16,7 +16,7 @@
     "model_file": "Bank_Dhofar_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8119-a3b8-f6633fc84d3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Dhofar_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "OMR",
     "provenance": "Bank Dhofar FY25 Audited Report & 9M 2026 MSX Filings, read 2026-12-01; quotes await [BBG]"
@@ -28,7 +28,10 @@
       "currency": "OMR",
       "source": "Bank Dhofar FY24 Audited MSX Annual Report",
       "net_profit": 43.61,
-      "observations": "FY24 net profit OMR 43.61m."
+      "observations": "FY24 net profit OMR 43.61m.",
+      "assets": 5080.0,
+      "car_pct": 16.51,
+      "cet1_pct": 12.43
     },
     {
       "period": "2025A",
@@ -36,7 +39,10 @@
       "currency": "OMR",
       "source": "Bank Dhofar FY25 Audited MSX Report",
       "net_profit": 51.05,
-      "observations": "FY25 net profit rose +17.1% YoY to OMR 51.05m."
+      "observations": "FY25 net profit rose +17.1% YoY to OMR 51.05m.",
+      "assets": 5390.0,
+      "loans": 4180.0,
+      "deposits": 4120.0
     },
     {
       "period": "9M26",
@@ -102,7 +108,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-07",
     "verdict": {
       "stance": "Neutral / Steady Omani Tier-2 Bank Beneficiary of Sovereign Upgrade",
       "target_price": null,
@@ -127,6 +133,7 @@
       "ownership_governance": "Listed on Muscat Stock Exchange (BKDB) with Omani institutional & sovereign-linked backing."
     },
     "recent_drivers": [
+      "04-Dec-26 Sovereign Catalyst: Fitch affirmed Oman at 'BBB-' and revised Outlook to Positive (rising-star trajectory supporting Omani sovereign/GRE spreads).",
       "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "9M26 MSX Results: Net profit OMR 38.85m (+7.86% YoY), assets ~OMR 6.08bn, CAR 16.72%, CET1 11.19%.",
       "9M26 net profit after tax OMR 38.85m (+7.86% YoY vs OMR 36.02m 9M25); total assets ~OMR 6.08bn; mid-26 CAR 16.72%, CET1 11.19% (vs 13.5%/9.5% CBO mins).",
@@ -200,6 +207,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-07",
+      "title": "Filings Enrichment: Bank Dhofar FY24/FY25 Assets (OMR 5.39bn), Loans & Deposits",
+      "source": "Bank Dhofar MSX Annual Reports",
+      "status": "Current Desk Update",
+      "summary": "Added FY24/FY25 assets, CAR/CET1, loans, and deposits, unlocking verified Filings-Full model."
+    },
+    {
       "date": "2026-12-06",
       "title": "Oman Fitch Outlook Revised to Positive (04-Dec-26)",
       "source": "Fitch Ratings (04-Dec-26)",
@@ -253,6 +267,19 @@
       "date": "2026-12-06",
       "period_name": "2026-12-06",
       "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
       "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
       "price": null,
       "ytm": null,
