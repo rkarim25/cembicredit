@@ -1,0 +1,205 @@
+{
+  "metadata": {
+    "id": "allwyn",
+    "name": "Allwyn International a.s.",
+    "ticker": "ALLWYN",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Consumer & Gaming",
+    "type": "corp",
+    "rating": "BB / Ba2 Corporate HY Benchmark",
+    "tier": "BB",
+    "benchmark_bond": "ALLWYN EUR/USD Senior Secured Notes & Term Loans",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Allwyn_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-8100-9ac9-cde689e9386a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Allwyn_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "Allwyn International FY24/FY25 Annual Reports & Q3 2026 Interim Results (IR), read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Allwyn International FY2024 Audited Annual Report (IR), read 12-Dec-26",
+      "revenue": 4002.8,
+      "calculated_ebitda": 1545.5,
+      "reported_ebitda": 1545.5,
+      "ebitda": 1545.5,
+      "ebitda_margin_pct": 38.6,
+      "net_debt": 3365.3,
+      "net_leverage": 2.2,
+      "observations": {
+        "notes": "FY24 net revenue EUR 4,002.8m (total rev EUR 8,794.6m), Adj EBITDA EUR 1,545.5m (+4% YoY), net debt (incl. leases) EUR 3,365.3m (2.2x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Allwyn International FY2025 Annual Report (IR), read 12-Dec-26",
+      "revenue": 4112.0,
+      "calculated_ebitda": 1584.0,
+      "reported_ebitda": 1584.0,
+      "ebitda": 1584.0,
+      "ebitda_margin_pct": 38.5,
+      "net_leverage": 2.7,
+      "observations": {
+        "notes": "FY25 net revenue EUR 4,112m (+4% YoY), Adj EBITDA EUR 1,584m (pro forma incl. PrizePicks EUR 1,905m), net debt/Adj EBITDA 2.7x."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Allwyn International Q3 2026 Results Release (IR, Nov-26), read 12-Dec-26",
+      "revenue": 1220.0,
+      "calculated_ebitda": 396.0,
+      "reported_ebitda": 396.0,
+      "ebitda": 396.0,
+      "ebitda_margin_pct": 32.5,
+      "net_debt": 6641.0,
+      "observations": {
+        "notes": "Q326 standalone quarter net revenue EUR 1,220m (+19% YoY), Adj EBITDA EUR 396m (+6% YoY), net debt incl. leases EUR 6,641m post-OPAP combination & PrizePicks acquisition; FY26 Adj EBITDA consensus EUR 1,769m-1,891m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Allwyn Senior Secured EUR/USD Notes & Term Loan B Facilities",
+      "instrument_type": "Senior Secured Notes & TLB",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 7170.0,
+      "coupon": "Fixed / EURIBOR+SOFR",
+      "maturity": "2028-2032",
+      "seniority": "Senior Secured",
+      "governing_law": "English / NY Law",
+      "observation": "Net debt incl. leases EUR 6,641m as of 30-Sep-26 following OPAP combination and PrizePicks acquisition."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.0,
+    "restructuring_framework": "Czech / European Multi-Jurisdiction Lottery Concessions",
+    "thesis": "Cash-generative multinational lottery & gaming operator (Czech Sazka, OPAP Greece/Cyprus, UK National Lottery, Casinos Austria, PrizePicks US). Long-term exclusive concessions drive ~38% net-revenue margins, absorbing temporary post-M&A leverage expansion."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Senior secured notes incurrence & RCF springing leverage tests.",
+    "interest_coverage_ratio": "Standard >=2.0x FCCR debt incurrence test.",
+    "change_of_control_put": "101% CoC put on KKCG (Karel Komarek) controlling ownership.",
+    "cross_default_threshold": "Standard senior secured cross-default.",
+    "data_quality": "Filings-Backed (Allwyn FY24/FY25 & Q326 IR Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Allwyn Multi-Currency Senior Secured RCF",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Allwyn Q326 Interim Disclosures"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "FY2026 Adjusted EBITDA & Post-PrizePicks Deleveraging",
+      "previous_target": "FY25 Adj EBITDA EUR 1,584m (pro forma EUR 1,905m), 2.7x",
+      "management_target": "FY26 Adj EBITDA expected EUR 1,769m-1,891m post-OPAP & PrizePicks; Q326 net debt EUR 6,641m",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Pro forma leverage ~3.5x-3.7x on Q326 net debt; strong cash conversion supports steady deleveraging."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / High-Margin European Lottery Compounder",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Czech-origin pan-European & US gaming/lottery leader (Sazka, OPAP, UK National Lottery, Casinos Austria, PrizePicks). Q326 net revenue rose 19% YoY to EUR 1,220m with EUR 396m Adj EBITDA, while net debt stepped up to EUR 6,641m (~3.5x-3.7x PF) after OPAP combination & PrizePicks acquisition."
+    },
+    "positives": [
+      "Exclusive multi-year state lottery concessions across Czechia, Greece, Cyprus, Austria, Italy, and the UK generate resilient, low-capex FCF.",
+      "High ~38.5% Adj EBITDA margin on net revenue and growing US/digital mix via PrizePicks.",
+      "Demonstrated capital markets access across EUR/USD senior secured bonds and institutional TLBs."
+    ],
+    "negatives": [
+      "Net debt doubled to EUR 6,641m at Sep-26 (vs EUR 3,365m FY24) to fund PrizePicks & OPAP combination.",
+      "UK National Lottery transition capex and regulatory/gaming-tax changes across European concessions.",
+      "Complex corporate structure with minority leakages at OPAP and Casinos Austria."
+    ],
+    "background": {
+      "business_overview": "Multinational lottery-led entertainment operator with leading positions across Central Europe, Greece, UK, Austria, and North America.",
+      "asset_perimeter": "Allwyn International a.s. (formerly SAZKA Group), consolidating Sazka, OPAP, Casinos Austria, Allwyn UK, and PrizePicks.",
+      "ownership_governance": "Controlled by KKCG Group (Karel Komarek); publicly listed OPAP vehicle integrated."
+    },
+    "recent_drivers": [
+      "Q326 Results (Nov-26): Net revenue EUR 1,220m (+19% YoY), Adj EBITDA EUR 396m (+6% YoY), net debt EUR 6,641m.",
+      "OPAP & PrizePicks Integration: FY26 Adj EBITDA tracking EUR 1,769m-1,891m consensus.",
+      "FY25 Audited Results: Net revenue EUR 4,112m (+4% YoY), Adj EBITDA EUR 1,584m (pro forma EUR 1,905m), 2.7x leverage.",
+      "FY24 Results: Net revenue EUR 4,002.8m, Adj EBITDA EUR 1,545.5m, net debt EUR 3,365.3m (2.2x)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Full-Year Audited Results & Deleveraging Trajectory",
+        "impact": "Quantifies full-year post-PrizePicks FCF conversion and net debt reduction pace."
+      },
+      {
+        "date": "2027-05-20",
+        "event": "Q1 2027 Trading Update & OPAP/PrizePicks Synergy Readout",
+        "impact": "Tracks PrizePicks US growth and organic net debt reduction below EUR 6.4bn."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much incremental cash leakage (dividends/minorities) and UK National Lottery capex remains in 2027 before net debt falls below 3.0x?",
+        "focus_area": "Cash Leakage & Deleveraging",
+        "relevance": "Determines net cash available for holding-company debt service.",
+        "conviction_trigger": "Pro forma net leverage trending toward <=3.0x with stable UK concession economics."
+      },
+      {
+        "question": "What is the 2027 UK National Lottery technology investment tail and expected post-transition EBITDA margin?",
+        "focus_area": "Concession Economics",
+        "relevance": "UK transition costs weighed on short-term conversion.",
+        "conviction_trigger": "UK margin expansion and consolidated FCF >EUR 900m."
+      },
+      {
+        "question": "Does Allwyn plan opportunistic EUR/USD refinancing of 2028 senior secured maturities in 2027?",
+        "focus_area": "Maturity Management",
+        "relevance": "Large EUR 6.64bn net debt requires proactive maturity laddering.",
+        "conviction_trigger": "2028 maturities extended >=4 years at flat/tighter coupons."
+      }
+    ]
+  },
+  "annotations": [],
+  "historical_notes": [],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB / Ba2 Corporate HY Benchmark",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.2,
+      "ebitda": 1545.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

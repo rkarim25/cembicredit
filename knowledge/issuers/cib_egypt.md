@@ -4,12 +4,13 @@ _Page created 23-Nov-26 from `database/issuers/cib_egypt.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  | 24.1 |  |
 | 2025A |  | 117000.0 |  | 27.3 | 1.67 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=cib_egypt) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/cib_egypt.json)

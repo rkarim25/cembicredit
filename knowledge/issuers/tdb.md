@@ -4,12 +4,13 @@ _Page created 28-Nov-26 from `database/issuers/tdb.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2023A |  |  |  |  |  |
 | 2024A |  |  | 32.0 | 35.9 | 3.71 |
 | 2025A |  |  | 31.5 | 35.0 | 3.7 |
 

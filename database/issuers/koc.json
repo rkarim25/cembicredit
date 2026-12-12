@@ -16,7 +16,7 @@
     "model_file": "Koc_Holding_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8174-b709-ea630f75c350",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Koc_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": -512.9,
     "net_leverage_2024a": 1.25,
@@ -28,24 +28,32 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Ko\u00e7 Holding FY2024 Audited KAP Financial Statements, read 26-Nov-26",
+      "source": "Ko\u00e7 Holding FY2024 Audited KAP Financial Statements, read 26-Nov-26; Koc Holding FY2024 Audited Consolidated Financial Statements (KAP / IFRS)",
       "revenue": 2317900.0,
       "assets": 3908200.0,
       "net_profit": 22000.0,
       "observations": {
         "notes": "FY24 IAS 29 consolidated rev TRY 2,317.9bn, assets TRY 3,908.2bn, NPAT ~TRY 22.0bn."
-      }
+      },
+      "ebitda": 158900.0,
+      "gross_debt": 1150965.0,
+      "net_leverage": 4.24,
+      "calculated_ebitda": 158900.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Ko\u00e7 Holding FY2025 Audited KAP Financial Statements, read 26-Nov-26",
+      "source": "Ko\u00e7 Holding FY2025 Audited KAP Financial Statements, read 26-Nov-26; Koc Holding FY2025 Audited Consolidated Financial Statements (KAP / IFRS)",
       "revenue": 2757300.0,
       "assets": 5317600.0,
       "observations": {
         "notes": "FY25 consolidated rev TRY 2,757.3bn, assets TRY 5,317.6bn."
-      }
+      },
+      "ebitda": 168900.0,
+      "gross_debt": 1355268.0,
+      "net_leverage": 5.39,
+      "calculated_ebitda": 168900.0
     }
   ],
   "supplementary_data": {
@@ -1115,6 +1123,19 @@
       "spread_bp": 280,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB / BB+",
+      "price": 98.5,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": 4.24,
+      "ebitda": 158900.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
     }

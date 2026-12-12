@@ -62,7 +62,7 @@
       "value": 4.4106,
       "period": "2026-07",
       "source": "IMF CPI database",
-      "asof": "30-Nov-26",
+      "asof": "07-Dec-26",
       "definition": "IMF CPI database, all items, y/y % change, monthly (auto-filled; a run's sourced point replaces it unless older)"
     },
     "current_account_4q_usd_bn": {
@@ -459,14 +459,14 @@
     "fdi_net_pct_gdp": "World Bank WDI (API)",
     "exports_pct_gdp": "World Bank WDI (API)",
     "import_cover_months": "World Bank WDI (API)",
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "remittances_pct_gdp": "World Bank WDI (API)",
     "gov_revenue_pct_gdp_wb": "World Bank WDI (API)"
   },
@@ -619,7 +619,8 @@
       "2026-06": 16.397,
       "2026-07": 16.4588,
       "2026-08": 16.1794,
-      "2026-09": 16.2038
+      "2026-09": 16.2038,
+      "2026-10": 16.5571
     },
     "cpi_yoy_pct": {
       "2015-01": 4.4612,
@@ -2107,9 +2108,10 @@
       "2024-Q4": 17.48,
       "2025-Q1": 16.86,
       "2025-Q2": 18.53,
-      "2025-Q3": 17.02,
+      "2025-Q3": 17.01,
       "2025-Q4": 17.59,
-      "2026-Q1": 17.49
+      "2026-Q1": 17.49,
+      "2026-Q2": 18.93
     },
     "tier1_pct": {
       "2015-Q1": 11.31,
@@ -2156,7 +2158,8 @@
       "2025-Q2": 16.82,
       "2025-Q3": 15.29,
       "2025-Q4": 15.93,
-      "2026-Q1": 15.81
+      "2026-Q1": 15.81,
+      "2026-Q2": 17.3
     },
     "npl_pct": {
       "2015-Q1": 1.33,
@@ -2203,7 +2206,8 @@
       "2025-Q2": 4.92,
       "2025-Q3": 4.73,
       "2025-Q4": 4.32,
-      "2026-Q1": 4.19
+      "2026-Q1": 4.19,
+      "2026-Q2": 3.93
     },
     "provisions_to_npl_pct": {
       "2015-Q1": 40.83,
@@ -2250,7 +2254,8 @@
       "2025-Q2": 48.21,
       "2025-Q3": 47.88,
       "2025-Q4": 48.02,
-      "2026-Q1": 48.2
+      "2026-Q1": 48.2,
+      "2026-Q2": 47.92
     },
     "roa_pct": {
       "2015-Q1": 3.5,
@@ -2293,11 +2298,12 @@
       "2024-Q2": 3.21,
       "2024-Q3": 3.18,
       "2024-Q4": 3.29,
-      "2025-Q1": 3.22,
-      "2025-Q2": 3.35,
-      "2025-Q3": 3.39,
-      "2025-Q4": 3.48,
-      "2026-Q1": 3.14
+      "2025-Q1": 3.32,
+      "2025-Q2": 3.44,
+      "2025-Q3": 3.47,
+      "2025-Q4": 3.56,
+      "2026-Q1": 3.21,
+      "2026-Q2": 3.58
     },
     "roe_pct": {
       "2015-Q1": 23.87,
@@ -2340,11 +2346,12 @@
       "2024-Q2": 19.07,
       "2024-Q3": 18.77,
       "2024-Q4": 19.52,
-      "2025-Q1": 18.86,
-      "2025-Q2": 19.13,
-      "2025-Q3": 19.3,
-      "2025-Q4": 19.75,
-      "2026-Q1": 17.59
+      "2025-Q1": 19.62,
+      "2025-Q2": 19.84,
+      "2025-Q3": 19.96,
+      "2025-Q4": 20.37,
+      "2026-Q1": 18.07,
+      "2026-Q2": 19.94
     },
     "fx_open_position_to_capital_pct": {
       "2015-Q1": 2.17,
@@ -2391,7 +2398,8 @@
       "2025-Q2": 0.12,
       "2025-Q3": 0.0,
       "2025-Q4": -0.01,
-      "2026-Q1": 0.1
+      "2026-Q1": 0.1,
+      "2026-Q2": 0.07
     }
   },
   "fsi_sources": {

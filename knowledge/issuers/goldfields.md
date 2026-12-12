@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/goldfields.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- GFI 6.125% 2029: price 100.2, YTM 6.05%, spread 200bp (as of 2026-12-06).
+- GFI 6.125% 2029: price 100.2, YTM 6.05%, spread 200bp (as of 2026-12-12).
 - Rating as recorded: BBB- / Baa3.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 5201.6 |  |  | 1635.4 |  |  |
+| 2024A | 5201.6 | 2847.4 |  | 1635.4 |  |  |
 | 2025A | 8751.3 | 5637.4 |  | 1442.0 | 0.26 |  |
 _USD m unless the record says otherwise; audited years only._
 

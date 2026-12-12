@@ -16,7 +16,7 @@
     "model_file": "Afreximbank_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8140-99d7-d7dd5be43111",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Afreximbank_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Afreximbank FY2025 Audited & 9M 2026 IFRS Financial Statements; quotes await [BBG]",
@@ -32,8 +32,12 @@
       "net_profit": 1200.0,
       "equity": 8400.0,
       "observations": {
-        "notes": "FY25 record net income $1.20bn (+19% YoY), shareholders' funds $8.4bn, total approvals $29.72bn."
-      }
+        "notes": "FY25 on-BS assets $42.3bn ($48.5bn incl. contingencies), net loans $33.5bn, deposits & customer accounts $9,087.7m, equity $8.4bn, PAT $1,200m."
+      },
+      "assets": 42300.0,
+      "loans": 33500.0,
+      "deposits": 9087.7,
+      "car_pct": 23.0
     },
     {
       "period": "9M26",
@@ -45,7 +49,23 @@
       "equity": 9000.0,
       "net_profit": 813.5,
       "observations": {
-        "notes": "9M26 total assets & contingencies $54.1bn (+12% vs YE25), net loans & advances $36.2bn (+8%), shareholders' funds $9.0bn (GCI II + retained earnings), net income $813.5m (+24% YoY)."
+        "notes": "9M26 total assets $54.1bn incl. contingencies ($45.9bn on-BS), loans $36.2bn, equity $9.0bn, PAT $813.5m, CAR ~22.0%."
+      },
+      "car_pct": 22.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Afreximbank FY2024 Audited Consolidated Financial Statements, read 12-Dec-26",
+      "assets": 35300.0,
+      "loans": 29000.0,
+      "deposits": 8249.0,
+      "equity": 7200.0,
+      "net_profit": 973.5,
+      "car_pct": 24.0,
+      "observations": {
+        "notes": "FY24 on-BS assets $35.3bn ($40.1bn incl. contingencies), net loans $29.0bn, deposits & customer accounts $8,249.0m, equity $7.2bn, PAT $973.5m, CAR ~24.0%."
       }
     }
   ],
@@ -94,7 +114,7 @@
     "source": "Jul-26 $1.5bn dual-tranche public Eurobond (XS3437376612 + 2032 tranche; bank also carries private/loan/EUR debt)."
   },
   "credit_view": {
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Preferred-Creditor-Treated African Trade Bank Growing NI +24% (Baa2 / BBB)",
       "target_price": null,
@@ -119,6 +139,7 @@
       "ownership_governance": "53 African member states, central banks, and institutional shareholders."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 Afreximbank consolidated BS/PL ($35.3bn -> $42.3bn on-BS assets, $8.25bn -> $9.09bn customer deposits, 24% -> 22% CAR).",
       "9M26: NI $813.5m (+24%), assets & contingencies $54.1bn, net loans $36.2bn, equity $9.0bn.",
       "Jul-26: Priced $1.5bn dual-tranche Eurobond ($750m Jan-32 at 6.25%, $750m Jul-36 XS3437376612 at 7.125%).",
       "9M26 total assets & contingencies $54.1bn (+12% vs YE25), net loans & advances $36.2bn (+8%), shareholders' funds $9.0bn (GCI II + retained earnings), net income $813.5m (+24% YoY)."
@@ -320,6 +341,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa2 (Moody's) / BBB (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Baa2 (Moody's) / BBB (Fitch)",
       "price": null,
       "ytm": null,

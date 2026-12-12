@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/ameriabank.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba3 Stable (Moody's) / BB- (S&P).
 

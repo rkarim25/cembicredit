@@ -4,9 +4,15 @@ _Page created 02-Dec-26 from `database/issuers/vodacom.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev).
+
+| Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
+|---|---:|---:|---:|---:|---:|---:|
+| 2025A | 152200.0 | 55500.0 |  | 52100.0 | 0.9 |  |
+| 2026A | 167652.0 | 62626.0 |  | 63000.0 | 1.0 |  |
+_USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=vodacom) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/vodacom.json)
 <!-- auto-data-end -->

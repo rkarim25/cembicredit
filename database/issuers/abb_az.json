@@ -7,8 +7,8 @@
     "region": "CEE / CIS",
     "sector": "Banks",
     "type": "bank",
-    "rating": "BB Stable (Fitch)",
-    "tier": "HY",
+    "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
+    "tier": "BBB",
     "benchmark_bond": "ABB Local AZN Bonds (AZ2002004581) / Planned $300-500M Eurobond",
     "price": null,
     "ytm": null,
@@ -16,7 +16,7 @@
     "model_file": "ABB_Azerbaijan_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ae-999d-e3f077c4fc06",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ABB_Azerbaijan_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "AZN",
     "provenance": "financials built 25-Nov-26 from ABB FY2025 Audited & H1 2026 Financial Statements (abb-bank.az); quotes await [BBG]",
@@ -29,21 +29,26 @@
       "is_audited": true,
       "currency": "AZN",
       "source": "ABB FY2024 Audited Consolidated Financial Statements, read 25-Nov-26",
-      "net_profit": 360.0,
+      "net_profit": 360.1,
       "observations": {
-        "notes": "FY24 net profit AZN 360m."
-      }
+        "notes": "FY24 audited assets AZN 13.0bn, attributable PAT AZN 360.1m, total CAR 20.19%, Tier 1 16.92%."
+      },
+      "assets": 13000.0,
+      "car_pct": 20.2,
+      "cet1_pct": 16.9
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "AZN",
       "source": "ABB FY2025 Audited Consolidated Financial Statements, read 25-Nov-26",
-      "loans": 7080.0,
+      "loans": 6960.0,
       "net_profit": 404.5,
       "observations": {
-        "notes": "FY25 net profit AZN 404.5m; net loan book grew 11.5% YoY to AZN 7.08bn ($4.18bn: corporate AZN 3.54bn, consumer AZN 1.98bn, mortgage AZN 1.55bn)."
-      }
+        "notes": "FY25 audited assets AZN 15.30bn, net customer loans AZN 6.96bn, customer deposits AZN 9.74bn, PAT AZN 404.5m (+12.4% YoY)."
+      },
+      "assets": 15300.0,
+      "deposits": 9740.0
     },
     {
       "period": "H126",
@@ -104,7 +109,7 @@
     "source": "Local AZN bond series + $230m Gulf syndicated loan; $300-500m USD Eurobond evaluated."
   },
   "credit_view": {
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Sovereign-Owned Dominant Azerbaijani Bank (BB Stable)",
       "target_price": null,
@@ -129,6 +134,8 @@
       "ownership_governance": "88.5% Azerbaijan Ministry of Finance."
     },
     "recent_drivers": [
+      "Dec-26 Moody's IG Upgrade: Upgraded ABB's long-term deposit rating to investment-grade 'Baa3' (first and only IG bank in Azerbaijan, BCA ba2) alongside Fitch 'BB+' (FCC 25% YE25).",
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 ABB disclosures (assets AZN 13.0bn -> AZN 15.3bn, deposits AZN 9.74bn, FY24 CAR 20.19% / Tier 1 16.92%).",
       "H126: Assets AZN 15.30bn, NI AZN 250.6m (+61.2% YoY), equity AZN 2.23bn; $300-500m Eurobond evaluated.",
       "2025A: FY25 net profit AZN 404.5m; net loan book grew 11.5% YoY to AZN 7.08bn ($4.18bn: corporate AZN 3.54bn, consumer AZN 1.98bn, mortgage AZN 1.55bn).",
       "H126 total assets AZN 15.304bn (~$9.0bn), net loans AZN 6.96bn (+14.3% in H1), deposits AZN 9.257bn, equity AZN 2.23bn (+11.4%), total revenue AZN 903.4m (+23.6%), NI AZN 250.56m (+61.2% YoY)."
@@ -338,9 +345,30 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Dec-26 Moody's Upgrade to Investment-Grade Baa3",
+      "source": "Moody's / ABB / Fitch (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Moody's upgraded ABB to Baa3 (first IG bank in Azerbaijan); Fitch Core Capital 25% at YE25.",
+      "details": "92.2% state-owned ABB achieved investment-grade Baa3 status ahead of planned Eurobond market access."
+    },
     {
       "date": "2026-11-25",
       "title": "International Bank of Azerbaijan (ABB) \u2014 Verified Filings & Credit Profile",

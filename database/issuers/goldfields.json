@@ -16,7 +16,7 @@
     "model_file": "Gold_Fields_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gold_Fields_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "cognitive_credit_id": "goldfields",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/goldfields/description",
     "model_type": "corp",
@@ -55,7 +55,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Gold Fields Ltd FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001172724), read 06-Dec-26",
+      "source": "Gold Fields Ltd FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001172724), read 06-Dec-26; Gold Fields Ltd FY2024 Audited Annual Financial Report & Form 20-F (JSE / NYSE)",
       "net_profit": 1290.5,
       "cfo": 1607.0,
       "capex": 1183.4,
@@ -64,7 +64,10 @@
       "cash": 860.2,
       "revenue": 5201.6,
       "gross_debt": 2495.6,
-      "net_debt": 1635.4
+      "net_debt": 1635.4,
+      "ebitda": 2847.4,
+      "reported_ebitda": 2847.4,
+      "calculated_ebitda": 2847.4
     }
   ],
   "supplementary_data": {
@@ -1126,6 +1129,19 @@
       "spread_bp": 200,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": 2847.4,
       "fcf": null,
       "guidance_status": "Ahead of Target"
     }

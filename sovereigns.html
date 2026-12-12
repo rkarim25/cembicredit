@@ -6,10 +6,10 @@
 <title>Sovereign Dashboard | CEMBI Credit</title>
 <link rel="icon" href="favicon.svg">
 <script src="site-scroll-init.js"></script>
-<link rel="stylesheet" href="css/style.css?v=202612070519">
-<link rel="stylesheet" href="css/site-header.css?v=202612070519">
-<script src="js/issuers_data.js?v=202612070519"></script>
-<script defer src="js/site-header.js?v=202612070519"></script>
+<link rel="stylesheet" href="css/style.css?v=202612121802">
+<link rel="stylesheet" href="css/site-header.css?v=202612121802">
+<script src="js/issuers_data.js?v=202612121802"></script>
+<script defer src="js/site-header.js?v=202612121802"></script>
 <style>
   .sv-wrap { padding: 20px 24px 48px; max-width: min(1760px, 100%); width: 100%; margin: 0 auto; color: var(--text-main, #0f172a); }
   .sv-wrap h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-main, #0f172a); }
@@ -43,7 +43,7 @@
   .sv-hist-bar { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin: 10px 0 8px; }
   .sv-hist-bar select, .sv-hist-bar input { padding: 4px 6px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: inherit; font: inherit; font-size: 12px; max-width: 100%; }
   .sv-src2 { color: #334155; font-weight: 400; }
-  .sv-asof { font-size: 10px; color: #334155; font-weight: 400; }
+  .sv-asof { font-size: 10px; color: #334155; font-weight: 400; display: inline-block; max-width: 115px; overflow: hidden; text-overflow: ellipsis; vertical-align: bottom; }
   .sv-tag { display: inline-block; font-size: 11px; padding: 1px 7px; border: 1px solid currentColor; border-radius: 10px; margin-right: 6px; }
   .sv-src { font-size: 11px; color: var(--text-muted, #475569); }
   @media (max-width: 768px) { .sv-wrap { padding: 14px 12px 36px; } }
@@ -67,9 +67,9 @@
   <div class="sv-detail" id="detail" style="display:none"></div>
   <div class="sv-detail" id="compare"></div>
 </div>
-<script src="js/sovereigns_data.js?v=202612070519"></script>
+<script src="js/sovereigns_data.js?v=202612121802"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="js/sovereigns.js?v=202612070519"></script>
+<script src="js/sovereigns.js?v=202612121802"></script>
 <script>
 function safeDecodeHash(s) { try { return decodeURIComponent(s); } catch (_) { return s; } }
 window.addEventListener('hashchange', function () {

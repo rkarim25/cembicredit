@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "id": "energo_pro",
+    "name": "Energo-Pro a.s.",
+    "ticker": "ENGPRO",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+    "tier": "BB",
+    "benchmark_bond": "ENGPRO EUR 750m 8.000% 2030 (XS3063695715) & EUR 300m 6.450% Apr-2031 (XS3201977918)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Energo_Pro_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-81a3-a8d3-d78f010189e5",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energo_Pro_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "Energo-Pro FY24/FY25 Audited Consolidated Financial Statements & Green Bond Filings, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Energo-Pro a.s. FY2024 Audited Consolidated Financial Statements (IR), read 12-Dec-26",
+      "revenue": 1430.0,
+      "ebitda": 355.0,
+      "calculated_ebitda": 355.0,
+      "gross_debt": 1220.0,
+      "observations": {
+        "notes": "FY24 revenue EUR 1,430m, EBITDA ~EUR 355m, gross debt EUR 1,220m prior to Brazil/Turkey HPP acquisitions."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Energo-Pro a.s. FY2025 Audited Consolidated Financial Statements (IR), read 12-Dec-26",
+      "revenue": 1491.0,
+      "calculated_ebitda": 348.0,
+      "reported_ebitda": 348.0,
+      "ebitda": 348.0,
+      "ebitda_margin_pct": 23.3,
+      "cash": 133.0,
+      "gross_debt": 1687.0,
+      "net_debt": 1554.0,
+      "net_leverage": 4.47,
+      "observations": {
+        "notes": "FY25 revenue EUR 1,491m (+4% YoY), EBITDA EUR 348m (-2% YoY on weaker hydrology), cash EUR 133m, gross debt EUR 1,687m (net debt EUR 1,554m, 4.47x) post Baixo Iguacu & Karakurt HPP acquisitions."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Energo-Pro EUR 750m 8.000% Green Senior Notes due 2030",
+      "instrument_type": "Senior Unsecured Green Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 810.0,
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "8.000%",
+      "maturity": "2030-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "ISIN XS3063695715; refinanced legacy USD 2027/2028 notes."
+    },
+    {
+      "tranche_name": "Energo-Pro EUR 300m 6.450% Green Senior Notes due Apr-2031",
+      "instrument_type": "Senior Unsecured Green Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "6.450%",
+      "maturity": "2031-04-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "ISIN XS3201977918; extended maturity profile to 2031."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 1134.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 78.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 78.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Czech / English Law Regulated Grid + Hydro Assets",
+    "thesis": "Prague-headquartered regulated power distribution (Bulgaria, Georgia) and hydro generator (Bulgaria, Georgia, Turkey, Brazil). Regulated RAB networks and hard-currency/PPA-backed hydro underpin high recovery, though FY25 acquisitions lifted net leverage to 4.47x."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "HY Eurobond incurrence leverage tests & limitation on subsidiary debt.",
+    "interest_coverage_ratio": "Minimum consolidated fixed charge coverage ratio >=2.0x for debt incurrence.",
+    "change_of_control_put": "101% CoC put if DK Holding Investments (Jaromir Tesar) ceases control.",
+    "cross_default_threshold": "Standard cross-default across EUR green bonds and acquisition facilities.",
+    "data_quality": "Filings-Backed (Energo-Pro FY25 Audited FS & Fitch/S&P Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Energo-Pro Group Revolving Credit & Cash Liquidity",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 144.0,
+    "source": "Energo-Pro FY25 Audited FS (Cash EUR 133m / ~$144m; 2030-2031 bond maturities)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Post-Acquisition Integration & Hydrology Normalization",
+      "previous_target": "FY24 EBITDA EUR 355m, gross debt EUR 1,220m",
+      "management_target": "Integrate Baixo Iguacu (Brazil) & Karakurt (Turkey) HPPs while digesting EUR 1,554m net debt (4.47x)",
+      "tracking_status": "WATCH",
+      "forecasting_impact": "2030-2031 green bond term-out removed near-term refinancing wall; deleveraging depends on 2026 hydrology."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / HY Hydro & Regulated Grid Yield Play (BB-/B+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "CEEMEA-anchored regulated power distributor (Bulgaria/Georgia) and hydro IPP (Georgia/Turkey/Bulgaria/Brazil). FY25 EBITDA held at EUR 348m despite weak hydrology, while debt-funded M&A raised net leverage to 4.47x\u2014mitigated by EUR 1.05bn of 2030-2031 green Eurobond term-outs."
+    },
+    "positives": [
+      "Regulated electricity distribution monopolies in Bulgaria and Georgia deliver sticky, inflation-indexed cash flows.",
+      "Proactive liability management: issued EUR 750m 8.00% 2030 and EUR 300m 6.45% Apr-2031 green Eurobonds to retire 2027/2028 USD notes.",
+      "Geographic diversification added Baixo Iguacu HPP (Brazil) and Karakurt HPP (Turkey) long-life hydro capacity."
+    ],
+    "negatives": [
+      "FY25 gross debt rose to EUR 1,687m (net leverage 4.47x vs 3.4x in FY24) due to M&A expansion.",
+      "Hydrology and FX translation sensitivity across Turkish Lira, Georgian Lari, and Brazilian Real cash flows.",
+      "High coupon cost (8.00% on EUR 750m 2030s) elevates cash interest burden during deleveraging."
+    ],
+    "background": {
+      "business_overview": "Integrated hydropower generator and regulated electricity distributor operating across CEE, the Caucasus, Turkey, and Brazil.",
+      "asset_perimeter": "Energo-Pro a.s. (Prague) consolidated distribution networks and >1.5 GW hydro generation fleet.",
+      "ownership_governance": "100% owned by DK Holding Investments s.r.o. (Jaromir Tesar)."
+    },
+    "recent_drivers": [
+      "Green Bond Refinancing: Priced EUR 750m 8.00% 2030 (XS3063695715) and EUR 300m 6.45% Apr-2031 (XS3201977918) notes, clearing 2027-2028 walls.",
+      "FY25 Audited Results: Revenue EUR 1,491m (+4% YoY), EBITDA EUR 348m (-2% YoY), gross debt EUR 1,687m, cash EUR 133m.",
+      "M&A Integration: Consolidated Baixo Iguacu HPP (Brazil) and Karakurt HPP (Turkey) into generation portfolio.",
+      "Credit Ratings: Affirmed at Fitch BB- Stable and S&P B+ Stable."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Full-Year Results & Brazil/Turkey Full-Year EBITDA Contribution",
+        "impact": "Shows run-rate EBITDA with full-year Baixo Iguacu contribution and net leverage trajectory."
+      },
+      {
+        "date": "2027-05-30",
+        "event": "Q1 2027 Hydro Generation & Brazil/Turkey Generation Run-Rate",
+        "impact": "Hydrology across Georgia/Bulgaria/Turkey drives 2027 EBITDA variance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is normalized full-year EBITDA with Baixo Iguacu and Karakurt fully consolidated, and what is the target net leverage before any further M&A?",
+        "focus_area": "Deleveraging Path",
+        "relevance": "Tests whether 4.47x FY25 leverage compresses toward <3.5x organically.",
+        "conviction_trigger": "Net leverage <3.75x with normalized hydrology and zero parent leakage."
+      },
+      {
+        "question": "Are there any remaining 2027-2028 local subsidiary debt maturities outside the EUR 750m 2030 / EUR 300m 2031 green notes?",
+        "focus_area": "Structural Subordination",
+        "relevance": "Checks OpCo vs HoldCo debt ring-fencing in Brazil and Turkey.",
+        "conviction_trigger": "OpCo debt <20% of consolidated debt."
+      },
+      {
+        "question": "What dividend upstreaming flexibility exists from Brazilian Baixo Iguacu HPP to service HoldCo coupons?",
+        "focus_area": "Cash Upstream",
+        "relevance": "Cross-border repatriation governs HoldCo interest cover.",
+        "conviction_trigger": "Unrestricted HoldCo cash >=2x annual bond interest."
+      }
+    ]
+  },
+  "annotations": [],
+  "historical_notes": [],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 355.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

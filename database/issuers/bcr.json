@@ -16,7 +16,7 @@
     "model_file": "BCR_Romania_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8165-b1e7-f803f2a3095b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BCR_Romania_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "EUR",
     "provenance": "BCR FY25 Audited Report, 9M 2026 BVB Results & Fitch BBB+ Review, read 2026-12-01; quotes await [BBG]"
@@ -33,7 +33,11 @@
       "roe_pct": 20.1,
       "npl_pct": 2.6,
       "car_pct": 24.0,
-      "observations": "FY25 assets EUR 25.94bn (15.8% RO market share), PAT EUR 631m, ROE 20.1%, CIR 36.5%, NPL ~2.6%, TCR >24%."
+      "observations": {
+        "notes": "FY25 assets EUR 25,940m (RON 131.90bn), net loans EUR 14,300m (RON 72.93bn), deposits EUR 18,300m (RON 93.07bn), PAT EUR 631m, CIR 36.5%, ROE 20.1%, NPL 2.6%, CAR 24.0%."
+      },
+      "loans": 14300.0,
+      "deposits": 18300.0
     },
     {
       "period": "9M26",
@@ -43,7 +47,23 @@
       "net_profit": 388.0,
       "npl_pct": 2.8,
       "observations": {
-        "notes": "9M26 RON assets RON 134.803bn, net loans RON 75.418bn (~EUR 15.15bn), deposits RON 96.873bn (~EUR 18.35bn), PAT RON 2.007bn (EUR 388m), NPL 2.8%."
+        "notes": "9M26 assets RON 134.80bn (~EUR 25.7bn), net loans RON 75.42bn (~EUR 14.4bn), deposits RON 96.87bn (~EUR 18.5bn), PAT EUR 388m (RON 2.01bn), NPL 2.8% (128% coverage)."
+      },
+      "assets": 25700.0,
+      "loans": 14400.0,
+      "deposits": 18500.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "BCR Group (Erste Romania) FY2024 Audited Consolidated FS, read 12-Dec-26",
+      "assets": 24300.0,
+      "loans": 13400.0,
+      "deposits": 18300.0,
+      "net_profit": 556.0,
+      "observations": {
+        "notes": "FY24 assets RON 120.81bn (~EUR 24.3bn), net loans RON 66.73bn (~EUR 13.4bn), deposits RON 91.01bn (~EUR 18.3bn), PAT RON 2.77bn (~EUR 556m)."
       }
     }
   ],
@@ -88,7 +108,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / High-Efficiency Romanian #2 Bank Backed by Erste Group (BBB+)",
       "target_price": null,
@@ -113,6 +133,7 @@
       "ownership_governance": "99.88% subsidiary of Austria's Erste Group Bank AG; bonds listed on BVB."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added FY24 audited & FY25/9M26 loans (EUR 14.4bn) and deposits (EUR 18.5bn) across Erste Romania disclosures.",
       "9M26 BVB Results: Net loans +10.9% YoY, PAT RON 2.007bn (EUR 388m), NPL steady at 2.8%, TCR >24%.",
       "9M26 net profit RON 2,007m (EUR 388m, -18.6% YoY vs 9M25 one-off gain base); net customer loans +10.9% YoY; NPL ratio 2.8%.",
       "2025A: FY25 assets EUR 25.94bn (15.8% RO market share), PAT EUR 631m, ROE 20.1%, CIR 36.5%, NPL ~2.6%, TCR >24%."
@@ -244,6 +265,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
       "price": null,
       "ytm": null,

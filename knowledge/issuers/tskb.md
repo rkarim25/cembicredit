@@ -4,14 +4,14 @@ _Page created 27-Nov-26 from `database/issuers/tskb.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- (Fitch) / B1 (Moody's).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
 | 2024A |  |  |  | 22.0 |  |
-| 2025A |  |  |  | 22.0 |  |
+| 2025A |  |  |  | 25.7 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=tskb) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/tskb.json)
 <!-- auto-data-end -->

@@ -16,7 +16,7 @@
     "model_file": "Investec_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-81e1-82b8-dda4d297a88b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Investec_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "GBP",
     "provenance": "Investec FY26 (31-Mar-26) Audited LSE/JSE Annual Report, read 2026-12-01; quotes await [BBG]"
@@ -29,7 +29,12 @@
       "source": "Investec FY25 (31-Mar-25) LSE/JSE Comparatives",
       "nii": 2189.0,
       "ppop": 920.0,
-      "observations": "FY25 revenue \u00a32,189m, adjusted operating profit \u00a3920m; core credit loss ratio 38 bps."
+      "observations": {
+        "notes": "FY25 (YE 31-Mar-25) assets GBP 58.3bn, statutory net profit attributable GBP 623m (revenue GBP 2,189m, adj op profit GBP 920m), plc CET1 12.2%."
+      },
+      "assets": 58300.0,
+      "net_profit": 623.0,
+      "cet1_pct": 12.2
     },
     {
       "period": "2026A",
@@ -42,7 +47,24 @@
       "ppop": 1075.2,
       "ldr_pct": 79.4,
       "cet1_pct": 13.6,
-      "observations": "FY26 (Mar-26) revenue \u00a32,281m (+4.2% YoY), pre-provision adj. op. profit \u00a31,075.2m, adj. op. profit \u00a3951m (+3.4%); net core loans \u00a335.5bn, customer deposits \u00a344.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std)."
+      "observations": {
+        "notes": "FY26 (YE 31-Mar-26) assets GBP 63.83bn, net core loans GBP 35.5bn, deposits GBP 44.7bn, adj op profit GBP 951m (attributable PAT GBP 655m), CET1 13.6%."
+      },
+      "assets": 63830.0,
+      "net_profit": 655.0
+    },
+    {
+      "period": "H1_FY27",
+      "is_audited": false,
+      "currency": "GBP",
+      "source": "Investec Group H1 FY27 Interim Results (6M ended 30-Sep-26, LSE/JSE), read 12-Dec-26",
+      "loans": 37400.0,
+      "deposits": 46300.0,
+      "net_profit": 368.6,
+      "cet1_pct": 13.1,
+      "observations": {
+        "notes": "H1 FY27 net core loans GBP 37.4bn (+10.5% ann.), deposits GBP 46.3bn, adj op profit GBP 494.5m (+5.6% YoY), PAT GBP 368.6m, plc CET1 13.1% / Ltd CET1 13.8%."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -86,7 +108,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / High-Quality Dual-Listed SA/UK Specialist Bank (13.6% CET1, 36 bps CLR)",
       "target_price": null,
@@ -111,6 +133,7 @@
       "ownership_governance": "Dual-listed DLC structure on LSE and JSE (Investec plc & Investec Ltd)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY25-FY26 assets (GBP 58.3bn -> GBP 63.83bn), PAT (GBP 623m -> GBP 655m), and H1 FY27 interim results (GBP 37.4bn loans, GBP 46.3bn deposits, plc CET1 13.1%).",
       "FY26 Audited Results (Mar-26): Revenue \u00a32,281m (+4.2%), Adj. Op. Profit \u00a3951m (+3.4%), CLR 36 bps, CET1 13.6% Ltd / 13.0% plc.",
       "2026A: FY26 (Mar-26) revenue \u00a32,281m (+4.2% YoY), pre-provision adj. op. profit \u00a31,075.2m, adj. op. profit \u00a3951m (+3.4%); net core loans \u00a335.5bn, customer deposits \u00a344.7bn (~79.4% LDR); CLR 36 bps (within 25-45 bps target); CET1 13.6% (Investec Ltd AIRB) / 13.0% (Investec plc Std).",
       "2025A: FY25 revenue \u00a32,189m, adjusted operating profit \u00a3920m; core credit loss ratio 38 bps."
@@ -242,6 +265,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
       "price": null,
       "ytm": null,

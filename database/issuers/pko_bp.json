@@ -16,7 +16,7 @@
     "model_file": "PKO_BP_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f6-aefa-eb4d59f82ef9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/PKO_BP_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "PLN",
     "provenance": "financials built 25-Nov-26 from PKO BP FY2025 Audited & 9M 2026 WSE Financial Statements (Nov-26); quotes await [BBG]",
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "PLN",
-      "source": "PKO Bank Polski FY2025 Audited Consolidated Financial Statements (WSE / IR), read 25-Nov-26",
+      "source": "PKO Bank Polski FY2025 Audited Consolidated Financial Statements (WSE / IR), read 25-Nov-26; PKO Bank Polski S.A. Group FY2025 Audited Consolidated Financial Statements (pkobp.pl)",
       "net_profit": 10700.0,
       "observations": {
         "notes": "FY25 net profit PLN 10.7bn after absorbing PLN 4.4bn CHF mortgage legal risk provisions; total assets ~$162.3bn."
@@ -36,20 +36,26 @@
       "assets": 583100.0,
       "loans": 316000.0,
       "deposits": 461000.0,
-      "car_pct": 18.8
+      "car_pct": 18.8,
+      "equity": 58503.0,
+      "cet1_pct": 15.57
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "PLN",
-      "source": "PKO Bank Polski 9M 2026 Unaudited Financial Results (Nov-26), read 25-Nov-26",
+      "source": "PKO Bank Polski 9M 2026 Unaudited Financial Results (Nov-26), read 25-Nov-26; PKO Bank Polski S.A. Group Q3 / 9M 2026 Financial Results",
       "net_profit": 8220.0,
       "cir_pct": 31.0,
       "roe_pct": 19.0,
       "tier1_pct": 15.28,
       "observations": {
         "notes": "9M26 NI PLN 8.22bn (incl. PLN 1.1bn CHF provisions \u2014 sharply down YoY), ROE 19.0%, C/I 31.0%, CoR 27-30bps, Tier 1 15.28%, financing growth +15.3% YoY."
-      }
+      },
+      "loans": 350000.0,
+      "deposits": 492000.0,
+      "car_pct": 17.18,
+      "cet1_pct": 15.28
     },
     {
       "period": "H126",
@@ -61,6 +67,13 @@
       "net_profit": 5290.0,
       "cet1_pct": 15.55,
       "car_pct": 17.2
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "PKO Bank Polski S.A. Group FY2025 Audited Consolidated Financial Statements (2024 comparative, pkobp.pl)",
+      "assets": 525225.0
     }
   ],
   "capital_structure_tranches": [
@@ -317,6 +330,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A2 (Moody's) / A- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A2 (Moody's) / A- (S&P)",
       "price": null,
       "ytm": null,

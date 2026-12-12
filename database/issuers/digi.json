@@ -16,7 +16,7 @@
     "model_file": "Digi_Communications_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8123-abce-d7fe6b23679d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Digi_Communications_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26"
@@ -26,13 +26,16 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "Digi Communications FY25 Audited Report & S&P/Fitch Filings, read 28-Nov-26",
+      "source": "Digi Communications FY25 Audited Report & S&P/Fitch Filings, read 28-Nov-26; Digi Communications N.V. FY2025 Audited Annual Report / BVB Filing",
       "fcf": -337.0,
       "net_leverage": 4.3,
       "observations": {
         "notes": "FY25 FOCF after leases -\u20ac337m on Spain/Portugal fiber rollout capex; Fitch EBITDA net leverage ~4.3x."
       },
-      "revenue": 2216.5
+      "revenue": 2216.5,
+      "ebitda": 585.0,
+      "reported_ebitda": 585.0,
+      "calculated_ebitda": 585.0
     },
     {
       "period": "9M26",
@@ -287,6 +290,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
       "price": null,
       "ytm": null,

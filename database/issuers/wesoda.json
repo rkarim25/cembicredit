@@ -16,7 +16,7 @@
     "model_file": "WE_Soda_Investments_Holding_plc_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-8124-b897-e7f40fe2a2fd",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/WE_Soda_Investments_Holding_plc_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from WE Soda FY24/FY25 Investor Disclosures, Genesis Alkali Proforma & 2026 Guidance; quotes await [BBG]"
@@ -26,25 +26,27 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "WE Soda FY24 Restricted Group Preliminary/Audited Filings, read 27-Nov-26",
+      "source": "WE Soda FY24 Restricted Group Preliminary/Audited Filings, read 27-Nov-26; WE Soda Ltd FY2024 Annual Results (wesoda.com) \u2014 Restricted Group Netback Revenue",
       "ebitda": 500.0,
       "observations": {
         "notes": "FY24 Restricted Group sales volume ~5.1m mt, Adjusted EBITDA ~$495-$505m."
       },
-      "calculated_ebitda": 500.0
+      "calculated_ebitda": 500.0,
+      "revenue": 925.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "WE Soda FY25 Proforma & Restricted Group Results, read 27-Nov-26",
+      "source": "WE Soda FY25 Proforma & Restricted Group Results, read 27-Nov-26; WE Soda Ltd FY2025 Annual Results (wesoda.com) \u2014 Restricted Group Netback Revenue",
       "ebitda": 710.0,
       "net_debt": 2250.0,
       "net_leverage": 3.3,
       "observations": {
         "notes": "FY25 Restricted Group Adj EBITDA ~$505-$515m; Proforma Consolidated (incl. Genesis Alkali US acquisition) ~$705-$715m, Consolidated Net Debt ~$2.2-$2.3bn, Net Leverage ~3.3x."
       },
-      "calculated_ebitda": 710.0
+      "calculated_ebitda": 710.0,
+      "revenue": 918.0
     },
     {
       "period": "H126",
@@ -66,6 +68,16 @@
         "notes": "FY26 guidance: Consolidated Adj EBITDA ~$540m (Restricted Group ~$410m) on cyclical soda ash trough pricing; projected YE26 Net Leverage ~4.4x Consolidated (~4.2x Restricted Group); liquidity $400m-$700m+ with EBRD & bridge facilities."
       },
       "calculated_ebitda": 540.0
+    },
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "WE Soda Ltd FY2024 Annual Results comparative FY2023 (wesoda.com) \u2014 Netback Revenue & Adjusted EBITDA",
+      "revenue": 1258.0,
+      "ebitda": 751.0,
+      "reported_ebitda": 751.0,
+      "calculated_ebitda": 751.0
     }
   ],
   "capital_structure_tranches": [
@@ -319,6 +331,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB- / B+ (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB- / B+ (Fitch / S&P)",
       "price": null,
       "ytm": null,

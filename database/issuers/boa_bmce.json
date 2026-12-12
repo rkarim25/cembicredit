@@ -16,7 +16,7 @@
     "model_file": "Bank_of_Africa_BMCE_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-81c3-bba6-f845c94aaf6a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_of_Africa_BMCE_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "MAD",
     "provenance": "Bank of Africa FY25 Audited CSE Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]"
@@ -26,10 +26,11 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "MAD",
-      "source": "Bank of Africa FY24/FY25 Comparatives",
+      "source": "Bank of Africa FY24/FY25 Comparatives; Bank of Africa - BMCE Group FY24 Integrated Annual Report (IR / AMMC)",
       "assets": 423600.0,
       "net_profit": 3420.0,
-      "observations": "FY24 assets ~MAD 423.6bn, group share PAT ~MAD 3.42bn."
+      "observations": "FY24 assets ~MAD 423.6bn, group share PAT ~MAD 3.42bn.",
+      "car_pct": 12.6
     },
     {
       "period": "2025A",
@@ -41,15 +42,25 @@
       "deposits": 275000.0,
       "equity": 32000.0,
       "net_profit": 3800.0,
-      "observations": "FY25 assets MAD 438bn (+3.4%), customer loans MAD 233bn (+5%), deposits MAD 275bn (+7%), NBI MAD 20.3bn (+9%), Group Share PAT MAD 3.8bn (+11%), equity MAD 32bn, NPL coverage 69.5%."
+      "observations": {
+        "notes": "FY25 assets MAD 438bn, customer loans MAD 233bn, deposits MAD 275bn, equity MAD 32bn, PAT MAD 3.8bn (+11% YoY); AMMC consolidated Tier 1 11.0%, total solvency CAR 12.6%."
+      },
+      "car_pct": 12.6,
+      "cet1_pct": 11.0
     },
     {
       "period": "H126",
       "is_audited": false,
       "currency": "MAD",
       "source": "Bank of Africa H1 2026 Interim Disclosures",
-      "loans": 157000.0,
-      "observations": "H126 parent BOA S.A. NBI MAD 5.3bn (-3% vs high H125 market-ops base); BOA S.A. customer loans +5.6% to MAD 157bn."
+      "loans": 243000.0,
+      "observations": {
+        "notes": "H126 assets MAD 460bn (+6%), customer loans MAD 243bn (+4%), deposits MAD 286bn (+4%), Group-share PAT MAD 2.5bn (+10% YoY), equity MAD 33.7bn."
+      },
+      "assets": 460000.0,
+      "deposits": 286000.0,
+      "equity": 33700.0,
+      "net_profit": 2500.0
     }
   ],
   "capital_structure_tranches": [
@@ -93,7 +104,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Diversified Moroccan & Pan-African Bank (41% Sub-Saharan PAT)",
       "target_price": null,
@@ -118,6 +129,7 @@
       "ownership_governance": "Listed on Casablanca Stock Exchange; anchored by O Capital Group (Benjelloun) & Moroccan institutions."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added AMMC Tier 1 (11.0%) & total solvency CAR (12.6%) plus full H126 consolidated results (MAD 460bn assets, MAD 286bn deposits, MAD 2.5bn PAT).",
       "FY25 & H126 CSE Filings: FY25 assets MAD 438bn, Group PAT +11% to MAD 3.8bn, NPL cov 69.5%; H126 BOA S.A. loans +5.6% to MAD 157bn.",
       "H126 parent BOA S.A. NBI MAD 5.3bn (-3% vs high H125 market-ops base); BOA S.A. customer loans +5.6% to MAD 157bn.",
       "2025A: FY25 assets MAD 438bn (+3.4%), customer loans MAD 233bn (+5%), deposits MAD 275bn (+7%), NBI MAD 20.3bn (+9%), Group Share PAT MAD 3.8bn (+11%), equity MAD 32bn, NPL coverage 69.5%."
@@ -249,6 +261,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
       "price": null,
       "ytm": null,

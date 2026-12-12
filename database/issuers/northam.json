@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "id": "northam",
+    "name": "Northam Platinum Holdings Limited",
+    "ticker": "NPH",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Metals & Mining",
+    "type": "corp",
+    "rating": "AA(ZA) Stable (GCR Ratings)",
+    "tier": "BB",
+    "benchmark_bond": "Northam R15.0bn DMTN Programme (NHM027/028/029 due 2028-2030)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Northam_Platinum_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-81dd-9f7b-d3aa1262514d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Northam_Platinum_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "ZAR",
+    "provenance": "Northam Platinum FY25 & FY26 Audited Annual Results (YE 30-Jun, JSE / northam.co.za), read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "FY25",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Northam Platinum FY2025 Audited Annual Financial Statements (YE 30-Jun-25, JSE), read 12-Dec-26",
+      "revenue": 32901.2,
+      "calculated_ebitda": 4917.6,
+      "reported_ebitda": 4917.6,
+      "ebitda": 4917.6,
+      "ebitda_margin_pct": 14.95,
+      "net_profit": 1488.8,
+      "cash": 6918.6,
+      "gross_debt": 12055.8,
+      "net_debt": 5137.2,
+      "net_leverage": 1.04,
+      "observations": {
+        "notes": "FY25 (YE 30-Jun-25) revenue ZAR 32,901.2m, EBITDA ZAR 4,917.6m (14.9% margin), operating profit ZAR 3,593.5m, PAT ZAR 1,488.8m, cash ZAR 6,918.6m, net debt ZAR 5,137.2m (1.04x)."
+      }
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Northam Platinum FY2026 Audited Annual Financial Statements (YE 30-Jun-26, JSE / northam.co.za), read 12-Dec-26",
+      "revenue": 53998.6,
+      "calculated_ebitda": 16674.0,
+      "reported_ebitda": 16674.0,
+      "ebitda": 16674.0,
+      "ebitda_margin_pct": 30.88,
+      "net_profit": 13883.1,
+      "cash": 13669.4,
+      "gross_debt": 10966.5,
+      "net_debt": -2702.9,
+      "net_leverage": -0.16,
+      "observations": {
+        "notes": "FY26 (YE 30-Jun-26) revenue surged +64.1% to ZAR 53,998.6m, EBITDA surged +239.1% to ZAR 16,674.0m (30.9% margin), PAT ZAR 13,883.1m; shifted to ZAR 2,702.9m net cash (cash ZAR 13,669.4m vs gross debt ZAR 10,966.5m)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Northam R15.0bn JSE DMTN Senior Unsecured Notes (NHM027/028/029/021)",
+      "instrument_type": "Senior Unsecured Domestic MTN (ZAR)",
+      "currency": "ZAR",
+      "amount_issued_usd_m": 620.0,
+      "amount_outstanding_usd_m": 620.0,
+      "coupon": "JIBAR + margin / Fixed",
+      "maturity": "2028-2030",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "Staggered maturities across NHM027 (Jun-28), NHM028 (Jun-29), NHM029 (Jun-30), and FRNs; FY26 total gross debt ZAR 10,966.5m (~$620m eq)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null,
+    "total_outstanding_usd_m": 620.0,
+    "source": "Northam FY26 Audited FS (Gross debt ZAR 10.97bn vs Cash ZAR 13.67bn = ZAR 2.70bn net cash; DMTN notes staggered 2028-2030)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "South African Companies Act / JSE DMTN Programme",
+    "thesis": "Low-cost mechanized South African PGM producer (Booysendal, Zondereinde, Eland) that swung to ZAR 2.70bn net cash at YE FY26 (cash ZAR 13.67bn vs gross debt ZAR 10.97bn) on a +239% EBITDA surge to ZAR 16.67bn, supporting GCR's AA(ZA) Stable upgrade."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "RCF and DMTN net debt/EBITDA ceiling <=2.5x (actual -0.16x net cash at FY26).",
+    "interest_coverage_ratio": "Standard EBITDA / net interest cover >=4.0x.",
+    "change_of_control_put": "JSE DMTN standard CoC event-of-default / put.",
+    "cross_default_threshold": "Standard DMTN cross-default.",
+    "data_quality": "Filings-Backed (Northam FY25 & FY26 Audited Annual Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Northam R15bn DMTN Programme & ZAR Cash Buffer",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 770.0,
+    "source": "Northam FY26 Audited FS (Cash ZAR 13,669.4m / ~$770m eq on balance sheet)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Net Cash Balance Sheet & Mechanized PGM Production",
+      "previous_target": "FY25 net debt ZAR 5,137.2m (1.04x)",
+      "management_target": "FY26 swung to ZAR 2,702.9m net cash as EBITDA tripled to ZAR 16,674m; GCR upgraded to AA(ZA) Stable",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "Net cash cushion eliminates refinancing risk on 2028-2030 DMTN notes."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Overweight / Net-Cash South African PGM Peer (GCR AA(ZA))",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Tier-1 mechanized South African PGM producer (Booysendal, Zondereinde, Eland) with superior cost positioning vs Sibanye/Implats. FY26 revenue jumped 64% to ZAR 54.0bn and EBITDA surged 239% to ZAR 16.67bn, eliminating ZAR 5.14bn net debt to close FY26 with ZAR 2.70bn net cash (ZAR 13.67bn cash vs ZAR 10.97bn DMTN/bank debt)."
+    },
+    "positives": [
+      "Fortress balance sheet: ZAR 2.70bn net cash at YE FY26 (up from ZAR 5.14bn net debt in FY25), earning GCR AA(ZA) Stable upgrade.",
+      "Lower-quartile cost curve anchored by mechanized Booysendal UG2 mine and modern smelter/refinery complex.",
+      "Staggered 2028-2030 DMTN maturities (NHM027/028/029) fully covered 1.25x by ZAR 13.67bn gross cash."
+    ],
+    "negatives": [
+      "High cyclical sensitivity to ZAR PGM basket prices (platinum, palladium, rhodium) and USD/ZAR strength.",
+      "South African Eskom grid reliability, above-CPI wage/power inflation, and deep-level Zondereinde capex."
+    ],
+    "background": {
+      "business_overview": "Integrated primary PGM producer operating Zondereinde, Booysendal, and Eland mines plus metallurgical facilities in South Africa.",
+      "asset_perimeter": "Northam Platinum Holdings Ltd and operating subsidiary Northam Platinum Ltd (DMTN issuer).",
+      "ownership_governance": "JSE-listed (NPH); broad institutional ownership."
+    },
+    "recent_drivers": [
+      "FY26 Audited Results (YE 30-Jun-26): Revenue ZAR 53,998.6m (+64.1% YoY), EBITDA ZAR 16,674.0m (+239.1%, 30.9% margin), PAT ZAR 13,883.1m, net cash ZAR 2,702.9m.",
+      "GCR Upgrade: Upgraded national scale ratings to AA(ZA) / A1+(ZA) Stable on net-ungeared balance sheet and PGM rebound.",
+      "FY25 Audited Baseline: Revenue ZAR 32,901.2m, EBITDA ZAR 4,917.6m, cash ZAR 6,918.6m, net debt ZAR 5,137.2m (1.04x)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "H1 FY27 (6M ended 31-Dec-26) Interim Financial Results",
+        "impact": "Verifies PGM basket cash generation, dividend payout vs net cash retention, and Eland ramp-up."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "DMTN Programme Refinancing / Early Redemption Watch",
+        "impact": "Potential opportunistic buyback or roll of near-dated FRNs given ZAR 13.67bn cash surplus."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "With ZAR 2.70bn net cash at YE FY26, will management retire higher-cost DMTN notes early or distribute excess cash via dividends/buybacks?",
+        "focus_area": "Capital Allocation",
+        "relevance": "Determines whether net cash cushion stays above zero through the next PGM cycle.",
+        "conviction_trigger": "Formal commitment to keep gross debt <=ZAR 12bn and net cash/leverage <=0.5x."
+      },
+      {
+        "question": "What are FY27 unit cash cost inflation and Eland mine steady-state production targets?",
+        "focus_area": "Cost Curve & Volumes",
+        "relevance": "Tests resilience if rhodium/palladium spot prices soften.",
+        "conviction_trigger": "Eland ramp keeping group all-in sustaining costs in lowest quartile."
+      },
+      {
+        "question": "Is Northam considering USD Eurobond diversification or remaining solely in the domestic JSE DMTN market?",
+        "focus_area": "Funding Strategy",
+        "relevance": "Assesses potential offshore CEMBI supply vs Sibanye/AngloGold.",
+        "conviction_trigger": "Clear funding plan aligned with ZAR capex."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Initial CEMBI Issuer Build \u2014 Northam Platinum Holdings Ltd (NPH)",
+      "source": "Northam FY25/FY26 Audited Annual Reports & GCR Ratings",
+      "status": "Archived / Previous Note Run",
+      "summary": "Onboarded Northam Platinum with audited FY25-FY26 ZAR financials and R15bn DMTN programme.",
+      "details": "FY26 revenue ZAR 53,998.6m, EBITDA ZAR 16,674.0m, net cash ZAR 2,702.9m (cash ZAR 13.67bn vs debt ZAR 10.97bn)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "AA(ZA) Stable (GCR Ratings)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -4,14 +4,14 @@ _Page created 24-Nov-26 from `database/issuers/dbk.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  | 9.0 |
-| 2025A |  |  |  |  | 6.0 |
+| 2024A |  |  | 14.0 | 17.6 | 9.0 |
+| 2025A |  |  | 11.9 | 14.4 | 6.0 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=dbk) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/dbk.json)
 <!-- auto-data-end -->

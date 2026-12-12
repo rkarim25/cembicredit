@@ -16,7 +16,7 @@
     "model_file": "Halyk_Bank_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8168-94d7-c577967683b6",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Halyk_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "provenance": "financials rebuilt 26-Nov-26 from Halyk Bank FY24/FY25 Audited & 9M 2026 IFRS Statements",
     "financials_currency": "KZT"
@@ -26,7 +26,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "Halyk Bank FY2024 Audited IFRS Statements (KASE/LSE), read 26-Nov-26",
+      "source": "Halyk Bank FY2024 Audited IFRS Statements (KASE/LSE), read 26-Nov-26; JSC Halyk Bank FY2024 Audited Consolidated IFRS Financial Statements (KASE / LSE)",
       "assets": 18500000.0,
       "net_profit": 921000.0,
       "observations": {
@@ -35,19 +35,22 @@
       "loans": 11500000.0,
       "deposits": 12990000.0,
       "tier1_pct": 18.9,
-      "car_pct": 23.5
+      "car_pct": 23.5,
+      "cet1_pct": 18.8
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "Halyk Bank FY2025 Audited IFRS Statements (KASE/LSE), read 26-Nov-26",
+      "source": "Halyk Bank FY2025 Audited IFRS Statements (KASE/LSE), read 26-Nov-26; JSC Halyk Bank FY2025 Audited Consolidated IFRS Financial Statements (KASE / LSE)",
       "assets": 20908500.0,
       "net_profit": 1058400.0,
       "observations": {
         "notes": "FY25 IFRS net profit KZT 1,058.4bn (+14.9% YoY), total assets KZT 20,908.5bn (+12.7% YoY)."
       },
-      "tier1_pct": 18.9
+      "tier1_pct": 18.9,
+      "loans": 13714721.0,
+      "deposits": 14338804.0
     },
     {
       "period": "9M26",
@@ -1116,6 +1119,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa1 / BBB-",
+      "price": 99.0,
+      "ytm": 6.2,
+      "spread_bp": 215,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Baa1 / BBB-",
       "price": 99.0,
       "ytm": 6.2,

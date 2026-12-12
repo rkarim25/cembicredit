@@ -59,17 +59,17 @@
       "definition": "official annual series (filled automatically; a run's sourced point replaces it)"
     },
     "policy_rate_pct": {
-      "value": 4.25,
-      "period": "2026-10",
+      "value": 4.5,
+      "period": "2026-11",
       "source": "BIS",
-      "asof": "30-Nov-26",
+      "asof": "07-Dec-26",
       "definition": "BIS WS_CBPOL monthly series (auto-filled; a run's sourced point replaces it)"
     },
     "cpi_latest_yoy_pct": {
       "value": 4.0636,
       "period": "2026-08",
       "source": "IMF CPI database",
-      "asof": "30-Nov-26",
+      "asof": "07-Dec-26",
       "definition": "IMF CPI database, all items, y/y % change, monthly (auto-filled; a run's sourced point replaces it unless older)"
     },
     "current_account_4q_usd_bn": {
@@ -648,15 +648,15 @@
     }
   },
   "series_official_sources": {
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "unemployment_pct": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 30-Nov-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "unemployment_pct": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 07-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "gross_reserves_usd_bn": "World Bank WDI (API)",
     "external_debt_stock_usd_bn": "World Bank WDI (API)",
     "external_debt_pct_gni": "World Bank WDI (API)",
@@ -672,7 +672,7 @@
     "gov_revenue_pct_gdp_wb": "World Bank WDI (API)"
   },
   "derived": {
-    "ex_ante_real_rate_pct": 0.19,
+    "ex_ante_real_rate_pct": 0.44,
     "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
     "reer_z_10y": 1.47,
     "reer_z_10y_note": "latest 2026-10 vs trailing 120-month mean (BIS real broad EER)",
@@ -826,7 +826,8 @@
       "2026-07": 4.25,
       "2026-08": 4.25,
       "2026-09": 4.25,
-      "2026-10": 4.25
+      "2026-10": 4.25,
+      "2026-11": 4.5
     },
     "fx_per_usd": {
       "2015-01": 3.00575,
@@ -970,7 +971,8 @@
       "2026-07": 3.4,
       "2026-08": 3.3638421052632,
       "2026-09": 3.3809210526316,
-      "2026-10": 3.4424047619048
+      "2026-10": 3.4424047619048,
+      "2026-11": 3.439775
     },
     "reer_broad_real": {
       "2015-01": 99.33,

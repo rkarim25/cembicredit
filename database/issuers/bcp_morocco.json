@@ -16,7 +16,7 @@
     "model_file": "BCP_Morocco_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-8187-9109-f0f8b2bc3fb7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BCP_Morocco_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "MAD",
     "provenance": "BCP Group FY25 Audited Casablanca Report & H1 2026 Filings, read 2026-11-30; quotes await [BBG]"
@@ -26,20 +26,28 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "MAD",
-      "source": "BCP FY24 Audited Casablanca Annual Report",
+      "source": "BCP FY24 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY24 Consolidated Financial Statements (AMMC / Groupe BCP)",
       "deposits": 388900.0,
       "net_profit": 4950.0,
-      "observations": "FY24 deposits ~MAD 388.9bn; net profit ~MAD 4.95bn."
+      "observations": "FY24 deposits ~MAD 388.9bn; net profit ~MAD 4.95bn.",
+      "assets": 542280.0,
+      "loans": 287200.0,
+      "car_pct": 14.26,
+      "cet1_pct": 12.13
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "MAD",
-      "source": "BCP FY25 Audited Casablanca Annual Report",
+      "source": "BCP FY25 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY25 Consolidated Financial Results (AMMC / Groupe BCP)",
       "deposits": 411900.0,
       "revenue": 27000.0,
       "net_profit": 5600.0,
-      "observations": "FY25 NBI MAD 27.0bn (+5.4% YoY, $2.7bn); net profit MAD 5.6bn (+13.2% YoY, cost of risk -13.5%); deposits MAD 411.9bn (~24% Moroccan market share)."
+      "observations": "FY25 NBI MAD 27.0bn (+5.4% YoY, $2.7bn); net profit MAD 5.6bn (+13.2% YoY, cost of risk -13.5%); deposits MAD 411.9bn (~24% Moroccan market share).",
+      "assets": 572100.0,
+      "loans": 329900.0,
+      "car_pct": 13.68,
+      "cet1_pct": 11.76
     },
     {
       "period": "H126",
@@ -272,6 +280,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
       "price": null,
       "ytm": null,

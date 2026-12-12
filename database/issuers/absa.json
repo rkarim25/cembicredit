@@ -16,7 +16,7 @@
     "model_file": "Absa_Group_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Absa_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "ZAR",
     "provenance": "financials built 22-Nov-26 from Absa Group FY2025 audited results and H1 2026 interim filings; quotes await [BBG] capture"
@@ -26,7 +26,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "Absa Group FY2025 Audited Financial Results, read 22-Nov-26",
+      "source": "Absa Group FY2025 Audited Financial Results, read 22-Nov-26; Absa Group Consolidated Financial Results for the year ended 31-Dec-2025, Absa Group Ltd (absa.africa), Mar-2026",
       "assets": 2200000.0,
       "total_income": 115700.0,
       "net_profit": 24800.0,
@@ -34,7 +34,9 @@
       "cet1_pct": 12.7,
       "observations": {
         "notes": "FY25 headline earnings R24.8bn (+12% YoY), revenue R115.7bn (+5% YoY), assets ~R2.2tn, normalized ROE 15.0%, CLR improved to 88bp (vs 103bp FY24), CET1 12.7%."
-      }
+      },
+      "deposits": 1441246.0,
+      "loans": 1354000.0
     },
     {
       "period": "H126",
@@ -369,6 +371,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba2 / BB- / AAA(zaf)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba2 / BB- / AAA(zaf)",
       "price": null,
       "ytm": null,

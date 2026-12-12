@@ -16,7 +16,7 @@
     "model_file": "Kuwait_Finance_House_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-812c-8818-fec07f5fdb60",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kuwait_Finance_House_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "provenance": "financials rebuilt 25-Nov-26 from KFH FY2025 Audited & 9M 2026 Interim Financial Statements (Boursa Kuwait / IR, Nov-26)",
     "financials_currency": "KWD"
@@ -34,7 +34,8 @@
       "car_pct": 19.8,
       "observations": {
         "notes": "FY25 assets KWD 42.8bn (~$139bn), financing portfolio KWD 21.8bn, NFI KWD 1.28bn, NPAT KWD 632.1m (+5% YoY), CAR 19.8%."
-      }
+      },
+      "deposits": 21000.0
     },
     {
       "period": "9M26",
@@ -1109,6 +1110,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A2 / A",
+      "price": 99.2,
+      "ytm": 5.2,
+      "spread_bp": 115,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A2 / A",
       "price": 99.2,
       "ytm": 5.2,

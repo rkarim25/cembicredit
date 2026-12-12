@@ -4,14 +4,14 @@ _Page created 24-Nov-26 from `database/issuers/mubadala.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |  |
-| 2025A |  |  |  |  |  |  |
+| 2024A | 39528.0 | 11290.0 |  |  |  |  |
+| 2025A | 50935.0 | 14280.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mubadala) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mubadala.json)

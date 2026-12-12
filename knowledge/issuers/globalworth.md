@@ -4,13 +4,13 @@ _Page created 02-Dec-26 from `database/issuers/globalworth.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- Stable (Fitch) / BB Stable (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 238.3 |  |  |  |  |  |
+| 2024A | 238.3 | 126.2 |  |  |  |  |
 | 2025A | 236.3 | 137.0 |  | 968.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 

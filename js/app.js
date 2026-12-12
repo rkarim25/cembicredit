@@ -289,9 +289,11 @@
     attachResizeSync();
 
     const newsBadge = document.getElementById("nav-news-badge");
+    const newsLink = document.getElementById("nav-news-link");
     if (newsBadge) {
       const cnt = Array.isArray(window.CREDIT_NEWS_DATA) ? window.CREDIT_NEWS_DATA.length : 0;
       newsBadge.textContent = cnt + " sourced";
+      if (newsLink) newsLink.style.display = cnt > 0 ? "inline-flex" : "none";
     }
 
     document.getElementById("search-input")?.addEventListener("input", () => filterAndRender("replace"));
@@ -1681,7 +1683,7 @@
 
     sectorSel.addEventListener("change", renderTrendChart);
     metricSel.addEventListener("change", renderTrendChart);
-    window.setTrendMode("mkt");
+    window.setTrendMode("fin");
   }
 
   function renderTrendChart() {
@@ -1695,6 +1697,13 @@
     const peers = getAllIssuers().filter((i) => i.metadata && i.metadata.sector === sec);
     const colors = ["#0071e3", "#15803d", "#b45309", "#dc2626", "#7c3aed", "#0284c7", "#ea580c", "#0f766e", "#be123c", "#6d28d9"];
 
+    const fmtLabel = (m) => {
+      const n = (m && m.name) || "";
+      const t = (m && m.ticker) || "";
+      if (!t || n.toUpperCase().includes(`(${t.toUpperCase()})`)) return n || t;
+      return `${n} (${t})`;
+    };
+
     let labels = [];
     let datasets = [];
 
@@ -1706,9 +1715,11 @@
       datasets = peers.map((p, idx) => {
         const histMap = {};
         sourcedHistory(p).forEach((s) => { histMap[s.date] = s; });
+        const vals = labels.map((d) => (histMap[d] && histMap[d][metric] != null ? histMap[d][metric] : null));
+        if (!vals.some((v) => v != null)) return null;
         return {
-          label: `${p.metadata.name} (${p.metadata.ticker})`,
-          data: labels.map((d) => (histMap[d] && histMap[d][metric] != null ? histMap[d][metric] : null)),
+          label: fmtLabel(p.metadata),
+          data: vals,
           borderColor: colors[idx % colors.length],
           backgroundColor: colors[idx % colors.length] + "22",
           borderWidth: 2.5,
@@ -1718,53 +1729,79 @@
           pointHoverRadius: 7,
           meta_history: labels.map((d) => histMap[d] || {})
         };
-      });
+      }).filter(Boolean);
     } else {
       const periodSet = new Set();
       peers.forEach((p) => (p.financials_multi_year || []).forEach((f) => f && f.period && periodSet.add(f.period)));
       labels = periodSet.size ? Array.from(periodSet).sort(comparePeriodLabels) : ["2023A", "2024A", "2025A", "9M26"];
-      datasets = peers.map((p, idx) => ({
-        label: `${p.metadata.name} (${p.metadata.ticker})`,
-        data: labels.map((per) => {
+      datasets = peers.map((p, idx) => {
+        const vals = labels.map((per) => {
           const f = (p.financials_multi_year || []).find((x) => x && x.period === per);
           return f && f[metric] != null ? f[metric] : null;
-        }),
-        borderColor: colors[idx % colors.length],
-        backgroundColor: colors[idx % colors.length] + "22",
-        borderWidth: 2.5,
-        tension: 0.25,
-        fill: false,
-        pointRadius: 4,
-        pointHoverRadius: 7
-      }));
+        });
+        if (!vals.some((v) => v != null)) return null;
+        return {
+          label: fmtLabel(p.metadata),
+          data: vals,
+          borderColor: colors[idx % colors.length],
+          backgroundColor: colors[idx % colors.length] + "22",
+          borderWidth: 2.5,
+          tension: 0.25,
+          fill: false,
+          pointRadius: 4,
+          pointHoverRadius: 7
+        };
+      }).filter(Boolean);
     }
 
-    const ctx = canvas.getContext("2d");
-    if (trendChartInstance) trendChartInstance.destroy();
-    trendChartInstance = new Chart(ctx, {
-      type: "line",
-      data: { labels, datasets },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        interaction: { mode: "index", intersect: false },
-        plugins: {
-          legend: { labels: { color: "#475569", font: { size: 11 } } },
-          tooltip: {
-            backgroundColor: "#ffffff",
-            titleColor: "#0f172a",
-            bodyColor: "#334155",
-            borderColor: "#cbd5e1",
-            borderWidth: 1,
-            padding: 10
-          }
-        },
-        scales: {
-          x: { grid: { color: "rgba(0, 0, 0, 0.06)" }, ticks: { color: "#64748b" } },
-          y: { grid: { color: "rgba(0, 0, 0, 0.06)" }, ticks: { color: "#64748b" } }
+    const wrap = canvas.parentElement;
+    let emptyEl = wrap ? wrap.querySelector(".trend-empty-state") : null;
+    if (trendChartInstance) {
+      trendChartInstance.destroy();
+      trendChartInstance = null;
+    }
+
+    if (!datasets.length || !labels.length) {
+      canvas.style.display = "none";
+      if (wrap) {
+        if (!emptyEl) {
+          emptyEl = document.createElement("div");
+          emptyEl.className = "trend-empty-state";
+          emptyEl.style.cssText = "display:flex; flex-direction:column; align-items:center; justify-content:center; height:100%; text-align:center; padding:24px; color:#475569; background:#f8fafc; border:1px dashed #cbd5e1; border-radius:8px;";
+          wrap.appendChild(emptyEl);
         }
+        emptyEl.style.display = "flex";
+        emptyEl.innerHTML = `<strong style="color:#0f172a; font-size:14px; margin-bottom:6px;">No sourced ${currentTrendMode === "mkt" ? "market history snapshots" : "financial data points"} for ${F.escapeHtml(sec || "this sector")}</strong><span style="font-size:12.5px; max-width:520px;">Switch to <b>Multi-Period Financials</b> or select another sector/metric with sourced multi-period coverage.</span>`;
       }
-    });
+    } else {
+      canvas.style.display = "block";
+      if (emptyEl) emptyEl.style.display = "none";
+      const ctx = canvas.getContext("2d");
+      trendChartInstance = new Chart(ctx, {
+        type: "line",
+        data: { labels, datasets },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          plugins: {
+            legend: { labels: { color: "#475569", font: { size: 11 }, boxWidth: 10 } },
+            tooltip: {
+              backgroundColor: "#ffffff",
+              titleColor: "#0f172a",
+              bodyColor: "#334155",
+              borderColor: "#cbd5e1",
+              borderWidth: 1,
+              padding: 10
+            }
+          },
+          scales: {
+            x: { grid: { color: "rgba(0, 0, 0, 0.06)" }, ticks: { color: "#64748b" } },
+            y: { grid: { color: "rgba(0, 0, 0, 0.06)" }, ticks: { color: "#64748b" } }
+          }
+        }
+      });
+    }
 
     const notesDiv = document.getElementById("trend-sector-notes");
     if (notesDiv) {
@@ -1793,10 +1830,25 @@
     const container = document.getElementById("notes-container");
     if (!container) return;
 
+    const issuerNameById = {};
+    getAllIssuers().forEach((it) => {
+      if (it && it.metadata && it.metadata.id && it.metadata.name) {
+        issuerNameById[String(it.metadata.id).toLowerCase()] = it.metadata.name;
+      }
+    });
+    const resolveNoteIssuer = (a) => {
+      const rawName = (a.issuer_name || "").trim();
+      const rawId = (a.issuer_id || "").trim().toLowerCase();
+      if (rawId && issuerNameById[rawId]) return issuerNameById[rawId];
+      if (rawName && issuerNameById[rawName.toLowerCase()]) return issuerNameById[rawName.toLowerCase()];
+      return rawName || (rawId ? rawId.replace(/_/g, " ").replace(/\b\w/g, (c) => c.toUpperCase()) : "Issuer");
+    };
+
     const matches = getAllAnnotations().filter((a) => {
       if (src && !(a.source || "").toLowerCase().includes(src.toLowerCase())) return false;
       if (q) {
-        const txt = `${a.issuer_name || ""} ${a.sector || ""} ${a.topic || ""} ${a.note || ""}`.toLowerCase();
+        const displayName = resolveNoteIssuer(a);
+        const txt = `${displayName} ${a.issuer_name || ""} ${a.issuer_id || ""} ${a.sector || ""} ${a.topic || ""} ${a.note || ""}`.toLowerCase();
         if (!txt.includes(q)) return false;
       }
       return true;
@@ -1805,22 +1857,25 @@
     const countEl = document.getElementById("notes-count");
     if (countEl) countEl.textContent = matches.length + " annotations found";
 
-    container.innerHTML = matches.map((a) => `
+    container.innerHTML = matches.map((a) => {
+      const displayName = resolveNoteIssuer(a);
+      return `
       <div class="note-card">
         <div class="note-header">
-          <div class="note-issuer">${F.escapeHtml(a.issuer_name || a.issuer_id || "Issuer")}</div>
+          <div class="note-issuer">${F.escapeHtml(displayName)}</div>
           <span class="badge badge-sector">${F.escapeHtml(a.sector || "")}</span>
         </div>
         <div class="note-topic">${F.escapeHtml(a.topic || "")}</div>
         <div class="note-body">${F.escapeHtml(a.note || "")}</div>
         <div class="note-footer">
           <span>Source: <strong>${F.escapeHtml(a.source || "Desk")}</strong></span>
-          <button type="button" class="btn-action" data-copy-issuer="${F.escapeHtml(a.issuer_name || "")}" data-copy-topic="${F.escapeHtml(a.topic || "")}" data-copy-note="${F.escapeHtml(a.note || "")}" onclick="copyNoteMarkdown(this.dataset.copyIssuer, this.dataset.copyTopic, this.dataset.copyNote)" style="padding:3px 8px; font-size:10px;">
+          <button type="button" class="btn-action" data-copy-issuer="${F.escapeHtml(displayName)}" data-copy-topic="${F.escapeHtml(a.topic || "")}" data-copy-note="${F.escapeHtml(a.note || "")}" onclick="copyNoteMarkdown(this.dataset.copyIssuer, this.dataset.copyTopic, this.dataset.copyNote)" style="padding:3px 8px; font-size:10px;">
             📋 Copy
           </button>
         </div>
       </div>
-    `).join("");
+    `;
+    }).join("");
   }
 
   window.copyNoteMarkdown = function (issuer, topic, note) {

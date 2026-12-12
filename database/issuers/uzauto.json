@@ -16,7 +16,7 @@
     "model_file": "UzAuto_Motors_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-814c-88de-cce636a8d6db",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/UzAuto_Motors_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "UzAuto Motors FY25 Financial Statements & Fitch 'BB' Upgrade Filing, read 28-Nov-26"
@@ -26,11 +26,13 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "UzAuto Motors FY24 Audited Financial Statements (Filing), read 28-Nov-26",
+      "source": "UzAuto Motors FY24 Audited Financial Statements (Filing), read 28-Nov-26; UzAuto Motors JSC FY2024 Audited IFRS Financial Statements & Fitch Ratings Report",
       "cash": 42.8,
       "observations": {
         "notes": "FY24 unrestricted cash $42.8m ahead of 2025 operational expansion."
-      }
+      },
+      "revenue": 4200.0,
+      "gross_debt": 432.7
     },
     {
       "period": "2025A",
@@ -268,6 +270,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
       "price": null,
       "ytm": null,

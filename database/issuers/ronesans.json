@@ -16,7 +16,7 @@
     "model_file": "Ronesans_Holding_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8139-9d32-ce1ca2760c2d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ronesans_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "TRY",
     "provenance": "R\u00f6nesans FY25 Audited Disclosures, Euronext $425m Bond Tap & S&P/Fitch B+ Reviews (2026), read 2026-12-01; quotes await [BBG]"
@@ -26,12 +26,13 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "R\u00f6nesans FY24 Disclosures / S&P B+ Review",
+      "source": "R\u00f6nesans Holding FY24 Management-Proportionate Disclosures (TRY 124.3bn / EUR 3.38bn) & S&P B+ Review, read 12-Dec-26",
       "calculated_ebitda": 17900.0,
       "reported_ebitda": 17900.0,
       "ebitda": 17900.0,
       "net_leverage": 4.4,
-      "observations": "FY24 adj. EBITDA TRY 17.9bn; S&P adj. gross debt/EBITDA 4.4x; issued $350m 8.50% Oct-29 Sustainable Notes (Oct-24)."
+      "observations": "FY24 adj. EBITDA TRY 17.9bn; S&P adj. gross debt/EBITDA 4.4x; issued $350m 8.50% Oct-29 Sustainable Notes (Oct-24).",
+      "revenue": 124300.0
     },
     {
       "period": "2025A",
@@ -43,6 +44,13 @@
       "ebitda": 36300.0,
       "net_leverage": 4.4,
       "observations": "FY25 EUR revenue +22% YoY, backlog +20% YoY; adj. EBITDA ~TRY 36.3bn (~EUR 0.8bn); S&P adj. gross debt/EBITDA stable at 4.4x (inside 4.0x-6.0x threshold); tapped Oct-29 8.50% notes by $75m (Sep-25) to $425m; ~EUR 170m unspent equity commitments."
+    },
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "R\u00f6nesans Holding A.\u015e. FY2023 Audited Consolidated Financial Statements (KAP, kap.org.tr)",
+      "revenue": 82995.6
     }
   ],
   "capital_structure_tranches": [
@@ -97,7 +105,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / High-Backlog EUR-Linked Turkish EPC & Infrastructure Platform (B+)",
       "target_price": null,
@@ -122,6 +130,7 @@
       "ownership_governance": "Privately held by Il\u0131cak family (IFC minority investor in holding structure)."
     },
     "recent_drivers": [
+      "12-Dec-26 Revenue Refresh: Added FY24 management-proportionate revenue TRY 124.3bn (EUR 3.38bn) alongside S&P FY25 adj EBITDA TRY 36.3bn.",
       "FY25 & 2026 Rating Affirmations: EUR rev +22%, backlog +20%, adj. EBITDA ~EUR 0.8bn (TRY 36.3bn), S&P lev 4.4x; $425m Oct-29 notes.",
       "2025A: FY25 EUR revenue +22% YoY, backlog +20% YoY; adj. EBITDA ~TRY 36.3bn (~EUR 0.8bn); S&P adj. gross debt/EBITDA stable at 4.4x (inside 4.0x-6.0x threshold); tapped Oct-29 8.50% notes by $75m (Sep-25) to $425m; ~EUR 170m unspent equity commitments.",
       "2024A: FY24 adj. EBITDA TRY 17.9bn; S&P adj. gross debt/EBITDA 4.4x; issued $350m 8.50% Oct-29 Sustainable Notes (Oct-24)."
@@ -253,6 +262,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B+ Stable (Fitch RR4 / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 4.4,
+      "ebitda": 17900.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "B+ Stable (Fitch RR4 / S&P)",
       "price": null,
       "ytm": null,

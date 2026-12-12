@@ -16,7 +16,7 @@
     "model_file": "National_Bank_of_Bahrain_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-810f-9f4c-db09d37e36ee",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/National_Bank_of_Bahrain_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "BHD",
     "provenance": "NBB FY25 Audited Bahrain Bourse Annual Report & H1 2026 Filings, read 2026-12-01; quotes await [BBG]"
@@ -26,19 +26,31 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "BHD",
-      "source": "NBB FY24/FY25 Bahrain Bourse Comparatives",
+      "source": "NBB FY24/FY25 Bahrain Bourse Comparatives; National Bank of Bahrain (NBB) FY2024/FY2025 Audited Annual Report & Basel III Disclosures (Bahrain Bourse)",
       "assets": 5505.0,
       "net_profit": 81.8,
-      "observations": "FY24 assets ~BHD 5.51bn, attrib. net profit ~BHD 81.8m."
+      "observations": {
+        "notes": "FY24 assets BHD 5,505m, PAT BHD 81.8m, Basel III CAR 21.5%, Tier 1/CET1 20.4%."
+      },
+      "car_pct": 21.5,
+      "cet1_pct": 20.4,
+      "loans": 3020.0,
+      "deposits": 3744.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "BHD",
-      "source": "NBB FY25 Audited Bahrain Bourse Annual Report",
+      "source": "NBB FY25 Audited Bahrain Bourse Annual Report; National Bank of Bahrain (NBB) FY2025 Audited Annual Report & Basel III Disclosures (Bahrain Bourse)",
       "assets": 6276.0,
       "net_profit": 85.1,
-      "observations": "FY25 record attrib. net profit BHD 85.1m ($225.7m, +4% YoY); total assets +14% YoY to BHD 6.276bn ($16.6bn+); 35% cash dividend."
+      "observations": {
+        "notes": "FY25 assets BHD 6,276m, PAT BHD 85.1m, Basel III CAR 20.5%, Tier 1/CET1 19.6%."
+      },
+      "car_pct": 20.5,
+      "cet1_pct": 19.6,
+      "loans": 3186.0,
+      "deposits": 3966.0
     },
     {
       "period": "H126",
@@ -47,6 +59,19 @@
       "source": "NBB H1 2026 Bahrain Bourse Interim Results",
       "net_profit": 43.1,
       "observations": "H126 attrib. net profit BHD 43.1m (Q226 core PAT +16% YoY to BHD 22.5m; H125 included BHD 7.7m one-off real estate gain)."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "BHD",
+      "source": "National Bank of Bahrain 9M 2026 Interim Results (Bahrain Bourse), read 12-Dec-26",
+      "assets": 6100.0,
+      "loans": 3400.0,
+      "deposits": 5000.0,
+      "net_profit": 60.1,
+      "observations": {
+        "notes": "9M26 assets ~BHD 6.10bn, loans ~BHD 3.40bn (+7% YTD), deposits ~BHD 5.00bn (+10% YTD), attributable PAT BHD 60.1m."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -90,7 +115,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Bahrain Flagship Domestic Bank Anchored by Mumtalakat",
       "target_price": null,
@@ -115,6 +140,8 @@
       "ownership_governance": "Listed on Bahrain Bourse; Bahrain Mumtalakat Holding Company (~44%+) & SIO anchor ownership."
     },
     "recent_drivers": [
+      "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 Basel III CAR (21.5% -> 20.5%) & CET1 (20.4% -> 19.6%) plus 9M26 Bahrain Bourse results (BHD 3.4bn loans / BHD 5.0bn deposits / BHD 60.1m PAT).",
       "H1 2026 Bahrain Bourse Filing: Q226 core net profit +16% YoY to BHD 22.5m (H126 PAT BHD 43.1m excl. H125 BHD 7.7m property gain).",
       "H126 attrib. net profit BHD 43.1m (Q226 core PAT +16% YoY to BHD 22.5m; H125 included BHD 7.7m one-off real estate gain).",
       "2025A: FY25 record attrib. net profit BHD 85.1m ($225.7m, +4% YoY); total assets +14% YoY to BHD 6.276bn ($16.6bn+); 35% cash dividend."
@@ -246,6 +273,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
       "price": null,
       "ytm": null,

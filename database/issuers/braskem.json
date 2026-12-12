@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -793,6 +793,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "braskem",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec."
+    },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
@@ -1767,10 +1774,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1796,6 +1816,8 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "11-Dec-26 SDNY Ch.15 Docket: Recognition remains unopposed for 5 Braskem debtors while 2041 bondholders (Bracebridge/FFI/FYI/Olifant) contest Braskem America Finance; Judge Wiles's ruling remains pending following Dec 8 & Dec 11 court sessions.",
+      "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec.",
       "08-Dec-26 Catalyst: SDNY Chapter 15 recognition hearing (Case 26-11522) alongside 20-business-day Brazil court extension to file definitive $4.9bn rescue docs ($1.3bn Petrobras/IG4 rights, $3.6bn D2E, 10.5% 2031+ takeback debt).",
       "08-Dec-26 Court Catalyst: SDNY Ch.15 recognition hearing (Case 26-11522) with dissenting funds opposing Braskem America Finance recognition; Sao Paulo 120-day EJ stay remains active.",
       "Dec-26 Court Calendar: NY Chapter 15 (Case No. 26-11522, Judge Wiles) critical recognition hearing set for 08-Dec-26 with dissenting funds opposing recognition for Braskem America Finance; S\u00e3o Paulo court keeps 120-day extrajudicial stay in force.",
@@ -1805,6 +1827,11 @@
       "Nov 2026 \u2014 Escalated Restructuring Proposal Introduces Principal Haircut & $2bn Priority Financing: Late-Nov-26 restructuring updates in Braskem's ~$11bn out-of-court workout introduced the prospect of partial principal write-offs alongside ~$2bn priority/DIP financing, sharpening recovery downside for senior unsecured bondholders."
     ],
     "catalysts": [
+      {
+        "date": "2026-12-18",
+        "event": "SDNY Chapter 15 Ruling & Brazil RJ Extension Window",
+        "impact": "Determines cross-border binding scope over 2041 notes and Braskem America Finance Co."
+      },
       {
         "date": "Late Nov 2026",
         "event": "Extrajudicial Restructuring (EJ) Creditor Threshold Deadline",
@@ -1858,6 +1885,22 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "11-Dec-26 SDNY Chapter 15 Recognition Status Update",
+      "source": "SDNY Docket Case No. 26-11522 / ElevenFlo (11-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Judge Wiles's formal recognition order pending post Dec-8/11 hearings; America Finance remains sole contested entity.",
+      "details": "Braskem submitted revised proposed order seeking recognition for all 6 debtors and denial of 2041 funds' objection."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "SDNY Chapter 15 Recognition Hearings (07-08 Dec 2026)",
+      "source": "US Bankruptcy Court SDNY / Press (08-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Main SDNY Chapter 15 recognition hearing held 08-Dec-26 after 07-Dec pretrial conference; Braskem America Finance Co. contested by 2041 noteholders.",
+      "details": "Following Braskem's $10.9bn out-of-court agreement in principle ($2.25bn rights / $1.3bn Petrobras backstop / up to $3.6bn D2E / 10.5% 2031+ takeback debt), Judge Wiles held Chapter 15 hearings on 07-08 Dec 2026. Recognition for Braskem S.A. & Dutch entities was largely unopposed, whereas Bracebridge/2041 noteholders contested recognition for Braskem America Finance Co., extending court scheduling into mid-December."
+    },
     {
       "date": "2026-12-07",
       "title": "Dec-26 Restructuring Watch: 08-Dec SDNY Ch.15 Hearing & 20-Day Brazil RJ Filing Extension",

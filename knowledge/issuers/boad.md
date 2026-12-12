@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/boad.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
-| 2025A |  |  |  |  |  |
+| 2024A |  |  |  | 30.7 |  |
+| 2025A |  |  |  | 28.3 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=boad) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/boad.json)
 <!-- auto-data-end -->

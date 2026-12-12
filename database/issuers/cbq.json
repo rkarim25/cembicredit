@@ -16,7 +16,7 @@
     "model_file": "CBQ_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81cc-a085-e463c8621fd7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CBQ_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "QAR",
     "provenance": "financials built 26-Nov-26 from Commercial Bank of Qatar FY24/FY25 Audited & 9M 2026 QSE Statements; quotes await [BBG]",
@@ -28,18 +28,20 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "QAR",
-      "source": "CBQ FY2024 Audited QSE Financial Statements, read 26-Nov-26",
+      "source": "CBQ FY2024 Audited QSE Financial Statements, read 26-Nov-26; Commercial Bank of Qatar (CBQ) FY2024 Audited Consolidated Financial Statements (QSE / cbq.com.qa)",
       "assets": 165700.0,
       "net_profit": 3032.1,
       "observations": {
         "notes": "FY24 assets QAR 165.7bn, PBT QAR 3,032.1m."
-      }
+      },
+      "loans": 91500.0,
+      "deposits": 77000.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "QAR",
-      "source": "CBQ FY2025 Audited QSE Financial Statements, read 26-Nov-26",
+      "source": "CBQ FY2025 Audited QSE Financial Statements, read 26-Nov-26; Commercial Bank of Qatar (CBQ) FY2025 Audited Consolidated Financial Statements (QSE / cbq.com.qa)",
       "assets": 192900.0,
       "net_profit": 2204.9,
       "cet1_pct": 12.3,
@@ -47,7 +49,9 @@
       "npl_pct": 5.7,
       "observations": {
         "notes": "FY25 assets QAR 192.9bn (+16.4% YoY), NPAT QAR 2,204.9m (after Pillar Two tax & Alternatif Bank IAS 29), CET1 12.3%, CAR 17.6%."
-      }
+      },
+      "loans": 96100.0,
+      "deposits": 89400.0
     },
     {
       "period": "9M26",
@@ -94,7 +98,7 @@
     "source": "CBQ QSE 9M26 EMTN funding profile."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / High 18.9% CAR vs 5.8% NPL & Turkey Alternatif Bank Drag (A / A2 / A-)",
       "target_price": null,
@@ -119,6 +123,7 @@
       "ownership_governance": "QIA-linked domestic shareholders; QSE listed."
     },
     "recent_drivers": [
+      "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
       "9M26: CAR 18.9% (+100bps), CET1 12.8%, NPAT QAR 1.53bn, NPL 5.8%.",
       "2025A: FY25 assets QAR 192.9bn (+16.4% YoY), NPAT QAR 2,204.9m (after Pillar Two tax & Alternatif Bank IAS 29), CET1 12.3%, CAR 17.6%.",
       "9M26 NPAT QAR 1.53bn (QAR 1.644bn pre-Pillar Two tax), assets QAR 183.6bn (-4.4% YoY), CET1 rose to 12.8%, CAR strengthened to 18.9% (vs 17.9%), NPL 5.8% (56.9% Stage 3 coverage)."
@@ -307,6 +312,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
       "price": null,
       "ytm": null,

@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "id": "telekom_srbija",
+    "name": "Telekom Srbija a.d.",
+    "ticker": "TELSRB",
+    "country": "Serbia",
+    "region": "CEE",
+    "sector": "Telecoms",
+    "type": "corp",
+    "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+    "tier": "BB",
+    "benchmark_bond": "TELSRB $900m 7.000% Senior Notes due Oct-2029 (XS2921374273)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Telekom_Srbija_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-81aa-8511-ddd49a7e9ee5",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Telekom_Srbija_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "Telekom Srbija FY24/FY25 Annual Disclosures & EUR/USD Bond Refinancing Releases, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Telekom Srbija FY2024 Consolidated Financial Report (RSD 166.4bn @ ~117.1 RSD/EUR), read 12-Dec-26",
+      "revenue": 1421.0,
+      "ebitda": 510.0,
+      "calculated_ebitda": 510.0,
+      "net_profit": 86.2,
+      "observations": {
+        "notes": "FY24 revenue RSD 166.4bn (~EUR 1,421m), net profit RSD 10.1bn (EUR 86.2m); rating agency net leverage elevated (5.2x-7.7x) amid M&A & media capex."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Telekom Srbija FY2025 Results & Multi-Tranche EUR/USD Bond Refinancing Release, read 12-Dec-26",
+      "revenue": 2300.0,
+      "calculated_ebitda": 1300.0,
+      "reported_ebitda": 1300.0,
+      "ebitda": 1300.0,
+      "ebitda_margin_pct": 56.5,
+      "gross_debt": 2850.0,
+      "observations": {
+        "notes": "FY25 record revenue EUR 2.3bn (+28.1% YoY) and adj EBITDA EUR 1.3bn (+51.3% YoY) post-M&A consolidation; issued EUR 1.95bn eq multi-tranche EUR/USD senior notes to refinance debt without adding net leverage."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Telekom Srbija $900m 7.000% Senior Unsecured Notes due Oct-2029",
+      "instrument_type": "Senior Unsecured Eurobond (RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 900.0,
+      "amount_outstanding_usd_m": 900.0,
+      "coupon": "7.000%",
+      "maturity": "2029-10-28",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / New York Law",
+      "observation": "ISIN XS2921374273 / US87945BAA89; benchmark CEMBI CEEMEA debut issue."
+    },
+    {
+      "tranche_name": "Telekom Srbija Multi-Tranche EUR/USD Senior Notes Refinancing",
+      "instrument_type": "Senior Unsecured Notes",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 2100.0,
+      "coupon": "Fixed EUR/USD tranches",
+      "maturity": "2030-2031+",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "EUR 1.95bn equivalent multi-tranche refinancing extending debt maturities."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": 900.0,
+    "2030_plus": 2100.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 98.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 98.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Serbian Commercial Law / State-Controlled Incumbent Telecom",
+    "thesis": "State-backed Serbian & regional Balkan incumbent telecom. Rapid scale-up (FY25 revenue EUR 2.3bn, adj EBITDA EUR 1.3bn) and EUR 1.95bn eq term-out lowered near-term refinancing risk, supporting BB- Stable (S&P/Fitch) / B1 Stable (Moody's)."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Eurobond incurrence covenants & negative pledge across senior unsecured notes.",
+    "interest_coverage_ratio": "Standard high-yield fixed charge coverage tests on incremental debt.",
+    "change_of_control_put": "101% CoC put triggered if Republic of Serbia ceases to maintain controlling majority.",
+    "cross_default_threshold": "Standard cross-default across Eurobonds and syndicated bank debt.",
+    "data_quality": "Filings-Backed (Telekom Srbija FY25 Release & S&P/Fitch Ratings)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Telekom Srbija Bank & Syndicated Liquidity Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Telekom Srbija FY25 Bond Refinancing Disclosures"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Post-M&A Margin & Deleveraging",
+      "previous_target": "FY24 revenue EUR 1.42bn, elevated M&A leverage",
+      "management_target": "Targeting EUR 3bn revenue by 2029; FY25 delivered EUR 2.3bn rev (+28%) & EUR 1.3bn adj EBITDA",
+      "tracking_status": "AHEAD_OF_GUIDANCE",
+      "forecasting_impact": "EUR 1.95bn eq refinancing stabilized maturity ladder and secured S&P/Fitch BB- Stable ratings."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / State-Backed High-Margin Balkan Telecom (BB-/B1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Serbian state-owned incumbent telecom & pay-TV operator. FY25 revenue jumped 28.1% to EUR 2.3bn with EUR 1.3bn adj EBITDA (+51.3%) following regional media/telecom acquisitions, while a EUR 1.95bn eq multi-tranche bond refinancing termed out maturities."
+    },
+    "positives": [
+      "Dominant domestic market position in Serbia with regional footprint across Bosnia, Montenegro, and diaspora markets.",
+      "Strong FY25 operational inflection: revenue EUR 2.3bn (+28.1% YoY), adj EBITDA EUR 1.3bn (+51.3% YoY).",
+      "Proactive EUR 1.95bn eq international bond refinancing eliminated near-term bank maturity wall (S&P/Fitch BB- Stable).",
+      "Implicit Serbian sovereign support as state-controlled critical communications infrastructure."
+    ],
+    "negatives": [
+      "Aggressive M&A and sports/media rights spending drove elevated leverage (5.2x-7.7x in 2024 prior to EBITDA ramp).",
+      "FX mismatch between EUR/USD Eurobonds and predominantly RSD domestic cash flows.",
+      "High capital intensity and competitive fiber/5G capex requirements limit near-term organic FCF deleveraging."
+    ],
+    "background": {
+      "business_overview": "Integrated fixed, mobile, broadband, and pay-TV operator headquartered in Belgrade, Serbia.",
+      "asset_perimeter": "Telekom Srbija a.d. Beograd and regional Balkan subsidiaries (mts, m:tel, Arena Channels Group).",
+      "ownership_governance": "Majority owned by the Republic of Serbia."
+    },
+    "recent_drivers": [
+      "FY25 Refinancing Milestone: Issued EUR 1.95bn eq multi-tranche EUR/USD bonds to term out bank debt without increasing net leverage.",
+      "FY25 Results: Revenue hit EUR 2.3bn (+28.1% YoY) and adj EBITDA reached EUR 1.3bn (+51.3% YoY).",
+      "Rating Stabilization: Rated BB- Stable by S&P and Fitch, and B1 Stable by Moody's.",
+      "Benchmark $900m 7.00% Oct-2029 Eurobond anchors CEMBI CEEMEA telecom curve."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited IFRS Results & Post-M&A FCF Print",
+        "impact": "Verifies normalized capex intensity and organic net leverage trajectory below 3.5x."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "H1 2027 Subscriber ARPU & Serbian Domestic Capex Moderation Check",
+        "impact": "Tracks FCF turnaround following 2025-2026 network/content investment peak."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected 2026-2027 FCF conversion after football/media rights amortization and 5G spectrum capex?",
+        "focus_area": "FCF & Leverage",
+        "relevance": "Distinguishes headline EBITDA growth from cash available for deleveraging.",
+        "conviction_trigger": "Sustained positive FCF after capex and net leverage trending <3.0x."
+      },
+      {
+        "question": "What is the breakdown of EUR 1.95bn equivalent bond maturities across 2029-2031 and FX swap hedging coverage?",
+        "focus_area": "Currency & Refinancing",
+        "relevance": "RSD revenues vs EUR/USD debt create FX mismatch sensitivity.",
+        "conviction_trigger": "Natural/derivative FX hedging >=75% of hard-currency coupons."
+      },
+      {
+        "question": "How committed is the Republic of Serbia (58.1% owner) to limiting shareholder dividends until net leverage drops below 3.0x?",
+        "focus_area": "Shareholder Policy",
+        "relevance": "State dividend demands can delay organic deleveraging.",
+        "conviction_trigger": "Zero extraordinary dividends until net debt/EBITDA <=3.0x."
+      }
+    ]
+  },
+  "annotations": [],
+  "historical_notes": [],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 510.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

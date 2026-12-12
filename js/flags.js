@@ -267,11 +267,15 @@
       `;
     }).join("");
 
+    const displayTitle = (rec.ticker && !String(rec.name || "").toUpperCase().includes(`(${String(rec.ticker).toUpperCase()})`))
+      ? `${F.escapeHtml(rec.name)} (${F.escapeHtml(rec.ticker)})`
+      : F.escapeHtml(rec.name || rec.ticker || rec.id);
+
     return `
       <article class="flag-card ${cardAccent}" data-issuer-id="${F.escapeHtml(rec.id)}" data-direction="${F.escapeHtml(rec.direction)}">
         <div class="flag-card-top">
-          <div style="min-width:0; max-width:100%;">
-            <a class="flag-issuer-title" href="company.html?id=${encodeURIComponent(rec.id)}">${F.escapeHtml(rec.name)} (${F.escapeHtml(rec.ticker)})</a>
+          <div style="min-width:0; max-width:100%; flex:1 1 240px;">
+            <a class="flag-issuer-title" href="company.html?id=${encodeURIComponent(rec.id)}">${displayTitle}</a>
             <div class="flag-meta-row" style="margin-top:4px;">
               <span class="badge badge-sector">${F.escapeHtml(rec.sector)}</span>
               <span>${F.escapeHtml(rec.country)}</span>
@@ -281,9 +285,9 @@
               <span>Spread: <strong>${spdStr}</strong> | YTM: <strong>${ytmStr}</strong></span>
             </div>
           </div>
-          <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px; min-width:0; max-width:100%;">
+          <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px; flex-shrink:0;">
             <span class="rec-pill ${dirClass}">${F.escapeHtml(pillLabel)}</span>
-            ${typeof rec.score === "number" ? `<span style="font-size:11px; color:var(--text-dim); font-weight:600;">Signal Score: ${rec.score > 0 ? "+" : ""}${rec.score}</span>` : ""}
+            ${typeof rec.score === "number" ? `<span style="font-size:11px; color:var(--text-dim); font-weight:600; white-space:nowrap;">Signal Score: ${rec.score > 0 ? "+" : ""}${rec.score}</span>` : ""}
           </div>
         </div>
 

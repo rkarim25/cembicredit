@@ -4,13 +4,13 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 2.51 % | 2026-09 | IMF CPI database |
-| Policy rate | 3.75 % | 2026-10 | BIS |
-| Real policy rate | 1.24 % | derived |  |
+| Policy rate | 4 % | 2026-11 | BIS |
+| Real policy rate | 1.49 % | derived |  |
 | Gross reserves | 179.13 USD bn | 2026-10 | IMF International Liquidity |
 | Reserves, 12m change | 4.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 170.73 USD bn | 2026-10 | IMF reserve template |
@@ -23,7 +23,7 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Fiscal balance | -2.3 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 2.2 % | 2026E | IMF WEO |
 | Nominal GDP | 432.6 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 1.11 % | 2025 | IMF FSI |
+| Bank NPL ratio | 1.01 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 20.97 % | 2026-Q2 | IMF FSI |
 
 Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.

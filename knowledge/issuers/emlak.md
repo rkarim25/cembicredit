@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/emlak.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- EMLVAR 10.50% 2027: price 97.5, YTM 10.5%, spread 610bp (as of 2026-12-02).
+- EMLVAR 10.50% 2027: price 97.5, YTM 10.5%, spread 610bp (as of 2026-12-12).
 - Rating as recorded: BB- Local.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 99829.2 |  |  |  |  |  |
+| 2024A | 31899.0 | 9363.0 |  |  |  |  |
+| 2025A | 99829.2 | 25217.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=emlak) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/emlak.json)

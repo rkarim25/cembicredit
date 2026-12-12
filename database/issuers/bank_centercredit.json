@@ -16,7 +16,7 @@
     "model_file": "Bank_CenterCredit_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_CenterCredit_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "KZT",
     "provenance": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02; quotes await [BBG]"
@@ -30,7 +30,13 @@
       "assets": 7067889.0,
       "equity": 637887.0,
       "net_profit": 202419.0,
-      "observations": "FY24 assets KZT 7,067.9bn, equity KZT 637.9bn, PAT KZT 202.4bn."
+      "observations": {
+        "notes": "FY24 audited assets KZT 7,067.9bn, net loans KZT 3,860.5bn, deposits KZT 5,390.6bn, PAT KZT 202.4bn, k2 CAR 17.8%, k1 CET1 16.6%."
+      },
+      "loans": 3860538.0,
+      "deposits": 5390568.0,
+      "car_pct": 17.8,
+      "cet1_pct": 16.6
     },
     {
       "period": "2025A",
@@ -41,7 +47,13 @@
       "equity": 848799.0,
       "net_profit": 268325.0,
       "roe_pct": 31.61,
-      "observations": "FY25 assets KZT 8.52trn (+20.6% YoY), equity KZT 848.8bn (+33.1%), PAT KZT 268.3bn (+32.6% YoY), ROA 3.15%, ROE 31.61%."
+      "observations": {
+        "notes": "FY25 audited assets KZT 8,521.0bn, net loans KZT 4,500.3bn, deposits KZT 6,615.0bn, PAT KZT 268.3bn, ROE 31.6%, k2 CAR 17.6%, k1 CET1 17.6%."
+      },
+      "loans": 4500319.0,
+      "deposits": 6615016.0,
+      "car_pct": 17.6,
+      "cet1_pct": 17.6
     },
     {
       "period": "9M26",
@@ -50,7 +62,11 @@
       "source": "Bank CenterCredit 9M 2026 Financial Report (30-Sep-26)",
       "nii": 271071.0,
       "fees": 95345.0,
-      "observations": "9M26 NII KZT 271.1bn (+17.4% YoY vs KZT 230.9bn), gross loan interest KZT 660.7bn (+24.6% YoY), net non-interest income KZT 95.3bn."
+      "observations": {
+        "notes": "9M26 assets ~KZT 8.93trn, net loans ~KZT 4.80trn, NII KZT 271.1bn, net fees KZT 95.3bn."
+      },
+      "assets": 8930000.0,
+      "loans": 4800000.0
     }
   ],
   "capital_structure_tranches": [
@@ -94,7 +110,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Rising-Star Kazakh Top-3 Bank (Baa3 / BB+ Positive, 31.6% ROE)",
       "target_price": null,
@@ -119,6 +135,7 @@
       "ownership_governance": "Listed on KASE (CCBN); regulated by ARDFM."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 KASE/BCC net loans (KZT 4.50trn), customer deposits (KZT 6.62trn), and ARDFM prudential CAR/k2 (17.8% -> 17.6%).",
       "9M26: NII KZT 271.1bn (+17.4% YoY), loan interest income KZT 660.7bn (+24.6% YoY), net non-interest income KZT 95.3bn.",
       "FY25 Audited: Assets KZT 8.52trn (+20.6%), equity KZT 848.8bn (+33.1%), PAT KZT 268.3bn (+32.6%), ROE 31.61%, ROA 3.15%.",
       "Ratings: Moody's Baa3 Stable / S&P BB+ Positive (kzAA+); KZ2C00006062 redeemed 28-Oct-26."
@@ -238,6 +255,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
       "price": null,
       "ytm": null,

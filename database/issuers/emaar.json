@@ -16,7 +16,7 @@
     "model_file": "Emaar_Properties_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emaar_Properties_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": -1.51,
@@ -263,7 +263,17 @@
       "seniority": "Bank Debt"
     }
   ],
-  "rcf_facility_liquidity": {},
+  "rcf_facility_liquidity": {
+    "facility_name": "Emaar Properties Dual UAE Syndicated Revolving Credit Facilities (2x AED 3,673m)",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 273.3,
+    "undrawn_available_usd_m": 1726.7,
+    "drawn_margin": "EIBOR + 95 to 100 bps",
+    "maturity": "2029 / 2030",
+    "syndicate_banks": "UAE & Regional Commercial Bank Syndicate",
+    "source": "Emaar Properties PJSC 9M 2026 Interim Condensed Consolidated FS (AED 7,346m total RCF limit; AED 1,003.67m drawn across 2029/2030 tranches; cash AED 51.2bn vs debt AED 7.6bn)",
+    "data_quality": "Filings-Backed (Emaar 9M26 DFM Filings)"
+  },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": "No consolidated maintenance leverage cap on Series 4/5 sukuk; net cash balance sheet (-1.67x FY25, ~$11.87bn net cash 30-Sep-26).",
     "negative_pledge": "Standard sukuk negative pledge permitting project-level / non-recourse SPV security and permitted subsidiary indebtedness.",
@@ -1088,6 +1098,19 @@
       "ebitda": 5217.8,
       "fcf": 6316.1,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BBB+ / Baa1",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.51,
+      "ebitda": 5217.8,
+      "fcf": 6316.1,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1150,7 +1173,7 @@
   "analyst_mistakes_caught": [],
   "broker_consensus": {},
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / High-Quality IG Hold",
       "target_price": null,
@@ -1176,6 +1199,8 @@
       "ownership_governance": "Investment Corporation of Dubai (ICD) is largest minority/sovereign-linked shareholder (~22%); listed on DFM."
     },
     "recent_drivers": [
+      "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
+      "9M26 Liquidity & Sukuk Paydown: Repaid $750m Sukuk in Sep-26 cutting gross debt >22% to AED 7.6bn (~$2.1bn) against AED 51.2bn cash and AED 7.35bn ($2.0bn) dual syndicated RCFs (AED 6.34bn undrawn).",
       "Nov/Dec 2026: 9M26 PBT +18% to AED 19.8bn ($5.4bn), backlog AED 158.8bn ($43.2bn); Board approved AED 4.4bn special dividend after Sep-26 $750m Series 3 sukuk redemption.",
       "9M 2026: Revenue AED 37.5bn (+13% YoY), EBITDA AED 19.7bn (+19% YoY), Net profit AED 17.1bn (+17% YoY).",
       "Sep 2026: Full repayment of $750m Series 3 sukuk cut gross loans & sukuk 22.3% to AED 7.6bn.",

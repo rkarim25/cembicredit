@@ -16,31 +16,56 @@
     "model_file": "Emaar_Development_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-81f9-9885-d1e12597b617",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emaar_Development_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "AED",
     "provenance": "Emaar Development FY25 Audited & 9M 2026 DFM Financial Results, read 2026-12-02; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Emaar Development PJSC FY2024 Audited Financial Statements (DFM), read 12-Dec-26",
+      "revenue": 19100.0,
+      "cash": 23569.6,
+      "gross_debt": 3.7,
+      "net_debt": -23565.9,
+      "observations": {
+        "notes": "FY24 revenue AED 19.1bn, PBT AED 10.2bn, cash & bank balances AED 23,569.6m (escrow ~AED 22.89bn), borrowings AED 3.67m."
+      }
+    },
+    {
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
-      "source": "Emaar Development FY25 Audited DFM Report",
-      "observations": "FY25 record property sales AED 71.1bn (+8.7% YoY); year-end revenue backlog AED 125.2bn."
+      "source": "Emaar Development PJSC FY2025 Audited Financial Statements (DFM), read 12-Dec-26",
+      "revenue": 27500.0,
+      "ebitda": 14300.0,
+      "calculated_ebitda": 14300.0,
+      "reported_ebitda": 14300.0,
+      "ebitda_margin_pct": 52.0,
+      "cash": 39804.4,
+      "gross_debt": 3.7,
+      "net_debt": -39800.7,
+      "observations": {
+        "notes": "FY25 revenue AED 27.5bn (+44% YoY), EBITDA AED 14.3bn (+52% YoY), PBT AED 15.5bn, cash & equivalents AED 39,804.4m (AED 41.31bn incl. fixed deposits), borrowings AED 3.67m; backlog AED 125.2bn."
+      }
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "AED",
-      "source": "Emaar Development 9M 2026 DFM Financial Results",
+      "source": "Emaar Development PJSC 9M 2026 Interim Financial Results (DFM, Nov-26), read 12-Dec-26",
       "revenue": 22200.0,
+      "ebitda": 11400.0,
       "calculated_ebitda": 11400.0,
       "reported_ebitda": 11400.0,
-      "ebitda": 11400.0,
       "ebitda_margin_pct": 51.4,
       "net_profit": 10800.0,
-      "observations": "9M26 rev AED 22.2bn (+26% YoY), EBITDA AED 11.4bn (+28% YoY, ~52% margin), PAT AED 10.8bn (+24% YoY); property sales AED 26.2bn; backlog AED 119.8bn ($32.6bn)."
+      "observations": {
+        "notes": "9M26 revenue AED 22.2bn (+26% YoY), EBITDA AED 11.4bn (+28% YoY, 51.4%), PAT AED 10.8bn (+24% YoY; PBT AED 12.5bn), backlog AED 119.8bn; H126 cash AED 41.12bn vs AED 3.7m debt."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -93,7 +118,7 @@
     "thesis": "AED 119.8bn ($32.6bn) contracted revenue backlog and 52% EBITDA margin provide overwhelming asset coverage."
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Flagship Dubai Build-to-Sell Engine (AED 119.8bn Backlog, 52% Margin)",
       "target_price": null,
@@ -118,6 +143,7 @@
       "ownership_governance": "Majority owned by Emaar Properties PJSC (DFM: EMAAR); listed separately on DFM (EMAARDEV)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24 (AED 19.1bn rev) & FY25 (AED 27.5bn rev / AED 14.3bn EBITDA / AED 39.8bn cash / AED 3.7m debt) DFM filings.",
       "9M26 DFM: Revenue AED 22.2bn (+26% YoY), EBITDA AED 11.4bn (+28% YoY, 52% margin), PAT AED 10.8bn (+24% YoY).",
       "9M26 property sales AED 26.2bn ($7.1bn); contracted backlog AED 119.8bn ($32.6bn) as of 30-Sep-26.",
       "FY25 record property sales AED 71.1bn (+8.7% YoY); FY25 closing backlog AED 125.2bn."
@@ -237,6 +263,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
       "price": null,
       "ytm": null,

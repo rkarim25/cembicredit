@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "id": "abk",
+    "name": "Al Ahli Bank of Kuwait K.S.C.P.",
+    "ticker": "ABK",
+    "country": "Kuwait",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+    "tier": "A",
+    "benchmark_bond": "ABK $300m 6.50% Perpetual AT1 (XS2880005140, callable Mar-2030)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Al_Ahli_Bank_Kuwait_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-815b-8c9f-f35c083f1bd7",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Al_Ahli_Bank_Kuwait_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "KWD",
+    "provenance": "Al Ahli Bank of Kuwait FY24/FY25 Audited & 9M 2026 Boursa Kuwait Filings + Moody's A2 / Fitch A, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Al Ahli Bank of Kuwait FY2024 Audited Consolidated Financial Statements (Boursa Kuwait), read 12-Dec-26",
+      "assets": 7370.0,
+      "loans": 5160.0,
+      "deposits": 4400.0,
+      "net_profit": 52.4,
+      "car_pct": 16.94,
+      "npl_pct": 1.29,
+      "observations": {
+        "notes": "FY24 assets KWD 7.37bn (+17% YoY), gross loans KWD 5.16bn, customer deposits KWD 4.40bn, attributable PAT KWD 52.4m (+16% YoY), CAR 16.94%, Tier 1 13.74%, NPL 1.29%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Al Ahli Bank of Kuwait FY2025 Audited Consolidated Financial Statements (Boursa Kuwait / eahli.com), read 12-Dec-26",
+      "assets": 6930.0,
+      "loans": 4890.0,
+      "deposits": 4240.0,
+      "net_profit": 56.4,
+      "car_pct": 19.11,
+      "npl_pct": 1.29,
+      "observations": {
+        "notes": "FY25 assets KWD 6.93bn, gross loans KWD 4.89bn, customer deposits KWD 4.24bn, attributable PAT KWD 56.4m, CAR 19.11%, Tier 1 15.25%, NPL 1.29% with 366% coverage."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KWD",
+      "source": "Al Ahli Bank of Kuwait Q3 & 9M 2026 Financial Results (Boursa Kuwait / eahli.com), read 12-Dec-26",
+      "assets": 7520.0,
+      "loans": 5030.0,
+      "deposits": 4300.0,
+      "net_profit": 54.2,
+      "car_pct": 17.25,
+      "cet1_pct": 11.94,
+      "npl_pct": 1.19,
+      "observations": {
+        "notes": "9M26 PAT KWD 54.2m (+16.2% YoY), assets KWD 7.52bn (+6.4% YoY), net loans KWD 5.03bn (+10.2% YTD), deposits KWD 4.30bn, CAR 17.25%, Tier 1 13.65%, CET1 11.94%, NPL 1.19% (355% coverage)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ABK $300m 6.500% Perpetual Non-Call 5.5Y AT1 Capital Securities",
+      "instrument_type": "Additional Tier 1 (Perpetual RegS)",
+      "currency": "USD",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.500% (reset +292.2bps over 5Y UST)",
+      "maturity": "Perpetual (First Call 2030-03-12)",
+      "seniority": "Junior Subordinated AT1",
+      "governing_law": "English Law",
+      "isin": "XS2880005140",
+      "observation": "Issued 12-Sep-24; first reset/call date 12-Mar-30; Basel III compliant CET1 loss-absorption trigger."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 300.0,
+    "total_outstanding_usd_m": 300.0,
+    "source": "ABK $300m 6.50% Perpetual AT1 (XS2880005140, first call Mar-30); supplemented by syndicated/bilateral term funding."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBK minimum Total CAR 13.0% (incl. D-SIB buffer) and CET1 floor 9.5%; ABK actual 9M26 CAR 17.25% / CET1 11.94%.",
+    "liquidity_coverage_covenant": "CBK LCR >=100%, NSFR >=100%, and 90% maximum Loan-to-Funding ratio.",
+    "data_quality": "Filings-Backed (ABK Boursa Kuwait FY24/FY25/9M26 Filings)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ABK CBK Liquidity Buffer & USD Syndicated Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "ABK 9M26 Release (KWD 4.30bn deposit base, 355% NPL coverage, rights issue planned)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capital Buffer & Regional Loan Growth",
+      "previous_target": "FY25 CAR 19.11%, NPL 1.29%",
+      "management_target": "9M26 PAT KWD 54.2m (+16.2% YoY), loans +10.2% YTD to KWD 5.03bn, NPL tightened to 1.19%; advancing authorized capital rights issue",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Rights issue strengthens CET1 (11.94% at 9M26) to fund Kuwait, UAE, and Egypt expansion."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / High-Carry Kuwaiti Bank AT1 (A2 / A Issuer)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Established mid-tier Kuwaiti commercial bank (Moody's A2 / Fitch A) with growing UAE and Egypt franchises. 9M26 PAT climbed 16.2% YoY to KWD 54.2m while NPLs improved to 1.19% (355% coverage). CET1 at 11.94% (CAR 17.25%) supports the $300m 6.50% PNC5.5 AT1 (XS2880005140), reinforced by a planned equity rights issue."
+    },
+    "positives": [
+      "Strong sovereign support underpinned by Kuwaiti banking system backstop and Moody's A2 / Fitch A ratings.",
+      "Conservative provisioning: 1.19% NPL ratio at 9M26 backed by 355% loan-loss coverage (366% FY25).",
+      "9M26 earnings momentum (+16.2% YoY to KWD 54.2m) and planned rights issue bolster CET1 buffers ahead of loan growth."
+    ],
+    "negatives": [
+      "Tighter CET1 headroom (11.94% at 9M26, down from 15.25% Tier 1 FY25) relative to top-tier Kuwaiti peers (NBK/KFH) makes equity raise execution important.",
+      "Elevated gross LDR (~117% at 9M26: KWD 5.03bn net loans vs KWD 4.30bn deposits) creates wholesale funding reliance.",
+      "Egypt subsidiary (ABK-Egypt) exposes consolidated equity to EGP translation and sovereign yield shifts."
+    ],
+    "background": {
+      "business_overview": "Commercial, retail, and treasury banking group operating across Kuwait, the UAE (Dubai/Abu Dhabi), and Egypt.",
+      "asset_perimeter": "Al Ahli Bank of Kuwait K.S.C.P. consolidated group including ABK-Egypt and DIFC/UAE branches.",
+      "ownership_governance": "Listed on Boursa Kuwait; Behbehani Group and Kuwaiti institutional investors hold anchor stakes."
+    },
+    "recent_drivers": [
+      "9M26 Results: PAT KWD 54.2m (+16.2% YoY), assets KWD 7.52bn, net loans KWD 5.03bn (+10.2% YTD), NPL down to 1.19% (355% coverage).",
+      "Capital Trajectory: 9M26 CAR 17.25% / Tier 1 13.65% / CET1 11.94%; advancing capital increase rights issue to support Kuwait/UAE/Egypt growth.",
+      "FY25 Audited: Assets KWD 6.93bn, gross loans KWD 4.89bn, deposits KWD 4.24bn, PAT KWD 56.4m, CAR 19.11%.",
+      "Sep-24 AT1 Issuance: Priced $300m 6.50% Perpetual NC5.5 AT1 (XS2880005140, callable Mar-30 at +292.2bps)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY2026 Audited Results & Rights Issue Execution Milestone",
+        "impact": "Quantifies post-rights CET1 lift above 13% and full-year net profit trajectory."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "Q1 2027 CBK Liquidity & Egypt Subsidiary Contribution Check",
+        "impact": "Assesses deposit growth vs loan expansion and EGP margin resilience."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the exact target size, pricing, and closing timeline for the planned rights issue and pro-forma CET1 uplift?",
+        "focus_area": "Capitalization & AT1 Buffer",
+        "relevance": "CET1 dipped to 11.94% at 9M26 on 10.2% loan growth; equity raise protects AT1 coupon/call buffers.",
+        "conviction_trigger": "Completed rights issue lifting CET1 >=13.0% and Total CAR >=18.5%."
+      },
+      {
+        "question": "What share of 9M26 PAT growth originated from ABK-Egypt versus domestic Kuwait corporate banking?",
+        "focus_area": "Geographic Mix & FX Risk",
+        "relevance": "Tests earnings durability as Egyptian policy rates normalize post-IMF EFF completion.",
+        "conviction_trigger": "Core Kuwaiti NIM stability offsetting Egyptian yield compression."
+      },
+      {
+        "question": "Does management plan senior USD EMTN issuance in 2027 to diversify funding alongside the ~117% LDR?",
+        "focus_area": "Wholesale Funding",
+        "relevance": "Signals potential senior CEMBI supply and deposit mobilization progress.",
+        "conviction_trigger": "Customer deposit growth outpacing loans to pull LDR toward <=105%."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Initial CEMBI Issuer Build \u2014 Al Ahli Bank of Kuwait (ABK)",
+      "source": "Boursa Kuwait FY24/FY25/9M26 Filings & Moody's/Fitch",
+      "status": "Archived / Previous Note Run",
+      "summary": "Onboarded ABK with audited FY24-FY25 and 9M26 financials and $300m 6.50% PNC5.5 AT1 (XS2880005140).",
+      "details": "9M26 PAT KWD 54.2m (+16.2% YoY), CAR 17.25%, CET1 11.94%, NPL 1.19% (355% coverage)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

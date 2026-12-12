@@ -16,7 +16,7 @@
     "model_file": "Georgia_Capital_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8121-97e2-eccd268a785c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Georgia_Capital_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "GEL",
     "provenance": "financials rebuilt 25-Nov-26 from Georgia Capital FY24/FY25 Audited & H1/9M 2026 LSE Reports (S&P BB)",
@@ -46,6 +46,23 @@
       "observations": {
         "notes": "Total NAV reached GEL 6.46bn (GEL 198.91/sh, +28.6% YTD) at 30-Sep-26; 9M26 portfolio value creation GEL 1.58bn; private portfolio rev +18.5% YoY & EBITDA +26.3% YoY. Called final $50m of $150m SLB (GE2700604475) in Aug-26; HoldCo gross debt = 0, NCC ratio -0.9%."
       }
+    },
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "Georgia Capital PLC FY2024 Financial Results Release (LSE/RNS, FY23 comparative total portfolio aggregated revenue)",
+      "revenue": 2067.6
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "Georgia Capital PLC FY2024 Audited Annual Report & Financial Results Release (LSE/RNS, total portfolio aggregated metrics)",
+      "revenue": 2250.7,
+      "ebitda": 315.6,
+      "calculated_ebitda": 315.6,
+      "reported_ebitda": 315.6
     }
   ],
   "capital_structure_tranches": [
@@ -317,6 +334,19 @@
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB Stable (S&P, Jun-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 315.6,
       "fcf": null,
       "guidance_status": "On Track"
     }

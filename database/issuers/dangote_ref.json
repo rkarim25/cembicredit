@@ -16,7 +16,7 @@
     "model_file": "Dangote_Refinery_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810dbe29cf68d8e1ebf3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dangote_Refinery_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -44,7 +44,8 @@
       "gross_debt": 5670.0,
       "net_profit": 1820.0,
       "net_leverage": 0.27,
-      "observations": "H126 (30-Jun-26): total secured debt $5.67bn (down from $6.24bn YE25 = $2.26bn bank + $3.99bn DIL), PAT $1.82bn, reported net leverage 0.27x; revenue ~$13.9-14.4bn per secondary press."
+      "observations": "H126 (30-Jun-26): total secured debt $5.67bn (down from $6.24bn YE25 = $2.26bn bank + $3.99bn DIL), PAT $1.82bn, reported net leverage 0.27x; revenue ~$13.9-14.4bn per secondary press.",
+      "revenue": 13910.0
     },
     {
       "period": "9M26",
@@ -94,6 +95,13 @@
     "thesis": "Dangote Refinery swung to $5.52bn EBITDA and $4.73bn net profit on $22.48bn revenue in 9M26, flipping from $1.73bn YE25 net debt to $650.8m net cash. However, 9M26 margins benefited from Middle East disruption, 30-40% of crude is imported, and $15-16bn Lamu/1.4mbpd capex plus $3.99bn DIL parent loans require covenant clarity. Structural recovery anchored by Nigeria energy asset perimeter and DAPERE 7.50% Jul 2031 ($750m 144A, issued Jul-26) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "dangote_ref",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "Dec-26 Vision 2030 Expansion: Post-NGX IPO (`DANGREF`), unveiled $68bn Vision 2030 roadmap to double Lagos to 1.4m bbl/d and build 700 kbbl/d refineries in Egypt (New Alamein) & Kenya using cash flow, Eurobonds & green bonds."
+    },
     {
       "issuer_id": "dangote_ref",
       "sector": "Energy",
@@ -1105,6 +1113,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1211,7 +1232,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Cash Surge vs Feedstock, DIL Governance & Lamu Capex Risk",
       "target_price": null,
@@ -1236,6 +1257,7 @@
       "ownership_governance": "Dangote Industries Limited (DIL) parent; Oct-26 partial IPO."
     },
     "recent_drivers": [
+      "Dec-26 Vision 2030 Expansion: Post-NGX IPO (`DANGREF`), unveiled $68bn Vision 2030 roadmap to double Lagos to 1.4m bbl/d and build 700 kbbl/d refineries in Egypt (New Alamein) & Kenya using cash flow, Eurobonds & green bonds.",
       "Dec-26 Milestone: Executed Africa's largest retail IPO on NGX (ticker DANGREF, 5.33bn shares / ~N2.798trn [$2.05bn], >N5.85trn demand) and announced plans for a rated 10-year corporate bond.",
       "Nov-26 9M26 Results: Rev $22.48bn, EBITDA $5.52bn, PAT $4.73bn, CFO $3.68bn, net cash $650.8m.",
       "Jul 2026: Issued $750m 7.50% senior notes due 16-Jul-2031.",
@@ -1280,6 +1302,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Vision 2030 $68bn Continental Expansion & Eurobond Plans",
+      "source": "MEES / Engineering News / Nairametrics (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Announced $68bn expansion post-NGX listing, targeting 1.4m bbl/d Lagos and 700 kbbl/d Egypt/Kenya refineries.",
+      "details": "Following Africa's largest NGX IPO, Dangote outlined a $68bn Vision 2030 capex roadmap funded via operating cash flow, equity, and planned international Eurobond/green bond issuance."
+    },
     {
       "date": "2026-12-06",
       "title": "Dec-26 $2.05bn NGX IPO (DANGREF) & Planned 10Y Corporate Bond",

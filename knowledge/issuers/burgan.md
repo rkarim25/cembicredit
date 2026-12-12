@@ -4,13 +4,13 @@ _Page created 23-Nov-26 from `database/issuers/burgan.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A+ (Fitch) / BBB+ (CI).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2025A |  |  | 11.2 | 16.8 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=burgan) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/burgan.json)
 <!-- auto-data-end -->

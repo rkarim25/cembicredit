@@ -4,13 +4,14 @@ _Page created 02-Dec-26 from `database/issuers/azrieli.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA+ Local (S&P Maalot / Midroog Aa1.il).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A |  | 2527.0 |  |  |  |  |
+| 2024A | 3280.0 | 2300.0 |  | 19700.0 |  |  |
+| 2025A | 3910.0 | 2527.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=azrieli) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/azrieli.json)

@@ -4,13 +4,13 @@ _Page created 25-Nov-26 from `database/issuers/anadolu_efes.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Negative (Fitch, Nov-26).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 238000.0 |  |  |  |  |  |
+| 2024A | 238000.0 |  |  |  | 0.6 |  |
 | 2025A | 243847.1 | 40509.5 | -4179.6 | 49652.8 | 1.23 |  |
 _USD m unless the record says otherwise; audited years only._
 

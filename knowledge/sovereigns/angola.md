@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -22,7 +22,6 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Fiscal balance | -2.4 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 3.6 % | 2026E | IMF |
 | Nominal GDP | 152.35 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 12.54 % | 2025-Q3 | IMF FSI |
 | Bank capital ratio | 24.14 % | 2025-Q3 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.

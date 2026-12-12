@@ -4,13 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/sec.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- SECO 4.723% 2028: price 99.2, YTM 5.15%, spread 110bp (as of 2026-12-06).
+- SECO 4.723% 2028: price 99.2, YTM 5.15%, spread 110bp (as of 2026-12-12).
 - Rating as recorded: A1 / A.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2024A | 88666.0 | 37700.0 |  |  |  |  |
 | 2025A | 102200.0 | 41500.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 

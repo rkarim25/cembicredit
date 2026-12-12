@@ -4,12 +4,13 @@ _Page created 02-Dec-26 from `database/issuers/ceska_sporitelna.json`. Dated, so
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A+ / A1 (Erste Group Core Subsidiary).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  | 18.8 |  |
 | 2025A |  |  |  | 20.5 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=ceska_sporitelna) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/ceska_sporitelna.json)

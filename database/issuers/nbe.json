@@ -1,0 +1,194 @@
+{
+  "metadata": {
+    "id": "nbe",
+    "name": "National Bank of Egypt (NBE)",
+    "ticker": "NBE",
+    "country": "Egypt",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B Stable (S&P Oct-25 / Fitch)",
+    "tier": "B",
+    "benchmark_bond": "NBE Syndicated USD Facilities & Sovereign-Linked Bank Debt",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "NBE_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-8140-bd7f-ed7bec891ec0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBE_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "EGP",
+    "provenance": "NBE FY24/FY25 Financial Statements, Aug-26 Operational Disclosure & Fitch/S&P Ratings, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EGP",
+      "source": "National Bank of Egypt FY2024 Financial Statements & Fitch Review, read 12-Dec-26",
+      "assets": 8100000.0,
+      "loans": 3900000.0,
+      "deposits": 4970000.0,
+      "net_profit": 133300.0,
+      "cet1_pct": 8.4,
+      "npl_pct": 0.9,
+      "observations": {
+        "notes": "FY24 assets EGP 8.1trn, gross/total loans EGP 3.9trn, deposits EGP 4.97trn, PAT EGP 133.3bn, NPL 0.9%, CET1 8.4% (Fitch)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EGP",
+      "source": "National Bank of Egypt FY2025 Financial Statements & Fitch Rating Report, read 12-Dec-26",
+      "assets": 9200000.0,
+      "loans": 4800000.0,
+      "deposits": 5700000.0,
+      "equity": 690000.0,
+      "net_profit": 175500.0,
+      "car_pct": 17.6,
+      "cet1_pct": 10.6,
+      "npl_pct": 0.8,
+      "roe_pct": 29.5,
+      "observations": {
+        "notes": "FY25 assets EGP 9.2trn (+13% YoY), loans EGP 4.8trn (+22%), deposits EGP 5.7trn (+15%), PAT EGP 175.5bn (PBT EGP 312.5bn), equity EGP 690bn, CAR 17.6%, CET1 10.6%, NPL 0.8%."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EGP",
+      "source": "National Bank of Egypt Mid-2026 (Aug-26) Balance Sheet Disclosure, read 12-Dec-26",
+      "assets": 10600000.0,
+      "loans": 5800000.0,
+      "deposits": 6400000.0,
+      "observations": {
+        "notes": "Aug-26 balance sheet expansion: assets EGP 10.6trn, total loans EGP 5.8trn (corporate >EGP 5trn), deposits EGP 6.4trn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "NBE International Syndicated USD Facilities & DFI Credit Lines",
+      "instrument_type": "Senior Syndicated Term Loans & Trade Finance",
+      "currency": "USD",
+      "amount_outstanding_usd_m": null,
+      "coupon": "SOFR + margin",
+      "maturity": "2026-2029",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Egyptian Law",
+      "observation": "Dominant EGP 6.4trn customer deposit franchise (Aug-26) supplemented by bilateral/syndicated USD lines."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBE minimum CAR 12.5% incl. D-SIB buffers (NBE actual 17.6% CAR / 10.6% CET1 at Dec-25).",
+    "liquidity_coverage_covenant": "CBE LCR & NSFR >=100%; systemic EGP/FX liquidity backed by 39%+ market share.",
+    "data_quality": "Filings-Backed (NBE FY24/FY25 Financial Statements & Fitch/S&P Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBE Systemic Deposit Franchise & CBE / DFI Liquidity",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "NBE FY25/Aug-26 Statements (Deposits EGP 6.4trn vs Loans EGP 5.8trn)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "CET1 Accretion & Post-IMF Sovereign Exposure",
+      "previous_target": "FY24 CET1 8.4%, CAR <16%",
+      "management_target": "FY25 CET1 lifted +220bps to 10.6% (CAR 17.6%) on ~29-30% ROE; Aug-26 assets reached EGP 10.6trn",
+      "tracking_status": "IMPROVING",
+      "forecasting_impact": "Strong internal capital generation offsets sovereign concentration; Egypt completed final 8th EFF/3rd RSF IMF reviews ($2.3bn) in Dec-26."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / Sovereign-Proxy Flagship Bank (B Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Egypt's largest state-owned commercial bank (~39%+ share of system assets & deposits). FY25 PAT climbed 31.7% to EGP 175.5bn, lifting CET1 by +220bps to 10.6% (CAR 17.6%) with 0.8% NPLs, while sovereign debt holdings tie credit destiny to Egypt's post-IMF macro trajectory."
+    },
+    "positives": [
+      "Unmatched domestic franchise (~39%+ of Egyptian banking assets and deposits; EGP 10.6trn assets by Aug-26).",
+      "Sharp capital rebuild in FY25: CET1 rose from 8.4% to 10.6% (total CAR 17.6%) via ~29-30% ROE and EGP 175.5bn PAT.",
+      "S&P upgraded NBE to 'B' Stable (Oct-25) alongside sovereign; Egypt unlocked $2.3bn final IMF EFF/RSF tranches in Dec-26.",
+      "Benign headline asset quality with reported NPLs at 0.8% at FY25."
+    ],
+    "negatives": [
+      "Heavy balance-sheet concentration in Egyptian sovereign T-bills and public-sector credit constrains standalone viability rating.",
+      "High-rate EGP certificate-of-deposit legacy costs can compress NIMs as CBE transitions through easing cycles.",
+      "Post-IMF policy discipline risk after President Sisi signaled Egypt will not seek a follow-on IMF programme."
+    ],
+    "background": {
+      "business_overview": "100% state-owned flagship Egyptian commercial bank dominating corporate, SME, retail, and sovereign treasury intermediation.",
+      "asset_perimeter": "National Bank of Egypt S.A.E. consolidated group.",
+      "ownership_governance": "100% owned by the Government of Egypt; D-SIB regulated by the Central Bank of Egypt (CBE)."
+    },
+    "recent_drivers": [
+      "Dec-26 Macro Catalyst: IMF completed 8th & final EFF / 3rd RSF review for Egypt ($2.3bn unlocked; Nov CPI 14.3%), supporting banking system FX liquidity.",
+      "Aug-26 Balance Sheet: Assets hit EGP 10.6trn, loans EGP 5.8trn, customer deposits EGP 6.4trn.",
+      "FY25 Audited Results: PAT EGP 175.5bn (+31.7% YoY), CAR 17.6%, CET1 10.6% (+220bps), NPL 0.8%.",
+      "Oct-25 S&P Upgrade: Upgraded to 'B' Stable from 'B-' following sovereign upgrade; Fitch affirmed 'B' Stable."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Financial Statements & CBE Rate Trajectory",
+        "impact": "Confirms NIM sensitivity to CBE disinflation and CET1 build above 11%."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 CBE Disinflation & Treasury Bill Yield Reset",
+        "impact": "Monitors NIM compression vs loan growth as Egypt exits its IMF EFF."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How is NBE managing maturity roll-offs of high-yield retail CDs and net open FX position as Egypt exits its IMF EFF programme in Dec-26?",
+        "focus_area": "NIM & FX Liquidity",
+        "relevance": "Determines profitability resilience once sovereign bill yields normalize.",
+        "conviction_trigger": "Sustained CET1 >11% alongside stable FX net foreign asset surplus."
+      },
+      {
+        "question": "What proportion of total assets sits in Egyptian sovereign T-bills and bonds as of YE26?",
+        "focus_area": "Sovereign Nexus",
+        "relevance": "Sovereign exposure drives Fitch/S&P 'B' rating ceiling.",
+        "conviction_trigger": "Gradual shift toward private-sector corporate lending."
+      },
+      {
+        "question": "Does NBE plan to tap the USD Eurobond or syndicated term loan market in 2027?",
+        "focus_area": "External Liquidity",
+        "relevance": "Important for CEMBI/EMBI Egypt bank supply.",
+        "conviction_trigger": "Net foreign asset surplus sustained without CBE emergency support."
+      }
+    ]
+  },
+  "annotations": [],
+  "historical_notes": [],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "B Stable (S&P Oct-25 / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -4,13 +4,13 @@ _Page created 28-Nov-26 from `database/issuers/uzauto.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch) / Ba3 Stable (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |  |
+| 2024A | 4200.0 |  |  |  |  |  |
 | 2025A | 4100.0 | 355.0 |  | 410.5 | 1.16 |  |
 _USD m unless the record says otherwise; audited years only._
 

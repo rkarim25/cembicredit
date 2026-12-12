@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -12,7 +12,7 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 5.5 % | 2026-10 | BIS |
 | Real policy rate | 3.96 % | derived |  |
 | Gross reserves | 55.57 USD bn | 2026-10 | IMF International Liquidity |
-| Reserves, 12m change | 33.3 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves, 12m change | 24.7 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 60.39 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 3.5 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 2.37 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
@@ -26,7 +26,7 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Bank NPL ratio | 2.42 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 21.18 % | 2026-Q2 | IMF FSI |
 
-Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
+Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 
 [Dashboard](https://rkarim25.github.io/cembicredit/sovereigns.html#hungary) · [Data record](https://rkarim25.github.io/cembicredit/database/sovereigns/hungary.json) · [Model workbook](https://rkarim25.github.io/cembicredit/models/sovereigns/Hungary_Sovereign_Model.xlsx)
 <!-- auto-data-end -->

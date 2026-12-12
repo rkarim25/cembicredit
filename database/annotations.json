@@ -205,6 +205,13 @@
   },
   {
     "issuer_id": "afc",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Liability Management: Executed note amendments / consent solicitation across capital markets obligations to preserve multilateral funding flexibility."
+  },
+  {
+    "issuer_id": "afc",
     "sector": "Banks",
     "topic": "Jul-26 $500m 5.375% Jul-31 Bond & Hybrid Buffer",
     "source": "AFC Annual Report / Press (2026)",
@@ -447,6 +454,13 @@
     "topic": "Oct-26 $400m Sukuk & 2027 Tender",
     "source": "Arada Oct-26 Issuance Release",
     "note": "Issued $400m 5Y senior unsecured sukuk at 8.875% (>$700m book) and launched $180m tender cap on 2027 trust certificates."
+  },
+  {
+    "issuer_id": "aragvi",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "07-Dec-26 Consent & Grace Deadline: Aragvi navigated 07-Dec-26 consent/amendment thresholds after late-Nov coupon misses (S&P SD / Fitch RD), offering enhanced cash flow reporting & business plan transparency for early-2027 deferral."
   },
   {
     "issuer_id": "aragvi",
@@ -848,6 +862,13 @@
   },
   {
     "issuer_id": "braskem",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec."
+  },
+  {
+    "issuer_id": "braskem",
     "sector": "Materials",
     "topic": "08-Dec-26 NY Ch.15 Hearing & Opposition",
     "source": "Fitch / S&P / Filings (Dec-26)",
@@ -1145,6 +1166,13 @@
   },
   {
     "issuer_id": "dangote_ref",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Vision 2030 Expansion: Post-NGX IPO (`DANGREF`), unveiled $68bn Vision 2030 roadmap to double Lagos to 1.4m bbl/d and build 700 kbbl/d refineries in Egypt (New Alamein) & Kenya using cash flow, Eurobonds & green bonds."
+  },
+  {
+    "issuer_id": "dangote_ref",
     "sector": "Energy",
     "topic": "9M26 Surge to $5.52bn EBITDA & Net Cash $650.8m",
     "source": "Dangote 9M26 Release (Nov-26)",
@@ -1328,6 +1356,13 @@
     "topic": "Holding Company Structural Priority",
     "source": "Offering Circular Waterfall",
     "note": "Ring-fenced operational subsidiaries upstream robust dividends to service holding company debt without structural entrapment."
+  },
+  {
+    "issuer_id": "dtek",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Winter Resilience & DFC Storage: Secured landmark US DFC-backed battery storage project financing and grid modernization despite intensified winter missile/drone attacks on thermal power plants."
   },
   {
     "issuer_id": "dtek",
@@ -1658,6 +1693,13 @@
     "topic": "Q326 $100/t Steel Recovery",
     "source": "Erdemir Q3/9M 2026 Release",
     "note": "Q3 EBITDA jumped 68% YoY to TRY 7,977m ($100/t vs $75/t Q2 & $68/t Q325); 9M EBITDA +70.2% YoY to TRY 22.35bn."
+  },
+  {
+    "issuer_id": "eskom",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Generation Turnaround: FYTD Energy Availability Factor (EAF) hit a 6-year high of 67.87% with a ~7,879 MW generation surplus buffer above peak demand, sustaining zero load shedding."
   },
   {
     "sector": "Utilities",
@@ -2866,6 +2908,13 @@
   },
   {
     "issuer_id": "metinvest",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Wartime Operations & 2027/2029 Bond Focus: Sustained Ukraine export corridors and high tax contributions while market focus stays on Oct-27 and Oct-29 Eurobond maturities post Apr-26 $428m redemption."
+  },
+  {
+    "issuer_id": "metinvest",
     "sector": "Materials",
     "topic": "S&P CCC+ / Fitch CCC- Post Apr-26 Payoff",
     "source": "Fitch / S&P / Filings (Dec-26)",
@@ -3050,6 +3099,13 @@
     "topic": "Nov-26 Moody's Baa2 Stable & USD 2028/2031 Curve",
     "source": "MVM IR / Moody's (Nov-26)",
     "note": "Moody's revised Baa2 to Stable (Nov-26); FY24 NPAT HUF 323.9bn; 7.50% Jun-28 (XS2634075399) & 6.50% Mar-31."
+  },
+  {
+    "issuer_id": "naftogaz",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Wartime Gas & Power Resilience: Continued decentralized energy procurement (200MW Ukrenergo tender) and domestic gas storage management into winter 2026/27."
   },
   {
     "issuer_id": "naftogaz",
@@ -3382,6 +3438,13 @@
     "topic": "Filings & Credit Assessment",
     "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
     "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+  },
+  {
+    "issuer_id": "petra_diamonds",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Refinancing & Operational Watch: Executed multi-faceted balance sheet package extending $228m 2L notes to Mar-2030 and RCF to Dec-2029 with cash-or-equity interest toggle and rights issue."
   },
   {
     "issuer_id": "petra_diamonds",
@@ -3935,6 +3998,13 @@
   },
   {
     "issuer_id": "sibanye",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "11-Dec-26 Convert Deadline Passed: Final conversion deadline expired 11-Dec-26 on $500m 4.25% 2028 convertible bonds (up to ~398.9m shares); unconverted notes set for cash redemption on 21-Dec-26."
+  },
+  {
+    "issuer_id": "sibanye",
     "sector": "Materials",
     "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
     "source": "Sibanye-Stillwater / OrePulse (Nov-26)",
@@ -4376,6 +4446,13 @@
     "topic": "Q3/9M 2026 Margin & Capex Update",
     "source": "Turkish Airlines Q3/9M 2026 Release",
     "note": "9M26 rev $21.42bn (+20.2% YoY), EBITDAR $3.78bn (17.6%, -6.2pp), net debt ~$9.7bn (2.2x vs 1.6x FY25) after $4.6bn 9M capex."
+  },
+  {
+    "issuer_id": "transnet",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Port Cyber Force Majeure: Transnet Port Terminals declared force majeure across 5 container terminals (incl. Durban) after malware/ransomware forced precautionary isolation of NAVIS OS; phased restarts underway."
   },
   {
     "issuer_id": "transnet",
@@ -4821,6 +4898,13 @@
     "topic": "9M26 Assets >TRY 10.1tn & Profit TRY 124.5bn",
     "source": "Ziraat Bank BRSA Release (Nov-26)",
     "note": "First Turkish bank >TRY 10.1tn assets; 9M26 NI TRY 124.5bn, cash loans TRY 5.5tn, NPL 2.0%."
+  },
+  {
+    "issuer_id": "zorlu",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-12",
+    "source": "Dec-26 Verified Research / Filings",
+    "note": "Dec-26 Post-Consent DDE Negotiations: Following >95% bondholder approval of 6-month coupon deferral on $1.1bn 2030 notes (Fitch RD -> CC cure), Zorlu entered formal distressed debt exchange (DDE) & capital overhaul talks."
   },
   {
     "issuer_id": "zorlu",

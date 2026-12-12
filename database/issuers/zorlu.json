@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -683,6 +683,13 @@
     }
   },
   "annotations": [
+    {
+      "issuer_id": "zorlu",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "Dec-26 Post-Consent DDE Negotiations: Following >95% bondholder approval of 6-month coupon deferral on $1.1bn 2030 notes (Fitch RD -> CC cure), Zorlu entered formal distressed debt exchange (DDE) & capital overhaul talks."
+    },
     {
       "issuer_id": "zorlu",
       "sector": "Utilities",
@@ -1842,6 +1849,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -2039,6 +2059,8 @@
       "ownership_governance": "Controlled by Korteks Mensucat / Zorlu Holding. Financial advisors retained for capital structure and debt advisory."
     },
     "recent_drivers": [
+      "11-Dec-26 SPK Merger Filing: Zorlu Enerji applied via KAP to Turkey's CMB (SPK) for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (all assets/liabilities) without altering TRY 5.0bn share capital.",
+      "Dec-26 Post-Consent DDE Negotiations: Following >95% bondholder approval of 6-month coupon deferral on $1.1bn 2030 notes (Fitch RD -> CC cure), Zorlu entered formal distressed debt exchange (DDE) & capital overhaul talks.",
       "01-Dec-26 Fitch Action: Downgraded to 'RD' upon 30-day grace expiry on missed $60.5m Oct-23 coupon, then immediately upgraded to 'CC' as >95% bondholder consent deferred the coupon by 6 months.",
       "23-Nov-26: Formally obtained bondholder consent to defer the $60.5m coupon on $1.1bn 2030 notes by 6 months to April 2027 with enhanced covenants & consent fees.",
       "Nov-26: Q3 2026 net loss ~TRY 1.7bn; launched consent solicitation on $1.1bn Eurobond to defer coupon to Apr-27; JCR BB(tr) Neg.",
@@ -2078,6 +2100,11 @@
         "date": "2028-12-31",
         "event": "K\u0131z\u0131ldere I & II Statutory YEKDEM FiT Expiry",
         "impact": "Transition from fixed hard-currency feed-in tariff to merchant pricing."
+      },
+      {
+        "date": "2027-01-31",
+        "event": "SPK Approval of Zorlu Yenilenebilir Enerji Simplified Merger & Post-Deferral DDE Milestones",
+        "impact": "Consolidates OpCo renewable assets directly into HoldCo Zorlu Enerji ahead of Apr-27 deferred coupon milestone."
       }
     ],
     "management_questions": [
@@ -2087,7 +2114,7 @@
       "What is the binding repayment agreement for Zorlu Holding's related-party receivables to upstream cash to HoldCo?",
       "Can management mitigate the $20M annual regulatory capex penalty through accelerated grid investments under the ADB facility?"
     ],
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-12"
   },
   "aljomaih_stake_sale_analysis": {
     "target_company": "Zorlu Yenilenebilir Enerji A.\u015e.",
@@ -2181,6 +2208,22 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "11-Dec-26 Simplified Merger Application (Zorlu Yenilenebilir Enerji)",
+      "source": "KAP / Zorlu Enerji (11-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Applied to SPK to absorb 100%-owned Zorlu Yenilenebilir Enerji via simplified merger without capital increase.",
+      "details": "Follows 01-Dec-26 Fitch 'RD' -> 'CC' cure after >95% bondholder consent to 6-month coupon deferral on $1.1bn 2030 notes."
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Post-Consent Six-Month Deferral & DDE Talks",
+      "source": "Fitch Ratings / Market Disclosures (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Fitch upgraded IDR from RD to CC post >95% deferral vote; formal DDE negotiations underway during grace window.",
+      "details": "Zorlu Enerji is utilizing the six-month coupon deferral window on its $1.1bn 11% 2030 notes to negotiate a broader distressed debt exchange and structural FX/debt overhaul."
+    },
     {
       "date": "2026-12-02",
       "title": "01-Dec-26 News: Fitch RD Downgrade & Immediate Upgrade to CC Post >95% Deferral",

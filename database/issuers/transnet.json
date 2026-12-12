@@ -84,7 +84,7 @@
     "source": "$1.0bn 8.25% Feb-2028 USD Eurobond (XS2582981952 / US89395PAA73); excludes ZAR ~R120bn domestic loans/bonds covered by R51bn-R99.6bn SA National Treasury guarantees."
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / SA Guarantee-Anchored Rail & Port Monopolist Ahead of 2028 Maturity (Ba3)",
       "target_price": null,
@@ -109,6 +109,7 @@
       "ownership_governance": "100% Republic of South Africa."
     },
     "recent_drivers": [
+      "Dec-26 Port Cyber Force Majeure: Transnet Port Terminals declared force majeure across 5 container terminals (incl. Durban) after malware/ransomware forced precautionary isolation of NAVIS OS; phased restarts underway.",
       "FY26 (Mar-26): Revenue R88.6bn (+7.1%), EBITDA R30.9bn, NPAT R4.6bn (Durban Pier 2 49.999% sale to ICTSI), capex R23.3bn, gearing 49.5%.",
       "2025-26: SA government formalized R51bn guarantee facility & up to ~R99.6bn multi-year guarantee framework.",
       "FY26 (ended 31-Mar-26) revenue R88.6bn (+7.1%), EBITDA R30.9bn (34.8% margin), capex R23.3bn, net profit R4.6bn (aided by 49.999% Durban Pier 2 disposal gain to ICTSI), gearing 49.5% (<50% covenant), total debt ~R136bn+, backed by R51bn\u2013R99.6bn SA Govt guarantee framework."
@@ -161,6 +162,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "transnet",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "Dec-26 Port Cyber Force Majeure: Transnet Port Terminals declared force majeure across 5 container terminals (incl. Durban) after malware/ransomware forced precautionary isolation of NAVIS OS; phased restarts underway."
+    },
     {
       "issuer_id": "transnet",
       "sector": "Infrastructure",
@@ -334,6 +342,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -366,6 +387,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Transnet Port Terminals Malware Force Majeure",
+      "source": "Bizcommunity / Moneyweb (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "TPT declared force majeure at 5 container terminals after malware isolation of NAVIS OS; phased restarts underway.",
+      "details": "Precautionary isolation of NAVIS container terminal OS triggered temporary force majeure across Durban and 4 other terminals before phased vessel handling resumed ahead of peak festive logistics."
+    },
     {
       "date": "2026-11-29",
       "title": "Narrowing Losses & Private-Sector Rail/Port Concession Reforms",

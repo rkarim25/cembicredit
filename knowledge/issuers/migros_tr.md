@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/migros_tr.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF).
 

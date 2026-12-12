@@ -4,13 +4,13 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 4.06 % | 2026-08 | IMF CPI database |
-| Policy rate | 4.25 % | 2026-10 | BIS |
-| Real policy rate | 0.19 % | derived |  |
+| Policy rate | 4.5 % | 2026-11 | BIS |
+| Real policy rate | 0.44 % | derived |  |
 | Gross reserves | 95.27 USD bn | 2026-01 | IMF International Liquidity |
 | Reserves, 12m change | 16.3 % | derived | gross reserves incl. gold, 2025-01 to 2026-01 (IMF Internati |
 | Reserves net of 1y drains | 88.28 USD bn | 2026-10 | IMF reserve template |

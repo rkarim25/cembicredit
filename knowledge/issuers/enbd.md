@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/enbd.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- EMIRAT 5.875% Oct 2028 Green (XS2625209270): price 100.25, YTM 4.9%, spread 70bp (as of 2026-12-06).
+- EMIRAT 5.875% Oct 2028 Green (XS2625209270): price 100.25, YTM 4.9%, spread 70bp (as of 2026-12-12).
 - Rating as recorded: A2 / A+.
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |

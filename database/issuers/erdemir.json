@@ -16,7 +16,7 @@
     "model_file": "Erdemir_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681f8b554cf9edd7b8f1c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Erdemir_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": -162.4,
     "net_leverage_2024a": 2.12,
@@ -54,7 +54,19 @@
       "net_leverage": 1.92,
       "observations": {
         "notes": "FY25 integrated report sales revenue $5.3bn (TRY 208.91bn), EBITDA $501m, net debt $963m (1.92x)."
-      }
+      },
+      "net_profit": 13.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Erdemir FY2024 Integrated Annual Report & Investor Presentation (erdemir.com.tr)",
+      "revenue": 6225.0,
+      "ebitda": 646.0,
+      "calculated_ebitda": 646.0,
+      "reported_ebitda": 646.0,
+      "net_profit": 411.0
     }
   ],
   "supplementary_data": {
@@ -1130,6 +1142,19 @@
       "spread_bp": 355,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- / B1",
+      "price": 98.5,
+      "ytm": 7.95,
+      "spread_bp": 355,
+      "net_leverage": null,
+      "ebitda": 646.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
     }

@@ -16,18 +16,45 @@
     "model_file": "Bulgarian_Energy_Holding_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-81b4-8fd3-e6324b2a7d3d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bulgarian_Energy_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "BEH Fitch BB+ Positive & Moody's Ba1 Stable Rating Reports, read 2026-12-02; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Bulgarian Energy Holding EAD FY2024 Audited Consolidated FS (BGN converted at fixed 1.95583 peg), read 12-Dec-26",
+      "revenue": 4520.3,
+      "ebitda": 710.2,
+      "calculated_ebitda": 710.2,
+      "reported_ebitda": 710.2,
+      "ebitda_margin_pct": 15.7,
+      "net_profit": 125.8,
+      "gross_debt": 1758.3,
+      "observations": {
+        "notes": "FY24 audited BGN 8,841m rev (EUR 4,520.3m), EBITDA BGN 1,389m (EUR 710.2m), PAT BGN 246m (EUR 125.8m), external debt BGN 3,439m (EUR 1,758.3m)."
+      },
+      "net_leverage": 1.1
+    },
+    {
       "period": "2025A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "BEH FY25 Disclosures / Fitch & Moody's Credit Opinions",
-      "observations": "100% Bulgarian state-owned integrated nuclear (Kozloduy), hydro (NEK), and gas transmission (Bulgartransgaz) utility; solid FY25 results despite SESF fund contributions; Fitch BB+ Positive (SCP bb) / Moody's Ba1 Stable (BCA ba3)."
+      "source": "Bulgarian Energy Holding EAD FY2025 Audited Consolidated FS (BGN converted at fixed 1.95583 peg), read 12-Dec-26",
+      "revenue": 4726.9,
+      "ebitda": 696.4,
+      "calculated_ebitda": 696.4,
+      "reported_ebitda": 696.4,
+      "ebitda_margin_pct": 14.7,
+      "net_profit": 55.7,
+      "observations": {
+        "notes": "FY25 audited BGN 9,245m rev (EUR 4,726.9m), EBITDA BGN 1,362m (EUR 696.4m), PAT BGN 109m (EUR 55.7m), assets BGN 31.2bn (EUR 15.95bn); Fitch BB+ Positive / Moody's Ba1 Stable."
+      },
+      "gross_debt": 2147.4,
+      "net_leverage": 1.5
     }
   ],
   "capital_structure_tranches": [
@@ -80,7 +107,7 @@
     "thesis": "100% state-owned monopoly across Kozloduy nuclear, hydro, and gas grid anchors Fitch BB+ Positive / Moody's Ba1."
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Rising-Star Bulgarian State Utility (Fitch BB+ Positive, Euro Adoption Catalyst)",
       "target_price": null,
@@ -105,6 +132,7 @@
       "ownership_governance": "100% owned by Republic of Bulgaria (Ministry of Energy); Eurobonds listed on Euronext Dublin."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Populated audited FY24 (EUR 4,520.3m rev / EUR 710.2m EBITDA / EUR 1,758.3m debt) & FY25 (EUR 4,726.9m rev / EUR 696.4m EBITDA) from BEH consolidated FS.",
       "Fitch affirmed 'BB+' and revised outlook to Positive (SCP 'bb'); two-notch uplift possible to 'BBB-' on Bulgarian sovereign upgrade.",
       "Moody's maintains 'Ba1' Stable (BCA 'ba3' + 2 notches state support) citing low-carbon nuclear/hydro mix.",
       "Regulatory watch: Postponed retail electricity market liberalization, SESF fund levies, and Euro integration transition."
@@ -230,6 +258,19 @@
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.1,
+      "ebitda": 710.2,
       "fcf": null,
       "guidance_status": "On Track"
     }

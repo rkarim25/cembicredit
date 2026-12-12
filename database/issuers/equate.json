@@ -16,7 +16,7 @@
     "model_file": "EQUATE_Petrochemical_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8109-be89-c0eec007f727",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EQUATE_Petrochemical_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -56,7 +56,8 @@
       "observations": {
         "notes": "FY25 rev $3,802m, EBITDA fell 23.3% YoY to $974m, NI $368m amid trough global EG/PE spreads despite full utilization. Moody's affirmed Baa2 in Nov-26 with Outlook revised to Negative."
       },
-      "calculated_ebitda": 974.0
+      "calculated_ebitda": 974.0,
+      "gross_debt": 4323.0
     },
     {
       "period": "H126",
@@ -1120,6 +1121,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+      "price": 98.2,
+      "ytm": 5.55,
+      "spread_bp": 150,
+      "net_leverage": 2.66,
+      "ebitda": 1270.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
       "price": 98.2,
       "ytm": 5.55,

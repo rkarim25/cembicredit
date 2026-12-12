@@ -4,13 +4,13 @@ _Page created 27-Nov-26 from `database/issuers/masdar.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA- (S&P) / AA- (Fitch) / A2 (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 3391.0 |  |  | 14080.0 |  |  |
+| 2024A | 3391.0 | 1210.2 |  | 14080.0 |  |  |
 | 2025A | 3700.0 |  |  | 19570.0 | 5.5 |  |
 _USD m unless the record says otherwise; audited years only._
 

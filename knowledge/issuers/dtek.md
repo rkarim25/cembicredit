@@ -4,13 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/dtek.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- DTEK 18.50% 2027: price 68.5, YTM 18.5%, spread 1410bp (as of 2026-12-02).
+- DTEK 18.50% 2027: price 68.5, YTM 18.5%, spread 1410bp (as of 2026-12-12).
 - Rating as recorded: CCC- (Fitch Energy) / CC (Fitch Renewables).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2023A | 1836.0 |  |  |  |  |  |
 | 2024A | 1440.0 | 520.0 |  |  |  |  |
 | 2025A |  | 660.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._

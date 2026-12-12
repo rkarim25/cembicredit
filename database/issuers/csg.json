@@ -1,0 +1,213 @@
+{
+  "metadata": {
+    "id": "csg",
+    "name": "Czechoslovak Group (CSG N.V.)",
+    "ticker": "CSG",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Industrials & Defense",
+    "type": "corp",
+    "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
+    "tier": "BBB",
+    "benchmark_bond": "CSG EUR 1.0bn 5.250% & USD 1.0bn 6.500% Senior Secured Notes due Jan-2031",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Czechoslovak_Group_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-811d-93e8-d3feb16b583d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Czechoslovak_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "EUR",
+    "provenance": "CSG N.V. FY25 Annual & H1 2026 Interim Reports (csg.com / AFM) + Moody's/Fitch/S&P, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Czechoslovak Group FY2025 Audited Consolidated Results (csg.com), read 12-Dec-26",
+      "revenue": 6717.0,
+      "net_profit": 872.0,
+      "net_debt": 3000.0,
+      "net_leverage": 1.7,
+      "observations": {
+        "notes": "FY25 revenue EUR 6,717m (+71.7% YoY; +30.1% pro forma), Adjusted Operating EBIT EUR 1,600m (24.1% margin), PAT EUR 872m, net debt EUR 3,000m (1.7x LTM Adj Operating EBITDA; 1.3x post-IPO proceeds)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "CSG N.V. H1 2026 Half-Year Financial Report (30-Jun-26, AFM / csg.com), read 12-Dec-26",
+      "revenue": 3251.0,
+      "calculated_ebitda": 862.6,
+      "reported_ebitda": 862.6,
+      "ebitda": 862.6,
+      "ebitda_margin_pct": 26.53,
+      "net_debt": 2914.0,
+      "net_leverage": 1.6,
+      "observations": {
+        "notes": "H126 revenue EUR 3,251m (+17.2% YoY), Operating EBITDA EUR 862.6m (vs EUR 773.5m H125), Operating EBIT EUR 784m (24.1% margin), net debt EUR 2,914m (1.6x LTM), backlog ~EUR 46bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "CSG EUR 1,000m 5.250% Senior Secured Notes due Jan-2031",
+      "instrument_type": "Senior Secured Eurobond (RegS/144A)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1080.0,
+      "amount_outstanding_usd_m": 1080.0,
+      "coupon": "5.250%",
+      "maturity": "2031-01-10",
+      "seniority": "Senior Secured",
+      "governing_law": "New York / English Law",
+      "isin": "XS3105190576",
+      "observation": "Dual-tranche 2031 offering; rated Baa3 (Moody's) / BBB- (Fitch) / BB+ (S&P)."
+    },
+    {
+      "tranche_name": "CSG USD 1,000m 6.500% Senior Secured Notes due Jan-2031",
+      "instrument_type": "Senior Secured Eurobond (RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "6.500%",
+      "maturity": "2031-01-10",
+      "seniority": "Senior Secured",
+      "governing_law": "New York Law",
+      "isin": "XS3105188679",
+      "observation": "Benchmark USD tranche alongside EUR 1bn 5.25% 2031s and domestic CZK 5.75% 2030 notes."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": 2080.0,
+    "total_outstanding_usd_m": 2080.0,
+    "source": "CSG EUR 1.0bn & USD 1.0bn 2031 Senior Secured Notes (XS3105190576 / XS3105188679) plus CZK 2030 domestic notes."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 102.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 102.0,
+    "implied_stress_ev_multiple": 7.0,
+    "restructuring_framework": "Dutch / Czech Multi-Jurisdiction Defense & Industrial Security Package",
+    "thesis": "Rising-star European/US defense industrial champion (Moody's Baa3 / Fitch BBB-) backed by ~EUR 46bn order backlog, 24%+ EBIT margins, and conservative 1.6x net leverage (EUR 2,914m net debt at H126) following its Kinetic Group integration and IPO equity proceeds."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Investment-grade / crossover covenant fall-away upon Baa3/BBB- ratings; RCF maintenance leverage comfortably below 3.5x (actual 1.6x at H126).",
+    "interest_coverage_ratio": "Standard >=2.0x FCCR debt incurrence test.",
+    "change_of_control_put": "101% CoC put on Strnad family shareholding change.",
+    "cross_default_threshold": "Standard senior secured cross-default across EUR/USD bonds and RCF.",
+    "data_quality": "Filings-Backed (CSG N.V. FY25 & H126 AFM/IR Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CSG Syndicated Senior Secured RCF & IPO Liquidity",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "CSG FY25/H126 Disclosures (EUR 742m IPO proceeds, 1.6x net leverage)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Defense Backlog Execution & IG Deleveraging",
+      "previous_target": "FY25 net leverage 1.7x (1.3x incl. EUR 742m IPO proceeds)",
+      "management_target": "H126 revenue EUR 3,251m (+17.2% YoY), Operating EBITDA EUR 862.6m, net leverage 1.6x on ~EUR 46bn order backlog",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "Seasonal H1 working capital build expected to unwind in H2 2026, supporting FCF and S&P BBB- convergence."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Overweight / Rising-Star CEE Defense IG Credit (Baa3 / BBB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Premier European/US ammunition and defense platform (The Kinetic Group, Tatra, Excalibur Army). Achieved split Investment Grade (Moody's Baa3 Feb-26, Fitch BBB-) following its EUR 742m IPO and strong execution (FY25 revenue EUR 6.72bn; H126 Operating EBITDA EUR 862.6m; net leverage 1.6x). EUR 46bn backlog anchors multi-year cash flow visibility."
+    },
+    "positives": [
+      "Split Investment Grade ratings (Moody's Baa3 / Fitch BBB-) with S&P BB+ upgrade potential as leverage stays <=1.6x.",
+      "~EUR 46bn order backlog (including pipeline under negotiation) provides multi-year top-line and 24%+ EBIT margin visibility.",
+      "Clean 2031 maturity profile (EUR 1bn 5.25% & USD 1bn 6.50% due Jan-2031) with EUR 742m IPO equity strengthening balance sheet."
+    ],
+    "negatives": [
+      "Heavy seasonal working capital and strategic inventory build (H126 pre-tax OCF compressed by component pre-stocking).",
+      "M&A appetite and capacity expansion capex require ongoing capital discipline to preserve <2.0x net leverage.",
+      "High geopolitical and ammunition/defense demand concentration tied to NATO/European rearmament cycles."
+    ],
+    "background": {
+      "business_overview": "Global industrial-technology and defense group manufacturing medium/large-caliber ammunition, small-caliber ammo (The Kinetic Group, USA), armored/Tatra vehicles, and radar/aerospace systems.",
+      "asset_perimeter": "CSG N.V. (Netherlands-listed HoldCo) consolidated defense, ammunition, and mobility subsidiaries across Europe and the US.",
+      "ownership_governance": "Publicly listed following EUR 742m IPO; Michal Strnad retains controlling stake."
+    },
+    "recent_drivers": [
+      "H126 Interim Report (30-Jun-26): Revenue EUR 3,251m (+17.2% YoY, Defense +27%), Operating EBITDA EUR 862.6m (vs EUR 773.5m H125), net debt EUR 2,914m (1.6x), backlog ~EUR 46bn.",
+      "Feb-26 Moody's Upgrade: Upgraded senior secured notes to Baa3 Stable from Ba1 following IPO governance improvements and <2x leverage.",
+      "FY25 Audited: Revenue EUR 6,717m (+71.7% YoY), Adj Operating EBIT EUR 1,600m (24.1% margin), PAT EUR 872m, net debt EUR 3.0bn (1.7x).",
+      "Dual-Tranche Benchmark Bonds: Issued EUR 1.0bn 5.25% (XS3105190576) and USD 1.0bn 6.50% (XS3105188679) senior secured notes due Jan-2031."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Annual Report & H2 Working Capital Unwind",
+        "impact": "Verifies full-year FCF generation as component pre-stocking unwinds and net leverage dips below 1.5x."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "S&P Potential Upgrade Review to BBB- (Full IG Convergence)",
+        "impact": "Full IG alignment across all three agencies would compress spreads on the 2031 USD/EUR notes."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much of the H126 working-capital inventory build unwinds in H2 2026 and what is normalized full-year FCF conversion?",
+        "focus_area": "Working Capital & FCF",
+        "relevance": "FY25 pre-tax OCF was weighed down by Q4/seasonal inventory; H2 conversion drives deleveraging.",
+        "conviction_trigger": "FY26 FCF >EUR 600m lifting cash reserves and trimming net leverage <1.4x."
+      },
+      {
+        "question": "What is the M&A pipeline post-Kinetic Group and is management committed to keeping net leverage <=2.0x to protect Baa3/BBB-?",
+        "focus_area": "M&A & Financial Policy",
+        "relevance": "Guards against debt-funded acquisitions reversing the IG trajectory.",
+        "conviction_trigger": "Explicit commitment to <=2.0x net leverage ceiling."
+      },
+      {
+        "question": "What share of the ~EUR 46bn backlog represents firm funded NATO/US multi-year contracts versus frame agreements?",
+        "focus_area": "Revenue Visibility",
+        "relevance": "Tests durability of 24% Operating EBIT margins beyond peak Ukraine restocking.",
+        "conviction_trigger": "Firm contracted multi-year backlog >EUR 20bn."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Initial CEMBI Issuer Build \u2014 Czechoslovak Group (CSG N.V.)",
+      "source": "CSG FY25 & H126 AFM Reports & Moody's/Fitch/S&P",
+      "status": "Archived / Previous Note Run",
+      "summary": "Onboarded CSG N.V. with FY25/H126 EUR financials and EUR 1bn / USD 1bn 2031 senior secured bonds.",
+      "details": "H126 revenue EUR 3,251m, Operating EBITDA EUR 862.6m, net debt EUR 2,914m (1.6x); Moody's Baa3 / Fitch BBB-."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

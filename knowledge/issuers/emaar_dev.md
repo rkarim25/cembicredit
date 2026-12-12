@@ -4,13 +4,14 @@ _Page created 02-Dec-26 from `database/issuers/emaar_dev.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ / Baa1 Parent Ecosystem (Emaar Properties).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |  |
+| 2024A | 19100.0 |  |  | -23565.9 |  |  |
+| 2025A | 27500.0 | 14300.0 |  | -39800.7 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=emaar_dev) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/emaar_dev.json)

@@ -118,7 +118,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / High-Quality CEE Insurance Anchor",
       "target_price": null,
@@ -152,6 +152,11 @@
         "date": "2027-07-29",
         "event": "PLN 2.25bn Subordinated Bond Maturity & PLN/EUR Refinancing Launch",
         "impact": "Watch for potential inaugural EUR Tier 2 subordinated bond under the new PLN 3bn framework."
+      },
+      {
+        "date": "2027-04-15",
+        "event": "FY2026 Audited Results & PLN 3bn Subordinated Bond Pricing Window",
+        "impact": "Tracks Tier 2 refinancing timing ahead of Jul-27 PLN 2.25bn maturity."
       }
     ],
     "management_questions": [
@@ -166,6 +171,12 @@
         "focus_area": "Group Structure",
         "relevance": "Affects holding-company cash flows and double-leverage.",
         "conviction_trigger": "Preserved S&P 'A-' Positive standalone profile."
+      },
+      {
+        "question": "What is Alior Bank and Bank Pekao's dividend contribution guidance to PZU Group in 2027 under Polish banking tax changes?",
+        "focus_area": "Holding Cash Flow",
+        "relevance": "Bank dividends underpin parent liquidity and Solvency II >230%.",
+        "conviction_trigger": "Upstream dividends covering >100% of HoldCo debt service."
       }
     ]
   },
@@ -196,6 +207,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.0,
+      "ebitda": 4801.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A- Positive (S&P)",
       "price": null,
       "ytm": null,

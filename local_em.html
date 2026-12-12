@@ -6,10 +6,10 @@
 <title>Local EM Desk | CEMBI Credit</title>
 <link rel="icon" href="favicon.svg">
 <script src="site-scroll-init.js"></script>
-<link rel="stylesheet" href="css/style.css?v=202612070519">
-<link rel="stylesheet" href="css/site-header.css?v=202612070519">
-<script src="js/issuers_data.js?v=202612070519"></script>
-<script defer src="js/site-header.js?v=202612070519"></script>
+<link rel="stylesheet" href="css/style.css?v=202612121802">
+<link rel="stylesheet" href="css/site-header.css?v=202612121802">
+<script src="js/issuers_data.js?v=202612121802"></script>
+<script defer src="js/site-header.js?v=202612121802"></script>
 <style>
   .le-wrap { max-width: min(1760px, 100%); width: 100%; margin: 0 auto; padding: 20px 24px 48px; line-height: 1.5; color: var(--text-main, #0f172a); }
   .le-wrap h1 { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-main, #0f172a); margin: 0 0 6px; }
@@ -26,7 +26,8 @@
   .le tbody tr:nth-child(even) { background: #fafbfc; }
   .le td:first-child, .le th:first-child { white-space: normal; min-width: 165px; max-width: 240px; }
   .le td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  .le .per { display: block; font-size: 10.5px; color: var(--text-dim, #64748b); opacity: 1; font-weight: 400; }
+  .le .per { display: block; font-size: 10.5px; color: var(--text-dim, #64748b); opacity: 1; font-weight: 400; max-width: 120px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; margin-left: auto; }
+  .le td:first-child .per { max-width: 220px; margin-left: 0; white-space: normal; }
   .le tr.ceemea td:first-child { font-weight: 600; }
   .good { color: #15803d; font-weight: 600; } .bad { color: #b91c1c; font-weight: 600; }
   code { font-size: 90%; background: #f1f5f9; color: #0f172a; padding: 2px 5px; border-radius: 4px; }
@@ -48,7 +49,7 @@
     </ul>
   </div>
 </div>
-<script src="js/sovereigns_data.js?v=202612070519"></script>
+<script src="js/sovereigns_data.js?v=202612121802"></script>
 <script>
 (function () {
   const GBI = ['south-africa', 'turkey', 'poland', 'hungary', 'czech-republic', 'romania', 'serbia', 'egypt',
@@ -57,7 +58,17 @@
   const data = (window.SOVEREIGNS || []).filter(d => GBI.includes(d.slug));
   const tbl = document.getElementById('le-tbl'), status = document.getElementById('le-status');
   if (!data.length) { status.textContent = 'No sovereign data loaded.'; return; }
-  const asof = data.map(d => d.asof).filter(Boolean).sort().pop();
+  const parseAsofMs = (s) => {
+    const m = String(s || '').match(/^(\d{1,2})-([A-Za-z]{3})-(\d{2,4})$/);
+    if (m) {
+      const yr = m[3].length === 2 ? 2000 + parseInt(m[3], 10) : parseInt(m[3], 10);
+      const t = Date.parse(`${m[2]} ${m[1]}, ${yr} UTC`);
+      if (!Number.isNaN(t)) return t;
+    }
+    const t2 = Date.parse(s);
+    return Number.isNaN(t2) ? 0 : t2;
+  };
+  const asof = data.map(d => d.asof).filter(Boolean).sort((a, b) => parseAsofMs(a) - parseAsofMs(b)).pop();
   status.textContent = `${data.length} markets · data records as of ${asof} · ${data.filter(d => d.ceemea).length} CEEMEA`;
   const COLS = [
     ['policy_rate_pct', 'Policy rate %'], ['cpi_latest_yoy_pct', 'CPI y/y %'], ['ex_ante_real_rate_pct', 'Real policy rate %'],
@@ -73,7 +84,11 @@
     }
     const v = (d.ind || {})[k]; const per = (d.asof_ind || {})[k] || '';
     if (v == null || v === '') return ['', ''];
-    return [typeof v === 'number' ? (Math.abs(v) >= 100 ? v.toFixed(0) : v.toFixed(1)) : String(v), per];
+    if (typeof v === 'number') {
+      const clean = Math.abs(v) < 0.05 ? 0 : v;
+      return [Math.abs(clean) >= 100 ? clean.toFixed(0) : clean.toFixed(1), per];
+    }
+    return [String(v), per];
   }
   let sortKey = null, dir = -1;
   function render() {
@@ -84,7 +99,7 @@
     });
     tbl.innerHTML = `<thead><tr><th data-k="">Country</th>${COLS.map(([k, l]) => `<th data-k="${k}">${l}</th>`).join('')}</tr></thead><tbody>` +
       rows.map(d => `<tr class="${d.ceemea ? 'ceemea' : ''}"><td><a href="sovereigns.html#${d.slug}">${d.country}</a><span class="per">${d.ceemea ? 'CEEMEA' : d.group || ''}${NOTE[d.slug] ? ' · ' + NOTE[d.slug] : ''}</span></td>` +
-        COLS.map(([k]) => { const [v, p] = cell(d, k); const cls = k === 'ex_ante_real_rate_pct' && v !== '' ? (parseFloat(v) >= 2 ? 'good' : parseFloat(v) < 0 ? 'bad' : '') : ''; return `<td class="num ${cls}">${v}<span class="per">${p}</span></td>`; }).join('') + '</tr>').join('') + '</tbody>';
+        COLS.map(([k]) => { const [v, p] = cell(d, k); const cls = k === 'ex_ante_real_rate_pct' && v !== '' ? (parseFloat(v) >= 2 ? 'good' : parseFloat(v) < 0 ? 'bad' : '') : ''; const pEsc = String(p || '').replace(/"/g, '&quot;'); return `<td class="num ${cls}" title="${pEsc}">${v}<span class="per">${p}</span></td>`; }).join('') + '</tr>').join('') + '</tbody>';
     tbl.querySelectorAll('th').forEach(th => th.onclick = () => { const k = th.dataset.k; if (!k) { sortKey = null; } else if (sortKey === k) dir = -dir; else { sortKey = k; dir = -1; } render(); });
   }
   render();

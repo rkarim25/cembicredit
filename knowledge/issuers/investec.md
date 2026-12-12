@@ -4,13 +4,13 @@ _Page created 01-Dec-26 from `database/issuers/investec.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2025A |  |  | 12.2 |  |  |
 | 2026A |  |  | 13.6 |  |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=investec) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/investec.json)

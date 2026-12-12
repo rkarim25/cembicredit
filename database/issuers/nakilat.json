@@ -16,7 +16,7 @@
     "model_file": "Nakilat_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-814e-9ba9-d790ec4c4a91",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nakilat_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "QAR",
     "provenance": "Nakilat FY25 Audited Financial Statements & Fitch Rating Report, read 28-Nov-26"
@@ -26,35 +26,43 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "QAR",
-      "source": "Nakilat FY24 Audited Financial Statements (QSE Filing), read 28-Nov-26",
+      "source": "Nakilat FY2024 Audited Financial Statements (QSE), read 12-Dec-26",
+      "revenue": 4530.0,
       "net_profit": 1640.0,
       "observations": {
-        "notes": "FY24 net profit QAR 1.64bn."
+        "notes": "FY24 total income/revenue QAR 4,530m, net profit QAR 1,640m (+5.1% YoY)."
       }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "QAR",
-      "source": "Nakilat FY25 Audited Financial Statements & Fitch Report (Filing), read 28-Nov-26",
+      "source": "Nakilat FY2025 Audited Financial Statements (QSE), read 12-Dec-26",
       "revenue": 4780.0,
-      "ebitda": 3550.0,
-      "calculated_ebitda": 3550.0,
-      "ebitda_margin_pct": 74.3,
+      "ebitda": 3620.0,
+      "calculated_ebitda": 3620.0,
+      "reported_ebitda": 3620.0,
+      "ebitda_margin_pct": 75.7,
       "net_profit": 1690.0,
       "gross_debt": 21400.0,
       "observations": {
-        "notes": "FY25 total income QAR 4.78bn ($1.31bn; operating rev ~QAR 3.4bn), EBITDA QAR 3.55bn, net profit QAR 1.69bn ($460m, +3.1% YoY), total debt ~QAR 20bn-22.8bn (133% net debt/adj equity) scaling for 112-vessel fleet."
+        "notes": "FY25 total income QAR 4,780m (operating rev QAR 4,040m), EBITDA QAR 3,620m, PAT QAR 1,690m (+3.1% YoY), gross debt QAR 21,400m."
       }
     },
     {
-      "period": "2026E",
+      "period": "9M26",
       "is_audited": false,
       "currency": "QAR",
-      "source": "S&P / Nakilat 2026 Capex & Fleet Guidance, read 28-Nov-26",
-      "capex": 55.0,
+      "source": "Nakilat 9M 2026 Interim Financial Results (QSE, Oct-26), read 12-Dec-26",
+      "revenue": 3610.0,
+      "ebitda": 2690.0,
+      "calculated_ebitda": 2690.0,
+      "reported_ebitda": 2690.0,
+      "ebitda_margin_pct": 74.5,
+      "net_profit": 1290.0,
+      "gross_debt": 22800.0,
       "observations": {
-        "notes": "2026 maintenance capex light at $10m-$15m (~QAR 55m) post-2025 dry-docking peak; growth capex dedicated to North Field LNG carrier newbuilds."
+        "notes": "9M26 total income QAR 3,610m (+3.5% YoY; operating rev QAR 3,400m), EBITDA QAR 2,690m (-2.3% YoY), PAT QAR 1,290m, gross debt QAR 22,800m (+QAR 2.8bn vs YE25 on 40-vessel newbuild funding)."
       }
     }
   ],
@@ -90,7 +98,7 @@
     "source": "Nakilat Inc. $850m Sr Sec 2033 & $300m Sub Sec 2033 bonds + QAR ~21.4bn (~$5.88bn) LNG carrier project debt."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Constructive / QatarEnergy-Contracted LNG Shipping Monopoly (AA- / A+)",
       "target_price": null,
@@ -115,6 +123,7 @@
       "ownership_governance": "Listed on QSE; anchored by QatarEnergy and Qatari state-affiliated shareholders."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Upgraded with FY24-FY25 audited & 9M26 interim QSE filings (9M26 total income QAR 3.61bn, EBITDA QAR 2.69bn, debt QAR 22.8bn); removed unbacked 2026E row.",
       "FY25: Total income QAR 4.78bn ($1.31bn), EBITDA QAR 3.55bn, net profit QAR 1.69bn (+3.1% YoY).",
       "Fitch affirmed Nakilat Inc. $850m Sr Sec 2033 at AA- and $300m Sub 2033 at A+ (Stable).",
       "2026E: 2026 maintenance capex light at $10m-$15m (~QAR 55m) post-2025 dry-docking peak; growth capex dedicated to North Field LNG carrier newbuilds."
@@ -285,6 +294,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "AA- Sr Sec / A+ Sub (Fitch)",
       "price": null,
       "ytm": null,

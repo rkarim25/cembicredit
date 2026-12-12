@@ -16,7 +16,7 @@
     "model_file": "Mersin_Port_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8137-a300-f5105d03c70b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mersin_Port_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials rebuilt 29-Nov-26 from Mersin International Port FY24/FY25 & H1 2026 Interim Statements; quotes await [BBG]",
@@ -28,23 +28,32 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Mersin International Port (MIP) FY24 Fitch/S&P Credit Review, read 27-Nov-26",
+      "source": "Mersin International Port (MIP) FY2024 Audited Consolidated FS (Euronext), read 12-Dec-26",
       "gross_debt": 600.0,
       "net_leverage": 2.0,
       "observations": {
-        "notes": "FY24 revenue +7.7% YoY, EBITDA margin 62.1% (vs 66% prior), ~$600m Nov-28 Eurobond, net leverage ~2.0x."
-      }
+        "notes": "FY24 audited rev $444.74m (+7.7% YoY), Adj EBITDA $276.00m (62.06% margin), $600m Nov-28 notes."
+      },
+      "revenue": 444.7,
+      "ebitda": 276.0,
+      "calculated_ebitda": 276.0,
+      "reported_ebitda": 276.0,
+      "ebitda_margin_pct": 62.1
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Fitch BB- Positive & S&P B Rating Reviews + XS2696793012 Bond Filings, read 26-Nov-26",
-      "ebitda_margin_pct": 65.0,
+      "source": "Mersin International Port (MIP) FY2025 Audited Consolidated FS (Euronext), read 12-Dec-26",
+      "ebitda_margin_pct": 46.7,
       "gross_debt": 600.0,
       "observations": {
-        "notes": "Unregulated USD-denominated port tariffs generate 60-70% EBITDA margins; $600m 8.25% Nov-28 senior unsecured notes (XS2696793012 / US590454AC80). Fitch outlook Positive alongside Turkey sovereign ceiling."
-      }
+        "notes": "FY25 audited rev $520.73m (+17.1% YoY), Adj EBITDA $243.04m (46.67% margin under Turkish wage/cost inflation)."
+      },
+      "revenue": 520.7,
+      "ebitda": 243.0,
+      "calculated_ebitda": 243.0,
+      "reported_ebitda": 243.0
     },
     {
       "period": "H126",
@@ -56,8 +65,12 @@
       "reported_ebitda": 129.2,
       "ebitda": 129.2,
       "ebitda_margin_pct": 48.0,
-      "gross_debt": 1000.0,
-      "observations": "H126 operating revenue $269.0m (+5.3% YoY vs $255.5m H125); Adj. EBITDA $129.2m (48.0% margin); total non-derivative financial liabilities >$1.0bn incl. lease structures."
+      "gross_debt": 759.5,
+      "observations": {
+        "notes": "H126 rev $269.03m, Adj EBITDA $129.18m (48.02% margin), cash $108.98m, total debt $759.5m ($602.4m bonds + $138.2m loans + $18.9m leases)."
+      },
+      "cash": 109.0,
+      "net_debt": 650.5
     }
   ],
   "capital_structure_tranches": [
@@ -89,7 +102,7 @@
     "source": "MIP $600m 8.25% Nov-28 Eurobond (XS2696793012)."
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / USD-Tariff PSA-Operated Turkish Gateway Port (BB- Pos / B)",
       "target_price": null,
@@ -114,6 +127,7 @@
       "ownership_governance": "PSA International (51%) & Akfen Holding / IFM (49%)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24 ($444.7m rev / $276.0m EBITDA) & FY25 ($520.7m rev / $243.0m EBITDA) Euronext FS plus exact H126 cash ($109.0m) & gross debt ($759.5m).",
       "2026: Fitch affirmed BB- with Positive Outlook; 60-70% USD-tariff EBITDA margin resilience.",
       "2024A: FY24 revenue +7.7% YoY, EBITDA margin 62.1% (vs 66% prior), ~$600m Nov-28 Eurobond, net leverage ~2.0x.",
       "H126 operating revenue $269.0m (+5.3% YoY vs $255.5m H125); Adj. EBITDA $129.2m (48.0% margin); total non-derivative financial liabilities >$1.0bn incl. lease structures."
@@ -308,6 +322,19 @@
       "spread_bp": null,
       "net_leverage": 2.0,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.0,
+      "ebitda": 276.0,
       "fcf": null,
       "guidance_status": "On Track"
     }

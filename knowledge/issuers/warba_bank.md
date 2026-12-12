@@ -4,13 +4,14 @@ _Page created 02-Dec-26 from `database/issuers/warba_bank.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A- / A (Kuwaiti CBK-Regulated Islamic Bank).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2024A |  |  | 12.8 | 17.3 |  |
+| 2025A |  |  | 10.93 | 16.9 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=warba_bank) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/warba_bank.json)
 <!-- auto-data-end -->

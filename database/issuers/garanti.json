@@ -16,7 +16,7 @@
     "model_file": "Garanti_BBVA_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681b0a24cef773b2df3f3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Garanti_BBVA_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "provenance": "financials rebuilt 24-Nov-26 from Garanti BBVA FY2025 & 9M/3Q 2026 BRSA KAP filings",
     "financials_currency": "TRY"
@@ -34,7 +34,9 @@
       "npl_pct": 3.3,
       "observations": {
         "notes": "FY25 assets TRY 4.548tn, NPAT TRY 111.26bn, CAR 17.5% ex-forbearances, NPL 3.3%."
-      }
+      },
+      "loans": 2675521.7,
+      "deposits": 3142198.2
     },
     {
       "period": "9M26",
@@ -1114,6 +1116,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- / B1",
+      "price": 99.8,
+      "ytm": 6.55,
+      "spread_bp": 195,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1226,6 +1241,7 @@
       "ownership_governance": "85.97% owned by BBVA; BIST-listed (GARAN)."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 (BRSA): Sector-leading NPAT TRY 98.2bn (+16% YoY, 27.5% ROAE), assets TRY 5.6tn, deposits TRY 3.6tn, CET1 12.0%, CAR 16.1%.",
       "9M 2026 Results: Net profit TRY 98bn (+16% YoY), ROAE 27.5%, NPL 3.9% (up from 3.2% Q126), Consolidated CAR 16.1%.",
       "9M26 assets ~TRY 5.60tn, deposits TRY 3.60tn, NPAT TRY 98.2bn (+16% YoY; Q3 TRY 33.8bn), ROAE 27.5%, NIM ~6.0%, CET1 12.0%, CAR 16.1%."
@@ -1242,7 +1258,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Garanti BBVA."
       }
     ],
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-12",
     "management_questions": [
       {
         "question": "Detail credit card & GPL NPL inflows driving the rise from 3.2% (Q1) to 3.9% (Q3) and 2027 cost-of-risk guidance.",

@@ -6,49 +6,36 @@
   <title>CEMBI Credit Master Platform | Corporate & Bank Credit Research</title>
   <link rel="icon" href="favicon.svg">
   <script src="site-scroll-init.js"></script>
-  <link rel="stylesheet" href="css/style.css?v=202612070519">
-  <script src="js/formatters.js?v=202612070519"></script>
-  <script src="js/issuers_data.js?v=202612070519"></script>
-  <script src="js/history_data.js?v=202612070519"></script>
-  <script src="js/app.js?v=202612070519"></script>
-  <link rel="stylesheet" href="css/site-header.css?v=202612070519">
-  <script defer src="js/site-header.js?v=202612070519"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612121802">
+  <script src="js/formatters.js?v=202612121802"></script>
+  <script src="js/issuers_data.js?v=202612121802"></script>
+  <script src="js/history_data.js?v=202612121802"></script>
+  <script src="js/app.js?v=202612121802"></script>
+  <link rel="stylesheet" href="css/site-header.css?v=202612121802">
+  <script defer src="js/site-header.js?v=202612121802"></script>
 </head>
 <body>
 
-  <header>
-    <div class="brand">
-      <div class="brand-logo">CEMBI</div>
+  <div class="container">
+
+    <!-- Compact Screener Page Header (unified top nav comes from site-header.js) -->
+    <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px; margin-bottom:16px; padding-bottom:12px; border-bottom:1px solid var(--border-color, #e2e8f0);">
       <div>
-        <div class="brand-title">CEMBI Credit Master Platform</div>
-        <div class="brand-subtitle" id="header-universe-sub">Corporate &amp; Bank Credit Screener</div>
+        <h1 style="font-size:22px; font-weight:800; color:var(--text-main, #0f172a); letter-spacing:-0.02em; margin:0 0 3px 0;">Corporate &amp; Bank Credit Screener</h1>
+        <div id="header-universe-sub" style="font-size:12.5px; color:var(--text-muted, #475569);">CEEMEA &amp; EM Credit Coverage &bull; Multi-Period Financials &amp; Institutional Models</div>
+      </div>
+      <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+        <a href="javascript:void(0)" class="btn-action" id="nav-news-link" onclick="openNewsModal()" style="display:none; font-size:12px;">
+          📰 Credit &amp; Macro News <span id="nav-news-badge" class="badge badge-sector" style="margin-left:4px; font-size:10px; font-weight:700;">--</span>
+        </a>
+        <a href="flags.html" id="nav-flags-link" class="btn-action" style="background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-weight:700; font-size:12px;" title="Improving &amp; Deteriorating Credit Recommendations">
+          🚩 Credit Flags
+        </a>
+        <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank" rel="noopener" style="font-size:12px;">
+          GitHub Repo
+        </a>
       </div>
     </div>
-    <nav>
-      <a href="index.html" class="nav-link active">Comp Sheet &amp; Screener</a>
-      <a href="javascript:void(0)" class="nav-link" id="nav-news-link" onclick="openNewsModal()" style="border-left:1px solid #e2e8f0; padding-left:14px;">
-        📰 Credit &amp; Macro News <span id="nav-news-badge" class="badge badge-sector" style="margin-left:4px; font-size:10px; font-weight:700;">--</span>
-      </a>
-      <a href="company.html" class="nav-link">Company Page</a>
-      <a href="local_em.html" class="nav-link">GBI-EM Desk</a>
-      <a href="cdx.html" class="nav-link">CDX Desk</a>
-      <a href="ust.html" class="nav-link">UST Curve</a>
-      <a href="restructuring.html" class="nav-link">Restructuring Hub</a>
-      <a href="trends.html" class="nav-link">Zero-AI Trends</a>
-      <a href="notes.html" class="nav-link">Footnotes</a>
-      <a href="reports.html" class="nav-link">Reports</a>
-      <a href="knowledge.html" class="nav-link">Knowledge</a>
-      <a href="sovereigns.html" class="nav-link">Sovereigns</a>
-      <a href="flags.html" id="nav-flags-link" class="btn-action" style="background:#eff6ff; border:1px solid #bfdbfe; color:#1d4ed8; font-weight:700;" title="Improving &amp; Deteriorating Credit Recommendations">
-        🚩 Credit Flags
-      </a>
-      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank" rel="noopener">
-        GitHub Repo
-      </a>
-    </nav>
-  </header>
-
-  <div class="container">
 
     <!-- Top KPI Grid -->
     <div class="kpi-grid">

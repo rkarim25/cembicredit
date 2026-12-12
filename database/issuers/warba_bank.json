@@ -16,7 +16,7 @@
     "model_file": "Warba_Bank_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8121-a782-f53ec6f57178",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Warba_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "KWD",
     "provenance": "Warba Bank FY25 Audited & 9M 2026 Boursa Kuwait Filings, read 2026-12-02; quotes await [BBG]"
@@ -26,9 +26,16 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "KWD",
-      "source": "Warba Bank FY25 Audited Boursa Kuwait Report",
-      "net_profit": 50.0,
-      "observations": "FY25 milestone net profit KD 50.0m supported by Islamic financing and investment portfolio growth."
+      "source": "Warba Bank FY25 Audited Boursa Kuwait Report; Warba Bank K.S.C.P. FY2025 Audited Consolidated Financial Statements & Basel III Capital Disclosures (warbabank.com)",
+      "net_profit": 49.6,
+      "observations": {
+        "notes": "FY25 audited assets KWD 5,740m, financing receivables KWD 4,020m, deposits KWD 3,500m, PAT KWD 49.62m (+121% YoY), CAR 16.9%."
+      },
+      "assets": 5740.0,
+      "loans": 4020.0,
+      "deposits": 3500.0,
+      "car_pct": 16.9,
+      "cet1_pct": 10.93
     },
     {
       "period": "9M26",
@@ -41,6 +48,19 @@
       "net_profit": 36.7,
       "equity": 825.8,
       "observations": "9M26 PAT KD 36.7m (EPS 6.93 fils); assets KD 6.6bn (+8% YoY), financing KD 4.5bn, deposits KD 4.1bn (+19% YoY), equity KD 825.8m; Oct-26 KD 80m 5.50% AT1 Sukuk closed."
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Warba Bank K.S.C.P. FY2024 Audited Annual Report (Boursa Kuwait / Nasdaq Dubai), read 12-Dec-26",
+      "assets": 5190.0,
+      "net_profit": 22.4,
+      "car_pct": 17.3,
+      "cet1_pct": 12.8,
+      "observations": {
+        "notes": "FY24 audited assets KWD 5,190m, PAT KWD 22.4m, CAR 17.3%, CET1 12.8%."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -95,7 +115,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Fast-Growing Kuwaiti Islamic Challenger (KD 6.6bn Assets, Fresh KD 80m AT1)",
       "target_price": null,
@@ -120,6 +140,7 @@
       "ownership_governance": "Listed on Boursa Kuwait (WARBABANK); significant Kuwait sovereign/institutional shareholder base; CBK regulated."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 Boursa Kuwait/Nasdaq Dubai balance sheets (assets KWD 5.19bn -> KWD 5.74bn, CAR 17.3% -> 16.9%, FY25 PAT KWD 49.6m).",
       "9M26 Boursa Kuwait: PAT KD 36.7m (EPS 6.93 fils), assets KD 6.6bn (+8% YoY), financing KD 4.5bn, deposits KD 4.1bn (+19% YoY), equity KD 825.8m.",
       "Oct-26 Capital Raise: Settled KD 80m 5.50% perpetual AT1 Mudarabah Sukuk (first call Oct-31).",
       "FY25 Audited: Milestone net profit of KD 50.0m."
@@ -239,6 +260,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A- / A (Kuwaiti CBK-Regulated Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A- / A (Kuwaiti CBK-Regulated Islamic Bank)",
       "price": null,
       "ytm": null,

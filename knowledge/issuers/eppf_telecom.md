@@ -4,13 +4,14 @@ _Page created 28-Nov-26 from `database/issuers/eppf_telecom.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB Stable (Fitch / S&P) / Baa2 (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 2410.0 | 1150.0 |  |  |  |  |
+| 2024A | 2123.0 | 1005.0 |  |  | 1.9 |  |
+| 2025A | 2413.0 | 1152.0 |  |  | 2.5 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=eppf_telecom) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/eppf_telecom.json)

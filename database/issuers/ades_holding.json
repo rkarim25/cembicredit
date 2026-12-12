@@ -129,7 +129,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Saudi Backlog-Backed Deleveraging Watch",
       "target_price": null,
@@ -156,13 +156,20 @@
     },
     "recent_drivers": [
       "9M26 Results (Nov-26): Revenue SAR 6.77bn (+44% YoY), EBITDA SAR 3.20bn (46.8%), FCF SAR 1,218m, net debt SAR 19.66bn; FY26 EBITDA guidance SAR 4.50-4.87bn reiterated.",
-      "FY25 Audited: Revenue SAR 6,685m, EBITDA >SAR 3,350m, net debt SAR 17,791m post Shelf Drilling acquisition."
+      "FY25 Audited: Revenue SAR 6,685m, EBITDA >SAR 3,350m, net debt SAR 17,791m post Shelf Drilling acquisition.",
+      "Backlog & Capex Pivot: Contracted backlog anchored by Saudi Aramco/GCC NOCs while maintenance capex remains ~SAR 540m (9M26) vs SAR 1.80bn growth/Saipem rig outlays.",
+      "FY24 Audited Baseline: Revenue SAR 6,199.0m (+43.1% YoY), EBITDA SAR 3,036.8m (49.0% margin), net debt SAR 11,313m (3.73x)."
     ],
     "catalysts": [
       {
         "date": "2027-03-15",
         "event": "FY2026 Audited Annual Results & Deleveraging Trajectory",
         "impact": "Verifies achievement of SAR 4.50-4.87bn EBITDA guidance and post-Saipem net leverage peak."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 Rig Utilization & Post-Saipem FCF Print",
+        "impact": "Monitors offshore jack-up re-contracting and working capital normalization."
       }
     ],
     "management_questions": [
@@ -177,6 +184,12 @@
         "focus_area": "Deleveraging",
         "relevance": "Measures FCF allocation between capex, dividends (SAR 265m 2H25), and debt paydown.",
         "conviction_trigger": "Clear commitment to deleverage below 3.0x Net Debt/EBITDA."
+      },
+      {
+        "question": "How is ADES managing variable interest rate exposure on SAR 19.66bn net debt after the Dec-26 +25bps SAMA/Fed rate hike?",
+        "focus_area": "Interest Rate & Coverage",
+        "relevance": "Floating-rate SAIBOR/SOFR bank debt absorbs higher cash interest.",
+        "conviction_trigger": "Cash interest coverage >4.0x with hedging >50%."
       }
     ]
   },
@@ -194,6 +207,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.73,
+      "ebitda": 3036.8,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
       "price": null,
       "ytm": null,

@@ -28,9 +28,16 @@
   function fmt(v, unit) {
     if (v == null) return '';
     if (typeof v !== 'number') return v;
-    return unit === 'bp' ? Math.round(v).toString() : (Math.abs(v) >= 100 ? v.toFixed(0) : v.toFixed(1));
+    const clean = Math.abs(v) < 0.05 && unit !== 'bp' ? 0 : v;
+    return unit === 'bp' ? Math.round(clean).toString() : (Math.abs(clean) >= 100 ? clean.toFixed(0) : clean.toFixed(1));
   }
   function rating(r) { return r && r.rating ? r.rating + (r.outlook ? ' ' + r.outlook[0].toLowerCase() : '') : ''; }
+  function ratingTriplet(ratings) {
+    const r = ratings || {};
+    const vals = [rating(r.fitch), rating(r.sp), rating(r.moodys)];
+    if (!vals.some(Boolean)) return '—';
+    return vals.map(x => x || '—').join(' / ');
+  }
   function rows() {
     const f = q.value.toLowerCase(), rg = region.value;
     return data.filter(d => (!f || (d.country || '').toLowerCase().includes(f)) && (!rg || (rg === '__ceemea' ? d.ceemea : d.group === rg)));
@@ -47,9 +54,9 @@
     h += '<th>As of</th><th>Open</th></tr></thead><tbody>';
     list.forEach(d => {
       h += `<tr><td class="name" data-slug="${d.slug}">${d.country || d.slug}<br><span class="sv-meta">${d.region || ''}</span></td>`;
-      h += `<td title="${(d.ratings.fitch||{}).date||''} / ${(d.ratings.sp||{}).date||''} / ${(d.ratings.moodys||{}).date||''}">${rating(d.ratings.fitch)} / ${rating(d.ratings.sp)} / ${rating(d.ratings.moodys)}</td>`;
-      h += `<td title="${((d.imf.programme || '') + (d.imf.size_usd_bn ? ' | USD ' + d.imf.size_usd_bn + 'bn' : '') + (d.imf.next_review ? ' | next review ' + d.imf.next_review : '')).replace(/"/g, '')}">${(d.imf.programme || '').replace(/\s*\(.*$/, '').slice(0, 34)}</td>`;
-      inds.forEach(i => { const v = d.ind[i.key]; const asof = d.asof_ind && d.asof_ind[i.key] ? d.asof_ind[i.key] : ''; h += `<td class="${cls(i, v)}" title="${(d.src[i.key] || '').replace(/"/g, '')}">${fmt(v, i.unit)}${v != null && asof ? '<br><span class="sv-asof">' + asof + '</span>' : ''}</td>`; });
+      h += `<td title="${(d.ratings.fitch||{}).date||''} / ${(d.ratings.sp||{}).date||''} / ${(d.ratings.moodys||{}).date||''}">${ratingTriplet(d.ratings)}</td>`;
+      h += `<td title="${((d.imf.programme || '') + (d.imf.size_usd_bn ? ' | USD ' + d.imf.size_usd_bn + 'bn' : '') + (d.imf.next_review ? ' | next review ' + d.imf.next_review : '')).replace(/"/g, '')}">${(d.imf.programme || '').replace(/\s*\(.*$/, '')}</td>`;
+      inds.forEach(i => { const v = d.ind[i.key]; const asof = d.asof_ind && d.asof_ind[i.key] ? d.asof_ind[i.key] : ''; const tip = [d.src[i.key] || '', asof].filter(Boolean).join(' · ').replace(/"/g, ''); h += `<td class="${cls(i, v)}" title="${tip}">${fmt(v, i.unit)}${v != null && asof ? '<br><span class="sv-asof" title="' + asof.replace(/"/g, '') + '">' + asof + '</span>' : ''}</td>`; });
       h += `<td class="sv-meta">${d.asof || ''}</td><td>${d.report.open_items ?? ''}</td></tr>`;
     });
     tbl.innerHTML = h + '</tbody>';

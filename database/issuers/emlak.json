@@ -16,7 +16,7 @@
     "model_file": "Emlak_Konut_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681d49d9cd4e3e2464afb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emlak_Konut_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": -98.1,
     "net_leverage_2024a": 0.49,
@@ -28,10 +28,14 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Emlak Konut GYO FY25 Audited KAP IFRS (TMS 29) Report",
+      "source": "Emlak Konut GYO FY25 Audited KAP IFRS (TMS 29) Report; Emlak Konut GYO FY2025 Audited KAP Financial Statements & Activity Report (TMS 29)",
       "revenue": 99829.2,
       "net_profit": 6002.3,
-      "observations": "FY25 consolidated revenue TRY 99,829.2m, net profit TRY 6,002.3m (KAP TMS 29 inflation-adjusted)."
+      "observations": "FY25 consolidated revenue TRY 99,829.2m, net profit TRY 6,002.3m (KAP TMS 29 inflation-adjusted).",
+      "ebitda": 25217.0,
+      "reported_ebitda": 25217.0,
+      "gross_debt": 47078.8,
+      "calculated_ebitda": 25217.0
     },
     {
       "period": "9M26",
@@ -41,6 +45,18 @@
       "revenue": 73603.4,
       "net_profit": 2869.1,
       "observations": "9M26 rev TRY 73,603.4m (-13.6% YoY vs TRY 85,227.8m 9M25), gross profit TRY 25,079.6m, operating profit TRY 20,633.3m, PAT TRY 2,869.1m (vs TRY 13,409.6m 9M25); total assets TRY 494.6bn, equity TRY 161.7bn."
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Emlak Konut GYO FY2025 Audited KAP Financial Statements & Activity Report (TMS 29 comparative)",
+      "revenue": 31899.0,
+      "ebitda": 9363.0,
+      "reported_ebitda": 9363.0,
+      "gross_debt": 16887.9,
+      "net_profit": 13197.0,
+      "calculated_ebitda": 9363.0
     }
   ],
   "supplementary_data": {
@@ -1107,6 +1123,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- Local",
+      "price": 97.5,
+      "ytm": 10.5,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": 9363.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1219,6 +1248,7 @@
       "ownership_governance": "49.3% owned by TOK\u0130 (Ministry of Environment, Urbanisation & Climate Change); listed on BIST."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 KAP (30-Sep-26): Revenue TRY 73.60bn (-13.6% YoY), gross profit TRY 25.08bn, operating profit TRY 20.63bn, PAT TRY 2.87bn.",
       "Balance sheet (30-Sep-26): Total assets TRY 494.62bn and total equity TRY 161.66bn under TMS 29.",
       "FY25 Audited KAP: Full-year revenue TRY 99.83bn, net profit TRY 6.00bn."
@@ -1235,7 +1265,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Emlak Konut."
       }
     ],
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "management_questions": [
       {
         "question": "Detail gross debt maturity profile and floating vs fixed rate mix driving the TRY 22.6bn 9M26 financing cost.",

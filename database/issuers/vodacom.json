@@ -16,25 +16,69 @@
     "model_file": "Vodacom_Group_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-812d-9218-f759bc697d9f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodacom_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "ZAR",
     "provenance": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Vodacom Group FY2025 Audited Annual Results (YE 31-Mar-25, JSE), read 12-Dec-26; Vodacom Group Limited FY2025 Audited Annual Results (year ended 31 March 2025, vodacom-reports.co.za)",
+      "revenue": 152200.0,
+      "ebitda": 55500.0,
+      "calculated_ebitda": 55500.0,
+      "reported_ebitda": 55500.0,
+      "ebitda_margin_pct": 36.5,
+      "net_leverage": 0.9,
+      "observations": {
+        "notes": "FY25 (YE Mar-25) revenue ZAR 152.2bn, EBITDA ZAR 55.5bn, net debt/EBITDA 0.9x."
+      },
+      "net_debt": 52100.0
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Vodacom Group FY2026 Audited Annual Results (YE 31-Mar-26, JSE), read 12-Dec-26",
+      "revenue": 167700.0,
+      "ebitda": 62600.0,
+      "calculated_ebitda": 62600.0,
+      "reported_ebitda": 62600.0,
+      "ebitda_margin_pct": 37.3,
+      "net_leverage": 1.0,
+      "observations": {
+        "notes": "FY26 (YE Mar-26) revenue ZAR 167.7bn (+10.1% YoY), EBITDA ZAR 62.6bn (+12.8% YoY), net debt/EBITDA 1.0x."
+      }
+    },
+    {
       "period": "H1_FY27",
       "is_audited": false,
       "currency": "ZAR",
-      "source": "Vodacom Group H1 FY27 Reviewed Interims (6M ended 30-Sep-26)",
+      "source": "Vodacom Group H1 FY27 Interim Results (6M ended 30-Sep-26, JSE), read 12-Dec-26",
       "revenue": 102500.0,
+      "ebitda": 42700.0,
       "calculated_ebitda": 42700.0,
       "reported_ebitda": 42700.0,
-      "ebitda": 42700.0,
-      "ebitda_margin_pct": 41.6,
-      "net_debt": 135600.0,
+      "ebitda_margin_pct": 41.7,
       "net_leverage": 1.6,
-      "observations": "H1 FY27 (Sep-26) rev R102.5bn (+25.6% reported; service rev R85.1bn +29.4% / +13.3% pro-forma), EBITDA R42.7bn (+40.0% reported / +18.0% pro-forma, 41.6% margin); net debt R135.6bn (vs R56.8bn) post R35bn Safaricom funding + R18.1bn consolidated Safaricom debt; reported 1.6x / pro-forma 1.3x leverage."
+      "observations": {
+        "notes": "H1 FY27 revenue ZAR 102.5bn (+25.6% YoY), EBITDA ZAR 42.7bn (+40.0% YoY) consolidating 55% Safaricom from 30-Jun-26; reported net leverage 1.6x (1.3x pro forma annualized)."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Vodacom Group Limited FY2026 Audited Annual Results (year ended 31 March 2026, vodacom-reports.co.za)",
+      "revenue": 167652.0,
+      "ebitda": 62626.0,
+      "reported_ebitda": 62626.0,
+      "net_debt": 63000.0,
+      "net_leverage": 1.0,
+      "calculated_ebitda": 62626.0
     }
   ],
   "capital_structure_tranches": [
@@ -87,7 +131,7 @@
     "thesis": "Low 1.3x pro-forma leverage across South Africa, Egypt, and newly consolidated Safaricom supports full senior recovery."
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Pan-African Telecom Leader (1.3x Pro-Forma Lev Post Safaricom Consolidation)",
       "target_price": null,
@@ -112,6 +156,7 @@
       "ownership_governance": "Listed on JSE (VOD); ~65% owned by Vodafone Group plc."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY25 (ZAR 152.2bn rev / 0.9x) and FY26 (ZAR 167.7bn rev / ZAR 62.6bn EBITDA / 1.0x) results alongside H1 FY27 Safaricom consolidation.",
       "H1 FY27 (30-Sep-26): Rev R102.5bn (+25.6% rep), service rev R85.1bn (+13.3% pro-forma), EBITDA R42.7bn (+40.0% rep / +18.0% pro-forma, 41.6% margin).",
       "30-Jun-26: Consolidated Safaricom as subsidiary; net debt rose to R135.6bn (1.6x rep / 1.3x pro-forma).",
       "Pro-forma mix: South Africa represents 39% of revenue & 34% of EBITDA as Egypt/Safaricom scale."
@@ -231,6 +276,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
       "price": null,
       "ytm": null,

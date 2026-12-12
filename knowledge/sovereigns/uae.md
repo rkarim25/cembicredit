@@ -4,7 +4,7 @@ _Page created 09-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -18,8 +18,8 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Fiscal balance | 4.9 % GDP | 2026E | IMF WEO via repo data record |
 | Real GDP growth | 3.1 % | 2026E | IMF WEO via repo data record |
 | Nominal GDP | 621.5 USD bn | 2026E | IMF WEO via repo data record |
-| Bank NPL ratio | 2.79 % | 2026-Q1 | IMF FSI |
-| Bank capital ratio | 16.83 % | 2026-Q1 | IMF FSI |
+| Bank NPL ratio | 2.25 % | 2026-Q3 | IMF FSI |
+| Bank capital ratio | 17 % | 2026-Q3 | IMF FSI |
 
 Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, reer_broad_real, reserves_ex_gold_usd_bn.
 

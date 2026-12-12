@@ -4,9 +4,15 @@ _Page created 27-Nov-26 from `database/issuers/georgian_rail.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- (S&P/Fitch).
+
+| Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
+|---|---:|---:|---:|---:|---:|---:|
+| 2024A | 656.9 | 221.1 |  | 1107.7 |  |  |
+| 2025A | 612.4 | 205.0 |  |  | 6.1 |  |
+_USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=georgian_rail) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/georgian_rail.json)
 <!-- auto-data-end -->

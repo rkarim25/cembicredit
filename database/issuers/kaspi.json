@@ -16,7 +16,7 @@
     "model_file": "Kaspi_kz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-814a-87de-d589e71215cc",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kaspi_kz_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -46,7 +46,8 @@
       "gross_debt": 331992.0,
       "cfo": 673611.0,
       "tax_expense": 260908.0,
-      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,331,918m) + D&A (KZT 78,252m) = KZT 1,410,170m; Gross debt = DebtSecurities issued (includes $650m 6.25% 2030 Eurobond)."
+      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,331,918m) + D&A (KZT 78,252m) = KZT 1,410,170m; Gross debt = DebtSecurities issued (includes $650m 6.25% 2030 Eurobond).",
+      "reported_ebitda": 1556372.0
     },
     {
       "period": "9M26",
@@ -72,7 +73,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "JSC Kaspi.kz FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001985487), read 06-Dec-26",
+      "source": "JSC Kaspi.kz FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001985487), read 06-Dec-26; JSC Kaspi.kz FY2025 Form 20-F Consolidated Financial Statements & Notes (SEC EDGAR / IR)",
       "revenue": 2532156.0,
       "net_profit": 1056834.0,
       "deposits": 6561950.0,
@@ -82,7 +83,8 @@
       "gross_debt": 51050.0,
       "cfo": 581892.0,
       "tax_expense": 218060.0,
-      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,282,289m) + D&A (KZT 28,834m) = KZT 1,311,123m; Gross debt = DebtSecurities issued (excluding customer deposits)."
+      "ebitda_reconciliation_comment": "Fintech/banking consolidated basis: PBT (KZT 1,282,289m) + D&A (KZT 28,834m) = KZT 1,311,123m; Gross debt = DebtSecurities issued (excluding customer deposits).",
+      "reported_ebitda": 1300044.0
     }
   ],
   "capital_structure_tranches": [
@@ -345,6 +347,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1311123.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BBB- (Fitch) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

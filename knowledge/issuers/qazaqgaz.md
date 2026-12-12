@@ -4,13 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/qazaqgaz.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- QAZGAS 5.625% May 2036 ($700M, S&P BBB-): price 97.2, YTM 5.95%, spread 190bp (as of 2026-11-25).
+- QAZGAS 5.625% May 2036 ($700M, S&P BBB-): price 97.2, YTM 5.95%, spread 190bp (as of 2026-12-12).
 - Rating as recorded: BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2024A | 1259400.2 |  |  |  |  |  |
 | 2025A | 1349814.0 |  |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 

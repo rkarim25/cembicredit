@@ -16,7 +16,7 @@
     "model_file": "Sohar_International_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8103-83a4-d2a5119ab619",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sohar_International_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "OMR",
     "provenance": "Sohar International FY25 & 9M 2026 MSX Filings + Fitch BB+ Review, read 2026-12-01; quotes await [BBG]"
@@ -35,11 +35,13 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "OMR",
-      "source": "Sohar International FY25 MSX & Fitch BB+ Review",
+      "source": "Sohar International FY25 MSX & Fitch BB+ Review; Sohar International Bank S.A.O.G. FY2025 Annual Report / MSX Disclosures",
       "assets": 8324.0,
       "cet1_pct": 13.5,
       "net_profit": 100.1,
-      "observations": "FY25 PAT ~$260m (~OMR 100.1m), CET1 13.5% at YE25."
+      "observations": "FY25 PAT ~$260m (~OMR 100.1m), CET1 13.5% at YE25.",
+      "loans": 5763.9,
+      "deposits": 6826.8
     },
     {
       "period": "9M26",
@@ -272,6 +274,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

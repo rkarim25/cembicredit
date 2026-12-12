@@ -6,16 +6,18 @@
 <title>Peer Comparison | CEMBI Credit</title>
 <link rel="icon" href="favicon.svg">
 <script src="site-scroll-init.js"></script>
-<link rel="stylesheet" href="css/style.css?v=202612070519">
-<link rel="stylesheet" href="css/site-header.css?v=202612070519">
-<script src="js/formatters.js?v=202612070519"></script>
-<script src="js/issuers_data.js?v=202612070519"></script>
-<script defer src="js/site-header.js?v=202612070519"></script>
+<link rel="stylesheet" href="css/style.css?v=202612121802">
+<link rel="stylesheet" href="css/site-header.css?v=202612121802">
+<script src="js/formatters.js?v=202612121802"></script>
+<script src="js/issuers_data.js?v=202612121802"></script>
+<script defer src="js/site-header.js?v=202612121802"></script>
 <style>
   .cp-wrap { padding: 20px 24px 48px; max-width: min(1760px, 100%); width: 100%; margin: 0 auto; color: var(--text-main, #0f172a); }
   .cp-wrap h1 { margin: 0 0 6px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--text-main, #0f172a); }
   .cp-panel { border: 1px solid var(--border-color, #e2e8f0); border-radius: 10px; background: var(--bg-card, #fff); padding: 14px 16px; margin-bottom: 12px; box-shadow: var(--shadow-sm); min-width: 0; max-width: 100%; }
-  .cp-row { display: flex; gap: 14px; flex-wrap: wrap; align-items: flex-end; }
+  .cp-row { display: flex; gap: 12px 14px; flex-wrap: wrap; align-items: flex-end; }
+  .cp-row + .cp-row { margin-top: 10px; padding-top: 10px; border-top: 1px solid #f1f5f9; }
+  .cp-row-top { align-items: flex-start; }
   .cp-field { display: flex; flex-direction: column; gap: 3px; font-size: 12px; color: var(--text-muted, #475569); min-width: 0; max-width: 100%; }
   .cp-field select, .cp-field input { padding: 5px 7px; border-radius: 6px; border: 1px solid var(--border-color, #e2e8f0); background: var(--bg-card, #fff); color: var(--text-main, #0f172a); font: inherit; font-size: 12.5px; max-width: 100%; }
   .cp-field select[multiple] { min-width: min(150px, 100%); height: 96px; }
@@ -53,30 +55,44 @@
 
   <div class="cp-panel">
     <div class="cp-row">
-      <div class="cp-field">Preset<div class="cp-presets" id="presets"></div></div>
+      <div class="cp-field" style="flex:1 1 100%;">Preset<div class="cp-presets" id="presets"></div></div>
+    </div>
+    <div class="cp-row cp-row-top">
       <div class="cp-field">Sector<select id="f-sector" multiple></select></div>
       <div class="cp-field">Country<select id="f-country" multiple></select></div>
       <div class="cp-field">Region<select id="f-region" multiple></select></div>
-      <div class="cp-field">Type<select id="f-type"><option value="">All</option><option value="corp">Corporates</option><option value="bank">Banks</option></select></div>
-      <div class="cp-field">Rating bucket<select id="f-rating"><option value="">All</option><option value="IG">IG (BBB- and above)</option><option value="BB">BB</option><option value="B">B</option><option value="CCC">CCC and below</option></select></div>
-      <div class="cp-field">Add issuer<input id="f-add" list="issuer-list" placeholder="ticker or name"><datalist id="issuer-list"></datalist></div>
-      <button type="button" class="cp-btn" id="btn-apply">Apply filters</button>
-      <button type="button" class="cp-btn" id="btn-clear">Clear group</button>
-      <button type="button" class="cp-btn" id="btn-save">Save group as preset</button>
+      <div class="cp-field" style="display:flex; flex-direction:column; gap:8px; flex:1 1 280px;">
+        <div class="cp-row">
+          <div class="cp-field">Type<select id="f-type"><option value="">All</option><option value="corp">Corporates</option><option value="bank">Banks</option></select></div>
+          <div class="cp-field">Rating bucket<select id="f-rating"><option value="">All</option><option value="IG">IG (BBB- and above)</option><option value="BB">BB</option><option value="B">B</option><option value="CCC">CCC and below</option></select></div>
+          <div class="cp-field">Add issuer<input id="f-add" list="issuer-list" placeholder="ticker or name"><datalist id="issuer-list"></datalist></div>
+        </div>
+        <div class="cp-row">
+          <button type="button" class="cp-btn" id="btn-apply">Apply filters</button>
+          <button type="button" class="cp-btn" id="btn-clear">Clear group</button>
+          <button type="button" class="cp-btn" id="btn-save">Save group as preset</button>
+        </div>
+      </div>
     </div>
     <div class="cp-chips" id="chips"></div>
   </div>
 
   <div class="cp-panel">
-    <div class="cp-row">
-      <div class="cp-field">Period<select id="period"></select></div>
-      <div class="cp-field">Metrics (ctrl-click)<select id="metrics" multiple style="height:150px;min-width:min(240px, 100%);width:100%"></select></div>
-      <div class="cp-field">Chart metric<select id="chart-metric"></select></div>
-      <div class="cp-field">Scatter X<select id="sx"></select></div>
-      <div class="cp-field">Scatter Y<select id="sy"></select></div>
-      <div class="cp-field">Time-series metric<select id="ts-metric"></select></div>
-      <button type="button" class="cp-btn primary" id="btn-render">Update table and charts</button>
-      <button type="button" class="cp-btn" id="btn-csv">Export CSV</button>
+    <div class="cp-row cp-row-top">
+      <div class="cp-field">Metrics (ctrl-click)<select id="metrics" multiple style="height:126px;min-width:min(240px, 100%);width:100%"></select></div>
+      <div class="cp-field" style="display:flex; flex-direction:column; gap:10px; flex:1 1 420px;">
+        <div class="cp-row">
+          <div class="cp-field">Period<select id="period"></select></div>
+          <div class="cp-field">Chart metric<select id="chart-metric"></select></div>
+          <div class="cp-field">Scatter X<select id="sx"></select></div>
+          <div class="cp-field">Scatter Y<select id="sy"></select></div>
+          <div class="cp-field">Time-series metric<select id="ts-metric"></select></div>
+        </div>
+        <div class="cp-row">
+          <button type="button" class="cp-btn primary" id="btn-render">Update table and charts</button>
+          <button type="button" class="cp-btn" id="btn-csv">Export CSV</button>
+        </div>
+      </div>
     </div>
   </div>
 
@@ -89,6 +105,6 @@
   </div>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
-<script src="js/comps.js?v=202612070519"></script>
+<script src="js/comps.js?v=202612121802"></script>
 </body>
 </html>

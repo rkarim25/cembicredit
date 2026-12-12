@@ -4,13 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/erdemir.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- EREGL 7.95% 2029: price 98.5, YTM 7.95%, spread 355bp (as of 2026-12-07).
+- EREGL 7.95% 2029: price 98.5, YTM 7.95%, spread 355bp (as of 2026-12-12).
 - Rating as recorded: BB- / B1.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2024A | 6225.0 | 646.0 |  |  |  |  |
 | 2025A | 5300.0 | 501.0 |  | 963.0 | 1.92 |  |
 _USD m unless the record says otherwise; audited years only._
 

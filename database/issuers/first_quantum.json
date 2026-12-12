@@ -126,7 +126,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / High-Beta CEMBI Copper Deleveraging",
       "target_price": null,
@@ -152,13 +152,20 @@
     },
     "recent_drivers": [
       "Q326 Results: Revenue $2,086m, gross profit $678m, EBITDA $844m, net debt ~$5.3bn on Kansanshi S3 ramp & Cobre Panama stockpiles.",
-      "FY25 Audited: Revenue $5,237m, EBITDA $1,684m, capex $1,134m, net debt $5,192m (3.08x)."
+      "FY25 Audited: Revenue $5,237m, EBITDA $1,684m, capex $1,134m, net debt $5,192m (3.08x).",
+      "Nov-26 Liability Management: Priced $1.0bn 7.25% 2034s to push out maturity wall alongside $2.2bn RCF liquidity and Cobre Panama stockpile monetization.",
+      "FY24 Audited Baseline: Revenue $4,468m, EBITDA $1,422m, net debt $5,530m (3.89x)."
     ],
     "catalysts": [
       {
         "date": "2027-02-20",
         "event": "FY2026 Audited Results & 2027 Production/Capex Guidance",
         "impact": "Quantifies post-S3 FCF inflection and net debt reduction pace toward <2.5x."
+      },
+      {
+        "date": "2027-04-28",
+        "event": "Q1 2027 Production & Kansanshi S3 Steady-State Cost Print",
+        "impact": "Tracks C1 copper cash costs post-S3 commissioning and Zambian power stability."
       }
     ],
     "management_questions": [
@@ -173,6 +180,12 @@
         "focus_area": "Panama Optionality",
         "relevance": "A formal restart settlement would trigger multi-notch credit upside.",
         "conviction_trigger": "Ratified preservation/restart accord removing arbitration overhang."
+      },
+      {
+        "question": "What is the exact 2027 Zambian power sourcing mix and cost impact from regional drought/hydro tariffs?",
+        "focus_area": "Operating Costs",
+        "relevance": "Zambian power surcharges can compress Kansanshi/Sentinel EBITDA margins.",
+        "conviction_trigger": "C1 copper cost sustained <$1.85/lb."
       }
     ]
   },
@@ -190,6 +203,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.83,
+      "ebitda": 1443.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
       "price": null,
       "ytm": null,

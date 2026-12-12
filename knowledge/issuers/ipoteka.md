@@ -4,12 +4,13 @@ _Page created 28-Nov-26 from `database/issuers/ipoteka.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Positive (Fitch, Sep-26) / BB- Positive (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  |  |  |
 | 2025A |  |  | 17.6 | 21.1 | 3.8 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=ipoteka) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/ipoteka.json)

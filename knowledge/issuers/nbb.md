@@ -4,14 +4,14 @@ _Page created 01-Dec-26 from `database/issuers/nbb.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B+ / B2 Sovereign-Anchored (Mumtalakat 44%+).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
-| 2025A |  |  |  |  |  |
+| 2024A |  |  | 20.4 | 21.5 |  |
+| 2025A |  |  | 19.6 | 20.5 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=nbb) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/nbb.json)
 <!-- auto-data-end -->

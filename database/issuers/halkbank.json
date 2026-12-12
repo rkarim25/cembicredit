@@ -16,7 +16,7 @@
     "model_file": "Halkbank_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6815aba39e1d30b4b8c8a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Halkbank_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "provenance": "financials rebuilt 25-Nov-26 from Halkbank FY2025 Audited & 9M 2026 BRSA Statements (KAP / IR, Nov-26)",
     "financials_currency": "TRY"
@@ -26,25 +26,27 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Halkbank FY2025 Audited Consolidated BRSA Statements (2024 comparative, KAP), read 25-Nov-26",
+      "source": "Halkbank FY2025 Audited Consolidated BRSA Statements (2024 comparative, KAP), read 25-Nov-26; Turkiye Halk Bankasi A.S. FY2024 Audited Consolidated BRSA Financial Statements (KAP)",
       "assets": 3140000.0,
       "deposits": 2460000.0,
       "net_profit": 23230.0,
       "observations": {
         "notes": "FY24 consolidated assets TRY 3.14tn, deposits TRY 2.46tn, consolidated NPAT TRY 23.23bn (bank-only TRY 22.04bn)."
-      }
+      },
+      "loans": 1499801.6
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Halkbank FY2025 Audited Consolidated BRSA Statements (KAP), read 25-Nov-26",
+      "source": "Halkbank FY2025 Audited Consolidated BRSA Statements (KAP), read 25-Nov-26; Turkiye Halk Bankasi A.S. FY2025 Audited Consolidated BRSA Financial Statements (KAP)",
       "assets": 4500000.0,
       "deposits": 3610000.0,
       "net_profit": 28920.0,
       "observations": {
         "notes": "FY25 consolidated assets TRY 4.50tn (+43% YoY), deposits TRY 3.61tn (+47%), consolidated NPAT TRY 28.92bn (bank-only TRY 27.13bn)."
-      }
+      },
+      "loans": 2065896.1
     },
     {
       "period": "9M26",
@@ -1123,6 +1125,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "B / B3",
+      "price": 98.1,
+      "ytm": 7.35,
+      "spread_bp": 275,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1235,6 +1250,7 @@
       "ownership_governance": "87.7% owned by T\u00fcrkiye Wealth Fund (TVF); BIST-listed (HALKB)."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 (Nov-26): Assets TRY 5.38tn, bank-only NPAT TRY 26.27bn (+30% YoY), CAR 14.5%, CET1 9.2%, NPL up to 4.7%.",
       "9M 2026 Filing: Published consolidated 30-Sep-26 BRSA statements showing core balance-sheet growth under normalizing policy.",
       "9M26 consolidated assets ~TRY 5.38tn, bank-only NPAT TRY 26.27bn (+30.0% YoY), bank-only CAR 14.5%, CET1 9.2%, NPL ticked up to 4.7% (from 4.4%) with 10.5% Stage 2 loans."
@@ -1251,7 +1267,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Halkbank."
       }
     ],
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-12",
     "management_questions": [
       {
         "question": "Update on US litigation status, unadjusted CET1 ratio, and FX liquidity vs 2028 senior bond maturities.",

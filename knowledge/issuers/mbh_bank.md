@@ -4,12 +4,13 @@ _Page created 01-Dec-26 from `database/issuers/mbh_bank.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  |  |  |
 | 2025A |  |  | 18.6 | 22.6 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mbh_bank) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mbh_bank.json)

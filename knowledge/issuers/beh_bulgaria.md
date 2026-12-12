@@ -4,13 +4,14 @@ _Page created 02-Dec-26 from `database/issuers/beh_bulgaria.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |  |
+| 2024A | 4520.3 | 710.2 |  |  | 1.1 |  |
+| 2025A | 4726.9 | 696.4 |  |  | 1.5 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=beh_bulgaria) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/beh_bulgaria.json)

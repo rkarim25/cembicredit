@@ -116,7 +116,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Carry Anchor on East Med Gas",
       "target_price": null,
@@ -142,13 +142,20 @@
     },
     "recent_drivers": [
       "Nov-26 9M26 Results: Sales rev $839.3m (vs $758.3m 9M25), record Q326 rev $382.2m & Q3 EBITDA $260.6m, CFO $372.2m; FY26 Leviathan gross rev raised to ~$2.69bn.",
-      "Nov-26 Distribution: Declared $80m profit distribution while holding ~$1.18bn net debt."
+      "Nov-26 Distribution: Declared $80m profit distribution while holding ~$1.18bn net debt.",
+      "Leviathan Expansion & Export Pricing: Regional gas sales to Egypt/Jordan & Phase 1B Leviathan capacity expansion anchor multi-year USD cash flows.",
+      "FY25 Audited Baseline: Leviathan 45.38% WI generated $862.5m net rev and $536.2m EBITDA; net debt ~$1.18bn."
     ],
     "catalysts": [
       {
         "date": "2027-06-30",
         "event": "Leviathan Bond Ltd $600m 6.50% Senior Secured Maturity",
         "impact": "Major gross deleveraging milestone funded via internal cash & reserves."
+      },
+      {
+        "date": "2027-03-15",
+        "event": "FY2026 Audited Financials & Leviathan Phase 1B FID Capex Update",
+        "impact": "Quantifies 2027-2029 expansion capex schedule and partnership funding."
       }
     ],
     "management_questions": [
@@ -163,6 +170,12 @@
         "focus_area": "Cash Flow Visibility",
         "relevance": "Egypt export reliability drives upside above domestic contracts.",
         "conviction_trigger": ">12 BCM/yr run-rate."
+      },
+      {
+        "question": "Will Leviathan Bond Ltd issue a new 2032/2034 project bond tranche to fund Phase 1B or rely on bank debt and cash?",
+        "focus_area": "Bond Supply & Capital Structure",
+        "relevance": "Key determinant of Israeli energy CEMBI issuance.",
+        "conviction_trigger": "Net leverage maintained <=1.5x during Phase 1B peak capex."
       }
     ]
   },
@@ -193,6 +206,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 463.3,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
       "price": null,
       "ytm": null,

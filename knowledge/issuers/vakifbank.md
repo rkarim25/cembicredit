@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/vakifbank.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- VAKBN 6.95% 2029: price 99.2, YTM 6.95%, spread 235bp (as of 2026-12-06).
+- VAKBN 6.95% 2029: price 99.2, YTM 6.95%, spread 235bp (as of 2026-12-12).
 - Rating as recorded: BB- / B1.
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |

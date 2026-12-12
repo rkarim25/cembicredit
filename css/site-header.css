@@ -1,5 +1,5 @@
 /* Shared site header: sections with dropdowns, breadcrumb, back button, search. Theme variables from css/style.css. */
-.site-header { position: sticky; top: 0; z-index: 1000; background: var(--bg-card, #fff); border-bottom: 1px solid var(--border-color, #e2e8f0); box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,.06)); font-family: inherit; }
+.site-header { position: sticky; top: 0; z-index: 1000; background: var(--bg-card, #fff); border-bottom: 1px solid var(--border-color, #e2e8f0); box-shadow: var(--shadow-sm, 0 1px 3px rgba(0,0,0,.06)); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.4; }
 .sh-bar { display: flex; align-items: center; gap: 16px; padding: 8px 22px; max-width: min(1760px, 100%); margin: 0 auto; box-sizing: border-box; }
 .sh-brand { font-weight: 800; font-size: 17px; color: var(--text-main, #0f172a); text-decoration: none; letter-spacing: -0.01em; white-space: nowrap; }
 .sh-brand:hover { color: var(--accent-navy, #0f2942); text-decoration: none; }
@@ -62,7 +62,10 @@ body.has-site-header header > nav { gap: 8px; flex-wrap: wrap; }
 }
 
 @media (max-width: 600px) {
-  .sh-bar { padding: 8px 12px; gap: 8px; }
+  .site-header { position: static; }
+  .sh-bar { padding: 8px 12px; gap: 6px; }
+  .sh-sections { gap: 2px 4px; }
+  .sh-section-btn, .sh-section-link { padding: 5px 8px; font-size: 12.5px; }
   .sh-right { flex: 0 0 100%; width: 100%; margin-left: 0; min-width: 0; }
   .sh-search { max-width: none; width: 100%; }
   .sh-results { left: 0; right: 0; width: 100%; max-width: calc(100vw - 24px); }

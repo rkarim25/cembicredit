@@ -4,7 +4,7 @@ _Page created 07-Dec-26 from `database/issuers/wizz_air.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid).
 

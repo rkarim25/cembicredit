@@ -38,8 +38,8 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 | 24-Nov-26 | CBN (Nigeria) | 308th MPC meeting | CBN calendar via run 2026-10-08 (Nigeria sovereign credit) |
 | 01/02-Dec-26 | NBP (Poland) | MPC decision-making meeting | as above |
 | 04-Dec-26 | NBK (Kazakhstan) | Base rate decision | as above |
-| 08/09-Dec-26 | FOMC | Decision 09-Dec-26 with projections | Federal Reserve 2026 calendar |
-| 10-Dec-26 | TCMB (Turkey) | MPC rate decision | as above |
+| 08/09-Dec-26 | FOMC | Raised target range +25bps to 4.00%–4.25% (12–0 unanimous; SAMA/CBUAE/QCB/CBB matched +25bps on 10-Dec-26) | Federal Reserve / GCC CBs, Dec-26 |
+| 10-Dec-26 | TCMB (Turkey) | Held 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%) | TCMB press release, 10-Dec-26 |
 | 15-Dec-26 | MNB (Hungary) | Rate-setting meeting, Inflation Report | as above |
 | 17-Dec-26 | CNB (Czech Republic) | Bank Board monetary policy meeting | as above |
 | tbc | NBR (Romania) | Autumn monetary policy meeting date not found in the sources checked (2025 pattern: 12-Nov); confirm on bnr.ro | [REZA] or next Romania run |
@@ -78,9 +78,18 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 15-Aug-34: First Quantum Minerals $1.0bn 7.250% Senior Notes maturity (First Quantum / Fitch, Aug-25)
 - 08-Dec-26: Braskem NY SDNY Chapter 15 recognition hearing (Case No. 26-11522, Judge Michael E. Wiles) with dissenting funds opposing recognition of Braskem America Finance; São Paulo court granted 20-business-day extension on $4.9bn rescue docs (SDNY / ICIS, Dec-26)
 - 15-Dec-26: Bank AlJazira Tier 2 SAR Sukuk (SA15EFK0JH39, due Dec-31) early call option execution window (Tadawul / Bank AlJazira, Dec-26)
+- 18-Dec-26: Braskem SDNY Chapter 15 & Brazil RJ court documentation ruling window following 07-08 Dec recognition hearings (SDNY / ICIS, Dec-26)
+- 21-Dec-26: Sibanye-Stillwater $500m 4.25% 2028 convertible bond cash Optional Redemption Date for notes unconverted by 11-Dec-26 deadline (Sibanye SENS, Dec-26)
+- 28-Oct-29: Telekom Srbija $900m 7.000% Senior Unsecured Eurobond maturity (XS2921374273) (Telekom Srbija / Cbonds, Dec-26)
+- 30-Jun-30: Energo-Pro EUR 750m 8.000% Green Senior Notes maturity (XS3063695715) (Energo-Pro / Fitch, Dec-26)
+- 30-Apr-31: Energo-Pro EUR 300m 6.450% Green Senior Notes maturity (XS3201977918) (Energo-Pro / Fitch, Dec-26)
 - 15-Dec-26: Golar LNG FLNG Hilli sale-and-leaseback upsize to $960m targeted closing, releasing ~$472m net liquidity toward ~$2.27bn pro-forma total liquidity (Golar LNG Q326 release, Nov-26)
 - 15-Dec-26: Zorlu Enerji post-RD cure & 6-month coupon deferral implementation watch following 01-Dec-26 Fitch downgrade to RD and immediate upgrade to CC after >95% bondholder consent (Fitch / KAP, Dec-26)
-- 15-Dec-26: Vodafone Ukraine ~$280m Feb-2027 Eurobond (XS2114201622) NBU FX permission / consent launch watch (VF Ukraine / Fitch, Nov-26)
+- 31-Dec-26: Vodafone Ukraine early full Eurobond redemption at par ($273.66m remaining principal on 9.625% Feb-27 notes XS2114201622 via up to $350m US DFC financing) (VF Ukraine, Dec-26)
+- 11-Dec-26: Zorlu Enerji applied to Turkey's SPK via KAP for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji without capital change (KAP, 11-Dec-26)
+- 27-Oct-27: Kernel Holding $300m 6.750% Senior Unsecured Eurobond maturity (XS2244927823 / Fitch CCC-) (Kernel / Cbonds, Dec-26)
+- 12-Mar-30: Al Ahli Bank of Kuwait (ABK) $300m 6.500% Perpetual AT1 first call/reset date (XS2880005140) (ABK / Cbonds, Dec-26)
+- 10-Jan-31: Czechoslovak Group (CSG N.V.) EUR 1.0bn 5.250% (XS3105190576) & USD 1.0bn 6.500% (XS3105188679) Senior Secured Notes maturity (CSG, Dec-26)
 - 15-Dec-26: Transnet SOC Ltd H1 FY27 Interim Financial Results (estimated, Transnet IR, Nov-26)
 - 15-Dec-26: Burgan Bank $500m 2.75% Tier 2 (XS2265369491) 5-year reset/call decision window (Cbonds / Burgan Bank, Nov-26)
 - 11-Dec-26: Sibanye-Stillwater $500m 4.25% 2028 convertible bond (XS2725834043) equity conversion deadline ahead of 21-Dec-26 cash redemption (Sibanye-Stillwater, Nov/Dec-26)

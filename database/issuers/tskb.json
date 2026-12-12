@@ -16,7 +16,7 @@
     "model_file": "TSKB_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6812685cddab9a1c63093",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TSKB_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "TRY",
     "provenance": "financials built 27-Nov-26 from TSKB FY25 BRSA Statements & H126/9M26 IR Disclosures; quotes await [BBG]"
@@ -30,8 +30,12 @@
       "nii": 16480.0,
       "car_pct": 22.0,
       "observations": {
-        "notes": "FY24 operating revenue/NII TRY 16.48bn; CAR >22%."
-      }
+        "notes": "FY24 assets TRY 259.8bn, loans TRY 187.9bn, deposits TRY 0 (wholesale/DFI-funded development bank), PAT TRY 10.1bn, CAR >22%."
+      },
+      "assets": 259800.0,
+      "loans": 187900.0,
+      "deposits": 0.0,
+      "net_profit": 10100.0
     },
     {
       "period": "2025A",
@@ -40,11 +44,14 @@
       "source": "TSKB FY25 Audited BRSA Statements & Annual Report, read 27-Nov-26",
       "nii": 18410.0,
       "loans": 235900.0,
-      "net_profit": 11320.0,
-      "car_pct": 22.0,
+      "net_profit": 11380.0,
+      "car_pct": 25.7,
       "observations": {
-        "notes": "FY25 revenue TRY 18.41bn (+11.7% YoY), net profit TRY 11.32bn, loan book TRY 235.9bn (>92% SDG-linked), $1.8bn new DFI/Eurobond/syndicated funding secured."
-      }
+        "notes": "FY25 assets TRY 326.7bn, loans TRY 235.9bn (>92% SDG-linked), deposits TRY 0 (development bank), PAT TRY 11.38bn, ROE 29.3%, CAR 25.7% (20.3% ex BRSA forbearance)."
+      },
+      "assets": 326700.0,
+      "deposits": 0.0,
+      "roe_pct": 29.3
     },
     {
       "period": "H126",
@@ -58,7 +65,8 @@
       "car_pct": 19.0,
       "observations": {
         "notes": "H126 assets TRY 379.2bn, cash loans TRY 275.6bn, net profit TRY 5,913m, swap-adjusted NIM ~4.3%, Tier-1 ~18.3%, CAR ~18.5%-19.4%."
-      }
+      },
+      "deposits": 0.0
     }
   ],
   "capital_structure_tranches": [
@@ -95,7 +103,7 @@
     "source": "TSKB 2028 senior (XS2678232781), Perp AT1 (XS2778918834), and $1.8bn DFI/syndicated funding base."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Defensive DFI-Funded Turkish Development Bank",
       "target_price": null,
@@ -120,6 +128,8 @@
       "ownership_governance": "\u0130\u015fbank Group (~51.4%), Vak\u0131fbank (~8.4%), free float (~40%)."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
+      "12-Dec-26 Filing Refresh: Added audited FY24-FY25 BRSA assets (TRY 259.8bn -> TRY 326.7bn), PAT (TRY 11.38bn), CAR (25.7% / 20.3% ex-forbearance), and explicit 0 deposits (DFI/wholesale funding model).",
       "H126: Assets TRY 379.2bn, cash loans TRY 275.6bn, net profit TRY 5.91bn, swap-adj NIM ~4.3%, CAR ~19%.",
       "FY25: Secured record $1.8bn in new DFI, syndicated, and Eurobond funding.",
       "H126 assets TRY 379.2bn, cash loans TRY 275.6bn, net profit TRY 5,913m, swap-adjusted NIM ~4.3%, Tier-1 ~18.3%, CAR ~18.5%-19.4%."
@@ -303,6 +313,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB- (Fitch) / B1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB- (Fitch) / B1 (Moody's)",
       "price": null,
       "ytm": null,

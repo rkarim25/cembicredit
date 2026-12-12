@@ -4,14 +4,15 @@ _Page created 27-Nov-26 from `database/issuers/wesoda.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- / B+ (Fitch / S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  | 500.0 |  |  |  |  |
-| 2025A |  | 710.0 |  | 2250.0 | 3.3 |  |
+| 2023A | 1258.0 | 751.0 |  |  |  |  |
+| 2024A | 925.0 | 500.0 |  |  |  |  |
+| 2025A | 918.0 | 710.0 |  | 2250.0 | 3.3 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=wesoda) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/wesoda.json)

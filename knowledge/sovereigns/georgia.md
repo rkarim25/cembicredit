@@ -4,11 +4,11 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 5.85 % | 2026-10 | IMF CPI database |
+| CPI y/y | 5.85 % | 2026-11 | IMF CPI database |
 | Policy rate | 8.25 % | 2026-08 | IMF MFS interest rates |
 | Real policy rate | 2.4 % | derived |  |
 | Gross reserves | 8.25 USD bn | 2026-10 | IMF International Liquidity |
@@ -17,14 +17,14 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Import cover | 3.02 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -0.62 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -5 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 1.14 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 1.21 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 35.1 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -2.3 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 5.3 % | 2026E | IMF WEO |
 | Nominal GDP | 42.72 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 2.56 % | 2026-Q2 | IMF FSI |
-| Bank capital ratio | 22.38 % | 2026-Q2 | IMF FSI |
+| Bank NPL ratio | 2.43 % | 2026-Q3 | IMF FSI |
+| Bank capital ratio | 22.37 % | 2026-Q3 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

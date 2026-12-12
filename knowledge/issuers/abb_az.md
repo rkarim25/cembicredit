@@ -4,13 +4,13 @@ _Page created 25-Nov-26 from `database/issuers/abb_az.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- Rating as recorded: BB Stable (Fitch).
+- Rating as recorded: Baa3 Stable (Moody's Dec-26) / BB+ (Fitch).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
+| 2024A |  |  | 16.9 | 20.2 |  |
 | 2025A |  |  |  |  |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=abb_az) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/abb_az.json)

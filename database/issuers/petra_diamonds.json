@@ -90,7 +90,7 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline",
       "target_price": null,
@@ -115,6 +115,7 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
+      "Dec-26 Refinancing & Operational Watch: Executed multi-faceted balance sheet package extending $228m 2L notes to Mar-2030 and RCF to Dec-2029 with cash-or-equity interest toggle and rights issue.",
       "Dec-26 Distressed Exchange Confirmation: S&P cut to 'SD' ('D' on 2L notes) post DDE extending 2L notes (10.5%-11.5% cash/equity toggle) to Mar-2030 alongside $20m advance offtake and 12m bank extension.",
       "Late-Nov-26 Liquidity Crisis: 30-Sep-26 net debt reached $348m with unrestricted cash at $7m and RCFs fully drawn; CEO Vivek Gadodia stepped down amid strategic review & Cullinan offtake talks.",
       "25 Nov 2026 \u2014 CEO Resignation Notice & $20m Offtake / 12M Lender Forbearance: Buys runway for strategic review amidst ~$348m net debt and FCA trading suspension.",
@@ -182,6 +183,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "petra_diamonds",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "Dec-26 Refinancing & Operational Watch: Executed multi-faceted balance sheet package extending $228m 2L notes to Mar-2030 and RCF to Dec-2029 with cash-or-equity interest toggle and rights issue."
+    },
     {
       "issuer_id": "petra_diamonds",
       "sector": "Materials",
@@ -342,6 +350,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -354,6 +375,14 @@
     "thesis": "In Nov-26 Petra Diamonds' LSE shares were suspended after delaying FY26 audited accounts and its CEO resigned amid Finsch business rescue proceedings. Liquidity was temporarily patched by a $20m Cullinan diamond advance-payment offtake and a 12-month senior lender extension ahead of the Jan-27 deferred interest deadline. Structural recovery anchored by South Africa materials asset perimeter and PDL 10.5%/11.5% 2L Notes Mar 2030 ($228M, XS2289895927) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Multi-Faceted 2029/2030 Maturity Extension & PIK/Equity Toggle",
+      "source": "Conyers / HSF Kramer / LSE Disclosures (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Finalized extension of $228m 2L notes to Mar-2030 and RCF to Dec-2029 alongside equity rights issue.",
+      "details": "Petra completed balance sheet repairs pushing 2L notes to Mar-2030 and RCF to Dec-2029 with a cash-or-equity coupon mechanism to cushion weak rough diamond pricing."
+    },
     {
       "date": "2026-12-01",
       "title": "Q1 FY27 Liquidity Crunch: $348m Net Debt, $7m Cash & CEO Exit",

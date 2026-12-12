@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -152,3 +152,7 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Monetary] The CBE held rates for a fourth consecutive meeting in Aug-26 (Enterprise, 23-Aug-26)
 - [Calendar] 12-Nov-26: CBE MPC decision (CBE, Oct-26)
 - [Calendar] 15-Dec-26: EFF expiry; IMF Board Eighth and final review targeted by mid-Dec-26, Board date unconfirmed at primary source (The National, 29-Oct-26)
+
+### 12-Dec-26 (CEMBI credit & macro desk update)
+- [IMF] IMF Executive Board completed the 8th and final EFF review and 3rd and final RSF review, unlocking ~$2.3bn ($1.5bn EFF + $0.8bn RSF; ~$9.5bn total over 4 years); President al-Sisi indicated Egypt will not seek a follow-on IMF loan (Forbes Middle East / Egypt Today / Daily News Egypt, Dec-26).
+- [Monetary] Nov-26 CPI decelerated to 14.3% y/y; IMF noted 5.1% GDP growth in FY2025/26 while urging faster state divestment and debt reduction (Egypt Today, Dec-26).

@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/thy.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- THYAO 7.25% 2029: price 99.2, YTM 7.45%, spread 340bp (as of 2026-12-06).
+- THYAO 7.25% 2029: price 99.2, YTM 7.45%, spread 340bp (as of 2026-12-12).
 - Rating as recorded: BB- / BB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 24100.0 | 5700.0 |  |  | 1.6 |  |
+| 2024A | 22700.0 | 5700.0 |  |  | 1.1 |  |
+| 2025A | 24100.0 | 5700.0 |  | 8300.0 | 1.6 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=thy) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/thy.json)

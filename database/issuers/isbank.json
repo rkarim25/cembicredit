@@ -16,7 +16,7 @@
     "model_file": "Isbank_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c68161976ad6b744201f41",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Isbank_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "provenance": "financials rebuilt 24-Nov-26 from \u0130\u015fbank FY2025 & 9M/3Q 2026 BRSA KAP filings",
     "financials_currency": "TRY"
@@ -1126,6 +1126,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- / B1",
+      "price": 99.5,
+      "ytm": 6.85,
+      "spread_bp": 225,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1238,6 +1251,7 @@
       "ownership_governance": "38.1% \u0130\u015fbank Pension Fund, 28.1% CHP (Treasury-custody), 33.8% free float."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 (BRSA): Assets TRY 5.30tn, NII TRY 111.4bn, NPAT TRY 40.4bn, NPL 4.2%, CET1 13.5% & CAR 17.2% post-IRB transition.",
       "Q3/9M 2026 Results: 9M net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2%).",
       "9M26 assets TRY 5.299tn, loans TRY 2.720tn, deposits TRY 3.547tn, NII TRY 111.4bn (swap-adj TRY 78.3bn), NPAT TRY 40.4bn, ROE 12.3% (RoTE 14.8%), NPL 4.2%, CET1 13.5% & CAR 17.2% boosted by IRB transition."
@@ -1254,7 +1268,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcrkiye \u0130\u015f Bankas\u0131."
       }
     ],
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-12",
     "management_questions": [
       {
         "question": "Quantify CET1 vs Total CAR impact from the IRB transition and dividend expectations from \u015ei\u015fecam.",

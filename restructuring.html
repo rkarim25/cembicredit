@@ -11,8 +11,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
-  <link rel="stylesheet" href="css/style.css?v=202612070519">
-  <script src="js/issuers_data.js?v=202612070519"></script>
+  <link rel="stylesheet" href="css/style.css?v=202612121802">
+  <script src="js/issuers_data.js?v=202612121802"></script>
   
   <style>
     :root {
@@ -156,9 +156,23 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
       gap: 10px;
       margin-bottom: 12px;
+    }
+
+    .sandbox-title-group {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .sandbox-header > a.btn-gold {
+      flex-shrink: 0;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 480px) {
+      .sandbox-header { flex-wrap: wrap; }
     }
     
     .sandbox-title-group h3 {
@@ -313,37 +327,10 @@
       .sandbox-metrics { grid-template-columns: 1fr; }
     }
   </style>
-<link rel="stylesheet" href="css/site-header.css?v=202612070519">
-<script defer src="js/site-header.js?v=202612070519"></script>
+<link rel="stylesheet" href="css/site-header.css?v=202612121802">
+<script defer src="js/site-header.js?v=202612121802"></script>
 </head>
 <body>
-
-  <!-- Top Global Header -->
-  <header>
-    <div class="brand">
-      <div class="brand-logo">CEMBI</div>
-      <div>
-        <div class="brand-title">Credit Master Platform</div>
-        <div class="brand-subtitle" id="restruct-universe-sub">273 Corporate &amp; Bank Issuers &bull; Multi-Year Cash Flow Models &bull; Restructuring &amp; Workout Engines</div>
-      </div>
-    </div>
-    <nav>
-      <a href="index.html" class="nav-link">Comp Sheet &amp; Screener</a>
-      <a href="company.html" class="nav-link">Company Page</a>
-      <a href="restructuring.html" class="nav-link active" style="color:var(--accent-restruct); font-weight:800;" title="Special Situations, Workouts & Interactive Restructuring Sandboxes">⚖️ Restructuring Hub</a>
-      <a href="local_em.html" class="nav-link" style="color:#0369a1; font-weight:700;">🌐 GBI-EM Desk</a>
-      <a href="cdx.html" class="nav-link" style="color:#6d28d9; font-weight:700;">📊 CDX Desk</a>
-      <a href="ust.html" class="nav-link" style="color:#166534; font-weight:700;">📈 UST Curve</a>
-      <a href="trends.html" class="nav-link">Zero-AI Trends</a>
-      <a href="notes.html" class="nav-link">Footnotes</a>
-      <a href="index.html" class="btn-action btn-primary">
-        📊 Comp Sheet Screener
-      </a>
-      <a href="https://github.com/rkarim25/cembicredit" class="btn-action" target="_blank" rel="noopener">
-        GitHub Repo
-      </a>
-    </nav>
-  </header>
 
   <div class="container">
     
@@ -674,7 +661,39 @@
       renderRestructTable();
     }
 
+    function hydrateSandboxCards() {
+      if (typeof MASTER_ISSUERS === 'undefined' || !Array.isArray(MASTER_ISSUERS)) return;
+      const byId = {};
+      MASTER_ISSUERS.forEach(it => { if (it && it.metadata && it.metadata.id) byId[it.metadata.id] = it; });
+      const cards = [
+        { cardId: 'card-ZOREN', issuerId: 'zorlu' },
+        { cardId: 'card-BRASKM', issuerId: 'braskem' },
+        { cardId: 'card-ARAGVI', issuerId: 'aragvi' }
+      ];
+      cards.forEach(({ cardId, issuerId }) => {
+        const card = document.getElementById(cardId);
+        const item = byId[issuerId];
+        if (!card || !item || !item.metadata) return;
+        const m = item.metadata;
+        const badgeEl = card.querySelector('.sandbox-meta .badge');
+        if (badgeEl && m.rating) {
+          badgeEl.textContent = m.rating;
+          badgeEl.className = 'badge ' + (isDistressedRating(m.rating) ? 'badge-stress' : 'badge-hy');
+        }
+        const metaSpans = card.querySelectorAll('.sandbox-meta > span');
+        const spreadSpan = metaSpans[metaSpans.length - 1];
+        if (spreadSpan && m.spread_bp != null && Number.isFinite(Number(m.spread_bp))) {
+          spreadSpan.textContent = `+${Number(m.spread_bp).toLocaleString()} bp spread`;
+        }
+        const metricVals = card.querySelectorAll('.sandbox-metric-val');
+        if (metricVals[0] && m.price != null && Number.isFinite(Number(m.price)) && Number(m.price) > 0) {
+          metricVals[0].textContent = `$${Number(m.price).toFixed(2)}`;
+        }
+      });
+    }
+
     document.addEventListener("DOMContentLoaded", () => {
+      hydrateSandboxCards();
       renderRestructTable();
       handleHashTarget();
     });

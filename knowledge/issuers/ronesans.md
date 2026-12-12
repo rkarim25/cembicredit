@@ -4,13 +4,14 @@ _Page created 01-Dec-26 from `database/issuers/ronesans.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B+ Stable (Fitch RR4 / S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  | 17900.0 |  |  | 4.4 |  |
+| 2023A | 82995.6 |  |  |  |  |  |
+| 2024A | 124300.0 | 17900.0 |  |  | 4.4 |  |
 | 2025A |  | 36300.0 |  |  | 4.4 |  |
 _USD m unless the record says otherwise; audited years only._
 

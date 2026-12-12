@@ -612,6 +612,13 @@
   "annotations": [
     {
       "issuer_id": "aragvi",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "07-Dec-26 Consent & Grace Deadline: Aragvi navigated 07-Dec-26 consent/amendment thresholds after late-Nov coupon misses (S&P SD / Fitch RD), offering enhanced cash flow reporting & business plan transparency for early-2027 deferral."
+    },
+    {
+      "issuer_id": "aragvi",
       "sector": "Consumer",
       "topic": "Dec-26 Revised Consent (07-Dec Deadline)",
       "source": "Fitch / S&P / Filings (Dec-26)",
@@ -1650,6 +1657,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1811,7 +1831,7 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)",
       "target_price": null,
@@ -1836,6 +1856,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "07-Dec-26 Consent & Grace Deadline: Aragvi navigated 07-Dec-26 consent/amendment thresholds after late-Nov coupon misses (S&P SD / Fitch RD), offering enhanced cash flow reporting & business plan transparency for early-2027 deferral.",
       "04-Dec-26 / 07-Dec-26: Fitch downgraded IDR to 'RD' (04-Dec) and S&P cut to 'SD' (notes 'D') after 30-Nov grace expiry; extended consent solicitation closes 07-Dec-26 with 18-Dec-26 monthly CF reporting & $247m PXF renewal talks.",
       "07-Dec-26 Deadline: Extended consent solicitation to defer ~$44m coupons on $450m 2029 & $300m 2031 notes through late Feb-27 under $1.342bn debt cap & RP freeze; S&P/Fitch SD/C watch.",
       "Late-Nov/Dec-26 Revised Consent Terms: Shortened coupon deferral target from March to February 2027, added $1.342bn debt cap, dividend halt, shareholder loan subordination, interest on deferred coupons, rolling 3-month cash flows from mid-Dec; consent deadline extended to 07-Dec-26.",
@@ -1845,6 +1866,11 @@
       "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD)."
     ],
     "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "Proposed Coupon Deferral & PXF Rollover Sunset",
+        "impact": "Binary test of comprehensive debt restructuring vs enforcement."
+      },
       {
         "date": "30-Nov-26",
         "event": "Grace period & consent solicitation voting deadline on EUR 450m 2029 / $300m 2031 notes (~$44m coupon deferral)",
@@ -1880,6 +1906,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "07-Dec-26 Consent Solicitation & Reporting Stipulations",
+      "source": "Fitch / S&P / Bondblox (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Consent deadlines and grace period expirations converged around 07-Dec-26 under S&P 'SD' / Fitch 'RD' status.",
+      "details": "Aragvi offered enhanced financial reporting, weekly/monthly cash-flow transparency, $1.342bn debt cap, and updated business plans to secure early-2027 coupon deferral and extend PXF working-capital facilities."
+    },
     {
       "date": "2026-12-07",
       "title": "07-Dec-26 Restructuring Update: Fitch 'RD' (04-Dec), S&P 'SD' & 07-Dec Consent Deadline",

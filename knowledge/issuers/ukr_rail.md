@@ -4,13 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/ukr_rail.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- RAILUA 8.25% 2026 (LPN): price 64.0, YTM 19.25%, spread 1485bp (as of 2026-11-29).
+- RAILUA 8.25% 2026 (LPN): price 64.0, YTM 19.25%, spread 1485bp (as of 2026-12-12).
 - Rating as recorded: RD / D (Selective Default, 2026).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
+| 2024A | 2640.0 | 420.0 |  |  |  |  |
 | 2025A | 2189.0 | 293.0 |  |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 

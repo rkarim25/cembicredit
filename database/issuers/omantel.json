@@ -16,7 +16,7 @@
     "model_file": "Omantel_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ac-8720-c8b0fa72fcb0",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Omantel_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "OMR",
     "provenance": "financials built 25-Nov-26 from Omantel FY2025 Audited & H1 2026 MSX Interim Results; quotes await [BBG]",
@@ -28,11 +28,17 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "OMR",
-      "source": "Omantel FY2025 Audited Financial Statements (2024 restated comparative), read 25-Nov-26",
-      "net_profit": 197.7,
+      "source": "Omantel FY2025 Audited Financial Statements (2024 restated comparative), read 25-Nov-26; Omantel FY2024 Audited Consolidated Financial Statements (omantel.om)",
+      "net_profit": 306.8,
       "observations": {
-        "notes": "FY24 restated group net profit OMR 197.7m."
-      }
+        "notes": "FY24 consolidated group revenue OMR 3,030.1m (+3.0% YoY), EBITDA OMR 1,041.2m, total net profit OMR 306.8m (attributable OMR 78.1m)."
+      },
+      "revenue": 3030.1,
+      "ebitda": 1041.2,
+      "calculated_ebitda": 1041.2,
+      "reported_ebitda": 1041.2,
+      "ebitda_margin_pct": 34.4,
+      "gross_debt": 2367.1
     },
     {
       "period": "2025A",
@@ -45,9 +51,12 @@
       "ebitda_margin_pct": 33.9,
       "net_profit": 371.0,
       "observations": {
-        "notes": "FY25 group revenue OMR 3,413.1m (+11.4% YoY), EBITDA OMR 1,155.4m (+10.6% YoY), group NPAT OMR 371.0m (+87.7% YoY), parent NPAT OMR 88.4m (+63.1% YoY)."
+        "notes": "FY25 group revenue OMR 3,413.1m (+11.4% YoY), EBITDA OMR 1,155.4m (+10.6%), net profit OMR 371.0m, net debt ~OMR 2.90bn (~2.51x)."
       },
-      "calculated_ebitda": 1155.4
+      "calculated_ebitda": 1155.4,
+      "net_debt": 2900.0,
+      "net_leverage": 2.51,
+      "gross_debt": 2573.8
     },
     {
       "period": "H126",
@@ -56,8 +65,9 @@
       "source": "Omantel H1 2026 Unaudited Financial Results (MSX), read 25-Nov-26",
       "net_profit": 292.8,
       "observations": {
-        "notes": "H126 group net profit surged 73.5% YoY to OMR 292.8m (following Q126 NPAT OMR 107.9m, +52.2% YoY)."
-      }
+        "notes": "H126 group revenue OMR 1,705.0m (+5.7% YoY), net profit OMR 292.8m (+73.5% YoY incl. Zain Ventures gains)."
+      },
+      "revenue": 1705.0
     }
   ],
   "capital_structure_tranches": [
@@ -89,7 +99,7 @@
     "source": "Otel Sukuk $500m Jan-31 benchmark (consolidated group also carries Zain Group subsidiary debt)."
   },
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Deleveraging Oman Incumbent + Zain Cash Engine (Ba1 / BB+)",
       "target_price": null,
@@ -114,6 +124,7 @@
       "ownership_governance": "51% Oman Investment Authority; MSX listed (OTEL)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Populated FY24 consolidated revenue (OMR 3,030.1m) & EBITDA (OMR 1,041.2m), FY25 net debt (OMR 2.90bn), and H126 revenue (OMR 1,705m).",
       "04-Dec-26 Sovereign Catalyst: Fitch affirmed Oman at 'BBB-' and revised Outlook to Positive (rising-star trajectory supporting Omani sovereign/GRE spreads).",
       "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "H126: Group NPAT surged 73.5% YoY to OMR 292.8m after FY25 EBITDA reached OMR 1,155.4m (+10.6%).",
@@ -323,6 +334,19 @@
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1041.2,
       "fcf": null,
       "guidance_status": "On Track"
     }

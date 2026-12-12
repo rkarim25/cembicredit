@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -17,14 +17,13 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Import cover | 5 months | Sep-26 | Central Bank of Armenia (reported as more than 5 months) |
 | Current account, last 4Q | -2.74 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -9.8 % GDP | Q2-26 | Armstat, Balance of Payments Q2 2026 |
-| REER z-score (10y) | 1.37 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 1.42 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 50.6 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.4 % GDP | 2026 (tracking) | Ministry of Finance, State Budget Execution |
 | Real GDP growth | 5.25 % | 2026E | IMF |
 | Nominal GDP | 31.87 USD bn | 2026E | IMF WEO |
 | Bank NPL ratio | 1.16 % | 2025-Q3 | IMF FSI |
-| Bank capital ratio | 20.5 % | 2025-Q3 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

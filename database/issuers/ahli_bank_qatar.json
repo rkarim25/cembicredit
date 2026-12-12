@@ -116,7 +116,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / High-CAR Qatari Senior Bank",
       "target_price": null,
@@ -141,13 +141,20 @@
     },
     "recent_drivers": [
       "Nov-26 New Issue: Priced $500m 6.125% 5Y senior unsecured RegS EMTN due Nov-2031 (Moody's A2).",
-      "9M26 Results: PAT steady at QAR 677m (+0.1% YoY); FY25 assets QAR 62.7bn, CAR 19.6%."
+      "9M26 Results: PAT steady at QAR 677m (+0.1% YoY); FY25 assets QAR 62.7bn, CAR 19.6%.",
+      "Sovereign Support & Ownership: Qatar Investment Authority (QIA) ~47.7% anchor ownership underpins Moody's A2 rating and EMTN funding access.",
+      "FY24 Audited Baseline: Assets QAR 59.59bn, net loans QAR 35.66bn, deposits QAR 32.15bn, PAT QAR 892m, CAR 21.2%."
     ],
     "catalysts": [
       {
         "date": "2027-01-25",
         "event": "FY2026 Audited Results & Dividend / CAR Disclosure",
         "impact": "Verifies full-year 2026 asset quality, LDR trend post-Nov-26 bond, and CET1/CAR levels."
+      },
+      {
+        "date": "2027-04-20",
+        "event": "Q1 2027 Interim Financials & Deposit Growth Print",
+        "impact": "Tracks LDR normalization after Nov-26 $500m 6.125% 2031 EMTN settlement."
       }
     ],
     "management_questions": [
@@ -156,6 +163,18 @@
         "focus_area": "Wholesale Funding",
         "relevance": "Tests deposit mobilization vs wholesale EMTN dependence.",
         "conviction_trigger": "LDR trending toward <=105% with stable NIM."
+      },
+      {
+        "question": "What share of QAR 39.6bn loans sits in Qatari real estate/contracting and what is Stage 2 migration?",
+        "focus_area": "Asset Quality",
+        "relevance": "Real estate concentration is a core mid-tier Qatari bank credit sensitivity.",
+        "conviction_trigger": "NPL <2.0% and Stage 2 <7.0%."
+      },
+      {
+        "question": "Will QIA maintain its ~47.7% shareholding if ABQK raises capital to support balance sheet growth?",
+        "focus_area": "Sovereign Support",
+        "relevance": "Moody's A2 rating relies heavily on sovereign ownership support.",
+        "conviction_trigger": "Unchanged QIA anchor stake and CAR >=19%."
       }
     ]
   },
@@ -173,6 +192,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "A2 Stable (Moody's Nov-26)",
       "price": null,
       "ytm": null,

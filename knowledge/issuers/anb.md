@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/anb.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A- Stable (Fitch) / A- Stable (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
 | 2024A |  |  |  |  |  |
-| 2025A |  |  | 16.4 |  |  |
+| 2025A |  |  | 16.4 | 20.02 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=anb) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/anb.json)
 <!-- auto-data-end -->

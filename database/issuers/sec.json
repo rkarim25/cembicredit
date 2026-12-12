@@ -16,7 +16,7 @@
     "model_file": "Saudi_Electricity_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8163-b1bb-dffb5ff226e3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Saudi_Electricity_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "fcf_2024a": -3030.2,
     "net_leverage_2024a": 3.2,
@@ -54,6 +54,16 @@
         "notes": "9M26 rev SAR 87.2bn (+11.5%), EBITDA SAR 34.7bn (+6.6%), NPAT SAR 12.1bn (+4.3%), RAB +16.6% YoY to SAR 278.8bn, adj capex SAR 59.6bn supported by SAR 64.4bn new financing."
       },
       "calculated_ebitda": 34700.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Saudi Electricity Company FY2024 Audited Consolidated Financial Statements & FY2025 Tadawul Filing (se.com.sa / saudiexchange.sa)",
+      "revenue": 88666.0,
+      "ebitda": 37700.0,
+      "gross_debt": 144245.5,
+      "calculated_ebitda": 37700.0
     }
   ],
   "supplementary_data": {
@@ -1116,6 +1126,19 @@
       "spread_bp": 110,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "A1 / A",
+      "price": 99.2,
+      "ytm": 5.15,
+      "spread_bp": 110,
+      "net_leverage": null,
+      "ebitda": 37700.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
     }

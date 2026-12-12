@@ -4,14 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/omantel.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba1 (Moody's) / BB+ (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |  |
-| 2025A | 3413.1 | 1155.4 |  |  |  |  |
+| 2024A | 3030.1 | 1041.2 |  |  |  |  |
+| 2025A | 3413.1 | 1155.4 |  | 2900.0 | 2.51 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=omantel) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/omantel.json)

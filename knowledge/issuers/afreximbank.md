@@ -4,13 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/afreximbank.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 (Moody's) / BBB (Fitch).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2024A |  |  |  | 24.0 |  |
+| 2025A |  |  |  | 23.0 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=afreximbank) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/afreximbank.json)
 <!-- auto-data-end -->

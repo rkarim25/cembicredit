@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -24,8 +24,8 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | External debt | 31.8 % GDP | 30-Jun-26 | HMB (Treasury and Finance Ministry) |
 | Real GDP growth | 2.8 % | 2026F | Fitch forecast via Hürriyet Daily News |
 | Nominal GDP | 1,640 USD bn | 2026E | IMF WEO 2026 |
-| Bank NPL ratio | 2.48 % | 2026-Q1 | IMF FSI |
-| Bank capital ratio | 16.52 % | 2026-Q1 | IMF FSI |
+| Bank NPL ratio | 2.6 % | 2026-Q2 | IMF FSI |
+| Bank capital ratio | 16.59 % | 2026-Q2 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 
@@ -312,3 +312,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Politics] Fitch flags a possible early election in late 2027 (Fitch via Voice of Emirates, 18-Jul-26)
 - [Calendar] 10-Dec-26 MPC, the last of 2026 (Intellinews, Sep-26; one position cites 11-Dec-26, unconfirmed)
 - [Monetary] Nov-26 CPI ticked up to 30.08% y/y (+1.11% m/m) from 29.77% in Oct-26 ahead of the 10-Dec-26 TCMB MPC meeting (TurkStat / Anadolu Agency, Dec-26)
+
+### 12-Dec-26 (CEMBI credit & macro desk update)
+- [Monetary] 10-Dec-26 MPC: TCMB held the 1-week repo policy rate unchanged at 36.00% (overnight lending 39.00%, borrowing 34.50%), citing decelerating underlying inflation and softer domestic demand while maintaining readiness to tighten if inflation deteriorates (TCMB / Investing.com / Intellinews, 10-Dec-26).

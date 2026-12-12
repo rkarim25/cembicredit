@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials built 27-Nov-26 from VF Ukraine FY24/FY25 Annual Reports & H126 Results; quotes await [BBG]"
@@ -71,7 +71,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -96,6 +96,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "Dec-26 Early Redemption Notice (31-Dec-26): Set early full redemption date of 31-Dec-26 at par plus accrued interest for remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) funded via up to $350m US DFC facility.",
       "Dec-26 Refinancing Catalyst: Announced plan to deploy up to $350m US DFC financing to redeem the entire $271m 9.625% Feb-2027 Eurobond at par ahead of maturity.",
       "H126: Cash hit $262m (~28% FX), net debt $294m (0.9x LTM EBITDA); Q226 EBITDA $87m.",
       "Nov-26: Feb 11, 2027 ~$280m bond maturity window imminent; bondholder consent/NBU exemption watched closely.",
@@ -111,6 +112,11 @@
         "date": "2027-02-11",
         "event": "Eurobond Final Maturity Date ($280m, XS2114201622)",
         "impact": "Binary repayment vs consent execution event."
+      },
+      {
+        "date": "2026-12-31",
+        "event": "Full Early Eurobond Redemption at Par ($273.66m XS2114201622)",
+        "impact": "Clears Feb-27 Eurobond wall early using DFC financing, removing wartime FX refinancing risk."
       }
     ],
     "management_questions": [
@@ -177,6 +183,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Dec-26 Eurobond Early Par Redemption Set for 31-Dec-26",
+      "source": "VF Ukraine / DFC Financing Announcement (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Early full redemption of $273.66m 9.625% Feb-27 notes scheduled for 31-Dec-26 via $350m DFC facility.",
+      "details": "Eliminates the Feb 11, 2027 maturity overhang without requiring restructuring."
+    },
     {
       "date": "2026-12-07",
       "title": "Dec-26 News: Up to $350m US DFC Facility to Redeem $271m Feb-27 Eurobonds at Par",
@@ -287,6 +301,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

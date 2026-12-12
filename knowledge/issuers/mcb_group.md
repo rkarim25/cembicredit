@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/mcb_group.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL).
 

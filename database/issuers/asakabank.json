@@ -104,7 +104,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Sovereign-Backed Uzbek Transformation Bank",
       "target_price": null,
@@ -138,6 +138,11 @@
         "date": "2027-H1",
         "event": "EBRD Minority Stake / Privatization & Potential Inaugural USD Eurobond",
         "impact": "Governance uplift and sovereign-spread anchor if Eurobond debuts."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited IFRS Results & Stage 3 Write-Off Progress",
+        "impact": "Verifies NPL reduction below 4% following May-26 UZS 1.2trn equity injection."
       }
     ],
     "management_questions": [
@@ -152,6 +157,12 @@
         "focus_area": "Asset Quality",
         "relevance": "Tests adequacy of the May-26 UZS 1.2trn capital injection.",
         "conviction_trigger": "Stage 3 trending below 8% with >75% coverage."
+      },
+      {
+        "question": "What is the UZS vs USD net open FX position and wholesale DFI refinancing pipeline for 2027?",
+        "focus_area": "FX Liquidity",
+        "relevance": "Corporate/SOE lending carries USD funding mismatch risk.",
+        "conviction_trigger": "LDR trending below 160% with stable deposit share >38%."
       }
     ]
   },
@@ -182,6 +193,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
       "price": null,
       "ytm": null,

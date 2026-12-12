@@ -16,7 +16,7 @@
     "model_file": "GTCO_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-818f-844e-da2334a1d426",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/GTCO_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "NGN",
     "provenance": "GTCO FY24/FY25 Audited & 9M 2026 LSE/NGX Filings, read 07-Dec-26; quotes await [BBG]"
@@ -31,15 +31,16 @@
       "deposits": 10400000.0,
       "net_profit": 1017800.0,
       "observations": {
-        "notes": "FY24 audited net loans NGN 2.79trn, deposits NGN 10.40trn, PAT NGN 1,017.8bn (PBT NGN 1.266trn)."
-      }
+        "notes": "FY24 audited assets NGN 14.80trn, net loans NGN 2.79trn, deposits NGN 10.40trn, PAT NGN 1,017.8bn (PBT NGN 1.266trn)."
+      },
+      "assets": 14800000.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "NGN",
       "source": "GTCO Plc FY2025 Audited Annual Report (LSE/NGX, Mar-26), read 07-Dec-26",
-      "assets": 17800000.0,
+      "assets": 17760000.0,
       "loans": 3130000.0,
       "deposits": 12870000.0,
       "net_profit": 865750.0,
@@ -55,8 +56,12 @@
       "source": "GTCO Plc Q3 & 9M 2026 Unaudited Results (LSE RNS, Nov-26), read 07-Dec-26",
       "net_profit": 614600.0,
       "observations": {
-        "notes": "9M26 unaudited PBT NGN 879.9bn and PAT NGN 614.6bn."
-      }
+        "notes": "9M26 assets NGN 18.37trn (+3.5% YTD), net loans NGN 3.00trn, deposits NGN 13.98trn (+8.6% YTD), PBT NGN 879.9bn, PAT NGN 614.6bn, Group CAR 34.2% (Bank 33.9%)."
+      },
+      "assets": 18370000.0,
+      "loans": 3000000.0,
+      "deposits": 13980000.0,
+      "car_pct": 34.2
     }
   ],
   "capital_structure_tranches": [
@@ -101,7 +106,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Overweight / Highest-Quality Nigerian Tier-1 Bank Peer",
       "target_price": null,
@@ -125,6 +130,9 @@
       "ownership_governance": "Widely held LSE & NGX listed institutional bank."
     },
     "recent_drivers": [
+      "Non-Interest & FX Normalization: 9M26 PBT declined 2.3% YoY to NGN 879.9bn as one-off FX fair-value revaluation gains normalized vs FY24.",
+      "Capitalization & Liquidity Fortress: Group CAR stood at 34.2% at 9M26 (43.8% FY25 post-NGX/LSE equity raise), with ultra-low 21.5% LDR (NGN 3.00trn loans vs NGN 13.98trn deposits).",
+      "12-Dec-26 Filing Refresh: Added FY24 assets (NGN 14.80trn) and full 9M26 balance sheet & CAR (assets NGN 18.37trn, loans NGN 3.00trn, deposits NGN 13.98trn, CAR 34.2%).",
       "9M26 Results (Nov-26): PBT NGN 879.9bn, PAT NGN 614.6bn.",
       "FY25 Audited (Mar-26): Assets NGN 17.8trn, deposits NGN 12.87trn, loans NGN 3.13trn, PAT NGN 865.75bn, CAR 43.8%."
     ],
@@ -133,6 +141,11 @@
         "date": "2027-03-31",
         "event": "FY2026 Audited Results & Dividend / Asset Quality Print",
         "impact": "Tests core net interest income growth and Stage 3 NPL trends as CBN policy evolves."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 Unaudited Results & CBN Policy Rate Margin Impact",
+        "impact": "Monitors net interest margin resilience as FX revaluation gains normalize."
       }
     ],
     "management_questions": [
@@ -141,6 +154,18 @@
         "focus_area": "Capital & Funding",
         "relevance": "Tests potential new Nigerian Tier-1 bank bond supply.",
         "conviction_trigger": "CAR maintained >30% post-growth."
+      },
+      {
+        "question": "What is the Stage 2 oil & gas / power exposure share and forbearance exit status under CBN rules?",
+        "focus_area": "Asset Quality",
+        "relevance": "Nigerian Tier-1 banks face legacy forbearance loan reclassification.",
+        "conviction_trigger": "Stage 3 NPL <4.0% with >100% total coverage."
+      },
+      {
+        "question": "How will GTCO deploy its 34.2% CAR and ultra-low 21.5% LDR across West/East Africa and pension/asset management?",
+        "focus_area": "Capital Deployment",
+        "relevance": "Excess capital creates either M&A or dividend return upside.",
+        "conviction_trigger": "ROE >25% without diluting CAR below 28%."
       }
     ]
   },
@@ -158,6 +183,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
       "price": null,
       "ytm": null,

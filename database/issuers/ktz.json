@@ -1,0 +1,187 @@
+{
+  "metadata": {
+    "id": "ktz",
+    "name": "Kazakhstan Temir Zholy (KTZ)",
+    "ticker": "KTZ",
+    "country": "Kazakhstan",
+    "region": "CIS",
+    "sector": "Infrastructure & Rail",
+    "type": "corp",
+    "rating": "BBB- Stable (Fitch) / BB (S&P)",
+    "tier": "BBB",
+    "benchmark_bond": "KTZ Apr-26 GMTN / Sovereign-Backed Rail Eurobonds",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "KTZ_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-81c1-b647-d62288546aa2",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KTZ_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "KZT",
+    "provenance": "KTZ / Samruk-Kazyna FY24-FY25 Audited Disclosures & Fitch BBB- Review (Apr/Nov-26), read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "KTZ / Samruk-Kazyna FY2024 Audited Consolidated Financial Statements, read 12-Dec-26",
+      "revenue": 2163900.0,
+      "net_debt": 2706000.0,
+      "observations": {
+        "notes": "FY24 revenue KZT 2,163.9bn, net debt KZT 2,706.0bn (~43% FX-denominated debt)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "KTZ / Samruk-Kazyna FY2025 Audited Consolidated Financial Statements & HKEX/Fitch Disclosures, read 12-Dec-26",
+      "revenue": 2757100.0,
+      "ebitda": 871244.0,
+      "calculated_ebitda": 871244.0,
+      "reported_ebitda": 871244.0,
+      "ebitda_margin_pct": 31.6,
+      "net_debt": 3349400.0,
+      "net_leverage": 4.8,
+      "observations": {
+        "notes": "FY25 revenue KZT 2,757.1bn (+27.4% YoY; ~$5.65bn incl. other income), adj EBITDA ~$1.79bn / 31.6% margin (~KZT 871.2bn), net debt KZT 3,349.4bn (49% FX debt; 51% state-related debt); rating agency net adj debt/EBITDA ~4.8x."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "KTZ GMTN Senior Unsecured Eurobonds & Sovereign/DFI Facilities",
+      "instrument_type": "Senior Unsecured GMTN / DFI Loans",
+      "currency": "USD",
+      "amount_outstanding_usd_m": null,
+      "coupon": "Multi-tranche fixed/floating",
+      "maturity": "2026-2035+",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Kazakh Law",
+      "observation": "Launched GMTN programme in Apr-26; 49% of total debt in foreign currency, 51% state-related debt (Fitch 2026)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": null,
+    "2027": null,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.5,
+    "restructuring_framework": "Kazakh Sovereign Quasi-SOE Support (100% Samruk-Kazyna)",
+    "thesis": "Monopoly national railway operator across the Middle Corridor (33mt record 2025 transit). Standalone profile (Fitch 'bb-') is stretched by KZT 3.35trn net debt and heavy rolling-stock/grid capex, but Fitch rates IDR at 'BBB-' (1 notch below Kazakhstan BBB) on 'extremely likely' state support."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "GMTN negative pledge, cross-default, and state-ownership maintenance clauses; heavy capex funded by DFI & state-related facilities.",
+    "interest_coverage_ratio": "Regulated tariff indexation buffers operating cash flow against elevated KZT/FX debt service.",
+    "change_of_control_put": "100% owned by sovereign wealth fund Samruk-Kazyna (minority IPO deferred toward 2027).",
+    "cross_default_threshold": "Standard Eurobond / GMTN cross-default provisions.",
+    "data_quality": "Filings-Backed (Samruk-Kazyna & Fitch/S&P 2026 Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "KTZ GMTN Programme & Samruk-Kazyna / DFI Credit Lines",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "KTZ Apr-26 GMTN Launch & Fitch 2026 Rating Review"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Tariff-Driven EBITDA & Capex Leverage",
+      "previous_target": "FY24 revenue KZT 2,163.9bn, net debt KZT 2,706bn",
+      "management_target": "Middle Corridor transit scale-up (33mt in 2025); minority IPO deferred toward 2027; net leverage 4.1x-4.8x over 2026-2030",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Fitch affirmed BBB- Stable on state support despite elevated 4.8x leverage and ~49% FX debt mix."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Neutral / Sovereign-Linked IG Quasi (BBB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Kazakhstan's 100% Samruk-Kazyna-owned national railway monopoly. FY25 revenue surged 27.4% to KZT 2,757bn on tariff hikes and 33mt record transit volume, lifting adj EBITDA margin to 31.6%, though heavy Middle Corridor capex pushed net debt to KZT 3,349bn (~4.8x)."
+    },
+    "positives": [
+      "Monopoly national rail infrastructure & strategic Middle Corridor transit hub (33m tonnes transit in 2025).",
+      "Fitch 'BBB-' Stable IDR (only 1 notch below sovereign) backed by 100% Samruk-Kazyna ownership and 51% state-related debt.",
+      "Strong FY25 revenue expansion (+27.4% YoY to KZT 2,757.1bn) driven by regulated freight tariff indexation.",
+      "Diversified funding access via Apr-26 GMTN programme alongside EBRD/DFI and state facilities."
+    ],
+    "negatives": [
+      "High standalone leverage (~4.8x rating-agency net adj debt/EBITDA; Fitch SCP 'bb-') and heavy multi-year capex.",
+      "Significant currency mismatch: ~49% of total debt in FX vs predominantly KZT domestic tariff revenues.",
+      "Planned minority equity IPO deferred toward 2027 amid global market volatility, delaying equity deleveraging."
+    ],
+    "background": {
+      "business_overview": "National rail freight, passenger, and logistics operator managing Kazakhstan's railway network and Eurasian transit corridors.",
+      "asset_perimeter": "NC Kazakhstan Temir Zholy JSC consolidated rail infrastructure, rolling stock, and logistics subsidiaries.",
+      "ownership_governance": "100% owned by sovereign wealth fund Samruk-Kazyna JSC (Republic of Kazakhstan)."
+    },
+    "recent_drivers": [
+      "Late-2026 Fitch Affirmation: Affirmed 'BBB-' Stable IDR (SCP 'bb-') citing extremely likely sovereign support despite 4.1x-4.8x leverage.",
+      "Apr-26 GMTN Launch: Established Global Medium-Term Note programme to diversify external refinancing channels.",
+      "FY25 Audited Results: Revenue KZT 2,757.1bn (+27.4% YoY), adj EBITDA margin 31.6%, net debt KZT 3,349.4bn.",
+      "IPO Timeline: Minority stake IPO deferred toward 2027 due to market volatility (S&P)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited IFRS Results & Tariff / IPO Update",
+        "impact": "Tests FCF burn under Middle Corridor capex and updated minority IPO timing."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Middle Corridor Freight Volume & Regulated Tariff Indexation Update",
+        "impact": "Tracks transit revenue growth and state infrastructure capex co-funding."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What share of 2026-2027 capex is discretionary versus committed rolling-stock expansion, and what is the FX hedging policy on the 49% FX debt share?",
+        "focus_area": "Capex & FX Risk",
+        "relevance": "Determines whether net leverage stabilizes near ~4.1x without additional state equity injections.",
+        "conviction_trigger": "Regulated tariff pass-through exceeding capex inflation and debt/EBITDA trending <4.2x."
+      },
+      {
+        "question": "Will the Kazakhstan government inject further equity or low-cost Samruk-Kazyna loans to fund 2027 rolling-stock capex?",
+        "focus_area": "Sovereign Support",
+        "relevance": "Determines external bond supply and 4.1x-4.8x leverage cap.",
+        "conviction_trigger": "Positive FCF or state equity covering expansion capex."
+      },
+      {
+        "question": "What is the exact refinancing plan for near-dated KZT/RUB/USD maturities under the Apr-26 GMTN programme?",
+        "focus_area": "Maturity Wall",
+        "relevance": "Monitors upcoming USD benchmark issuance size and tenor.",
+        "conviction_trigger": "Average debt maturity extended >=5 years."
+      }
+    ]
+  },
+  "annotations": [],
+  "historical_notes": [],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BBB- Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

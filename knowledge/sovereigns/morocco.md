@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -23,8 +23,8 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Fiscal balance | -3.5 % GDP | 2025 | Ministry of Economy and Finance (central government budget d |
 | Real GDP growth | 4.9 % | 2026E | IMF WEO |
 | Nominal GDP | 194.33 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 8.51 % | 2025-Q2 | IMF FSI |
-| Bank capital ratio | 14.17 % | 2025-Q2 | IMF FSI |
+| Bank NPL ratio | 8.05 % | 2025-Q4 | IMF FSI |
+| Bank capital ratio | 13.83 % | 2025-Q4 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

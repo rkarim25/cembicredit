@@ -16,7 +16,7 @@
     "model_file": "Albaraka_Turk_Credit_Model.xlsx",
     "notion_id": "42e1d0ad-68c6-81f1-b39a-fd0e4009c584",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Albaraka_Turk_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "TRY",
     "provenance": "Albaraka Turk FY24/FY25 Audited & 9M 2026 BRSA KAP Filings + Fitch Jan-26, read 06-Dec-26; quotes await [BBG]"
@@ -108,7 +108,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / High-Beta Turkish Participation Bank",
       "target_price": null,
@@ -134,6 +134,7 @@
       "ownership_governance": "Albaraka Group B.S.C. (~45%) and Islamic Development Bank (~7.8%) are core strategic shareholders."
     },
     "recent_drivers": [
+      "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 Results: Assets TRY 589bn, deposits TRY 392bn (+41% YTD), PAT TRY 5.8bn, CAR 17.6%, NPL 2.2%.",
       "Jan-26 Rating Action: Fitch upgraded LT FC/LC IDRs to 'B+' Stable.",
       "Nov-25 Maturity: Redeemed USD 250m Tier 2 hybrid sukuk on 30-Nov-25."
@@ -143,6 +144,11 @@
         "date": "2027-02-20",
         "event": "FY2026 Audited BRSA Financials",
         "impact": "Tests core net profit margin as TCMB rate-cut cycle progresses and NPL seasoning unfolds."
+      },
+      {
+        "date": "2027-05-10",
+        "event": "Q1 2027 BRSA Results & Post-TCMB 36.0% Rate Margin Check",
+        "impact": "Assesses profit-share spread resilience under TCMB's pause at 36.0%."
       }
     ],
     "management_questions": [
@@ -157,6 +163,12 @@
         "focus_area": "Asset Quality",
         "relevance": "Tests credit cost run-rate into 2027.",
         "conviction_trigger": "NPL stabilization <2.5% with >70% Stage 3 coverage."
+      },
+      {
+        "question": "What is the FX deposit dollarization split and Stage 2 restructured financing trend into 1H27?",
+        "focus_area": "Funding & Asset Quality",
+        "relevance": "High FX participation accounts require careful CBRT reserve compliance.",
+        "conviction_trigger": "Sustained CET1/CAR >17% and FX LCR >150%."
       }
     ]
   },
@@ -187,6 +199,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "B+ Stable (Fitch Jan-26) / BB (IIRA)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "B+ Stable (Fitch Jan-26) / BB (IIRA)",
       "price": null,
       "ytm": null,

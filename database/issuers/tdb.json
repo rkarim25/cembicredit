@@ -16,7 +16,7 @@
     "model_file": "TDB_Group_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81b8-9358-dac71f7a1d40",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TDB_Group_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "model_type": "bank",
     "financials_currency": "USD",
     "provenance": "TDB Group FY24/FY25 Audited Annual Reports & Fitch 'BB' Rating Filing, read 28-Nov-26"
@@ -26,7 +26,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "TDB Group Audited Financial Statements (Filing), read 28-Nov-26",
+      "source": "TDB Group Audited Financial Statements (Filing), read 28-Nov-26; TDB Group FY2024 Audited Consolidated Financial Statements (ended 31-Dec-24)",
       "assets": 9900.0,
       "loans": 7300.0,
       "net_profit": 170.5,
@@ -35,7 +35,8 @@
       "npl_pct": 3.71,
       "observations": {
         "notes": "Total assets ~$9.9bn (crossing $10bn milestone in 2025), gross portfolio $7.3bn, net profit $170.5m, CAR 35.9%, NPL 3.71%."
-      }
+      },
+      "deposits": 172.3
     },
     {
       "period": "2025A",
@@ -49,6 +50,14 @@
       "observations": {
         "notes": "Crossed $10bn balance sheet milestone with CAR >30% policy floor (~35%), strong preferred creditor status (PCS), and private-sector Stage 3 NPL ~3.2%."
       }
+    },
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "TDB Group FY2024 Audited Consolidated Financial Statements (FY2023 comparative)",
+      "net_profit": 229.6,
+      "deposits": 289.4
     }
   ],
   "capital_structure_tranches": [
@@ -269,6 +278,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
       "price": null,
       "ytm": null,

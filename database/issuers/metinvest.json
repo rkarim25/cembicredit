@@ -233,6 +233,13 @@
   "annotations": [
     {
       "issuer_id": "metinvest",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-12",
+      "source": "Dec-26 Verified Research / Filings",
+      "note": "Dec-26 Wartime Operations & 2027/2029 Bond Focus: Sustained Ukraine export corridors and high tax contributions while market focus stays on Oct-27 and Oct-29 Eurobond maturities post Apr-26 $428m redemption."
+    },
+    {
+      "issuer_id": "metinvest",
       "sector": "Materials",
       "topic": "S&P CCC+ / Fitch CCC- Post Apr-26 Payoff",
       "source": "Fitch / S&P / Filings (Dec-26)",
@@ -1238,6 +1245,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1460,7 +1480,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Stressed Hold / 2027 Extension Watch",
       "target_price": null,
@@ -1485,6 +1505,7 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
+      "Dec-26 Wartime Operations & 2027/2029 Bond Focus: Sustained Ukraine export corridors and high tax contributions while market focus stays on Oct-27 and Oct-29 Eurobond maturities post Apr-26 $428m redemption.",
       "2026 Rating & Maturity Update: S&P upgraded to 'CCC+' (from CCC-) and Fitch affirmed 'CCC-' (off RWN) after full $427.6m Apr-26 bond redemption; focus turns to ~$322m Oct-27 and $500m Oct-29 Eurobonds.",
       "Nov 2026 \u2014 17-Nov-26 Coupon Paid; Oct-27 & Oct-29 Next Maturity Milestones: Wartime cash generation & working capital discipline preserved post-Apr-26 redemption.",
       "17-Nov-26: Paid scheduled coupon on 2029 Eurobonds on time, maintaining spotless wartime debt-service record after Apr-26 $428m redemption.",

@@ -4,11 +4,11 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 3.38 % | 2026-08 | IMF CPI database |
+| CPI y/y | 3.17 % | 2026-09 | IMF CPI database |
 | Gross reserves | 18.38 USD bn | Dec-24 | Central Bank of Oman |
 | Reserves, 12m change | 9.2 % | derived | gross reserves incl. gold, 2024-03 to 2025-03 (IMF Internati |
 | Import cover | 5 months | Dec-24 | Central Bank of Oman (stated as over 5 months of merchandise |

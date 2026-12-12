@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/tharisa.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ARXOFN 11.00% Sep 2031 ($300m) / THARISA 2027: price 98.0, YTM 9.85%, spread 550bp (as of 2026-12-07).
+- ARXOFN 11.00% Sep 2031 ($300m) / THARISA 2027: price 98.0, YTM 9.85%, spread 550bp (as of 2026-12-12).
 - Rating as recorded: B Stable (S&P, Sep-26) / Ba3 Implied.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 602.9 |  |  |  |  |  |
+| 2024A | 721.4 | 177.6 |  | -117.5 |  |  |
+| 2025A | 602.9 | 187.3 |  | -69.8 |  |  |
 | 2026A | 730.5 |  |  | 51.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 

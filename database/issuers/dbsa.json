@@ -16,7 +16,7 @@
     "model_file": "DBSA_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-81f1-9f04-ddcadf94cc73",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DBSA_Credit_Model.xlsx",
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "ZAR",
     "provenance": "DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30; quotes await [BBG]"
@@ -26,19 +26,23 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "DBSA FY25 Audited Annual Report (YE Mar-25)",
+      "source": "DBSA FY25 Audited Annual Report (YE Mar-25); Development Bank of Southern Africa (DBSA) FY2025 Audited Annual Report (YE Mar-25, dbsa.org)",
       "net_profit": 5300.0,
       "cir_pct": 22.0,
-      "observations": "FY25 (YE Mar-25) net profit ZAR 5.3bn; sustainable earnings ZAR 5.1bn; cost-to-income ratio 22.0%."
+      "observations": "FY25 (YE Mar-25) net profit ZAR 5.3bn; sustainable earnings ZAR 5.1bn; cost-to-income ratio 22.0%.",
+      "assets": 120900.0,
+      "loans": 114600.0
     },
     {
       "period": "FY26",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "DBSA FY26 Audited Annual Report (YE Mar-26)",
+      "source": "DBSA FY26 Audited Annual Report (YE Mar-26); Development Bank of Southern Africa (DBSA) FY2026 Audited Annual Report (YE Mar-26, dbsa.org)",
       "net_profit": 7800.0,
       "cir_pct": 20.3,
-      "observations": "FY26 (YE Mar-26) net profit jumped +47% YoY to ZAR 7.8bn (sustainable earnings ZAR 7.4bn); total assets grew +7.8% YoY; cost-to-income improved to 20.3%."
+      "observations": "FY26 (YE Mar-26) net profit jumped +47% YoY to ZAR 7.8bn (sustainable earnings ZAR 7.4bn); total assets grew +7.8% YoY; cost-to-income improved to 20.3%.",
+      "assets": 130500.0,
+      "loans": 120400.0
     }
   ],
   "capital_structure_tranches": [
@@ -252,6 +256,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
       "price": null,
       "ytm": null,

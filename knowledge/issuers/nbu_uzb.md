@@ -4,13 +4,13 @@ _Page created 24-Nov-26 from `database/issuers/nbu_uzb.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2025A |  |  |  | 20.4 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=nbu_uzb) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/nbu_uzb.json)
 <!-- auto-data-end -->

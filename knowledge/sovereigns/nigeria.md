@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -16,7 +16,7 @@ _Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the 
 | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics |
 | Current account, last 4Q | 17.49 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 6.4 % GDP | 2026F | Fitch via Nairametrics |
-| REER z-score (10y) | -0.46 sd | derived | latest 2026-09 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | -0.33 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | 1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 32.3 % GDP | 30-Jun-26 | DMO Public Debt Stock |
 | Fiscal balance | -4.4 % GDP | 2026E | IMF WEO |

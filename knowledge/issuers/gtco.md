@@ -4,7 +4,7 @@ _Page created 07-Dec-26 from `database/issuers/gtco.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25).
 

@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "id": "kernel",
+    "name": "Kernel Holding S.A.",
+    "ticker": "KERPW",
+    "country": "Ukraine",
+    "region": "CEE",
+    "sector": "Consumer & Agro",
+    "type": "corp",
+    "rating": "CCC- (Fitch)",
+    "tier": "CCC",
+    "benchmark_bond": "KERPW $300m 6.750% Senior Notes due Oct-2027 (XS2244927823)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Kernel_Holding_Credit_Model.xlsx",
+    "notion_id": "4341d0ad-68c6-8180-9941-e4e219cda8b4",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kernel_Holding_Credit_Model.xlsx",
+    "last_updated": "2026-12-12",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "USD",
+    "provenance": "Kernel Holding FY25 & FY26 Audited Annual Reports (YE 30-Jun, kernel.ua) & Fitch, read 12-Dec-26; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "FY25",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Kernel Holding S.A. FY2025 Audited Annual Report (YE 30-Jun-25, kernel.ua), read 12-Dec-26",
+      "revenue": 4115.0,
+      "calculated_ebitda": 466.0,
+      "reported_ebitda": 466.0,
+      "ebitda": 466.0,
+      "ebitda_margin_pct": 11.32,
+      "cash": 618.0,
+      "gross_debt": 761.0,
+      "net_debt": 143.0,
+      "net_leverage": 0.31,
+      "observations": {
+        "notes": "FY25 (YE 30-Jun-25) revenue $4,115m, EBITDA $466m (11.3% margin), cash $618m, gross debt $761m, net debt $143m (0.31x; RMI-adjusted net cash -$386m)."
+      }
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Kernel Holding S.A. FY2026 Audited Annual Report (YE 30-Jun-26, kernel.ua), read 12-Dec-26",
+      "revenue": 4404.0,
+      "calculated_ebitda": 558.0,
+      "reported_ebitda": 558.0,
+      "ebitda": 558.0,
+      "ebitda_margin_pct": 12.67,
+      "capex": 139.0,
+      "cash": 357.0,
+      "gross_debt": 1093.0,
+      "net_debt": 736.0,
+      "net_leverage": 1.32,
+      "observations": {
+        "notes": "FY26 (YE 30-Jun-26) revenue $4,404m (+7% YoY), EBITDA $558m (+20% YoY, 12.7% margin), capex $139m (+ $338m Enselco acquisition), cash $357m, gross debt $1,093m (+44% YoY), net debt $736m (1.32x)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Kernel Holding $300m 6.750% Senior Unsecured Notes due Oct-2027",
+      "instrument_type": "Senior Unsecured Eurobond (RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.750%",
+      "maturity": "2027-10-27",
+      "seniority": "Senior Unsecured / Guaranteed",
+      "governing_law": "English / NY Law",
+      "isin": "XS2244927823",
+      "observation": "144A ISIN US49229QAC87; rated CCC- by Fitch; key October 2027 maturity wall ahead of NBU FX transfer rules."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 300.0,
+    "2028": null,
+    "2029": null,
+    "2030_plus": null,
+    "source": "Kernel FY26 Annual Report ($300m 6.75% Oct-27 Eurobond XS2244927823; total group gross debt $1,093m incl. working-capital/PXF lines)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 96.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 96.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "Luxembourg HoldCo / Ukrainian Agro & Port Operating Perimeter",
+    "thesis": "Ukraine's largest sunflower oil producer and grain exporter delivered $558m EBITDA (+20% YoY) in FY26 with only 1.32x net leverage ($736m net debt) despite $338m Enselco acquisition. Credit risk centers on wartime Black Sea logistics, NBU cross-border FX controls ahead of the $300m Oct-27 bond maturity, and offshore HoldCo cash availability."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "6.75% Oct-27 Eurobond incurrence Net Debt/EBITDA <=3.0x-3.5x (actual 1.32x at FY26).",
+    "interest_coverage_ratio": "Standard Eurobond >=2.0x fixed charge coverage test.",
+    "change_of_control_put": "101% CoC put on change in Namsen / Verevskyi group control.",
+    "cross_default_threshold": "Standard $25m-$35m cross-default across syndicated pre-export facilities.",
+    "data_quality": "Filings-Backed (Kernel Holding FY25 & FY26 Audited Annual Reports)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Kernel Trade Finance & PXF Working Capital Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 357.0,
+    "source": "Kernel FY26 Audited Annual Report ($357m cash balance as of 30-Jun-26)"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Black Sea Export Throughput & Oct-27 Bond Preparation",
+      "previous_target": "FY25 EBITDA $466m, net debt $143m",
+      "management_target": "FY26 EBITDA lifted +20% to $558m while absorbing $338m Enselco M&A; net leverage modest at 1.32x",
+      "tracking_status": "BEATING",
+      "forecasting_impact": "Strong operational cash flow and $357m cash buffer position Kernel well vs Ukrainian peers (MHP/Aragvi) ahead of Oct-27 refinancing."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-12",
+    "verdict": {
+      "stance": "Overweight / High-Quality Ukrainian Agro Exporter (1.32x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ukraine's premier sunflower oil crusher and grain exporter expanded FY26 EBITDA by 20% YoY to $558m on $4.40bn revenue. Even after spending $338m on the Enselco acquisition and $139m capex, net leverage stands at just 1.32x ($736m net debt, $357m cash). Key monitor is offshore cash accumulation and NBU rules ahead of the $300m Oct-27 Eurobond maturity."
+    },
+    "positives": [
+      "Conservative 1.32x net leverage at YE FY26 ($736m net debt vs $558m EBITDA), backed by $357m cash and readily marketable inventories.",
+      "Resilient Black Sea corridor export operations drove FY26 revenue +7% to $4.40bn and EBITDA +20% to $558m.",
+      "USD-denominated export revenues provide natural FX hedge against UAH volatility and Ukraine's domestic inflation."
+    ],
+    "negatives": [
+      "Oct-27 $300m Eurobond maturity approaches within 11 months under NBU wartime FX transfer restrictions (Fitch CCC-).",
+      "War-risk exposure to Black Sea port terminals, railway infrastructure, and Ukrainian power grid outages.",
+      "Cash dropped 42% YoY ($618m -> $357m) and gross debt rose 44% ($761m -> $1,093m) due to the $338m Enselco M&A."
+    ],
+    "background": {
+      "business_overview": "Vertically integrated Ukrainian agribusiness specializing in sunflower oil crushing, grain farming (~360k+ ha post-Enselco), silo storage, and Black Sea port transshipment.",
+      "asset_perimeter": "Kernel Holding S.A. (Luxembourg) and Ukrainian/Swiss trading and operating subsidiaries.",
+      "ownership_governance": "Controlled by Andriy Verevskyi (Namsen Ltd) following WSE delisting/take-private process."
+    },
+    "recent_drivers": [
+      "FY26 Audited Results (YE Jun-26): Revenue $4,404m (+7% YoY), EBITDA $558m (+20% YoY), capex $139m, cash $357m, gross debt $1,093m, net debt $736m (1.32x).",
+      "Enselco Acquisition: Deployed $338m in FY26 to expand farming landbank, lifting net debt from $143m to $736m while keeping leverage <1.4x.",
+      "FY25 Audited Baseline: Revenue $4,115m, EBITDA $466m, cash $618m, net debt $143m (0.31x)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "H1 FY27 (Jul-Dec 2026) Interim Financial Results & Harvest Export Update",
+        "impact": "Confirms crush margins, RMI cash build, and offshore cash balances for Oct-27 bond service."
+      },
+      {
+        "date": "2027-10-27",
+        "event": "$300m 6.750% Senior Unsecured Eurobond Maturity (XS2244927823)",
+        "impact": "Binary NBU FX clearance / refinancing milestone; watch for tender/exchange or offshore cash paydown."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much of the $357m YE FY26 cash balance is held offshore outside Ukraine and eligible to service the $300m Oct-27 Eurobond without NBU exemptions?",
+        "focus_area": "Offshore Liquidity & NBU Rules",
+        "relevance": "Critical determinant of par repayment vs forced extension on XS2244927823.",
+        "conviction_trigger": "Offshore cash + export receivables >=$300m well ahead of Q3 2027."
+      },
+      {
+        "question": "What EBITDA contribution and working capital requirement does the $338m Enselco acquisition add in FY27?",
+        "focus_area": "M&A & FCF",
+        "relevance": "Assesses whether FY27 FCF rebounds >$300m once M&A pauses.",
+        "conviction_trigger": "Organic FCF >$250m restoring cash >$500m."
+      },
+      {
+        "question": "Does management anticipate launching an early liability-management tender or refinancing ahead of Q3 2027?",
+        "focus_area": "Refinancing Strategy",
+        "relevance": "Follows Vodafone Ukraine (DFC par call) vs MHP/Aragvi templates.",
+        "conviction_trigger": "Proactive DFI/bank refinancing or par redemption plan announced by Q2 2027."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-12",
+      "title": "Initial CEMBI Issuer Build \u2014 Kernel Holding S.A. (KERPW)",
+      "source": "Kernel Holding FY25/FY26 Audited Annual Reports & Fitch",
+      "status": "Archived / Previous Note Run",
+      "summary": "Onboarded Kernel Holding with FY25-FY26 audited USD financials and $300m 6.75% Oct-27 Eurobond.",
+      "details": "FY26 revenue $4,404m, EBITDA $558m, capex $139m, cash $357m, gross debt $1,093m, net debt $736m (1.32x)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

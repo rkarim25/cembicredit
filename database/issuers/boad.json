@@ -16,7 +16,7 @@
     "model_file": "BOAD_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-816d-a861-c5907e603b84",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BOAD_Credit_Model.xlsx",
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "XOF",
     "provenance": "BOAD FY24 Audited Annual Report & Oct-25 EUR 1bn Prospectus, read 2026-11-29; quotes await [BBG]"
@@ -26,22 +26,24 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "XOF",
-      "source": "BOAD FY24 Annual Report",
+      "source": "BOAD FY24 Annual Report; West African Development Bank (BOAD) FY24 Annual Report & Fitch Ratings Capitalization Review",
       "assets": 3893480.0,
       "loans": 3000000.0,
       "equity": 1389970.0,
       "net_profit": 39400.0,
-      "observations": "FY24 assets XOF 3,893.48bn (~EUR 5.94bn at 655.957 peg); equity 35.7% of assets (~XOF 1,390bn); debt/equity 177.4% (vs 300% statutory limit); net income XOF 39.4bn (EUR 60.1m); approved financing XOF 942.9bn."
+      "observations": "FY24 assets XOF 3,893.48bn (~EUR 5.94bn at 655.957 peg); equity 35.7% of assets (~XOF 1,390bn); debt/equity 177.4% (vs 300% statutory limit); net income XOF 39.4bn (EUR 60.1m); approved financing XOF 942.9bn.",
+      "car_pct": 30.7
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "XOF",
-      "source": "BOAD Oct-25 EUR 1bn Issuance & MDB Disclosures",
+      "source": "BOAD Oct-25 EUR 1bn Issuance & MDB Disclosures; West African Development Bank (BOAD) FY25 Financial Disclosures & Fitch Ratings Capitalization Review",
       "assets": 4550000.0,
       "equity": 1440000.0,
       "net_profit": 42000.0,
-      "observations": "Oct-25 issued landmark EUR 1.0bn 15yr Eurobond (6.25% Oct-40, EUR 2.7bn book), expanding long-term MDB balance sheet."
+      "observations": "Oct-25 issued landmark EUR 1.0bn 15yr Eurobond (6.25% Oct-40, EUR 2.7bn book), expanding long-term MDB balance sheet.",
+      "car_pct": 28.3
     }
   ],
   "capital_structure_tranches": [
@@ -285,6 +287,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
       "price": null,
       "ytm": null,

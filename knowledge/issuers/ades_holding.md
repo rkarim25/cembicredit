@@ -4,7 +4,7 @@ _Page created 07-Dec-26 from `database/issuers/ades_holding.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile.
 

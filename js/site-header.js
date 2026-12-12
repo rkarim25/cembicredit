@@ -114,9 +114,9 @@
         { href: "models/sovereigns/Sovereign_Comp_Sheet.xlsx", label: "Sovereign comp sheet (xlsx)", hint: "Download", external: true }
       ]},
       { id: "macro", label: "Macro desks", pages: [
-        { href: "local_em.html", label: "GBI-EM desk", hint: "Real rates, ToT/REER, execution" },
-        { href: "cdx.html", label: "CDX desk", hint: "CDX HY, Xover, CDX EM" },
-        { href: "ust.html", label: "US Treasuries", hint: "Curve regime and duration" }
+        { href: "local_em.html", label: "GBI-EM desk", hint: "Real rates, ToT/REER, execution", keywords: "gbi-em local em fx rates carry" },
+        { href: "cdx.html", label: "CDX desk", hint: "CDX HY, Xover, CDX EM", keywords: "cdx itraxx xover hy credit indices" },
+        { href: "ust.html", label: "US Treasuries", hint: "Curve regime and duration", keywords: "ust treasury treasuries rates curve yields 2y 10y 30y" }
       ]},
       { id: "restructuring", label: "Restructuring", pages: [
         { href: "restructuring.html", label: "Hub", hint: "Special situations overview" },
@@ -181,7 +181,12 @@
   function crumbDetail() {
     const h = safeDecode(location.hash.slice(1));
     const q = new URLSearchParams(location.search);
-    if (page === "company.html" && q.get("id")) return q.get("id").toUpperCase();
+    if (page === "company.html" && q.get("id")) {
+      const cid = q.get("id");
+      const found = getIssuers().find(i => i && i.metadata && i.metadata.id === cid);
+      if (found && found.metadata && found.metadata.name) return found.metadata.name;
+      return cid.replace(/_/g, " ").replace(/\b\w/g, c => c.toUpperCase());
+    }
     if (page === "index.html" && q.get("open")) {
       const openId = q.get("open");
       const found = getIssuers().find(i => i && i.metadata && i.metadata.id === openId);
@@ -203,17 +208,19 @@
 
   function searchIndex(sections) {
     const items = [
-      { label: "Home — Desk overview & flags spotlight", group: "Home", href: "home.html" }
+      { label: "Home — Desk overview & flags spotlight", group: "Home", href: "home.html", keywords: "home overview dashboard" }
     ];
-    sections.forEach(s => s.pages.forEach(p => items.push({ label: p.label, group: s.label, href: p.href })));
+    sections.forEach(s => s.pages.forEach(p => items.push({ label: p.label, group: s.label, href: p.href, keywords: [p.hint || "", p.keywords || ""].join(" ").trim() })));
     getIssuers().forEach(i => {
       const m = i && i.metadata ? i.metadata : {};
       if (m.name && m.id) {
-        items.push({ label: `${m.name} (${m.ticker || m.id})`, group: "Issuer", href: `company.html?id=${encodeURIComponent(m.id)}` });
+        const tkr = m.ticker || m.id;
+        const alreadyHasTicker = m.name.toUpperCase().includes(`(${String(tkr).toUpperCase()})`);
+        items.push({ label: alreadyHasTicker ? m.name : `${m.name} (${tkr})`, group: "Issuer", href: `company.html?id=${encodeURIComponent(m.id)}`, keywords: `${m.id} ${m.country || ""} ${m.sector || ""}` });
       }
     });
     (window.SOVEREIGNS || []).forEach(s => {
-      items.push({ label: `${s.country} sovereign`, group: "Sovereign", href: `sovereigns.html#${s.slug}` });
+      items.push({ label: `${s.country} sovereign`, group: "Sovereign", href: `sovereigns.html#${s.slug}`, keywords: s.region || "" });
     });
     return items;
   }
@@ -355,7 +362,7 @@
         results.classList.remove("open");
         return;
       }
-      idx.filter(i => i.label.toLowerCase().includes(q)).slice(0, 12).forEach(i => {
+      idx.filter(i => (i.label + " " + (i.keywords || "")).toLowerCase().includes(q)).slice(0, 12).forEach(i => {
         const a = el("a", "sh-result");
         a.href = i.href;
         a.appendChild(el("span", "sh-result-group", i.group));

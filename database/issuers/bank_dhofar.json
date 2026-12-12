@@ -16,7 +16,7 @@
     "model_file": "Bank_Dhofar_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8119-a3b8-f6633fc84d3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Dhofar_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-12",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "OMR",
     "provenance": "Bank Dhofar FY25 Audited Report & 9M 2026 MSX Filings, read 2026-12-01; quotes await [BBG]"
@@ -26,12 +26,14 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "OMR",
-      "source": "Bank Dhofar FY24 Audited MSX Annual Report",
+      "source": "Bank Dhofar FY24 Audited MSX Annual Report; Bank Dhofar S.A.O.G. FY24 Audited Annual Report (MSX)",
       "net_profit": 43.61,
       "observations": "FY24 net profit OMR 43.61m.",
       "assets": 5080.0,
       "car_pct": 16.51,
-      "cet1_pct": 12.43
+      "cet1_pct": 12.43,
+      "loans": 3933.62,
+      "deposits": 3762.86
     },
     {
       "period": "2025A",
@@ -280,6 +282,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
       "price": null,
       "ytm": null,

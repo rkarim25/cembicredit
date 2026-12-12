@@ -16,25 +16,62 @@
     "model_file": "Georgian_Railway_JSC_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c68192b03bf60ea0040542",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Georgian_Railway_JSC_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "GEL",
     "provenance": "financials built 27-Nov-26 from Georgian Railway 9M25/FY25/H126 Disclosures & S&P/Fitch Reports; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "Georgian Railway FY2024 Audited IFRS Statements & S&P Report, read 12-Dec-26",
+      "revenue": 656.9,
+      "ebitda": 221.1,
+      "calculated_ebitda": 221.1,
+      "reported_ebitda": 221.1,
+      "ebitda_margin_pct": 33.7,
+      "net_profit": 68.2,
+      "cash": 318.3,
+      "gross_debt": 1426.0,
+      "net_debt": 1107.7,
+      "observations": {
+        "notes": "FY24 revenue GEL 656.9m, Adj EBITDA GEL 221.1m, PAT GEL 68.2m, cash GEL 318.3m, gross debt GEL 1,426.0m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "Georgian Railway FY2025 Audited Results & Fitch BB Stable Report, read 12-Dec-26",
+      "revenue": 612.4,
+      "ebitda": 205.0,
+      "calculated_ebitda": 205.0,
+      "reported_ebitda": 205.0,
+      "ebitda_margin_pct": 33.5,
+      "net_profit": 152.7,
+      "net_leverage": 6.1,
+      "observations": {
+        "notes": "FY25 revenue GEL 612.4m (-5.5% YoY), EBITDA GEL 205m, PAT GEL 152.7m (aided by GEL 56.4m FX gain), agency net debt/EBITDA 6.1x; completed mainline modernization Dec-25."
+      }
+    },
+    {
       "period": "H126",
       "is_audited": false,
       "currency": "GEL",
-      "source": "Georgian Railway H126 Consolidated Filings (Sep-26 cash), read 27-Nov-26",
-      "revenue": 306.8,
-      "ebitda": 150.0,
+      "source": "Georgian Railway H1 2026 Consolidated Filings (Sep-26 cash), read 12-Dec-26",
+      "revenue": 352.0,
+      "ebitda": 137.0,
+      "calculated_ebitda": 137.0,
+      "reported_ebitda": 137.0,
+      "ebitda_margin_pct": 38.9,
+      "net_profit": 112.3,
       "cash": 405.0,
       "gross_debt": 1350.0,
       "observations": {
-        "notes": "H126 revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA surged +91% YoY to GEL 122.9m (>40%-50% margin) post-late-2025 mainline modernization completion; cash ~$150m (~GEL 405m) as of Sep-26 against $500m Jun-28 Eurobond."
-      },
-      "calculated_ebitda": 150.0
+        "notes": "H126 revenue GEL 352m (+19% YoY; 6.9mt cargo +10% YoY), full EBITDA GEL 137m (+84% YoY; adj GEL 92.2m), PAT GEL 112.3m (+74% YoY), Sep-26 cash ~$150m (~GEL 405m) vs $500m Jun-28 Eurobond."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -60,7 +97,7 @@
     "source": "Georgian Railway $500m 4.00% Jun-28 Green Eurobond (XS2340149439); cash ~$150m Sep-26."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Neutral / Strategic Middle-Corridor Rail Monopoly Rebounding Post-Modernization",
       "target_price": null,
@@ -85,6 +122,7 @@
       "ownership_governance": "100% owned by Government of Georgia (Ministry of Economy / Partnership Fund)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24 (GEL 656.9m rev / GEL 221.1m EBITDA) & FY25 (GEL 612.4m rev / GEL 205m EBITDA / 6.1x) alongside H126 EBITDA surge (+84% YoY).",
       "H126: Revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA +91% YoY to GEL 122.9m; Sep-26 cash ~$150m.",
       "2025A: FY25 revenue ~$222.8m (-6.5% YoY on softer transit cargo), ~30% EBITDA margin ahead of mainline modernization completion; net leverage ~4.6x-5.2x.",
       "H126 revenue GEL 306.8m (+3.8% YoY); 5M26 Adj EBITDA surged +91% YoY to GEL 122.9m (>40%-50% margin) post-late-2025 mainline modernization completion; cash ~$150m (~GEL 405m) as of Sep-26 against $500m Jun-28 Eurobond."
@@ -274,6 +312,19 @@
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB- (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 221.1,
       "fcf": null,
       "guidance_status": "On Track"
     }

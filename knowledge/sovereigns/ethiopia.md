@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -72,3 +72,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Restructuring] Official bilateral MoU signed with G20 Official Creditor Committee in Jul-25 covering ~$15bn in bilateral claims under Common Framework (Paris Club, 15-Jul-25).
 - [Politics] Active security operations continue against Fano militias in Amhara and OLA in Oromia, impacting regional revenue and agriculture (UN OCHA, Oct-26).
 - [Calendar] 15-Jul-29 maturity of proposed restructured USD 880m Eurobond notes (MoFED, 29-Jun-26).
+
+### 12-Dec-26 (CEMBI credit & macro desk update)
+- [Restructuring] Ethiopia launched its formal Eurobond exchange offer targeting mid-December 2026 settlement to swap the defaulted $1.0bn Eurobond into amortizing notes; China cancelled $39m in interest-free loans (Addis Standard / BirrMetrics, Dec-26).

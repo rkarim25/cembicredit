@@ -4,13 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/pko_bp.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A2 (Moody's) / A- (S&P).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  | 18.8 |  |
+| 2024A |  |  |  |  |  |
+| 2025A |  |  | 15.57 | 18.8 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=pko_bp) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/pko_bp.json)
 <!-- auto-data-end -->

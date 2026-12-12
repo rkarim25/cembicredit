@@ -16,33 +16,56 @@
     "model_file": "e_PPF_Telecom_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ba-84f1-d64600f35b5f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/e_PPF_Telecom_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "e& PPF Telecom FY25 Audited Annual Report & H126 Euronext Dublin Filings, read 28-Nov-26"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "e& PPF Telecom Group FY2024 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2024 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
+      "revenue": 2123.0,
+      "ebitda": 1005.0,
+      "calculated_ebitda": 1005.0,
+      "reported_ebitda": 1005.0,
+      "ebitda_margin_pct": 47.3,
+      "observations": {
+        "notes": "FY24 revenue EUR 2,123m, EBITDA EUR 1,005m."
+      },
+      "net_leverage": 1.9
+    },
+    {
       "period": "2025A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "e& PPF Telecom Group FY25 Audited Financial Statements (Filing), read 28-Nov-26",
-      "revenue": 2410.0,
-      "ebitda": 1150.0,
-      "calculated_ebitda": 1150.0,
+      "source": "e& PPF Telecom Group FY2025 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2025 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
+      "revenue": 2413.0,
+      "ebitda": 1152.0,
+      "calculated_ebitda": 1152.0,
+      "reported_ebitda": 1152.0,
       "ebitda_margin_pct": 47.7,
       "capex": 702.0,
       "observations": {
-        "notes": "FY25 revenue \u20ac2.41bn, EBITDA \u20ac1.15bn (~44%-48% margin), capex \u20ac702m."
-      }
+        "notes": "FY25 revenue EUR 2,413m (+13.7% YoY), EBITDA EUR 1,152m, capex EUR 702m."
+      },
+      "net_leverage": 2.5
     },
     {
       "period": "H126",
       "is_audited": false,
       "currency": "EUR",
-      "source": "e& PPF Telecom H126 Euronext Dublin Filing & Base Prospectus (Mar-26), read 28-Nov-26",
+      "source": "e& PPF Telecom Group H1 2026 Interim Results (Euronext, Aug-26), read 12-Dec-26",
+      "revenue": 1292.0,
+      "ebitda": 625.0,
+      "calculated_ebitda": 625.0,
+      "reported_ebitda": 625.0,
+      "ebitda_margin_pct": 48.4,
+      "net_leverage": 1.9,
       "observations": {
-        "notes": "H126 delivered double-digit YoY revenue & EBITDA growth following UPC Slovakia and Serbia Broadband (SBB) bolt-on acquisitions."
+        "notes": "H126 revenue EUR 1,292m (+14.2% YoY), EBITDA EUR 625m (EBITDAaL EUR 582m, +13.6% YoY), net leverage improved to 1.90x (<2.0x target)."
       }
     }
   ],
@@ -69,7 +92,7 @@
     "source": "XS2238777374 \u20ac500m 3.25% Sep-27 Eurobond (Mar-26 \u20ac550m XS1969645255 retired at maturity)."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Constructive / e&-Backed CEE Telecom Leader Post-Carveout (BBB / Baa2)",
       "target_price": null,
@@ -94,6 +117,7 @@
       "ownership_governance": "e& (50%+1 controlling stake) and PPF Group (49.9%)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY24 (EUR 2,123m rev / EUR 1,005m EBITDA) & H126 Euronext results (EUR 1,292m rev / EUR 625m EBITDA / 1.90x net leverage).",
       "FY25: Revenue \u20ac2.41bn, EBITDA \u20ac1.15bn, capex \u20ac702m; \u20ac550m Mar-26 notes (XS1969645255) matured and repaid.",
       "H126: Double-digit YoY revenue/EBITDA growth from UPC Slovakia & SBB acquisitions; EMTN prospectus refreshed Mar-26.",
       "H126 delivered double-digit YoY revenue & EBITDA growth following UPC Slovakia and Serbia Broadband (SBB) bolt-on acquisitions."
@@ -270,6 +294,19 @@
       "spread_bp": null,
       "net_leverage": null,
       "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 1005.0,
       "fcf": null,
       "guidance_status": "On Track"
     }

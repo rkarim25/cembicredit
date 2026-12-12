@@ -882,8 +882,10 @@
       else qaBtn.style.display = 'none';
     }
     if (hubBtn) {
-      const isDistressed = (isNum(m.spread_bp) && Number(m.spread_bp) >= 500)
-        || Boolean(currentIssuer.recovery_analysis && currentIssuer.recovery_analysis.distressed_floor_px)
+      const ratingTokens = String(m.rating || '').split(/[\s\/(),;:]+/).filter(Boolean);
+      const isDistressedRating = ratingTokens.some(tok => /^(CCC[+-]?|CC[+-]?|Caa[123]|Ca|C|RD|SD|D)$/i.test(tok));
+      const isDistressed = (isNum(m.spread_bp) && Number(m.spread_bp) >= 600)
+        || isDistressedRating
         || ['zorlu', 'braskem', 'aragvi', 'ukr_rail', 'dtek', 'tullow', 'asg', 'liqtel', 'metinvest', 'mhp'].includes(m.id);
       if (isDistressed) {
         hubBtn.href = `restructuring.html#${encodeURIComponent(m.ticker || m.id)}`;

@@ -16,7 +16,7 @@
     "model_file": "Growthpoint_Properties_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f6-8d17-cc0850fb65f8",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Growthpoint_Properties_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "model_type": "corp",
     "financials_currency": "ZAR",
     "provenance": "Growthpoint FY26 Audited Results (ended 30-Jun-26), Moody's Ba2 Pos & Nov-26 DMTN Filings, read 28-Nov-26"
@@ -26,10 +26,12 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "Growthpoint Properties FY25 Audited Financial Statements (JSE Filing), read 28-Nov-26",
+      "source": "Growthpoint Properties FY2025 Audited Annual Results (YE 30-Jun-25, JSE), read 12-Dec-26",
       "observations": {
-        "notes": "FY25 group LTV 40.1%."
-      }
+        "notes": "FY25 revenue ZAR 13,570m, SA NPI ZAR 5.7bn, total group debt ZAR 63,090m, Group LTV 40.1% (SA LTV 34.5%)."
+      },
+      "revenue": 13570.0,
+      "gross_debt": 63090.0
     },
     {
       "period": "FY26",
@@ -39,8 +41,10 @@
       "ebitda": 8750.0,
       "calculated_ebitda": 8750.0,
       "observations": {
-        "notes": "FY26 (ended Jun-26): Distributable income R5.2bn, annualized EBITDA ~R8.75bn (~71% margin), group LTV strengthened to 38.7% (from 40.1%); Moody's Ba2 Positive / Aaa(za)."
-      }
+        "notes": "FY26 revenue ZAR 12,900m, SA NPI ZAR 5.8bn (+4.4% LFL), total group debt ZAR 60,400m, Group LTV improved to 38.7% (SA LTV 30.2%)."
+      },
+      "revenue": 12900.0,
+      "gross_debt": 60400.0
     }
   ],
   "capital_structure_tranches": [
@@ -66,7 +70,7 @@
     "source": "Growthpoint JSE DMTN curve (incl. GRT71 ZAG000225673, GRT73 ZAG000226952, GRT74 ZAG000230426 Nov-26) + bank/international lines."
   },
   "credit_view": {
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-12",
     "verdict": {
       "stance": "Constructive / South Africa's #1 REIT Deleveraging to 38.7% LTV (Ba2 Pos)",
       "target_price": null,
@@ -91,6 +95,7 @@
       "ownership_governance": "Widely held JSE Top-40 REIT (JSE: GRT)."
     },
     "recent_drivers": [
+      "12-Dec-26 Filing Refresh: Added audited FY25 (ZAR 13.57bn rev / ZAR 63.09bn debt / 40.1% LTV) & FY26 (ZAR 12.90bn rev / ZAR 60.40bn debt / 38.7% LTV) JSE disclosures.",
       "FY26 (Jun-26): Distributable income R5.2bn, annualized EBITDA ~R8.75bn (~71% margin), LTV reduced to 38.7%.",
       "Nov-26: Listed GRT74 senior unsecured DMTN notes (ZAG000230426); Moody's maintains Ba2 Positive / Aaa(za).",
       "FY26 (ended Jun-26): Distributable income R5.2bn, annualized EBITDA ~R8.75bn (~71% margin), group LTV strengthened to 38.7% (from 40.1%); Moody's Ba2 Positive / Aaa(za)."
@@ -261,6 +266,19 @@
       "date": "2026-12-07",
       "period_name": "2026-12-07",
       "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
       "rating": "Ba2 Positive (Moody's) / Aaa(za)",
       "price": null,
       "ytm": null,

@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/mol.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- MOL 4.875% 2028: price 98.0, YTM 5.5%, spread 145bp (as of 2026-11-25).
+- MOL 4.875% 2028: price 98.0, YTM 5.5%, spread 145bp (as of 2026-12-12).
 - Rating as recorded: BBB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A |  | 3369.0 |  | 1541.0 | 0.47 |  |
+| 2024A | 23230.0 |  |  |  | 0.74 |  |
+| 2025A | 26480.0 | 3369.0 |  | 1541.0 | 0.47 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mol) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mol.json)

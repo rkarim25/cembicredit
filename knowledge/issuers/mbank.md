@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/mbank.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ / A- (Commerzbank-Owned Polish D-SIB).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  |  |
-| 2025A |  |  |  |  |  |
+| 2024A |  |  | 14.7 | 17.0 |  |
+| 2025A |  |  | 14.4 | 16.3 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mbank) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mbank.json)
 <!-- auto-data-end -->

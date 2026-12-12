@@ -4,14 +4,14 @@ _Page created 29-Nov-26 from `database/issuers/equity_group.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 07-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  | 12.2 |
-| 2025A |  |  |  |  | 13.0 |
+| 2024A |  |  | 17.3 | 19.0 | 12.2 |
+| 2025A |  |  | 19.1 | 20.5 | 13.0 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=equity_group) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/equity_group.json)
 <!-- auto-data-end -->
