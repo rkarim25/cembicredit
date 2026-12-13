@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "id": "cyfrowy_polsat",
+    "name": "Cyfrowy Polsat S.A. (Polsat Plus Group)",
+    "ticker": "CPSPW",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "TMT",
+    "type": "corporate",
+    "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "Cyfrowy Polsat PLN 3.49bn Series D/E SLB due Jan-30 (PLCFRPT00070)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Cyfrowy_Polsat_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-81d1-bd7e-c80182817bb5",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Cyfrowy_Polsat_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "Corporate Credit Model (9-Tab)",
+    "financials_currency": "PLN",
+    "provenance": "financials built 13-Dec-26 from Cyfrowy Polsat FY24/FY25 Audited & Q3 2026 WSE Reports; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Cyfrowy Polsat FY2024 Audited Consolidated Annual Report (grupapolsatplus.pl)",
+      "revenue": 14265.9,
+      "calculated_ebitda": 3300.0,
+      "reported_ebitda": 3300.0,
+      "ebitda": 3300.0,
+      "net_profit": 777.3,
+      "gross_debt": 15180.0,
+      "cash": 2653.0,
+      "net_debt": 12527.0,
+      "net_leverage": 3.81,
+      "observations": {
+        "notes": "FY24 rev PLN 14,265.9m (+4.7% YoY), Adj. EBITDA PLN 3,300m (+9.6% YoY), NI PLN 777.3m, gross debt PLN 15,180m, cash PLN 2,653m, net debt PLN 12,527m (3.81x consolidated / 3.59x ex-clean energy project finance)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Cyfrowy Polsat FY2025 Audited Consolidated Annual Report (grupapolsatplus.pl)",
+      "revenue": 14323.6,
+      "calculated_ebitda": 3117.0,
+      "reported_ebitda": 3016.5,
+      "ebitda": 3117.0,
+      "net_profit": -2602.6,
+      "gross_debt": 15200.0,
+      "cash": 3183.2,
+      "net_debt": 12017.0,
+      "net_leverage": 4.1,
+      "fcf": 1986.7,
+      "observations": {
+        "notes": "FY25 rev PLN 14,323.6m, reported EBITDA PLN 3,016.5m / Adj. EBITDA PLN 3,117m, net loss -PLN 2,602.6m (PLN 2,716.9m non-cash goodwill write-down), Adj. FCF (post-interest, ex-green capex) PLN 1,986.7m, net leverage 4.10x (3.59x ex-project finance)."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "Cyfrowy Polsat Q3 2026 Consolidated Results & Strategy Update (WSE)",
+      "revenue": 3600.0,
+      "calculated_ebitda": 839.0,
+      "reported_ebitda": 839.0,
+      "ebitda": 839.0,
+      "observations": {
+        "notes": "Q326 rev PLN 3.6bn (+5.9% YoY), Adj. EBITDA PLN 839m (+9.5% YoY); reaffirmed FY26 TMT EBITDA >=PLN 2.9bn and launched refocused 2027-2030+ TMT deleveraging strategy (<2.5x target)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Cyfrowy Polsat PLN 3.49bn Series D & E SLB due Jan-30 (PLCFRPT00070)",
+      "instrument_type": "Sustainability-Linked Senior Notes",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 875.0,
+      "coupon": "6M WIBOR + 335-435bps (+25bps SPT step-up)",
+      "maturity": "2030-01-11",
+      "seniority": "Senior Unsecured / Pari Passu SFA",
+      "governing_law": "Polish",
+      "observation": "Current margin grid 6M WIBOR + 385bps (3.5x-4.5x leverage tier); 30% zero-emission energy SPT."
+    },
+    {
+      "tranche_name": "Senior Syndicated Term & Revolving Facilities (~PLN 7bn+ SFA)",
+      "instrument_type": "Senior Syndicated Bank Facilities",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 2600.0,
+      "coupon": "WIBOR/EURIBOR + Margin",
+      "maturity": "2028-04-30",
+      "seniority": "Senior Secured / Pari Passu",
+      "governing_law": "Polish / English",
+      "observation": "Includes EBRD/IFC participation; ~68% of group debt is bank facilities."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 200.0,
+    "2027": 400.0,
+    "2028": 1800.0,
+    "2029": 200.0,
+    "2030_plus": 875.0,
+    "total_outstanding_usd_m": 3475.0,
+    "source": "Cyfrowy Polsat Consolidated Debt Disclosures (2025/2026)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 70.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 70.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "6.0x EV/EBITDA (Polkomtel/Plus + Netia + Polsat Media)",
+    "restructuring_framework": "Polish Restructuring Law",
+    "thesis": "Leading Polish converged telecom (Plus/Netia) & media group generating ~PLN 2.0bn adjusted FCF (ex-green capex) and pivoting back to core TMT deleveraging (<2.5x target) via potential non-core green/real-estate asset sales."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "SFA maintenance & SLB pricing grid at <=4.5x / <=3.5x net leverage (actual 4.10x consolidated / 3.59x ex-PF)",
+    "restricted_payments_covenant": "Dividend suspension / tight RP restrictions above 3.5x leverage",
+    "slb_spt_step_up": "+25bps permanent coupon step-up if 2026 30% zero-emission electricity SPT is missed",
+    "negative_pledge": "Standard syndicated SFA & Catalyst SLB negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Polsat Plus Syndicated RCF (under SFA)",
+    "total_committed_capacity_usd_m": 250.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 250.0,
+    "drawn_margin": "WIBOR + 250bps",
+    "undrawn_commitment_fee": "85 bps",
+    "maturity": "2028-04-30",
+    "syndicate_banks": "PKO BP, Pekao, ING, EBRD, IFC Syndicate",
+    "rcf_financial_covenants": "Consolidated Net Leverage & Interest Coverage per SFA",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "TMT EBITDA & Deleveraging Pivot",
+      "previous_target": "Multi-pillar green energy capex expansion",
+      "management_target": "FY26 TMT EBITDA >=PLN 2.9bn; 2027-2030 strategy refocused on core TMT & Net Debt/EBITDA <2.5x",
+      "tracking_status": "On Track (Q326 Adj. EBITDA +9.5% YoY to PLN 839m)",
+      "forecasting_impact": "Potential renewable/real-estate monetization accelerates 2027–2028 deleveraging."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-03-25",
+    "event": "FY2026 Consolidated Annual Report (Est.)",
+    "source": "WSE / Polsat Plus IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What valuation/proceeds target is management seeking from the strategic review of renewable energy and real-estate assets?",
+      "relevance": "Deleveraging speed toward <3.5x SLB tier and <2.5x target.",
+      "conviction_trigger": ">PLN 2bn disposal proceeds brings consolidated leverage <3.5x."
+    },
+    {
+      "question": "Did Polsat Plus meet the 2026 30% zero-emission energy SPT on Series D/E SLBs?",
+      "relevance": "Avoids +25bps permanent coupon step-up.",
+      "conviction_trigger": "SPT confirmed met."
+    },
+    {
+      "question": "What is the refinancing plan for the 2028 senior syndicated bank facilities?",
+      "relevance": "Maturity wall management.",
+      "conviction_trigger": "Early 2027 amend-and-extend removes 2028 refinancing cliff."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Overweight / Polish TMT Cash-Cow Pivoting to Deleveraging (<2.5x Target; BB Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Polsat Plus Group posted +9.5% YoY Adj. EBITDA growth in Q326 (PLN 839m) and generated PLN 1.99bn adjusted FCF in FY25 despite a PLN 2.72bn non-cash goodwill impairment. Its late-2026 strategic pivot back to core TMT (Plus/Netia/TV) and potential monetization of renewable/real-estate assets to cut leverage from 4.1x toward <2.5x is credit-positive for BB-rated debt."
+    },
+    "positives": [
+      "Strong core TMT cash generation: PLN 1,986.7m adjusted FCF (ex-green capex) in FY25 and PLN 3,183m year-end cash.",
+      "Late-2026 strategic pivot ('GPP Refocused') prioritizes deleveraging (<2.5x target) and potential non-core renewable/real-estate disposals.",
+      "Fitch & S&P affirmed BB Stable in 2026; Q326 Adj. EBITDA rebounded +9.5% YoY to PLN 839m."
+    ],
+    "negatives": [
+      "Elevated 4.10x consolidated net leverage (3.59x ex-project finance) keeps SLB margin in higher WIBOR + 385bps tier.",
+      "Heavy 2028 bank SFA refinancing wall requires disciplined FCF retention and asset-sale execution.",
+      "High Polish WIBOR floating-rate debt share alongside governance overhang around Solorz family succession disputes."
+    ],
+    "background": {
+      "franchise": "Poland's largest integrated media & telecom group (Plus mobile, Netia fixed, Polsat TV; PLN 14.32bn FY25 rev).",
+      "ownership": "Listed on WSE; controlled by Zygmunt Solorz / family trusts (governance watch)."
+    },
+    "recent_drivers": [
+      "Q326 revenue grew +5.9% YoY to PLN 3.6bn and Adj. EBITDA rose +9.5% YoY to PLN 839m; reaffirmed >=PLN 2.9bn FY26 TMT EBITDA.",
+      "Announced late-2026 strategic refocus on core TMT with strategic reviews of renewable & real-estate assets for debt paydown.",
+      "Fitch (May-26) and S&P (Jan-26) affirmed BB Stable ratings."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-25",
+        "event": "FY2026 Full-Year Results & SPT Compliance Confirmation",
+        "impact": "Verifies 30% zero-emission energy SPT (avoids +25bps SLB step-up) and YE26 net leverage."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Non-Core Renewable / Real Estate Monetization Announcements",
+        "impact": "Asset disposal proceeds directly accelerate SFA debt paydown."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What valuation/proceeds target is management seeking from the strategic review of renewable energy and real-estate assets?",
+        "relevance": "Deleveraging speed toward <3.5x SLB tier and <2.5x target.",
+        "conviction_trigger": ">PLN 2bn disposal proceeds brings consolidated leverage <3.5x."
+      },
+      {
+        "question": "Did Polsat Plus meet the 2026 30% zero-emission energy SPT on Series D/E SLBs?",
+        "relevance": "Avoids +25bps permanent coupon step-up.",
+        "conviction_trigger": "SPT confirmed met."
+      },
+      {
+        "question": "What is the refinancing plan for the 2028 senior syndicated bank facilities?",
+        "relevance": "Maturity wall management.",
+        "conviction_trigger": "Early 2027 amend-and-extend removes 2028 refinancing cliff."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "FY25 / Q326",
+      "metric": "TMT Deleveraging Pivot",
+      "value": "FY25 Adj. FCF PLN 1,986.7m; Q326 Adj. EBITDA +9.5% YoY; targeting <2.5x via non-core reviews",
+      "source": "Polsat Plus Group"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Cyfrowy Polsat — Coverage Initiation (FY24/FY25 Audited, Q326 & TMT Deleveraging Pivot)",
+      "source": "Polsat Plus IR / WSE / Fitch / S&P",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 rev PLN 14.32bn, Adj. EBITDA PLN 3.12bn, Adj. FCF PLN 1.99bn, net leverage 4.10x; Q326 Adj. EBITDA PLN 839m (+9.5% YoY); strategic refocus on TMT & <2.5x target; PLN 3.49bn SLB (PLCFRPT00070)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.81,
+      "ebitda": 3300.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "id": "bank_albilad",
+    "name": "Bank Albilad",
+    "ticker": "ALBI",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "Bank Albilad $650m 6.50% Perp AT1 Sukuk (XS3071347994)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_Albilad_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-818a-a134-c453dc3f0b84",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Albilad_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "SAR",
+    "provenance": "financials built 13-Dec-26 from Bank Albilad FY25 Audited & 9M26 Tadawul Filings; quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Bank Albilad FY2024/FY2025 Audited Financial Statements (Tadawul)",
+      "assets": 154960.0,
+      "net_profit": 2806.5,
+      "observations": {
+        "notes": "FY24 assets SAR 154.96bn, net income after Zakat SAR 2,806.5m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Bank Albilad FY2025 Audited Financial Statements (Tadawul / bankalbilad.com.sa)",
+      "assets": 172970.0,
+      "loans": 122190.0,
+      "deposits": 132880.0,
+      "net_profit": 3049.4,
+      "car_pct": 20.2,
+      "observations": {
+        "notes": "FY25 assets SAR 172.97bn (+11.6% YoY), net financing SAR 122.19bn (+11.8% YoY), deposits SAR 132.88bn (+9.1% YoY), PAT SAR 3,049.4m (+8.65% YoY), CAR 20.20%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "Bank Albilad 9M 2026 Tadawul Results (Argaam / ANB Capital)",
+      "assets": 185900.0,
+      "loans": 132800.0,
+      "deposits": 145400.0,
+      "net_profit": 2270.0,
+      "observations": {
+        "notes": "9M26 assets SAR 185.9bn ($49.6bn), net advances SAR 132.8bn, deposits SAR 145.4bn, 9M26 PAT SAR 2.27bn (+2% YoY)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BAB USD AT1 Sukuk $650m 6.50% Perpetual (XS3071347994)",
+      "instrument_type": "Additional Tier 1 Sukuk (Mudaraba)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "6.500%",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English / Shariah",
+      "observation": "Settled May-25 under $2bn AT1 Sukuk Programme; callable; Moody's A2 / Fitch A- bank baseline."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 650.0,
+    "total_outstanding_usd_m": 650.0,
+    "source": "Bank Albilad $2bn AT1 Sukuk Programme / Tadawul."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 60.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 60.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "SAMA Resolution / 20.2% CAR",
+    "restructuring_framework": "Saudi Banking Control Law / SAMA Systemic Support",
+    "thesis": "Fast-growing Saudi Islamic bank (SAR 185.9bn assets, 20.2% CAR, 91.3% LDR) with strong Vision 2030 retail/mortgage franchise and implicit SAMA systemic support."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "SAMA Basel III minimum CAR >=10.5% (actual FY25 CAR 20.20%)",
+    "liquidity_covenant": "SAMA LCR >=100% & regulatory LDR ceiling (~90% weighted; headline 91.3% in 9M26)",
+    "shariah_governance": "AAOIFI / Mudaraba Shariah compliance on AT1 sukuk",
+    "negative_pledge": "None on subordinated AT1 sukuk"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "SAMA Standing Murabaha / Wakala Liquidity Facilities",
+    "total_committed_capacity_usd_m": 3000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 3000.0,
+    "drawn_margin": "SAMA Repo / Reverse Repo Rate",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Saudi Central Bank (SAMA)",
+    "rcf_financial_covenants": "Saudi Sovereign Sukuk Collateral",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet & Financing Growth",
+      "previous_target": "Low double-digit growth",
+      "management_target": "Balanced financing/deposit expansion (~9–12% YoY) keeping CAR ~20%",
+      "tracking_status": "On Track (9M26 assets SAR 185.9bn, deposits SAR 145.4bn)",
+      "forecasting_impact": "Deposit acceleration (+9.4% vs FY25) relieves Vision 2030 LDR pressure."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-04",
+    "event": "FY2026 Audited Financial Results (Est.)",
+    "source": "Tadawul / Bank Albilad",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the expected NIM trajectory following the Dec-26 +25bps SAMA rate move given time-deposit migration?",
+      "relevance": "Profitability & internal capital generation.",
+      "conviction_trigger": "CASA share >45% preserves NIM above peers."
+    },
+    {
+      "question": "Will Bank Albilad issue senior or Tier 2 USD sukuk in 2027 to fund Vision 2030 project pipelines?",
+      "relevance": "Supply & curve extension.",
+      "conviction_trigger": "Strong deposit growth limits senior wholesale issuance."
+    },
+    {
+      "question": "How is residential mortgage & real estate Stage 2 migration trending across 9M26?",
+      "relevance": "Asset quality.",
+      "conviction_trigger": "NPL <1.2% with >150% coverage confirms credit discipline."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Neutral / High-Quality Saudi Islamic Bank (A2 / A-) — Solid 6.50% AT1 Carry",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank Albilad expanded assets to SAR 185.9bn ($49.6bn) and deposits to SAR 145.4bn in 9M26 with SAR 2.27bn PAT (+2% YoY) and a strong 20.2% CAR. While smaller than SNB/Al Rajhi, deposit growth outpaced loans in 9M26 and May-25 $650m 6.50% AT1 sukuk offers attractive Saudi IG bank carry."
+    },
+    "positives": [
+      "Strong 20.20% total CAR at FY25 reinforced by May-25 $650m 6.50% AT1 sukuk issuance.",
+      "Robust deposit franchise (SAR 145.4bn in 9M26, +9.4% YTD) improved LDR toward ~91.3%.",
+      "A2 (Moody's) / A- (Fitch) credit standing backed by high SAMA systemic support propensity."
+    ],
+    "negatives": [
+      "9M26 net profit growth slowed to +2% YoY (SAR 2.27bn) amid elevated Saudi SAIBOR funding costs and NIM competition.",
+      "Smaller scale (SAR 185.9bn assets) vs mega-peers SNB and Al Rajhi limits pricing power in wholesale Vision 2030 syndications.",
+      "AT1 sukuk carries perpetual non-viability / profit-cancellation risk under SAMA rules."
+    ],
+    "background": {
+      "franchise": "Full-service Saudi Islamic bank (SAR 185.9bn assets) strong in retail banking, Enjaz remittances, and SME/corporate financing.",
+      "ownership": "Listed on Tadawul; broad Saudi institutional & retail shareholding."
+    },
+    "recent_drivers": [
+      "9M26 assets reached SAR 185.9bn, net financing SAR 132.8bn, deposits SAR 145.4bn, and PAT SAR 2.27bn (+2% YoY).",
+      "FY25 net profit rose +8.65% YoY to SAR 3,049.4m with 20.20% CAR.",
+      "10-Dec-26 SAMA matched FOMC +25bps rate hike, supporting near-term asset repricing."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-04",
+        "event": "FY2026 Full-Year Tadawul Results",
+        "impact": "Tests NIM stability and full-year CAR post-credit expansion."
+      },
+      {
+        "date": "2030-05-22",
+        "event": "$650m 6.50% AT1 First Call/Reset Window",
+        "impact": "Primary CEMBI Saudi bank sukuk call watch."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected NIM trajectory following the Dec-26 +25bps SAMA rate move given time-deposit migration?",
+        "relevance": "Profitability & internal capital generation.",
+        "conviction_trigger": "CASA share >45% preserves NIM above peers."
+      },
+      {
+        "question": "Will Bank Albilad issue senior or Tier 2 USD sukuk in 2027 to fund Vision 2030 project pipelines?",
+        "relevance": "Supply & curve extension.",
+        "conviction_trigger": "Strong deposit growth limits senior wholesale issuance."
+      },
+      {
+        "question": "How is residential mortgage & real estate Stage 2 migration trending across 9M26?",
+        "relevance": "Asset quality.",
+        "conviction_trigger": "NPL <1.2% with >150% coverage confirms credit discipline."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "May-25 / 9M26",
+      "metric": "$650m AT1 Sukuk & Deposit Strength",
+      "value": "XS3071347994 6.50% AT1; 9M26 deposits SAR 145.4bn (+9.4% YTD)",
+      "source": "Tadawul / Bank Albilad"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Bank Albilad — Coverage Initiation (FY25 Audited, 9M26 & $650m AT1 Sukuk)",
+      "source": "Tadawul / Bank Albilad / Moody's / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 assets SAR 173.0bn, PAT SAR 3.05bn, CAR 20.20%; 9M26 assets SAR 185.9bn, deposits SAR 145.4bn, PAT SAR 2.27bn; $650m 6.50% AT1 Sukuk (XS3071347994)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

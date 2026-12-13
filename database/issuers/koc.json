@@ -16,7 +16,7 @@
     "model_file": "Koc_Holding_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8174-b709-ea630f75c350",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Koc_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "fcf_2024a": -512.9,
     "net_leverage_2024a": 1.25,
@@ -54,6 +54,17 @@
       "gross_debt": 1355268.0,
       "net_leverage": 5.39,
       "calculated_ebitda": 168900.0
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Ko\u00e7 Holding 9M 2026 Consolidated Financial Report (KAP / koc.com.tr)",
+      "revenue": 2820000.0,
+      "operating_profit": 199200.0,
+      "observations": {
+        "notes": "9M26 combined/consolidated revenue TRY 2.82trn (~$57.6bn combined), operating profit TRY 199.2bn (+89.4% YoY)."
+      }
     }
   ],
   "supplementary_data": {
@@ -1138,6 +1149,19 @@
       "ebitda": 158900.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB / BB+",
+      "price": 98.5,
+      "ytm": 6.85,
+      "spread_bp": 280,
+      "net_leverage": 4.24,
+      "ebitda": 158900.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1250,6 +1274,7 @@
       "ownership_governance": "Controlled by Ko\u00e7 family; BIST-listed (KCHOL) with institutional governance."
     },
     "recent_drivers": [
+      "9M26 KAP release: TRY 2.82trn revenue and operating profit surging +89.4% YoY to TRY 199.2bn across energy, auto, and finance holdings.",
       "Q326 (Nov-26): Consolidated NI jumped to TRY 34.9bn led by T\u00fcpra\u015f energy; standalone HoldCo net cash preserved.",
       "Nov-26 (9M 2026): Consolidated rev TL 2.82tn (~$57.6bn), op profit TL 199.2bn (+89.4% YoY), attributable NI TL 56.37bn (+203% YoY), standalone net cash $963m.",
       "9M26: Trailing combined group revenue ~$57.6bn (>TRY 3tn annualized); Q326 consolidated net income jumped to TRY 34.9bn led by T\u00fcpra\u015f energy surge. Standalone HoldCo maintains resilient net cash buffer."

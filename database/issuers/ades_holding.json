@@ -16,7 +16,7 @@
     "model_file": "ADES_Holding_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-8127-ad82-d4ded74dea91",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADES_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "SAR",
     "provenance": "ADES Holding FY24/FY25 Audited & 9M 2026 Tadawul Filings, read 07-Dec-26; quotes await [BBG]"
@@ -228,6 +228,25 @@
       "ebitda": 3036.8,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.73,
+      "ebitda": 3036.8,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-03-04",
+    "event": "FY2026 Full-Year Financial Results (Est.)",
+    "source": "Tadawul / ADES IR",
+    "status": "Estimated IR Calendar"
+  }
 }

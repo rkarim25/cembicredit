@@ -16,7 +16,7 @@
     "model_file": "Northam_Platinum_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-81dd-9f7b-d3aa1262514d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Northam_Platinum_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "ZAR",
     "provenance": "Northam Platinum FY25 & FY26 Audited Annual Results (YE 30-Jun, JSE / northam.co.za), read 12-Dec-26; quotes await [BBG]"
@@ -132,8 +132,9 @@
       "Staggered 2028-2030 DMTN maturities (NHM027/028/029) fully covered 1.25x by ZAR 13.67bn gross cash."
     ],
     "negatives": [
-      "High cyclical sensitivity to ZAR PGM basket prices (platinum, palladium, rhodium) and USD/ZAR strength.",
-      "South African Eskom grid reliability, above-CPI wage/power inflation, and deep-level Zondereinde capex."
+      "High operational leverage to volatile South African PGM basket prices (rhodium, palladium, platinum) creates steep earnings cyclicality across cycles.",
+      "Deep-level South African mining cost inflation (Eskom power tariffs, labor, Zondereinde/Booysendal shaft depth) pressures unit cash margins.",
+      "Single-jurisdiction operational concentration in South Africa exposes production to grid load-curtailment and rail/logistics bottlenecks."
     ],
     "background": {
       "business_overview": "Integrated primary PGM producer operating Zondereinde, Booysendal, and Eland mines plus metallurgical facilities in South Africa.",
@@ -148,13 +149,13 @@
     "catalysts": [
       {
         "date": "2027-02-26",
-        "event": "H1 FY27 (6M ended 31-Dec-26) Interim Financial Results",
-        "impact": "Verifies PGM basket cash generation, dividend payout vs net cash retention, and Eland ramp-up."
+        "event": "H1 FY2027 Interim Results Release",
+        "impact": "Tests sustainability of ZAR 2.70bn net cash balance sheet and dividend payout."
       },
       {
-        "date": "2027-06-30",
-        "event": "DMTN Programme Refinancing / Early Redemption Watch",
-        "impact": "Potential opportunistic buyback or roll of near-dated FRNs given ZAR 13.67bn cash surplus."
+        "date": "2027-08-28",
+        "event": "FY2027 Full-Year Audited Results",
+        "impact": "Updates 4E ounce production guidance and capex discipline."
       }
     ],
     "management_questions": [
@@ -201,6 +202,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "AA(ZA) Stable (GCR Ratings)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-26",
+    "event": "H1 FY2027 Interim Results (Est.)",
+    "source": "JSE / Northam IR",
+    "status": "Estimated IR Calendar"
+  }
 }

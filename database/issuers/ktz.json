@@ -16,7 +16,7 @@
     "model_file": "KTZ_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-81c1-b647-d62288546aa2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KTZ_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "KZT",
     "provenance": "KTZ / Samruk-Kazyna FY24-FY25 Audited Disclosures & Fitch BBB- Review (Apr/Nov-26), read 12-Dec-26; quotes await [BBG]"
@@ -168,7 +168,15 @@
     ]
   },
   "annotations": [],
-  "historical_notes": [],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "KTZ (Kazakhstan Temir Zholy) \u2014 FY25 Audited (KZT 2.76trn Rev / BBB- Fitch)",
+      "source": "KTZ FY25 Audited IFRS / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated credit coverage: FY25 revenue KZT 2.757trn, EBITDA KZT 871.2bn, net debt KZT 3.35trn; Fitch BBB- Stable anchored by 100% Samruk-Kazyna ownership and strategic Middle Corridor rail monopoly."
+    }
+  ],
   "market_history": [
     {
       "date": "2026-12-12",
@@ -182,6 +190,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB- Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-28",
+    "event": "FY2026 Audited IFRS Consolidated Report (Est.)",
+    "source": "KASE / KTZ IR",
+    "status": "Estimated IR Calendar"
+  }
 }

@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1167,6 +1167,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1279,6 +1292,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "Early Dec-26 rolling grid/TPP strikes hit thermal generation, while DTEK & Fluence won Platts Global Energy Awards 2026 'Infrastructure Project of the Year' for grid battery storage deployment.",
       "Dec-26 Winter Resilience & DFC Storage: Secured landmark US DFC-backed battery storage project financing and grid modernization despite intensified winter missile/drone attacks on thermal power plants.",
       "2026 Debt & Rating Status: DTEK Oil & Gas closed 3-yr restructuring of $425m notes to Dec-29 at 9.875%; DTEK Energy remains 'CCC-' on Dec-27 $753m Eurobond & NBU FX restrictions; DTEK Renewables 'CC' on Nov-27 \u20ac281m green bonds.",
       "H1 2026 Disclosures: DTEK Energy invested UAH 7.2bn in TPP repair & paid UAH 10.6bn taxes; DTEK Renewables H126 EBITDA jumped +116% YoY to $104m.",
@@ -1318,6 +1332,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "DTEK \u2014 Early Dec-26 Grid Strikes & Platts Award for Battery Storage",
+      "source": "Pravda / SCM Global (Dec-26)",
+      "status": "Current / Verified Intake",
+      "summary": "Early Dec-26 missile/drone strikes forced emergency outages across grid substations and thermal plants; DTEK & Fluence awarded Platts Global Energy 2026 Infrastructure Project of the Year for utility-scale BESS resilience."
+    },
     {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: DTEK O&G Dec-29 Extension Complete; Dec-27/Nov-27 Maturity Focus",

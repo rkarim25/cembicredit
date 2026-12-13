@@ -16,7 +16,7 @@
     "model_file": "Ahli_Bank_Qatar_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-81b5-8f25-f10c503e95a2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ahli_Bank_Qatar_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-13",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "QAR",
     "provenance": "Ahli Bank Qatar FY24/FY25 Audited & 9M 2026 QSE Filings + Nov-26 $500m EMTN, read 07-Dec-26; quotes await [BBG]"
@@ -131,8 +131,9 @@
       "Consistent profitability (FY25 PAT QAR 932m +4.6% YoY; 9M26 QAR 677m) and proactive EMTN maturity term-out."
     ],
     "negatives": [
-      "Elevated Loan-to-Deposit Ratio (113.1% at FY25: QAR 39.6bn loans vs QAR 35.0bn deposits) creates structural reliance on wholesale EMTN/interbank funding.",
-      "High real estate & domestic contracting concentration typical of Qatari mid-tier banks."
+      "Elevated Qatar real estate and contracting loan concentration (~25%+ sector exposure) leaves asset quality sensitive to post-World Cup commercial vacancy.",
+      "Moderate wholesale market funding reliance following Nov-26 $500m 6.125% 2031 EMTN issuance adds refinancing spread sensitivity vs larger domestic Qatari peers (QNB, QIB).",
+      "Limited geographic diversification (pure-play domestic Qatari franchise with ~QAR 62.7bn assets) ties credit trajectory closely to domestic sovereign spending cycles."
     ],
     "background": {
       "business_overview": "Established Qatari commercial bank offering corporate, retail, private banking, and treasury services.",
@@ -147,14 +148,14 @@
     ],
     "catalysts": [
       {
-        "date": "2027-01-25",
-        "event": "FY2026 Audited Results & Dividend / CAR Disclosure",
-        "impact": "Verifies full-year 2026 asset quality, LDR trend post-Nov-26 bond, and CET1/CAR levels."
+        "date": "2027-02-05",
+        "event": "FY2026 Audited Results & Dividend Release",
+        "impact": "Tests NIM resilience post Dec-26 QCB +25bps hike and asset quality migration."
       },
       {
-        "date": "2027-04-20",
-        "event": "Q1 2027 Interim Financials & Deposit Growth Print",
-        "impact": "Tracks LDR normalization after Nov-26 $500m 6.125% 2031 EMTN settlement."
+        "date": "2031-11-18",
+        "event": "$500m 6.125% Senior Unsecured EMTN Maturity",
+        "impact": "Primary benchmark USD curve point (Moody's A2)."
       }
     ],
     "management_questions": [
@@ -213,6 +214,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-05",
+    "event": "FY2026 Full-Year Results (Est.)",
+    "source": "QSE / Ahli Bank IR",
+    "status": "Estimated IR Calendar"
+  }
 }

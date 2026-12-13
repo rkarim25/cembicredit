@@ -16,17 +16,17 @@
     "model_file": "NBU_Uzbekistan_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8182-bc97-d072e5c38263",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBU_Uzbekistan_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "bank",
     "financials_currency": "UZS",
-    "provenance": "financials built 24-Nov-26 from NBU FY2025 & 1H 2026 filings / Fitch & S&P 2026 reviews; quotes await [BBG] capture"
+    "provenance": "financials built 13-Dec-26 from NBU FY24/FY25 Audited IFRS & H1 2026 CBU/S&P disclosures; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "UZS",
-      "source": "NBU FY2025 Financial Statements / Uzbekistan Banking Disclosures, read 24-Nov-26; National Bank of Uzbekistan (NBU) FY2025 Disclosures, S&P Global Ratings & The Asian Banker / CBU Regulatory Filings",
+      "source": "NBU FY2025 Financial Statements & CBU / S&P Disclosures",
       "net_profit": 1920000.0,
       "roe_pct": 13.0,
       "observations": {
@@ -40,14 +40,28 @@
       "period": "H126",
       "is_audited": false,
       "currency": "UZS",
-      "source": "NBU Q1/Mid-2026 Disclosures & S&P/Fitch 2026 Reviews, read 24-Nov-26",
+      "source": "NBU H1 2026 IFRS & CBU / S&P Disclosures (nbu.uz, uzdaily.uz)",
       "assets": 146500000.0,
-      "loans": 106600000.0,
+      "loans": 99450000.0,
       "equity": 20600000.0,
-      "net_profit": 603200.0,
+      "net_profit": 1210000.0,
       "npl_pct": 3.5,
       "observations": {
-        "notes": "Mid-2026 total assets ~UZS 146.5tn (~$12.1bn, ~15% system share), gross loans UZS 106.6tn (Q126), equity UZS 20.6tn, Q126 net profit UZS 603.2bn (+28.9% YoY), NPLs improved to 3.3-3.7%."
+        "notes": "H126 assets UZS 146.5trn (~14.5% sector share), net loans UZS 99.45trn (gross UZS 107.13trn), H126 NI UZS 1.21trn (9M26 NI UZS 1.55trn); customer deposits UZS 58.8trn (#1 in Uzbekistan)."
+      },
+      "deposits": 58800000.0
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "UZS",
+      "source": "NBU FY2024 Audited IFRS Consolidated Financial Statements (nbu.uz)",
+      "assets": 136803388.0,
+      "loans": 102570837.0,
+      "deposits": 38582800.0,
+      "car_pct": 19.5,
+      "observations": {
+        "notes": "FY24 audited IFRS: assets UZS 136.80trn, net loans UZS 102.57trn (gross UZS 111.51trn), deposits UZS 38.58trn, CAR ~19.5%."
       }
     }
   ],
@@ -357,6 +371,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "management_guidance_tracker": [
@@ -380,6 +407,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "NBU \u2014 FY24 Audited IFRS & H1/9M26 Deposit/Loan Extraction",
+      "source": "NBU IFRS (nbu.uz) / S&P / UzDaily",
+      "status": "Current / Verified Intake",
+      "summary": "Upgraded to Filings-Full model coverage with FY24 audited balance sheet (UZS 136.80trn assets, UZS 102.57trn net loans, UZS 38.58trn deposits, 19.5% CAR) and H126/9M26 interim metrics (UZS 146.5trn assets, UZS 58.8trn deposits, UZS 1.21trn H126 PAT)."
+    },
     {
       "date": "2026-11-24",
       "title": "National Bank of Uzbekistan (NBU) \u2014 Verified Filings & Credit Profile",

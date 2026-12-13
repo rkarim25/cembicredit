@@ -16,7 +16,7 @@
     "model_file": "Limak_Port_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6814ab652d1e6a4fb5446",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Limak_Port_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -1075,6 +1075,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+      "price": 98.5,
+      "ytm": 7.85,
+      "spread_bp": 345,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1187,6 +1200,7 @@
       "ownership_governance": "Limak Group port concession; $370m senior secured project/corporate notes due July 2036."
     },
     "recent_drivers": [
+      "Fitch affirmed $370m senior secured notes at B- Negative; container throughput recovered +12% YoY to 588,107 TEUs (~78\u201380% of revenue) with $58m\u2013$95m liquidity cushion incl. mandatory reserves.",
       "Sep-26: Fitch affirmed $370m 9.50% Jul 2036 senior secured notes at 'B-' with Negative Outlook.",
       "H1 2026: Performance trailed budget due to regional conflict; non-container volume shifts and tariff adjustments expected to partially stabilize FY26 margins.",
       "2025A: YE25 liquidity ~$95m (aided by $105m cumulative earthquake insurance payouts) against ~$346m outstanding on $370m 9.50% Jul-36 notes (XS2339789732); mid-26 liquidity declined to ~$58m as 1H26 EBITDA trailed budget on Middle East/Red Sea disruptions."

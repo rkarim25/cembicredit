@@ -1,10 +1,10 @@
 {
-  "generated_at": "12-Dec-26",
+  "generated_at": "13-Dec-26",
   "summary": {
-    "improving": 145,
+    "improving": 152,
     "deteriorating": 66,
     "watch": 21,
-    "total_flagged": 232
+    "total_flagged": 239
   },
   "issuers": {
     "zorlu": {
@@ -32,7 +32,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -92,7 +92,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -488,7 +488,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-07)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -776,7 +776,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch)",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -860,7 +860,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1334,7 +1334,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H1_FY27",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (BB Positive (S&P) / zaAAA) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -1609,6 +1609,60 @@
         }
       ]
     },
+    "adnoc_gas": {
+      "id": "adnoc_gas",
+      "name": "ADNOC Gas plc",
+      "ticker": "ADNOCGAS",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81b4-8c79-d0905aa72950",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 2330.0,
+          "period": "2025A",
+          "source": "ADNOC Gas plc FY2025 Audited Consolidated Financial Statements (adnocgas.ae)",
+          "explanation": "Generated USD 2,330.0m of positive free cash flow in 2025A (27% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.21,
+          "period": "2025A",
+          "source": "ADNOC Gas plc FY2025 Audited Consolidated Financial Statements (adnocgas.ae)",
+          "explanation": "Conservative 2025A net leverage of -0.21x (net cash USD 1,160.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "ADNOC Gas generated $5.05bn EBITDA (36.4% margin) and $3.08bn net profit on $13.88bn revenue in 9M26 while maintaining ~$1.18bn net cash. Long-term domestic gas supply contracts and ADNOC parentage anchor fortress credit quality."
+        }
+      ]
+    },
     "ardshinbank": {
       "id": "ardshinbank",
       "name": "Ardshinbank CJSC",
@@ -1688,7 +1742,7 @@
           "metric_label": "Net Leverage YoY Change (x)",
           "metric_value": -0.75,
           "period": "2025A",
-          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "source": "First Quantum Minerals FY2025 Annual Report (first-quantum.com)",
           "explanation": "Net leverage improved by 0.75x from 3.83x (2024A) to 3.08x (2025A) in USD reporting, strengthening balance-sheet cushion."
         },
         {
@@ -1700,7 +1754,7 @@
           "metric_label": "EBITDA Margin YoY Change (pp)",
           "metric_value": 2.1,
           "period": "2025A",
-          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "source": "First Quantum Minerals FY2025 Annual Report (first-quantum.com)",
           "explanation": "EBITDA margin expanded by +2.1pp from 30.1% (2024A) to 32.2% (2025A), improving unit profitability and cash conversion."
         },
         {
@@ -2258,7 +2312,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-26)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -3014,7 +3068,7 @@
           "metric_label": "FCF (USD M)",
           "metric_value": 3200.0,
           "period": "2025A",
-          "source": "DP World Ltd FY2025 Audited Consolidated Financial Statements (Mar-26), read 24-Nov-26",
+          "source": "DP World FY2025 Audited Results (dpworld.com)",
           "explanation": "Generated USD 3,200.0m of positive free cash flow in 2025A (50% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
@@ -3224,7 +3278,7 @@
           "metric_label": "FCF (USD M)",
           "metric_value": 1470.0,
           "period": "2025A",
-          "source": "ADNOC Drilling FY25 Audited ADX Annual Report",
+          "source": "ADNOC Drilling FY2025 Audited Results (adnocdrilling.ae / ADX)",
           "explanation": "Generated USD 1,470.0m of positive free cash flow in 2025A (67% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
@@ -3308,7 +3362,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 33.6,
           "period": "2024A",
-          "source": "AFC FY24 Audited Financial Statements, read 27-Nov-26; Africa Finance Corporation (AFC) FY2024 Audited Consolidated Financial Statements (africafc.org)",
+          "source": "AFC FY2025 Audited Financial Statements (2024 comparative, africafc.org)",
           "explanation": "Strong 2024A total car (%) of 33.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
@@ -3535,6 +3589,48 @@
         }
       ]
     },
+    "bank_sharjah": {
+      "id": "bank_sharjah",
+      "name": "Bank of Sharjah PJSC",
+      "ticker": "BOSUH",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "United Arab Emirates",
+      "rating": "BBB+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 18.9,
+          "period": "9M26",
+          "source": "Bank of Sharjah 9M 2026 Financial Results (WAM / ADX)",
+          "explanation": "Strong 9M26 total car (%) of 18.90% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Bank of Sharjah has executed a decisive post-2023 earnings turnaround: FY25 net profit surged +89.4% to AED 728.8m and 9M26 net profit jumped +28.5% YoY to AED 558m while CAR climbed from 15.3% (2024) to 18.9% (9M26). Backed by Sharjah sovereign ownership and"
+        }
+      ]
+    },
     "banque_misr": {
       "id": "banque_misr",
       "name": "Banque Misr",
@@ -3560,7 +3656,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-24)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -3844,6 +3940,48 @@
           "period": "2025A",
           "source": "CPI Property Group FY25 Audited Report",
           "explanation": "Reported 2025A net leverage stands at 12.70x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    "cyfrowy_polsat": {
+      "id": "cyfrowy_polsat",
+      "name": "Cyfrowy Polsat S.A. (Polsat Plus Group)",
+      "ticker": "CPSPW",
+      "sector": "TMT",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (PLN M)",
+          "metric_value": 1986.7,
+          "period": "2025A",
+          "source": "Cyfrowy Polsat FY2025 Audited Consolidated Annual Report (grupapolsatplus.pl)",
+          "explanation": "Generated PLN 1,986.7m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "Q326",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Polsat Plus Group posted +9.5% YoY Adj. EBITDA growth in Q326 (PLN 839m) and generated PLN 1.99bn adjusted FCF in FY25 despite a PLN 2.72bn non-cash goodwill impairment. Its late-2026 strategic pivot back to core TMT (Plus/Netia/TV) and potential monetization"
         }
       ]
     },
@@ -4153,7 +4291,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "2025A",
+          "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "NAC Kazatomprom (Fitch BBB Stable, 75% Samruk-Kazyna) is the world's largest lowest-cost ISR uranium producer, posting FY25 Adj. EBITDA of KZT 1,133bn (~$2.17bn, 62.8% margin) and KZT 144bn net cash (KZT 347bn cash vs KZT 203bn debt). Mid-2026 $100m bond repay"
         }
@@ -4198,6 +4336,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Komerční banka (60.4% Société Générale owned) is a top-three Czech universal bank with CZK 1.6tn+ assets, ~85% LDR, 16.5% CET1, and 18.6% CAR at 9M26. Bolstered capital in Sep-26 via a EUR 200m 10NC5 Tier 2 facility with SocGen and EUR 2.0bn AAA-rated mortgage"
+        }
+      ]
+    },
+    "millennium_pl": {
+      "id": "millennium_pl",
+      "name": "Bank Millennium S.A.",
+      "ticker": "MILP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.6,
+          "period": "9M26",
+          "source": "Bank Millennium 9M 2026 Unaudited Results (WSE / GlobeNewswire)",
+          "explanation": "Strong 9M26 total car (%) of 20.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
         }
       ]
     },
@@ -5851,6 +6031,36 @@
         }
       ]
     },
+    "bank_albilad": {
+      "id": "bank_albilad",
+      "name": "Bank Albilad",
+      "ticker": "ALBI",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.2,
+          "period": "2025A",
+          "source": "Bank Albilad FY2025 Audited Financial Statements (Tadawul / bankalbilad.com.sa)",
+          "explanation": "Strong 2025A total car (%) of 20.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
     "bbk": {
       "id": "bbk",
       "name": "Bank of Bahrain and Kuwait B.S.C.",
@@ -5908,6 +6118,36 @@
           "period": "2025A",
           "source": "BCP FY25 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY25 Consolidated Financial Results (AMMC / Groupe BCP)",
           "explanation": "Reported 2025A Total CAR of 13.68% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
+    "bgk": {
+      "id": "bgk",
+      "name": "Bank Gospodarstwa Krajowego (BGK)",
+      "ticker": "BGK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 32.38,
+          "period": "2024A",
+          "source": "BGK FY2024 Audited IFRS Consolidated & Standalone Reports (bgk.pl / Fitch)",
+          "explanation": "Strong 2024A cet1 ratio (%) of 32.38% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -6142,6 +6382,36 @@
           "period": "2025A",
           "source": "e& PPF Telecom Group FY2025 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2025 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
           "explanation": "Net leverage expanded by +0.60x from 1.90x (2024A) to 2.50x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    "fibabanka": {
+      "id": "fibabanka",
+      "name": "Fibabanka A.Ş.",
+      "ticker": "FIBA",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "B- / CCC+ AT1 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 18.17,
+          "period": "H126",
+          "source": "Fibabanka H1 2026 Consolidated BRSA Financial Report (fibabanka.com.tr)",
+          "explanation": "Strong H126 total car (%) of 18.17% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -6386,7 +6656,7 @@
           "metric_label": "EBITDA Margin YoY Change (pp)",
           "metric_value": 13.5,
           "period": "2025A",
-          "source": "Ma'aden FY2025 Audited Financial Statements (Tadawul, SAR/USD 3.75 peg), read 21-Nov-26",
+          "source": "Ma'aden FY2025 Audited Annual Report (Tadawul, converted at 3.75 SAR/USD)",
           "explanation": "EBITDA margin expanded by +13.5pp from 28.5% (2024A) to 42.0% (2025A), improving unit profitability and cash conversion."
         }
       ]
@@ -6596,7 +6866,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 20.4,
           "period": "2025A",
-          "source": "NBU FY2025 Financial Statements / Uzbekistan Banking Disclosures, read 24-Nov-26; National Bank of Uzbekistan (NBU) FY2025 Disclosures, S&P Global Ratings & The Asian Banker / CBU Regulatory Filings",
+          "source": "NBU FY2025 Financial Statements & CBU / S&P Disclosures",
           "explanation": "Strong 2025A total car (%) of 20.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
@@ -6716,7 +6986,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (A- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -6952,6 +7222,36 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-11-30)",
           "explanation": "Agency rating (BB Stable (Fitch) / BB Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    "vakif_katilim": {
+      "id": "vakif_katilim",
+      "name": "Vakıf Katılım Bankası A.Ş.",
+      "ticker": "VKFKT",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.0,
+          "period": "2025A",
+          "source": "Vakıf Katılım FY2025 Audited Financial Statements (KAP / vakifkatilim.com.tr / Fitch)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 16.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -7438,36 +7738,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
-        }
-      ]
-    },
-    "adnoc_gas": {
-      "id": "adnoc_gas",
-      "name": "ADNOC Gas plc",
-      "ticker": "ADNOCGAS",
-      "sector": "Energy",
-      "region": "GCC",
-      "country": "UAE",
-      "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81b4-8c79-d0905aa72950",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "ADNOC Gas generated $5.05bn EBITDA (36.4% margin) and $3.08bn net profit on $13.88bn revenue in 9M26 while maintaining ~$1.18bn net cash. Long-term domestic gas supply contracts and ADNOC parentage anchor fortress credit quality."
         }
       ]
     },
@@ -8684,7 +8954,7 @@
       "sector": "Energy",
       "region": "Central Asia",
       "country": "Kazakhstan",
-      "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
@@ -9286,7 +9556,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -9346,7 +9616,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -9376,7 +9646,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -9454,7 +9724,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -9742,7 +10012,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-07)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10030,7 +10300,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch)",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10114,7 +10384,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10588,7 +10858,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H1_FY27",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (BB Positive (S&P) / zaAAA) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -10864,6 +11134,60 @@
       ]
     },
     {
+      "id": "adnoc_gas",
+      "name": "ADNOC Gas plc",
+      "ticker": "ADNOCGAS",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81b4-8c79-d0905aa72950",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 2330.0,
+          "period": "2025A",
+          "source": "ADNOC Gas plc FY2025 Audited Consolidated Financial Statements (adnocgas.ae)",
+          "explanation": "Generated USD 2,330.0m of positive free cash flow in 2025A (27% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.21,
+          "period": "2025A",
+          "source": "ADNOC Gas plc FY2025 Audited Consolidated Financial Statements (adnocgas.ae)",
+          "explanation": "Conservative 2025A net leverage of -0.21x (net cash USD 1,160.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "ADNOC Gas generated $5.05bn EBITDA (36.4% margin) and $3.08bn net profit on $13.88bn revenue in 9M26 while maintaining ~$1.18bn net cash. Long-term domestic gas supply contracts and ADNOC parentage anchor fortress credit quality."
+        }
+      ]
+    },
+    {
       "id": "ardshinbank",
       "name": "Ardshinbank CJSC",
       "ticker": "ARDSHIN",
@@ -10942,7 +11266,7 @@
           "metric_label": "Net Leverage YoY Change (x)",
           "metric_value": -0.75,
           "period": "2025A",
-          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "source": "First Quantum Minerals FY2025 Annual Report (first-quantum.com)",
           "explanation": "Net leverage improved by 0.75x from 3.83x (2024A) to 3.08x (2025A) in USD reporting, strengthening balance-sheet cushion."
         },
         {
@@ -10954,7 +11278,7 @@
           "metric_label": "EBITDA Margin YoY Change (pp)",
           "metric_value": 2.1,
           "period": "2025A",
-          "source": "First Quantum Minerals FY2025 Audited Annual Report, read 07-Dec-26",
+          "source": "First Quantum Minerals FY2025 Annual Report (first-quantum.com)",
           "explanation": "EBITDA margin expanded by +2.1pp from 30.1% (2024A) to 32.2% (2025A), improving unit profitability and cash conversion."
         },
         {
@@ -11512,7 +11836,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-26)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -12268,7 +12592,7 @@
           "metric_label": "FCF (USD M)",
           "metric_value": 3200.0,
           "period": "2025A",
-          "source": "DP World Ltd FY2025 Audited Consolidated Financial Statements (Mar-26), read 24-Nov-26",
+          "source": "DP World FY2025 Audited Results (dpworld.com)",
           "explanation": "Generated USD 3,200.0m of positive free cash flow in 2025A (50% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
@@ -12478,7 +12802,7 @@
           "metric_label": "FCF (USD M)",
           "metric_value": 1470.0,
           "period": "2025A",
-          "source": "ADNOC Drilling FY25 Audited ADX Annual Report",
+          "source": "ADNOC Drilling FY2025 Audited Results (adnocdrilling.ae / ADX)",
           "explanation": "Generated USD 1,470.0m of positive free cash flow in 2025A (67% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
@@ -12562,7 +12886,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 33.6,
           "period": "2024A",
-          "source": "AFC FY24 Audited Financial Statements, read 27-Nov-26; Africa Finance Corporation (AFC) FY2024 Audited Consolidated Financial Statements (africafc.org)",
+          "source": "AFC FY2025 Audited Financial Statements (2024 comparative, africafc.org)",
           "explanation": "Strong 2024A total car (%) of 33.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
@@ -12790,6 +13114,48 @@
       ]
     },
     {
+      "id": "bank_sharjah",
+      "name": "Bank of Sharjah PJSC",
+      "ticker": "BOSUH",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "United Arab Emirates",
+      "rating": "BBB+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 18.9,
+          "period": "9M26",
+          "source": "Bank of Sharjah 9M 2026 Financial Results (WAM / ADX)",
+          "explanation": "Strong 9M26 total car (%) of 18.90% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Bank of Sharjah has executed a decisive post-2023 earnings turnaround: FY25 net profit surged +89.4% to AED 728.8m and 9M26 net profit jumped +28.5% YoY to AED 558m while CAR climbed from 15.3% (2024) to 18.9% (9M26). Backed by Sharjah sovereign ownership and"
+        }
+      ]
+    },
+    {
       "id": "banque_misr",
       "name": "Banque Misr",
       "ticker": "BMISR",
@@ -12814,7 +13180,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-11-24)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -13098,6 +13464,48 @@
           "period": "2025A",
           "source": "CPI Property Group FY25 Audited Report",
           "explanation": "Reported 2025A net leverage stands at 12.70x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
+      "id": "cyfrowy_polsat",
+      "name": "Cyfrowy Polsat S.A. (Polsat Plus Group)",
+      "ticker": "CPSPW",
+      "sector": "TMT",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (PLN M)",
+          "metric_value": 1986.7,
+          "period": "2025A",
+          "source": "Cyfrowy Polsat FY2025 Audited Consolidated Annual Report (grupapolsatplus.pl)",
+          "explanation": "Generated PLN 1,986.7m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "Q326",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Polsat Plus Group posted +9.5% YoY Adj. EBITDA growth in Q326 (PLN 839m) and generated PLN 1.99bn adjusted FCF in FY25 despite a PLN 2.72bn non-cash goodwill impairment. Its late-2026 strategic pivot back to core TMT (Plus/Netia/TV) and potential monetization"
         }
       ]
     },
@@ -13407,7 +13815,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "2025A",
+          "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "NAC Kazatomprom (Fitch BBB Stable, 75% Samruk-Kazyna) is the world's largest lowest-cost ISR uranium producer, posting FY25 Adj. EBITDA of KZT 1,133bn (~$2.17bn, 62.8% margin) and KZT 144bn net cash (KZT 347bn cash vs KZT 203bn debt). Mid-2026 $100m bond repay"
         }
@@ -13452,6 +13860,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Komerční banka (60.4% Société Générale owned) is a top-three Czech universal bank with CZK 1.6tn+ assets, ~85% LDR, 16.5% CET1, and 18.6% CAR at 9M26. Bolstered capital in Sep-26 via a EUR 200m 10NC5 Tier 2 facility with SocGen and EUR 2.0bn AAA-rated mortgage"
+        }
+      ]
+    },
+    {
+      "id": "millennium_pl",
+      "name": "Bank Millennium S.A.",
+      "ticker": "MILP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.6,
+          "period": "9M26",
+          "source": "Bank Millennium 9M 2026 Unaudited Results (WSE / GlobeNewswire)",
+          "explanation": "Strong 9M26 total car (%) of 20.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-13)",
+          "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
         }
       ]
     },
@@ -15106,6 +15556,36 @@
       ]
     },
     {
+      "id": "bank_albilad",
+      "name": "Bank Albilad",
+      "ticker": "ALBI",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 20.2,
+          "period": "2025A",
+          "source": "Bank Albilad FY2025 Audited Financial Statements (Tadawul / bankalbilad.com.sa)",
+          "explanation": "Strong 2025A total car (%) of 20.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
       "id": "bbk",
       "name": "Bank of Bahrain and Kuwait B.S.C.",
       "ticker": "BBK",
@@ -15162,6 +15642,36 @@
           "period": "2025A",
           "source": "BCP FY25 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY25 Consolidated Financial Results (AMMC / Groupe BCP)",
           "explanation": "Reported 2025A Total CAR of 13.68% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
+    {
+      "id": "bgk",
+      "name": "Bank Gospodarstwa Krajowego (BGK)",
+      "ticker": "BGK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "A- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 32.38,
+          "period": "2024A",
+          "source": "BGK FY2024 Audited IFRS Consolidated & Standalone Reports (bgk.pl / Fitch)",
+          "explanation": "Strong 2024A cet1 ratio (%) of 32.38% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -15396,6 +15906,36 @@
           "period": "2025A",
           "source": "e& PPF Telecom Group FY2025 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2025 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
           "explanation": "Net leverage expanded by +0.60x from 1.90x (2024A) to 2.50x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    {
+      "id": "fibabanka",
+      "name": "Fibabanka A.Ş.",
+      "ticker": "FIBA",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "B- / CCC+ AT1 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 18.17,
+          "period": "H126",
+          "source": "Fibabanka H1 2026 Consolidated BRSA Financial Report (fibabanka.com.tr)",
+          "explanation": "Strong H126 total car (%) of 18.17% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -15640,7 +16180,7 @@
           "metric_label": "EBITDA Margin YoY Change (pp)",
           "metric_value": 13.5,
           "period": "2025A",
-          "source": "Ma'aden FY2025 Audited Financial Statements (Tadawul, SAR/USD 3.75 peg), read 21-Nov-26",
+          "source": "Ma'aden FY2025 Audited Annual Report (Tadawul, converted at 3.75 SAR/USD)",
           "explanation": "EBITDA margin expanded by +13.5pp from 28.5% (2024A) to 42.0% (2025A), improving unit profitability and cash conversion."
         }
       ]
@@ -15850,7 +16390,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 20.4,
           "period": "2025A",
-          "source": "NBU FY2025 Financial Statements / Uzbekistan Banking Disclosures, read 24-Nov-26; National Bank of Uzbekistan (NBU) FY2025 Disclosures, S&P Global Ratings & The Asian Banker / CBU Regulatory Filings",
+          "source": "NBU FY2025 Financial Statements & CBU / S&P Disclosures",
           "explanation": "Strong 2025A total car (%) of 20.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
@@ -15970,7 +16510,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-06)",
+          "source": "Issuer Credit Rating (2026-12-13)",
           "explanation": "Agency rating (A- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -16206,6 +16746,36 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-11-30)",
           "explanation": "Agency rating (BB Stable (Fitch) / BB Negative (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    {
+      "id": "vakif_katilim",
+      "name": "Vakıf Katılım Bankası A.Ş.",
+      "ticker": "VKFKT",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.0,
+          "period": "2025A",
+          "source": "Vakıf Katılım FY2025 Audited Financial Statements (KAP / vakifkatilim.com.tr / Fitch)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 16.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -16692,36 +17262,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
-        }
-      ]
-    },
-    {
-      "id": "adnoc_gas",
-      "name": "ADNOC Gas plc",
-      "ticker": "ADNOCGAS",
-      "sector": "Energy",
-      "region": "GCC",
-      "country": "UAE",
-      "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81b4-8c79-d0905aa72950",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "ADNOC Gas generated $5.05bn EBITDA (36.4% margin) and $3.08bn net profit on $13.88bn revenue in 9M26 while maintaining ~$1.18bn net cash. Long-term domestic gas supply contracts and ADNOC parentage anchor fortress credit quality."
         }
       ]
     },
@@ -17938,7 +18478,7 @@
       "sector": "Energy",
       "region": "Central Asia",
       "country": "Kazakhstan",
-      "rating": "BBB- / Baa2 (Implied Sovereign-Linked)",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,

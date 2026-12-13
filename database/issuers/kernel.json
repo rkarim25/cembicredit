@@ -16,7 +16,7 @@
     "model_file": "Kernel_Holding_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-8180-9941-e4e219cda8b4",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kernel_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "USD",
     "provenance": "Kernel Holding FY25 & FY26 Audited Annual Reports (YE 30-Jun, kernel.ua) & Fitch, read 12-Dec-26; quotes await [BBG]"
@@ -201,6 +201,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-26",
+    "event": "H1 FY2027 Interim Financial Results (Est.)",
+    "source": "WSE / Kernel IR",
+    "status": "Estimated IR Calendar"
+  }
 }

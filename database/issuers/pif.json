@@ -16,7 +16,7 @@
     "model_file": "PIF_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6815d8286c1bd6303bdf7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/PIF_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "financials_currency": "SAR",
     "provenance": "financials rebuilt 26-Nov-26 from PIF FY2024 & FY2025 Audited Consolidated Financial Statements (pif.gov.sa)",
@@ -28,25 +28,32 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "PIF FY2024 Audited Consolidated Financial Statements, read 26-Nov-26",
-      "revenue": 412500.0,
-      "net_profit": 26625.0,
+      "source": "PIF FY2024/FY2025 Audited Consolidated IFRS Financial Statements (LSE / pif.gov.sa)",
+      "revenue": 413400.0,
+      "net_profit": 25800.0,
       "observations": {
-        "notes": "FY24 rev ~$110bn (~SAR 412.5bn), net profit ~$7.1bn (~SAR 26.6bn)."
-      }
+        "notes": "FY24 restated/audited comparatives: revenue SAR 413.4bn, operating profit SAR 34.7bn, net profit SAR 25.8bn, cash & bank deposits SAR 315.9bn, OCF SAR 50.4bn."
+      },
+      "operating_profit": 34700.0,
+      "cash": 315900.0,
+      "operating_cash_flow": 50400.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "PIF FY2025 Audited Consolidated Financial Statements, read 26-Nov-26",
+      "source": "PIF FY2025 Audited Consolidated IFRS Financial Statements (LSE / pif.gov.sa)",
       "revenue": 449900.0,
       "net_profit": 65200.0,
       "assets": 4540000.0,
       "gross_debt": 725300.0,
       "observations": {
-        "notes": "FY25 rev SAR 449.9bn (~$120bn, +9% YoY), net profit SAR 65.2bn (~$17bn, +152% YoY), total consolidated assets SAR 4.54tn (AUM >$900bn), borrowings SAR 725.3bn (~2.5-3% debt/assets)."
-      }
+        "notes": "FY25 audited LSE IFRS: revenue SAR 449.9bn (+8.8% YoY), operating profit SAR 77.9bn (+125% YoY), net profit SAR 65.2bn (+153% YoY), consolidated borrowings SAR 725.3bn (+27% YoY), cash & bank deposits SAR 354.4bn (SAR 160.4bn banking + SAR 194.0bn non-banking), net debt SAR 370.9bn, OCF SAR 75.5bn; consolidated group accounts do not report standalone EBITDA."
+      },
+      "operating_profit": 77900.0,
+      "cash": 354400.0,
+      "net_debt": 370900.0,
+      "operating_cash_flow": 75500.0
     }
   ],
   "capital_structure_tranches": [
@@ -118,6 +125,7 @@
       "ownership_governance": "100% State of Saudi Arabia; governed by Council of Economic and Development Affairs."
     },
     "recent_drivers": [
+      "FY25 audited LSE IFRS statements: operating profit surged +125% YoY to SAR 77.9bn and OCF rose to SAR 75.5bn; consolidated cash & deposits stood at SAR 354.4bn vs SAR 725.3bn borrowings (SAR 370.9bn net debt).",
       "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
       "Nov-26: S&P Global Ratings assigned PIF its inaugural 'A+' Stable long-term issuer credit rating, completing full three-agency coverage alongside Moody's (Aa3) and Fitch (A+).",
       "Jan-26: Priced $2.0bn 10Y benchmark USD Sukuk due Jan-36 at T+85bps; transition into 2026-2030 strategy.",
@@ -340,6 +348,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
       "price": null,
       "ytm": null,

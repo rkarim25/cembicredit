@@ -16,27 +16,49 @@
     "model_file": "Kapitalbank_Uzbekistan_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-81fb-b0f6-caaa699ad54c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kapitalbank_Uzbekistan_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-13",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
-    "financials_currency": "USD",
-    "provenance": "Kapitalbank S&P Nov-26 Upgrade (BB Stable) & 9M 2026 Disclosures, read 2026-12-02; quotes await [BBG]"
+    "financials_currency": "UZS",
+    "provenance": "financials built 13-Dec-26 from JSCB Kapitalbank FY24/FY25 Audited IFRS & 9M26 CBU/S&P disclosures; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "UZS",
+      "source": "JSCB Kapitalbank FY2024 Audited IFRS Financial Statements (Cbonds / UzDaily)",
+      "assets": 47069903.0,
+      "loans": 31617406.0,
+      "deposits": 37285103.0,
+      "net_profit": 1807784.0,
+      "observations": {
+        "notes": "FY24 audited IFRS: assets UZS 47.07trn (+13.4% YoY), net loans UZS 31.62trn, deposits UZS 37.29trn, net profit UZS 1.81trn."
+      }
+    },
+    {
       "period": "2025A",
       "is_audited": true,
-      "currency": "USD",
-      "source": "S&P Kapitalbank Nov-26 Rating Report",
-      "observations": "FY25 S&P Risk-Adjusted Capital (RAC) ratio 9.4%; #1 private retail deposit franchise in Uzbekistan (~82% of Uzum Group loans)."
+      "currency": "UZS",
+      "source": "JSCB Kapitalbank FY2025 Audited IFRS Financial Statements (Cbonds / S&P)",
+      "assets": 57083756.0,
+      "loans": 36759542.0,
+      "deposits": 45208858.0,
+      "net_profit": 1938623.0,
+      "observations": {
+        "notes": "FY25 audited IFRS: assets UZS 57.08trn, net loans UZS 36.76trn, deposits UZS 45.21trn, net profit UZS 1.94trn; S&P RAC 9.4%."
+      }
     },
     {
       "period": "9M26",
       "is_audited": false,
-      "currency": "USD",
-      "source": "S&P Nov-26 Upgrade Release & Kapitalbank 9M26 Disclosures",
-      "net_profit": 93.0,
+      "currency": "UZS",
+      "source": "Kapitalbank 9M26 CBU Disclosures & S&P Nov-26 Upgrade Release",
+      "assets": 66600000.0,
+      "deposits": 51500000.0,
       "car_pct": 16.4,
-      "observations": "9M26 PAT $93m; S&P RAC strengthened to 10.8% at 30-Sep-26 (vs 9.4% FY25); Fitch Core Capital ~16.4% pre-withdrawal; Nov-26 upgraded by S&P to BB Stable & closed debut $100m ENBD-arranged syndicated loan."
+      "observations": {
+        "notes": "Oct-26 assets UZS 66.6trn (+28.5% YoY, #4 bank in Uzbekistan) & deposits UZS 51.5trn (#2 overall, #1 retail); 9M26 PAT $93m; S&P RAC 10.8% at 30-Sep-26 & upgraded to BB Stable in Nov-26; closed $100m ENBD syndicated loan."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -177,6 +199,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-13",
+      "title": "Kapitalbank \u2014 Full FY24/FY25 Audited IFRS & 9M26 Extraction",
+      "source": "JSCB Kapitalbank IFRS / Cbonds / S&P",
+      "status": "Current / Verified Intake",
+      "summary": "Upgraded to Filings-Full model coverage in native UZS: FY24 assets UZS 47.07trn / PAT UZS 1.81trn, FY25 assets UZS 57.08trn / PAT UZS 1.94trn, Oct-26 assets UZS 66.6trn / deposits UZS 51.5trn / CAR 16.4% (9M26 PAT $93m)."
+    },
+    {
       "date": "2026-12-02",
       "title": "Initial Coverage: JSCB Kapitalbank (Nov-26 S&P Upgrade to BB, $93m 9M26 PAT, $100m Syndicated Loan)",
       "source": "Kapitalbank S&P Nov-26 Upgrade (BB Stable) & 9M 2026 Disclosures, read 2026-12-02; quotes await [BBG]",
@@ -237,6 +266,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+)",
       "price": null,
       "ytm": null,

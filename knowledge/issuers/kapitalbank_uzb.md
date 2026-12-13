@@ -4,12 +4,13 @@ _Page created 02-Dec-26 from `database/issuers/kapitalbank_uzb.json`. Dated, sou
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
+| 2024A |  |  |  |  |  |
 | 2025A |  |  |  |  |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=kapitalbank_uzb) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/kapitalbank_uzb.json)

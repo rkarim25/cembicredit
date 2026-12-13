@@ -16,7 +16,7 @@
     "model_file": "QazaqGaz_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81a3-958e-f261c82a5611",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/QazaqGaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "fcf_2024a": 107.4,
     "net_leverage_2024a": 1.2,
@@ -39,11 +39,13 @@
       "period": "H126",
       "is_audited": false,
       "currency": "KZT",
-      "source": "NC QazaqGaz JSC Q1 & Q2 2026 Unaudited Statements & S&P BBB- Note, read 25-Nov-26",
-      "revenue": 720793.0,
+      "source": "NC QazaqGaz JSC H1 2026 Interim Statements & S&P BBB- Note",
+      "revenue": 720790.0,
       "observations": {
-        "notes": "Q126 rev KZT 386.4bn, Q226 rev KZT 720.8bn. Issued $700m 10Y 5.625% Eurobond in May-26 (upgraded to BBB- by S&P); S&P sees leverage peaking in 2026 on ~$2bn pipeline capex before normalizing ~3x in 2027."
-      }
+        "notes": "H126 rev KZT 720.79bn (+13.2% YoY), NPAT KZT 41.79bn (vs KZT 108.97bn H125), assets KZT 5.22trn. S&P upgraded to BBB- Stable (bb SACP) in late-26; leverage peaks >5x on $2bn BBS2 pipeline before 2027 deleveraging toward ~3x."
+      },
+      "net_profit": 41790.0,
+      "assets": 5220000.0
     },
     {
       "period": "2024A",
@@ -1100,6 +1102,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "price": 97.2,
+      "ytm": 5.95,
+      "spread_bp": 190,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1212,6 +1227,7 @@
       "ownership_governance": "100% owned by sovereign wealth fund Samruk-Kazyna; $700m senior unsecured Eurobond issuer."
     },
     "recent_drivers": [
+      "H126 revenue +13.2% YoY to KZT 720.8bn (NPAT KZT 41.79bn; assets KZT 5.22trn); S&P upgraded IDR to BBB- Stable despite peak >5x 2026 capex leverage on $2bn BBS2 pipeline.",
       "May/H1-26: Issued $700m 5.625% 2036 Eurobond (upgraded BBB- S&P); FY25 rev KZT 1.35tn, NPAT KZT 270.9bn.",
       "Sep-26: S&P upgraded QazaqGaz and its $700m Eurobonds to 'BBB-' Stable (from BB+) following Kazakhstan sovereign upgrade.",
       "2026: Executing ~$2bn Beineu-Shymkent Line 2 (BBS2) pipeline capex."

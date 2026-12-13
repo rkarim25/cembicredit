@@ -684,6 +684,12 @@
     "note": "9M26 profit $204m, operating income >$1.03bn, assets $48.5bn; Q326 CAR 16.7% (CET1 13.3%), NPL ~3.3%; S&P BBB- Stable."
   },
   {
+    "period": "May-25 / 9M26",
+    "metric": "$650m AT1 Sukuk & Deposit Strength",
+    "value": "XS3071347994 6.50% AT1; 9M26 deposits SAR 145.4bn (+9.4% YTD)",
+    "source": "Tadawul / Bank Albilad"
+  },
+  {
     "issuer_id": "bank_aljazira",
     "sector": "Banks",
     "topic": "9M26 Results & AT1/T2 Call Management",
@@ -709,6 +715,12 @@
     "topic": "9M26 Results (NPAT OMR 209.2m, +9.2%) & XS3184474891",
     "source": "Bank Muscat MSX / Cbonds (Nov-26)",
     "note": "9M26 NPAT OMR 209.18m (+9.2%), assets OMR 16.0bn, CAR 19.66% (FY25); $750m 4.846% Oct-30 XS3184474891."
+  },
+  {
+    "period": "9M26",
+    "metric": "Turnaround & CAR Trajectory",
+    "value": "CAR 15.3% (24A) -> 16.9% (25A) -> 18.9% (9M26); 9M26 NI +28.5% YoY",
+    "source": "Bank of Sharjah 9M26 Release"
   },
   {
     "issuer_id": "banque_misr",
@@ -787,6 +799,12 @@
     "topic": "9M26 Capital & Growth",
     "source": "Lion Finance 9M26 RNS",
     "note": "9M26 net profit GEL 1,865.7m (+18.6% YoY), ROAE 27.2%, BoG CET1 18.1% (+260bp over 15.5% req), Ameriabank CET1 14.0%."
+  },
+  {
+    "period": "FY25 / H126",
+    "metric": "BGK Managed Flow Funds",
+    "value": "PLN >400bn off-BS (NRRP PLN 97bn + Defense/Road Funds); H126 BS assets PLN 402bn",
+    "source": "BGK H1 2026 Report"
   },
   {
     "issuer_id": "bidvest",
@@ -1080,6 +1098,12 @@
     "topic": "9M26 Disposals & Unencumbered Drop to 43%",
     "source": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02",
     "note": "9M26 EBITDA €516m, net debt €8.8bn, ICR 2.2x, disposals €756m; H126 liquidity €1.6bn; unencumbered ratio down to 43%."
+  },
+  {
+    "period": "FY25 / Q326",
+    "metric": "TMT Deleveraging Pivot",
+    "value": "FY25 Adj. FCF PLN 1,986.7m; Q326 Adj. EBITDA +9.5% YoY; targeting <2.5x via non-core reviews",
+    "source": "Polsat Plus Group"
   },
   {
     "issuer_id": "dae",
@@ -1789,6 +1813,12 @@
     "topic": "9M26 CET1 14.0% & NPL 2.1%",
     "source": "FAB Q3/9M 2026 Release",
     "note": "9M26 NP AED 16.46bn (+3% YoY), Assets AED 1.47tn (+7% YTD), NPL improved to 2.1% (vs 2.6%), CET1 14.0%."
+  },
+  {
+    "period": "H126 / 9M26",
+    "metric": "Balance Sheet Scaling & CAR",
+    "value": "9M26 assets TRY 271.66bn (+41% YTD); H126 consolidated CAR 18.17%",
+    "source": "Fibabanka KAP / BRSA"
   },
   {
     "sector": "Banks",
@@ -2995,6 +3025,12 @@
     "topic": "9M26 KAP Results & TRY 9.7bn FCF",
     "source": "Migros Ticaret FY25 Audited & 9M 2026 KAP IAS 29 Financial Statements, read 2026-12-02",
     "note": "9M26 IAS 29 rev TRY 398.01bn, EBITDA TRY 23.49bn (5.9%), FCF TRY 9.70bn, cash TRY 36.03bn vs debt+leases TRY 39.94bn."
+  },
+  {
+    "period": "9M26",
+    "metric": "CHF Legal Cost Inflection",
+    "value": "CHF mortgage provisions -56% to -63% YoY; 9M26 PAT +30% YoY to PLN 1,109m",
+    "source": "Bank Millennium 9M26 Release"
   },
   {
     "issuer_id": "mizrahi",
@@ -4780,6 +4816,12 @@
     "topic": "Nov-26 Fitch Positive Outlook & Tariff Reform",
     "source": "Fitch / UNG (Nov-26)",
     "note": "Fitch revised outlook to Positive (BB, SCP upgraded to b+) in Nov-26 on 67% regulated gas tariff hikes, ~$1bn state support, and leverage falling to 2.2x on $1.5bn LTM EBITDA."
+  },
+  {
+    "period": "FY25 / Q126",
+    "metric": "State Participation Scaling & AT1 Boost",
+    "value": "Assets TRY 784.2bn (25A) -> TRY 888.9bn (Q126); $500m AT1 +800bps CAR",
+    "source": "Vakıf Katılım / Fitch"
   },
   {
     "issuer_id": "vakifbank",

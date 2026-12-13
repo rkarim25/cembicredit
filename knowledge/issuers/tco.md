@@ -4,9 +4,9 @@ _Page created 26-Nov-26 from `database/issuers/tco.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 12-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- Rating as recorded: BBB- / Baa2 (Implied Sovereign-Linked).
+- Rating as recorded: Baa2 Stable (Moody's) / BBB Stable (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|

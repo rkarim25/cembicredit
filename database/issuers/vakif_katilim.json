@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "id": "vakif_katilim",
+    "name": "Vakıf Katılım Bankası A.Ş.",
+    "ticker": "VKFKT",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB- Stable (Fitch)",
+    "tier": "High Yield",
+    "benchmark_bond": "Vakıf Katılım $500m 8.375% Perp AT1 Sukuk (Oct-25)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Vakif_Katilim_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-814a-8cd5-c4c7b5bc6e50",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vakif_Katilim_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "TRY",
+    "provenance": "financials built 13-Dec-26 from Vakıf Katılım FY24/FY25 Audited & Q126 KAP Reports; quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Vakıf Katılım FY2024 Audited Consolidated Financial Statements (KAP)",
+      "assets": 402713.3,
+      "deposits": 298853.1,
+      "net_profit": 8261.1,
+      "observations": {
+        "notes": "FY24 assets TRY 402.71bn, funds collected TRY 298.85bn, consolidated PAT TRY 8.26bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Vakıf Katılım FY2025 Audited Financial Statements (KAP / vakifkatilim.com.tr / Fitch)",
+      "assets": 784200.0,
+      "loans": 549300.0,
+      "deposits": 564600.0,
+      "net_profit": 7659.7,
+      "cet1_pct": 16.0,
+      "observations": {
+        "notes": "FY25 assets surged +95% YoY to TRY 784.2bn, financing TRY 549.3bn, funds collected TRY 564.6bn, PAT TRY 7.66bn; CET1 ~16% (14.3% ex-forbearances); Oct-25 $500m 8.375% AT1 sukuk added ~800bps to total CAR."
+      }
+    },
+    {
+      "period": "Q126",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Vakıf Katılım Q1 2026 Financial Results (vakifkatilim.com.tr)",
+      "assets": 888900.0,
+      "loans": 591400.0,
+      "deposits": 616000.0,
+      "net_profit": 3300.0,
+      "observations": {
+        "notes": "Q126 assets TRY 888.9bn (+13.4% QoQ), financing TRY 591.4bn, funds collected TRY 616.0bn, Q126 PAT TRY 3.3bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Vakıf Katılım $500m 8.375% Perpetual AT1 Sukuk (Oct-25)",
+      "instrument_type": "Additional Tier 1 Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "8.375%",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English / Shariah",
+      "observation": "Added ~800bps to total CAR per Fitch."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 500.0,
+    "source": "Vakıf Katılım / Fitch / BondBlox."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 50.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 50.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Turkish State Participation Bank Support",
+    "restructuring_framework": "Turkish Banking Law No. 5411 / State Support",
+    "thesis": "State-owned Turkish participation bank (General Directorate of Foundations / sovereign ecosystem) whose Oct-25 $500m 8.375% AT1 sukuk added ~800bps to total CAR amid rapid asset scaling."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "BRSA minimum CAR >=12.0% (CET1 ~16% incl. forbearances / ~14.3% net, boosted +800bps CAR by Oct-25 AT1)",
+    "liquidity_covenant": "BRSA LCR compliance supported by TRY 616bn funds collected",
+    "shariah_governance": "Participation banking Mudaraba/Wakala framework",
+    "negative_pledge": "None on subordinated AT1 sukuk"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBRT Participation Liquidity Windows & Sovereign Sukuk Collateral",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1500.0,
+    "drawn_margin": "CBRT Policy Rate",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "CBRT / Turkish Treasury",
+    "rcf_financial_covenants": "BRSA regulatory compliance",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Participation Banking Expansion & Capitalization",
+      "previous_target": "High-growth state rollout",
+      "management_target": "Expand corporate/SME Islamic financing while preserving post-AT1 capital buffer",
+      "tracking_status": "On Track (Q126 assets TRY 888.9bn, PAT TRY 3.3bn)",
+      "forecasting_impact": "Requires close monitoring of RWA growth vs internal capital generation."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-26",
+    "event": "FY2026 Audited BRSA Consolidated Results (Est.)",
+    "source": "KAP / Vakıf Katılım",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the ex-forbearance CET1 ratio and CAR at Q3/FY26 excluding participation asset risk-weight relief?",
+      "relevance": "Fitch key rating sensitivity.",
+      "conviction_trigger": "Ex-forbearance CET1 >13% supports standalone viability."
+    },
+    {
+      "question": "How is NPF migration evolving in the rapid-growth SME portfolio?",
+      "relevance": "Credit cost trajectory.",
+      "conviction_trigger": "NPF ratio staying below 3%."
+    },
+    {
+      "question": "Any planned senior USD sukuk benchmark issuance in 2027?",
+      "relevance": "FX funding diversification.",
+      "conviction_trigger": "Senior sukuk extends maturity wall."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Neutral / State-Backed Turkish Participation Bank (Fitch BB-) — High AT1 Yield vs Fast Growth",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Vakıf Katılım doubled assets in FY25 (+95% YoY to TRY 784.2bn, reaching TRY 888.9bn in Q126) with Q126 PAT rebounding to TRY 3.3bn and Oct-25 $500m 8.375% AT1 sukuk adding ~800bps to CAR. Fitch BB- Stable reflects state support, tempered by high SME growth appetite and regulatory forbearance reliance."
+    },
+    "positives": [
+      "Full Turkish state-ecosystem ownership (General Directorate of Foundations) underpinning Fitch BB- Stable IDR.",
+      "Oct-25 $500m 8.375% AT1 sukuk added ~800bps to total CAR, fortifying regulatory solvency.",
+      "Strong deposit/participation-fund mobilization (TRY 616bn in Q126; ~96% financing-to-funds ratio)."
+    ],
+    "negatives": [
+      "Aggressive +95% FY25 asset expansion creates unseasoned SME/corporate credit risk.",
+      "Fitch flags capitalization as 'only adequate' net of ~170bps+ BRSA regulatory forbearances and participation risk-weight treatments.",
+      "FY25 net profit dipped -7.3% YoY to TRY 7.66bn on margin compression and higher provisions."
+    ],
+    "background": {
+      "franchise": "State-owned Turkish Islamic participation bank (TRY 888.9bn Q126 assets) active in TRY & USD sukuk markets.",
+      "ownership": "100% controlled by Turkish state institutions (General Directorate of Foundations / Vakıflar)."
+    },
+    "recent_drivers": [
+      "Q126 assets expanded +13.4% QoQ to TRY 888.9bn with TRY 3.3bn quarterly net profit.",
+      "Oct-25 $500m 8.375% AT1 sukuk added ~800bps to total CAR per Fitch.",
+      "10-Dec-26 TCMB held policy rate at 36.0%, keeping participation profit-share funding costs elevated into early 2027."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Full-Year BRSA Results",
+        "impact": "Reveals full-year NPF trajectory and ex-forbearance CET1 headroom."
+      },
+      {
+        "date": "2027-01-21",
+        "event": "TCMB MPC Decision",
+        "impact": "Rate cuts in 2027 would ease participation margin compression."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the ex-forbearance CET1 ratio and CAR at Q3/FY26 excluding participation asset risk-weight relief?",
+        "relevance": "Fitch key rating sensitivity.",
+        "conviction_trigger": "Ex-forbearance CET1 >13% supports standalone viability."
+      },
+      {
+        "question": "How is NPF migration evolving in the rapid-growth SME portfolio?",
+        "relevance": "Credit cost trajectory.",
+        "conviction_trigger": "NPF ratio staying below 3%."
+      },
+      {
+        "question": "Any planned senior USD sukuk benchmark issuance in 2027?",
+        "relevance": "FX funding diversification.",
+        "conviction_trigger": "Senior sukuk extends maturity wall."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "FY25 / Q126",
+      "metric": "State Participation Scaling & AT1 Boost",
+      "value": "Assets TRY 784.2bn (25A) -> TRY 888.9bn (Q126); $500m AT1 +800bps CAR",
+      "source": "Vakıf Katılım / Fitch"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Vakıf Katılım — Coverage Initiation (FY24/FY25 Audited, Q126 & $500m AT1 Sukuk)",
+      "source": "Vakıf Katılım KAP / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 assets TRY 784.2bn (+95% YoY) / PAT TRY 7.66bn, Q126 assets TRY 888.9bn / PAT TRY 3.3bn, Fitch BB- Stable, $500m 8.375% Oct-25 AT1 Sukuk (+800bps CAR)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

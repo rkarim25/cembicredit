@@ -1,0 +1,266 @@
+{
+  "metadata": {
+    "id": "millennium_pl",
+    "name": "Bank Millennium S.A.",
+    "ticker": "MILP",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "Bank Millennium EUR 500m Series 3 Tier 2 (May-26) & PLN 1.5bn AT1",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_Millennium_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-8100-9d78-ced2a89e38b2",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Millennium_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "PLN",
+    "provenance": "financials built 13-Dec-26 from Bank Millennium FY24/FY25 Audited & 9M26 WSE Reports (bankmillennium.pl); quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Bank Millennium FY2024 Audited Consolidated Financial Statements (bankmillennium.pl)",
+      "assets": 139152.0,
+      "loans": 74981.0,
+      "deposits": 117257.0,
+      "net_profit": 719.0,
+      "cet1_pct": 15.1,
+      "observations": {
+        "notes": "FY24 reported NI PLN 719m (+25% YoY; ex-CHF costs adjusted NI PLN 3,202m), assets PLN 139,152m, net loans PLN 74,981m, deposits PLN 117,257m, CET1 15.1%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "Bank Millennium FY2025 Audited Consolidated Financial Statements (bankmillennium.pl)",
+      "assets": 155673.0,
+      "loans": 76416.0,
+      "deposits": 130807.0,
+      "net_profit": 1202.0,
+      "roe_pct": 14.3,
+      "nim_pct": 4.01,
+      "cet1_pct": 13.9,
+      "observations": {
+        "notes": "FY25 NI jumped +67% YoY to PLN 1,202m despite PLN 2,020m after-tax CHF mortgage costs; ROE 14.3%, NIM 4.01%, deposits PLN 130.8bn (+12% YoY)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "Bank Millennium H1 2026 Consolidated Financial Report (bankmillennium.pl)",
+      "assets": 170700.0,
+      "observations": {
+        "notes": "H126 total assets PLN 170.7bn; issued PLN 1.5bn AT1 (Jan-26) and EUR 500m Series 3 Tier 2 (May-26)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "Bank Millennium 9M 2026 Unaudited Results (WSE / GlobeNewswire)",
+      "net_profit": 1109.0,
+      "nim_pct": 3.54,
+      "ldr_pct": 58.0,
+      "cet1_pct": 13.7,
+      "tier1_pct": 16.1,
+      "car_pct": 20.6,
+      "observations": {
+        "notes": "9M26 NI +30% YoY to PLN 1,109m as CHF provisions plunged 56–63% YoY; loans +11% YoY (corp +25% YoY), LDR ~58%, NIM 3.54%, CET1 13.7%, Tier 1 16.1%, TCR 20.6%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank Millennium EUR 500m Series 3 Tier 2 Subordinated Notes (May-26)",
+      "instrument_type": "Subordinated Tier 2",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "Floating / EMTN Tier 2",
+      "maturity": "2036-05-27",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "English",
+      "observation": "Rated Ba1 by Moody's; listed on Luxembourg Stock Exchange May-26; KNF Tier 2 recognition approved Aug-26."
+    },
+    {
+      "tranche_name": "Bank Millennium PLN 1.5bn Domestic AT1 Notes (Jan-26)",
+      "instrument_type": "Additional Tier 1",
+      "currency": "PLN",
+      "amount_outstanding_usd_m": 375.0,
+      "coupon": "Floating WIBOR-linked",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "Polish",
+      "observation": "Lifted Tier 1 ratio to 16.1% alongside 13.7% CET1."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 915.0,
+    "total_outstanding_usd_m": 915.0,
+    "source": "Bank Millennium EMTN & KNF Capital Disclosures (2026)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 50.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 50.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "EU BRRD Resolution / 20.6% TCR Buffer",
+    "restructuring_framework": "Polish BFG / EU BRRD Bank Resolution",
+    "thesis": "Waning legacy CHF mortgage legal drag (down >56% YoY in 9M26) and Jan/May-26 AT1 + EUR 500m Tier 2 issuances lifted TCR to 20.6% with ultra-liquid 58% LDR."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "KNF / CRR3 CET1, Tier 1 & TCR requirements (actual 9M26 CET1 13.7%, Tier 1 16.1%, TCR 20.6%)",
+    "liquidity_covenant": "Ultra-liquid 58% LDR backed by >PLN 140bn customer deposits",
+    "mrel_compliance": "MREL satisfied post EUR 500m Tier 2 & PLN 1.5bn AT1 issuance",
+    "negative_pledge": "None on subordinated Tier 2/AT1 (BRRD statutory write-down/conversion)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBP Marginal Lending / Repo Window & Deposit Liquidity",
+    "total_committed_capacity_usd_m": 3000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 3000.0,
+    "drawn_margin": "NBP Lombard Rate",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Narodowy Bank Polski",
+    "rcf_financial_covenants": "Polish government bond collateral",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "CHF Mortgage Legal Provisions & Growth",
+      "previous_target": "High PLN 2bn+/yr CHF drag",
+      "management_target": "Continued sharp decline in CHF settlements/provisions + double-digit corporate loan expansion",
+      "tracking_status": "Ahead (9M26 CHF costs -56% to -63% YoY)",
+      "forecasting_impact": "Drives 14%+ ROE sustainability and organic CET1 build."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-04",
+    "event": "FY2026 Preliminary Consolidated Results (Est.)",
+    "source": "Bank Millennium IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "When do quarterly CHF mortgage legal provisions drop to negligible run-rate levels?",
+      "relevance": "Earnings & CET1 inflection.",
+      "conviction_trigger": "CHF provisions <PLN 150m/quarter drives >PLN 2bn annual PAT."
+    },
+    {
+      "question": "What is the dividend resumption timetable now that TCR sits at 20.6%?",
+      "relevance": "CET1 retention vs distribution.",
+      "conviction_trigger": "KNF dividend greenlight confirms regulatory comfort."
+    },
+    {
+      "question": "How is NIM sensitivity hedged if NBP cuts rates further in 2027?",
+      "relevance": "Core NII resilience.",
+      "conviction_trigger": "Fixed-rate mortgage/bond book stabilizes NIM >3.3%."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Overweight (Subordinated Tier 2) / Polish CHF Drag Turning Into 20.6% TCR Recovery Story",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamental inflection for Ba1-rated Tier 2."
+    },
+    "positives": [
+      "9M26 net profit up +30% YoY to PLN 1,109m as CHF mortgage provisions fall rapidly (-56% to -63% YoY).",
+      "Capital stack fortified to 16.1% Tier 1 and 20.6% TCR via PLN 1.5bn AT1 and EUR 500m Tier 2.",
+      "Highly liquid retail/corporate deposit franchise (>PLN 140bn deposits, 58% LDR) and +25% YoY corporate loan momentum."
+    ],
+    "negatives": [
+      "NIM compressed from 4.01% (FY25) to 3.54% (9M26) on lower Polish WIBOR rates alongside higher effective bank CIT.",
+      "Residual CHF mortgage litigation tail risk remains until portfolio settlements fully conclude.",
+      "50.1% owned by Banco Comercial Português (BCP); parent M&A or dividend extraction remains a watch item."
+    ],
+    "background": {
+      "franchise": "Top-7 Polish universal commercial bank (PLN 170.7bn H126 assets) strong in retail & corporate banking.",
+      "ownership": "Majority owned (50.1%) by Portugal's Banco Comercial Português (BCP)."
+    },
+    "recent_drivers": [
+      "9M26 NI rose +30% YoY to PLN 1,109m with fee income +9% YoY and loans +11% YoY (corporate +25%).",
+      "Issued PLN 1.5bn AT1 in Jan-26 and EUR 500m Series 3 Tier 2 (Moody's Ba1) in May-26, lifting TCR to 20.6%.",
+      "KNF approved inclusion of 2026 interim profits in CET1 (13.7% as of Sep-26)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-04",
+        "event": "FY2026 Consolidated Earnings & Final CHF Provision Update",
+        "impact": "Confirms full-year NI beat and potential dividend resumption."
+      },
+      {
+        "date": "2027-03-15",
+        "event": "NBP Rate Cycle & NIM Stabilization",
+        "impact": "Tests NIM floor around ~3.5%."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "When do quarterly CHF mortgage legal provisions drop to negligible run-rate levels?",
+        "relevance": "Earnings & CET1 inflection.",
+        "conviction_trigger": "CHF provisions <PLN 150m/quarter drives >PLN 2bn annual PAT."
+      },
+      {
+        "question": "What is the dividend resumption timetable now that TCR sits at 20.6%?",
+        "relevance": "CET1 retention vs distribution.",
+        "conviction_trigger": "KNF dividend greenlight confirms regulatory comfort."
+      },
+      {
+        "question": "How is NIM sensitivity hedged if NBP cuts rates further in 2027?",
+        "relevance": "Core NII resilience.",
+        "conviction_trigger": "Fixed-rate mortgage/bond book stabilizes NIM >3.3%."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26",
+      "metric": "CHF Legal Cost Inflection",
+      "value": "CHF mortgage provisions -56% to -63% YoY; 9M26 PAT +30% YoY to PLN 1,109m",
+      "source": "Bank Millennium 9M26 Release"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Bank Millennium — Coverage Initiation (FY24/FY25 Audited & 9M26 WSE)",
+      "source": "Bank Millennium IR / WSE / Moody's",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 NI PLN 1,202m (+67% YoY), 9M26 NI PLN 1,109m (+30% YoY), CET1 13.7%, Tier 1 16.1%, TCR 20.6%, 58% LDR, and EUR 500m May-26 Tier 2 (Ba1)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

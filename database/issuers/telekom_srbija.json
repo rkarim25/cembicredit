@@ -16,7 +16,7 @@
     "model_file": "Telekom_Srbija_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-81aa-8511-ddd49a7e9ee5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Telekom_Srbija_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "Telekom Srbija FY24/FY25 Annual Disclosures & EUR/USD Bond Refinancing Releases, read 12-Dec-26; quotes await [BBG]"
@@ -181,7 +181,15 @@
     ]
   },
   "annotations": [],
-  "historical_notes": [],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Telekom Srbija \u2014 FY25 (\u20ac2.3bn Rev / \u20ac1.3bn Adj. EBITDA) & $900m Oct-29 Eurobond",
+      "source": "Telekom Srbija FY25 Results / Cbonds",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated credit coverage: FY25 revenue \u20ac2.3bn, Adj. EBITDA \u20ac1.3bn; benchmark $900m 7.000% Oct-29 senior unsecured Eurobond (XS2921374273) backed by majority Republic of Serbia ownership."
+    }
+  ],
   "market_history": [
     {
       "date": "2026-12-12",
@@ -195,6 +203,25 @@
       "ebitda": 510.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 510.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-25",
+    "event": "FY2026 Audited Consolidated Report (Est.)",
+    "source": "Telekom Srbija IR",
+    "status": "Estimated IR Calendar"
+  }
 }

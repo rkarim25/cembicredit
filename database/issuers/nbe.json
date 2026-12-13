@@ -16,7 +16,7 @@
     "model_file": "NBE_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-8140-bd7f-ed7bec891ec0",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NBE_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "EGP",
     "provenance": "NBE FY24/FY25 Financial Statements, Aug-26 Operational Disclosure & Fitch/S&P Ratings, read 12-Dec-26; quotes await [BBG]"
@@ -136,6 +136,7 @@
       "ownership_governance": "100% owned by the Government of Egypt; D-SIB regulated by the Central Bank of Egypt (CBE)."
     },
     "recent_drivers": [
+      "11\u201312 Dec-26 Sovereign Macro Anchor: IMF Executive Board completed 8th/final EFF and 3rd/final RSF reviews, unlocking $2.3bn ($9.5bn cumulative); Nov CPI eased to ~14.3% and Cairo signaled no follow-up IMF loan needed.",
       "Dec-26 Macro Catalyst: IMF completed 8th & final EFF / 3rd RSF review for Egypt ($2.3bn unlocked; Nov CPI 14.3%), supporting banking system FX liquidity.",
       "Aug-26 Balance Sheet: Assets hit EGP 10.6trn, loans EGP 5.8trn, customer deposits EGP 6.4trn.",
       "FY25 Audited Results: PAT EGP 175.5bn (+31.7% YoY), CAR 17.6%, CET1 10.6% (+220bps), NPL 0.8%.",
@@ -175,7 +176,15 @@
     ]
   },
   "annotations": [],
-  "historical_notes": [],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "National Bank of Egypt \u2014 Aug-26 EGP 10.6trn Assets, 17.6% CAR & IMF EFF Anchor",
+      "source": "NBE Financial Disclosures / CBE / IMF Dec-26",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated credit coverage: Egypt's largest bank (~EGP 10.6trn assets as of Aug-26, 17.6% CAR, 10.6% CET1); bolstered by 11\u201312 Dec-26 IMF Board completion of 8th/final EFF and 3rd/final RSF reviews unlocking $2.3bn."
+    }
+  ],
   "market_history": [
     {
       "date": "2026-12-12",
@@ -189,6 +198,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "B Stable (S&P Oct-25 / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-03-31",
+    "event": "FY2026 Audited Financial Statements (Est.)",
+    "source": "NBE / CBE",
+    "status": "Estimated IR Calendar"
+  }
 }

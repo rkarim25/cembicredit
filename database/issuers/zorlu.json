@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -1862,6 +1862,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -2059,6 +2072,7 @@
       "ownership_governance": "Controlled by Korteks Mensucat / Zorlu Holding. Financial advisors retained for capital structure and debt advisory."
     },
     "recent_drivers": [
+      "11-Dec-26 SPK filing: applied for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (geothermal/renewables holdco) with TRY 5bn share capital unchanged and zero cash outflow, streamlining intra-group collateral.",
       "11-Dec-26 SPK Merger Filing: Zorlu Enerji applied via KAP to Turkey's CMB (SPK) for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (all assets/liabilities) without altering TRY 5.0bn share capital.",
       "Dec-26 Post-Consent DDE Negotiations: Following >95% bondholder approval of 6-month coupon deferral on $1.1bn 2030 notes (Fitch RD -> CC cure), Zorlu entered formal distressed debt exchange (DDE) & capital overhaul talks.",
       "01-Dec-26 Fitch Action: Downgraded to 'RD' upon 30-day grace expiry on missed $60.5m Oct-23 coupon, then immediately upgraded to 'CC' as >95% bondholder consent deferred the coupon by 6 months.",

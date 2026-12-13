@@ -16,7 +16,7 @@
     "model_file": "Africa_Finance_Corporation_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681af98b6d7a02932053a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Africa_Finance_Corporation_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "bank",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from AFC FY24/FY25 Annual Reports & 2026 DCM Announcements; quotes await [BBG]"
@@ -26,31 +26,32 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "AFC FY24 Audited Financial Statements, read 27-Nov-26; Africa Finance Corporation (AFC) FY2024 Audited Consolidated Financial Statements (africafc.org)",
-      "assets": 14400.0,
+      "source": "AFC FY2025 Audited Financial Statements (2024 comparative, africafc.org)",
+      "assets": 14410.0,
       "nii": 613.6,
       "revenue": 1100.0,
       "ppop": 709.7,
-      "net_profit": 400.0,
+      "net_profit": 393.9,
       "observations": {
         "notes": "FY24 revenue >$1.1bn (+22.8% YoY; NII $613.6m, fees $109m), operating income $709.7m, total comprehensive income $400m, assets $14.4bn, LCR 194% (>34 months liquidity)."
       },
       "loans": 6521.0,
       "car_pct": 33.6,
-      "equity": 3900.0
+      "equity": 3870.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "AFC 2025-2026 Press Releases & DCM Disclosures, read 27-Nov-26; Africa Finance Corporation (AFC) FY2025 Annual Results / Audited Financial Statements (africafc.org)",
+      "source": "AFC FY2025 Audited Financial Statements (africafc.org)",
       "observations": {
-        "notes": "2025-H126 closed $1.5bn syndicated loan, inaugural $500m perpetual hybrid bond (XS2933422888), and $700m ARISE IIP partial monetization; Jul-26 issued $500m 5.375% Jul-31 Eurobond."
+        "notes": "FY25 audited: total assets $19.23bn (+33.5% YoY), net profit $444.8m (+12.9% YoY), total equity $5.07bn (+30.9% YoY), LCR 203% (2024: 194%). Wholesale-funded DFI without retail deposits."
       },
       "revenue": 1250.0,
       "assets": 19230.0,
       "net_profit": 444.8,
-      "equity": 5070.0
+      "equity": 5070.0,
+      "lcr_pct": 203.0
     }
   ],
   "capital_structure_tranches": [
@@ -325,6 +326,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "A3 (Moody's) / AAA (China Chengxin)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "A3 (Moody's) / AAA (China Chengxin)",
       "price": null,
       "ytm": null,

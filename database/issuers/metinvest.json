@@ -16,7 +16,7 @@
     "model_file": "Metinvest_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-13",
     "cognitive_credit_id": "metinvest",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
     "model_type": "corp",
@@ -1258,6 +1258,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1433,6 +1446,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-13",
+      "title": "Metinvest \u2014 Dec-26 CEO Revenue Outlook (~$3.5bn), EU Quota Risk & Liberty Gala\u021bi Bid",
+      "source": "SteelOrbis / Re-Ukraine / Eurometal (Dec-26)",
+      "status": "Current / Verified Intake",
+      "summary": "CEO Yuriy Ryzhenkov guided FY26 revenue down to ~$3.5bn on power deficits/port disruptions, flagged EU import quota risks (up to 60% cut), and confirmed technical inspection of Liberty Gala\u021bi (Romania) ahead of binding tender."
+    },
+    {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: S&P CCC+ / Fitch CCC- Ratings Anchored Ahead of Oct-27 Wall",
       "source": "Market Filings & Rating Agency Releases, 02-Dec-26",
@@ -1505,6 +1525,7 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
+      "12-Dec-26 CEO Ryzhenkov update: FY26 revenue guided down to ~$3.5bn amid power shortages, strikes & port closures; EU import quotas risk 60% output cut; team inspecting Romania's idled Liberty Gala\u021bi mill ahead of binding tender.",
       "Dec-26 Wartime Operations & 2027/2029 Bond Focus: Sustained Ukraine export corridors and high tax contributions while market focus stays on Oct-27 and Oct-29 Eurobond maturities post Apr-26 $428m redemption.",
       "2026 Rating & Maturity Update: S&P upgraded to 'CCC+' (from CCC-) and Fitch affirmed 'CCC-' (off RWN) after full $427.6m Apr-26 bond redemption; focus turns to ~$322m Oct-27 and $500m Oct-29 Eurobonds.",
       "Nov 2026 \u2014 17-Nov-26 Coupon Paid; Oct-27 & Oct-29 Next Maturity Milestones: Wartime cash generation & working capital discipline preserved post-Apr-26 redemption.",

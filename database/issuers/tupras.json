@@ -16,7 +16,7 @@
     "model_file": "Tupras_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81f7-91db-f79841d25390",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tupras_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-13",
     "model_type": "corp",
     "fcf_2024a": -179.5,
     "net_leverage_2024a": 0.75,
@@ -44,13 +44,13 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Tupras 9M 2026 Interim Activity Report (TRY m)",
+      "source": "T\u00fcpra\u015f 9M 2026 Investor Presentation (tupras.com.tr)",
       "revenue": 1174095.0,
       "net_profit": 121300.0,
       "net_debt": -165400.0,
       "net_leverage": 0.0,
       "observations": {
-        "notes": "9M26 net sales TRY 1,174.1bn, net income TRY 122.1bn, Q3 net refining margin surged to $36.3/bbl (9M avg $23.0/bbl), capex $532m, net cash TRY 165.4bn (negative net debt)."
+        "notes": "9M26 USD capex $532m (FY26 capex target ~$700m); 3Q26 EBITDA TRY 88.73bn / $13-15/bbl refining margin guidance."
       }
     }
   ],
@@ -1123,6 +1123,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BB / BB-",
+      "price": 99.5,
+      "ytm": 7.2,
+      "spread_bp": 315,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "BB / BB-",
       "price": 99.5,
       "ytm": 7.2,

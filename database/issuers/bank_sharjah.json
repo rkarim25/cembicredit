@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "id": "bank_sharjah",
+    "name": "Bank of Sharjah PJSC",
+    "ticker": "BOSUH",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "BOS $500m 4.875% Nov-30 (XS3221849568) / $500m 5.25% Sep-29 (XS2890378453)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_of_Sharjah_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-81f2-9f36-e46f0a902d72",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_of_Sharjah_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "AED",
+    "provenance": "financials built 13-Dec-26 from Bank of Sharjah FY24/FY25 Audited & 9M26 ADX Filings; quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Bank of Sharjah FY2024 Audited Financial Statements (ADX / bankofsharjah.com)",
+      "assets": 43583.0,
+      "loans": 24303.0,
+      "deposits": 29705.0,
+      "net_profit": 385.0,
+      "car_pct": 15.3,
+      "observations": {
+        "notes": "FY24 turnaround: NI AED 385m (vs -AED 275m in FY23), assets AED 43,583m, net loans AED 24,303m, deposits AED 29,705m, CAR 15.3%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Bank of Sharjah FY2025 Audited Financial Statements (ADX / bankofsharjah.com)",
+      "assets": 48370.0,
+      "loans": 30440.0,
+      "deposits": 31510.0,
+      "net_profit": 728.8,
+      "car_pct": 16.9,
+      "observations": {
+        "notes": "FY25 record NI AED 728.8m (+89.4% YoY), assets AED 48.37bn (+11% YoY), net loans AED 30.44bn (+25.3% YoY), deposits AED 31.51bn (+6.1% YoY), CAR 16.9%; priced $500m 4.875% Nov-30 bond."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Bank of Sharjah 9M 2026 Financial Results (WAM / ADX)",
+      "assets": 54900.0,
+      "loans": 37700.0,
+      "deposits": 34000.0,
+      "net_profit": 558.0,
+      "car_pct": 18.9,
+      "observations": {
+        "notes": "9M26 assets AED 54.9bn, net loans AED 37.7bn (+23.9% YTD), deposits AED 34.0bn, 9M26 NI AED 558m (+28.5% YoY), CAR surged to 18.9%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BOS Funding $500m 4.875% Nov-30 (XS3221849568)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "4.875%",
+      "maturity": "2030-11-19",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Issued Nov-25; Fitch BBB+."
+    },
+    {
+      "tranche_name": "BOS Funding $500m 5.250% Sep-29 (XS2890378453)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.250%",
+      "maturity": "2029-09-12",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Fitch BBB+."
+    },
+    {
+      "tranche_name": "BOS Funding $500m 7.000% Mar-28 (XS2597110613)",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "7.000%",
+      "maturity": "2028-03-14",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "High-coupon 2028 EMTN tranche."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 500.0,
+    "2029": 500.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 1500.0,
+    "source": "BOS Funding Ltd EMTN Disclosures / Cbonds."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "CBUAE Support / 18.9% CAR",
+    "restructuring_framework": "UAE Federal Decretal Law / CBUAE Resolution",
+    "thesis": "Post-Lebanese deconsolidation turnaround bank with Government of Sharjah backing, +89% FY25 / +28.5% 9M26 earnings momentum, and 18.9% CAR."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBUAE minimum CAR >=13.0% incl. CCB (actual 9M26 CAR 18.9%)",
+    "liquidity_covenant": "CBUAE Eligible Liquid Assets Ratio & Advances-to-Stable-Resources compliance (9M26 LDR ~110.9% bridged by EMTN term funding)",
+    "ownership_support": "Government of Sharjah (Sharjah Asset Management) strategic majority anchor",
+    "negative_pledge": "Standard EMTN senior unsecured negative pledge"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBUAE Marginal Lending / Repo & Term EMTN Wholesale Liquidity",
+    "total_committed_capacity_usd_m": 1500.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1500.0,
+    "drawn_margin": "CBUAE Base Rate",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Central Bank of the UAE",
+    "rcf_financial_covenants": "CBUAE eligible collateral",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet Growth & Capital",
+      "previous_target": "Post-turnaround stabilization",
+      "management_target": "Sustain >20% loan growth and double-digit ROE with CAR >17%",
+      "tracking_status": "Exceeding (9M26 NI +28.5% YoY, CAR 18.9%)",
+      "forecasting_impact": "Strong earnings retention cushions rapid loan growth."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-12",
+    "event": "FY2026 Audited ADX Results (Est.)",
+    "source": "ADX / Bank of Sharjah",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "How will management bring headline LDR down from ~111% toward ~95–100% as loans grow >20% YoY?",
+      "relevance": "Funding stability & wholesale rollover.",
+      "conviction_trigger": "Deposit growth catching up with loan book reduces 2028 EMTN refi pressure."
+    },
+    {
+      "question": "What share of 9M26 loan growth came from Government of Sharjah GREs vs private UAE mid-market?",
+      "relevance": "Asset quality & risk weights.",
+      "conviction_trigger": "GRE lending explains rising CAR alongside lower RWA density."
+    },
+    {
+      "question": "Any residual legacy Lebanese or problem exposures remaining on balance sheet?",
+      "relevance": "Book cleanliness post-turnaround.",
+      "conviction_trigger": "Full legacy provisioning confirmed complete."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Overweight / High-Beta Sharjah GRE Turnaround (Fitch BBB+) — 18.9% CAR & +28.5% 9M26 PAT",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank of Sharjah has executed a decisive post-2023 earnings turnaround: FY25 net profit surged +89.4% to AED 728.8m and 9M26 net profit jumped +28.5% YoY to AED 558m while CAR climbed from 15.3% (2024) to 18.9% (9M26). Backed by Sharjah sovereign ownership and Fitch BBB+, its $1.5bn EMTN curve offers compelling spread pick-up vs Abu Dhabi/Dubai peers."
+    },
+    "positives": [
+      "Sharp earnings inflection: FY25 PAT AED 728.8m (+89.4%) and 9M26 PAT AED 558m (+28.5% YoY).",
+      "CAR strengthened steadily from 15.3% (2024) to 16.9% (2025) and 18.9% (9M26).",
+      "Strong Government of Sharjah strategic backing anchoring Fitch BBB+ Stable rating."
+    ],
+    "negatives": [
+      "Rapid 24–25% annual loan expansion pushed headline LDR above 110% (AED 37.7bn loans vs AED 34.0bn deposits in 9M26), increasing wholesale EMTN reliance.",
+      "Concentrated UAE/Sharjah corporate & GRE borrower book creates single-name lumpiness.",
+      "Split sovereign backdrop (Emirate of Sharjah rated Ba1 by Moody's vs Fitch BBB+ bank IDR)."
+    ],
+    "background": {
+      "franchise": "Sharjah-headquartered commercial & corporate bank (AED 54.9bn 9M26 assets) with $1.5bn active USD Eurobond curve.",
+      "ownership": "Government of Sharjah (via Sharjah Asset Management) majority shareholder."
+    },
+    "recent_drivers": [
+      "9M26 net profit grew +28.5% YoY to AED 558m; assets expanded to AED 54.9bn and CAR reached 18.9%.",
+      "FY25 net profit jumped +89.4% YoY to AED 728.8m alongside Nov-25 $500m 4.875% 2030 EMTN pricing.",
+      "10-Dec-26 CBUAE matched FOMC +25bps hike, supporting UAE corporate net interest margins."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-12",
+        "event": "FY2026 Audited Financial Results",
+        "impact": "Confirms full-year PAT >AED 750m and deposit growth catching up with loans."
+      },
+      {
+        "date": "2028-03-14",
+        "event": "$500m 7.00% Senior EMTN Maturity",
+        "impact": "Refinancing/liability management opportunity at tighter IG spreads."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How will management bring headline LDR down from ~111% toward ~95–100% as loans grow >20% YoY?",
+        "relevance": "Funding stability & wholesale rollover.",
+        "conviction_trigger": "Deposit growth catching up with loan book reduces 2028 EMTN refi pressure."
+      },
+      {
+        "question": "What share of 9M26 loan growth came from Government of Sharjah GREs vs private UAE mid-market?",
+        "relevance": "Asset quality & risk weights.",
+        "conviction_trigger": "GRE lending explains rising CAR alongside lower RWA density."
+      },
+      {
+        "question": "Any residual legacy Lebanese or problem exposures remaining on balance sheet?",
+        "relevance": "Book cleanliness post-turnaround.",
+        "conviction_trigger": "Full legacy provisioning confirmed complete."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26",
+      "metric": "Turnaround & CAR Trajectory",
+      "value": "CAR 15.3% (24A) -> 16.9% (25A) -> 18.9% (9M26); 9M26 NI +28.5% YoY",
+      "source": "Bank of Sharjah 9M26 Release"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Bank of Sharjah — Coverage Initiation (FY24/FY25 Audited, 9M26 & $1.5bn EMTNs)",
+      "source": "Bank of Sharjah ADX / Fitch / Cbonds",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 NI AED 728.8m (+89.4%), 9M26 NI AED 558m (+28.5%), assets AED 54.9bn, CAR 18.9%, Fitch BBB+ Stable; mapped three $500m USD Eurobonds (2028/2029/2030)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

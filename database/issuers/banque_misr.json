@@ -16,7 +16,7 @@
     "model_file": "Banque_Misr_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81a4-8884-f68424646a00",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Banque_Misr_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-13",
     "model_type": "bank",
     "financials_currency": "EGP",
     "provenance": "financials built 24-Nov-26 from Banque Misr FY2024/FY2025 General Assembly audited statements (Oct-26) & H1 2026 disclosures; quotes await [BBG] capture"
@@ -113,6 +113,7 @@
       "ownership_governance": "100% Arab Republic of Egypt; regulated by Central Bank of Egypt (CBE)."
     },
     "recent_drivers": [
+      "11\u201312 Dec-26 Sovereign Macro Anchor: IMF Executive Board completed 8th/final EFF and 3rd/final RSF reviews, unlocking $2.3bn ($9.5bn cumulative); Nov CPI eased to ~14.3% and Cairo signaled no follow-up IMF loan needed.",
       "Oct-26: Moody's upgraded long-term deposits to B3 Positive (from Caa1); FY25 statements approved (NPAT EGP 100.9bn, CET1 10.7%).",
       "H126: Standalone net profit EGP 57.47bn.",
       "H126 standalone net profit EGP 57.47bn amid CBE monetary easing cycle."
@@ -329,6 +330,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
       "price": null,
       "ytm": null,

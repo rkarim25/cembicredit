@@ -16,7 +16,7 @@
     "model_file": "Al_Ahli_Bank_Kuwait_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-815b-8c9f-f35c083f1bd7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Al_Ahli_Bank_Kuwait_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-13",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "KWD",
     "provenance": "Al Ahli Bank of Kuwait FY24/FY25 Audited & 9M 2026 Boursa Kuwait Filings + Moody's A2 / Fitch A, read 12-Dec-26; quotes await [BBG]"
@@ -201,6 +201,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-10",
+    "event": "FY2026 Audited Financial Results (Est.)",
+    "source": "Boursa Kuwait / ABK IR",
+    "status": "Estimated IR Calendar"
+  }
 }

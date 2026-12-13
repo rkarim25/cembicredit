@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "id": "bgk",
+    "name": "Bank Gospodarstwa Krajowego (BGK)",
+    "ticker": "BGK",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A- Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "BGK $1.75bn May-33 (XS2625207571) / EUR 5.125% Feb-33 (XS2589727168)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "BGK_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-81f2-9065-f6b2c13d8e04",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/BGK_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "PLN",
+    "provenance": "financials built 13-Dec-26 from BGK FY24/FY25 Audited IFRS & H1 2026 Reports (bgk.pl); quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "BGK FY2024 Audited IFRS Consolidated & Standalone Reports (bgk.pl / Fitch)",
+      "loans": 58097.0,
+      "deposits": 203752.0,
+      "net_profit": 2902.0,
+      "cet1_pct": 32.38,
+      "car_pct": 32.38,
+      "equity": 37660.0,
+      "observations": {
+        "notes": "FY24 gross loans & municipal/corp bonds PLN 58,097m, liabilities to customers PLN 203,752m, standalone PAT PLN 2,902m, CET1/TCR 32.38% (own funds PLN 37,660m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "BGK FY2025 Audited Consolidated Financial Statements (bgk.pl)",
+      "assets": 290700.0,
+      "loans": 60296.0,
+      "deposits": 231192.0,
+      "net_profit": 4079.0,
+      "roa_pct": 1.16,
+      "roe_pct": 7.67,
+      "observations": {
+        "notes": "FY25 BGK bank assets PLN 290.70bn (+8.07% YoY, #4 bank in Poland; managed flow funds >PLN 400bn), group PAT PLN 4,079m (standalone PLN 3,247m), loans & bonds PLN 60,296m, liabilities to customers PLN 231,192m."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "BGK H1 2026 Financial Results (bgk.pl)",
+      "assets": 402000.0,
+      "cir_pct": 22.1,
+      "observations": {
+        "notes": "H126 assets surged to PLN 402bn (>PLN 800bn incl. off-BS flow funds: NRRP PLN 97bn + Armed Forces Support Fund); H126 group gross profit PLN 2,803m (standalone PLN 1,936m), C/I 22.1%, credit/guarantee exposure PLN 208bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BGK $1.75bn May-33 Notes (XS2625207571 / US06237MAA18)",
+      "instrument_type": "Senior Unsecured / State-Guaranteed Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1750.0,
+      "coupon": "5.375%",
+      "maturity": "2033-05-22",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Flagship USD benchmark issued via MTN programme."
+    },
+    {
+      "tranche_name": "BGK EUR 5.125% Feb-33 Notes (XS2589727168)",
+      "instrument_type": "Senior Unsecured / State-Guaranteed Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 1080.0,
+      "coupon": "5.125%",
+      "maturity": "2033-02-22",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Listed on Luxembourg Stock Exchange."
+    },
+    {
+      "tranche_name": "BGK EUR 3.875% Mar-35 Notes (XS2902087423)",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 800.0,
+      "coupon": "3.875%",
+      "maturity": "2035-03-13",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "10Y EUR benchmark under MTN."
+    },
+    {
+      "tranche_name": "BGK EUR 4.250% Sep-44 Notes (XS2902088314)",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "4.250%",
+      "maturity": "2044-09-13",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Long-dated 20Y EUR tranche."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 500.0,
+    "2030_plus": 4170.0,
+    "total_outstanding_usd_m": 4670.0,
+    "source": "BGK MTN / Aid Fund & State Flow Fund Bond Disclosures (bgk.pl / Cbonds)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Statutory Polish State Bank Support & 32.38% CET1",
+    "restructuring_framework": "BGK Act (Exempt from BRRD bail-in; statutory state liquidity & capital support)",
+    "thesis": "100% State Treasury-owned national development bank administering NRRP, National Road Fund, and Armed Forces Support Fund with explicit State Treasury guarantees on fund-level bonds and 32.38% CRR CET1."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "KNF / CRR minimum regulatory thresholds (actual CET1/TCR 32.38% vs ~10.5% min)",
+    "liquidity_covenant": "CRR LCR/NSFR compliance backed by PLN 231.2bn public-sector/MoF deposits",
+    "state_support_framework": "Statutory BGK Act equity maintenance & Polish State Treasury guarantees on designated flow-fund issuances",
+    "negative_pledge": "Standard EMTN sovereign-linked negative pledge & cross-default"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "NBP Central Bank Standing Facilities, MoF Treasury Surplus Accounts & IFI Lines (EIB/CEB)",
+    "total_committed_capacity_usd_m": 5000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 5000.0,
+    "drawn_margin": "NBP Reference / EURIBOR + IFI Spread",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing / Multi-Year",
+    "syndicate_banks": "NBP, Polish Ministry of Finance, EIB, CEB",
+    "rcf_financial_covenants": "Polish State Treasury ownership & BGK Act mandate",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "NRRP & Defense Fund Deployment",
+      "previous_target": "NRRP initial rollout",
+      "management_target": "Full PLN 97bn NRRP repayable allocation + Armed Forces & Security/Defense Funds scaling",
+      "tracking_status": "On Track (H126 assets PLN 402bn)",
+      "forecasting_impact": "Higher sovereign-guaranteed EUR/USD Eurobond supply offset by sovereign credit equalization."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-03-31",
+    "event": "FY2026 Audited Consolidated Report (Est.)",
+    "source": "BGK IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the 2027 net USD/EUR Eurobond issuance envelope across BGK own-account vs Armed Forces/Road flow funds?",
+      "relevance": "Technical supply pressure on POLAND/BGK curve.",
+      "conviction_trigger": "Lower-than-expected net foreign supply compresses BGK-POLAND spread basis."
+    },
+    {
+      "question": "How is CET1 expected to trend from 32.38% as own-balance-sheet credit & defense exposures scale toward PLN 400bn+?",
+      "relevance": "Capital buffer headroom.",
+      "conviction_trigger": "Planned state capital injections maintain >25% CET1."
+    },
+    {
+      "question": "Which tranches carry explicit unconditional State Treasury guarantees vs standalone BGK MTN status?",
+      "relevance": "Legal ranking & spread differentiation.",
+      "conviction_trigger": "Explicit guarantee spread differential >15bps favors guaranteed flow-fund issues."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Neutral / Poland State Development Bank Proxy (A- Fitch) — Pick-Up vs POLAND",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% state-owned Polish development bank equalized with the Republic of Poland (Fitch A- Stable) under statutory BGK Act support. H126 assets expanded sharply to PLN 402bn (PLN 800bn+ incl. off-balance-sheet NRRP/defense flow funds) while CET1 stands at an exceptional 32.38%; offers steady spread pick-up over Poland sovereign bonds."
+    },
+    "positives": [
+      "100% owned by the Polish State Treasury and exempt from EU BRRD bail-in rules under the BGK Act.",
+      "Fortress 32.38% CET1/TCR (own funds PLN 37.66bn) and 22.1% cost-to-income ratio in H126.",
+      "Explicit State Treasury guarantees on COVID-19, Aid, Road, and Armed Forces Support Fund debt tranches."
+    ],
+    "negatives": [
+      "Rapid expansion of defense and off-budget flow funds (>PLN 400bn) increases sovereign fiscal entanglement and annual EUR/USD bond supply.",
+      "Low 1.16% ROA / 7.67% ROE reflects policy-lending mandate rather than commercial margin optimization.",
+      "EUR/USD curve liquidity can trade wider than direct POLAND sovereign benchmarks during CEE risk-off episodes."
+    ],
+    "background": {
+      "franchise": "Poland's sole state development bank (#4 Polish bank by assets at PLN 290.7bn FY25 / PLN 402bn H126).",
+      "mandate": "Manages Polish NRRP (PLN 97bn allocated), National Road Fund, Aid Fund, and Armed Forces Support Fund.",
+      "ownership": "100% State Treasury of the Republic of Poland."
+    },
+    "recent_drivers": [
+      "H126 assets jumped >PLN 100bn from FY25 to PLN 402bn (>PLN 800bn incl. flow funds) as NRRP PLN 97bn pool reached full allocation and defense fund execution accelerated.",
+      "H126 group gross profit reached PLN 2,803m with 22.1% cost-to-income ratio and PLN 208bn credit/guarantee exposure.",
+      "FY25 group net profit rose ~12% YoY to PLN 4,079m with PLN 231.2bn in customer/public-sector deposits."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-15",
+        "event": "2027 State Fund Issuance & Armed Forces Support Plan",
+        "impact": "Sets annual USD/EUR supply volume for BGK Eurobonds."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Financial Statements",
+        "impact": "Updates post-NRRP asset expansion and CET1 ratio."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the 2027 net USD/EUR Eurobond issuance envelope across BGK own-account vs Armed Forces/Road flow funds?",
+        "relevance": "Technical supply pressure on POLAND/BGK curve.",
+        "conviction_trigger": "Lower-than-expected net foreign supply compresses BGK-POLAND spread basis."
+      },
+      {
+        "question": "How is CET1 expected to trend from 32.38% as own-balance-sheet credit & defense exposures scale toward PLN 400bn+?",
+        "relevance": "Capital buffer headroom.",
+        "conviction_trigger": "Planned state capital injections maintain >25% CET1."
+      },
+      {
+        "question": "Which tranches carry explicit unconditional State Treasury guarantees vs standalone BGK MTN status?",
+        "relevance": "Legal ranking & spread differentiation.",
+        "conviction_trigger": "Explicit guarantee spread differential >15bps favors guaranteed flow-fund issues."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "FY25 / H126",
+      "metric": "BGK Managed Flow Funds",
+      "value": "PLN >400bn off-BS (NRRP PLN 97bn + Defense/Road Funds); H126 BS assets PLN 402bn",
+      "source": "BGK H1 2026 Report"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "BGK — Coverage Initiation from FY24/FY25 Audited IFRS & H126 Reports",
+      "source": "BGK Annual & H126 Reports (bgk.pl) / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated EMBI/CEMBI quasi-sovereign bank coverage: FY25 assets PLN 290.7bn, H126 assets PLN 402bn, FY25 group PAT PLN 4.08bn, CET1 32.38%, Fitch A- Stable; mapped EUR/USD Eurobond curve."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

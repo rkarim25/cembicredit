@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "id": "fibabanka",
+    "name": "Fibabanka A.Ş.",
+    "ticker": "FIBA",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B- / CCC+ AT1 (Fitch)",
+    "tier": "High Yield",
+    "benchmark_bond": "Fibabanka $150m Variable Perpetual AT1 (XS2801110581)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Fibabanka_Credit_Model.xlsx",
+    "notion_id": "4351d0ad-68c6-8168-b6de-e90158d031c1",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Fibabanka_Credit_Model.xlsx",
+    "last_updated": "2026-12-13",
+    "model_type": "bank",
+    "financials_currency": "TRY",
+    "provenance": "financials built 13-Dec-26 from Fibabanka FY24/FY25 Audited & H1/9M26 KAP BRSA Reports; quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Fibabanka FY2024 Audited Consolidated Financial Statements (KAP / fibabanka.com.tr)",
+      "assets": 130200.0,
+      "deposits": 85600.0,
+      "net_profit": 6360.0,
+      "observations": {
+        "notes": "FY24 consolidated assets TRY 130.2bn, deposits TRY 85.6bn, net profit TRY 6.36bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Fibabanka FY2025 Audited Consolidated Financial Statements (KAP)",
+      "assets": 192400.0,
+      "deposits": 124700.0,
+      "net_profit": 6080.0,
+      "observations": {
+        "notes": "FY25 consolidated assets TRY 192.4bn (+47.8% YoY), deposits TRY 124.7bn, net profit TRY 6.08bn."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Fibabanka H1 2026 Consolidated BRSA Financial Report (fibabanka.com.tr)",
+      "loans": 113350.0,
+      "deposits": 177960.0,
+      "net_profit": 4130.0,
+      "car_pct": 18.17,
+      "observations": {
+        "notes": "H126 consolidated PAT TRY 4.13bn, net loans TRY 113.35bn, deposits TRY 177.96bn, consolidated CAR 18.17% (unconsolidated 17.78%)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Fibabanka Q3 / 9M 2026 KAP Balance Sheet Snapshot",
+      "assets": 271660.0,
+      "deposits": 181850.0,
+      "observations": {
+        "notes": "9M26 assets scaled to TRY 271.66bn (+41.2% YTD) with deposits TRY 181.85bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Fibabanka $150m Variable Perpetual AT1 Notes (XS2801110581)",
+      "instrument_type": "Additional Tier 1",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 150.0,
+      "coupon": "Variable / Resettable",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English",
+      "observation": "Fitch CCC+ rated AT1 capital instrument bolstering Tier 1 buffer."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 150.0,
+    "total_outstanding_usd_m": 150.0,
+    "source": "Fibabanka BRSA Capital Disclosures / Fitch."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 45.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 45.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "BRSA 18.17% CAR / Deeply Subordinated AT1",
+    "restructuring_framework": "Turkish Banking Law No. 5411 / BRSA Resolution",
+    "thesis": "Digital-focused Turkish private commercial bank (Fiba Holding) with rapid deposit/asset growth (TRY 271.7bn assets in 9M26) and 18.17% consolidated CAR supporting high-yielding AT1 notes."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "BRSA 12.0% target CAR (actual H126 consolidated CAR 18.17%)",
+    "liquidity_covenant": "BRSA TRY & FX LCR >=100% / >=80% supported by TRY 181.9bn deposits (~63.7% H126 LDR)",
+    "at1_trigger": "BRSA CET1 trigger & discretionary non-cumulative coupon cancellation",
+    "negative_pledge": "None on AT1"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBRT Repo / Reserve Facilities & Bilateral Syndicated Lines",
+    "total_committed_capacity_usd_m": 400.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 400.0,
+    "drawn_margin": "CBRT Policy Rate / SOFR+",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "CBRT & Correspondent Banks",
+    "rcf_financial_covenants": "BRSA regulatory compliance",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Digital Ecosystem & Capital Buffer",
+      "previous_target": "Mid-teens CAR",
+      "management_target": "Maintain >17% CAR while scaling digital consumer/SME fintech partnerships",
+      "tracking_status": "On Track (H126 CAR 18.17%, 9M26 assets TRY 271.7bn)",
+      "forecasting_impact": "Strong deposit inflow outpaces loan growth, supporting liquidity."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-20",
+    "event": "FY2026 BRSA Consolidated Results (Est.)",
+    "source": "KAP / Fibabanka IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the ex-forbearance CET1 and CAR vs the headline 18.17% consolidated CAR?",
+      "relevance": "True AT1 distance-to-trigger.",
+      "conviction_trigger": "Ex-forbearance CAR >15% gives comfortable AT1 cushion."
+    },
+    {
+      "question": "How have consumer/installment NPL inflows trended in Q3/Q4 2026 under 36% policy rates?",
+      "relevance": "Asset quality & CoR trajectory.",
+      "conviction_trigger": "NPL <3.5% confirms underwriting quality."
+    },
+    {
+      "question": "What is the FX liquidity coverage ratio vs maturing wholesale obligations?",
+      "relevance": "AT1 USD coupon service comfort.",
+      "conviction_trigger": "FX LCR >150%."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-13",
+    "verdict": {
+      "stance": "Neutral / High-Yield Turkish Private Digital Bank (18.17% CAR; CCC+ AT1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Fibabanka scaled consolidated assets +41% YTD to TRY 271.7bn by 9M26 and posted TRY 4.13bn H126 net profit with 18.17% consolidated CAR and ~64% LDR. While digital/consumer growth and TCMB's 36.0% rate hold support asset yields, small single-bank scale and deep AT1 subordination warrant selective sizing."
+    },
+    "positives": [
+      "Strong 18.17% consolidated CAR in H126 alongside low ~63.7% LDR (TRY 181.9bn deposits in 9M26).",
+      "High profitability (TRY 6.08bn FY25 PAT, TRY 4.13bn H126 PAT) driven by embedded-finance/fintech origination.",
+      "Private Fiba Holding backing with IFC/EBRD historical institutional equity partnership pedigree."
+    ],
+    "negatives": [
+      "Smaller Turkish Tier-2/3 bank franchise vs Akbank/Garanti/İşbank with higher consumer/SME credit beta under 36% CBRT policy rates.",
+      "XS2801110581 is deeply subordinated perpetual AT1 (Fitch CCC+) subject to BRSA coupon cancellation and small $150m issue liquidity.",
+      "Rapid nominal balance-sheet growth (+48% FY25, +41% 9M26) requires continuous capital retention."
+    ],
+    "background": {
+      "franchise": "Mid-sized Turkish digital-led commercial bank (TRY 271.7bn 9M26 assets) under Fiba Holding.",
+      "ownership": "Controlled by Fiba Holding (Hüsnü Özyeğin family)."
+    },
+    "recent_drivers": [
+      "9M26 balance sheet hit TRY 271.66bn assets and TRY 181.85bn deposits following H126 PAT of TRY 4.13bn and 18.17% CAR.",
+      "10-Dec-26 TCMB held 1-week repo unchanged at 36.0%, extending high-rate environment into early 2027."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-21",
+        "event": "TCMB MPC Rate Decision",
+        "impact": "Any 2027 easing cycle lowers TRY deposit funding costs and boosts NIM."
+      },
+      {
+        "date": "2027-02-20",
+        "event": "FY2026 Audited BRSA Results",
+        "impact": "Updates Stage 3 NPL formation and CAR post-2026 loan growth."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the ex-forbearance CET1 and CAR vs the headline 18.17% consolidated CAR?",
+        "relevance": "True AT1 distance-to-trigger.",
+        "conviction_trigger": "Ex-forbearance CAR >15% gives comfortable AT1 cushion."
+      },
+      {
+        "question": "How have consumer/installment NPL inflows trended in Q3/Q4 2026 under 36% policy rates?",
+        "relevance": "Asset quality & CoR trajectory.",
+        "conviction_trigger": "NPL <3.5% confirms underwriting quality."
+      },
+      {
+        "question": "What is the FX liquidity coverage ratio vs maturing wholesale obligations?",
+        "relevance": "AT1 USD coupon service comfort.",
+        "conviction_trigger": "FX LCR >150%."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "H126 / 9M26",
+      "metric": "Balance Sheet Scaling & CAR",
+      "value": "9M26 assets TRY 271.66bn (+41% YTD); H126 consolidated CAR 18.17%",
+      "source": "Fibabanka KAP / BRSA"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-13",
+      "title": "Fibabanka — Coverage Initiation (FY24/FY25 Audited, H1/9M26 KAP & $150m AT1)",
+      "source": "Fibabanka KAP / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 assets TRY 192.4bn / PAT TRY 6.08bn, H126 PAT TRY 4.13bn / CAR 18.17%, 9M26 assets TRY 271.7bn / deposits TRY 181.9bn; $150m AT1 (XS2801110581)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "B- / CCC+ AT1 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

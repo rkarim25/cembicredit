@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 12-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 13-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -75,3 +75,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 12-Dec-26 (CEMBI credit & macro desk update)
 - [Restructuring] Ethiopia launched its formal Eurobond exchange offer targeting mid-December 2026 settlement to swap the defaulted $1.0bn Eurobond into amortizing notes; China cancelled $39m in interest-free loans (Addis Standard / BirrMetrics, Dec-26).
+
+### 13-Dec-26 (CEMBI credit & macro desk update)
+- [Restructuring] Voting/submission deadline closed 11-Dec-26 on Ethiopia's $1.0bn Eurobond exchange into an $880m 6.15% Jul-2029 amortizing bond (Fitch expected B-; sovereign RD pending expected 18-Dec-26 settlement) alongside China's $39m (CNY 262m) bilateral debt cancellation (BirrMetrics / MoFED, Dec-26).

@@ -16,7 +16,7 @@
     "model_file": "Kazakhtelecom_Credit_Model.xlsx",
     "notion_id": "4291d0ad-68c6-8138-8f45-ed8c7136bebb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kazakhtelecom_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-13",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "KZT",
     "provenance": "Kazakhtelecom FY25 Audited KASE Financial Statements & Fitch BBB- Review (2026), read 2026-12-01; quotes await [BBG]"
@@ -47,6 +47,21 @@
       "net_leverage": 2.17,
       "net_profit": 146960.0,
       "observations": "FY25 consolidated service rev KZT 587.2bn (KASE sales KZT 568.2bn); EBITDA KZT 182.9bn (31.1% margin); net profit KZT 146.96bn; gross debt KZT 525bn, cash KZT 128bn, net debt KZT 396bn (~2.17x); Fitch projects 2.2x-2.6x net leverage in 2026-29 on 5G/rural fiber capex & special dividends."
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KZT",
+      "source": "Kazakhtelecom JSC 9M 2026 Unaudited Results (KASE / Telecompaper)",
+      "revenue": 444000.0,
+      "calculated_ebitda": 140100.0,
+      "reported_ebitda": 140100.0,
+      "ebitda": 140100.0,
+      "ebitda_margin_pct": 31.5,
+      "net_profit": 32500.0,
+      "observations": {
+        "notes": "9M26 rev KZT 444.0bn (+4.1% YoY), EBITDA KZT 140.1bn (31.5% margin), continuing PAT KZT 32.5bn (+52% YoY ex-Mobile Telecom-Service disposal)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -126,6 +141,7 @@
       "ownership_governance": "Majority state-owned via Sovereign Wealth Fund Samruk-Kazyna; listed on KASE."
     },
     "recent_drivers": [
+      "9M26 revenue KZT 444.0bn (+4.1% YoY), EBITDA KZT 140.1bn (31.5% margin), and continuing PAT jumped +52% YoY to KZT 32.5bn.",
       "FY25 Audited KASE: Service rev KZT 587.2bn (+18%), EBITDA KZT 182.9bn, Net Profit KZT 146.96bn, Net Debt KZT 396bn (~2.17x).",
       "2025A: FY25 consolidated service rev KZT 587.2bn (KASE sales KZT 568.2bn); EBITDA KZT 182.9bn (31.1% margin); net profit KZT 146.96bn; gross debt KZT 525bn, cash KZT 128bn, net debt KZT 396bn (~2.17x); Fitch projects 2.2x-2.6x net leverage in 2026-29 on 5G/rural fiber capex & special dividends.",
       "2024A: FY24 consolidated service revenue KZT 497.8bn; net profit KZT 77.2bn prior to Tele2-Altel (MTS) divestment."
@@ -270,6 +286,19 @@
       "date": "2026-12-12",
       "period_name": "2026-12-12",
       "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
       "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
       "price": null,
       "ytm": null,
