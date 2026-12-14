@@ -76,7 +76,7 @@
       "tier1_pct": 16.1,
       "car_pct": 20.6,
       "observations": {
-        "notes": "9M26 NI +30% YoY to PLN 1,109m as CHF provisions plunged 56–63% YoY; loans +11% YoY (corp +25% YoY), LDR ~58%, NIM 3.54%, CET1 13.7%, Tier 1 16.1%, TCR 20.6%."
+        "notes": "9M26 NI +30% YoY to PLN 1,109m as CHF provisions plunged 56\u201363% YoY; loans +11% YoY (corp +25% YoY), LDR ~58%, NIM 3.54%, CET1 13.7%, Tier 1 16.1%, TCR 20.6%."
       }
     }
   ],
@@ -180,7 +180,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamental inflection for Ba1-rated Tier 2."
+      "summary": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56\u201363% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR \u2014 strong fundamental inflection for Ba1-rated Tier 2."
     },
     "positives": [
       "9M26 net profit up +30% YoY to PLN 1,109m as CHF mortgage provisions fall rapidly (-56% to -63% YoY).",
@@ -190,11 +190,11 @@
     "negatives": [
       "NIM compressed from 4.01% (FY25) to 3.54% (9M26) on lower Polish WIBOR rates alongside higher effective bank CIT.",
       "Residual CHF mortgage litigation tail risk remains until portfolio settlements fully conclude.",
-      "50.1% owned by Banco Comercial Português (BCP); parent M&A or dividend extraction remains a watch item."
+      "50.1% owned by Banco Comercial Portugu\u00eas (BCP); parent M&A or dividend extraction remains a watch item."
     ],
     "background": {
       "franchise": "Top-7 Polish universal commercial bank (PLN 170.7bn H126 assets) strong in retail & corporate banking.",
-      "ownership": "Majority owned (50.1%) by Portugal's Banco Comercial Português (BCP)."
+      "ownership": "Majority owned (50.1%) by Portugal's Banco Comercial Portugu\u00eas (BCP)."
     },
     "recent_drivers": [
       "9M26 NI rose +30% YoY to PLN 1,109m with fee income +9% YoY and loans +11% YoY (corporate +25%).",
@@ -242,7 +242,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Bank Millennium — Coverage Initiation (FY24/FY25 Audited & 9M26 WSE)",
+      "title": "Bank Millennium \u2014 Coverage Initiation (FY24/FY25 Audited & 9M26 WSE)",
       "source": "Bank Millennium IR / WSE / Moody's",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 NI PLN 1,202m (+67% YoY), 9M26 NI PLN 1,109m (+30% YoY), CET1 13.7%, Tier 1 16.1%, TCR 20.6%, 58% LDR, and EUR 500m May-26 Tier 2 (Ba1)."
@@ -253,6 +253,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
       "price": null,
       "ytm": null,

@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "id": "emirates_islamic",
+    "name": "Emirates Islamic Bank PJSC",
+    "ticker": "EIB",
+    "country": "United Arab Emirates",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "EI Sukuk $700m 4.540% due Mar-2031 (XS3185295071)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Emirates_Islamic_Credit_Model.xlsx",
+    "notion_id": "4361d0ad-68c6-8175-b820-df8c33f99e6b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emirates_Islamic_Credit_Model.xlsx",
+    "last_updated": "2026-12-14",
+    "model_type": "bank",
+    "financials_currency": "AED",
+    "provenance": "financials built 14-Dec-26 from Emirates Islamic FY2024/FY2025 Audited & 9M 2026 Financial Releases (emiratesislamic.ae / ENBD); quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Emirates Islamic FY2024 Audited Consolidated Financial Results (emiratesislamic.ae)",
+      "assets": 111000.0,
+      "loans": 71000.0,
+      "deposits": 77000.0,
+      "equity": 14300.0,
+      "revenue": 5364.0,
+      "net_profit": 2810.0,
+      "tier1_pct": 18.0,
+      "car_pct": 19.1,
+      "npl_pct": 4.4,
+      "cir_pct": 30.7,
+      "observations": {
+        "notes": "FY24 assets AED 111bn (+27% YoY), financing AED 71bn, deposits AED 77bn, total income AED 5,364m, PAT AED 2,810m (+32% YoY), Tier 1 18.0%, CAR 19.1%, NPF 4.4%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Emirates Islamic FY2025 Audited Consolidated Financial Results (emiratesislamic.ae)",
+      "assets": 146000.0,
+      "loans": 89000.0,
+      "deposits": 102100.0,
+      "equity": 17742.0,
+      "revenue": 5967.0,
+      "net_profit": 3344.0,
+      "cet1_pct": 14.7,
+      "tier1_pct": 14.7,
+      "car_pct": 15.8,
+      "npl_pct": 2.6,
+      "cir_pct": 31.0,
+      "observations": {
+        "notes": "FY25 record assets AED 146bn (+31% YoY), financing AED 89bn, deposits AED 102.1bn (66.7% CASA), total income AED 5,967m, PAT AED 3,344m (+19% YoY), CET1 14.7%, CAR 15.8%, NPF 2.6% (152.1% coverage)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Emirates Islamic 9M 2026 Financial Results Release (emiratesislamic.ae, Oct-26)",
+      "assets": 158300.0,
+      "loans": 101600.0,
+      "deposits": 115800.0,
+      "nii": 3395.0,
+      "revenue": 4700.0,
+      "net_profit": 2700.0,
+      "cet1_pct": 15.1,
+      "tier1_pct": 15.1,
+      "car_pct": 16.2,
+      "npl_pct": 2.4,
+      "nim_pct": 3.04,
+      "cir_pct": 29.5,
+      "observations": {
+        "notes": "9M26 assets AED 158.3bn (+8.6% YTD), financing AED 101.6bn (+14.4%), deposits AED 115.8bn (63.2% CASA), net funded income AED 3,395m, total income AED 4.7bn, PAT AED 2.7bn, CET1 15.1%, CAR 16.2%, NPF 2.4% (151.5% coverage), CIR 29.5%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "EI Sukuk Company Ltd 6.126% Senior Sukuk due Oct-2031",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.126%",
+      "maturity": "2031-10-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS3515233016",
+      "observation": "Late-2026 Sukuk programme issue under EI Sukuk Company Ltd."
+    },
+    {
+      "tranche_name": "EI Sukuk Company Ltd $700m 4.540% Senior Sukuk due Mar-2031",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 700.0,
+      "coupon": "4.540%",
+      "maturity": "2031-03-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS3185295071",
+      "observation": "Benchmark USD 700m senior sukuk listed on Nasdaq Dubai / Euronext."
+    },
+    {
+      "tranche_name": "EI Sukuk Company Ltd 5.059% Senior Sukuk due Mar-2030",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.059%",
+      "maturity": "2030-03-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS3030374030",
+      "observation": "Sustainability-Linked / Trust Certificate programme tranche."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 1700.0,
+    "total_outstanding_usd_m": 1700.0,
+    "source": "Emirates Islamic Trust Certificate Programme & Nasdaq Dubai Listings (Nov-26 AED/USD 2.082% XS2392596180 matured)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "CBUAE D-SIB Parent (ENBD) / 16.2% CAR",
+    "restructuring_framework": "UAE Central Bank Resolution Framework",
+    "thesis": "99.9%-owned Islamic subsidiary of Emirates NBD (Dubai Government majority-owned) with 63.2% CASA funding, 15.1% CET1, and 151.5% NPF coverage."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBUAE Basel III minimums (actual 9M26 CET1 15.1%, CAR 16.2%)",
+    "liquidity_covenant": "87.7% FDFR (financing-to-deposit) with 63.2% low-cost CASA share across AED 115.8bn deposits",
+    "asset_quality": "NPF ratio improved sharply from 4.4% (FY24) to 2.4% (9M26) with 151.5% reserve coverage",
+    "negative_pledge": "Standard Sukuk Trust Certificate negative pledge & ENBD ownership alignment"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBUAE Islamic Liquidity Window & Emirates NBD Parent Funding Support",
+    "total_committed_capacity_usd_m": 5000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 5000.0,
+    "drawn_margin": "CBUAE Base Rate / EIBOR",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "CBUAE & Emirates NBD",
+    "rcf_financial_covenants": "CBUAE ELAR / ASRR compliance",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet Growth & Asset Quality",
+      "previous_target": "Mid-teens financing growth, NPF <3.0%",
+      "management_target": "9M26 financing +14.4% YTD to AED 101.6bn; NPF compressed to 2.4%",
+      "tracking_status": "Ahead (9M26 NPF 2.4%, CIR 29.5%, CET1 15.1%)",
+      "forecasting_impact": "Enhances capital generation and tightens Sukuk spread vs ENBD parent."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-01-25",
+    "event": "FY2026 Consolidated Financial Results (Est.)",
+    "source": "Emirates NBD / Emirates Islamic IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "How will net profit margin (3.04% in 9M26) trend through 2027 following CBUAE's Dec-26 25bps policy rate follow-through?",
+      "relevance": "Core funded income trajectory.",
+      "conviction_trigger": "63% CASA base keeps funding costs structurally low."
+    },
+    {
+      "question": "What is the 2027 Sukuk issuance cadence after the Oct-31 (XS3515233016) and Mar-31 ($700m) prints?",
+      "relevance": "Supply technicals across Dubai Islamic curves.",
+      "conviction_trigger": "Deposit growth (+13.4% YTD) limits net wholesale funding need."
+    },
+    {
+      "question": "Are there further recoveries embedded in the 151.5% NPF coverage ratio?",
+      "relevance": "Credit cost tailwind.",
+      "conviction_trigger": "Sub-2.5% NPF ratio sustained through 2027."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-14",
+    "verdict": {
+      "stance": "Overweight / High-Grade Dubai Islamic Banking Proxy (A+ Fitch / A2 Moody's; 15.1% CET1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 and 99.9% Emirates NBD ownership."
+    },
+    "positives": [
+      "99.9% owned by Emirates NBD (A+/A2, Dubai Government-controlled) with CBUAE D-SIB systemic backing.",
+      "63.2% CASA share on AED 115.8bn deposits drives low funding cost and 29.5% cost-to-income efficiency.",
+      "Rapidly improving asset quality (NPF down from 4.4% FY24 to 2.4% 9M26) with 151.5% coverage and 15.1% CET1."
+    ],
+    "negatives": [
+      "Rapid 2025-2026 balance sheet expansion (+31% FY25, +8.6% 9M26) brought CET1 down from 18.0% (FY24) to 15.1% (still solid).",
+      "High UAE real estate / GCC cyclical concentration typical of Dubai banks.",
+      "Frequent Trust Certificate Sukuk supply across 2030-2031 tenors."
+    ],
+    "background": {
+      "franchise": "Leading UAE Islamic bank (AED 158.3bn assets) integrated within Emirates NBD Group.",
+      "ownership": "99.9% subsidiary of Emirates NBD Bank PJSC (Investment Corporation of Dubai)."
+    },
+    "recent_drivers": [
+      "9M26 assets reached AED 158.3bn (+8.6% YTD), financing AED 101.6bn (+14.4%), deposits AED 115.8bn (+13.4%).",
+      "NPF improved to 2.4% (151.5% coverage) while CET1 strengthened +40bps YTD to 15.1% and CAR reached 16.2%.",
+      "Active Sukuk issuance: $700m 4.54% Mar-31 (XS3185295071) and 6.126% Oct-31 (XS3515233016); Nov-26 2.082% Sukuk matured."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-25",
+        "event": "FY2026 Audited Consolidated Earnings",
+        "impact": "Confirms full-year PAT >AED 3.5bn and CET1 >15%."
+      },
+      {
+        "date": "2027-03-20",
+        "event": "CBUAE Policy Rate Trajectory & 1Q27 NIM",
+        "impact": "Tests margin durability near 3.0%."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How will net profit margin (3.04% in 9M26) trend through 2027 following CBUAE's Dec-26 25bps policy rate follow-through?",
+        "relevance": "Core funded income trajectory.",
+        "conviction_trigger": "63% CASA base keeps funding costs structurally low."
+      },
+      {
+        "question": "What is the 2027 Sukuk issuance cadence after the Oct-31 (XS3515233016) and Mar-31 ($700m) prints?",
+        "relevance": "Supply technicals across Dubai Islamic curves.",
+        "conviction_trigger": "Deposit growth (+13.4% YTD) limits net wholesale funding need."
+      },
+      {
+        "question": "Are there further recoveries embedded in the 151.5% NPF coverage ratio?",
+        "relevance": "Credit cost tailwind.",
+        "conviction_trigger": "Sub-2.5% NPF ratio sustained through 2027."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26",
+      "metric": "Asset Quality & Sukuk Curve",
+      "value": "9M26 Assets AED 158.3bn, PAT AED 2.7bn, CET1 15.1%, CAR 16.2%, NPF 2.4% (151.5% cov); XS3515233016 & XS3185295071",
+      "source": "Emirates Islamic 9M26 Release / Nasdaq Dubai"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-14",
+      "title": "Emirates Islamic — Coverage Initiation (FY24/FY25/9M26 & Sukuk Curve)",
+      "source": "Emirates Islamic IR / ENBD / Fitch",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: 9M26 assets AED 158.3bn, financing AED 101.6bn, deposits AED 115.8bn, PAT AED 2.7bn, CET1 15.1%, CAR 16.2%, NPF 2.4%; active USD Sukuk curve across 2030-2031."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

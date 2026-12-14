@@ -16,7 +16,7 @@
     "model_file": "Wizz_Air_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-815c-90ea-d2711aa21edf",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Wizz_Air_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-14",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "Wizz Air FY25/FY26 Audited & H1 FY27 (Sep-26) LSE RNS Filings, read 07-Dec-26; quotes await [BBG]"
@@ -239,6 +239,25 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "CEE ULCC Aviation (\u20ac3.0bn EMTN Programme; \u20ac500m Jan-26 Bond Repaid)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
-  ]
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-01-28",
+    "period_reporting": "Q3 FY27 Trading Update (3M ended 31-Dec-26)",
+    "confirmation_status": "Confirmed",
+    "ir_webcast_url": "https://www.wizzair.com/en-gb/information-and-services/investor-relations/investor-relations"
+  }
 }

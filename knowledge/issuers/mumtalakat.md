@@ -4,14 +4,14 @@ _Page created 02-Dec-26 from `database/issuers/mumtalakat.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch, Oct-26) / B Stable (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 2200.0 |  |  |  |  |  |
-| 2025A | 2550.0 |  |  |  |  |  |
+| 2024A | 2233.9 | 374.4 | 207.4 | 2520.5 |  |  |
+| 2025A | 2540.0 | 440.3 | 106.1 | 2435.1 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mumtalakat) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mumtalakat.json)

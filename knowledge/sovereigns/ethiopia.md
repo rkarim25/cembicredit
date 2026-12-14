@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 14-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -29,7 +29,7 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Index: EMBI GD membership and weight, GBI-EM membership: to be filled.
 - Outstanding Eurobonds (ISIN, coupon, maturity, size, governing law, CAC type): to be filled.
 - IMF: programme type, size, approval and review dates, or none: to be filled.
-- Ratings: Fitch RD (Fitch, 24-Oct-25); S&P SD (S&P, 20-Dec-23); Moody's Caa3 Stable (Moody's, 14-Feb-26). [08-Oct-26]
+- Ratings: Fitch RD (24-Oct-25; assigned expected 'B-(EXP)' to new $880m Jul-29 bond on 11-Dec-26 pending exchange settlement); S&P SD (S&P, 20-Dec-23); Moody's Caa3 on review for upgrade with (P)Caa1 assigned to new bond (01-Dec-26). [14-Dec-26]
 - Commercial Eurobonds: Defaulted USD 1.0bn 6.625% due 11-Dec-24 (XS1151974877) under English law (MoFED, 29-Jun-26). [08-Oct-26]
 - Restructuring terms: 12% haircut to USD 880m new 6.15% notes due 15-Jul-29; USD 99.4m PDI paid in full; New Money Warrant for up to USD 1.0bn bond or USD 90m cash (MoFED, 29-Jun-26). [08-Oct-26]
 
@@ -78,3 +78,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 13-Dec-26 (CEMBI credit & macro desk update)
 - [Restructuring] Voting/submission deadline closed 11-Dec-26 on Ethiopia's $1.0bn Eurobond exchange into an $880m 6.15% Jul-2029 amortizing bond (Fitch expected B-; sovereign RD pending expected 18-Dec-26 settlement) alongside China's $39m (CNY 262m) bilateral debt cancellation (BirrMetrics / MoFED, Dec-26).
+
+### 14-Dec-26 (CEMBI credit & macro desk update)
+- [Ratings] Fitch assigned expected 'B-(EXP)' to Ethiopia's proposed $880m Jul-2029 replacement bond while keeping sovereign LT FC IDR at 'RD' pending Dec 11–18 settlement; Moody's holds Caa3 on review for upgrade with provisional (P)Caa1 on the new bond (Fitch / Moody's, Dec-26).

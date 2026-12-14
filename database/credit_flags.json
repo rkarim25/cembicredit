@@ -1,10 +1,10 @@
 {
-  "generated_at": "13-Dec-26",
+  "generated_at": "14-Dec-26",
   "summary": {
-    "improving": 152,
-    "deteriorating": 66,
+    "improving": 159,
+    "deteriorating": 67,
     "watch": 21,
-    "total_flagged": 239
+    "total_flagged": 247
   },
   "issuers": {
     "zorlu": {
@@ -2371,6 +2371,60 @@
         }
       ]
     },
+    "alior_bank": {
+      "id": "alior_bank",
+      "name": "Alior Bank S.A.",
+      "ticker": "ALIOR",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 17.45,
+          "period": "9M26",
+          "source": "Alior Bank 3Q / 9M 2026 Consolidated Results Presentation (aliorbank.pl, 27-Oct-26)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 17.45% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 19.6,
+          "period": "2025A",
+          "source": "Alior Bank FY2025 Consolidated Results Presentation (aliorbank.pl, 24-Feb-26)",
+          "explanation": "Return on equity of 19.6% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Alior Bank entered the Eurobond market in Nov-26 with a EUR 500m 2030 debut (XS3519771912) backed by dual IG ratings (Fitch upgraded to BBB-, S&P BBB-), 17.45% CET1/TCR (all-CET1 capital stack), 254% LCR, and a 75.5% LDR. Sector-leading 5.17% NIM and NPL compr"
+        }
+      ]
+    },
     "arcelik": {
       "id": "arcelik",
       "name": "Arçelik (Beko)",
@@ -3600,7 +3654,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81f2-9f36-e46f0a902d72",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -3812,7 +3866,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 28.3,
           "period": "2025A",
-          "source": "BOAD Oct-25 EUR 1bn Issuance & MDB Disclosures; West African Development Bank (BOAD) FY25 Financial Disclosures & Fitch Ratings Capitalization Review",
+          "source": "BOAD FY25 Official Financial Disclosures & Fitch Ratings Review (boad.org / fitchratings.com)",
           "explanation": "Strong 2025A total car (%) of 28.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
@@ -3954,7 +4008,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81d1-bd7e-c80182817bb5",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -4012,6 +4066,48 @@
           "period": "2025A",
           "source": "Digi Communications FY25 Audited Report & S&P/Fitch Filings, read 28-Nov-26; Digi Communications N.V. FY2025 Audited Annual Report / BVB Filing",
           "explanation": "Reported 2025A free cash flow was -EUR 337.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    "emirates_islamic": {
+      "id": "emirates_islamic",
+      "name": "Emirates Islamic Bank PJSC",
+      "ticker": "EIB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "United Arab Emirates",
+      "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.1,
+          "period": "9M26",
+          "source": "Emirates Islamic 9M 2026 Financial Results Release (emiratesislamic.ae, Oct-26)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.10% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
     },
@@ -4350,7 +4446,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-8100-9d78-ced2a89e38b2",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -4420,6 +4516,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+        }
+      ]
+    },
+    "pif": {
+      "id": "pif",
+      "name": "Public Investment Fund (PIF)",
+      "ticker": "PIF",
+      "sector": "Diversified Financials",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6815d8286c1bd6303bdf7",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": -98071.0,
+          "period": "2025A",
+          "source": "PIF FY2025 KPMG-Audited Consolidated IFRS Financial Statements (pif.gov.sa)",
+          "explanation": "Reported 2025A free cash flow was -SAR 98,071.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -6042,7 +6168,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-818a-a134-c453dc3f0b84",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -6132,7 +6258,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81f2-9065-f6b2c13d8e04",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -6208,6 +6334,36 @@
           "period": "9M26",
           "source": "CBQ 9M 2026 Unaudited QSE Financial Statements (Nov-26), read 26-Nov-26",
           "explanation": "Reported 9M26 NPL ratio of 5.80% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        }
+      ]
+    },
+    "dbsa": {
+      "id": "dbsa",
+      "name": "Development Bank of Southern Africa (DBSA)",
+      "ticker": "DBSA",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4281d0ad-68c6-81f1-9f04-ddcadf94cc73",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 52.2,
+          "period": "H127",
+          "source": "DBSA Reviewed Condensed Interim Financial Statements for 6M ended 30-Sep-26 (dbsa.org, Dec-26)",
+          "explanation": "Strong H127 total car (%) of 52.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -6396,7 +6552,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-8168-b6de-e90158d031c1",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -7236,7 +7392,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-814a-8cd5-c4c7b5bc6e50",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -7738,6 +7894,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
+        }
+      ]
+    },
+    "arab_bank": {
+      "id": "arab_bank",
+      "name": "Arab Bank Plc",
+      "ticker": "ARABBK",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Jordan",
+      "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Arab Bank Plc is Jordan's flagship pan-MENA & Swiss banking group ($81.0bn 9M26 assets, $13.2bn+ equity), delivering +10% YoY 9M26 PAT growth to $902m with a conservative 72% LDR, >100% NPL coverage, and 17.4% Basel III CAR. Stand-alone credit quality vastly e"
         }
       ]
     },
@@ -8623,6 +8809,36 @@
         }
       ]
     },
+    "mfb_hungary": {
+      "id": "mfb_hungary",
+      "name": "MFB Hungarian Development Bank",
+      "ticker": "MFB",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "MFB is Hungary's 100% state-owned national development bank (HUF 4.38trn FY25 assets) whose USD 1.125bn Jun-28 and EUR 1.0bn Jun-30 Eurobonds carry an explicit, direct, and irrevocable statutory guarantee from the Hungarian State (Fitch affirmed Hungary BBB St"
+        }
+      ]
+    },
     "migros_tr": {
       "id": "migros_tr",
       "name": "Migros Ticaret A.Ş.",
@@ -8650,6 +8866,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-02)",
           "explanation": "Migros delivered +4.1% real revenue growth to TRY 398.01bn and TRY 23.49bn EBITDA (5.9% margin) in 9M26 under IAS 29, converting negative working capital into TRY 28.46bn CFO and TRY 9.70bn FCF. Cash of TRY 36.03bn nearly covers all TRY 39.94bn borrowings + IF"
+        }
+      ]
+    },
+    "mumtalakat": {
+      "id": "mumtalakat",
+      "name": "Bahrain Mumtalakat Holding Company",
+      "ticker": "MUMTALAKAT",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8187-a15e-e2424cb32168",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 927.0,
+          "period": "2025A",
+          "source": "Mumtalakat FY2025 Audited Annual Report: BHD 348.6m ($927m) cash & bank balances vs BHD 2,783.7m total borrowings & leases.",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 927.0m (Bahrain & GCC Sovereign-Linked Syndicated Credit & Group Liquidity) reinforces near-term liquidity."
         }
       ]
     },
@@ -8773,6 +9019,36 @@
         }
       ]
     },
+    "samruk_kazyna": {
+      "id": "samruk_kazyna",
+      "name": "Samruk-Kazyna (SWF)",
+      "ticker": "SAMRUK",
+      "sector": "Diversified Financials",
+      "region": "CEE / CIS",
+      "country": "Kazakhstan",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Samruk-Kazyna is Kazakhstan's 100% state-owned sovereign holding (KZT 44.2trn assets), controlling KMG, Kazatomprom, KTZ, QazaqGaz, and KEGOC. FY25 consolidated EBITDA rose +14.5% YoY to KZT 5,616bn against KZT 8,078bn net debt (1.44x net leverage) and KZT 3,6"
+        }
+      ]
+    },
     "seplat": {
       "id": "seplat",
       "name": "Seplat Energy Plc",
@@ -8858,7 +9134,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-14)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -11896,6 +12172,60 @@
       ]
     },
     {
+      "id": "alior_bank",
+      "name": "Alior Bank S.A.",
+      "ticker": "ALIOR",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 17.45,
+          "period": "9M26",
+          "source": "Alior Bank 3Q / 9M 2026 Consolidated Results Presentation (aliorbank.pl, 27-Oct-26)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 17.45% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_roe_strong",
+          "category": "profitability",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Strong Internal Capital Generation (ROE)",
+          "metric_label": "ROE (%)",
+          "metric_value": 19.6,
+          "period": "2025A",
+          "source": "Alior Bank FY2025 Consolidated Results Presentation (aliorbank.pl, 24-Feb-26)",
+          "explanation": "Return on equity of 19.6% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Alior Bank entered the Eurobond market in Nov-26 with a EUR 500m 2030 debut (XS3519771912) backed by dual IG ratings (Fitch upgraded to BBB-, S&P BBB-), 17.45% CET1/TCR (all-CET1 capital stack), 254% LCR, and a 75.5% LDR. Sector-leading 5.17% NIM and NPL compr"
+        }
+      ]
+    },
+    {
       "id": "arcelik",
       "name": "Arçelik (Beko)",
       "ticker": "ARCLK",
@@ -13124,7 +13454,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81f2-9f36-e46f0a902d72",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -13336,7 +13666,7 @@
           "metric_label": "Total CAR (%)",
           "metric_value": 28.3,
           "period": "2025A",
-          "source": "BOAD Oct-25 EUR 1bn Issuance & MDB Disclosures; West African Development Bank (BOAD) FY25 Financial Disclosures & Fitch Ratings Capitalization Review",
+          "source": "BOAD FY25 Official Financial Disclosures & Fitch Ratings Review (boad.org / fitchratings.com)",
           "explanation": "Strong 2025A total car (%) of 28.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
@@ -13478,7 +13808,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81d1-bd7e-c80182817bb5",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -13536,6 +13866,48 @@
           "period": "2025A",
           "source": "Digi Communications FY25 Audited Report & S&P/Fitch Filings, read 28-Nov-26; Digi Communications N.V. FY2025 Audited Annual Report / BVB Filing",
           "explanation": "Reported 2025A free cash flow was -EUR 337.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    {
+      "id": "emirates_islamic",
+      "name": "Emirates Islamic Bank PJSC",
+      "ticker": "EIB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "United Arab Emirates",
+      "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.1,
+          "period": "9M26",
+          "source": "Emirates Islamic 9M 2026 Financial Results Release (emiratesislamic.ae, Oct-26)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.10% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
     },
@@ -13874,7 +14246,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-8100-9d78-ced2a89e38b2",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -13944,6 +14316,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Poland's #2 bank grew FY25 net profit 10% to PLN 7,015m on PLN 337.9bn assets and lifted Total Capital Ratio to ~20.2% in Q3 2026 after printing two €500m Tier 2 benchmarks (Nov-25 and Jul-26). Minimal CHF mortgage overhang vs peers supports A-/BBB+ ratings."
+        }
+      ]
+    },
+    {
+      "id": "pif",
+      "name": "Public Investment Fund (PIF)",
+      "ticker": "PIF",
+      "sector": "Diversified Financials",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6815d8286c1bd6303bdf7",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": -98071.0,
+          "period": "2025A",
+          "source": "PIF FY2025 KPMG-Audited Consolidated IFRS Financial Statements (pif.gov.sa)",
+          "explanation": "Reported 2025A free cash flow was -SAR 98,071.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -15566,7 +15968,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-818a-a134-c453dc3f0b84",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -15656,7 +16058,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-81f2-9065-f6b2c13d8e04",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -15732,6 +16134,36 @@
           "period": "9M26",
           "source": "CBQ 9M 2026 Unaudited QSE Financial Statements (Nov-26), read 26-Nov-26",
           "explanation": "Reported 9M26 NPL ratio of 5.80% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        }
+      ]
+    },
+    {
+      "id": "dbsa",
+      "name": "Development Bank of Southern Africa (DBSA)",
+      "ticker": "DBSA",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4281d0ad-68c6-81f1-9f04-ddcadf94cc73",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 52.2,
+          "period": "H127",
+          "source": "DBSA Reviewed Condensed Interim Financial Statements for 6M ended 30-Sep-26 (dbsa.org, Dec-26)",
+          "explanation": "Strong H127 total car (%) of 52.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -15920,7 +16352,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-8168-b6de-e90158d031c1",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -16760,7 +17192,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4351d0ad-68c6-814a-8cd5-c4c7b5bc6e50",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -17262,6 +17694,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
+        }
+      ]
+    },
+    {
+      "id": "arab_bank",
+      "name": "Arab Bank Plc",
+      "ticker": "ARABBK",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Jordan",
+      "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Arab Bank Plc is Jordan's flagship pan-MENA & Swiss banking group ($81.0bn 9M26 assets, $13.2bn+ equity), delivering +10% YoY 9M26 PAT growth to $902m with a conservative 72% LDR, >100% NPL coverage, and 17.4% Basel III CAR. Stand-alone credit quality vastly e"
         }
       ]
     },
@@ -18148,6 +18610,36 @@
       ]
     },
     {
+      "id": "mfb_hungary",
+      "name": "MFB Hungarian Development Bank",
+      "ticker": "MFB",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "MFB is Hungary's 100% state-owned national development bank (HUF 4.38trn FY25 assets) whose USD 1.125bn Jun-28 and EUR 1.0bn Jun-30 Eurobonds carry an explicit, direct, and irrevocable statutory guarantee from the Hungarian State (Fitch affirmed Hungary BBB St"
+        }
+      ]
+    },
+    {
       "id": "migros_tr",
       "name": "Migros Ticaret A.Ş.",
       "ticker": "MGROS",
@@ -18174,6 +18666,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-02)",
           "explanation": "Migros delivered +4.1% real revenue growth to TRY 398.01bn and TRY 23.49bn EBITDA (5.9% margin) in 9M26 under IAS 29, converting negative working capital into TRY 28.46bn CFO and TRY 9.70bn FCF. Cash of TRY 36.03bn nearly covers all TRY 39.94bn borrowings + IF"
+        }
+      ]
+    },
+    {
+      "id": "mumtalakat",
+      "name": "Bahrain Mumtalakat Holding Company",
+      "ticker": "MUMTALAKAT",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8187-a15e-e2424cb32168",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "liq_verified_rcf_buffer",
+          "category": "liquidity",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Substantial Verified Undrawn RCF Headroom",
+          "metric_label": "Verified Undrawn RCF (USD M)",
+          "metric_value": 927.0,
+          "period": "2025A",
+          "source": "Mumtalakat FY2025 Audited Annual Report: BHD 348.6m ($927m) cash & bank balances vs BHD 2,783.7m total borrowings & leases.",
+          "explanation": "Verified undrawn committed credit facility headroom of USD 927.0m (Bahrain & GCC Sovereign-Linked Syndicated Credit & Group Liquidity) reinforces near-term liquidity."
         }
       ]
     },
@@ -18298,6 +18820,36 @@
       ]
     },
     {
+      "id": "samruk_kazyna",
+      "name": "Samruk-Kazyna (SWF)",
+      "ticker": "SAMRUK",
+      "sector": "Diversified Financials",
+      "region": "CEE / CIS",
+      "country": "Kazakhstan",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-14)",
+          "explanation": "Samruk-Kazyna is Kazakhstan's 100% state-owned sovereign holding (KZT 44.2trn assets), controlling KMG, Kazatomprom, KTZ, QazaqGaz, and KEGOC. FY25 consolidated EBITDA rose +14.5% YoY to KZT 5,616bn against KZT 8,078bn net debt (1.44x net leverage) and KZT 3,6"
+        }
+      ]
+    },
+    {
       "id": "seplat",
       "name": "Seplat Energy Plc",
       "ticker": "SEPLAT",
@@ -18382,7 +18934,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-14)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]

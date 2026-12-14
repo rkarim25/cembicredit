@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "fibabanka",
-    "name": "Fibabanka A.Ş.",
+    "name": "Fibabanka A.\u015e.",
     "ticker": "FIBA",
     "country": "Turkey",
     "region": "Turkey",
@@ -16,7 +16,7 @@
     "model_file": "Fibabanka_Credit_Model.xlsx",
     "notion_id": "4351d0ad-68c6-8168-b6de-e90158d031c1",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Fibabanka_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "model_type": "bank",
     "financials_currency": "TRY",
     "provenance": "financials built 13-Dec-26 from Fibabanka FY24/FY25 Audited & H1/9M26 KAP BRSA Reports; quotes await [BBG]",
@@ -155,7 +155,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "verdict": {
       "stance": "Neutral / High-Yield Turkish Private Digital Bank (18.17% CAR; CCC+ AT1)",
       "target_price": null,
@@ -170,17 +170,18 @@
       "Private Fiba Holding backing with IFC/EBRD historical institutional equity partnership pedigree."
     ],
     "negatives": [
-      "Smaller Turkish Tier-2/3 bank franchise vs Akbank/Garanti/İşbank with higher consumer/SME credit beta under 36% CBRT policy rates.",
+      "Smaller Turkish Tier-2/3 bank franchise vs Akbank/Garanti/\u0130\u015fbank with higher consumer/SME credit beta under 36% CBRT policy rates.",
       "XS2801110581 is deeply subordinated perpetual AT1 (Fitch CCC+) subject to BRSA coupon cancellation and small $150m issue liquidity.",
       "Rapid nominal balance-sheet growth (+48% FY25, +41% 9M26) requires continuous capital retention."
     ],
     "background": {
       "franchise": "Mid-sized Turkish digital-led commercial bank (TRY 271.7bn 9M26 assets) under Fiba Holding.",
-      "ownership": "Controlled by Fiba Holding (Hüsnü Özyeğin family)."
+      "ownership": "Controlled by Fiba Holding (H\u00fcsn\u00fc \u00d6zye\u011fin family)."
     },
     "recent_drivers": [
       "9M26 balance sheet hit TRY 271.66bn assets and TRY 181.85bn deposits following H126 PAT of TRY 4.13bn and 18.17% CAR.",
-      "10-Dec-26 TCMB held 1-week repo unchanged at 36.0%, extending high-rate environment into early 2027."
+      "10-Dec-26 TCMB held 1-week repo unchanged at 36.0%, extending high-rate environment into early 2027.",
+      "H126 net profit reached TRY 4.13bn on TRY 113.35bn net loans and 18.17% consolidated CAR supporting $150m perpetual AT1 (XS2801110581)."
     ],
     "catalysts": [
       {
@@ -223,7 +224,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Fibabanka — Coverage Initiation (FY24/FY25 Audited, H1/9M26 KAP & $150m AT1)",
+      "title": "Fibabanka \u2014 Coverage Initiation (FY24/FY25 Audited, H1/9M26 KAP & $150m AT1)",
       "source": "Fibabanka KAP / Fitch",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 assets TRY 192.4bn / PAT TRY 6.08bn, H126 PAT TRY 4.13bn / CAR 18.17%, 9M26 assets TRY 271.7bn / deposits TRY 181.9bn; $150m AT1 (XS2801110581)."
@@ -234,6 +235,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "B- / CCC+ AT1 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "B- / CCC+ AT1 (Fitch)",
       "price": null,
       "ytm": null,

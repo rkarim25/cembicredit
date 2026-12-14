@@ -1,0 +1,243 @@
+{
+  "metadata": {
+    "id": "arab_bank",
+    "name": "Arab Bank Plc",
+    "ticker": "ARABBK",
+    "country": "Jordan",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "Arab Bank $250m 8.00% Perpetual AT1 (LSE ISM)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Arab_Bank_Credit_Model.xlsx",
+    "notion_id": "4361d0ad-68c6-81ff-93bd-f074560570a4",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arab_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-14",
+    "model_type": "bank",
+    "financials_currency": "USD",
+    "provenance": "financials built 14-Dec-26 from Arab Bank Group FY2024/FY2025 Audited & 9M 2026 Financial Releases (arabbank.com / Petra); quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Arab Bank Group FY2024 Audited Annual Report & FY25 Comparatives (arabbank.com)",
+      "assets": 71200.0,
+      "loans": 38100.0,
+      "deposits": 52000.0,
+      "net_profit": 1007.0,
+      "observations": {
+        "notes": "FY24 assets $71.2bn, loans $38.1bn, deposits $52.0bn, net profit after tax $1,007m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Arab Bank Group FY2025 Audited Financial Results (arabbank.com / Petra)",
+      "assets": 78200.0,
+      "loans": 41200.0,
+      "deposits": 57200.0,
+      "equity": 13200.0,
+      "net_profit": 1130.4,
+      "car_pct": 17.0,
+      "observations": {
+        "notes": "FY25 assets $78.2bn (+10% YoY), loans $41.2bn (+8%), deposits $57.2bn (+10%), equity $13.2bn, net profit $1,130.4m (+12% YoY), Basel III CAR ~17.0%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Arab Bank Group 9M 2026 Financial Results Release (Oct-26, Petra / arabbank.com)",
+      "assets": 81000.0,
+      "loans": 42500.0,
+      "deposits": 59300.0,
+      "net_profit": 902.0,
+      "car_pct": 17.4,
+      "ldr_pct": 72.0,
+      "observations": {
+        "notes": "9M26 assets $81.0bn (+5% YoY), credit facilities $42.5bn (+4% YoY), customer deposits $59.3bn (+6% YoY), PAT $902m (+10% vs $818m 9M25), Basel III CAR 17.4%, LDR 72%, NPL coverage >100%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Arab Bank $250m 8.00% Sustainable Perpetual Additional Tier 1 Securities",
+      "instrument_type": "Additional Tier 1",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 250.0,
+      "coupon": "8.000%",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English",
+      "observation": "Jordan's debut sustainable perpetual AT1 listed on LSE ISM & Sustainable Bond Market."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 250.0,
+    "total_outstanding_usd_m": 250.0,
+    "source": "Arab Bank LSE Sustainable AT1 Disclosures & 9M26 Capital Summary."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 65.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 65.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "CBJ Basel III / 17.4% CAR & $13.2bn+ Equity",
+    "restructuring_framework": "Central Bank of Jordan Banking Resolution",
+    "thesis": "MENA's flagship private banking network ($81bn assets across GCC, Europe, Levant, and Switzerland) constrained by Jordan sovereign ceiling (BB/Ba1) despite fortress 17.4% CAR, 72% LDR, and >100% NPL coverage."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBJ Basel III 12.0%+ minimum CAR (actual 9M26 CAR 17.4%)",
+    "liquidity_covenant": "Conservative 72% LDR backed by $59.3bn pan-regional customer deposits",
+    "at1_trigger": "Discretionary non-cumulative coupon & CBJ CET1/PONV loss absorption",
+    "negative_pledge": "None on AT1"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "CBJ & Multi-Jurisdiction Central Bank / Correspondent Liquidity Pool",
+    "total_committed_capacity_usd_m": 15000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 15000.0,
+    "drawn_margin": "CBJ / SOFR",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Central Bank of Jordan, GCC & European Central Banks",
+    "rcf_financial_covenants": "72% LDR with $16.8bn excess deposits over loans",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Pan-MENA Earnings & Capital Compounding",
+      "previous_target": "FY25 PAT $1.13bn",
+      "management_target": "Deliver double-digit PAT growth in 2026 while preserving >17% CAR and <75% LDR",
+      "tracking_status": "Ahead (9M26 PAT +10% YoY to $902m; CAR 17.4%; LDR 72%)",
+      "forecasting_impact": "Substantial buffer above sovereign-capped BB/Ba1 rating."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-01-30",
+    "event": "FY2026 Consolidated Financial Results (Est.)",
+    "source": "Arab Bank IR (arabbank.com)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What share of 9M26 $902m net profit and $59.3bn deposits sits in GCC, Arab Bank Switzerland (Baa1), and Europe vs Jordan?",
+      "relevance": "Quantifies geographic diversification above the Jordan sovereign ceiling.",
+      "conviction_trigger": ">65% non-Jordan earnings/assets confirms strong standalone buffer."
+    },
+    {
+      "question": "Provide Stage 2/3 loan migration in Levant & Egypt portfolios under 2026 geopolitical tensions.",
+      "relevance": "Asset quality durability.",
+      "conviction_trigger": ">100% NPL coverage maintained without spike in cost of risk."
+    },
+    {
+      "question": "Will Arab Bank tap senior USD Eurobonds or additional AT1 ahead of first call dates?",
+      "relevance": "Supply & coupon reset outlook.",
+      "conviction_trigger": "72% LDR eliminates wholesale funding urgency."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-14",
+    "verdict": {
+      "stance": "Overweight / Sovereign-Capped Pan-MENA Fortress Franchise (BB/Ba1; 17.4% CAR, 72% LDR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Arab Bank Plc is Jordan's flagship pan-MENA & Swiss banking group ($81.0bn 9M26 assets, $13.2bn+ equity), delivering +10% YoY 9M26 PAT growth to $902m with a conservative 72% LDR, >100% NPL coverage, and 17.4% Basel III CAR. Stand-alone credit quality vastly exceeds its Jordan-capped BB/Ba1 ratings."
+    },
+    "positives": [
+      "Pan-regional franchise spanning GCC, Jordan, Europe, and Baa1-rated Arab Bank Switzerland ($81bn assets, $59.3bn deposits).",
+      "Fortress 17.4% Basel III CAR, 72% LDR ($16.8bn deposit surplus over loans), and >100% NPL coverage.",
+      "Consistent earnings compounding: FY25 PAT $1.13bn (+12% YoY) and 9M26 PAT $902m (+10% YoY)."
+    ],
+    "negatives": [
+      "Sovereign rating ceiling in Jordan (BB Fitch / Ba1 Moody's) caps headline ratings despite stronger standalone profile.",
+      "Regional geopolitical exposure across Levant and Egypt alongside $250m AT1 illiquidity.",
+      "FX translation and sovereign bond portfolio concentration in MENA jurisdictions."
+    ],
+    "background": {
+      "franchise": "Premier pan-Arab international banking group headquartered in Amman ($81.0bn assets) with deep GCC and Swiss footprints.",
+      "ownership": "Listed on Amman Stock Exchange; diversified strategic Arab institutional & family shareholders."
+    },
+    "recent_drivers": [
+      "9M26 PAT rose +10% YoY to $902m on $81.0bn assets (+5% YoY) and $59.3bn customer deposits (+6% YoY).",
+      "Basel III CAR expanded to 17.4% with 72% LDR and >100% NPL provision coverage.",
+      "FY25 net profit reached $1,130.4m (+12% YoY) on $13.2bn shareholders' equity."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-30",
+        "event": "FY2026 Audited Consolidated Earnings",
+        "impact": "Tests >$1.2bn full-year PAT milestone and CAR."
+      },
+      {
+        "date": "2027-04-15",
+        "event": "Jordan Sovereign Rating Review",
+        "impact": "Direct trigger for any Arab Bank rating ceiling lift."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What share of 9M26 $902m net profit and $59.3bn deposits sits in GCC, Arab Bank Switzerland (Baa1), and Europe vs Jordan?",
+        "relevance": "Quantifies geographic diversification above the Jordan sovereign ceiling.",
+        "conviction_trigger": ">65% non-Jordan earnings/assets confirms strong standalone buffer."
+      },
+      {
+        "question": "Provide Stage 2/3 loan migration in Levant & Egypt portfolios under 2026 geopolitical tensions.",
+        "relevance": "Asset quality durability.",
+        "conviction_trigger": ">100% NPL coverage maintained without spike in cost of risk."
+      },
+      {
+        "question": "Will Arab Bank tap senior USD Eurobonds or additional AT1 ahead of first call dates?",
+        "relevance": "Supply & coupon reset outlook.",
+        "conviction_trigger": "72% LDR eliminates wholesale funding urgency."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26",
+      "metric": "Pan-MENA Earnings & Capital Cushion",
+      "value": "9M26 Assets $81.0bn, Deposits $59.3bn (72% LDR), PAT $902m (+10% YoY), CAR 17.4%, >100% NPL cov",
+      "source": "Arab Bank Group 9M26 Release"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-14",
+      "title": "Arab Bank Plc — Coverage Initiation (FY24/FY25/9M26 & $250m AT1)",
+      "source": "Arab Bank IR / Fitch / Moody's",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: 9M26 assets $81.0bn, loans $42.5bn, deposits $59.3bn, PAT $902m (+10% YoY), CAR 17.4%, 72% LDR, and $250m 8.00% sustainable AT1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

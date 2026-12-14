@@ -4,14 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/pif.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Aa3 (Moody's) / A+ (Fitch) / A+ (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 413400.0 |  |  |  |  |  |
-| 2025A | 449900.0 |  |  | 370900.0 |  |  |
+| 2024A | 413423.0 |  | -122306.0 | 269181.0 |  |  |
+| 2025A | 449939.0 |  | -98071.0 | 388799.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=pif) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/pif.json)

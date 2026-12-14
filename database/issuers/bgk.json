@@ -183,7 +183,7 @@
   "credit_view": {
     "last_updated": "2026-12-13",
     "verdict": {
-      "stance": "Neutral / Poland State Development Bank Proxy (A- Fitch) — Pick-Up vs POLAND",
+      "stance": "Neutral / Poland State Development Bank Proxy (A- Fitch) \u2014 Pick-Up vs POLAND",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -251,7 +251,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "BGK — Coverage Initiation from FY24/FY25 Audited IFRS & H126 Reports",
+      "title": "BGK \u2014 Coverage Initiation from FY24/FY25 Audited IFRS & H126 Reports",
       "source": "BGK Annual & H126 Reports (bgk.pl) / Fitch",
       "status": "Current / Verified Intake",
       "summary": "Initiated EMBI/CEMBI quasi-sovereign bank coverage: FY25 assets PLN 290.7bn, H126 assets PLN 402bn, FY25 group PAT PLN 4.08bn, CET1 32.38%, Fitch A- Stable; mapped EUR/USD Eurobond curve."
@@ -262,6 +262,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "A- Stable (Fitch)",
       "price": null,
       "ytm": null,

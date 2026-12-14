@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "vakif_katilim",
-    "name": "Vakıf Katılım Bankası A.Ş.",
+    "name": "Vak\u0131f Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
     "ticker": "VKFKT",
     "country": "Turkey",
     "region": "Turkey",
@@ -9,7 +9,7 @@
     "type": "bank",
     "rating": "BB- Stable (Fitch)",
     "tier": "High Yield",
-    "benchmark_bond": "Vakıf Katılım $500m 8.375% Perp AT1 Sukuk (Oct-25)",
+    "benchmark_bond": "Vak\u0131f Kat\u0131l\u0131m $500m 8.375% Perp AT1 Sukuk (Oct-25)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -19,7 +19,7 @@
     "last_updated": "2026-12-13",
     "model_type": "bank",
     "financials_currency": "TRY",
-    "provenance": "financials built 13-Dec-26 from Vakıf Katılım FY24/FY25 Audited & Q126 KAP Reports; quotes await [BBG]",
+    "provenance": "financials built 13-Dec-26 from Vak\u0131f Kat\u0131l\u0131m FY24/FY25 Audited & Q126 KAP Reports; quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Vakıf Katılım FY2024 Audited Consolidated Financial Statements (KAP)",
+      "source": "Vak\u0131f Kat\u0131l\u0131m FY2024 Audited Consolidated Financial Statements (KAP)",
       "assets": 402713.3,
       "deposits": 298853.1,
       "net_profit": 8261.1,
@@ -40,7 +40,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "TRY",
-      "source": "Vakıf Katılım FY2025 Audited Financial Statements (KAP / vakifkatilim.com.tr / Fitch)",
+      "source": "Vak\u0131f Kat\u0131l\u0131m FY2025 Audited Financial Statements (KAP / vakifkatilim.com.tr / Fitch)",
       "assets": 784200.0,
       "loans": 549300.0,
       "deposits": 564600.0,
@@ -54,7 +54,7 @@
       "period": "Q126",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Vakıf Katılım Q1 2026 Financial Results (vakifkatilim.com.tr)",
+      "source": "Vak\u0131f Kat\u0131l\u0131m Q1 2026 Financial Results (vakifkatilim.com.tr)",
       "assets": 888900.0,
       "loans": 591400.0,
       "deposits": 616000.0,
@@ -66,7 +66,7 @@
   ],
   "capital_structure_tranches": [
     {
-      "tranche_name": "Vakıf Katılım $500m 8.375% Perpetual AT1 Sukuk (Oct-25)",
+      "tranche_name": "Vak\u0131f Kat\u0131l\u0131m $500m 8.375% Perpetual AT1 Sukuk (Oct-25)",
       "instrument_type": "Additional Tier 1 Sukuk",
       "currency": "USD",
       "amount_outstanding_usd_m": 500.0,
@@ -84,7 +84,7 @@
     "2029": 0.0,
     "2030_plus": 500.0,
     "total_outstanding_usd_m": 500.0,
-    "source": "Vakıf Katılım / Fitch / BondBlox."
+    "source": "Vak\u0131f Kat\u0131l\u0131m / Fitch / BondBlox."
   },
   "recovery_analysis": {
     "distressed_floor_px": 50.0,
@@ -125,7 +125,7 @@
   "next_earnings_release": {
     "date": "2027-02-26",
     "event": "FY2026 Audited BRSA Consolidated Results (Est.)",
-    "source": "KAP / Vakıf Katılım",
+    "source": "KAP / Vak\u0131f Kat\u0131l\u0131m",
     "status": "Estimated IR Calendar"
   },
   "management_questions": [
@@ -148,12 +148,12 @@
   "credit_view": {
     "last_updated": "2026-12-13",
     "verdict": {
-      "stance": "Neutral / State-Backed Turkish Participation Bank (Fitch BB-) — High AT1 Yield vs Fast Growth",
+      "stance": "Neutral / State-Backed Turkish Participation Bank (Fitch BB-) \u2014 High AT1 Yield vs Fast Growth",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Vakıf Katılım doubled assets in FY25 (+95% YoY to TRY 784.2bn, reaching TRY 888.9bn in Q126) with Q126 PAT rebounding to TRY 3.3bn and Oct-25 $500m 8.375% AT1 sukuk adding ~800bps to CAR. Fitch BB- Stable reflects state support, tempered by high SME growth appetite and regulatory forbearance reliance."
+      "summary": "Vak\u0131f Kat\u0131l\u0131m doubled assets in FY25 (+95% YoY to TRY 784.2bn, reaching TRY 888.9bn in Q126) with Q126 PAT rebounding to TRY 3.3bn and Oct-25 $500m 8.375% AT1 sukuk adding ~800bps to CAR. Fitch BB- Stable reflects state support, tempered by high SME growth appetite and regulatory forbearance reliance."
     },
     "positives": [
       "Full Turkish state-ecosystem ownership (General Directorate of Foundations) underpinning Fitch BB- Stable IDR.",
@@ -167,7 +167,7 @@
     ],
     "background": {
       "franchise": "State-owned Turkish Islamic participation bank (TRY 888.9bn Q126 assets) active in TRY & USD sukuk markets.",
-      "ownership": "100% controlled by Turkish state institutions (General Directorate of Foundations / Vakıflar)."
+      "ownership": "100% controlled by Turkish state institutions (General Directorate of Foundations / Vak\u0131flar)."
     },
     "recent_drivers": [
       "Q126 assets expanded +13.4% QoQ to TRY 888.9bn with TRY 3.3bn quarterly net profit.",
@@ -209,14 +209,14 @@
       "period": "FY25 / Q126",
       "metric": "State Participation Scaling & AT1 Boost",
       "value": "Assets TRY 784.2bn (25A) -> TRY 888.9bn (Q126); $500m AT1 +800bps CAR",
-      "source": "Vakıf Katılım / Fitch"
+      "source": "Vak\u0131f Kat\u0131l\u0131m / Fitch"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Vakıf Katılım — Coverage Initiation (FY24/FY25 Audited, Q126 & $500m AT1 Sukuk)",
-      "source": "Vakıf Katılım KAP / Fitch",
+      "title": "Vak\u0131f Kat\u0131l\u0131m \u2014 Coverage Initiation (FY24/FY25 Audited, Q126 & $500m AT1 Sukuk)",
+      "source": "Vak\u0131f Kat\u0131l\u0131m KAP / Fitch",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 assets TRY 784.2bn (+95% YoY) / PAT TRY 7.66bn, Q126 assets TRY 888.9bn / PAT TRY 3.3bn, Fitch BB- Stable, $500m 8.375% Oct-25 AT1 Sukuk (+800bps CAR)."
     }
@@ -226,6 +226,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "BB- Stable (Fitch)",
       "price": null,
       "ytm": null,

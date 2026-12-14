@@ -16,10 +16,10 @@
     "model_file": "PIF_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6815d8286c1bd6303bdf7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/PIF_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-14",
     "model_type": "corp",
     "financials_currency": "SAR",
-    "provenance": "financials rebuilt 26-Nov-26 from PIF FY2024 & FY2025 Audited Consolidated Financial Statements (pif.gov.sa)",
+    "provenance": "financials rebuilt 14-Dec-26 from PIF FY2024 & FY2025 KPMG-Audited Consolidated IFRS Financial Statements (pif.gov.sa); quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,32 +28,55 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "PIF FY2024/FY2025 Audited Consolidated IFRS Financial Statements (LSE / pif.gov.sa)",
-      "revenue": 413400.0,
-      "net_profit": 25800.0,
+      "source": "PIF FY2025 Audited Consolidated IFRS Financial Statements (2024 comparatives, pif.gov.sa)",
+      "revenue": 413423.0,
+      "cost_of_revenue": 189164.0,
+      "gross_profit": 224259.0,
+      "sga": 187888.0,
+      "operating_profit": 34675.0,
+      "da": 32571.0,
+      "calculated_ebitda": 67246.0,
+      "net_profit": 25820.0,
+      "capex": 172739.0,
+      "cash_interest": 8235.0,
+      "tax_expense": 6081.0,
+      "operating_cash_flow": 50433.0,
+      "fcf": -122306.0,
+      "cash": 315912.0,
+      "gross_debt": 585093.0,
+      "net_debt": 269181.0,
+      "assets": 4321436.0,
+      "equity": 2683304.0,
       "observations": {
-        "notes": "FY24 restated/audited comparatives: revenue SAR 413.4bn, operating profit SAR 34.7bn, net profit SAR 25.8bn, cash & bank deposits SAR 315.9bn, OCF SAR 50.4bn."
-      },
-      "operating_profit": 34700.0,
-      "cash": 315900.0,
-      "operating_cash_flow": 50400.0
+        "notes": "FY24 audited IFRS (SARm): Total revenue 413,423 (ops 284,005 + inv activities 129,418), Operating profit 34,675, pure D&A 32,571 (20,574 CoR + 11,997 G&A; excl. 74,745 non-financial impairment), Calculated Cash EBITDA 67,246 (OpProfit + D&A), Net Profit 25,820, OCF 50,433, Capex 172,739 -> FCF -122,306; Cash & bank deposits 315,912, Loans & borrowings 570,437 + Leases 14,656 = Gross Debt 585,093, Net Debt 269,181."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "PIF FY2025 Audited Consolidated IFRS Financial Statements (LSE / pif.gov.sa)",
-      "revenue": 449900.0,
-      "net_profit": 65200.0,
-      "assets": 4540000.0,
-      "gross_debt": 725300.0,
+      "source": "PIF FY2025 KPMG-Audited Consolidated IFRS Financial Statements (pif.gov.sa)",
+      "revenue": 449939.0,
+      "cost_of_revenue": 207026.0,
+      "gross_profit": 242913.0,
+      "sga": 172231.0,
+      "operating_profit": 77983.0,
+      "da": 38801.0,
+      "calculated_ebitda": 116784.0,
+      "net_profit": 65187.0,
+      "capex": 173544.0,
+      "cash_interest": 16742.0,
+      "tax_expense": 6184.0,
+      "operating_cash_flow": 75473.0,
+      "fcf": -98071.0,
+      "cash": 354404.0,
+      "gross_debt": 743203.0,
+      "net_debt": 388799.0,
+      "assets": 4541038.0,
+      "equity": 2629072.0,
       "observations": {
-        "notes": "FY25 audited LSE IFRS: revenue SAR 449.9bn (+8.8% YoY), operating profit SAR 77.9bn (+125% YoY), net profit SAR 65.2bn (+153% YoY), consolidated borrowings SAR 725.3bn (+27% YoY), cash & bank deposits SAR 354.4bn (SAR 160.4bn banking + SAR 194.0bn non-banking), net debt SAR 370.9bn, OCF SAR 75.5bn; consolidated group accounts do not report standalone EBITDA."
-      },
-      "operating_profit": 77900.0,
-      "cash": 354400.0,
-      "net_debt": 370900.0,
-      "operating_cash_flow": 75500.0
+        "notes": "FY25 audited IFRS (SARm): Total revenue 449,939 (+8.8% YoY; ops 312,034 + inv 137,905), Operating profit 77,983 (+125% YoY), pure D&A 38,801 (22,345 CoR + 16,456 G&A; Cash Flow total D&A+impairment 88,087 incl. 46,833 non-financial impairment), Calculated Cash EBITDA 116,784 (OpProfit + pure D&A), Net Profit 65,187 (+152% YoY), OCF 75,473, Capex 173,544 -> FCF -98,071; Cash & bank deposits 354,404, Loans & borrowings 725,255 + Leases 17,948 = Gross Debt 743,203, Net Debt 388,799."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -190,6 +213,12 @@
     }
   ],
   "annotations": [
+    {
+      "period": "2024A-2025A",
+      "metric": "Full Audited IFRS P&L, D&A & FCF Waterfall",
+      "value": "FY25 Total Rev SAR 449.9bn, Op Profit SAR 78.0bn, Pure D&A SAR 38.8bn (Calc EBITDA SAR 116.8bn), OCF SAR 75.5bn, Capex SAR 173.5bn, Gross Debt SAR 743.2bn",
+      "source": "PIF FY2025 KPMG-Audited Consolidated Financial Statements (pif.gov.sa)"
+    },
     {
       "issuer_id": "pif",
       "sector": "Financials",
@@ -369,6 +398,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": -122306.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -381,6 +423,13 @@
     "thesis": "PIF holds $904.5bn AUM (SAR 3.4tn) with consolidated FY25 revenue of $120bn (+9%) and net profit doubling to $17bn, underpinned by 100% Saudi sovereign ownership (Aa3/A+). Rising consolidated borrowings (SAR 725.3bn) and heavy domestic giga-project capex as PIF pivots into its 2026-2030 strategy drive persistent multi-currency bond/sukuk supply. Structural recovery anchored by Saudi Arabia diversified financials asset perimeter and PIF 4.375% Sep 2027 (XS2898168799) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-14",
+      "title": "PIF \u2014 Full Audited FY2025 IFRS D&A, Cash Flow & Debt Extraction",
+      "source": "PIF FY2025 Consolidated Financial Statements (pif.gov.sa)",
+      "status": "Current / Verified Intake",
+      "summary": "Extracted complete FY24-FY25 KPMG-audited P&L, Note 29/32 D&A (SAR 38.8bn FY25 vs SAR 32.6bn FY24), Capex (SAR 173.5bn), Cash Interest (SAR 16.7bn), and consolidated debt incl. leases (SAR 743.2bn); upgraded PIF to verified institutional Excel model."
+    },
     {
       "date": "2026-11-27",
       "title": "Inaugural S&P 'A+' Stable Rating Assigned",

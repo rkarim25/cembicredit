@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-13T05:13:21Z",
-  "verified_count": 285,
-  "excluded_count": 16,
+  "generated_at": "2026-12-14T05:18:06Z",
+  "verified_count": 294,
+  "excluded_count": 12,
   "issuers": {
     "abb_az": {
       "verified": true,
@@ -321,6 +321,18 @@
       ],
       "audit_passed": true
     },
+    "alior_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Alior_Bank_Credit_Model.xlsx",
+      "currency": "PLN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "allwyn": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -389,6 +401,18 @@
         "2024A",
         "2025A",
         "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "arab_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Arab_Bank_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
         "9M26"
       ],
       "audit_passed": true
@@ -764,16 +788,15 @@
       "audit_passed": true
     },
     "boad": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "BOAD_Credit_Model.xlsx",
       "currency": "XOF",
       "periods": [
         "2024A",
         "2025A"
       ],
-      "audit_passed": false,
-      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+      "audit_passed": true
     },
     "borouge": {
       "verified": true,
@@ -1042,16 +1065,16 @@
       "audit_passed": true
     },
     "dbsa": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "DBSA_Credit_Model.xlsx",
       "currency": "ZAR",
       "periods": [
         "2025A",
-        "FY26"
+        "FY26",
+        "H127"
       ],
-      "audit_passed": false,
-      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1, car/cet1=0<1"
+      "audit_passed": true
     },
     "denizbank": {
       "verified": true,
@@ -1239,6 +1262,18 @@
       "periods": [
         "2025A",
         "FY26"
+      ],
+      "audit_passed": true
+    },
+    "emirates_islamic": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Emirates_Islamic_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2245,6 +2280,17 @@
       ],
       "audit_passed": true
     },
+    "mfb_hungary": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "MFB_Hungarian_Dev_Bank_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "mhp": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2329,16 +2375,15 @@
       "audit_passed": true
     },
     "mumtalakat": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "Bahrain_Mumtalakat_Credit_Model.xlsx",
       "currency": "BHD",
       "periods": [
         "2024A",
         "2025A"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+      "audit_passed": true
     },
     "mvm": {
       "verified": true,
@@ -2672,16 +2717,15 @@
       "audit_passed": true
     },
     "pif": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "PIF_Credit_Model.xlsx",
       "currency": "SAR",
       "periods": [
         "2024A",
         "2025A"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+      "audit_passed": true
     },
     "pko_bp": {
       "verified": true,
@@ -2913,6 +2957,17 @@
       "verified": true,
       "provenance": "Filings-Full",
       "model_file": "Samruk_Energy_Credit_Model.xlsx",
+      "currency": "KZT",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "samruk_kazyna": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Samruk_Kazyna_Credit_Model.xlsx",
       "currency": "KZT",
       "periods": [
         "2024A",

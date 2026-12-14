@@ -16,33 +16,65 @@
     "model_file": "DBSA_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-81f1-9f04-ddcadf94cc73",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DBSA_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-14",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "ZAR",
-    "provenance": "DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30; quotes await [BBG]"
+    "provenance": "financials rebuilt 14-Dec-26 from DBSA FY2026 Audited Annual Financial Statements (YE Mar-26) & H1 FY27 (30-Sep-26) Reviewed Interim Statements (dbsa.org); quotes await [BBG]"
   },
   "financials_multi_year": [
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "DBSA FY25 Audited Annual Report (YE Mar-25); Development Bank of Southern Africa (DBSA) FY2025 Audited Annual Report (YE Mar-25, dbsa.org)",
-      "net_profit": 5300.0,
+      "source": "DBSA FY2026 Audited Annual Financial Statements (2025 comparatives, YE 31-Mar-25, dbsa.org)",
+      "assets": 120992.0,
+      "loans": 98155.7,
+      "deposits": 0.0,
+      "equity": 57943.5,
+      "nii": 8379.8,
+      "revenue": 8751.9,
+      "net_profit": 5318.9,
+      "car_pct": 47.9,
       "cir_pct": 22.0,
-      "observations": "FY25 (YE Mar-25) net profit ZAR 5.3bn; sustainable earnings ZAR 5.1bn; cost-to-income ratio 22.0%.",
-      "assets": 120900.0,
-      "loans": 114600.0
+      "observations": {
+        "notes": "FY25 audited (YE 31-Mar-25, ZARm): Assets 120,992.0, Net dev loans (AC+FVTPL) 98,155.7 (+1,542.4 dev bonds), Wholesale debt funding 60,769.4 (DFI: 0 retail customer deposits), Equity 57,943.5, NII 8,379.8, Operating income 8,751.9, Impairment 1,500.8, Net profit 5,318.9, Capital/Assets 47.9% (D/E excl callable 105%, incl R20bn callable 78%)."
+      }
     },
     {
       "period": "FY26",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "DBSA FY26 Audited Annual Report (YE Mar-26); Development Bank of Southern Africa (DBSA) FY2026 Audited Annual Report (YE Mar-26, dbsa.org)",
-      "net_profit": 7800.0,
+      "source": "DBSA FY2026 Audited Annual Financial Statements (YE 31-Mar-26, dbsa.org)",
+      "assets": 130482.9,
+      "loans": 103267.8,
+      "deposits": 0.0,
+      "equity": 65618.2,
+      "nii": 8850.6,
+      "revenue": 10649.1,
+      "net_profit": 7819.0,
+      "car_pct": 50.3,
       "cir_pct": 20.3,
-      "observations": "FY26 (YE Mar-26) net profit jumped +47% YoY to ZAR 7.8bn (sustainable earnings ZAR 7.4bn); total assets grew +7.8% YoY; cost-to-income improved to 20.3%.",
-      "assets": 130500.0,
-      "loans": 120400.0
+      "observations": {
+        "notes": "FY26 audited (YE 31-Mar-26, ZARm): Assets 130,482.9 (+7.8% YoY), Net dev loans 103,267.8 (+1,455.0 dev bonds), Wholesale debt funding 62,366.0 (DFI: 0 retail customer deposits), Equity 65,618.2, NII 8,850.6, Operating income 10,649.1, Impairment 930.5, Net profit 7,819.0 (+47.0% YoY), Capital/Assets 50.3% (D/E excl callable 95%, incl callable 73%)."
+      }
+    },
+    {
+      "period": "H127",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "DBSA Reviewed Condensed Interim Financial Statements for 6M ended 30-Sep-26 (dbsa.org, Dec-26)",
+      "assets": 131683.6,
+      "loans": 104397.5,
+      "deposits": 0.0,
+      "equity": 68745.0,
+      "nii": 4568.4,
+      "revenue": 4773.1,
+      "net_profit": 2917.3,
+      "car_pct": 52.2,
+      "cir_pct": 20.1,
+      "observations": {
+        "notes": "H1 FY27 reviewed (6M ended 30-Sep-26, ZARm): Assets 131,683.6, Net dev loans 104,397.5, Wholesale debt funding 60,538.3 (0 retail deposits), Equity 68,745.0, NII 4,568.4 (+3.9% YoY), Operating income 4,773.1, Impairment 750.0, Net profit 2,917.3, Capital/Assets 52.2% (D/E excl callable 88%, incl callable 68%)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -73,16 +105,17 @@
     "liquidity_ratios": "Ultra-low 20.3% cost-to-income ratio & clean FY26 audit"
   },
   "rcf_facility_liquidity": {
-    "facility_name": "DBSA International DFI (KfW/AFD/EIB) & JSE Liquidity Lines",
-    "total_committed_capacity_usd_m": 1500.0,
-    "drawn_amount_usd_m": 600.0,
-    "undrawn_available_usd_m": 900.0,
-    "drawn_margin": "SOFR/JIBAR + 145 bps",
-    "undrawn_commitment_fee": "35 bps",
+    "facility_name": "DBSA Cash Reserves, Investment Securities & DFI Credit Lines (KfW/AFD/EIB)",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 1080.0,
+    "drawn_margin": "SOFR/JIBAR + DFI concessional",
+    "undrawn_commitment_fee": "N/A",
     "maturity": "2031-03-31",
-    "syndicate_banks": "KfW, AFD, EIB, NDB & SA Banks",
-    "rcf_financial_covenants": "DBSA Act debt-to-equity & clean audit governance",
-    "data_quality": "legacy_template_unverified"
+    "syndicate_banks": "KfW, AFD, EIB, NDB & JSE DMTN",
+    "rcf_financial_covenants": "DBSA Act 250% max D/E (actual 88% excl. R20bn callable at Sep-26)",
+    "data_quality": "filings_verified",
+    "source": "DBSA H1 FY27 Reviewed Interim FS (30-Sep-26): ZAR 12,827.1m cash + ZAR 5,421.1m investment securities."
   },
   "credit_view": {
     "last_updated": "2026-11-30",
@@ -184,6 +217,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-14",
+      "title": "DBSA \u2014 Audited FY26 & Reviewed Sep-26 Interim IFRS Upgrade",
+      "source": "DBSA Annual Financial Statements 2026 & Interim FS Sep-26 (dbsa.org)",
+      "status": "Current / Verified Intake",
+      "summary": "Extracted exact FY25, FY26, and H1 FY27 (Sep-26) IFRS balance sheet & P&L lines (ZAR 131.7bn assets, ZAR 68.7bn equity, 88% D/E vs 250% cap, ZAR 0 retail deposits as wholesale DFI); upgraded DBSA to verified Basel/DFI Excel model."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: Development Bank of Southern Africa (FY26 ZAR 7.8bn PAT)",
       "source": "DBSA FY25 & FY26 Audited Annual Reports (YE Mar-26), read 2026-11-30; quotes await [BBG]",
@@ -192,6 +232,12 @@
     }
   ],
   "annotations": [
+    {
+      "period": "FY26 / H127",
+      "metric": "Audited FY26 & Sep-26 Reviewed Capital/Funding",
+      "value": "FY26 PAT ZAR 7,819m (+47% YoY), H127 (Sep-26) Assets ZAR 131.7bn, Net Dev Loans ZAR 104.4bn, Debt Funding ZAR 60.5bn, Equity ZAR 68.7bn (52.2% Equity/Assets)",
+      "source": "DBSA FY2026 AFS & H1 FY27 Interim FS (dbsa.org)"
+    },
     {
       "sector": "Banks",
       "topic": "SA Infrastructure DFI Outperformance",
@@ -282,6 +328,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
       "price": null,
       "ytm": null,

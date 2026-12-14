@@ -1,0 +1,367 @@
+{
+  "metadata": {
+    "id": "samruk_kazyna",
+    "name": "Samruk-Kazyna (SWF)",
+    "ticker": "SAMRUK",
+    "country": "Kazakhstan",
+    "region": "CEE / CIS",
+    "sector": "Diversified Financials",
+    "type": "corp",
+    "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "Samruk-Kazyna RMB 3bn Dual-Tranche Dim Sum (2.15%/2.30% 2029/2031) & KASE Notes",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Samruk_Kazyna_Credit_Model.xlsx",
+    "notion_id": "4361d0ad-68c6-818a-a54a-d9f691e39962",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Samruk_Kazyna_Credit_Model.xlsx",
+    "last_updated": "2026-12-14",
+    "model_type": "corp",
+    "financials_currency": "KZT",
+    "provenance": "financials built 14-Dec-26 from Samruk-Kazyna FY2024 & FY2025 Audited Consolidated IFRS Annual Reports (sk.kz / KASE); quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Samruk-Kazyna FY2024 Audited Consolidated IFRS Statements & Annual Report (sk.kz / KASE)",
+      "revenue": 16433066.0,
+      "operating_profit": 2825000.0,
+      "calculated_ebitda": 4905000.0,
+      "reported_ebitda": 4905000.0,
+      "ebitda": 4905000.0,
+      "net_profit": 3302642.0,
+      "gross_debt": 11000000.0,
+      "assets": 41113000.0,
+      "equity": 25302000.0,
+      "observations": {
+        "notes": "FY24 consolidated IFRS (KZTm): Rev 16,433,066, Op Profit 2,825,000, EBITDA 4,905,000, Net Profit 3,302,642, Assets 41,113,000, Equity 25,302,000, Gross Debt ~11,000,000 (2.24x Debt/EBITDA)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "Samruk-Kazyna FY2025 Audited Consolidated IFRS Statements & Annual Report (sk.kz)",
+      "revenue": 18772000.0,
+      "operating_profit": 2760800.0,
+      "calculated_ebitda": 5616000.0,
+      "reported_ebitda": 5616000.0,
+      "ebitda": 5616000.0,
+      "net_profit": 2341000.0,
+      "cash": 3604000.0,
+      "gross_debt": 11682000.0,
+      "net_debt": 8078000.0,
+      "net_leverage": 1.44,
+      "assets": 44243000.0,
+      "equity": 27180000.0,
+      "observations": {
+        "notes": "FY25 consolidated IFRS (KZTm): Rev 18,772,000 (+14.2% YoY), Op Profit 2,760,800, EBITDA 5,616,000 (+14.5% YoY), Net Profit 2,341,000; Cash 3,604,000, Gross Debt 11,682,000 (2.08x gross), Net Debt 8,078,000 (1.44x net)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Samruk-Kazyna RMB 2bn 2.15% 3Y & RMB 1bn 2.30% 5Y Dim Sum Bonds (Oct-26)",
+      "instrument_type": "Senior Unsecured Dim Sum Bond (HKEX / AIX)",
+      "currency": "CNY",
+      "amount_outstanding_usd_m": 448.0,
+      "coupon": "2.15% / 2.30%",
+      "maturity": "2031-10-23",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Settled 23-Oct-26 (>3x oversubscribed); diversified CNY funding post Apr-26 RMB 3bn onshore Panda bond."
+    },
+    {
+      "tranche_name": "Samruk-Kazyna RMB 3bn Onshore Panda Bond (Apr-26) & Domestic KASE Notes (incl. SKKZb37)",
+      "instrument_type": "Senior Unsecured Domestic / Panda Bonds",
+      "currency": "CNY/KZT",
+      "amount_outstanding_usd_m": 580.0,
+      "coupon": "Fixed / TONIA-linked",
+      "maturity": "2041-10-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "PRC / Kazakhstan",
+      "observation": "Includes KZT 65bn 2041 TONIA-linked KASE bond listed Oct-26; USD 500m 2.00% Oct-26 Eurobond (XS2399149694) matured 28-Oct-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 250.0,
+    "2028": 300.0,
+    "2029": 300.0,
+    "2030_plus": 178.0,
+    "total_outstanding_usd_m": 1028.0,
+    "source": "Samruk-Kazyna FY25 Annual Report & Oct-26 HKEX/AIX/KASE Disclosures (HoldCo bond stack; OpCo debt across KMG, KTZ, Kazatomprom tracked separately)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Republic of Kazakhstan Sovereign Holding Statute",
+    "thesis": "100% state-owned sovereign holding controlling Kazakhstan's flagship strategic monopolies (KMG, Kazatomprom, KTZ, QazaqGaz, KEGOC, Kazakhtelecom) with KZT 3.6trn cash and 1.44x consolidated net leverage."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_net_leverage": "Sovereign SWF leverage discipline (FY25 2.08x gross / 1.44x net Debt/EBITDA)",
+    "interest_coverage_ratio": "Strong sovereign-backed dividend & EBITDA coverage (~5.6trn KZT EBITDA)",
+    "change_of_control_put": "100% Government of Kazakhstan ownership under Law on National Welfare Fund",
+    "negative_pledge": "Standard EMTN / HKEX negative pledge & cross-default"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Consolidated Cash & Bank Deposits + Undrawn State / MDB Credit Facilities",
+    "total_committed_capacity_usd_m": 7200.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 7200.0,
+    "drawn_margin": "TONIA / SOFR",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Kazakhstan National Fund / MDBs / Chinese & International Banks",
+    "rcf_financial_covenants": "Consolidated KZT 3,604bn (~$7.2bn eq.) cash & cash equivalents at YE25",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Funding Diversification & Leverage Cap",
+      "previous_target": "USD-centric Eurobond reliance",
+      "management_target": "Pivot to RMB Panda/Dim Sum (RMB 6bn in 2026) & KASE domestic curves while holding Debt/EBITDA ~2.1x",
+      "tracking_status": "On Track (Apr-26 Panda + Oct-26 Dim Sum completed; Oct-26 $500m Eurobond addressed)",
+      "forecasting_impact": "Lowers average interest cost (2.15%-2.30% CNY coupons) and diversifies investor base."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-30",
+    "event": "FY2026 Audited Consolidated IFRS Financial Statements",
+    "source": "Samruk-Kazyna IR (sk.kz)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the HoldCo standalone dividend inflow vs sovereign budget transfers for 2027?",
+      "relevance": "HoldCo debt service flexibility independent of OpCo debt.",
+      "conviction_trigger": "KMG, Kazatomprom & KTZ dividends >KZT 1.2trn cover HoldCo opex and capex."
+    },
+    {
+      "question": "Will Samruk-Kazyna return to the USD Eurobond market in 2027 following its RMB 6bn Panda/Dim Sum issuances?",
+      "relevance": "CEMBI/EMBI Kazakhstan supply pipeline.",
+      "conviction_trigger": "Opportunistic USD issuance only at tight sovereign spreads."
+    },
+    {
+      "question": "Update on strategic IPO / privatization stakes (Air Astana, KMG, QazaqGaz) and National Fund transfers.",
+      "relevance": "Asset perimeter & equity cushion.",
+      "conviction_trigger": "Retained majority control across core strategic issuers."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-14",
+    "verdict": {
+      "stance": "Overweight / Kazakhstan Sovereign Quasi Proxy (Baa1 / BBB / BBB-; 1.44x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Samruk-Kazyna is Kazakhstan's 100% state-owned sovereign holding (KZT 44.2trn assets), controlling KMG, Kazatomprom, KTZ, QazaqGaz, and KEGOC. FY25 consolidated EBITDA rose +14.5% YoY to KZT 5,616bn against KZT 8,078bn net debt (1.44x net leverage) and KZT 3,604bn cash, while Apr/Oct-26 RMB 6bn Panda/Dim Sum deals diversified funding at 2.15%-2.30%."
+    },
+    "positives": [
+      "100% Government of Kazakhstan ownership holding sovereign oil, nuclear, rail, gas, and power monopolies.",
+      "Low 1.44x consolidated net leverage (KZT 8,078bn net debt vs KZT 5,616bn EBITDA) and KZT 3,604bn cash buffer.",
+      "Innovative low-cost funding diversification via RMB 3bn Panda (Apr-26) and RMB 3bn Dim Sum (Oct-26) at 2.15%-2.30%."
+    ],
+    "negatives": [
+      "HoldCo structural subordination to debt at operating subsidiaries (KMG, KTZ, QazaqGaz, Samruk-Energy).",
+      "Heavy multi-year national infrastructure and CHP modernization capex commitments.",
+      "Exposed to Kazakhstan sovereign budget dividend extractions and regulated domestic utility/gas tariffs."
+    ],
+    "background": {
+      "franchise": "Sovereign wealth fund & national holding company managing Kazakhstan's strategic state enterprises (KZT 44.2trn FY25 assets).",
+      "ownership": "100% owned by the Government of the Republic of Kazakhstan."
+    },
+    "recent_drivers": [
+      "23-Oct-26 settled debut RMB 3bn ($448m) dual-tranche Dim Sum bond (2.15% 3Y / 2.30% 5Y) >3x covered on HKEX/AIX; $500m Oct-26 Eurobond matured Oct-28.",
+      "FY25 consolidated revenue rose +14.2% YoY to KZT 18.77trn and EBITDA +14.5% YoY to KZT 5.62trn with KZT 3.60trn cash.",
+      "KASE listed KZT 65bn TONIA-linked 2041 bond (SKKZb37) in Oct-26 to finance energy/infrastructure projects."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited IFRS Results",
+        "impact": "Updates post-TCO expansion dividends and consolidated net leverage."
+      },
+      {
+        "date": "2027-06-15",
+        "event": "Kazakhstan Sovereign & GRE Rating Reviews",
+        "impact": "Tests Baa1/BBB upside trajectory."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the HoldCo standalone dividend inflow vs sovereign budget transfers for 2027?",
+        "relevance": "HoldCo debt service flexibility independent of OpCo debt.",
+        "conviction_trigger": "KMG, Kazatomprom & KTZ dividends >KZT 1.2trn cover HoldCo opex and capex."
+      },
+      {
+        "question": "Will Samruk-Kazyna return to the USD Eurobond market in 2027 following its RMB 6bn Panda/Dim Sum issuances?",
+        "relevance": "CEMBI/EMBI Kazakhstan supply pipeline.",
+        "conviction_trigger": "Opportunistic USD issuance only at tight sovereign spreads."
+      },
+      {
+        "question": "Update on strategic IPO / privatization stakes (Air Astana, KMG, QazaqGaz) and National Fund transfers.",
+        "relevance": "Asset perimeter & equity cushion.",
+        "conviction_trigger": "Retained majority control across core strategic issuers."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "FY25 / Oct-26",
+      "metric": "Consolidated IFRS Leverage & Dim Sum Issuance",
+      "value": "FY25 Rev KZT 18.77trn, EBITDA KZT 5.62trn, Cash KZT 3.60trn, Net Debt KZT 8.08trn (1.44x); Oct-26 RMB 3bn Dim Sum",
+      "source": "Samruk-Kazyna FY25 Annual Report & HKEX/AIX"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-14",
+      "title": "Samruk-Kazyna — Coverage Initiation (FY24/FY25 IFRS & RMB 3bn Dim Sum)",
+      "source": "Samruk-Kazyna IR / KASE / HKEX",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 rev KZT 18.77trn, EBITDA KZT 5.62trn, cash KZT 3.60trn, gross debt KZT 11.68trn (1.44x net leverage); Apr/Oct-26 RMB 6bn Panda/Dim Sum bonds."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-11-28",
+      "period_name": "2026-11-28",
+      "timestamp": "2026-11-28T05:13:19.476197",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-29",
+      "period_name": "2026-11-29",
+      "timestamp": "2026-11-29T05:11:39.783213",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-11-30",
+      "period_name": "2026-11-30",
+      "timestamp": "2026-11-30T05:13:10.667851",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-01",
+      "period_name": "2026-12-01",
+      "timestamp": "2026-12-01T05:11:27.833574",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-02",
+      "period_name": "2026-12-02",
+      "timestamp": "2026-12-02T05:12:44.600859",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-06",
+      "period_name": "2026-12-06",
+      "timestamp": "2026-12-06T05:16:36.730041",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-07",
+      "period_name": "2026-12-07",
+      "timestamp": "2026-12-07T05:12:11.611402",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-12",
+      "period_name": "2026-12-12",
+      "timestamp": "2026-12-12T17:57:30.858120",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-13",
+      "period_name": "2026-12-13",
+      "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 226241.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 4905000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

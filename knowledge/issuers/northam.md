@@ -4,7 +4,7 @@ _Page created 12-Dec-26 from `database/issuers/northam.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA(ZA) Stable (GCR Ratings).
 

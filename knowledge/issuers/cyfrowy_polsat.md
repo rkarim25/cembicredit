@@ -4,7 +4,7 @@ _Page created 13-Dec-26 from `database/issuers/cyfrowy_polsat.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch / S&P) / Ba3 (Moody's).
 

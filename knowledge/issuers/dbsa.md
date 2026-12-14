@@ -4,13 +4,13 @@ _Page created 30-Nov-26 from `database/issuers/dbsa.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 13-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba2 / BB- (Aligned with South Africa Sovereign).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2025A | 8751.9 |  |  | 47.9 |  |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=dbsa) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/dbsa.json)
 <!-- auto-data-end -->

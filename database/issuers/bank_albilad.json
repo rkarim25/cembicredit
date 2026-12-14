@@ -116,7 +116,7 @@
     {
       "metric": "Balance Sheet & Financing Growth",
       "previous_target": "Low double-digit growth",
-      "management_target": "Balanced financing/deposit expansion (~9–12% YoY) keeping CAR ~20%",
+      "management_target": "Balanced financing/deposit expansion (~9\u201312% YoY) keeping CAR ~20%",
       "tracking_status": "On Track (9M26 assets SAR 185.9bn, deposits SAR 145.4bn)",
       "forecasting_impact": "Deposit acceleration (+9.4% vs FY25) relieves Vision 2030 LDR pressure."
     }
@@ -147,7 +147,7 @@
   "credit_view": {
     "last_updated": "2026-12-13",
     "verdict": {
-      "stance": "Neutral / High-Quality Saudi Islamic Bank (A2 / A-) — Solid 6.50% AT1 Carry",
+      "stance": "Neutral / High-Quality Saudi Islamic Bank (A2 / A-) \u2014 Solid 6.50% AT1 Carry",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -214,7 +214,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Bank Albilad — Coverage Initiation (FY25 Audited, 9M26 & $650m AT1 Sukuk)",
+      "title": "Bank Albilad \u2014 Coverage Initiation (FY25 Audited, 9M26 & $650m AT1 Sukuk)",
       "source": "Tadawul / Bank Albilad / Moody's / Fitch",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 assets SAR 173.0bn, PAT SAR 3.05bn, CAR 20.20%; 9M26 assets SAR 185.9bn, deposits SAR 145.4bn, PAT SAR 2.27bn; $650m 6.50% AT1 Sukuk (XS3071347994)."
@@ -225,6 +225,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
       "price": null,
       "ytm": null,

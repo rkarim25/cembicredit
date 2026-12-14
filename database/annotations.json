@@ -377,6 +377,12 @@
     "note": "9M26 assets SAR 341.4bn, loans SAR 252.7bn, net profit SAR 4,862m; XS3277009877 T2 & XS3310388734 AT1."
   },
   {
+    "period": "9M26 / Nov-26",
+    "metric": "Debut EUR 500m Eurobond & Sub-5% NPL Milestone",
+    "value": "Assets PLN 108.3bn, CET1/TCR 17.45%, NPL 4.97%, LCR 254%; Nov-26 EUR 500m 2030s (XS3519771912)",
+    "source": "Alior Bank 3Q26 Presentation & LuxSE"
+  },
+  {
     "sector": "Consumer",
     "topic": "SAR 18bn Capex & Dual USD Sukuks",
     "source": "Almarai 9M26 / S&P",
@@ -409,6 +415,12 @@
     "topic": "Q326 NI $787m & $879m Net Cash",
     "source": "AngloGold Ashanti Q326 (Nov-26)",
     "note": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x)."
+  },
+  {
+    "period": "9M26",
+    "metric": "Pan-MENA Earnings & Capital Cushion",
+    "value": "9M26 Assets $81.0bn, Deposits $59.3bn (72% LDR), PAT $902m (+10% YoY), CAR 17.4%, >100% NPL cov",
+    "source": "Arab Bank Group 9M26 Release"
   },
   {
     "issuer_id": "arada",
@@ -858,6 +870,12 @@
     "note": "FY25 assets MAD 438bn, NBI MAD 20.3bn (+9%), PAT MAD 3.8bn (+11%), coverage 69.5%; H126 parent loans +5.6% to MAD 157bn."
   },
   {
+    "period": "2024A-2025A",
+    "metric": "FY25 Balance Sheet & Loans Expansion",
+    "value": "FY25 Assets XOF 5,359bn (+38% YoY), Loans XOF 2,888.7bn, Equity/Assets 31.3%, Fitch FRA 28.3%, D/E 266.2% vs 300% cap",
+    "source": "BOAD FY25 Disclosures & Fitch Ratings"
+  },
+  {
     "issuer_id": "boad",
     "sector": "Banks",
     "topic": "Filings & Capital Adequacy",
@@ -1272,6 +1290,12 @@
     "note": "FY25 assets KZT 7.67tn (+36%), equity KZT 1.13tn, NPAT KZT 111.4bn, 1Q26 impaired loans 6% (Stage 2 18%). Moody's Baa1 / Fitch BBB / S&P BBB."
   },
   {
+    "period": "FY26 / H127",
+    "metric": "Audited FY26 & Sep-26 Reviewed Capital/Funding",
+    "value": "FY26 PAT ZAR 7,819m (+47% YoY), H127 (Sep-26) Assets ZAR 131.7bn, Net Dev Loans ZAR 104.4bn, Debt Funding ZAR 60.5bn, Equity ZAR 68.7bn (52.2% Equity/Assets)",
+    "source": "DBSA FY2026 AFS & H1 FY27 Interim FS (dbsa.org)"
+  },
+  {
     "sector": "Banks",
     "topic": "SA Infrastructure DFI Outperformance",
     "source": "DBSA FY26 Annual Report",
@@ -1511,6 +1535,12 @@
     "topic": "Record FY25-26 EBITDA $11.2bn & Cash $16.2bn",
     "source": "The Emirates Group FY2025-26 Annual Report (ended 31-Mar-26, Filing), read 28-Nov-26",
     "note": "FY25-26 revenue AED 150.5bn ($41.0bn), EBITDA AED 41.1bn ($11.2bn), PAT AED 21.0bn ($5.7bn), cash AED 59.6bn ($16.2bn)."
+  },
+  {
+    "period": "9M26",
+    "metric": "Asset Quality & Sukuk Curve",
+    "value": "9M26 Assets AED 158.3bn, PAT AED 2.7bn, CET1 15.1%, CAR 16.2%, NPF 2.4% (151.5% cov); XS3515233016 & XS3185295071",
+    "source": "Emirates Islamic 9M26 Release / Nasdaq Dubai"
   },
   {
     "issuer_id": "emlak",
@@ -2982,6 +3012,12 @@
     "note": "Controls world-class mineral or petrochemical reserves essential to the domestic economy, ensuring sovereign backstop support in stress scenarios."
   },
   {
+    "period": "FY25 / Dec-26",
+    "metric": "State-Guaranteed Balance Sheet & Eurobond Stack",
+    "value": "FY25 Assets HUF 4,380.8bn (+15.5%), HUF 644.9bn capital increase, CAR 14.7%; $1.125bn Jun-28 & €1bn Jun-30 guaranteed bonds",
+    "source": "MFB / LSE / Scope / CSAS"
+  },
+  {
     "issuer_id": "mhp",
     "sector": "Consumer",
     "topic": "H126 Results: Rev +32% (UVESA) & 2.8x Leverage",
@@ -3121,6 +3157,12 @@
     "topic": "FY25 Audited AUM ($385bn) & Borrowings",
     "source": "MDGH FY25 IFRS / Fitch (2026)",
     "note": "FY25 AUM AED 1,414bn (~$385bn), investments AED 143bn, borrowings AED 190.3bn (~$51.8bn). Fitch AA Stable (55/60 support score) / Moody's Aa2."
+  },
+  {
+    "period": "2024A-2025A",
+    "metric": "Cash EBITDA Ex-FVTPL Gains & Net Debt Deleveraging",
+    "value": "FY25 Revenue BHD 2,540m, Cash EBITDA (CF pre-WC ex-FV) BHD 440.3m (+17.6% YoY), Cash Interest BHD 129.7m, Net Debt BHD 2,435.1m (5.53x Cash EBITDA)",
+    "source": "Mumtalakat FY2025 Audited Annual Report (mumtalakat.bh)"
   },
   {
     "issuer_id": "mumtalakat",
@@ -3542,6 +3584,12 @@
     "note": "Strategic national utility champions benefit from government balancing accounts or explicit fuel supply guarantees, mitigating commodity price volatility."
   },
   {
+    "period": "2024A-2025A",
+    "metric": "Full Audited IFRS P&L, D&A & FCF Waterfall",
+    "value": "FY25 Total Rev SAR 449.9bn, Op Profit SAR 78.0bn, Pure D&A SAR 38.8bn (Calc EBITDA SAR 116.8bn), OCF SAR 75.5bn, Capex SAR 173.5bn, Gross Debt SAR 743.2bn",
+    "source": "PIF FY2025 KPMG-Audited Consolidated Financial Statements (pif.gov.sa)"
+  },
+  {
     "issuer_id": "pif",
     "sector": "Financials",
     "topic": "Inaugural S&P 'A+' Stable Issuer Credit Rating (Nov-26)",
@@ -3896,6 +3944,12 @@
     "note": "FY25 revenue KZT 752.8bn, operating profit KZT 225.8bn, net profit KZT 154.8bn, net debt KZT 495.7bn; Moody's Baa2 / Fitch BB+."
   },
   {
+    "period": "FY25 / Oct-26",
+    "metric": "Consolidated IFRS Leverage & Dim Sum Issuance",
+    "value": "FY25 Rev KZT 18.77trn, EBITDA KZT 5.62trn, Cash KZT 3.60trn, Net Debt KZT 8.08trn (1.44x); Oct-26 RMB 3bn Dim Sum",
+    "source": "Samruk-Kazyna FY25 Annual Report & HKEX/AIX"
+  },
+  {
     "issuer_id": "santander_pl",
     "sector": "Banks",
     "topic": "9M26 Results & Erste Group Integration",
@@ -4031,6 +4085,13 @@
     "topic": "Filings & Capital Adequacy",
     "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
     "note": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+  },
+  {
+    "issuer_id": "sibanye",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-14",
+    "source": "Sibanye-Stillwater / EQS / Sharenet (Dec-26)",
+    "note": "Post-11-Dec-26 conversion deadline: $500m 4.25% 2028 convertible bond (XS2725834043) heads to 21-Dec-26 cash redemption for any unconverted balance, finalizing ~50% gross debt reduction toward $1.1bn."
   },
   {
     "issuer_id": "sibanye",

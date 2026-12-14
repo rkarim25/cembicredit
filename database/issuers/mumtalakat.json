@@ -16,29 +16,69 @@
     "model_file": "Bahrain_Mumtalakat_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8187-a15e-e2424cb32168",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bahrain_Mumtalakat_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-14",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "BHD",
-    "provenance": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02; quotes await [BBG]"
+    "provenance": "financials rebuilt 14-Dec-26 from Mumtalakat FY2025 Audited Summary Consolidated Financial Statements (Annual Report 2025, mumtalakat.bh); quotes await [BBG]"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "BHD",
-      "source": "Mumtalakat FY24 Audited Annual Report",
-      "revenue": 2200.0,
-      "net_profit": 317.0,
-      "observations": "FY24 consolidated rev BHD 2.2bn, attributable PAT BHD 317m ($843m)."
+      "source": "Mumtalakat FY2025 Audited Annual Report (2024 comparatives, mumtalakat.bh)",
+      "revenue": 2233.9,
+      "cost_of_revenue": 1805.3,
+      "gross_profit": 428.6,
+      "sga": 291.5,
+      "operating_profit": 569.4,
+      "da": 275.0,
+      "calculated_ebitda": 374.4,
+      "reported_ebitda": 844.4,
+      "ebitda": 374.4,
+      "net_profit": 362.9,
+      "capex": 200.5,
+      "cash_interest": 206.4,
+      "tax_expense": 2.3,
+      "operating_cash_flow": 407.9,
+      "fcf": 207.4,
+      "cash": 222.1,
+      "gross_debt": 2742.6,
+      "net_debt": 2520.5,
+      "assets": 7223.1,
+      "equity": 3191.6,
+      "observations": {
+        "notes": "FY24 audited IFRS (BHDm): Revenue 2,233.9, Gross Profit 428.6, Operating Profit 569.4 (incl. 411.9 FVTPL gains), D&A 275.0 (240.6 dep + 34.4 amort), Calculated Cash EBITDA (CF Op Profit pre-WC ex-FV gains) 374.4, Net Profit 362.9 (316.5 attributable), OCF 407.9, PPE Capex 200.5 -> FCF 207.4; Cash 222.1, Borrowings & Lease Liabilities 2,742.6, Net Debt 2,520.5."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "BHD",
-      "source": "Mumtalakat FY25 Audited Annual Report",
-      "revenue": 2550.0,
-      "net_profit": 593.0,
-      "observations": "FY25 consolidated rev ~BHD 2.5-2.6bn (~$6.6bn; ~68% from Alba), record attributable PAT BHD 593m ($1.579bn) boosted by portfolio & McLaren fair value gains; consolidated debt ~15% of Bahrain GDP."
+      "source": "Mumtalakat FY2025 Audited Annual Report (published Nov-26, mumtalakat.bh)",
+      "revenue": 2540.0,
+      "cost_of_revenue": 2048.8,
+      "gross_profit": 491.3,
+      "sga": 334.9,
+      "operating_profit": 897.5,
+      "da": 248.7,
+      "calculated_ebitda": 440.3,
+      "reported_ebitda": 1146.2,
+      "ebitda": 440.3,
+      "net_profit": 846.9,
+      "capex": 224.6,
+      "cash_interest": 129.7,
+      "tax_expense": 0.9,
+      "operating_cash_flow": 330.7,
+      "fcf": 106.1,
+      "cash": 348.6,
+      "gross_debt": 2783.7,
+      "net_debt": 2435.1,
+      "assets": 8195.5,
+      "equity": 4491.8,
+      "observations": {
+        "notes": "FY25 audited IFRS (BHDm): Revenue 2,540.0 (+13.7% YoY), Gross Profit 491.3, Operating Profit 897.5 (incl. 650.9 FVTPL gain on McLaren/investments), D&A 248.7 (242.5 dep + 6.2 amort), Calculated Cash EBITDA (CF Op Profit pre-WC ex-FV gains) 440.3 (+17.6% YoY), Net Profit 846.9 (592.7 attributable), OCF 330.7, PPE Capex 224.6 -> FCF 106.1, Cash Interest paid 129.7 (-37% YoY); Cash 348.6, Borrowings & Lease Liabilities 2,783.7, Net Debt 2,435.1."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -81,16 +121,17 @@
     "negative_pledge": "Standard GRE Sukuk negative pledge & cross-default"
   },
   "rcf_facility_liquidity": {
-    "facility_name": "Bahrain & GCC Sovereign-Linked Syndicated Credit Facilities",
-    "total_committed_capacity_usd_m": 1000.0,
-    "drawn_amount_usd_m": 350.0,
-    "undrawn_available_usd_m": 650.0,
-    "drawn_margin": "SOFR + 175 bps",
-    "undrawn_commitment_fee": "35 bps",
-    "maturity": "2028-12-31",
-    "syndicate_banks": "GCC & International Syndicate",
-    "rcf_financial_covenants": "Bahrain Sovereign Ownership Maintenance",
-    "data_quality": "legacy_template_unverified"
+    "facility_name": "Bahrain & GCC Sovereign-Linked Syndicated Credit & Group Liquidity",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 927.0,
+    "drawn_margin": "SOFR-linked / Fixed Sukuk",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2027-2030+",
+    "syndicate_banks": "GCC & International Banks",
+    "rcf_financial_covenants": "100% Kingdom of Bahrain sovereign ownership",
+    "data_quality": "filings_verified",
+    "source": "Mumtalakat FY2025 Audited Annual Report: BHD 348.6m ($927m) cash & bank balances vs BHD 2,783.7m total borrowings & leases."
   },
   "recovery_analysis": {
     "distressed_floor_px": 70.0,
@@ -199,6 +240,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-14",
+      "title": "Mumtalakat \u2014 Full Audited FY2025 IFRS Statements & Cash EBITDA Bridge",
+      "source": "Mumtalakat FY2025 Audited Annual Report (mumtalakat.bh)",
+      "status": "Current / Verified Intake",
+      "summary": "Extracted audited FY24-FY25 P&L, Cash Flow operating profit ex-FVTPL gains (BHD 440.3m FY25 vs BHD 374.4m FY24), PPE Capex (BHD 224.6m), Cash Interest (BHD 129.7m), and Borrowings (BHD 2,783.7m); upgraded Mumtalakat to verified Excel model."
+    },
+    {
       "date": "2026-12-02",
       "title": "Initial Coverage: Bahrain Mumtalakat (FY25 PAT BHD 593m, Fitch B Stable, Jan-27 $500m Cliff)",
       "source": "Mumtalakat FY25 Audited Annual Report & Fitch Oct-26 Rating Action, read 2026-12-02; quotes await [BBG]",
@@ -207,6 +255,12 @@
     }
   ],
   "annotations": [
+    {
+      "period": "2024A-2025A",
+      "metric": "Cash EBITDA Ex-FVTPL Gains & Net Debt Deleveraging",
+      "value": "FY25 Revenue BHD 2,540m, Cash EBITDA (CF pre-WC ex-FV) BHD 440.3m (+17.6% YoY), Cash Interest BHD 129.7m, Net Debt BHD 2,435.1m (5.53x Cash EBITDA)",
+      "source": "Mumtalakat FY2025 Audited Annual Report (mumtalakat.bh)"
+    },
     {
       "issuer_id": "mumtalakat",
       "sector": "Financials",
@@ -279,6 +333,19 @@
       "net_leverage": null,
       "ebitda": null,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 374.4,
+      "fcf": 207.4,
       "guidance_status": "On Track"
     }
   ],

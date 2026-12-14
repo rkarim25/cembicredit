@@ -28977,13 +28977,13 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "EFF (with RSF); Eighth and final review pending, EFF expires 15-Dec-26",
+   "programme": "EFF (with RSF); 8th & final EFF + 3rd RSF review completed Dec-26 ($2.3bn unlocked)",
    "size_usd_bn": null,
-   "approved": "Seventh Review completed 31-Jul-26 ($1.8B: $1.5B EFF, $272M RSF); purchases to date $7.3B",
-   "next_review": "Eighth review, Board targeted by mid-Dec-26 (mission in Cairo week of 29-Oct-26; staff-level agreement not located)",
+   "approved": "Eighth EFF & Third RSF reviews completed Dec-26 (~$2.3bn tranche); cumulative EFF purchases ~$7.3bn+",
+   "next_review": "Program concluding (EFF expires 15-Dec-26; post-program monitoring ahead)",
    "risk_of_debt_distress": null,
    "source": "IMF press release (31-Jul-26); The National (29-Oct-26)",
-   "asof": "29-Oct-26"
+   "asof": "12-Dec-26"
   },
   "politics": {},
   "ind": {
@@ -31547,9 +31547,9 @@ window.SOVEREIGNS = [
   "commodity": "Artisanal gold purchases by the NBE (above USD 2.5bn annualised) support reserves; imported fuel and fertiliser prices drive inflation and the balance of payments; agriculture is the main output sector",
   "ratings": {
    "fitch": {
-    "rating": "RD",
-    "outlook": null,
-    "date": "24-Oct-25"
+    "rating": "RD (New $880m Jul-29 bond assigned B-(EXP))",
+    "outlook": "Pending Dec 11-18 exchange settlement",
+    "date": "11-Dec-26"
    },
    "sp": {
     "rating": "SD",
@@ -31557,9 +31557,9 @@ window.SOVEREIGNS = [
     "date": "20-Dec-23"
    },
    "moodys": {
-    "rating": "Caa3",
-    "outlook": "Stable",
-    "date": "14-Feb-26"
+    "rating": "Caa3 (On review for upgrade; new bond (P)Caa1)",
+    "outlook": "Review for Upgrade",
+    "date": "01-Dec-26"
    }
   },
   "imf": {

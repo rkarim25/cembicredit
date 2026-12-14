@@ -155,7 +155,7 @@
   },
   "management_questions": [
     {
-      "question": "How will management bring headline LDR down from ~111% toward ~95–100% as loans grow >20% YoY?",
+      "question": "How will management bring headline LDR down from ~111% toward ~95\u2013100% as loans grow >20% YoY?",
       "relevance": "Funding stability & wholesale rollover.",
       "conviction_trigger": "Deposit growth catching up with loan book reduces 2028 EMTN refi pressure."
     },
@@ -173,7 +173,7 @@
   "credit_view": {
     "last_updated": "2026-12-13",
     "verdict": {
-      "stance": "Overweight / High-Beta Sharjah GRE Turnaround (Fitch BBB+) — 18.9% CAR & +28.5% 9M26 PAT",
+      "stance": "Overweight / High-Beta Sharjah GRE Turnaround (Fitch BBB+) \u2014 18.9% CAR & +28.5% 9M26 PAT",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -186,7 +186,7 @@
       "Strong Government of Sharjah strategic backing anchoring Fitch BBB+ Stable rating."
     ],
     "negatives": [
-      "Rapid 24–25% annual loan expansion pushed headline LDR above 110% (AED 37.7bn loans vs AED 34.0bn deposits in 9M26), increasing wholesale EMTN reliance.",
+      "Rapid 24\u201325% annual loan expansion pushed headline LDR above 110% (AED 37.7bn loans vs AED 34.0bn deposits in 9M26), increasing wholesale EMTN reliance.",
       "Concentrated UAE/Sharjah corporate & GRE borrower book creates single-name lumpiness.",
       "Split sovereign backdrop (Emirate of Sharjah rated Ba1 by Moody's vs Fitch BBB+ bank IDR)."
     ],
@@ -213,7 +213,7 @@
     ],
     "management_questions": [
       {
-        "question": "How will management bring headline LDR down from ~111% toward ~95–100% as loans grow >20% YoY?",
+        "question": "How will management bring headline LDR down from ~111% toward ~95\u2013100% as loans grow >20% YoY?",
         "relevance": "Funding stability & wholesale rollover.",
         "conviction_trigger": "Deposit growth catching up with loan book reduces 2028 EMTN refi pressure."
       },
@@ -240,7 +240,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Bank of Sharjah — Coverage Initiation (FY24/FY25 Audited, 9M26 & $1.5bn EMTNs)",
+      "title": "Bank of Sharjah \u2014 Coverage Initiation (FY24/FY25 Audited, 9M26 & $1.5bn EMTNs)",
       "source": "Bank of Sharjah ADX / Fitch / Cbonds",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 NI AED 728.8m (+89.4%), 9M26 NI AED 558m (+28.5%), assets AED 54.9bn, CAR 18.9%, Fitch BBB+ Stable; mapped three $500m USD Eurobonds (2028/2029/2030)."
@@ -251,6 +251,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BBB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "BBB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -139,7 +139,7 @@
       "previous_target": "Multi-pillar green energy capex expansion",
       "management_target": "FY26 TMT EBITDA >=PLN 2.9bn; 2027-2030 strategy refocused on core TMT & Net Debt/EBITDA <2.5x",
       "tracking_status": "On Track (Q326 Adj. EBITDA +9.5% YoY to PLN 839m)",
-      "forecasting_impact": "Potential renewable/real-estate monetization accelerates 2027–2028 deleveraging."
+      "forecasting_impact": "Potential renewable/real-estate monetization accelerates 2027\u20132028 deleveraging."
     }
   ],
   "next_earnings_release": {
@@ -235,7 +235,7 @@
   "historical_notes": [
     {
       "date": "2026-12-13",
-      "title": "Cyfrowy Polsat — Coverage Initiation (FY24/FY25 Audited, Q326 & TMT Deleveraging Pivot)",
+      "title": "Cyfrowy Polsat \u2014 Coverage Initiation (FY24/FY25 Audited, Q326 & TMT Deleveraging Pivot)",
       "source": "Polsat Plus IR / WSE / Fitch / S&P",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 rev PLN 14.32bn, Adj. EBITDA PLN 3.12bn, Adj. FCF PLN 1.99bn, net leverage 4.10x; Q326 Adj. EBITDA PLN 839m (+9.5% YoY); strategic refocus on TMT & <2.5x target; PLN 3.49bn SLB (PLCFRPT00070)."
@@ -246,6 +246,19 @@
       "date": "2026-12-13",
       "period_name": "2026-12-13",
       "timestamp": "2026-12-13T05:13:31.561625",
+      "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.81,
+      "ebitda": 3300.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
       "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
       "price": null,
       "ytm": null,

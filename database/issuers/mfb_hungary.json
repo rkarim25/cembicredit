@@ -1,0 +1,239 @@
+{
+  "metadata": {
+    "id": "mfb_hungary",
+    "name": "MFB Hungarian Development Bank",
+    "ticker": "MFB",
+    "country": "Hungary",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "MFB EUR 1.0bn 4.375% Jun-2030 & USD 1.125bn 6.50% Jun-2028",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "MFB_Hungarian_Dev_Bank_Credit_Model.xlsx",
+    "notion_id": "4361d0ad-68c6-812a-9bd7-ff0912a85031",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MFB_Hungarian_Dev_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-14",
+    "model_type": "bank",
+    "financials_currency": "HUF",
+    "provenance": "financials built 14-Dec-26 from MFB FY2024/FY2025 Financial Reports, Scope/CSAS Regulatory Disclosures & LSE Prospectuses; quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "MFB FY2024 ESEF Financial Statements & CSAS/Scope Disclosures",
+      "assets": 3840000.0,
+      "loans": 3793000.0,
+      "deposits": 0.0,
+      "equity": 763060.0,
+      "net_profit": 43590.0,
+      "car_pct": 14.7,
+      "npl_pct": 2.0,
+      "observations": {
+        "notes": "FY24 assets HUF 3,840bn, credit/loan portfolio HUF 3,793bn (88% of HUF 4,310bn RWA exposure), 0 retail deposits (wholesale bond-funded state DFI), equity HUF 763.1bn, PAT HUF 43.59bn, CAR 14.7%, NPL ~2.0%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "MFB FY2025 Financial Disclosures, LSE Base Prospectus & Erste/thebanks.eu",
+      "assets": 4380760.0,
+      "deposits": 0.0,
+      "net_profit": 2309.0,
+      "observations": {
+        "notes": "FY25 assets grew +15.5% YoY to HUF 4,380.8bn (total financial liabilities HUF 3,560bn incl. May-25 EUR 1.0bn 4.375% Jun-30 Eurobond); 0 retail deposits (explicit Hungarian state-guaranteed wholesale DFI); PAT HUF 2.31bn reflecting policy-rate lending mandate; HUF 644.9bn state RRF capital injection."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "MFB USD 1,125m 6.500% Guaranteed Notes due Jun-2028",
+      "instrument_type": "Senior Unsecured State-Guaranteed Eurobond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1125.0,
+      "coupon": "6.500%",
+      "maturity": "2028-06-29",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "governing_law": "English",
+      "observation": "Explicit, direct, irrevocable statutory guarantee of the Hungarian State under the MFB Act."
+    },
+    {
+      "tranche_name": "MFB EUR 1,000m 4.375% Guaranteed Notes due Jun-2030 (May-25)",
+      "instrument_type": "Senior Unsecured State-Guaranteed Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 1080.0,
+      "coupon": "4.375%",
+      "maturity": "2030-06-05",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "governing_law": "English",
+      "observation": "Issued 28-May-25, listed on LSE; explicit Hungarian State guarantee."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 1125.0,
+    "2029": 0.0,
+    "2030_plus": 1080.0,
+    "total_outstanding_usd_m": 2205.0,
+    "source": "MFB LSE Eurobond Prospectuses (plus domestic HUF bond programmes)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Explicit Statutory Sovereign Guarantee (Hungary BBB/Baa2)",
+    "restructuring_framework": "Act XX of 2001 on MFB (Direct & Irrevocable State Guarantee)",
+    "thesis": "100% Hungarian state-owned policy bank carrying an explicit, direct, and irrevocable statutory sovereign guarantee on bond obligations, bolstered by HUF 645bn state/EU RRF capital support."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "MFB Act statutory framework & 14.7% reported CAR plus HUF 644.9bn state RRF capital increase",
+    "state_guarantee": "Explicit, direct, and irrevocable statutory guarantee of Hungary under Act XX of 2001",
+    "asset_quality": "NPL ratio ~2.0% across SME (47%) and large corporate (39%) development portfolio",
+    "negative_pledge": "Standard EMTN negative pledge & sovereign guarantee maintenance"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Hungarian Sovereign Treasury Backstop, EU RRF & EIB/MDB Credit Lines",
+    "total_committed_capacity_usd_m": 2500.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 2500.0,
+    "drawn_margin": "BUBOR / EURIBOR",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Hungarian State Treasury, EIB, CEB",
+    "rcf_financial_covenants": "MFB Act statutory state ownership & guarantee",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "RRF Capitalization & Policy Lending",
+      "previous_target": "HUF 3.8trn assets",
+      "management_target": "Deploy EU RRF / Baross Gábor programs backed by HUF 644.9bn capital increase",
+      "tracking_status": "On Track (FY25 assets +15.5% to HUF 4.38trn)",
+      "forecasting_impact": "State capital injection offsets low development-lending ROA (0.06%)."
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-30",
+    "event": "FY2026 Audited Financial Statements (Est.)",
+    "source": "MFB IR (mfb.hu)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the 2027 EUR/USD Eurobond issuance plan ahead of the USD 1.125bn Jun-28 maturity?",
+      "relevance": "Hungary quasi-sovereign supply calendar.",
+      "conviction_trigger": "Early liability management reduces 2028 refinancing concentration."
+    },
+    {
+      "question": "Confirm timing and disbursement conditionality on EU RRF funding tranches tied to MFB's HUF 645bn capital increase.",
+      "relevance": "Capital & EU fiscal dispute linkage.",
+      "conviction_trigger": "Smooth RRF deployment supports asset quality without straining Treasury cash."
+    },
+    {
+      "question": "Update on NPL migration across subsidized SME loans following high-rate cycles.",
+      "relevance": "Contingent fiscal risk.",
+      "conviction_trigger": "NPLs contained near ~2%-3%."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-14",
+    "verdict": {
+      "stance": "Overweight / Sovereign-Guaranteed Hungary IG Spread Pick-Up (BBB/Baa2)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "MFB is Hungary's 100% state-owned national development bank (HUF 4.38trn FY25 assets) whose USD 1.125bn Jun-28 and EUR 1.0bn Jun-30 Eurobonds carry an explicit, direct, and irrevocable statutory guarantee from the Hungarian State (Fitch affirmed Hungary BBB Stable in Dec-26), offering sovereign-guaranteed spread pick-up."
+    },
+    "positives": [
+      "Explicit, direct, and irrevocable statutory guarantee of the Republic of Hungary under the MFB Act.",
+      "HUF 644.9bn state capital increase / RRF funding bolster solvency alongside 14.7% CAR and ~2% NPLs.",
+      "Liquid benchmark curve ($1.125bn Jun-28 6.50% and €1.0bn Jun-30 4.375%) with zero Eurobond maturities until Jun-28."
+    ],
+    "negatives": [
+      "Thin standalone commercial profitability (FY25 PAT HUF 2.3bn, 0.06% ROA) due to subsidized policy mandates.",
+      "Credit trajectory directly tied to Hungary sovereign ratings (BBB/Baa2) and EU RRF/Cohesion fund unblocking.",
+      "Concentrated Hungarian SME/corporate policy-loan exposure (87%+ domestic)."
+    ],
+    "background": {
+      "franchise": "7th largest bank in Hungary (HUF 4.38trn assets) executing state development, SME, and EU RRF lending mandates.",
+      "ownership": "100% owned by the Hungarian State under Act XX of 2001."
+    },
+    "recent_drivers": [
+      "FY25 total assets expanded +15.5% YoY to HUF 4,380.8bn with HUF 3.56trn total financial liabilities.",
+      "Executed EUR 1.0bn 4.375% Jun-2030 state-guaranteed Eurobond (May-25) and HUF 644.9bn capital increase.",
+      "Fitch affirmed Hungary sovereign at BBB Stable in Dec-26, anchoring MFB's guaranteed IG ratings."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited ESEF Financial Statements",
+        "impact": "Updates post-capital-increase CAR and RRF loan growth."
+      },
+      {
+        "date": "2027-06-15",
+        "event": "Hungary Sovereign Rating & EU Funds Reviews",
+        "impact": "Direct spread driver for MFB 2028/2030 Eurobonds."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the 2027 EUR/USD Eurobond issuance plan ahead of the USD 1.125bn Jun-28 maturity?",
+        "relevance": "Hungary quasi-sovereign supply calendar.",
+        "conviction_trigger": "Early liability management reduces 2028 refinancing concentration."
+      },
+      {
+        "question": "Confirm timing and disbursement conditionality on EU RRF funding tranches tied to MFB's HUF 645bn capital increase.",
+        "relevance": "Capital & EU fiscal dispute linkage.",
+        "conviction_trigger": "Smooth RRF deployment supports asset quality without straining Treasury cash."
+      },
+      {
+        "question": "Update on NPL migration across subsidized SME loans following high-rate cycles.",
+        "relevance": "Contingent fiscal risk.",
+        "conviction_trigger": "NPLs contained near ~2%-3%."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "FY25 / Dec-26",
+      "metric": "State-Guaranteed Balance Sheet & Eurobond Stack",
+      "value": "FY25 Assets HUF 4,380.8bn (+15.5%), HUF 644.9bn capital increase, CAR 14.7%; $1.125bn Jun-28 & €1bn Jun-30 guaranteed bonds",
+      "source": "MFB / LSE / Scope / CSAS"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-14",
+      "title": "MFB Hungarian Development Bank — Coverage Initiation (FY24/FY25 & €1bn/USD 1.125bn Curves)",
+      "source": "MFB / LSE / Fitch / Scope",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated coverage: FY25 assets HUF 4,380.8bn (+15.5%), HUF 644.9bn state RRF capital increase, 14.7% CAR, ~2% NPL, explicit statutory Hungary guarantee on $1.125bn Jun-28 & €1.0bn Jun-30 Eurobonds."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-14",
+      "period_name": "2026-12-14",
+      "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}
