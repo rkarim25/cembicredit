@@ -226,7 +226,7 @@
   "historical_notes": [
     {
       "date": "2026-12-14",
-      "title": "Samruk-Kazyna — Coverage Initiation (FY24/FY25 IFRS & RMB 3bn Dim Sum)",
+      "title": "Samruk-Kazyna \u2014 Coverage Initiation (FY24/FY25 IFRS & RMB 3bn Dim Sum)",
       "source": "Samruk-Kazyna IR / KASE / HKEX",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: FY25 rev KZT 18.77trn, EBITDA KZT 5.62trn, cash KZT 3.60trn, gross debt KZT 11.68trn (1.44x net leverage); Apr/Oct-26 RMB 6bn Panda/Dim Sum bonds."
@@ -354,6 +354,19 @@
       "date": "2026-12-14",
       "period_name": "2026-12-14",
       "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 4905000.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
       "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
       "price": null,
       "ytm": null,

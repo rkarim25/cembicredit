@@ -16,7 +16,7 @@
     "model_file": "Africa_Finance_Corporation_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681af98b6d7a02932053a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Africa_Finance_Corporation_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "model_type": "bank",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from AFC FY24/FY25 Annual Reports & 2026 DCM Announcements; quotes await [BBG]"
@@ -37,7 +37,8 @@
       },
       "loans": 6521.0,
       "car_pct": 33.6,
-      "equity": 3870.0
+      "equity": 3870.0,
+      "deposits": 0.0
     },
     {
       "period": "2025A",
@@ -51,7 +52,8 @@
       "assets": 19230.0,
       "net_profit": 444.8,
       "equity": 5070.0,
-      "lcr_pct": 203.0
+      "lcr_pct": 203.0,
+      "deposits": 0.0
     }
   ],
   "capital_structure_tranches": [
@@ -97,7 +99,7 @@
     "source": "AFC $5bn GMTN curve (Apr-28 $750m, Jul-31 $500m, Perp Hybrid $500m XS2933422888); Apr-26 $650m matured."
   },
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-15",
     "verdict": {
       "stance": "Overweight / A3 Pan-African Multilateral DFI (194% LCR)",
       "target_price": null,
@@ -210,6 +212,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "afc-filings-20261215",
+      "date": "2026-12-15",
+      "title": "Upgraded to Filings-Full: Wholesale DFI Funding Confirmation",
+      "source": "AFC FY2025 Audited Financial Statements (africafc.org)",
+      "status": "Current / Verified Filings Upgrade",
+      "summary": "Confirmed wholesale-funded DFI structure (zero retail deposits; LCR 203%, CAR 33.6%, Equity $5.07bn) matching DBSA/BOAD/MFB bank model schema."
+    },
     {
       "date": "2026-11-27",
       "title": "Africa Finance Corporation (AFC) \u2014 Verified Filings & Credit Profile",
@@ -352,6 +362,19 @@
       "date": "2026-12-14",
       "period_name": "2026-12-14",
       "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "A3 (Moody's) / AAA (China Chengxin)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
       "rating": "A3 (Moody's) / AAA (China Chengxin)",
       "price": null,
       "ytm": null,

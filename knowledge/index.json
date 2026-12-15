@@ -108,7 +108,7 @@
     "section": "issuers",
     "title": "ADM Elektrik (ADMELE)",
     "path": "knowledge/issuers/adm_elek.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "adm_elek"
   },
   {
@@ -192,7 +192,7 @@
     "section": "issuers",
     "title": "Africa Finance Corporation (AFC) (AFC)",
     "path": "knowledge/issuers/afc.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "afc"
   },
   {
@@ -346,7 +346,7 @@
     "section": "issuers",
     "title": "Aragvi / Trans-Oil (ARAGVI)",
     "path": "knowledge/issuers/aragvi.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "aragvi"
   },
   {
@@ -596,6 +596,13 @@
   },
   {
     "section": "issuers",
+    "title": "CEC Bank S.A. (CECBK)",
+    "path": "knowledge/issuers/cec_bank.md",
+    "updated": "15-Dec-26",
+    "slug": "cec_bank"
+  },
+  {
+    "section": "issuers",
     "title": "CPI Property Group S.A. (CPIPGR)",
     "path": "knowledge/issuers/cpi_pg.md",
     "updated": "14-Dec-26",
@@ -731,7 +738,7 @@
     "section": "issuers",
     "title": "Dubai Aerospace Enterprise (DAE) (DAE)",
     "path": "knowledge/issuers/dae.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "dae"
   },
   {
@@ -775,6 +782,13 @@
     "path": "knowledge/issuers/equate.md",
     "updated": "14-Dec-26",
     "slug": "equate"
+  },
+  {
+    "section": "issuers",
+    "title": "EXIM Hungary (Magyar Export-Import Bank) (MAEXIM)",
+    "path": "knowledge/issuers/eximbank_hungary.md",
+    "updated": "15-Dec-26",
+    "slug": "eximbank_hungary"
   },
   {
     "section": "issuers",
@@ -955,7 +969,7 @@
     "section": "issuers",
     "title": "GDZ Elektrik (GDZELE)",
     "path": "knowledge/issuers/gdz_elek.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "gdz_elek"
   },
   {
@@ -997,7 +1011,7 @@
     "section": "issuers",
     "title": "Gold Fields Ltd (GFI)",
     "path": "knowledge/issuers/goldfields.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "goldfields"
   },
   {
@@ -1088,7 +1102,7 @@
     "section": "issuers",
     "title": "IHS Towers (IHS)",
     "path": "knowledge/issuers/ihs.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "ihs"
   },
   {
@@ -1461,6 +1475,13 @@
     "path": "knowledge/issuers/nakilat.md",
     "updated": "14-Dec-26",
     "slug": "nakilat"
+  },
+  {
+    "section": "issuers",
+    "title": "Nama Electricity Distribution (NEDC / Mazoon) (MAZELC)",
+    "path": "knowledge/issuers/nama_electricity.md",
+    "updated": "15-Dec-26",
+    "slug": "nama_electricity"
   },
   {
     "section": "issuers",
@@ -1949,7 +1970,7 @@
     "section": "issuers",
     "title": "Tengizchevroil (TCO) (TENGIZ)",
     "path": "knowledge/issuers/tco.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "tco"
   },
   {
@@ -2164,9 +2185,16 @@
   },
   {
     "section": "issuers",
+    "title": "Ziraat Kat\u0131l\u0131m Bankas\u0131 A.\u015e. (ZIRKTL)",
+    "path": "knowledge/issuers/ziraat_katilim.md",
+    "updated": "15-Dec-26",
+    "slug": "ziraat_katilim"
+  },
+  {
+    "section": "issuers",
     "title": "Zorlu Enerji (ZOREN)",
     "path": "knowledge/issuers/zorlu.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "zorlu"
   },
   {
@@ -2649,28 +2677,28 @@
     "section": "themes",
     "title": "Benchmark universe: EMBI and CEMBI, CEEMEA first",
     "path": "knowledge/themes/benchmark-universe.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "benchmark-universe"
   },
   {
     "section": "themes",
     "title": "CEMBI Fundamental Credit Flags & Recommendations",
     "path": "knowledge/themes/credit-flags.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "credit-flags"
   },
   {
     "section": "themes",
     "title": "CEMBI corporate monitor",
     "path": "knowledge/themes/corporate-monitor.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "corporate-monitor"
   },
   {
     "section": "themes",
     "title": "Catalyst calendar (rolling)",
     "path": "knowledge/themes/calendar.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "calendar"
   },
   {
@@ -2698,7 +2726,7 @@
     "section": "themes",
     "title": "EM macro monitor",
     "path": "knowledge/themes/macro-monitor.md",
-    "updated": "14-Dec-26",
+    "updated": "15-Dec-26",
     "slug": "macro-monitor"
   },
   {

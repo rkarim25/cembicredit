@@ -1128,6 +1128,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "price": 97.2,
+      "ytm": 5.95,
+      "spread_bp": 190,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [

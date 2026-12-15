@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -1888,6 +1888,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -2057,7 +2070,7 @@
   },
   "credit_view": {
     "verdict": {
-      "stance": "Distressed / Nov-23 Bondholder Consent Approved ($60.5m Coupon Deferred to Apr-27)",
+      "stance": "Distressed / Post-RD Cure (Fitch CC on 95%+ 6M Coupon Deferral)",
       "price": "63.50",
       "target_price": "75.00",
       "ytm": "27.2%",
@@ -2085,6 +2098,7 @@
       "ownership_governance": "Controlled by Korteks Mensucat / Zorlu Holding. Financial advisors retained for capital structure and debt advisory."
     },
     "recent_drivers": [
+      "01-Dec-26: Fitch upgraded Zorlu Enerji from 'RD' to 'CC' after >95% bondholder consent deferred the $60.5m senior secured coupon by six months to Apr-27 with stronger covenants while broader debt talks continue.",
       "11-Dec-26 SPK filing: applied for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (geothermal/renewables holdco) with TRY 5bn share capital unchanged and zero cash outflow, streamlining intra-group collateral.",
       "11-Dec-26 SPK Merger Filing: Zorlu Enerji applied via KAP to Turkey's CMB (SPK) for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (all assets/liabilities) without altering TRY 5.0bn share capital.",
       "Dec-26 Post-Consent DDE Negotiations: Following >95% bondholder approval of 6-month coupon deferral on $1.1bn 2030 notes (Fitch RD -> CC cure), Zorlu entered formal distressed debt exchange (DDE) & capital overhaul talks.",
@@ -2141,7 +2155,7 @@
       "What is the binding repayment agreement for Zorlu Holding's related-party receivables to upstream cash to HoldCo?",
       "Can management mitigate the $20M annual regulatory capex penalty through accelerated grid investments under the ADB facility?"
     ],
-    "last_updated": "2026-12-12"
+    "last_updated": "2026-12-15"
   },
   "aljomaih_stake_sale_analysis": {
     "target_company": "Zorlu Yenilenebilir Enerji A.\u015e.",

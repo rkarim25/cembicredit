@@ -117,7 +117,7 @@
     {
       "metric": "RRF Capitalization & Policy Lending",
       "previous_target": "HUF 3.8trn assets",
-      "management_target": "Deploy EU RRF / Baross Gábor programs backed by HUF 644.9bn capital increase",
+      "management_target": "Deploy EU RRF / Baross G\u00e1bor programs backed by HUF 644.9bn capital increase",
       "tracking_status": "On Track (FY25 assets +15.5% to HUF 4.38trn)",
       "forecasting_impact": "State capital injection offsets low development-lending ROA (0.06%)."
     }
@@ -158,7 +158,7 @@
     "positives": [
       "Explicit, direct, and irrevocable statutory guarantee of the Republic of Hungary under the MFB Act.",
       "HUF 644.9bn state capital increase / RRF funding bolster solvency alongside 14.7% CAR and ~2% NPLs.",
-      "Liquid benchmark curve ($1.125bn Jun-28 6.50% and €1.0bn Jun-30 4.375%) with zero Eurobond maturities until Jun-28."
+      "Liquid benchmark curve ($1.125bn Jun-28 6.50% and \u20ac1.0bn Jun-30 4.375%) with zero Eurobond maturities until Jun-28."
     ],
     "negatives": [
       "Thin standalone commercial profitability (FY25 PAT HUF 2.3bn, 0.06% ROA) due to subsidized policy mandates.",
@@ -208,17 +208,17 @@
     {
       "period": "FY25 / Dec-26",
       "metric": "State-Guaranteed Balance Sheet & Eurobond Stack",
-      "value": "FY25 Assets HUF 4,380.8bn (+15.5%), HUF 644.9bn capital increase, CAR 14.7%; $1.125bn Jun-28 & €1bn Jun-30 guaranteed bonds",
+      "value": "FY25 Assets HUF 4,380.8bn (+15.5%), HUF 644.9bn capital increase, CAR 14.7%; $1.125bn Jun-28 & \u20ac1bn Jun-30 guaranteed bonds",
       "source": "MFB / LSE / Scope / CSAS"
     }
   ],
   "historical_notes": [
     {
       "date": "2026-12-14",
-      "title": "MFB Hungarian Development Bank — Coverage Initiation (FY24/FY25 & €1bn/USD 1.125bn Curves)",
+      "title": "MFB Hungarian Development Bank \u2014 Coverage Initiation (FY24/FY25 & \u20ac1bn/USD 1.125bn Curves)",
       "source": "MFB / LSE / Fitch / Scope",
       "status": "Current / Verified Intake",
-      "summary": "Initiated coverage: FY25 assets HUF 4,380.8bn (+15.5%), HUF 644.9bn state RRF capital increase, 14.7% CAR, ~2% NPL, explicit statutory Hungary guarantee on $1.125bn Jun-28 & €1.0bn Jun-30 Eurobonds."
+      "summary": "Initiated coverage: FY25 assets HUF 4,380.8bn (+15.5%), HUF 644.9bn state RRF capital increase, 14.7% CAR, ~2% NPL, explicit statutory Hungary guarantee on $1.125bn Jun-28 & \u20ac1.0bn Jun-30 Eurobonds."
     }
   ],
   "market_history": [
@@ -226,6 +226,19 @@
       "date": "2026-12-14",
       "period_name": "2026-12-14",
       "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
       "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
       "price": null,
       "ytm": null,

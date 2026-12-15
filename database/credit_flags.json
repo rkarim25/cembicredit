@@ -1,10 +1,10 @@
 {
-  "generated_at": "14-Dec-26",
+  "generated_at": "15-Dec-26",
   "summary": {
-    "improving": 159,
-    "deteriorating": 67,
-    "watch": 21,
-    "total_flagged": 247
+    "improving": 160,
+    "deteriorating": 70,
+    "watch": 22,
+    "total_flagged": 252
   },
   "issuers": {
     "zorlu": {
@@ -32,7 +32,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -56,8 +56,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-23 Bondholder Consent Approved ($60.5m Coupon Deferred to Apr-27)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-RD Cure (Fitch CC on 95%+ 6M Coupon Deferral)) due to fundamental or liquidity headwinds."
         },
         {
           "code": "cov_interest_stress",
@@ -92,7 +92,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-07)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,8 +302,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
           "code": "lev_elevated_stress",
@@ -1405,6 +1405,72 @@
         }
       ]
     },
+    "eximbank_hungary": {
+      "id": "eximbank_hungary",
+      "name": "EXIM Hungary (Magyar Export-Import Bank)",
+      "ticker": "MAEXIM",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81f8-a169-ca730694f7e8",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 50,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 33.06,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 33.06% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -3.04,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "NPL ratio improved by 3.04pp from 7.26% (2024A) to 4.22% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 9.69,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "CET1 ratio strengthened by +9.69pp from 23.37% (2024A) to 33.06% (2025A)."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "EXIM Hungary is a 100% state-owned policy bank enjoying an explicit statutory guarantee from Hungary (BBB/BBB- Stable following Dec-26 outlook revisions back to Stable by both Fitch and S&P). FY25 EY-audited results showed exceptional credit momentum: CAR surg"
+        }
+      ]
+    },
     "ipoteka": {
       "id": "ipoteka",
       "name": "Ipoteka Bank (OTP Group)",
@@ -1714,6 +1780,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    "dae": {
+      "id": "dae",
+      "name": "Dubai Aerospace Enterprise (DAE)",
+      "ticker": "DAE",
+      "sector": "Industrials",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c68101a72dc70c15c306d4",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1052.5,
+          "period": "2025A",
+          "source": "Dubai Aerospace Enterprise (DAE) Ltd PwC-Audited FY2025 FS (pp.7-9)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,052.5m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.81,
+          "period": "2025A",
+          "source": "Dubai Aerospace Enterprise (DAE) Ltd PwC-Audited FY2025 FS (pp.7-9)",
+          "explanation": "Reported 2025A net leverage stands at 5.81x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
         }
       ]
     },
@@ -2382,7 +2490,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-8198-a35a-fabff7798146",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 35,
@@ -2662,6 +2770,60 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "In Nov-2026 Pearl Petroleum priced a $500m 10.375% Nov-31 senior secured bond (1.7x covered, upsized from $400m), trimming coupon by 262.5bps and taking out the $350m 13.00% May-28 notes (NO0013387860). KM250 completion lifted 2Q26 EBITDA to $152.4m (+48% YoY)"
+        }
+      ]
+    },
+    "tco": {
+      "id": "tco",
+      "name": "Tengizchevroil (TCO)",
+      "ticker": "TENGIZ",
+      "sector": "Energy",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ae-a1d7-c468db6ff7f7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.44,
+          "period": "2025A",
+          "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+          "explanation": "Conservative 2025A net leverage of 0.44x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "cov_strong_cushion",
+          "category": "coverage",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Robust Interest Coverage Cushion",
+          "metric_label": "Interest Coverage (x)",
+          "metric_value": 17.59,
+          "period": "2025A",
+          "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+          "explanation": "Strong 2025A EBITDA interest coverage of 17.59x provides a wide buffer over debt-service obligations."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "TCO ramped its $48bn+ FGP-WPMP Third-Generation Plant (3GP) in 2025, delivering 39.0m tonnes of crude and $10.6bn in fiscal payments to Kazakhstan ($10.2bn in 9M26). Low lifting costs and Chevron/ExxonMobil/KMG sponsorship provide deep credit protection on the"
         }
       ]
     },
@@ -2968,6 +3130,36 @@
           "period": "LTM_2Q26",
           "source": "Cognitive Credit workbook cognitive-credit-aviasolutions-financials-07-Oct-2026.xlsx, sheet 'Rolling LTM' (€mm, Dec year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_2Q26 free cash flow was -EUR 164.2m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    "gdz_elek": {
+      "id": "gdz_elek",
+      "name": "GDZ Elektrik",
+      "ticker": "GDZELE",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+      "spread_bp": 470,
+      "ytm": 9.1,
+      "price": 98.2,
+      "notion_id": "3df1d0ad68c681f5b7e6ec2e994a620f",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (TRY M)",
+          "metric_value": -3509.0,
+          "period": "2025A",
+          "source": "GDZ Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+          "explanation": "Reported 2025A free cash flow was -TRY 3,509.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -3428,7 +3620,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-15)",
           "explanation": "AFC is a treaty-backed pan-African infrastructure DFI rated A3 (Moody's) with $14.4bn assets, 194% LCR (>34 months liquidity), and Preferred Creditor Status across 40+ African member states. Active 2025-2026 capital optimization ($500m hybrid, $700m ARISE IIP"
         }
       ]
@@ -4080,7 +4272,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-8175-b820-df8c33f99e6b",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -5173,6 +5365,60 @@
         }
       ]
     },
+    "cec_bank": {
+      "id": "cec_bank",
+      "name": "CEC Bank S.A.",
+      "ticker": "CECBK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81d3-8a19-cc8c0e595f5d",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -20,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 6.4,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "Reported 2025A NPL ratio of 6.40% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.7,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "NPL ratio deteriorated by +1.70pp from 4.70% (2024A) to 6.40% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 4.7,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "CET1 ratio strengthened by +4.70pp from 21.30% (2024A) to 26.00% (2025A)."
+        }
+      ]
+    },
     "equity_group": {
       "id": "equity_group",
       "name": "Equity Group Holdings Plc",
@@ -5269,6 +5515,60 @@
         }
       ]
     },
+    "nama_electricity": {
+      "id": "nama_electricity",
+      "name": "Nama Electricity Distribution (NEDC / Mazoon)",
+      "ticker": "MAZELC",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81b8-a895-f8f65636c63b",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -20,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 971.2,
+          "period": "2025A",
+          "source": "NEDC FY2025 Note 18, 19 & 35.3 ($1,750m USD Sukuks due Nov-27/Feb-29/Oct-31 + OMR 307.9m term loans + OMR 71.5m ST + OMR 18.7m leases = OMR 1,068.3m / ~$2,778m at 0.3845 OMR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 985.0m versus USD 13.8m cash at 2025A, leaving a USD 971.2m refinancing gap."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.58,
+          "period": "2025A",
+          "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS & 2025 Annual Report (OMR m)",
+          "explanation": "Reported 2025A net leverage stands at 5.58x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (OMR M)",
+          "metric_value": 52.4,
+          "period": "2025A",
+          "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS & 2025 Annual Report (OMR m)",
+          "explanation": "Free cash flow swung from -OMR 14.6m (2024A) to +OMR 37.8m (2025A), turning self-funding for debt reduction."
+        }
+      ]
+    },
     "nbe": {
       "id": "nbe",
       "name": "National Bank of Egypt (NBE)",
@@ -5350,66 +5650,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/inte"
-        }
-      ]
-    },
-    "adm_elek": {
-      "id": "adm_elek",
-      "name": "ADM Elektrik",
-      "ticker": "ADMELE",
-      "sector": "Utilities",
-      "region": "CEEMEA",
-      "country": "Turkey",
-      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
-      "spread_bp": 485,
-      "ytm": 9.25,
-      "price": 98.0,
-      "notion_id": "3df1d0ad68c6814cb3a1fc47071d72c5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.5,
-          "period": "2025A",
-          "source": "Fitch Ratings ADM Elektrik BB- Assessment & Regulatory Filings (2026), read 26-Nov-26; ADM Elektrik Investor Presentation (admelektrik.com.tr)",
-          "explanation": "Conservative 2025A net leverage of 0.50x provides exceptional financial flexibility and insulation against higher funding costs."
-        }
-      ]
-    },
-    "gdz_elek": {
-      "id": "gdz_elek",
-      "name": "GDZ Elektrik",
-      "ticker": "GDZELE",
-      "sector": "Utilities",
-      "region": "CEEMEA",
-      "country": "Turkey",
-      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
-      "spread_bp": 470,
-      "ytm": 9.1,
-      "price": 98.2,
-      "notion_id": "3df1d0ad68c681f5b7e6ec2e994a620f",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -15,
-      "flags": [
-        {
-          "code": "fcf_burn_concern",
-          "category": "fcf",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Free Cash Flow Burn",
-          "metric_label": "FCF (USD M)",
-          "metric_value": -80.0,
-          "period": "2025A",
-          "source": "GDZ Elektrik Regulatory Filings & Fitch BB- Stable Review (Nov-26), read 26-Nov-26",
-          "explanation": "Reported 2025A free cash flow was -USD 80.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -7411,6 +7651,36 @@
         }
       ]
     },
+    "ziraat_katilim": {
+      "id": "ziraat_katilim",
+      "name": "Ziraat Katılım Bankası A.Ş.",
+      "ticker": "ZIRKTL",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- (Fitch, supported) / Moody's Rated",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-8113-a606-c7d669de87ba",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 23.66,
+          "period": "2025A",
+          "source": "Ziraat Katılım KAP Audited Consolidated FS (31-Dec-25) & 2025 Annual Report (TRY m)",
+          "explanation": "Strong 2025A total car (%) of 23.66% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
     "kosmos": {
       "id": "kosmos",
       "name": "Kosmos Energy",
@@ -7498,6 +7768,48 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Ittihad delivered H126 revenue of $1.96bn (+16.2% YoY) and Adj EBITDA up 37.4% YoY to $113.9m (IBMM EBITDA +72.9%, CGM +32.2%), compressing net leverage ex-RMI to 2.96x with $286.5m cash and an upsized $540m RCF. Dual upgrades to BB- and the $550m 7.375% Nov-3"
+        }
+      ]
+    },
+    "adm_elek": {
+      "id": "adm_elek",
+      "name": "ADM Elektrik",
+      "ticker": "ADMELE",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+      "spread_bp": 485,
+      "ytm": 9.25,
+      "price": 98.0,
+      "notion_id": "3df1d0ad68c6814cb3a1fc47071d72c5",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.44,
+          "period": "LTM_1H26",
+          "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; LTM Jun-26 real TRY m)",
+          "explanation": "Net leverage expanded by +1.44x from 1.23x (2025A) to 2.67x (LTM_1H26), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (TRY M)",
+          "metric_value": 4421.0,
+          "period": "2025A",
+          "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+          "explanation": "Generated TRY 4,421.0m of positive free cash flow in 2025A (55% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -7908,7 +8220,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-81ff-93bd-f074560570a4",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -8820,7 +9132,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-812a-9bd7-ff0912a85031",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -9030,7 +9342,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-818a-a54a-d9f691e39962",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -9220,36 +9532,6 @@
           "period": "9M26",
           "source": "TBC Bank Group Q3/9M 2026 Results (06-Nov-26, LSE RNS), read 21-Nov-26",
           "explanation": "Return on equity of 23.4% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
-        }
-      ]
-    },
-    "tco": {
-      "id": "tco",
-      "name": "Tengizchevroil (TCO)",
-      "ticker": "TENGIZ",
-      "sector": "Energy",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ae-a1d7-c468db6ff7f7",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "2025A",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "TCO ramped its $48bn+ FGP-WPMP Third-Generation Plant (3GP) in 2025, delivering 39.0m tonnes of crude and $10.6bn in fiscal payments to Kazakhstan ($10.2bn in 9M26). Low lifting costs and Chevron/ExxonMobil/KMG sponsorship provide deep credit protection on the"
         }
       ]
     },
@@ -9832,7 +10114,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -9856,8 +10138,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-23 Bondholder Consent Approved ($60.5m Coupon Deferred to Apr-27)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-RD Cure (Fitch CC on 95%+ 6M Coupon Deferral)) due to fundamental or liquidity headwinds."
         },
         {
           "code": "cov_interest_stress",
@@ -9892,7 +10174,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -10066,7 +10348,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-07)",
+          "source": "Issuer Credit Rating (2026-12-15)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10102,8 +10384,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 Consent Solicitation & Downgrade to CCC-/C (Grace Period)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
           "code": "lev_elevated_stress",
@@ -11206,6 +11488,72 @@
       ]
     },
     {
+      "id": "eximbank_hungary",
+      "name": "EXIM Hungary (Magyar Export-Import Bank)",
+      "ticker": "MAEXIM",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81f8-a169-ca730694f7e8",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 50,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 33.06,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 33.06% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -3.04,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "NPL ratio improved by 3.04pp from 7.26% (2024A) to 4.22% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 9.69,
+          "period": "2025A",
+          "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+          "explanation": "CET1 ratio strengthened by +9.69pp from 23.37% (2024A) to 33.06% (2025A)."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "EXIM Hungary is a 100% state-owned policy bank enjoying an explicit statutory guarantee from Hungary (BBB/BBB- Stable following Dec-26 outlook revisions back to Stable by both Fitch and S&P). FY25 EY-audited results showed exceptional credit momentum: CAR surg"
+        }
+      ]
+    },
+    {
       "id": "ipoteka",
       "name": "Ipoteka Bank (OTP Group)",
       "ticker": "IPOTEKA",
@@ -11514,6 +11862,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurob"
+        }
+      ]
+    },
+    {
+      "id": "dae",
+      "name": "Dubai Aerospace Enterprise (DAE)",
+      "ticker": "DAE",
+      "sector": "Industrials",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c68101a72dc70c15c306d4",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1052.5,
+          "period": "2025A",
+          "source": "Dubai Aerospace Enterprise (DAE) Ltd PwC-Audited FY2025 FS (pp.7-9)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,052.5m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.81,
+          "period": "2025A",
+          "source": "Dubai Aerospace Enterprise (DAE) Ltd PwC-Audited FY2025 FS (pp.7-9)",
+          "explanation": "Reported 2025A net leverage stands at 5.81x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
         }
       ]
     },
@@ -12182,7 +12572,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-8198-a35a-fabff7798146",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 35,
@@ -12462,6 +12852,60 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "In Nov-2026 Pearl Petroleum priced a $500m 10.375% Nov-31 senior secured bond (1.7x covered, upsized from $400m), trimming coupon by 262.5bps and taking out the $350m 13.00% May-28 notes (NO0013387860). KM250 completion lifted 2Q26 EBITDA to $152.4m (+48% YoY)"
+        }
+      ]
+    },
+    {
+      "id": "tco",
+      "name": "Tengizchevroil (TCO)",
+      "ticker": "TENGIZ",
+      "sector": "Energy",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ae-a1d7-c468db6ff7f7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.44,
+          "period": "2025A",
+          "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+          "explanation": "Conservative 2025A net leverage of 0.44x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "cov_strong_cushion",
+          "category": "coverage",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Robust Interest Coverage Cushion",
+          "metric_label": "Interest Coverage (x)",
+          "metric_value": 17.59,
+          "period": "2025A",
+          "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+          "explanation": "Strong 2025A EBITDA interest coverage of 17.59x provides a wide buffer over debt-service obligations."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-15)",
+          "explanation": "TCO ramped its $48bn+ FGP-WPMP Third-Generation Plant (3GP) in 2025, delivering 39.0m tonnes of crude and $10.6bn in fiscal payments to Kazakhstan ($10.2bn in 9M26). Low lifting costs and Chevron/ExxonMobil/KMG sponsorship provide deep credit protection on the"
         }
       ]
     },
@@ -12768,6 +13212,36 @@
           "period": "LTM_2Q26",
           "source": "Cognitive Credit workbook cognitive-credit-aviasolutions-financials-07-Oct-2026.xlsx, sheet 'Rolling LTM' (€mm, Dec year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_2Q26 free cash flow was -EUR 164.2m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    {
+      "id": "gdz_elek",
+      "name": "GDZ Elektrik",
+      "ticker": "GDZELE",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+      "spread_bp": 470,
+      "ytm": 9.1,
+      "price": 98.2,
+      "notion_id": "3df1d0ad68c681f5b7e6ec2e994a620f",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (TRY M)",
+          "metric_value": -3509.0,
+          "period": "2025A",
+          "source": "GDZ Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+          "explanation": "Reported 2025A free cash flow was -TRY 3,509.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -13228,7 +13702,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-15)",
           "explanation": "AFC is a treaty-backed pan-African infrastructure DFI rated A3 (Moody's) with $14.4bn assets, 194% LCR (>34 months liquidity), and Preferred Creditor Status across 40+ African member states. Active 2025-2026 capital optimization ($500m hybrid, $700m ARISE IIP"
         }
       ]
@@ -13880,7 +14354,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-8175-b820-df8c33f99e6b",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -14974,6 +15448,60 @@
       ]
     },
     {
+      "id": "cec_bank",
+      "name": "CEC Bank S.A.",
+      "ticker": "CECBK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81d3-8a19-cc8c0e595f5d",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -20,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 6.4,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "Reported 2025A NPL ratio of 6.40% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.7,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "NPL ratio deteriorated by +1.70pp from 4.70% (2024A) to 6.40% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 4.7,
+          "period": "2025A",
+          "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+          "explanation": "CET1 ratio strengthened by +4.70pp from 21.30% (2024A) to 26.00% (2025A)."
+        }
+      ]
+    },
+    {
       "id": "equity_group",
       "name": "Equity Group Holdings Plc",
       "ticker": "EQTY",
@@ -15070,6 +15598,60 @@
       ]
     },
     {
+      "id": "nama_electricity",
+      "name": "Nama Electricity Distribution (NEDC / Mazoon)",
+      "ticker": "MAZELC",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-81b8-a895-f8f65636c63b",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -20,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 971.2,
+          "period": "2025A",
+          "source": "NEDC FY2025 Note 18, 19 & 35.3 ($1,750m USD Sukuks due Nov-27/Feb-29/Oct-31 + OMR 307.9m term loans + OMR 71.5m ST + OMR 18.7m leases = OMR 1,068.3m / ~$2,778m at 0.3845 OMR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 985.0m versus USD 13.8m cash at 2025A, leaving a USD 971.2m refinancing gap."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.58,
+          "period": "2025A",
+          "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS & 2025 Annual Report (OMR m)",
+          "explanation": "Reported 2025A net leverage stands at 5.58x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (OMR M)",
+          "metric_value": 52.4,
+          "period": "2025A",
+          "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS & 2025 Annual Report (OMR m)",
+          "explanation": "Free cash flow swung from -OMR 14.6m (2024A) to +OMR 37.8m (2025A), turning self-funding for debt reduction."
+        }
+      ]
+    },
+    {
       "id": "nbe",
       "name": "National Bank of Egypt (NBE)",
       "ticker": "NBE",
@@ -15150,66 +15732,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/inte"
-        }
-      ]
-    },
-    {
-      "id": "adm_elek",
-      "name": "ADM Elektrik",
-      "ticker": "ADMELE",
-      "sector": "Utilities",
-      "region": "CEEMEA",
-      "country": "Turkey",
-      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
-      "spread_bp": 485,
-      "ytm": 9.25,
-      "price": 98.0,
-      "notion_id": "3df1d0ad68c6814cb3a1fc47071d72c5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.5,
-          "period": "2025A",
-          "source": "Fitch Ratings ADM Elektrik BB- Assessment & Regulatory Filings (2026), read 26-Nov-26; ADM Elektrik Investor Presentation (admelektrik.com.tr)",
-          "explanation": "Conservative 2025A net leverage of 0.50x provides exceptional financial flexibility and insulation against higher funding costs."
-        }
-      ]
-    },
-    {
-      "id": "gdz_elek",
-      "name": "GDZ Elektrik",
-      "ticker": "GDZELE",
-      "sector": "Utilities",
-      "region": "CEEMEA",
-      "country": "Turkey",
-      "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
-      "spread_bp": 470,
-      "ytm": 9.1,
-      "price": 98.2,
-      "notion_id": "3df1d0ad68c681f5b7e6ec2e994a620f",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -15,
-      "flags": [
-        {
-          "code": "fcf_burn_concern",
-          "category": "fcf",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Free Cash Flow Burn",
-          "metric_label": "FCF (USD M)",
-          "metric_value": -80.0,
-          "period": "2025A",
-          "source": "GDZ Elektrik Regulatory Filings & Fitch BB- Stable Review (Nov-26), read 26-Nov-26",
-          "explanation": "Reported 2025A free cash flow was -USD 80.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -17212,6 +17734,36 @@
       ]
     },
     {
+      "id": "ziraat_katilim",
+      "name": "Ziraat Katılım Bankası A.Ş.",
+      "ticker": "ZIRKTL",
+      "sector": "Banks",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- (Fitch, supported) / Moody's Rated",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4371d0ad-68c6-8113-a606-c7d669de87ba",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 23.66,
+          "period": "2025A",
+          "source": "Ziraat Katılım KAP Audited Consolidated FS (31-Dec-25) & 2025 Annual Report (TRY m)",
+          "explanation": "Strong 2025A total car (%) of 23.66% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
       "id": "kosmos",
       "name": "Kosmos Energy",
       "ticker": "KOS",
@@ -17298,6 +17850,48 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-26)",
           "explanation": "Ittihad delivered H126 revenue of $1.96bn (+16.2% YoY) and Adj EBITDA up 37.4% YoY to $113.9m (IBMM EBITDA +72.9%, CGM +32.2%), compressing net leverage ex-RMI to 2.96x with $286.5m cash and an upsized $540m RCF. Dual upgrades to BB- and the $550m 7.375% Nov-3"
+        }
+      ]
+    },
+    {
+      "id": "adm_elek",
+      "name": "ADM Elektrik",
+      "ticker": "ADMELE",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+      "spread_bp": 485,
+      "ytm": 9.25,
+      "price": 98.0,
+      "notion_id": "3df1d0ad68c6814cb3a1fc47071d72c5",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.44,
+          "period": "LTM_1H26",
+          "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; LTM Jun-26 real TRY m)",
+          "explanation": "Net leverage expanded by +1.44x from 1.23x (2025A) to 2.67x (LTM_1H26), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (TRY M)",
+          "metric_value": 4421.0,
+          "period": "2025A",
+          "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+          "explanation": "Generated TRY 4,421.0m of positive free cash flow in 2025A (55% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -17708,7 +18302,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-81ff-93bd-f074560570a4",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -18620,7 +19214,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-812a-9bd7-ff0912a85031",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -18830,7 +19424,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4361d0ad-68c6-818a-a54a-d9f691e39962",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -19020,36 +19614,6 @@
           "period": "9M26",
           "source": "TBC Bank Group Q3/9M 2026 Results (06-Nov-26, LSE RNS), read 21-Nov-26",
           "explanation": "Return on equity of 23.4% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
-        }
-      ]
-    },
-    {
-      "id": "tco",
-      "name": "Tengizchevroil (TCO)",
-      "ticker": "TENGIZ",
-      "sector": "Energy",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ae-a1d7-c468db6ff7f7",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "2025A",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "TCO ramped its $48bn+ FGP-WPMP Third-Generation Plant (3GP) in 2025, delivering 39.0m tonnes of crude and $10.6bn in fiscal payments to Kazakhstan ($10.2bn in 9M26). Low lifting costs and Chevron/ExxonMobil/KMG sponsorship provide deep credit protection on the"
         }
       ]
     },

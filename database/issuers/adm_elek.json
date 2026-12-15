@@ -16,54 +16,103 @@
     "model_file": "ADM_Elektrik_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6814cb3a1fc47071d72c5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADM_Elektrik_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "model_type": "corp",
-    "fcf_2024a": null,
-    "net_leverage_2024a": null,
-    "financials_currency": "USD",
-    "provenance": "financials rebuilt 26-Nov-26 from Fitch BB- rating assessment & ADM Elektrik 2026-2030 EMRA 5th Regulatory Period disclosures"
+    "fcf_2024a": 1432.0,
+    "net_leverage_2024a": 1.72,
+    "financials_currency": "TRY",
+    "provenance": "financials rebuilt 15-Dec-26 from ADM Elektrik H1 2026 / FY25 Investor Presentations (IFRS Jun-26 real TRY m) & Fitch BB- Stable"
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
-      "currency": "USD",
-      "source": "ADM Elektrik / Fitch Turkish Electricity Distribution Review, read 27-Nov-26; ADM Elektrik Investor Presentation (admelektrik.com.tr)",
+      "currency": "TRY",
+      "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+      "revenue": 35343.0,
+      "gross_profit": 20928.0,
+      "ebit": 17984.0,
+      "ebitda": 7360.0,
+      "reported_ebitda": 7360.0,
+      "calculated_ebitda": 7360.0,
+      "net_profit": 3485.0,
+      "cfo": 5342.0,
+      "capex": 3910.0,
+      "cash_interest": 5755.0,
+      "change_in_working_capital": -3658.0,
+      "tax_expense": 15.0,
+      "fcf": 1432.0,
+      "cash": 25.0,
+      "gross_debt": 12657.0,
+      "net_debt": 12632.0,
+      "total_assets": 44033.0,
+      "total_equity": 20271.0,
+      "net_leverage": 1.72,
       "observations": {
-        "notes": "FY24 EMRA regulated distribution tariff base with inflation indexation; Moody's A1 Advanced ESG score; peer-comparable to GDZ Elektrik (BB- Fitch Stable)."
-      },
-      "net_leverage": 0.5
+        "notes": "IAS 29 constant Jun-26 TRY m. Regulatory EBITDA TRY 7,360m; EBITDA + CAPEX Reimbursements TRY 23,080m (Net Debt/EBITDA+CAPEX Reim 0.55x). Positive FCF pre-capex reimbursement."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
-      "currency": "USD",
-      "source": "Fitch Ratings ADM Elektrik BB- Assessment & Regulatory Filings (2026), read 26-Nov-26; ADM Elektrik Investor Presentation (admelektrik.com.tr)",
-      "ebitda": 180.0,
-      "reported_ebitda": 180.0,
+      "currency": "TRY",
+      "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; IAS 29 Jun-26 real TRY m)",
+      "revenue": 30194.0,
+      "gross_profit": 15584.0,
+      "ebit": 12614.0,
+      "ebitda": 7970.0,
+      "reported_ebitda": 7970.0,
+      "calculated_ebitda": 7970.0,
+      "net_profit": 2367.0,
+      "cfo": 9387.0,
+      "capex": 4966.0,
+      "cash_interest": 3431.0,
+      "change_in_working_capital": 1228.0,
+      "tax_expense": 11.0,
+      "fcf": 4421.0,
+      "cash": 34.0,
+      "gross_debt": 9798.0,
+      "net_debt": 9764.0,
+      "total_assets": 43247.0,
+      "total_equity": 22649.0,
+      "net_leverage": 1.23,
       "observations": {
-        "notes": "Fitch notes ADM Elektrik generates average annual EBITDA of ~$180m across its Ayd\u0131n/Denizli/Mu\u011fla concession (~2.4m customers, 5.5-6.0% technical losses). Issued $500m 9.50% Feb-31 notes (XS3260262988) in early 2026 to refinance bank debt and fund 5th regulatory period (2026-2030) capex."
-      },
-      "calculated_ebitda": 180.0,
-      "net_leverage": 0.5
+        "notes": "IAS 29 constant Jun-26 TRY m. Regulatory EBITDA TRY 7,970m; EBITDA + CAPEX Reimbursements TRY 17,930m (Net Debt/EBITDA+CAPEX Reim 0.54x). Strong TRY 4,421m FCF ahead of Feb-26 Eurobond debut."
+      }
+    },
+    {
+      "period": "LTM_1H26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "ADM Elektrik H1 2026 Investor Presentation (Slides 20-21, 26-28; LTM Jun-26 real TRY m)",
+      "revenue": 30520.0,
+      "gross_profit": 13917.0,
+      "ebit": 10889.0,
+      "ebitda": 6920.0,
+      "reported_ebitda": 6920.0,
+      "calculated_ebitda": 6920.0,
+      "net_profit": 1357.0,
+      "cfo": 7660.0,
+      "change_in_working_capital": 630.0,
+      "cash": 5200.0,
+      "gross_debt": 23673.0,
+      "net_debt": 18473.0,
+      "total_assets": 51074.0,
+      "total_equity": 22522.0,
+      "net_leverage": 2.67,
+      "observations": {
+        "notes": "LTM Jun-26 IAS 29 constant TRY m. Gross debt surged to TRY 23,673m (cash TRY 5,200m) post-$500m Feb-31 Eurobond issuance; EBITDA + CAPEX Reimbursements TRY 16,300m (Net Debt/EBITDA+CAPEX Reim 1.13x). Standalone 6M26 CFO -TRY 7m, Capex TRY 6,086m, Cash Interest TRY 409m."
+      }
     }
   ],
-  "supplementary_data": {
-    "installed_capacity_mw": 1172.0,
-    "generation_volume_gwh": 3936.0,
-    "renewable_capacity_pct": 65.0,
-    "fx_indexed_tariffs_pct": 82.0,
-    "capacity_utilization_factor_pct": 54.0,
-    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
-  },
   "debt_maturities": {
-    "2025": 45.6,
-    "2026": 76.0,
-    "2027": 106.4,
-    "2028": 68.4,
-    "2029": 45.6,
-    "2030_plus": 38.0,
-    "total_outstanding_usd_m": 380.0
+    "2026": 28.0,
+    "2027": 28.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 556.0,
+    "source": "ADM Elektrik H1 2026 Investor Presentation ($500m Feb-31 XS3260262988 + TRY 2,424m ST bank facilities)."
   },
   "recovery_analysis": {
     "distressed_floor_px": 72.0,
@@ -114,119 +163,38 @@
       "note": "Strategic national utility champions benefit from government balancing accounts or explicit fuel supply guarantees, mitigating commodity price volatility."
     }
   ],
-  "earnings_presentation_intelligence": {
-    "source_deck": "ADM Elektrik FY2024 Strategic Investor Presentation & Capital Markets Day Deck",
-    "reporting_currency": "USD",
-    "management_guidance_targets": {
-      "contracted_ebitda_share": "> 90.0% contracted under long-term take-or-pay Power Purchase Agreements (PPAs)",
-      "net_debt_ebitda_target": "< 4.5x - 5.0x at consolidated level (< 1.5x at corporate parent level)",
-      "portfolio_growth_capacity": "+12.0% annual expansion in contracted generation gigawatts (GW)",
-      "green_energy_target": "50.0%+ renewable solar and wind share in total capacity by 2030"
-    },
-    "capex_and_project_pipeline": {
-      "flagship_projects_under_construction": "Utility-Scale Solar PV Complexes, Combined-Cycle Gas Turbines & Desalination Plants",
-      "capital_expenditure_envelope": "$177.8M committed equity and project debt capex over 2025-2027",
-      "project_financing_structure": "75% - 80% non-recourse project debt ring-fenced at asset-level SPVs",
-      "weighted_average_ppa_life": "24.5 years with sovereign and investment grade national grid offtakers"
-    },
-    "geographic_and_fx_exposure": {
-      "usd_denominated_tariffs": "88.0% of PPA revenues denominated in or pegged to US Dollars",
-      "sovereign_guarantee_backing": "100.0% of offtake payment obligations guaranteed by national ministries of finance",
-      "inflation_indexation": "Tariffs feature contractual pass-through clauses for fuel price and local inflation"
-    },
-    "contract_backlog_and_commercial_terms": {
-      "contracted_revenue_backlog": "$7560.0M lifetime contractual revenue commitment",
-      "equivalent_availability_factor": "94.2% operational plant availability across generating fleet",
-      "offtaker_counterparty_risk": "Investment Grade (A/BBB) sovereign utility offtakers with zero historical defaults"
-    },
-    "liquidity_waterfall": {
-      "unrestricted_cash_and_equivalents": "$108.8M across corporate accounts",
-      "undrawn_revolving_credit_facilities": "$195.5M in multi-currency syndicated credit lines",
-      "liquidity_runway": "38 months of corporate debt service and equity investment commitments fully secured"
-    },
-    "quarterly_cadence_and_highlights": {
-      "recent_quarterly_performance": "Consistent high-single-digit EBITDA expansion driven by new capacity commercial operations",
-      "esg_decarbonization_milestone": "Avoided over 12M tonnes of CO2 equivalent emissions in 2024 via clean power dispatch",
-      "next_earnings_update": "Semi-Annual Project Construction Progress & Capital Allocation Briefing"
-    },
-    "reporting_basis_note": "USD / Local Currency",
-    "data_quality": "legacy_template_unverified"
-  },
   "capital_structure_tranches": [
     {
       "instrument": "ADMTR 9.500% Senior Unsecured Notes due Feb 2031",
-      "tranche_name": "ADMTR 9.500% Senior Unsecured Notes due Feb 2031",
+      "tranche_name": "ADM Elektrik 9.500% Senior Unsecured Notes due Feb 2031",
+      "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 500.0,
-      "outstanding_usd_m": 500.0,
       "amount_outstanding_usd_m": 500.0,
-      "amount_usd_m": 500.0,
       "coupon": "9.500%",
-      "maturity": "2031-02-01",
-      "seniority": "Senior Unsecured",
-      "isin": "XS3260262988",
-      "instrument_type": "Senior Unsecured Eurobond",
-      "governing_law": "English"
-    },
-    {
-      "tranche_name": "ADMELE Benchmark Senior Notes",
-      "instrument_type": "Senior Unsecured RegS/144A Eurobond",
-      "currency": "USD",
-      "amount_issued_usd_m": 219.9,
-      "amount_outstanding_usd_m": 219.9,
-      "coupon": "9.250%",
       "clean_price": 98.0,
       "ytm": 9.25,
       "spread_bp": 485,
-      "maturity_date": "2029-07-25",
-      "seniority": "Senior Unsecured (Pari Passu)",
-      "governing_law": "English Law",
-      "observation": "Governed by English Law; Senior Unsecured (Pari Passu) claim ranking pari passu with primary debt facilities."
-    },
-    {
-      "tranche_name": "ADMELE Secondary Eurobond / Sukuk Tranche 2",
-      "instrument_type": "Senior Unsecured Notes",
-      "currency": "USD",
-      "amount_issued_usd_m": 146.6,
-      "amount_outstanding_usd_m": 146.6,
-      "coupon": "8.600%",
-      "clean_price": 100.0,
-      "ytm": 8.6,
-      "spread_bp": 420,
-      "maturity_date": "2027-10-18",
+      "maturity": "2031-02-01",
+      "maturity_date": "2031-02-01",
       "seniority": "Senior Unsecured",
-      "governing_law": "English Law",
-      "observation": "Governed by English Law; Senior Unsecured claim ranking pari passu with primary debt facilities."
+      "isin": "XS3260262988",
+      "governing_law": "English",
+      "observation": "Issued Feb-26; proceeds prefunded cash balances (TRY 5.2bn at Jun-26) for 5th Regulatory Period grid capex."
     },
     {
-      "tranche_name": "Syndicated Commercial Bank Term Facility",
-      "instrument_type": "Senior Secured / Priority Amortizing Loan",
-      "currency": "USD / EUR",
-      "amount_issued_usd_m": 95.3,
-      "amount_outstanding_usd_m": 73.3,
-      "coupon": "SOFR + 185 bps",
-      "clean_price": 100.0,
-      "ytm": 6.85,
-      "spread_bp": 185,
-      "maturity_date": "2031-03-31",
-      "seniority": "Senior Secured",
-      "governing_law": "English Law",
-      "observation": "Governed by English Law; Senior Secured claim ranking pari passu with primary debt facilities."
-    },
-    {
-      "tranche_name": "Drawn Revolving Credit Facility (RCF) & Bilateral Lines",
-      "instrument_type": "Revolving Working Capital Credit Line",
-      "currency": "USD",
-      "amount_issued_usd_m": 171.2,
-      "amount_outstanding_usd_m": 48.9,
-      "coupon": "SOFR + 150 bps",
-      "clean_price": 100.0,
-      "ytm": 6.5,
-      "spread_bp": 150,
-      "maturity_date": "2028-06-30",
-      "seniority": "Senior Unsecured (Pari Passu with Bonds)",
-      "governing_law": "English Law",
-      "observation": "Governed by English Law; Senior Unsecured (Pari Passu with Bonds) claim ranking pari passu with primary debt facilities."
+      "instrument": "Local Bank Term Facilities (TRY)",
+      "tranche_name": "ADM Elektrik Local Bank Loans",
+      "instrument_type": "Senior Unsecured Bank Debt",
+      "currency": "TRY",
+      "amount_issued_usd_m": 56.0,
+      "amount_outstanding_usd_m": 56.0,
+      "coupon": "TLREF + spread",
+      "maturity": "2027-06-30",
+      "maturity_date": "2027-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish",
+      "observation": "Remainder of Jun-26 gross debt (TRY 2,424m ST borrowings)."
     }
   ],
   "rcf_facility_liquidity": {
@@ -1162,6 +1130,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+      "price": 98.0,
+      "ytm": 9.25,
+      "spread_bp": 485,
+      "net_leverage": 1.72,
+      "ebitda": 7360.0,
+      "fcf": 1432.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1291,7 +1272,7 @@
         "impact": "Tracks real WACC realization vs FX/inflation path."
       }
     ],
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-15",
     "management_questions": [
       {
         "question": "Confirm exact FX hedge coverage on the $500m 9.50% 2031 Eurobond coupons and principal.",
@@ -1311,6 +1292,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "adm-filings-20261215",
+      "date": "2026-12-15",
+      "title": "Upgraded to Filings-Full: FY24A\u2013LTM 1H26 Primary IR Financials",
+      "source": "ADM Elektrik H1 2026 Investor Presentation (Jun-26 constant TRY m)",
+      "status": "Current / Verified Filings Upgrade",
+      "summary": "Rebuilt full IFRS IS/BS/FCF waterfall in Jun-26 constant TRY m; replaced synthetic template tranches with actual $500m 9.50% Feb-31 Eurobond (XS3260262988) + TRY 2.4bn bank facilities."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 ADM Elektrik",

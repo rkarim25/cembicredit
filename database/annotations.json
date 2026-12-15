@@ -1021,6 +1021,20 @@
     "note": "Q326 volume +8.3% YoY (516m unit cases) while TAS 29 EBITDA declined 17.1% YoY to TRY 12.6bn."
   },
   {
+    "issuer_id": "cec_bank",
+    "sector": "Banks",
+    "topic": "H1 2026 Interim Results & MREL",
+    "source": "CEC Bank H1 2026 Condensed FS",
+    "note": "Assets RON 108.4bn, Loans RON 33.9bn, Deposits RON 92.5bn, Profit RON 418.4m (+37.6% YoY), CAR 28.90%, MREL 39.06% (+1,119bps buffer)."
+  },
+  {
+    "issuer_id": "cec_bank",
+    "sector": "Banks",
+    "topic": "Fitch BB+ Upgrade & SNP Curve",
+    "source": "Fitch Ratings / Note 16",
+    "note": "Fitch upgraded IDR to BB+ Stable in 2026; SNP MREL tranches: EUR 281.9m 7.50% Feb-28 (callable Feb-27) & EUR 300m 5.625% Nov-29."
+  },
+  {
     "sector": "Real Estate",
     "topic": "2026 Sukuk Wall Cleared",
     "source": "Cenomi / Fitch 2026",
@@ -1805,6 +1819,20 @@
     "topic": "9M26 Results (0.50x Net Lev, AED 26.7bn EBITDA)",
     "source": "e& ADX Filing (Nov-26)",
     "note": "9M26 rev AED 57.6bn, EBITDA AED 26.7bn (46.4%), NPAT AED 17.2bn, net debt AED 17.7bn (0.50x)."
+  },
+  {
+    "issuer_id": "eximbank_hungary",
+    "sector": "Banks",
+    "topic": "Dec-26 Outlook Stabilization",
+    "source": "Fitch & S&P (Dec-26)",
+    "note": "Both Fitch (BBB) and S&P (BBB-) revised EXIM Hungary Outlook to Stable in Dec-26, aligned with Hungary sovereign."
+  },
+  {
+    "issuer_id": "eximbank_hungary",
+    "sector": "Banks",
+    "topic": "FY25 Audited Capital & Asset Quality",
+    "source": "EXIM Hungary EY-Audited FY25 IFRS FS",
+    "note": "Assets HUF 3,995bn, CAR 36.10%, CET1 33.06%, NPL 4.22%, Net Profit HUF 28.2bn (+95% YoY)."
   },
   {
     "issuer_id": "fab",
@@ -3205,6 +3233,13 @@
     "topic": "FY25 Total Income QAR 4.78bn, EBITDA QAR 3.55bn & Fitch AA-/A+",
     "source": "Nakilat FY25 Audited Financial Statements & Fitch Rating Report, read 28-Nov-26",
     "note": "FY25 total income QAR 4.78bn, EBITDA QAR 3.55bn, net profit QAR 1.69bn; Fitch AA- ($850m Sr Sec 2033) & A+ ($300m Sub 2033)."
+  },
+  {
+    "issuer_id": "nama_electricity",
+    "sector": "Utilities",
+    "topic": "Sep-26 Fitch SCP Upgrade & FY25 FCF Inflection",
+    "source": "NEDC EY-Audited FY25 FS & Fitch (Sep-26)",
+    "note": "Fitch raised SCP to 'bbb-' (BBB- Stable); FY25 Rev OMR 308.5m, EBITDA OMR 188.9m, FCF +OMR 37.8m, Net Debt/Equity 1.44x vs 2.33x covenant."
   },
   {
     "issuer_id": "navoi_mining",
@@ -5001,6 +5036,13 @@
     "topic": "9M26 Assets >TRY 10.1tn & Profit TRY 124.5bn",
     "source": "Ziraat Bank BRSA Release (Nov-26)",
     "note": "First Turkish bank >TRY 10.1tn assets; 9M26 NI TRY 124.5bn, cash loans TRY 5.5tn, NPL 2.0%."
+  },
+  {
+    "issuer_id": "ziraat_katilim",
+    "sector": "Banks",
+    "topic": "9M26 Asset Scale & Nov-26 Sukuk Maturity",
+    "source": "KAP 9M26 & Fitch/Cbonds",
+    "note": "Assets TRY 969.1bn (+29% YTD), YE25 CAR 23.66%; $500m 9.375% Nov-26 senior sukuk matured; 8.25% Dec-34 Tier-2 (XS2954917873) outstanding."
   },
   {
     "issuer_id": "zorlu",

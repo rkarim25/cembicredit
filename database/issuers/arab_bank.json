@@ -219,7 +219,7 @@
   "historical_notes": [
     {
       "date": "2026-12-14",
-      "title": "Arab Bank Plc — Coverage Initiation (FY24/FY25/9M26 & $250m AT1)",
+      "title": "Arab Bank Plc \u2014 Coverage Initiation (FY24/FY25/9M26 & $250m AT1)",
       "source": "Arab Bank IR / Fitch / Moody's",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage: 9M26 assets $81.0bn, loans $42.5bn, deposits $59.3bn, PAT $902m (+10% YoY), CAR 17.4%, 72% LDR, and $250m 8.00% sustainable AT1."
@@ -230,6 +230,19 @@
       "date": "2026-12-14",
       "period_name": "2026-12-14",
       "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
       "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
       "price": null,
       "ytm": null,

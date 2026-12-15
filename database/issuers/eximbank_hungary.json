@@ -1,0 +1,242 @@
+{
+  "metadata": {
+    "id": "eximbank_hungary",
+    "name": "EXIM Hungary (Magyar Export-Import Bank)",
+    "ticker": "MAEXIM",
+    "country": "Hungary",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "MAEXIM 6.125% Dec 2027 ($1,250m) & 4.50% Nov 2031 (EUR 600m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "EXIM_Hungary_Credit_Model.xlsx",
+    "notion_id": "4371d0ad-68c6-81f8-a169-ca730694f7e8",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EXIM_Hungary_Credit_Model.xlsx",
+    "last_updated": "2026-12-15",
+    "model_type": "bank",
+    "financials_currency": "HUF",
+    "provenance": "financials built 15-Dec-26 from EXIM Hungary EY-Audited FY2025 IFRS Consolidated Financial Statements (HUF m) & Fitch/S&P Dec-26 rating actions; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (2024 comparative, HUF m)",
+      "assets": 3967212.0,
+      "loans": 1611783.0,
+      "deposits": 3819.0,
+      "equity": 461377.0,
+      "nii": 55065.0,
+      "net_profit": 14476.0,
+      "car_pct": 24.65,
+      "cet1_pct": 23.37,
+      "npl_pct": 7.26,
+      "roe_pct": 3.14,
+      "observations": {
+        "notes": "Net customer loans HUF 1,611.8bn + interbank export refinancing HUF 1,481.0bn = HUF 3,092.8bn total credit book. Statutory Hungarian State guarantee."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "Hungarian Export-Import Bank Zrt. EY-Audited FY2025 IFRS Consolidated FS (HUF m)",
+      "assets": 3995173.0,
+      "loans": 1794743.0,
+      "deposits": 3192.0,
+      "equity": 496750.0,
+      "nii": 42794.0,
+      "net_profit": 28234.0,
+      "car_pct": 36.1,
+      "cet1_pct": 33.06,
+      "npl_pct": 4.22,
+      "roe_pct": 5.68,
+      "observations": {
+        "notes": "EY-audited FY25: Net profit nearly doubled (+95% YoY) to HUF 28.2bn as Stage 3 NPL ratio dropped sharply from 7.26% to 4.22% and CAR surged +11.45pp to 36.10% (CET1 33.06%). Plus HUF 1,313.2bn interbank export refinancing loans."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "MAEXIM 6.125% Senior Unsecured Notes due Dec 2027",
+      "tranche_name": "EXIM Hungary $1,250m 6.125% Notes due Dec 2027",
+      "instrument_type": "Senior Unsecured State-Guaranteed Eurobond",
+      "currency": "USD",
+      "amount_issued_usd_m": 1250.0,
+      "amount_outstanding_usd_m": 1250.0,
+      "coupon": "6.125%",
+      "maturity": "2027-12-04",
+      "maturity_date": "2027-12-04",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "isin": "XS2618838564",
+      "governing_law": "English",
+      "observation": "Note 18: backed by irrevocable statutory Hungarian State guarantee (Eximbank Act XLII of 1994)."
+    },
+    {
+      "instrument": "MAEXIM 6.000% Senior Unsecured Notes due May 2029",
+      "tranche_name": "EXIM Hungary EUR 1,100m 6.000% Notes due May 2029",
+      "instrument_type": "Senior Unsecured State-Guaranteed Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1188.0,
+      "amount_outstanding_usd_m": 1188.0,
+      "coupon": "6.000%",
+      "maturity": "2029-05-16",
+      "maturity_date": "2029-05-16",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "isin": "XS2719137965",
+      "governing_law": "English",
+      "observation": "EUR 1,100m benchmark Eurobond (FX ~1.08 USD/EUR = ~$1,188m); statutory state guarantee."
+    },
+    {
+      "instrument": "MAEXIM 4.500% Senior Unsecured Notes due Nov 2031",
+      "tranche_name": "EXIM Hungary EUR 600m 4.500% Notes due Nov 2031",
+      "instrument_type": "Senior Unsecured State-Guaranteed Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 648.0,
+      "amount_outstanding_usd_m": 648.0,
+      "coupon": "4.500%",
+      "maturity": "2031-11-26",
+      "maturity_date": "2031-11-26",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "isin": "XS2947186131",
+      "governing_law": "English",
+      "observation": "Note 18 / Cbonds: EUR 600m (initial EUR 500m + tap) state-guaranteed Nov-31 benchmark."
+    },
+    {
+      "instrument": "Domestic HUF & Local Bond Program",
+      "tranche_name": "EXIM Hungary Domestic HUF Bonds",
+      "instrument_type": "Senior Unsecured Domestic Bonds",
+      "currency": "HUF",
+      "amount_issued_usd_m": 3120.0,
+      "amount_outstanding_usd_m": 3120.0,
+      "coupon": "Fixed / BUBOR",
+      "maturity": "2027-06-30",
+      "maturity_date": "2027-06-30",
+      "seniority": "Senior Unsecured (Statutory State Guarantee)",
+      "governing_law": "Hungarian",
+      "observation": "Note 18: ~HUF 1,155.4bn domestic bond portfolio funding Baross Gabor & Demjan Sandor SME export schemes."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 950.0,
+    "2027": 2400.0,
+    "2028": 400.0,
+    "2029": 1188.0,
+    "2030_plus": 1268.0,
+    "total_outstanding_usd_m": 6206.0,
+    "source": "EXIM Hungary EY-Audited FY2025 Note 18 ($1.25bn Dec-27, EUR 1.1bn May-29, EUR 0.6bn Nov-31 + HUF 1.155trn domestic bonds)."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CRR / MNB regulatory minimums; FY25 CET1 33.06% and CAR 36.10% (>2,000 bps headroom).",
+    "state_guarantee": "Direct, unconditional statutory guarantee by Hungary (Act XLII of 1994) capped at annual Budget Act limits (well above outstanding debt).",
+    "risk_transfer": "MEHIB export credit insurance & central-budget state suretyship cover ~76% of top-10 corporate exposures."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Sovereign Budgetary Guarantee, MNB Repo Access & Domestic Bond Program",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 2000.0,
+    "notes": "Wholesale-funded policy bank (HUF 3.2bn minimal deposits); backed by sovereign guarantee, cash/MNB placements, and liquid sovereign/bank securities."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capital & Asset Quality Strengthening",
+      "previous_target": "Maintain CAR >16% and contain NPLs post-pandemic",
+      "management_target": "Deploy Demjan Sandor / Baross Gabor export lending while strengthening CET1",
+      "tracking_status": "Ahead (FY25 CAR jumped to 36.10%, NPL fell from 7.26% to 4.22%)",
+      "source": "EXIM Hungary FY2025 Audited FS"
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-30",
+    "event": "FY2026 Audited Consolidated Financial Statements (Est.)",
+    "source": "EXIM Hungary IR (exim.hu)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    "1. What share of the 2026-2027 domestic HUF bond maturities (~HUF 1.16trn total) will be refinanced via EUR/USD Eurobonds vs HUF domestic tenders?",
+    "2. How is the statutory sovereign guarantee ceiling calibrated in Hungary's 2027 Budget Act relative to expanding USD/EUR and Demjan Sandor lending volumes?",
+    "3. Following the sharp NPL drop to 4.22% in FY25, what Stage 2 migration is visible across Hungarian automotive/industrial exporters?"
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-15",
+    "verdict": {
+      "stance": "Overweight / Sovereign-Guaranteed Policy Bank Proxy (BBB/BBB- Stable, Dec-26)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "EXIM Hungary is a 100% state-owned policy bank enjoying an explicit statutory guarantee from Hungary (BBB/BBB- Stable following Dec-26 outlook revisions back to Stable by both Fitch and S&P). FY25 EY-audited results showed exceptional credit momentum: CAR surged +11.45pp to 36.10%, NPLs nearly halved from 7.26% to 4.22%, and net profit rose +95% YoY to HUF 28.2bn."
+    },
+    "positives": [
+      "100% Hungarian State ownership with explicit statutory guarantee under Act XLII of 1994.",
+      "Fitch (BBB) and S&P (BBB-) both revised Outlooks back to Stable in Dec-26 matching sovereign stabilization.",
+      "Fortress capitalization: FY25 CAR 36.10% (FY24: 24.65%) and CET1 33.06% (FY24: 23.37%).",
+      "Sharp asset-quality improvement: NPL ratio dropped 304 bps to 4.22%; 76% of top-10 corporate exposures carry state suretyship or MEHIB insurance."
+    ],
+    "negatives": [
+      "Wholesale-funded structure (virtually zero retail deposits) creates rollover reliance on Eurobond and domestic markets ahead of Dec-27 $1.25bn maturity.",
+      "Single-name and banking concentration: top-10 exposures represent ~70% of total assets (led by Hungarian State HUF 1.9trn, MBH HUF 334bn, OTP HUF 252bn).",
+      "NII compressed 22% YoY in FY25 (HUF 42.8bn vs HUF 55.1bn) as subsidized policy rates vs market funding costs normalized."
+    ],
+    "background": "Magyar Export-Import Bank Zrt. (EXIM Hungary) is Hungary's official export credit agency operating an integrated model with state insurer MEHIB to finance Hungarian exporters, subsidized SME programs, and interbank export refinancing.",
+    "recent_drivers": [
+      "Dec-26: Both Fitch (BBB) and S&P (BBB-) revised EXIM Hungary's Outlook from Negative back to Stable following the Hungarian sovereign outlook stabilization.",
+      "FY25 EY-Audited Results: Net profit jumped +95% YoY to HUF 28,234m, CET1 rose +969 bps to 33.06%, and NPL ratio dropped to 4.22%."
+    ],
+    "catalysts": [
+      "2026-2027 Eurobond refinancing execution ahead of $1,250m 6.125% Dec-27 maturity.",
+      "Hungary EU RRF fund unlocks supporting Hungarian sovereign spread compression and EXIM curves."
+    ],
+    "management_questions": [
+      "EUR vs USD issuance mix for 2027 refinancing.",
+      "Subsidized rate compensation mechanics under the 2027 State Budget."
+    ]
+  },
+  "annotations": [
+    {
+      "issuer_id": "eximbank_hungary",
+      "sector": "Banks",
+      "topic": "Dec-26 Outlook Stabilization",
+      "source": "Fitch & S&P (Dec-26)",
+      "note": "Both Fitch (BBB) and S&P (BBB-) revised EXIM Hungary Outlook to Stable in Dec-26, aligned with Hungary sovereign."
+    },
+    {
+      "issuer_id": "eximbank_hungary",
+      "sector": "Banks",
+      "topic": "FY25 Audited Capital & Asset Quality",
+      "source": "EXIM Hungary EY-Audited FY25 IFRS FS",
+      "note": "Assets HUF 3,995bn, CAR 36.10%, CET1 33.06%, NPL 4.22%, Net Profit HUF 28.2bn (+95% YoY)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "id": "eximbank-init-20261215",
+      "date": "2026-12-15",
+      "title": "Initial Institutional Model: EXIM Hungary EY-Audited FY24\u2013FY25",
+      "source": "EXIMBANK_IFRS_Consolidated_2025.pdf & Fitch/S&P Dec-26",
+      "status": "Current / Verified Filings-Full",
+      "summary": "Added EXIM Hungary with full EY-audited FY24/FY25 financials, Note 18 Eurobond/HUF bond schedule, and Dec-26 BBB/BBB- Stable outlooks."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

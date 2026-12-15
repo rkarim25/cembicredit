@@ -1,0 +1,249 @@
+{
+  "metadata": {
+    "id": "cec_bank",
+    "name": "CEC Bank S.A.",
+    "ticker": "CECBK",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+    "tier": "BB",
+    "benchmark_bond": "CECRO29E 5.625% Nov 2029 SNP (EUR 300m, XS2948748012)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "CEC_Bank_Credit_Model.xlsx",
+    "notion_id": "4371d0ad-68c6-81d3-8a19-cc8c0e595f5d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEC_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-15",
+    "model_type": "bank",
+    "financials_currency": "RON",
+    "provenance": "financials built 15-Dec-26 from CEC Bank Audited FY25 AR/IP & Unaudited H1 2026 Condensed FS (RON m) + Fitch BB+ Stable; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "CEC Bank FY2025 Annual Report & YE25 Investor Presentation (2024 comparative stand-alone, RON m)",
+      "assets": 99205.3,
+      "loans": 37186.1,
+      "deposits": 85380.8,
+      "equity": 5366.8,
+      "nii": 2113.4,
+      "net_profit": 668.2,
+      "car_pct": 26.6,
+      "cet1_pct": 21.3,
+      "npl_pct": 4.7,
+      "cir_pct": 51.7,
+      "roe_pct": 13.1,
+      "ldr_pct": 45.9,
+      "lcr_pct": 230.5,
+      "observations": {
+        "notes": "State-owned #3/top Romanian universal bank; ultra-liquid balance sheet (45.9% LDR, 230.5% LCR) funded by RON 85.4bn granular retail/public deposits."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "CEC Bank FY2025 Audited Financial Statements & YE25 Investor Presentation (Stand-alone, RON m)",
+      "assets": 107594.9,
+      "loans": 33326.4,
+      "deposits": 92318.9,
+      "equity": 7594.8,
+      "nii": 2516.4,
+      "net_profit": 812.8,
+      "car_pct": 31.2,
+      "cet1_pct": 26.0,
+      "npl_pct": 6.4,
+      "cir_pct": 47.2,
+      "roe_pct": 12.5,
+      "ldr_pct": 38.7,
+      "lcr_pct": 269.2,
+      "observations": {
+        "notes": "NII +19.1% YoY to RON 2,516m, net profit +21.6% to RON 812.8m, CIR improved 450bps to 47.2%. CAR surged to 31.2% (CET1 26.0%) on retained earnings & capital buffer; LDR fell further to 38.7% (LCR 269.2%) with large Romanian sovereign bond book; NPL ticked up to 6.4%."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "RON",
+      "source": "CEC Bank H1 2026 Condensed Consolidated & Stand-Alone FS (pp.4,7,80,90,96, RON m)",
+      "assets": 108443.4,
+      "loans": 33855.3,
+      "deposits": 92461.1,
+      "equity": 7967.7,
+      "nii": 1228.5,
+      "net_profit": 418.4,
+      "car_pct": 28.9,
+      "observations": {
+        "notes": "6M26 stand-alone net profit RON 418.4m (+37.6% YoY vs RON 304.1m in H125), NII RON 1,228.5m, Deposits RON 92.5bn, CAR 28.90%, MREL ratio 39.06% (+1,119 bps above 27.87% requirement). Group assets RON 108,509.9m, Group net profit RON 414.8m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "CECRO28E 7.500% Senior Non-Preferred Notes due Feb 2028",
+      "tranche_name": "CEC Bank EUR 281.9m 7.500% SNP Notes due Feb 2028 (XS2574275280)",
+      "instrument_type": "Senior Non-Preferred (MREL Eligible)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 304.5,
+      "amount_outstanding_usd_m": 304.5,
+      "coupon": "7.500%",
+      "maturity": "2028-02-07",
+      "maturity_date": "2028-02-07",
+      "seniority": "Senior Non-Preferred",
+      "isin": "XS2574275280",
+      "governing_law": "English",
+      "observation": "Note 16 (H126 FS): EUR 281.9m across two fungible 2023 tranches; callable 07-Feb-27 (step-to-float 3M EURIBOR last year); LuxSE & BVB listed."
+    },
+    {
+      "instrument": "CECRO29E 5.625% Senior Non-Preferred Notes due Nov 2029",
+      "tranche_name": "CEC Bank EUR 300m 5.625% SNP Notes due Nov 2029 (XS2948748012)",
+      "instrument_type": "Senior Non-Preferred (MREL Eligible)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "5.625%",
+      "maturity": "2029-11-28",
+      "maturity_date": "2029-11-28",
+      "seniority": "Senior Non-Preferred",
+      "isin": "XS2948748012",
+      "governing_law": "English",
+      "observation": "Note 16 (H126 FS): EUR 300m issued Nov-24; callable 28-Nov-28 before 1yr FRN tail."
+    },
+    {
+      "instrument": "Subordinated Tier-2 Debt & EIB Facilities",
+      "tranche_name": "CEC Bank Subordinated Loans (RON 1,432m)",
+      "instrument_type": "Subordinated Tier-2 / Development Borrowings",
+      "currency": "RON",
+      "amount_issued_usd_m": 310.0,
+      "amount_outstanding_usd_m": 310.0,
+      "coupon": "Fixed / Indexed",
+      "maturity": "2032-12-31",
+      "maturity_date": "2032-12-31",
+      "seniority": "Subordinated",
+      "governing_law": "Romanian",
+      "observation": "H126 BS: Subordinated debt RON 1,432.0m (~$300m+) + bank borrowings RON 39.2m supporting Tier-2 capital."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 8.0,
+    "2027": 0.0,
+    "2028": 304.5,
+    "2029": 324.0,
+    "2030_plus": 302.0,
+    "total_outstanding_usd_m": 938.5,
+    "source": "CEC Bank H1 2026 Note 16 & Liquidity Table: EUR 281.9m Feb-28 SNP, EUR 300m Nov-29 SNP, RON 1,432m >5y Tier-2 subordinated debt."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "BNR SREP + OCR well exceeded: Total CAR 28.90% at 30-Jun-26 (YE25: 31.2%); MREL 39.06% vs 27.87% requirement (+1,119 bps buffer).",
+    "state_support": "100% owned by Romanian Ministry of Finance; upgraded by Fitch to BB+ Stable in 2026.",
+    "liquidity_profile": "38.7% LDR and 269.2% LCR (YE25) provide exceptional deposit funding buffer."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Liquid Sovereign Debt Portfolio & BNR Standing Facilities",
+    "total_committed_capacity_usd_m": 15000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 15000.0,
+    "notes": "H126: Cash & BNR RON 10.1bn + interbank RON 5.4bn + RON 57.5bn debt securities portfolio (overwhelmingly Romanian Government bonds, RON 43.1bn FVOCI + RON 13.0bn AC)."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "MREL Buffer & Profitability",
+      "previous_target": "Meet final 27.87% MREL requirement via EMTN issuances",
+      "management_target": "Sustain >30% MREL compliance while expanding SME/corporate franchise",
+      "tracking_status": "Exceeded (H126 MREL 39.06%, +1,119 bps headroom; H126 profit +37.6% YoY)",
+      "source": "CEC Bank H1 2026 FS Note 10 (p.90)"
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-03-31",
+    "event": "FY2026 Full-Year Results & Audited Financial Statements (Est.)",
+    "source": "CEC Bank IR (cec.ro)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    "1. Will CEC Bank exercise the Feb 2027 call option on the EUR 281.9m 7.50% CECRO28E SNP notes and refinance into lower-spread EUR paper post-Fitch BB+ upgrade?",
+    "2. How is asset quality evolving after the FY25 NPL uptick to 6.4% (especially SME/agricultural exposures) and H126 RON 180.4m provision charge?",
+    "3. How does management assess sovereign-bank nexus risk with ~RON 57bn (~53% of assets) held in debt securities, predominantly Romanian government bonds?"
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-15",
+    "verdict": {
+      "stance": "Overweight / High-Capital State Bank Benefiting from Fitch BB+ Upgrade (CECRO28E / CECRO29E)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% Romanian state-owned CEC Bank combines fortress capital (H126 CAR 28.90%, MREL 39.06% \u2014 >1,100 bps above requirement) and massive retail deposit liquidity (YE25 LDR 38.7%, LCR 269.2%) with surging earnings (FY25 profit +21.6%, H126 +37.6% YoY to RON 418.4m), supporting Fitch's 2026 upgrade to BB+ Stable."
+    },
+    "positives": [
+      "100% Romanian State ownership; Fitch upgraded IDR to BB+ Stable in 2026.",
+      "Exceptional MREL & capital cushion: H126 CAR 28.90%, YE25 CET1 26.0%, H126 MREL 39.06% (+1,119 bps above 27.87% requirement).",
+      "Fortress funding & liquidity: RON 92.5bn customer deposits vs RON 33.9bn net loans (YE25 LDR 38.7%, LCR 269.2%).",
+      "Strong operating momentum: H126 net profit +37.6% YoY (RON 418.4m) on lower impairment charges and sub-50% cost-to-income (47.2% FY25)."
+    ],
+    "negatives": [
+      "Concentrated sovereign nexus (~RON 57.5bn debt securities at H126, >53% of total assets, mainly Romanian Treasuries alongside fiscal deficit overhang).",
+      "Elevated NPL ratio (rose to 6.4% at YE25 from 4.7% in FY24) amid SME/domestic macro slowdown.",
+      "Fitch SNP rating sensitivity / watch on Senior Non-Preferred resolution buffer mechanics."
+    ],
+    "background": "CEC Bank S.A. is Romania's oldest credit institution (est. 1864), 100% owned by the Ministry of Finance, operating the country's largest nationwide branch network (~1,000 branches) funded by granular retail deposits and issuing EUR Senior Non-Preferred EMTNs.",
+    "recent_drivers": [
+      "H1 2026 Condensed FS: Stand-alone net profit rose +37.6% YoY to RON 418.4m, assets reached RON 108.4bn, CAR 28.90%, MREL 39.06%.",
+      "2026 Fitch Rating Action: Upgraded CEC Bank's Long-Term IDR to 'BB+' Stable reflecting improved profitability and state-backed franchise."
+    ],
+    "catalysts": [
+      "Feb-27 first call decision on XS2574275280 (EUR 281.9m 7.50% CECRO28E SNP).",
+      "FY26 full-year NPL trend and Romania fiscal consolidation / EU RRF inflows."
+    ],
+    "management_questions": [
+      "Refinancing plan ahead of Feb-27 call on CECRO28E.",
+      "SME NPL workout trajectory and FVOCI AFS duration sensitivity."
+    ]
+  },
+  "annotations": [
+    {
+      "issuer_id": "cec_bank",
+      "sector": "Banks",
+      "topic": "H1 2026 Interim Results & MREL",
+      "source": "CEC Bank H1 2026 Condensed FS",
+      "note": "Assets RON 108.4bn, Loans RON 33.9bn, Deposits RON 92.5bn, Profit RON 418.4m (+37.6% YoY), CAR 28.90%, MREL 39.06% (+1,119bps buffer)."
+    },
+    {
+      "issuer_id": "cec_bank",
+      "sector": "Banks",
+      "topic": "Fitch BB+ Upgrade & SNP Curve",
+      "source": "Fitch Ratings / Note 16",
+      "note": "Fitch upgraded IDR to BB+ Stable in 2026; SNP MREL tranches: EUR 281.9m 7.50% Feb-28 (callable Feb-27) & EUR 300m 5.625% Nov-29."
+    }
+  ],
+  "historical_notes": [
+    {
+      "id": "cec-init-20261215",
+      "date": "2026-12-15",
+      "title": "Initial Institutional Model: CEC Bank FY24\u2013H126 Primary Filings",
+      "source": "CEC_AR_2025.pdf, CEC_IP_YE25.pdf, CEC_H126_FS.pdf",
+      "status": "Current / Verified Filings-Full",
+      "summary": "Added CEC Bank with FY24A\u2013H126 stand-alone financials, Note 16 EUR SNP tranche data, MREL 39.06%, and Fitch BB+ Stable rating."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

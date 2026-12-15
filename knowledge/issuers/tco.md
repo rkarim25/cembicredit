@@ -4,14 +4,14 @@ _Page created 26-Nov-26 from `database/issuers/tco.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 15-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 Stable (Moody's) / BBB Stable (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 18870.0 |  |  |  |  |  |
-| 2025A | 21990.0 |  |  |  |  |  |
+| 2024A | 8358505.0 | 4925401.0 |  | 3583422.0 | 0.73 | 20.52 |
+| 2025A | 10799781.0 | 6778283.0 |  | 2965148.0 | 0.44 | 17.59 |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=tco) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/tco.json)

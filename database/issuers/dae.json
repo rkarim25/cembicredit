@@ -16,10 +16,12 @@
     "model_file": "Dubai_Aerospace_Enterprise_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c68101a72dc70c15c306d4",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dubai_Aerospace_Enterprise_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-15",
     "model_type": "corp",
     "financials_currency": "USD",
-    "provenance": "financials built 27-Nov-26 from DAE FY24/FY25 Annual Reports & 9M26 Results (post-Macquarie AirFinance acquisition); quotes await [BBG]"
+    "provenance": "financials built 27-Nov-26 from DAE FY24/FY25 Annual Reports & 9M26 Results (post-Macquarie AirFinance acquisition); quotes await [BBG]",
+    "fcf_2024a": -164.3,
+    "net_leverage_2024a": 5.77
   },
   "financials_multi_year": [
     {
@@ -31,7 +33,7 @@
       "ebitda": 1272.7,
       "calculated_ebitda": 1272.7,
       "gross_debt": 7999.7,
-      "cash": 582.1,
+      "cash": 662.0,
       "observations": {
         "notes": "FY24 revenue $1,429.6m, Adjusted EBITDA $1,272.7m, net debt/equity 2.42x, total available liquidity $3.8bn."
       },
@@ -41,7 +43,13 @@
       "cash_interest": 407.2,
       "tax_expense": 54.8,
       "change_in_working_capital": 209.9,
-      "net_debt": 7417.6
+      "net_debt": 7337.7,
+      "ebit": 711.1,
+      "reported_ebitda": 1272.7,
+      "fcf": -164.3,
+      "total_assets": 13033.3,
+      "total_equity": 3068.4,
+      "net_leverage": 5.77
     },
     {
       "period": "2025A",
@@ -50,18 +58,26 @@
       "source": "Dubai Aerospace Enterprise (DAE) Ltd PwC-Audited FY2025 FS (pp.7-9)",
       "revenue": 1725.2,
       "net_profit": 702.2,
-      "net_debt": 9365.9,
+      "net_debt": 9311.5,
       "assets": 16547.7,
       "observations": {
-        "notes": "FY25 revenue $1,725.2m (incl. NAC acquisition), net profit $702.2m, net loans & borrowings $10,227.6m, net debt/equity 2.58x, available liquidity $3.40bn."
+        "notes": "FY25 Results pp.v-ix: Revenue +20.7% to $1,725.2m, Adj EBITDA +25.9% to $1,601.7m (post-$1,867m NAC acquisition), CFO $1,291.8m vs aircraft/PPE capex $2,344.3m -> FCF -$1,052.5m. Net Debt/Equity 2.58x; Unsecured debt 87.8%; 12m LCR 277%."
       },
       "cfo": 1291.8,
       "capex": 2344.3,
       "cash_interest": 469.6,
       "tax_expense": 59.3,
       "change_in_working_capital": -98.8,
-      "cash": 861.7,
-      "gross_debt": 10227.6
+      "cash": 916.1,
+      "gross_debt": 10227.6,
+      "ebit": 922.6,
+      "ebitda": 1601.7,
+      "reported_ebitda": 1601.7,
+      "calculated_ebitda": 1601.7,
+      "fcf": -1052.5,
+      "total_assets": 16547.7,
+      "total_equity": 3635.3,
+      "net_leverage": 5.81
     },
     {
       "period": "9M26",
@@ -110,7 +126,7 @@
     "source": "DAE 9M26 net loans & borrowings $16.75bn (88.3% unsecured); Feb-26 3.75% notes (XS2262220143) matured & repaid."
   },
   "credit_view": {
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-15",
     "verdict": {
       "stance": "Neutral / Top-5 Global Aircraft Lessor Scaling Post-$9bn MAF Deal",
       "target_price": null,
@@ -364,6 +380,19 @@
       "net_leverage": null,
       "ebitda": 1272.7,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.77,
+      "ebitda": 1272.7,
+      "fcf": -164.3,
       "guidance_status": "On Track"
     }
   ],

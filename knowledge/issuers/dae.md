@@ -4,14 +4,14 @@ _Page created 27-Nov-26 from `database/issuers/dae.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 15-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 1429.6 | 1272.7 |  | 7417.6 |  |  |
-| 2025A | 1725.2 |  |  | 9365.9 |  |  |
+| 2024A | 1429.6 | 1272.7 | -164.3 | 7337.7 | 5.77 |  |
+| 2025A | 1725.2 | 1601.7 | -1052.5 | 9311.5 | 5.81 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=dae) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/dae.json)

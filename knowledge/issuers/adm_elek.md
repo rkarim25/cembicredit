@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/adm_elek.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 15-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ADMTR 9.50% Feb 2031 ($500m, XS3260262988): price 98.0, YTM 9.25%, spread 485bp (as of 2026-12-13).
+- ADMTR 9.50% Feb 2031 ($500m, XS3260262988): price 98.0, YTM 9.25%, spread 485bp (as of 2026-12-15).
 - Rating as recorded: BB- Stable (Fitch, early-26) / B2 exp (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  | 0.5 |  |
-| 2025A |  | 180.0 |  |  | 0.5 |  |
+| 2024A | 35343.0 | 7360.0 | 1432.0 | 12632.0 | 1.72 |  |
+| 2025A | 30194.0 | 7970.0 | 4421.0 | 9764.0 | 1.23 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=adm_elek) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/adm_elek.json)

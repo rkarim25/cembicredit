@@ -258,7 +258,7 @@
   "historical_notes": [
     {
       "date": "2026-12-14",
-      "title": "Alior Bank — Coverage Initiation (FY24/FY25/3Q26 IR PDFs & Debut €500m Eurobond)",
+      "title": "Alior Bank \u2014 Coverage Initiation (FY24/FY25/3Q26 IR PDFs & Debut \u20ac500m Eurobond)",
       "source": "Alior Bank IR / Fitch / LuxSE",
       "status": "Current / Verified Intake",
       "summary": "Initiated coverage from downloaded FY25 & 3Q26 presentations: 3Q26 assets PLN 108.3bn, deposits PLN 89.5bn, 9M26 NI PLN 1,243.1m, CET1/TCR 17.45%, NPL 4.97%, MREL 21.76%, and debut EUR 500m 2030 Eurobond (XS3519771912)."
@@ -269,6 +269,19 @@
       "date": "2026-12-14",
       "period_name": "2026-12-14",
       "timestamp": "2026-12-14T05:16:12.680021",
+      "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
       "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
       "price": null,
       "ytm": null,

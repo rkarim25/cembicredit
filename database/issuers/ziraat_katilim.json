@@ -1,0 +1,210 @@
+{
+  "metadata": {
+    "id": "ziraat_katilim",
+    "name": "Ziraat Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+    "ticker": "ZIRKTL",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB- (Fitch, supported) / Moody's Rated",
+    "tier": "B",
+    "benchmark_bond": "ZIRKTL 8.250% Dec 2034 Tier-2 Sukuk (XS2954917873)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ziraat_Katilim_Credit_Model.xlsx",
+    "notion_id": "4371d0ad-68c6-8113-a606-c7d669de87ba",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ziraat_Katilim_Credit_Model.xlsx",
+    "last_updated": "2026-12-15",
+    "model_type": "bank",
+    "financials_currency": "TRY",
+    "provenance": "financials built 15-Dec-26 from Ziraat Kat\u0131l\u0131m KAP Audited Consolidated Financial Statements (FY24/FY25) & 9M26 KAP + 2024/2025 Annual Reports (TRY m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Ziraat Kat\u0131l\u0131m KAP Audited Consolidated FS (31-Dec-24) & 2024 Annual Report (TRY m)",
+      "assets": 510158.3,
+      "loans": 317900.0,
+      "deposits": 357652.7,
+      "equity": 22371.0,
+      "nii": 4136.7,
+      "net_profit": 3452.8,
+      "observations": {
+        "notes": "KAP consolidated FY24: Assets TRY 510.2bn (+33% YoY), cash financing loans TRY 317.9bn (AR), participation funds (deposits) TRY 357.7bn, Net profit TRY 3,452.8m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Ziraat Kat\u0131l\u0131m KAP Audited Consolidated FS (31-Dec-25) & 2025 Annual Report (TRY m)",
+      "assets": 753361.3,
+      "loans": 490700.0,
+      "deposits": 513358.3,
+      "equity": 29159.8,
+      "nii": 16383.6,
+      "net_profit": 5756.2,
+      "car_pct": 23.66,
+      "observations": {
+        "notes": "KAP consolidated FY25: Assets +47.7% YoY to TRY 753.4bn (bank-only AR TRY 768.8bn), cash financing loans +54% YoY to TRY 490.7bn (+ TRY 154.7bn non-cash), participation funds TRY 513.4bn, Net profit share income quadrupled to TRY 16.4bn, Net profit +66.7% to TRY 5,756.2m, CAR strong at 23.66%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Ziraat Kat\u0131l\u0131m KAP Consolidated Financial Statements (30-Sep-26, TRY m)",
+      "assets": 969069.0,
+      "equity": 33120.0,
+      "nii": 15899.0,
+      "net_profit": 3616.0,
+      "observations": {
+        "notes": "9M26 KAP consolidated: Total assets surged +28.6% YTD to TRY 969.1bn (approaching TRY 1trn), 9M26 net profit-share income TRY 15.9bn (nearly matching full-year 2025), 9M26 net profit TRY 3,616m, Equity TRY 33.1bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "ZIRKTL 8.250% Subordinated Tier-2 Sukuk due Dec 2034",
+      "tranche_name": "Ziraat Kat\u0131l\u0131m 8.250% Tier-2 USD Sukuk due Dec 2034 (XS2954917873)",
+      "instrument_type": "Subordinated Tier-2 Sukuk (Wakala/Murabaha)",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "8.250%",
+      "maturity": "2034-12-17",
+      "maturity_date": "2034-12-17",
+      "seniority": "Subordinated Tier-2",
+      "isin": "XS2954917873",
+      "governing_law": "English",
+      "observation": "Long-dated Tier-2 sukuk lifting YE25 Subordinated Debt on KAP balance sheet to TRY 45.9bn and boosting CAR to 23.66%."
+    },
+    {
+      "instrument": "Domestic & Wholesale Murabaha / Lease Certificate Funding",
+      "tranche_name": "Ziraat Kat\u0131l\u0131m Domestic Sukuk & Borrowings (TRY 113.8bn)",
+      "instrument_type": "Senior Unsecured Domestic Sukuk & Bilateral Murabaha",
+      "currency": "TRY",
+      "amount_issued_usd_m": 2650.0,
+      "amount_outstanding_usd_m": 2650.0,
+      "coupon": "TLREF / SOFR + spread",
+      "maturity": "2027-06-30",
+      "maturity_date": "2027-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish",
+      "observation": "KAP YE25 Marketable Securities TRY 90.3bn + Borrowings TRY 23.5bn (debut $500m 9.375% Nov-26 Senior Sukuk XS2699906512 redeemed at maturity in Nov-26)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 1650.0,
+    "2028": 500.0,
+    "2029": 500.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 3150.0,
+    "source": "Ziraat Kat\u0131l\u0131m KAP FY25/9M26 & Sukuk Schedule (post-Nov-26 XS2699906512 $500m maturity; XS2954917873 Tier-2 Dec-34 + TRY domestic sukuk/murabaha lines)."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "BDDK minimum 12% CAR comfortably met at 23.66% (YE25), supported by TRY 45.9bn subordinated instruments.",
+    "state_support": "100% owned by T.C. Ziraat Bankas\u0131 (Turkey's largest state bank, wholly owned by T\u00fcrkiye Wealth Fund)."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Ziraat Group Parent Liquidity, CBRT Participation Reserve Facility & Global Sukuk Program",
+    "total_committed_capacity_usd_m": 2000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 2000.0,
+    "notes": "9M26 asset base TRY 969.1bn supported by TRY 513bn+ participation deposits, CBRT reserves, and Ziraat Bank parent backstop."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet & Participation Market Share Expansion",
+      "previous_target": "Surpass TRY 500bn assets and build international sukuk curve",
+      "management_target": "Scale Islamic/participation financing toward TRY 1trn asset base while defending >20% CAR",
+      "tracking_status": "On Track (9M26 assets reached TRY 969.1bn; YE25 CAR 23.66%; redeemed Nov-26 $500m debut sukuk)",
+      "source": "Ziraat Kat\u0131l\u0131m KAP 9M26 & 2025 AR"
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-02-28",
+    "event": "FY2026 Audited Financial Statements (KAP)",
+    "source": "KAP / Ziraat Kat\u0131l\u0131m IR",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    "1. How did net profit-share margin trend in Q4 2026 following CBRT policy rate dynamics and TRY 513bn+ participation deposit repricing?",
+    "2. Following the Nov-26 redemption of the $500m 9.375% XS2699906512 debut senior sukuk, what is the 2027 international USD sukuk issuance pipeline?",
+    "3. How much of the +90% 2-year asset expansion (TRY 510bn in 2024 to TRY 969bn in Sep-26) is backed by Credit Guarantee Fund (KGF) or state-related borrowers?"
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-15",
+    "verdict": {
+      "stance": "Market Weight / Rapidly Scaling State-Owned Turkish Participation Bank (ZIRKTL 2034 T2)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ziraat Kat\u0131l\u0131m is wholly owned by state flagship T.C. Ziraat Bankas\u0131 (TVF), making state support the core credit anchor. Assets nearly doubled in under two years (TRY 510bn at YE24 to TRY 969bn at Sep-26), YE25 net profit surged +67% to TRY 5.76bn with 23.66% CAR boosted by its 8.25% Dec-34 Tier-2 Sukuk (XS2954917873), and the bank cleanly retired its $500m debut Nov-26 senior sukuk."
+    },
+    "positives": [
+      "100% owned by state flagship T.C. Ziraat Bankas\u0131 A.\u015e. (T\u00fcrkiye Wealth Fund), underpinning very high sovereign/parent support likelihood.",
+      "Strong capitalization post-Tier-2 issuance: YE25 CAR 23.66%, Equity TRY 33.1bn at Sep-26 (+48% vs YE24).",
+      "Explosive core NII & profit growth: FY25 net profit-share income nearly 4x YoY (TRY 16.4bn) and 9M26 NII reached TRY 15.9bn.",
+      "Cleanly navigated Nov-26 maturity of $500m 9.375% debut senior sukuk (XS2699906512)."
+    ],
+    "negatives": [
+      "Breakneck asset expansion (+48% FY25, +29% YTD 9M26 to TRY 969bn) could mask unseasoned corporate/SME credit risk.",
+      "Low core equity-to-assets (~3.4% at Sep-26) increases dependence on Tier-2 sukuk debt (TRY 54.5bn sub-debt at Sep-26) and parent capital injections.",
+      "Exposed to Turkish sovereign ratings, TRY inflation/rate volatility, and participation fund competition."
+    ],
+    "background": "Founded in 2015 as Turkey's first state-owned participation (Islamic) bank, Ziraat Kat\u0131l\u0131m Bankas\u0131 A.\u015e. is a wholly owned subsidiary of Ziraat Bankas\u0131 providing profit-loss participation accounts and Sharia-compliant corporate/retail financing.",
+    "recent_drivers": [
+      "Nov-26 Maturity: Debut $500m 9.375% Senior Sukuk (XS2699906512) matured cleanly.",
+      "9M26 KAP Consolidated FS: Assets hit TRY 969.1bn (+28.6% YTD), 9M26 net profit-share income TRY 15.9bn, net profit TRY 3,616m."
+    ],
+    "catalysts": [
+      "Potential new 2027 benchmark USD senior sukuk issuance post-Nov-26 redemption.",
+      "Turkish disinflation & CBRT easing cycle compressing Turkish bank/participation Tier-2 spreads."
+    ],
+    "management_questions": [
+      "2027 senior USD sukuk issuance plans.",
+      "CET1 vs Tier-2 composition inside 23.66% CAR."
+    ]
+  },
+  "annotations": [
+    {
+      "issuer_id": "ziraat_katilim",
+      "sector": "Banks",
+      "topic": "9M26 Asset Scale & Nov-26 Sukuk Maturity",
+      "source": "KAP 9M26 & Fitch/Cbonds",
+      "note": "Assets TRY 969.1bn (+29% YTD), YE25 CAR 23.66%; $500m 9.375% Nov-26 senior sukuk matured; 8.25% Dec-34 Tier-2 (XS2954917873) outstanding."
+    }
+  ],
+  "historical_notes": [
+    {
+      "id": "zirk-init-20261215",
+      "date": "2026-12-15",
+      "title": "Initial Institutional Model: Ziraat Kat\u0131l\u0131m FY24\u20139M26 KAP & Annual Reports",
+      "source": "kap_3829_ziraat_katilim.html & 2024/2025 Annual Reports",
+      "status": "Current / Verified Filings-Full",
+      "summary": "Added Ziraat Kat\u0131l\u0131m with audited FY24/FY25 + 9M26 KAP consolidated financials, CAR 23.66%, and XS2954917873 Tier-2 Sukuk."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BB- (Fitch, supported) / Moody's Rated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T05:18:06Z",
-  "verified_count": 294,
-  "excluded_count": 12,
+  "generated_at": "2026-12-15T05:30:48Z",
+  "verified_count": 302,
+  "excluded_count": 8,
   "issuers": {
     "abb_az": {
       "verified": true,
@@ -107,16 +107,16 @@
       "audit_passed": true
     },
     "adm_elek": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "ADM_Elektrik_Credit_Model.xlsx",
-      "currency": "USD",
+      "currency": "TRY",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "LTM_1H26"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: revenue=0<2"
+      "audit_passed": true
     },
     "adnoc_dist": {
       "verified": true,
@@ -177,16 +177,15 @@
       "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
     },
     "afc": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "Africa_Finance_Corporation_Credit_Model.xlsx",
       "currency": "USD",
       "periods": [
         "2024A",
         "2025A"
       ],
-      "audit_passed": false,
-      "reason": "Bank filings insufficient for institutional model: loans+deposits=0<1"
+      "audit_passed": true
     },
     "afreximbank": {
       "verified": true,
@@ -901,6 +900,18 @@
       ],
       "audit_passed": true
     },
+    "cec_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CEC_Bank_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "cenomi": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1456,6 +1467,17 @@
       ],
       "audit_passed": true
     },
+    "eximbank_hungary": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "EXIM_Hungary_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "fab": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1572,16 +1594,16 @@
       "audit_passed": true
     },
     "gdz_elek": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "GDZ_Elektrik_Credit_Model.xlsx",
-      "currency": "USD",
+      "currency": "TRY",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "LTM_1H26"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+      "audit_passed": true
     },
     "georgia_capital": {
       "verified": true,
@@ -2418,6 +2440,17 @@
         "2024A",
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "nama_electricity": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Nama_Electricity_Distribution_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A"
       ],
       "audit_passed": true
     },
@@ -3280,16 +3313,15 @@
       "audit_passed": true
     },
     "tco": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "Tengizchevroil_Credit_Model.xlsx",
-      "currency": "USD",
+      "currency": "KZT",
       "periods": [
         "2024A",
         "2025A"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+      "audit_passed": true
     },
     "tdb": {
       "verified": true,
@@ -3637,6 +3669,18 @@
       "verified": true,
       "provenance": "Filings-Full",
       "model_file": "Ziraat_Bank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ziraat_katilim": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ziraat_Katilim_Credit_Model.xlsx",
       "currency": "TRY",
       "periods": [
         "2024A",

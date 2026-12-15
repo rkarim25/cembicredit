@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/gdz_elek.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 15-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- GDZTR 9.00% Oct 2029 ($519m): price 98.2, YTM 9.1%, spread 470bp (as of 2026-12-13).
+- GDZTR 9.00% Oct 2029 ($519m): price 98.2, YTM 9.1%, spread 470bp (as of 2026-12-15).
 - Rating as recorded: BB- Stable (Fitch, Nov-26) / B2 (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A |  |  |  |  | 3.1 |  |
-| 2025A |  |  | -80.0 |  | 3.0 | 3.1 |
+| 2024A | 49004.0 | 10260.0 | -447.0 | 24461.0 | 2.38 |  |
+| 2025A | 39518.0 | 10090.0 | -3509.0 | 26709.0 | 2.65 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=gdz_elek) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/gdz_elek.json)

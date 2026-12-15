@@ -16,11 +16,11 @@
     "model_file": "Gold_Fields_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gold_Fields_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-15",
     "cognitive_credit_id": "goldfields",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/goldfields/description",
     "model_type": "corp",
-    "fcf_2024a": 281.4,
+    "fcf_2024a": 423.6,
     "net_leverage_2024a": 0.85,
     "provenance": "financials rebuilt 25-Nov-26 from Gold Fields FY2025 Audited & Q3 2026 Operational/Financial Updates (Nov-26)",
     "financials_currency": "USD"
@@ -67,7 +67,8 @@
       "net_debt": 1635.4,
       "ebitda": 2847.4,
       "reported_ebitda": 2847.4,
-      "calculated_ebitda": 2847.4
+      "calculated_ebitda": 2847.4,
+      "fcf": 423.6
     }
   ],
   "supplementary_data": {
@@ -1169,6 +1170,19 @@
       "net_leverage": null,
       "ebitda": 2847.4,
       "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": 2847.4,
+      "fcf": 423.6,
       "guidance_status": "Ahead of Target"
     }
   ],

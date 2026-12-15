@@ -16,37 +16,55 @@
     "model_file": "Tengizchevroil_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ae-a1d7-c468db6ff7f7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tengizchevroil_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-15",
     "model_type": "corp",
-    "financials_currency": "USD",
-    "provenance": "financials built 26-Nov-26 from Tengizchevroil 2025/9M26 Operational & Fiscal Disclosures + XS2010030083 Filings; quotes await [BBG]",
+    "financials_currency": "KZT",
+    "provenance": "financials rebuilt 15-Dec-26 from NC KMG FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis IFRS Tengizchevroil LLP, KZT m) & Chevron FY25 Form 10-K Note 7 (USD reconciliation)",
     "fcf_2024a": null,
-    "net_leverage_2024a": null
+    "net_leverage_2024a": 0.73
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
-      "currency": "USD",
-      "source": "Tengizchevroil (TCO) FY24 Operational & Kazakhstan Fiscal Report, read 27-Nov-26; Chevron Corp FY2024 SEC Form 10-K (100%-basis summarized Tengizchevroil LLP financials)",
-      "gross_debt": 750.0,
+      "currency": "KZT",
+      "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+      "revenue": 8358505.0,
+      "ebit": 2309561.0,
+      "ebitda": 4925401.0,
+      "calculated_ebitda": 4925401.0,
+      "net_profit": 1517402.0,
+      "cash": 1142568.0,
+      "gross_debt": 4725990.0,
+      "net_debt": 3583422.0,
+      "total_assets": 28840824.0,
+      "total_equity": 19936117.0,
+      "net_leverage": 0.73,
+      "interest_coverage": 20.52,
       "observations": {
-        "notes": "FY24 pre-3GP steady production and multi-billion fiscal transfers to Kazakhstan; $750m 3.25% Aug-30 secured notes (XS2010030083) sole public Eurobond."
-      },
-      "revenue": 18870.0,
-      "net_profit": 5780.0
+        "notes": "100%-basis IFRS from KMG PwC-audited Note 20: EBIT KZT 2,309,561m (PBT 2,186,528 + FinCost 240,018 - FinInc 116,985) + D&A KZT 2,615,840m = Calc EBITDA KZT 4,925,401m (58.9% margin). Closing FX 525.11 reconciles Cash to $2,175.9m and Gross Debt to $9,000.0m (Chevron 10-K US GAAP Rev $18,872m, Net Income $5,779m)."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
-      "currency": "USD",
-      "source": "Tengizchevroil 2025 Business Results Filing & XS2010030083 Bond Filings, read 26-Nov-26; Chevron Corp FY2025 SEC Form 10-K (100%-basis summarized Tengizchevroil LLP financials)",
-      "gross_debt": 750.0,
+      "currency": "KZT",
+      "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS Note 20 (100%-basis TCO IFRS, KZT m) & Chevron FY25 Form 10-K Note 7",
+      "revenue": 10799781.0,
+      "ebit": 3213879.0,
+      "ebitda": 6778283.0,
+      "calculated_ebitda": 6778283.0,
+      "net_profit": 2062294.0,
+      "cash": 573562.0,
+      "gross_debt": 3538710.0,
+      "net_debt": 2965148.0,
+      "total_assets": 25893467.0,
+      "total_equity": 17249485.0,
+      "net_leverage": 0.44,
+      "interest_coverage": 17.59,
       "observations": {
-        "notes": "FY25 crude oil production reached 39.0m metric tonnes (~311.3m bbls) with 3GP (FGP-WPMP) safely ramped; direct fiscal payments to Kazakhstan hit $10.6bn in FY25 and $10.2bn in 9M26."
-      },
-      "revenue": 21990.0,
-      "net_profit": 2500.0
+        "notes": "100%-basis IFRS from KMG PwC-audited Note 20: 3GP ramp lifted Revenue +29.2% YoY to KZT 10,799.8bn and Calc EBITDA +37.6% to KZT 6,778.3bn (EBIT 3,213,879 + D&A 3,564,404; 62.8% margin). Closing FX 505.53 reconciles Cash to $1,134.6m and Gross Debt to $7,000.0m (deleveraged $2.0bn YoY to 0.44x; Chevron 10-K US GAAP Rev $21,986m, Net Income $2,496m)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -56,28 +74,40 @@
       "instrument_type": "Senior Secured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 750.0,
-      "outstanding_usd_m": 750.0,
       "amount_outstanding_usd_m": 750.0,
-      "amount_usd_m": 750.0,
       "coupon": "3.250%",
       "maturity": "2030-08-15",
       "maturity_date": "2030-08-15",
       "seniority": "Senior Secured",
       "governing_law": "English",
       "isin": "XS2010030083"
+    },
+    {
+      "instrument": "TCO Project & Partner Financing Facilities (Amortizing)",
+      "tranche_name": "TCO Non-Public Secured Project & Bank Debt",
+      "instrument_type": "Senior Secured Loans & Other Notes",
+      "currency": "USD",
+      "amount_issued_usd_m": 6250.0,
+      "amount_outstanding_usd_m": 6250.0,
+      "coupon": "Fixed / SOFR-linked",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Senior Secured",
+      "governing_law": "English / NY",
+      "observation": "Remainder of KMG Note 20 YE25 KZT 3,538.7bn ($7.0bn @ 505.53) total financial debt ($4.0bn current + $2.25bn non-current ex-Aug-30 notes), down $2.0bn vs YE24 $9.0bn."
     }
   ],
   "debt_maturities": {
-    "2026": 0.0,
-    "2027": 0.0,
-    "2028": 0.0,
-    "2029": 0.0,
+    "2026": 4000.0,
+    "2027": 750.0,
+    "2028": 750.0,
+    "2029": 750.0,
     "2030_plus": 750.0,
-    "total_outstanding_usd_m": 750.0,
-    "source": "XS2010030083 $750m 3.25% Aug-30 Senior Secured Notes."
+    "total_outstanding_usd_m": 7000.0,
+    "source": "KMG FY2025 Note 20 YE25 current financial liabilities KZT 2,022,120m ($4,000m) + non-current KZT 1,516,590m ($3,000m incl. $750m XS2010030083 Aug-30)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-15",
     "verdict": {
       "stance": "Overweight / Tier-1 Chevron-Operated Supergiant Oil Field (XS2010030083)",
       "target_price": null,
@@ -338,9 +368,30 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.73,
+      "ebitda": 4925401.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "id": "tco-filings-20261215",
+      "date": "2026-12-15",
+      "title": "Upgraded to Filings-Full: 100%-Basis PwC-Audited IFRS Financials",
+      "source": "KMG FY2025 PwC-Audited Consolidated FS Note 20 & Chevron FY25 Form 10-K Note 7",
+      "status": "Current / Verified Filings Upgrade",
+      "summary": "Upgraded to strict-audited Filings-Full model in KZT m (single-GAAP IFRS basis): FY25 Calc EBITDA KZT 6,778.3bn (62.8% margin), gross debt fell $2.0bn YoY from $9.0bn to $7.0bn (0.44x net leverage)."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 Tengizchevroil (TCO)",

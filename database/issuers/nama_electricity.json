@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "id": "nama_electricity",
+    "name": "Nama Electricity Distribution (NEDC / Mazoon)",
+    "ticker": "MAZELC",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+    "tier": "BBB",
+    "benchmark_bond": "MAZELC 5.250% Oct 2031 Sukuk ($750m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Nama_Electricity_Distribution_Credit_Model.xlsx",
+    "notion_id": "4371d0ad-68c6-81b8-a895-f8f65636c63b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nama_Electricity_Distribution_Credit_Model.xlsx",
+    "last_updated": "2026-12-15",
+    "model_type": "corp",
+    "financials_currency": "OMR",
+    "fcf_2024a": -14.592,
+    "net_leverage_2024a": 5.32,
+    "provenance": "financials built 15-Dec-26 from NEDC EY-Audited FY2025 Financial Statements & Annual Report (OMR m) + Fitch Sep-26 BBB- Stable; quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS (2024 comparative, OMR m)",
+      "revenue": 307.359,
+      "gross_profit": 150.72,
+      "ebit": 99.385,
+      "ebitda": 193.951,
+      "calculated_ebitda": 193.951,
+      "net_profit": 22.222,
+      "cfo": 136.766,
+      "capex": 151.358,
+      "cash_interest": 56.788,
+      "change_in_working_capital": -58.352,
+      "tax_expense": 0.0,
+      "fcf": -14.592,
+      "cash": 44.134,
+      "gross_debt": 1075.617,
+      "net_debt": 1031.483,
+      "total_equity": 720.496,
+      "net_leverage": 5.32,
+      "interest_coverage": 3.42,
+      "observations": {
+        "notes": "EY-audited OMR m (pegged 0.3845 OMR/USD). Calc EBITDA = EBIT OMR 99.385m + D&A OMR 94.566m (PPE 92.493 + ROU 1.499 + Intang 0.574) = OMR 193.951m (63.1% margin). Note 33.2: zero cash taxes paid (OMR 19.963m tax was deferred tax). Term Loan Net Debt/Equity covenant 1.45x (max 2.33x), DSCR 1.55x (min 1.10x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Nama Electricity Distribution Company SAOC EY-Audited FY2025 FS & 2025 Annual Report (OMR m)",
+      "revenue": 308.484,
+      "gross_profit": 143.384,
+      "ebit": 87.865,
+      "ebitda": 188.917,
+      "reported_ebitda": 189.8,
+      "calculated_ebitda": 188.917,
+      "net_profit": 16.208,
+      "cfo": 181.793,
+      "capex": 143.97,
+      "cash_interest": 54.625,
+      "change_in_working_capital": -15.341,
+      "tax_expense": 0.0,
+      "fcf": 37.823,
+      "cash": 13.756,
+      "gross_debt": 1068.305,
+      "net_debt": 1054.549,
+      "total_equity": 740.382,
+      "net_leverage": 5.58,
+      "interest_coverage": 3.46,
+      "observations": {
+        "notes": "EY-audited OMR m. Calc EBITDA = EBIT OMR 87.865m + D&A OMR 101.052m (PPE 98.830 + ROU 1.553 + Intang 0.669) = OMR 188.917m (2025 Annual Report p.63 headlines RO 189.8m EBITDA & RO 2.3bn Total Asset Base). Inflected to +OMR 37.8m FCF (CFO OMR 181.8m vs Capex 144.0m). Covenant Net Debt/Equity 1.44x (max 2.33x), DSCR 1.58x (min 1.10x)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Mazoon Assets 5.200% Ijara Sukuk due Nov 2027",
+      "tranche_name": "Mazoon Assets $500m 5.200% Sukuk due Nov 2027",
+      "instrument_type": "Senior Unsecured Ijara Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.200%",
+      "maturity": "2027-11-08",
+      "maturity_date": "2027-11-08",
+      "seniority": "Senior Unsecured",
+      "isin": "XS1577945824",
+      "governing_law": "English",
+      "observation": "Note 19: RegS/144A 10-yr Sukuk issued via SPV Mazoon Assets Company SAOC (OMR 192.5m equivalent)."
+    },
+    {
+      "instrument": "Mazoon Assets 5.500% Ijara Sukuk due Feb 2029",
+      "tranche_name": "Mazoon Assets $500m 5.500% Sukuk due Feb 2029",
+      "instrument_type": "Senior Unsecured Ijara Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.500%",
+      "maturity": "2029-02-14",
+      "maturity_date": "2029-02-14",
+      "seniority": "Senior Unsecured",
+      "isin": "XS2764876475",
+      "governing_law": "English",
+      "observation": "Note 19b(i): RegS/144A 5-yr LSE-listed Sukuk (OMR 192.5m equivalent)."
+    },
+    {
+      "instrument": "Mazoon Assets 5.250% Ijara Sukuk due Oct 2031",
+      "tranche_name": "Mazoon Assets $750m 5.250% Sukuk due Oct 2031",
+      "instrument_type": "Senior Unsecured Ijara Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 750.0,
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "5.250%",
+      "maturity": "2031-10-09",
+      "maturity_date": "2031-10-09",
+      "seniority": "Senior Unsecured",
+      "isin": "XS2907977131",
+      "governing_law": "English",
+      "observation": "Note 19b(ii): RegS/144A 7-yr LSE-listed Sukuk (OMR 288.75m equivalent)."
+    },
+    {
+      "instrument": "Syndicated & Bilateral Bank Term Loans + Short-Term Debt",
+      "tranche_name": "NEDC Bank Term Loans & ST Facilities (OMR 398m)",
+      "instrument_type": "Senior Unsecured Term & Working Capital Loans",
+      "currency": "USD / OMR",
+      "amount_issued_usd_m": 1035.0,
+      "amount_outstanding_usd_m": 1035.0,
+      "coupon": "Fixed / SOFR + spread",
+      "maturity": "2030-08-30",
+      "maturity_date": "2030-08-30",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "Omani",
+      "observation": "Note 18 & 24/34: Term loans OMR 307.9m (Ahli Bank consortium OMR 172.2m, ABC $100m, OAB $78m, Arab Bank $85m, Bank Muscat OMR 21m, Ahli Islamic OMR 9.9m, QNB OMR 7m maturing 2030) + OMR 71.5m ST borrowings + OMR 18.7m leases."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 335.0,
+    "2027": 650.0,
+    "2028": 150.0,
+    "2029": 650.0,
+    "2030_plus": 1000.0,
+    "total_outstanding_usd_m": 2785.0,
+    "source": "NEDC FY2025 Note 18, 19 & 35.3 ($1,750m USD Sukuks due Nov-27/Feb-29/Oct-31 + OMR 307.9m term loans + OMR 71.5m ST + OMR 18.7m leases = OMR 1,068.3m / ~$2,778m at 0.3845 OMR/USD)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.5,
+    "restructuring_framework": "Oman Commercial & Insolvency Law (Regulated Monopoly Utility under APSR / OIA)",
+    "thesis": "Post-2023 Oman electricity sector consolidation, NEDC holds the regulated distribution monopoly across all Oman except Dhofar (RO 2.3bn asset base, RO 751m pledged Ijara Sukuk asset perimeter). Investment-grade BBB- Stable (Fitch revised Standalone Credit Profile up to 'bbb-' in Sep-26 on stronger 2026-29 PC7 FFO visibility) and Oman Investment Authority ownership anchor near-par recovery."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Term loan Net Debt / Equity <= 2.33x (FY25 actual: 1.44x; FY24: 1.45x; internal gearing ceiling 75% vs FY25 58.8%).",
+    "coverage_covenant": "Term loan DSCR >= 1.10x (FY25 actual: 1.58x; FY24: 1.55x).",
+    "cross_default": "Standard Sukuk SPV purchase undertaking (Mazoon Assets) ranking pari passu with unsecured bank facilities."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bilateral Omani Bank Facilities, Undrawn Bank Muscat/Ahli Tranches & EHC Shareholder Support",
+    "total_committed_capacity_usd_m": 105.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 105.0,
+    "notes": "Year-end FY25 cash OMR 13.8m ($35.8m) plus ~OMR 40m ($104m) undrawn term/revolving headroom across Bank Muscat OMR 50m (OMR 21m drawn), Ahli Islamic OMR 13.75m (OMR 9.87m drawn), QNB OMR 10m (OMR 7m drawn), plus Note 2 EHC/MoF liquidity support; working capital deficit (-OMR 175m) actively managed via short-term refinancing & Nov-27 Sukuk prep."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "PC7 Regulatory Period & Deleveraging",
+      "previous_target": "Integrate consolidated distribution entities post-2023 EHC reorganization",
+      "management_target": "Deliver 2026-2029 PC7 smart-meter/grid capex (~RO 144m/yr) while lowering FFO net leverage",
+      "tracking_status": "On Track (Fitch upgraded SCP to bbb- Sep-26; FCF turned +OMR 37.8m in FY25)",
+      "source": "NEDC FY2025 FS & Fitch Sep-26 Review"
+    }
+  ],
+  "next_earnings_release": {
+    "date": "2027-04-30",
+    "event": "FY2026 Audited Financial Statements",
+    "source": "Nama Electricity Distribution IR (distribution.nama.om)",
+    "status": "Estimated IR Calendar"
+  },
+  "management_questions": [
+    "1. With the $500m 5.20% Nov-27 Ijara Sukuk entering the 12-month window in late 2026 and current liabilities exceeding current assets by OMR 175m at YE25, when does NEDC plan its refinancing Sukuk?",
+    "2. How is APSR resolving the pending RUD units billing dispute with sister supplier Nama Electricity Supply (NESC) flagged in Note 28?",
+    "3. Under Price Control 7 (2026-2029), what is the allowed regulatory WACC and annual capex run-rate after 78.7% smart meter rollout?"
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-15",
+    "verdict": {
+      "stance": "Overweight / Investment-Grade Regulated Oman Monopoly Utility (BBB- Stable / SCP bbb- Sep-26)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "NEDC (issuer of Mazoon Assets Sukuk) operates Oman's consolidated monopoly electricity distribution grid (1.39m accounts, RO 2.3bn assets) under transparent APSR RAB regulation. Fitch raised its Standalone Credit Profile to 'bbb-' in Sep-26 alongside BBB- Stable, supported by an inflection to positive FY25 FCF (+OMR 37.8m), 61% EBITDA margins, and OMR peg/OIA backing ahead of PC7 (2026-2029)."
+    },
+    "positives": [
+      "Strategic monopoly distribution franchise across Oman (ex-Dhofar), 100% indirectly owned by the Sultanate via Oman Investment Authority.",
+      "Sep-26 Fitch SCP upgrade to 'bbb-' (aligned with BBB- Stable IDR) on strong PC7 (2026-2029) FFO visibility and deleveraging trajectory.",
+      "Predictable APSR Maximum Allowed Revenue tariff framework delivering 61.2% EBITDA margin (OMR 188.9m) and turning FCF positive (+OMR 37.8m) in FY25.",
+      "Comfortable covenant headroom (Net Debt/Equity 1.44x vs 2.33x max; DSCR 1.58x vs 1.10x min) and OMR pegged cleanly to USD."
+    ],
+    "negatives": [
+      "Elevated standalone headline net leverage (5.58x FY25; Net Debt OMR 1,054.5m / ~$2.74bn) due to heavy grid capex.",
+      "Auditors note negative net working capital (-OMR 175m at YE25 vs -OMR 252m at YE24) and going-concern reliance on Holding Company support / timely refinancing ahead of Nov-27 $500m Sukuk.",
+      "Pending regulatory settlement with sister supplier NESC over RUD estimated billing reversal."
+    ],
+    "background": "Following the 2023 Oman Electricity Sector Reorganization, NEDC consolidated the distribution networks of MEDC/NESC, MJEC, and RAECO into one national distributor (ex-Dhofar), raising international USD Ijara Sukuk through SPV Mazoon Assets Company SAOC.",
+    "recent_drivers": [
+      "Sep-26: Fitch revised NEDC's Standalone Credit Profile upward to 'bbb-' from 'bb+' and affirmed BBB- Stable on stronger 2026-2029 PC7 projections.",
+      "May-26 Release (FY25 Audited FS): Revenue OMR 308.5m, Calc EBITDA OMR 188.9m, FCF turned +OMR 37.8m (FY24: -OMR 14.6m) despite OMR 144m capex."
+    ],
+    "catalysts": [
+      "Refinancing execution for the $500m 5.20% Nov-27 Mazoon Assets Sukuk.",
+      "Formal APSR resolution of PC7 tariff true-ups and NESC RUD billing receivable."
+    ],
+    "management_questions": [
+      "Timing and size of 2027 Sukuk refinancing vs bilateral Omani term loan capacity.",
+      "PC7 2026-2029 capex moderation vs FCF trajectory."
+    ]
+  },
+  "annotations": [
+    {
+      "issuer_id": "nama_electricity",
+      "sector": "Utilities",
+      "topic": "Sep-26 Fitch SCP Upgrade & FY25 FCF Inflection",
+      "source": "NEDC EY-Audited FY25 FS & Fitch (Sep-26)",
+      "note": "Fitch raised SCP to 'bbb-' (BBB- Stable); FY25 Rev OMR 308.5m, EBITDA OMR 188.9m, FCF +OMR 37.8m, Net Debt/Equity 1.44x vs 2.33x covenant."
+    }
+  ],
+  "historical_notes": [
+    {
+      "id": "nedc-init-20261215",
+      "date": "2026-12-15",
+      "title": "Initial Institutional Model: Nama Electricity Distribution EY-Audited FY24\u2013FY25",
+      "source": "NEDC_FS_2025.pdf & Fitch Sep-26",
+      "status": "Current / Verified Filings-Full",
+      "summary": "Added Nama Electricity Distribution (Mazoon Assets) with full EY-audited FY24/FY25 OMR IFRS IS/BS/FCF waterfall and $1.75bn USD Sukuk schedule."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-15",
+      "period_name": "2026-12-15",
+      "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.32,
+      "ebitda": 193.951,
+      "fcf": -14.592,
+      "guidance_status": "On Track"
+    }
+  ]
+}
