@@ -15,7 +15,7 @@
     "spread_bp": 420,
     "model_file": "Golar_LNG_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-8104-ab60-c609ed22a0d9",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-16",
     "fcf_2024a": -80.0,
     "net_leverage_2024a": null,
     "ebitda_backlog_usd_b": 17.0,
@@ -883,9 +883,29 @@
       "ebitda": 240.5,
       "fcf": -80.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "B+ (S&P)",
+      "price": 99.5,
+      "ytm": 7.85,
+      "spread_bp": 420,
+      "net_leverage": null,
+      "ebitda": 240.5,
+      "fcf": -80.0,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "golar",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-16",
+      "source": "Golar LNG / Argentina Press (Dec-26)",
+      "note": "15-Dec-26 Hilli S&LB & SESA Milestone: Executed amendment to upsize FLNG Hilli sale-and-leaseback to up to $960m (~$500m release in Dec-26), while Southern Energy S.A. (SESA) started subsea pipeline laying in Argentina's San Matias Gulf."
+    },
     {
       "sector": "Energy",
       "topic": "Q326 Transition & $2.27bn Liquidity",
@@ -1113,6 +1133,7 @@
       "ownership_governance": "NASDAQ-listed (GLNG); institutional shareholder base; active senior unsecured & Nordic/US bond issuer."
     },
     "recent_drivers": [
+      "15-Dec-26 Hilli S&LB & SESA Milestone: Executed amendment to upsize FLNG Hilli sale-and-leaseback to up to $960m (~$500m release in Dec-26), while Southern Energy S.A. (SESA) started subsea pipeline laying in Argentina's San Matias Gulf.",
       "18-Nov-26 Q326 Results: Adj. EBITDA $55.8m during Hilli Cameroon-to-Argentina transition; post-Q3 Oct-26 7.5% notes ($487m net), $600m RCF & $472m Hilli S&LB upsize lift total liquidity to ~$2.27bn.",
       "Q3/9M 2026: 9M rev $351.8m, 9M Adj. EBITDA $288.8m (Q3 $55.8m during Hilli repositioning); cash $711m pre-Oct-26 bond.",
       "Oct/Nov-26: Issued $500m 7.50% Dec-2031 unsecured notes, $600m Esperanza RCF, and amended Hilli leaseback to $960m due Jun 2038."
@@ -1129,7 +1150,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Golar LNG Limited."
       }
     ],
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-16",
     "management_questions": [
       {
         "question": "Confirm total parent-level cash vs restricted SPV cash post-Oct-26 $500m bond and Dec-26 Hilli upsize closing.",

@@ -1202,6 +1202,19 @@
       "ebitda": 420.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "RD / D (Selective Default, 2026)",
+      "price": 64.0,
+      "ytm": 19.25,
+      "spread_bp": 1485,
+      "net_leverage": null,
+      "ebitda": 420.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [

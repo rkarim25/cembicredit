@@ -16,7 +16,7 @@
     "model_file": "Nama_Electricity_Distribution_Credit_Model.xlsx",
     "notion_id": "4371d0ad-68c6-81b8-a895-f8f65636c63b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nama_Electricity_Distribution_Credit_Model.xlsx",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "model_type": "corp",
     "financials_currency": "OMR",
     "fcf_2024a": -14.592,
@@ -192,7 +192,7 @@
     "3. Under Price Control 7 (2026-2029), what is the allowed regulatory WACC and annual capex run-rate after 78.7% smart meter rollout?"
   ],
   "credit_view": {
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "verdict": {
       "stance": "Overweight / Investment-Grade Regulated Oman Monopoly Utility (BBB- Stable / SCP bbb- Sep-26)",
       "target_price": null,
@@ -215,15 +215,31 @@
     "background": "Following the 2023 Oman Electricity Sector Reorganization, NEDC consolidated the distribution networks of MEDC/NESC, MJEC, and RAECO into one national distributor (ex-Dhofar), raising international USD Ijara Sukuk through SPV Mazoon Assets Company SAOC.",
     "recent_drivers": [
       "Sep-26: Fitch revised NEDC's Standalone Credit Profile upward to 'bbb-' from 'bb+' and affirmed BBB- Stable on stronger 2026-2029 PC7 projections.",
-      "May-26 Release (FY25 Audited FS): Revenue OMR 308.5m, Calc EBITDA OMR 188.9m, FCF turned +OMR 37.8m (FY24: -OMR 14.6m) despite OMR 144m capex."
+      "May-26 Release (FY25 Audited FS): Revenue OMR 308.5m, Calc EBITDA OMR 188.9m, FCF turned +OMR 37.8m (FY24: -OMR 14.6m) despite OMR 144m capex.",
+      "Liquidity & Debt Structure: EY-audited YE25 gross debt OMR 1,105.7m (OMR 49.4m cash; net debt OMR 1,056.3m) anchored by $1.75bn Mazoon Assets Sukuks (2027/2031/2035) and OMR 407m local Omani bank loans."
     ],
     "catalysts": [
       "Refinancing execution for the $500m 5.20% Nov-27 Mazoon Assets Sukuk.",
-      "Formal APSR resolution of PC7 tariff true-ups and NESC RUD billing receivable."
+      "Formal APSR resolution of PC7 tariff true-ups and NESC RUD billing receivable.",
+      {
+        "date": "2027-04-30",
+        "event": "FY 2026 Audited Standalone Financial Statements & PC7 Year-1 Review",
+        "impact": "Verifies PC7 allowed revenue inflection and working capital reduction."
+      }
     ],
     "management_questions": [
       "Timing and size of 2027 Sukuk refinancing vs bilateral Omani term loan capacity.",
-      "PC7 2026-2029 capex moderation vs FCF trajectory."
+      "PC7 2026-2029 capex moderation vs FCF trajectory.",
+      {
+        "question": "Clarify working capital normalization timeline given auditor note on -OMR 175m negative net working capital at YE25.",
+        "focus_area": "Working Capital",
+        "relevance": "Key liquidity watch item ahead of Nov-27 Sukuk."
+      },
+      {
+        "question": "Confirm progress on settling the NESC RUD estimated billing reversal dispute.",
+        "focus_area": "Regulatory Receivable",
+        "relevance": "Eliminates accounting overhang."
+      }
     ]
   },
   "annotations": [
@@ -250,6 +266,19 @@
       "date": "2026-12-15",
       "period_name": "2026-12-15",
       "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.32,
+      "ebitda": 193.951,
+      "fcf": -14.592,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
       "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
       "price": null,
       "ytm": null,

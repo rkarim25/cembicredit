@@ -4,7 +4,7 @@ _Page created 13-Dec-26 from `database/issuers/millennium_pl.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- (Fitch) / Ba1 Tier 2 (Moody's).
 

@@ -16,10 +16,10 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-16",
     "model_type": "corp",
     "financials_currency": "UAH",
-    "provenance": "financials built 25-Nov-26 from Naftogaz FY2025 Audited Financials & Jul-26 Eurobond Restructuring Notice; quotes await [BBG]",
+    "provenance": "financials rebuilt 16-Dec-26 from Naftogaz FY2024-FY2025 Audited & Unaudited 9M 2026 Condensed Consolidated IFRS FS (UAH m); quotes await [BBG]",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,27 +28,60 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "UAH",
-      "source": "Naftogaz Group FY2024 Audited Consolidated Financial Statements, read 25-Nov-26; Fitch Ratings Naftogaz Credit Update citing FY2024 Audited Consolidated Financial Statements",
+      "source": "Naftogaz Group FY2024 Audited Consolidated Financial Statements (UAH m)",
       "revenue": 256360.0,
-      "net_profit": 37900.0,
-      "observations": {
-        "notes": "FY24 rev UAH 256.36bn, NI UAH 37.9bn."
-      },
-      "gross_debt": 106000.0,
       "gross_profit": 89100.0,
-      "ebit": 51100.0
+      "ebit": 51100.0,
+      "net_profit": 37900.0,
+      "gross_debt": 108497.0,
+      "cash": 80746.0,
+      "net_debt": 27751.0,
+      "observations": {
+        "notes": "FY24 audited rev UAH 256.36bn, GP UAH 89.10bn, EBIT UAH 51.10bn, NI UAH 37.90bn; YE24 bank borrowings + Eurobonds UAH 108,497m (per 9M26 Note 880000.15 reconciliation), beginning 2025 cash UAH 80,746m."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "UAH",
-      "source": "Naftogaz Group FY2025 Audited Consolidated Financial Statements, read 25-Nov-26; Fitch Ratings Naftogaz Credit Update citing FY2025 Audited Consolidated Financial Statements",
+      "source": "Naftogaz Group FY2025 Audited Consolidated FS & 9M 2026 Comparative BS/Note 880000.15 (UAH m)",
       "revenue": 270910.0,
       "net_profit": 5830.0,
+      "cash": 24856.0,
+      "gross_debt": 178041.0,
+      "net_debt": 153185.0,
+      "assets": 744675.0,
+      "equity": 429442.0,
       "observations": {
-        "notes": "FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; restructured UAH 2.9bn domestic loans to 2026-2029."
-      },
-      "gross_debt": 175000.0
+        "notes": "FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; YE25 bank & Eurobond debt UAH 178,041m (excl. UAH 4,069m leases), cash UAH 24,856m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "UAH",
+      "source": "Naftogaz Group Unaudited 9M 2026 Condensed Consolidated Interim IFRS FS (30-Sep-26, UAH m)",
+      "revenue": 261988.0,
+      "gross_profit": 46356.0,
+      "ebit": 18649.0,
+      "da": 25658.0,
+      "calculated_ebitda": 44307.0,
+      "ebitda": 44307.0,
+      "ebitda_margin_pct": 16.9,
+      "net_profit": 1023.0,
+      "cfo": 37735.0,
+      "capex": 32929.0,
+      "cash_interest": 11448.0,
+      "tax_expense": 7551.0,
+      "fcf": 4806.0,
+      "cash": 9998.0,
+      "gross_debt": 185585.0,
+      "net_debt": 175587.0,
+      "assets": 756429.0,
+      "equity": 432548.0,
+      "observations": {
+        "notes": "9M26 IFRS FS: rev UAH 261,988m (+36.3% YoY vs 9M25 UAH 192,170m), EBIT UAH 18,649m + D&A UAH 25,658m = Calc EBITDA UAH 44,307m (16.9% margin). OCF UAH 37,735m (vs -10,231m 9M25) covered capex UAH 32,929m (+UAH 4,806m OCF-Capex FCF). Debt UAH 185,585m (excl. UAH 4,567m leases) post Jul-26 Kondor Eurobond restructuring."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -97,7 +130,7 @@
     "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-16",
     "verdict": {
       "stance": "Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes",
       "target_price": null,
@@ -122,6 +155,7 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
+      "9M 2026 Interim IFRS FS (30-Sep-26): Revenue surged +36.3% YoY to UAH 262.0bn, Calculated Cash EBITDA UAH 44.31bn (16.9% margin), OCF turned +UAH 37.74bn covering UAH 32.93bn capex, while cash stood at UAH 10.00bn against UAH 185.59bn bank/Eurobond debt.",
       "Dec-26 Wartime Gas & Power Resilience: Continued decentralized energy procurement (200MW Ukrenergo tender) and domestic gas storage management into winter 2026/27.",
       "Early Dec-26 Operational Update: Won Ukrenergo open tender to build 200 MW of decentralized generating capacity & demand-side management infrastructure.",
       "Jul-26: Closed \u20ac1.2bn Kondor Finance Eurobond restructuring extending XS2027394233 to Jan-32 and XS2027393938 to Jan-33 at 8.95%.",
@@ -399,6 +433,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -411,6 +458,13 @@
     "thesis": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Upgraded to Full Filings Model \u2014 9M 2026 IFRS Statements Ingested",
+      "source": "Naftogaz 9M 2026 Unaudited Condensed Consolidated IFRS FS",
+      "status": "Archived / Previous Note Run",
+      "summary": "Extracted complete 9M26 P&L, balance sheet, indirect cash flow (D&A UAH 25.66bn, Calc EBITDA UAH 44.31bn, OCF UAH 37.74bn, Capex UAH 32.93bn), and Note 880000.15 post-restructuring debt schedule (EUR 704m Jan-32 & USD 592m Jan-33 at 8.95%, EBRD EUR 500m extended to Jun-29)."
+    },
     {
       "date": "2026-12-06",
       "title": "Dec-26 Ukrenergo 200 MW Generation Tender Win",

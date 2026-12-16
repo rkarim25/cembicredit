@@ -1,10 +1,10 @@
 {
-  "generated_at": "15-Dec-26",
+  "generated_at": "16-Dec-26",
   "summary": {
-    "improving": 160,
-    "deteriorating": 70,
-    "watch": 22,
-    "total_flagged": 252
+    "improving": 162,
+    "deteriorating": 72,
+    "watch": 24,
+    "total_flagged": 258
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -488,7 +488,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -512,7 +512,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -748,6 +748,60 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-12)",
           "explanation": "Agency rating (BB Negative (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    "eesti_energia": {
+      "id": "eesti_energia",
+      "name": "Eesti Energia AS (Enefit)",
+      "ticker": "EESTEN",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -65,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -96.4,
+          "period": "2025A",
+          "source": "Eesti Energia Annual Report 2025 & Q3 2026 Report Comparative Balance Sheet",
+          "explanation": "Reported 2025A free cash flow was -EUR 96.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 21.9,
+          "period": "9M26",
+          "source": "Q3 2026 Report (EUR 1,645.8m gross borrowings & leases at 30-Sep-26 at 1.08 USD/EUR; EUR 107.5m short-term).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 366.1m versus USD 344.2m cash at 9M26, leaving a USD 21.9m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.93,
+          "period": "2025A",
+          "source": "Eesti Energia Annual Report 2025 & Q3 2026 Report Comparative Balance Sheet",
+          "explanation": "Net leverage expanded by +0.93x from 3.02x (2024A) to 3.95x (2025A), eroding debt-service headroom."
         }
       ]
     },
@@ -1466,8 +1520,50 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "EXIM Hungary is a 100% state-owned policy bank enjoying an explicit statutory guarantee from Hungary (BBB/BBB- Stable following Dec-26 outlook revisions back to Stable by both Fitch and S&P). FY25 EY-audited results showed exceptional credit momentum: CAR surg"
+        }
+      ]
+    },
+    "ignitis": {
+      "id": "ignitis",
+      "name": "AB Ignitis grupe",
+      "ticker": "IGN1L",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -50,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -314.1,
+          "period": "2025A",
+          "source": "AB Ignitis grupe Integrated Annual Report 2025 (KPMG-audited Consolidated FS, pp. 342-346)",
+          "explanation": "Reported 2025A free cash flow was -EUR 314.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 630.6,
+          "period": "9M26",
+          "source": "Ignitis AR25 Note 24 maturity schedule adjusted for Oct-26 EUR 300m 2031 EuGB issuance and EUR 173m Jul-27 tender buyback (converted at 1.08 USD/EUR).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 859.0m versus USD 228.4m cash at 9M26, leaving a USD 630.6m refinancing gap."
         }
       ]
     },
@@ -3788,7 +3884,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Bank AlJazira grew 9M26 net profit +15.4% YoY to SAR 1,319.4m as financing rose +14.4% to SAR 123.37bn and NPLs improved below 1% to 0.96% (28 bps CoR). Active capital management—calling its $500m 3.95% AT1 in Jun-26 and issuing fresh Tier 1 sukuk—supports a 1"
         }
       ]
@@ -4072,6 +4168,48 @@
           "period": "2025A",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn"
+        }
+      ]
+    },
+    "boi_nigeria": {
+      "id": "boi_nigeria",
+      "name": "Bank of Industry Limited (BOI)",
+      "ticker": "BOING",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 37.05,
+          "period": "2025A",
+          "source": "Bank of Industry Audited 2025 Annual Report & Accounts (Note 32, Note 45 & Summary, pp. 256-307)",
+          "explanation": "Strong 2025A total car (%) of 37.05% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-16)",
+          "explanation": "Bank of Industry (Fitch B / AAA(nga); Moody's B3) is Nigeria's flagship sovereign-backed industrial DFI (NGN 6.73trn assets) whose EUR 750m 7.50% Feb-27 Eurobond carries an explicit unconditional Federal Government of Nigeria guarantee. Core NII nearly doubled"
         }
       ]
     },
@@ -4582,6 +4720,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "NAC Kazatomprom (Fitch BBB Stable, 75% Samruk-Kazyna) is the world's largest lowest-cost ISR uranium producer, posting FY25 Adj. EBITDA of KZT 1,133bn (~$2.17bn, 62.8% margin) and KZT 144bn net cash (KZT 347bn cash vs KZT 203bn debt). Mid-2026 $100m bond repay"
+        }
+      ]
+    },
+    "kib_kuwait": {
+      "id": "kib_kuwait",
+      "name": "Kuwait International Bank (KIB)",
+      "ticker": "KIB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 21.0,
+          "period": "9M26",
+          "source": "Kuwait International Bank H1 2026 Pillar III & 9M 2026 Boursa Kuwait Release",
+          "explanation": "Strong 9M26 total car (%) of 21.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-16)",
+          "explanation": "Kuwait International Bank (Fitch 'A' Stable) combines strong Kuwaiti sovereign support expectations (Kuwait AA-) with rapid, high-margin Islamic financing expansion (+17% in FY25 to KD 3.32bn) and +30% YoY earnings growth across both FY25 (KD 30.1m) and 9M26 ("
         }
       ]
     },
@@ -7999,6 +8179,48 @@
         }
       ]
     },
+    "qazaqgaz": {
+      "id": "qazaqgaz",
+      "name": "QazaqGaz (KazTransGas)",
+      "ticker": "QAZGAS",
+      "sector": "Infrastructure",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "spread_bp": 190,
+      "ytm": 5.95,
+      "price": 97.2,
+      "notion_id": "3e01d0ad-68c6-81a3-958e-f261c82a5611",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (KZT M)",
+          "metric_value": -256846.0,
+          "period": "2025A",
+          "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (KZT m)",
+          "explanation": "Reported 2025A free cash flow was -KZT 256,846.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.23,
+          "period": "2025A",
+          "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (KZT m)",
+          "explanation": "Conservative 2025A net leverage of 0.23x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
     "maf": {
       "id": "maf",
       "name": "Majid Al Futtaim (MAF)",
@@ -9637,6 +9859,48 @@
         }
       ]
     },
+    "luminor": {
+      "id": "luminor",
+      "name": "Luminor Bank AS",
+      "ticker": "LUMINOR",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.2,
+          "period": "9M26",
+          "source": "Luminor Bank AS 3Q 2026 Interim Report (Nov-26, luminor.ee)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -4.0,
+          "period": "9M26",
+          "source": "Luminor Bank AS 3Q 2026 Interim Report (Nov-26, luminor.ee)",
+          "explanation": "CET1 ratio declined by -4.00pp from 20.20% (2025A) to 16.20% (9M26)."
+        }
+      ]
+    },
     "naftogaz": {
       "id": "naftogaz",
       "name": "Naftogaz of Ukraine",
@@ -9661,8 +9925,8 @@
           "title": "Post-Restructuring / CCC Special Situation",
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -10204,7 +10468,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10240,7 +10504,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -10348,7 +10612,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10384,7 +10648,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -10570,7 +10834,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10594,7 +10858,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -10830,6 +11094,60 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-12)",
           "explanation": "Agency rating (BB Negative (Fitch, Nov-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    {
+      "id": "eesti_energia",
+      "name": "Eesti Energia AS (Enefit)",
+      "ticker": "EESTEN",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -65,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -96.4,
+          "period": "2025A",
+          "source": "Eesti Energia Annual Report 2025 & Q3 2026 Report Comparative Balance Sheet",
+          "explanation": "Reported 2025A free cash flow was -EUR 96.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 21.9,
+          "period": "9M26",
+          "source": "Q3 2026 Report (EUR 1,645.8m gross borrowings & leases at 30-Sep-26 at 1.08 USD/EUR; EUR 107.5m short-term).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 366.1m versus USD 344.2m cash at 9M26, leaving a USD 21.9m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.93,
+          "period": "2025A",
+          "source": "Eesti Energia Annual Report 2025 & Q3 2026 Report Comparative Balance Sheet",
+          "explanation": "Net leverage expanded by +0.93x from 3.02x (2024A) to 3.95x (2025A), eroding debt-service headroom."
         }
       ]
     },
@@ -11548,8 +11866,50 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "EXIM Hungary is a 100% state-owned policy bank enjoying an explicit statutory guarantee from Hungary (BBB/BBB- Stable following Dec-26 outlook revisions back to Stable by both Fitch and S&P). FY25 EY-audited results showed exceptional credit momentum: CAR surg"
+        }
+      ]
+    },
+    {
+      "id": "ignitis",
+      "name": "AB Ignitis grupe",
+      "ticker": "IGN1L",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -50,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -314.1,
+          "period": "2025A",
+          "source": "AB Ignitis grupe Integrated Annual Report 2025 (KPMG-audited Consolidated FS, pp. 342-346)",
+          "explanation": "Reported 2025A free cash flow was -EUR 314.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 630.6,
+          "period": "9M26",
+          "source": "Ignitis AR25 Note 24 maturity schedule adjusted for Oct-26 EUR 300m 2031 EuGB issuance and EUR 173m Jul-27 tender buyback (converted at 1.08 USD/EUR).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 859.0m versus USD 228.4m cash at 9M26, leaving a USD 630.6m refinancing gap."
         }
       ]
     },
@@ -13870,7 +14230,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-16)",
           "explanation": "Bank AlJazira grew 9M26 net profit +15.4% YoY to SAR 1,319.4m as financing rose +14.4% to SAR 123.37bn and NPLs improved below 1% to 0.96% (28 bps CoR). Active capital management—calling its $500m 3.95% AT1 in Jun-26 and issuing fresh Tier 1 sukuk—supports a 1"
         }
       ]
@@ -14154,6 +14514,48 @@
           "period": "2025A",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn"
+        }
+      ]
+    },
+    {
+      "id": "boi_nigeria",
+      "name": "Bank of Industry Limited (BOI)",
+      "ticker": "BOING",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 37.05,
+          "period": "2025A",
+          "source": "Bank of Industry Audited 2025 Annual Report & Accounts (Note 32, Note 45 & Summary, pp. 256-307)",
+          "explanation": "Strong 2025A total car (%) of 37.05% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-16)",
+          "explanation": "Bank of Industry (Fitch B / AAA(nga); Moody's B3) is Nigeria's flagship sovereign-backed industrial DFI (NGN 6.73trn assets) whose EUR 750m 7.50% Feb-27 Eurobond carries an explicit unconditional Federal Government of Nigeria guarantee. Core NII nearly doubled"
         }
       ]
     },
@@ -14664,6 +15066,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "NAC Kazatomprom (Fitch BBB Stable, 75% Samruk-Kazyna) is the world's largest lowest-cost ISR uranium producer, posting FY25 Adj. EBITDA of KZT 1,133bn (~$2.17bn, 62.8% margin) and KZT 144bn net cash (KZT 347bn cash vs KZT 203bn debt). Mid-2026 $100m bond repay"
+        }
+      ]
+    },
+    {
+      "id": "kib_kuwait",
+      "name": "Kuwait International Bank (KIB)",
+      "ticker": "KIB",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 21.0,
+          "period": "9M26",
+          "source": "Kuwait International Bank H1 2026 Pillar III & 9M 2026 Boursa Kuwait Release",
+          "explanation": "Strong 9M26 total car (%) of 21.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-16)",
+          "explanation": "Kuwait International Bank (Fitch 'A' Stable) combines strong Kuwaiti sovereign support expectations (Kuwait AA-) with rapid, high-margin Islamic financing expansion (+17% in FY25 to KD 3.32bn) and +30% YoY earnings growth across both FY25 (KD 30.1m) and 9M26 ("
         }
       ]
     },
@@ -18082,6 +18526,48 @@
       ]
     },
     {
+      "id": "qazaqgaz",
+      "name": "QazaqGaz (KazTransGas)",
+      "ticker": "QAZGAS",
+      "sector": "Infrastructure",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "spread_bp": 190,
+      "ytm": 5.95,
+      "price": 97.2,
+      "notion_id": "3e01d0ad-68c6-81a3-958e-f261c82a5611",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (KZT M)",
+          "metric_value": -256846.0,
+          "period": "2025A",
+          "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (KZT m)",
+          "explanation": "Reported 2025A free cash flow was -KZT 256,846.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.23,
+          "period": "2025A",
+          "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (KZT m)",
+          "explanation": "Conservative 2025A net leverage of 0.23x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
+    {
       "id": "maf",
       "name": "Majid Al Futtaim (MAF)",
       "ticker": "MAF",
@@ -19720,6 +20206,48 @@
       ]
     },
     {
+      "id": "luminor",
+      "name": "Luminor Bank AS",
+      "ticker": "LUMINOR",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.2,
+          "period": "9M26",
+          "source": "Luminor Bank AS 3Q 2026 Interim Report (Nov-26, luminor.ee)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.20% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -4.0,
+          "period": "9M26",
+          "source": "Luminor Bank AS 3Q 2026 Interim Report (Nov-26, luminor.ee)",
+          "explanation": "CET1 ratio declined by -4.00pp from 20.20% (2025A) to 16.20% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "naftogaz",
       "name": "Naftogaz of Ukraine",
       "ticker": "NAFTO",
@@ -19743,8 +20271,8 @@
           "title": "Post-Restructuring / CCC Special Situation",
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-12)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-16)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]

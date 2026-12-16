@@ -1,0 +1,360 @@
+{
+  "metadata": {
+    "id": "ignitis",
+    "name": "AB Ignitis grupe",
+    "ticker": "IGN1L",
+    "country": "Lithuania",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "IGN1L 4.500% Oct 2031 EuGB (EUR 300m, XS3518604056)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "AB_Ignitis_Grupe_Credit_Model.xlsx",
+    "notion_id": "4381d0ad-68c6-81d8-b972-f0286752c182",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AB_Ignitis_Grupe_Credit_Model.xlsx",
+    "last_updated": "2026-12-16",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 16-Dec-26 from Ignitis Group KPMG-Audited Integrated Annual Report 2025 & 9M 2026 Interim Report / Fact Sheet (EUR m); quotes await [BBG]",
+    "net_leverage_2024a": 3.05,
+    "fcf_2024a": -166.7
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "AB Ignitis grupe Integrated Annual Report 2025 (5-Year Summary, KPMG-audited)",
+      "revenue": 2549.1,
+      "ebitda": 484.7,
+      "reported_ebitda": 484.7,
+      "net_debt": 1317.5,
+      "net_leverage": 2.72,
+      "assets": 5244.4,
+      "equity": 2263.4,
+      "observations": {
+        "notes": "FY23 total revenue EUR 2,549.1m, Adjusted EBITDA EUR 484.7m, Net Debt EUR 1,317.5m (2.72x Net Debt/Adj. EBITDA)."
+      }
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "AB Ignitis grupe Integrated Annual Report 2025 (KPMG-audited Consolidated FS, pp. 342-346)",
+      "revenue": 2307.0,
+      "ebitda": 532.7,
+      "reported_ebitda": 527.9,
+      "calculated_ebitda": 532.7,
+      "da": 178.3,
+      "ebit": 350.0,
+      "net_profit": 276.2,
+      "cfo": 661.2,
+      "capex": 773.8,
+      "cash_interest": 46.3,
+      "tax_expense": 7.8,
+      "fcf": -166.7,
+      "cash": 234.5,
+      "gross_debt": 1846.8,
+      "net_debt": 1612.3,
+      "net_leverage": 3.05,
+      "assets": 5706.0,
+      "equity": 2436.8,
+      "observations": {
+        "notes": "FY24 GAAP EBITDA EUR 532.7m (Adj. EBITDA EUR 527.9m), EBIT EUR 350.0m, D&A EUR 178.3m, OCF EUR 661.2m vs capex EUR 773.8m; net debt EUR 1,612.3m (3.05x Adj. EBITDA)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "AB Ignitis grupe Integrated Annual Report 2025 (KPMG-audited Consolidated FS, pp. 342-346)",
+      "revenue": 2497.7,
+      "ebitda": 482.1,
+      "reported_ebitda": 546.1,
+      "calculated_ebitda": 482.1,
+      "da": 219.8,
+      "ebit": 251.4,
+      "net_profit": 163.9,
+      "cfo": 615.1,
+      "capex": 715.0,
+      "cash_interest": 51.7,
+      "tax_expense": 29.5,
+      "fcf": -314.1,
+      "cash": 296.3,
+      "gross_debt": 2208.4,
+      "net_debt": 1912.0,
+      "net_leverage": 3.5,
+      "assets": 6278.9,
+      "equity": 2494.7,
+      "observations": {
+        "notes": "FY25 Adjusted EBITDA rose +3.4% YoY to EUR 546.1m (Green Capacities EUR 291.5m, Networks EUR 263.4m); GAAP EBITDA EUR 482.1m. Heavy green/grid capex EUR 715.0m drove net debt to EUR 1,912.0m (3.50x Adj. EBITDA)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "AB Ignitis grupe 9M 2026 Interim Report & Fact Sheet (10-Nov-26)",
+      "revenue": 2124.2,
+      "ebitda": 448.8,
+      "reported_ebitda": 430.4,
+      "calculated_ebitda": 448.8,
+      "da": 192.1,
+      "ebit": 252.1,
+      "net_profit": 160.8,
+      "cfo": 425.4,
+      "capex": 425.5,
+      "cash_interest": 53.8,
+      "tax_expense": 29.7,
+      "fcf": -34.5,
+      "cash": 228.4,
+      "gross_debt": 2188.9,
+      "net_debt": 1960.6,
+      "net_leverage": 3.43,
+      "assets": 6517.8,
+      "equity": 2646.5,
+      "observations": {
+        "notes": "9M26 Adj. EBITDA EUR 430.4m (+6.2% YoY), GAAP EBITDA EUR 448.8m (+26.6% YoY); FFO EUR 308.5m, reported FCF -EUR 34.5m (narrowed from -EUR 122.6m in 9M25) as capex moderated -18.4% YoY. Net debt EUR 1,960.6m (3.43x LTM Adj. EBITDA)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "IGN1L 2.000% Green Senior Notes due Jul 2027",
+      "tranche_name": "Ignitis EUR 127m 2.000% Green Notes due Jul 2027 (post-Oct-26 tender)",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 137.2,
+      "coupon": "2.000%",
+      "maturity": "2027-07-14",
+      "maturity_date": "2027-07-14",
+      "seniority": "Senior Unsecured",
+      "isin": "XS1646530565",
+      "governing_law": "English",
+      "observation": "EUR 300m original issue; EUR 172.975m bought back via Oct-26 tender offer, leaving EUR 127.025m (~$137m eq) outstanding."
+    },
+    {
+      "instrument": "IGN1L 1.875% Green Senior Notes due Jul 2028",
+      "tranche_name": "Ignitis EUR 300m 1.875% Green Notes due Jul 2028",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "1.875%",
+      "maturity": "2028-07-10",
+      "maturity_date": "2028-07-10",
+      "seniority": "Senior Unsecured",
+      "isin": "XS1853999313",
+      "governing_law": "English"
+    },
+    {
+      "instrument": "IGN1L 2.000% Senior Notes due May 2030",
+      "tranche_name": "Ignitis EUR 300m 2.000% Senior Notes due May 2030",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "2.000%",
+      "maturity": "2030-05-21",
+      "maturity_date": "2030-05-21",
+      "seniority": "Senior Unsecured",
+      "isin": "XS2177349912",
+      "governing_law": "English"
+    },
+    {
+      "instrument": "IGN1L 4.500% European Green Bond due Oct 2031",
+      "tranche_name": "Ignitis EUR 300m 4.500% European Green Bond (EuGB) due Oct 2031",
+      "instrument_type": "Senior Unsecured European Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "4.500%",
+      "maturity": "2031-10-27",
+      "maturity_date": "2031-10-27",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3518604056",
+      "governing_law": "English",
+      "observation": "Inaugural Baltic European Green Bond issued 27-Oct-26; proceeds funded Oct-26 partial buyback of XS1646530565."
+    },
+    {
+      "instrument": "EIB / NIB / Commercial Bank Project & Term Loans",
+      "tranche_name": "Bank Term Loans, Overdrafts & IFRS 16 Leases (EUR 1,191m)",
+      "instrument_type": "Bank Term Loans & Leases",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1286.0,
+      "amount_outstanding_usd_m": 1286.0,
+      "coupon": "Fixed / EURIBOR",
+      "maturity": "2030-12-31",
+      "maturity_date": "2030-12-31",
+      "seniority": "Senior Unsecured / Subsidiary Bank Debt",
+      "governing_law": "Lithuanian / EU"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 239.0,
+    "2027": 620.0,
+    "2028": 480.0,
+    "2029": 180.0,
+    "2030_plus": 845.0,
+    "total_outstanding_usd_m": 2364.0,
+    "source": "Ignitis AR25 Note 24 maturity schedule adjusted for Oct-26 EUR 300m 2031 EuGB issuance and EUR 173m Jul-27 tender buyback (converted at 1.08 USD/EUR)."
+  },
+  "covenant_analysis": {
+    "summary": "S&P BBB+ / Moody's Baa1 rated group maintaining <5.0x Net Debt/Adjusted EBITDA internal financial policy ceiling (actual 3.43x at 9M26); 100% compliant with all bank/EMTN covenants at YE25 & 9M26.",
+    "covenants": [
+      {
+        "covenant": "Net Debt / LTM Adjusted EBITDA Policy",
+        "limit": "<= 5.00x (BBB+ target <= 4.0x)",
+        "actual": "3.43x (30-Sep-26)",
+        "headroom": "1.57x below policy cap"
+      },
+      {
+        "covenant": "Fixed-Rate Debt Policy",
+        "limit": ">= 50% of non-current debt",
+        "actual": "Compliant per AR25 Note 35.1.2",
+        "headroom": "Adequate"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Committed Revolving Credit Facilities & Cash Reserve",
+    "total_committed_capacity_usd_m": 550.0,
+    "drawn_amount_usd_m": 150.0,
+    "undrawn_available_usd_m": 400.0,
+    "cash_and_equivalents_usd_m": 246.7,
+    "total_liquidity_usd_m": 646.7,
+    "maturity_date": "2028-12-31",
+    "notes": "EUR 228.4m unrestricted cash at 30-Sep-26 plus Oct-26 EUR 300m EuGB liquidity buffer & undrawn RCF lines."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
+    "restructuring_framework": "Lithuanian Corporate Restructuring / Insolvency Law",
+    "thesis": "Investment-grade Baltic energy champion (74.99% Republic of Lithuania owned, Moody's Baa1 / S&P BBB+) with ~48% of Adjusted EBITDA from monopoly regulated Lithuanian power distribution (ESO) and growing contracted wind/solar assets. Capex peaking enables FCF inflection toward breakeven."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-16",
+    "verdict": {
+      "stance": "Overweight / High-Grade Baltic Green Utility (Baa1 / BBB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ignitis Group (74.99% Lithuanian sovereign owned; Baa1/BBB+ Stable) combines regulated monopoly power distribution (48% of 9M26 Adj. EBITDA) with an expanding Baltic/Polish renewables portfolio. 9M26 Adjusted EBITDA rose +6.2% YoY to EUR 430.4m while capex declined -18.4% YoY, narrowing FCF burn to -EUR 34.5m and holding Net Debt/Adj. EBITDA steady at 3.43x. The Oct-26 EUR 300m 2031 EuGB proactively termed out 2027 maturities."
+    },
+    "positives": [
+      "74.99% Republic of Lithuania state ownership anchoring Baa1 (Moody's) / BBB+ (S&P) investment-grade ratings.",
+      "Regulated Networks monopoly (EUR 206.4m in 9M26, +7.1% YoY) provides inflation-linked RAB cash flow stability.",
+      "Capex rollover (-18.4% YoY in 9M26 to EUR 432.4m) sharply improved FCF to -EUR 34.5m from -EUR 122.6m in 9M25.",
+      "Proactive Oct-26 liability management: issued EUR 300m 4.50% Oct-31 EuGB and tendered EUR 173m of Jul-27 notes."
+    ],
+    "negatives": [
+      "Negative cumulative FCF during heavy Baltic offshore wind (Curonian Nord) & BESS capex cycle.",
+      "Merchant Nordic/Baltic power price volatility and curtailment risk on uncontracted Green Capacities.",
+      "Net debt rose to EUR 1,960.6m at 30-Sep-26 (vs EUR 1,612.3m at YE24) with rising average interest cost."
+    ],
+    "background": "AB Ignitis grupe is Lithuania's state-controlled integrated energy utility operating the national electricity distribution grid (ESO), contracted renewable wind/solar generation across the Baltics and Poland, flexible reserve capacity (Kruonis PSHP, Elektrenai CCGT), and retail supply.",
+    "recent_drivers": [
+      "10-Nov-26 9M26 Results: Revenue EUR 2,124.2m (+18.1% YoY), Adj. EBITDA EUR 430.4m (+6.2% YoY), Net Debt EUR 1,960.6m (3.43x LTM Adj. EBITDA).",
+      "27-Oct-26 EuGB Debut: Priced EUR 300m 4.500% Oct-31 European Green Bond (XS3518604056) and bought back EUR 172.975m of Jul-27 green notes.",
+      "Inaugural Moody's Rating (Late-26): Assigned Baa1 Stable rating alongside S&P BBB+ Stable affirmation.",
+      "FY25 Audited Results: Adj. EBITDA EUR 546.1m (+3.4% YoY), FFO EUR 410.8m, Net Debt EUR 1,912.0m (3.50x)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY 2026 Audited Full-Year Results & 2027 Adj. EBITDA / Capex Guidance",
+        "impact": "Confirms full-year FCF trajectory and dividend payout discipline."
+      },
+      {
+        "date": "2027-07-14",
+        "event": "Remaining EUR 127m 2.000% Green Bond (XS1646530565) Maturity",
+        "impact": "Easily covered by cash and Oct-26 EuGB prefunding."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Curonian Nord Offshore Wind FID / Capex Phasing Update",
+        "impact": "Determines 2027-2029 leverage ceiling vs 4.0x rating threshold."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027-2028 capex cadence and offshore wind (Curonian Nord) partnership equity dilution plans.",
+        "focus_area": "Capex & Leverage",
+        "relevance": "Key determinant of whether Net Debt/EBITDA peaks below 4.0x."
+      },
+      {
+        "question": "Detail hedged PPA / CfD coverage across 2027-2028 Green Capacities generation volumes.",
+        "focus_area": "Earnings Visibility",
+        "relevance": "Buffers Baltic power price volatility."
+      },
+      {
+        "question": "Outline NERC regulatory WACC reset expectations for Lithuanian Networks RAB in the next cycle.",
+        "focus_area": "Regulated Returns",
+        "relevance": "Networks represents ~48% of group EBITDA."
+      },
+      {
+        "question": "Clarify refinancing plan for remaining EUR 127m Jul-27 notes and EUR 300m Jul-28 green notes.",
+        "focus_area": "Maturity Wall",
+        "relevance": "Maintains >24m liquidity runway."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Debt / Adjusted EBITDA",
+      "management_target": "< 5.0x internal cap (BBB+ / Baa1 discipline ~3.5x-4.0x)",
+      "current_runrate": "3.43x at 30-Sep-26 (down from 3.50x YE25)",
+      "tracking_status": "On Track",
+      "variance_analysis": "Supported by +6.2% YoY 9M26 Adj. EBITDA growth and -18.4% YoY capex moderation.",
+      "last_guided_source": "Ignitis 9M 2026 Interim Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-26",
+    "period": "FY 2026 Audited",
+    "source": "Ignitis Investor Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Initial Institutional Coverage — Ignitis Group (Baa1 / BBB+)",
+      "source": "KPMG-Audited AR 2025 & 9M 2026 Interim Report / Fact Sheet",
+      "status": "Active",
+      "summary": "Built 2023A-9M26 multi-period EUR model from primary KPMG-audited AR25 and 9M26 Fact Sheet Excel, plus Oct-26 EUR 300m EuGB and Jul-27 tender."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ignitis",
+      "section": "Capital Structure",
+      "date": "2026-12-16",
+      "source": "Ignitis 9M26 Report / Nasdaq",
+      "note": "Issued EUR 300m 4.50% Oct-31 EuGB (XS3518604056) on 27-Oct-26 and tendered EUR 173m of Jul-27s (XS1646530565)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.05,
+      "ebitda": 532.7,
+      "fcf": -166.7,
+      "guidance_status": "On Track"
+    }
+  ]
+}

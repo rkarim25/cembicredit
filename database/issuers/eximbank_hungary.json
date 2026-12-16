@@ -16,7 +16,7 @@
     "model_file": "EXIM_Hungary_Credit_Model.xlsx",
     "notion_id": "4371d0ad-68c6-81f8-a169-ca730694f7e8",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EXIM_Hungary_Credit_Model.xlsx",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "model_type": "bank",
     "financials_currency": "HUF",
     "provenance": "financials built 15-Dec-26 from EXIM Hungary EY-Audited FY2025 IFRS Consolidated Financial Statements (HUF m) & Fitch/S&P Dec-26 rating actions; quotes await [BBG]"
@@ -164,7 +164,7 @@
     "3. Following the sharp NPL drop to 4.22% in FY25, what Stage 2 migration is visible across Hungarian automotive/industrial exporters?"
   ],
   "credit_view": {
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-16",
     "verdict": {
       "stance": "Overweight / Sovereign-Guaranteed Policy Bank Proxy (BBB/BBB- Stable, Dec-26)",
       "target_price": null,
@@ -187,15 +187,31 @@
     "background": "Magyar Export-Import Bank Zrt. (EXIM Hungary) is Hungary's official export credit agency operating an integrated model with state insurer MEHIB to finance Hungarian exporters, subsidized SME programs, and interbank export refinancing.",
     "recent_drivers": [
       "Dec-26: Both Fitch (BBB) and S&P (BBB-) revised EXIM Hungary's Outlook from Negative back to Stable following the Hungarian sovereign outlook stabilization.",
-      "FY25 EY-Audited Results: Net profit jumped +95% YoY to HUF 28,234m, CET1 rose +969 bps to 33.06%, and NPL ratio dropped to 4.22%."
+      "FY25 EY-Audited Results: Net profit jumped +95% YoY to HUF 28,234m, CET1 rose +969 bps to 33.06%, and NPL ratio dropped to 4.22%.",
+      "Capital & Liquidity Buffers: YE25 EY-audited equity rose +7.7% to HUF 496.8bn with CAR jumping +11.45pp to 36.10% (CET1 33.06%) against minimal retail deposit base (HUF 3.2bn)."
     ],
     "catalysts": [
       "2026-2027 Eurobond refinancing execution ahead of $1,250m 6.125% Dec-27 maturity.",
-      "Hungary EU RRF fund unlocks supporting Hungarian sovereign spread compression and EXIM curves."
+      "Hungary EU RRF fund unlocks supporting Hungarian sovereign spread compression and EXIM curves.",
+      {
+        "date": "2027-04-30",
+        "event": "FY 2026 EY-Audited IFRS Results & Sovereign Guarantee Confirmation",
+        "impact": "Validates continued NPL compression and state export program demand."
+      }
     ],
     "management_questions": [
       "EUR vs USD issuance mix for 2027 refinancing.",
-      "Subsidized rate compensation mechanics under the 2027 State Budget."
+      "Subsidized rate compensation mechanics under the 2027 State Budget.",
+      {
+        "question": "Confirm timing and currency split (USD vs EUR) for refinancing the $1,250m 6.125% Dec-27 Eurobond.",
+        "focus_area": "Refinancing Wall",
+        "relevance": "Largest single maturity in 2027."
+      },
+      {
+        "question": "Detail NIM recovery outlook in 2027 as MNB keeps policy rate steady at 5.50% (Dec-26) and subsidized programs normalize.",
+        "focus_area": "Profitability",
+        "relevance": "NII fell 22% YoY in FY25."
+      }
     ]
   },
   "annotations": [
@@ -229,6 +245,19 @@
       "date": "2026-12-15",
       "period_name": "2026-12-15",
       "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
       "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
       "price": null,
       "ytm": null,

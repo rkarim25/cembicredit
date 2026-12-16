@@ -16,7 +16,7 @@
     "model_file": "Bank_AlJazira_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-814b-90d0-e10e46a1fe53",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_AlJazira_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-16",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "SAR",
     "provenance": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02; quotes await [BBG]"
@@ -51,15 +51,19 @@
   ],
   "capital_structure_tranches": [
     {
-      "tranche_name": "Bank AlJazira SAR Tier 2 Sukuk due Dec 2031 (SA15EFK0JH39)",
+      "tranche_name": "Bank AlJazira SAR 2.2bn Tier 2 Private Placement Sukuk (Nov-26)",
       "instrument_type": "Tier 2 Subordinated Sukuk",
       "currency": "SAR",
-      "amount_outstanding_usd_m": 533.0,
+      "amount_outstanding_usd_m": 586.7,
       "coupon": "6M SAIBOR + margin",
-      "maturity": "2031-12-08",
+      "maturity": "2036-11-30",
       "seniority": "Subordinated Tier 2",
       "governing_law": "Saudi Arabian Law",
-      "observation": "Dec-26 early call option window alongside domestic Tier 1 sukuk issuance"
+      "observation": "Issued late-Nov-26 to replace prior SAR 2.0bn Tier 2 Sukuk (SA15EFK0JH39), which was called and redeemed in full at 100% par on 08-Dec-26.",
+      "instrument": "BAJ SAR 2.2bn Tier 2 Sukuk (Nov-26)",
+      "amount_issued_usd_m": 586.7,
+      "maturity_date": "2036-11-30",
+      "isin": "Private Placement"
     },
     {
       "tranche_name": "Bank AlJazira Perpetual Additional Tier 1 Sukuk (H1 2026 Issue)",
@@ -101,7 +105,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-16",
     "verdict": {
       "stance": "Overweight / Strong Saudi Islamic Franchise (19.3% CAR, 0.96% NPL, +15.4% PAT)",
       "target_price": null,
@@ -126,6 +130,7 @@
       "ownership_governance": "Listed on Tadawul (1020); regulated by Saudi Central Bank (SAMA)."
     },
     "recent_drivers": [
+      "08-Dec-26 Tier-2 Capital Reset: Redeemed SAR 2.0bn Tier 2 Sukuk (SA15EFK0JH39, due Dec-31) at 100% par on 08-Dec-26 call date following late-Nov-26 SAR 2.2bn T2 private placement.",
       "9M26 Tadawul: PAT SAR 1,319.4m (+15.4% YoY), assets SAR 183.22bn (+12.1%), loans SAR 123.37bn (+14.4%), deposits SAR 129.85bn (+12.6%).",
       "Capital & Asset Quality: 9M26 CAR 19.3%, equity SAR 23.4bn, NPL 0.96%, CoR 28 bps.",
       "Jun-26: Redeemed $500m 3.95% AT1 (XS2358740590) at first call date; Dec-26 call watch on Tier 2 SA15EFK0JH39."
@@ -206,6 +211,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "bank_aljazira",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-16",
+      "source": "Tadawul / Mubasher (Dec-26)",
+      "note": "08-Dec-26 Tier-2 Capital Reset: Redeemed SAR 2.0bn Tier 2 Sukuk (SA15EFK0JH39, due Dec-31) at 100% par on 08-Dec-26 call date following late-Nov-26 SAR 2.2bn T2 private placement."
+    },
     {
       "issuer_id": "bank_aljazira",
       "sector": "Banks",
@@ -297,6 +309,19 @@
       "date": "2026-12-15",
       "period_name": "2026-12-15",
       "timestamp": "2026-12-15T05:32:55.636968",
+      "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
       "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
       "price": null,
       "ytm": null,

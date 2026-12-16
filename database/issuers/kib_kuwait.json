@@ -1,0 +1,257 @@
+{
+  "metadata": {
+    "id": "kib_kuwait",
+    "name": "Kuwait International Bank (KIB)",
+    "ticker": "KIB",
+    "country": "Kuwait",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A Stable (Fitch)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "KIB 6.625% Perp AT1 Sukuk ($300m, XS2768805868) & 2.375% Nov-30 T2 (XS2262982072)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Kuwait_International_Bank_Credit_Model.xlsx",
+    "notion_id": "4381d0ad-68c6-811b-998d-fde227012e64",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kuwait_International_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-16",
+    "model_type": "bank",
+    "financials_currency": "KWD",
+    "provenance": "financials built 16-Dec-26 from KIB Audited FY2025 Financial Statements, H1 2026 Pillar III & 9M 2026 Boursa Kuwait Releases (KWD m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Kuwait International Bank Audited FY2025 Financial Statements (2024 comparative, Boursa Kuwait)",
+      "assets": 3923.0,
+      "loans": 2846.0,
+      "deposits": 2754.0,
+      "equity": 444.0,
+      "revenue": 91.37,
+      "net_profit": 23.08,
+      "ldr_pct": 103.3,
+      "observations": {
+        "notes": "FY24 audited: Assets KD 3,923m, Financing receivables KD 2,846m, Customer deposits KD 2,754m, Equity KD 444m, Total Operating Income KD 91.37m, Net Profit attributable KD 23.08m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Kuwait International Bank Audited FY2025 Financial Statements (Boursa Kuwait / KIB IR)",
+      "assets": 4639.0,
+      "loans": 3319.0,
+      "deposits": 3218.0,
+      "equity": 479.0,
+      "revenue": 101.53,
+      "net_profit": 30.1,
+      "car_pct": 22.08,
+      "ldr_pct": 103.1,
+      "observations": {
+        "notes": "FY25 audited: Assets +18.3% YoY to KD 4,639m, Financing +16.6% to KD 3,319m, Deposits +16.8% to KD 3,218m, Sukuk investments KD 568.9m, Net Profit +30.4% YoY to KD 30.10m, CAR 22.08%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KWD",
+      "source": "Kuwait International Bank H1 2026 Pillar III & 9M 2026 Boursa Kuwait Release",
+      "net_profit": 26.6,
+      "car_pct": 21.0,
+      "tier1_pct": 16.46,
+      "cet1_pct": 13.07,
+      "observations": {
+        "notes": "9M26 Net Profit attributable jumped +30.4% YoY to KD 26.60m (9M25: KD 20.40m). H126 Pillar III regulatory capital: CAR 21.00% (min 12.0%), Tier 1 16.46% (min 11.0%), CET1 13.07% (min 8.5%)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "KIB 2.375% Tier 2 Subordinated Sukuk due Nov 2030",
+      "tranche_name": "KIB Sukuk Ltd $300m 2.375% Tier 2 Sukuk due Nov 2030",
+      "instrument_type": "Subordinated Tier 2 Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "2.375%",
+      "maturity": "2030-11-30",
+      "maturity_date": "2030-11-30",
+      "seniority": "Subordinated Tier 2",
+      "isin": "XS2262982072",
+      "governing_law": "English",
+      "observation": "First Kuwait USD Tier 2 Sukuk; callable 10NC5 window passed Nov-25."
+    },
+    {
+      "instrument": "KIB 6.625% Perpetual AT1 Sukuk (May-24 Issue)",
+      "tranche_name": "KIB Tier 1 Sukuk 2 Ltd $300m 6.625% Perp NC5 AT1 Sukuk",
+      "instrument_type": "Additional Tier 1 Perpetual Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.625%",
+      "maturity": "2099-12-31",
+      "maturity_date": "2099-12-31",
+      "seniority": "Junior Subordinated AT1",
+      "isin": "XS2768805868",
+      "governing_law": "English",
+      "observation": "Issued May-24 to refinance 2019 5.625% AT1; first call May 2029."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 600.0,
+    "total_outstanding_usd_m": 600.0,
+    "source": "KIB international USD Sukuk stack: $300m Tier 2 due Nov-30 (XS2262982072) & $300m Perp AT1 (XS2768805868)."
+  },
+  "covenant_analysis": {
+    "summary": "CBK-regulated Kuwaiti Islamic bank maintaining 21.00% CAR, 16.46% Tier 1, and 13.07% CET1 at H126 (+457 bps CET1 buffer above 8.5% CBK minimum), underpinned by Fitch 'A' IDR (Kuwait AA- sovereign support).",
+    "covenants": [
+      {
+        "covenant": "CBK Total CAR Minimum",
+        "limit": ">= 12.00%",
+        "actual": "21.00% (H126) / 22.08% (YE25)",
+        "headroom": "+900 bps"
+      },
+      {
+        "covenant": "CBK CET1 Minimum",
+        "limit": ">= 8.50%",
+        "actual": "13.07% (H126)",
+        "headroom": "+457 bps"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Kuwaiti Customer Deposit Base & High-Quality Sukuk Book",
+    "total_committed_capacity_usd_m": 10480.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 10480.0,
+    "cash_and_equivalents_usd_m": 1850.0,
+    "total_liquidity_usd_m": 1850.0,
+    "maturity_date": "2030-11-30",
+    "notes": "KD 3,218m (~$10.5bn) customer deposits + KD 568.9m (~$1.85bn) high-quality sukuk liquidity portfolio at YE25."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-16",
+    "verdict": {
+      "stance": "Overweight / High-Growth Kuwaiti Islamic Bank With Sovereign Anchor (Fitch A)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Kuwait International Bank (Fitch 'A' Stable) combines strong Kuwaiti sovereign support expectations (Kuwait AA-) with rapid, high-margin Islamic financing expansion (+17% in FY25 to KD 3.32bn) and +30% YoY earnings growth across both FY25 (KD 30.1m) and 9M26 (KD 26.6m). Capital buffers remain ample (21.00% CAR / 13.07% CET1 at H126), making KIB's 6.625% NC29 AT1 (XS2768805868) an attractive GCC subordinated carry play."
+    },
+    "positives": [
+      "Fitch 'A' Stable IDR backed by extremely high probability of support from AA- rated Kuwaiti authorities.",
+      "Double-digit balance sheet and earnings momentum: 9M26 net profit +30.4% YoY to KD 26.60m after FY25 +30.4% to KD 30.10m.",
+      "Thick regulatory capital cushion: H126 CAR 21.00% (+900 bps over 12% min) and CET1 13.07% (+457 bps over 8.5% min).",
+      "KD 568.9m high-quality sukuk investment buffer and resilient Kuwaiti retail/real-estate Sharia franchise."
+    ],
+    "negatives": [
+      "Elevated financing-to-deposit ratio (~103.1% at YE25) relative to larger Kuwaiti peers NBK and KFH.",
+      "High Kuwaiti commercial real-estate sector concentration typical of domestic Islamic banks.",
+      "Smaller franchise scale (~KD 4.64bn assets) and higher reliance on wholesale/government deposits."
+    ],
+    "background": "Kuwait International Bank K.S.C.P. (KIB) is a CBK-regulated Kuwaiti Islamic bank (converted to Sharia-compliant banking in 2007) serving retail, corporate, and real-estate financing clients in Kuwait and issuing international USD Tier 2 and AT1 Sukuks.",
+    "recent_drivers": [
+      "9M 2026 Results: Net profit attributable surged +30.4% YoY to KD 26.60m (9M25: KD 20.40m) on sustained financing and fee growth.",
+      "H1 2026 Pillar III Disclosure: Regulatory CAR 21.00%, Tier 1 16.46%, CET1 13.07% comfortably above CBK floors.",
+      "FY25 Audited Results: Assets +18.3% YoY to KD 4,639m, Financing +16.6% to KD 3,319m, Deposits +16.8% to KD 3,218m, PAT KD 30.10m (+30.4%).",
+      "Capital Optimization: Refinanced 2019 AT1 via May-24 $300m 6.625% NC29 AT1 Sukuk (XS2768805868); 2030 T2 Sukuk (XS2262982072) remains outstanding."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY 2026 Audited Results & Dividend / Bonus Share Declaration",
+        "impact": "Tests full-year NIM resilience and NPL coverage."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Kuwait Public Debt Law & Sovereign Capex Execution",
+        "impact": "Accelerates domestic project and corporate Islamic financing demand."
+      },
+      {
+        "date": "2029-05-01",
+        "event": "XS2768805868 $300m 6.625% AT1 Sukuk First Call Date",
+        "impact": "Key reset/call benchmark."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027 financing book growth target and LDR comfort zone around ~100%-103%.",
+        "focus_area": "Funding & Liquidity",
+        "relevance": "Balances asset growth with deposit competition."
+      },
+      {
+        "question": "Detail Stage 2/Stage 3 real-estate exposure and ECL coverage cushion.",
+        "focus_area": "Asset Quality",
+        "relevance": "Real estate is core collateral in Kuwait."
+      },
+      {
+        "question": "Assess capital optimization and senior vs Tier 2 sukuk issuance plans for 2027.",
+        "focus_area": "Capital & Supply",
+        "relevance": "XS2262982072 T2 passed its NC5 window in Nov-25."
+      },
+      {
+        "question": "Explain NIM sensitivity to Fed/CBK rate moves across murabaha/wakala portfolios.",
+        "focus_area": "Margin Trajectory",
+        "relevance": "Determines operating income growth."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Total Capital Adequacy Ratio (CAR)",
+      "management_target": ">= 15%+ internal target (CBK min 12.0%)",
+      "current_runrate": "21.00% at H126 (22.08% YE25)",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Strong retained earnings (+30% YoY PAT) keep CAR ~900 bps above CBK minimum.",
+      "last_guided_source": "KIB H1 2026 Pillar III & 9M26 Boursa Kuwait Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-15",
+    "period": "FY 2026 Audited",
+    "source": "KIB / Boursa Kuwait Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Initial Institutional Coverage — Kuwait International Bank (Fitch A)",
+      "source": "KIB FY2025 Audited FS, H126 Pillar III & 9M26 Boursa Kuwait Release",
+      "status": "Active",
+      "summary": "Built 2024A-9M26 KWD bank model capturing KD 4.64bn assets, 21.0%-22.1% CAR, 13.07% CET1, and $600m T2/AT1 USD sukuk stack."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "kib_kuwait",
+      "section": "Capital & Sukuks",
+      "date": "2026-12-16",
+      "source": "KIB FY25 / H126 Pillar III",
+      "note": "H126 CAR 21.00%, CET1 13.07%; 9M26 net profit +30.4% YoY to KD 26.60m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

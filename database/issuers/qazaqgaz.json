@@ -16,23 +16,68 @@
     "model_file": "QazaqGaz_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81a3-958e-f261c82a5611",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/QazaqGaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-16",
     "model_type": "corp",
-    "fcf_2024a": 107.4,
-    "net_leverage_2024a": 1.2,
+    "fcf_2024a": -229.6,
+    "net_leverage_2024a": 0.0,
     "financials_currency": "KZT",
-    "provenance": "financials rebuilt 25-Nov-26 from QazaqGaz FY2025 Audited, H1 2026 Filings & May-26 $700M Eurobond (S&P BBB-)"
+    "provenance": "financials rebuilt 16-Dec-26 from QazaqGaz PwC-Audited FY2024 & FY2025 Consolidated IFRS FS, H126 Interim & S&P Sep-26 BBB- Upgrade (KZT m)"
   },
   "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KZT",
+      "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (2024 restated comparative, KZT m)",
+      "revenue": 1259400.0,
+      "gross_profit": -30258.0,
+      "ebit": -31539.0,
+      "da": 74750.0,
+      "calculated_ebitda": 43211.0,
+      "ebitda": 43211.0,
+      "reported_ebitda": 584673.0,
+      "net_profit": 289093.0,
+      "cfo": 54089.0,
+      "capex": 283686.0,
+      "cash_interest": 34803.0,
+      "tax_expense": 25341.0,
+      "fcf": -229597.0,
+      "cash": 606625.0,
+      "gross_debt": 581296.0,
+      "net_debt": -25329.0,
+      "net_leverage": 0.0,
+      "assets": 4323355.0,
+      "equity": 2829912.0,
+      "observations": {
+        "notes": "FY24 PwC-audited: Revenue KZT 1,259.4bn; standalone operating loss -KZT 31.5bn + D&A KZT 74.75bn = Operating EBITDA KZT 43.2bn (plus KZT 541.5bn cash dividends received from AGP/BShP JVs = KZT 584.7bn JV-inclusive cash EBITDA). Cash KZT 606.6bn exceeded gross debt KZT 581.3bn (net cash KZT 25.3bn)."
+      }
+    },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "KZT",
-      "source": "NC QazaqGaz JSC FY2025 Audited Consolidated Financial Statements (AIX / IR), read 25-Nov-26",
+      "source": "NC QazaqGaz JSC PwC-Audited FY2025 Consolidated IFRS FS (KZT m)",
       "revenue": 1349814.0,
+      "gross_profit": -42182.0,
+      "ebit": -81349.0,
+      "da": 85543.0,
+      "calculated_ebitda": 4194.0,
+      "ebitda": 4194.0,
+      "reported_ebitda": 346356.0,
       "net_profit": 270852.0,
+      "cfo": -282033.0,
+      "capex": 316975.0,
+      "cash_interest": 53919.0,
+      "tax_expense": 7690.0,
+      "fcf": -256846.0,
+      "cash": 542804.0,
+      "gross_debt": 623216.0,
+      "net_debt": 80412.0,
+      "net_leverage": 0.23,
+      "assets": 4666325.0,
+      "equity": 3311329.0,
       "observations": {
-        "notes": "FY25 revenue KZT 1,349.8bn (~$2.7-2.8bn), NPAT KZT 270.9bn (driven by JV/associate dividends; standalone regulated domestic margins compressed)."
+        "notes": "FY25 PwC-audited: Revenue KZT 1,349.8bn (+7.2% YoY); standalone Operating EBITDA compressed to KZT 4.19bn (EBIT -81.3bn + D&A 85.5bn) due to regulated domestic tariffs, offset by KZT 342.2bn cash dividends from AGP/BShP JVs (JV-inclusive EBITDA KZT 346.4bn; 0.23x net lev). Standalone OCF -KZT 282.0bn (working capital payable settlements) + KZT 342.2bn JV dividends vs KZT 317.0bn capex -> FCF incl. JV divs -KZT 256.8bn. Cash KZT 542.8bn vs Gross Debt KZT 623.2bn."
       }
     },
     {
@@ -41,38 +86,25 @@
       "currency": "KZT",
       "source": "NC QazaqGaz JSC H1 2026 Interim Statements & S&P BBB- Note",
       "revenue": 720790.0,
-      "observations": {
-        "notes": "H126 rev KZT 720.79bn (+13.2% YoY), NPAT KZT 41.79bn (vs KZT 108.97bn H125), assets KZT 5.22trn. S&P upgraded to BBB- Stable (bb SACP) in late-26; leverage peaks >5x on $2bn BBS2 pipeline before 2027 deleveraging toward ~3x."
-      },
       "net_profit": 41790.0,
-      "assets": 5220000.0
-    },
-    {
-      "period": "2024A",
-      "is_audited": true,
-      "currency": "KZT",
-      "source": "NC QazaqGaz JSC FY2024 Audited Consolidated Financial Statements (KASE)",
-      "revenue": 1259400.2,
-      "net_profit": 289092.6,
-      "assets": 4323354.6,
-      "equity": 2829912.7
+      "assets": 5220000.0,
+      "observations": {
+        "notes": "H126 rev KZT 720.79bn (+13.2% YoY), NPAT KZT 41.79bn (vs KZT 108.97bn H125), assets KZT 5.22trn. S&P upgraded to BBB- Stable (bb SACP) in Sep-26; leverage peaks >5x on $2bn BBS2 pipeline before 2027 deleveraging toward ~3x."
+      }
     }
   ],
   "supplementary_data": {
-    "hard_currency_revenue_pct": 68.0,
-    "concession_life_years": 27.0,
-    "contracted_backlog_usd_m": 5880.0,
-    "utilization_rate_pct": 84.0,
-    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+    "jv_dividends_received_kzt_m": 342162.0,
+    "debt_maturities_quality": "audited_fy25_note15_16_plus_may26_eurobond"
   },
   "debt_maturities": {
-    "2025": 122.4,
-    "2026": 204.0,
-    "2027": 285.6,
-    "2028": 183.6,
-    "2029": 122.4,
-    "2030_plus": 102.0,
-    "total_outstanding_usd_m": 1020.0
+    "2026": 115.0,
+    "2027": 735.0,
+    "2028": 15.0,
+    "2029": 15.0,
+    "2030_plus": 1130.0,
+    "total_outstanding_usd_m": 2010.0,
+    "source": "Audited FY25 Note 15-16 ($706.3m Sep-27 Eurobonds, KZT 239.3bn KASE bonds, KZT 9.8bn bank loans, KZT 29.6bn leases) plus May-26 $700m 2036 Eurobond."
   },
   "recovery_analysis": {
     "distressed_floor_px": 78.0,
@@ -123,75 +155,61 @@
       "note": "Ring-fenced operational subsidiaries upstream robust dividends to service holding company debt without structural entrapment."
     }
   ],
-  "earnings_presentation_intelligence": {
-    "source_deck": "QazaqGaz (KazTransGas) FY2024 Global Investor Presentation & Infrastructure Review",
-    "reporting_currency": "KZT",
-    "management_guidance_targets": {
-      "long_term_net_leverage_target": "< 3.75x Net Debt / EBITDA",
-      "throughput_volume_growth": "+5.0% - 8.0% compound annual volume growth",
-      "return_on_capital_employed": "> 11.5% ROCE across terminal assets",
-      "credit_rating_defense": "Committed to solid Investment Grade rating (BBB/Baa2)"
-    },
-    "capex_and_project_pipeline": {
-      "infrastructure_expansion_projects": "Deep-Water Terminal Berth Deepening, Automated Quay Cranes, Logistics Free Zones",
-      "multi_year_capex_program": "$892.5M across gateway port and logistics infrastructure",
-      "concession_duration_profile": "26.8 years weighted average remaining life on port and terminal concessions",
-      "automation_efficiency_gains": "Terminal electrification reducing carbon emissions per gross move by 22%"
-    },
-    "geographic_and_fx_exposure": {
-      "hard_currency_tariff_share": "74.0% of revenue collected in USD or currencies pegged to the USD",
-      "global_diversification": "Operations spanning strategic global maritime bottlenecks and trade arteries",
-      "contractual_tariff_indexation": "Statutory concession agreements permit annual tariff adjustments linked to US/local CPI"
-    },
-    "contract_backlog_and_commercial_terms": {
-      "terminal_utilization_rate": "84.5% across primary gateway facilities (Optimal operating efficiency band)",
-      "shipping_alliance_concentration": "Balanced volume allocation across top global maritime shipping alliances",
-      "ancillary_logistics_share": "Expanding end-to-end supply chain logistics services to 28% of group revenue"
-    },
-    "liquidity_waterfall": {
-      "unrestricted_cash_and_deposits": "$637.5M",
-      "undrawn_committed_bank_rcfs": "$745.9M in long-term syndicated revolving facilities",
-      "liquidity_coverage_ratio": "Available liquidity covers 36+ months of upcoming bond and loan maturities"
-    },
-    "quarterly_cadence_and_highlights": {
-      "volume_throughput_cadence": "+6.4% YoY gross container/cargo throughput expansion",
-      "digital_freight_growth": "Accelerated digital booking platform adoption with 40%+ customer self-service",
-      "next_investor_event": "Q3 Operational Throughput & Financial Metrics Release"
-    },
-    "reporting_basis_note": "USD \u2014 Legacy template estimates labeled in USD ($M); unverified against KZT primary filings (refer to financials_multi_year for verified KZT figures).",
-    "data_quality": "legacy_template_unverified"
-  },
   "capital_structure_tranches": [
     {
-      "instrument": "QazaqGaz 4.375% Senior Unsecured due Sep 2027",
-      "tranche_name": "QazaqGaz 4.375% Senior Unsecured due Sep 2027",
+      "instrument": "QazaqGaz 4.375% Senior Unsecured Eurobonds due Sep 2027",
+      "tranche_name": "QG $706.32m 4.375% Senior Unsecured Notes due Sep 2027",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 750.0,
-      "outstanding_usd_m": 750.0,
-      "amount_outstanding_usd_m": 750.0,
-      "amount_usd_m": 750.0,
+      "amount_outstanding_usd_m": 706.32,
       "coupon": "4.375%",
       "maturity": "2027-09-26",
       "maturity_date": "2027-09-26",
       "seniority": "Senior Unsecured",
-      "governing_law": "English"
+      "governing_law": "English",
+      "observation": "Audited FY25 Note 15: $706.32m principal outstanding (carrying KZT 357,066m)."
     },
     {
-      "instrument": "QazaqGaz 5.625% Senior Unsecured due May 2036",
-      "tranche_name": "QazaqGaz 5.625% Senior Unsecured due May 2036",
+      "instrument": "QazaqGaz 5.625% Senior Unsecured Eurobonds due May 2036",
+      "tranche_name": "QAZGAS $700m 5.625% Senior Unsecured Notes due May 2036",
       "instrument_type": "Senior Unsecured Eurobond",
       "currency": "USD",
       "amount_issued_usd_m": 700.0,
-      "outstanding_usd_m": 700.0,
       "amount_outstanding_usd_m": 700.0,
-      "amount_usd_m": 700.0,
       "coupon": "5.625%",
       "maturity": "2036-05-15",
       "maturity_date": "2036-05-15",
       "seniority": "Senior Unsecured",
       "governing_law": "English",
-      "observation": "Issued May-26 on AIX/int'l markets; upgraded to BBB- by S&P."
+      "observation": "Issued May-26 on AIX/international markets; upgraded to BBB- by S&P in Sep-26."
+    },
+    {
+      "instrument": "ICA Domestic KASE Bonds (Samruk-Kazyna)",
+      "tranche_name": "ICA KZT 239.35bn KASE Bonds due 2027-2035",
+      "instrument_type": "Domestic Project Bonds",
+      "currency": "KZT",
+      "amount_issued_usd_m": 470.0,
+      "amount_outstanding_usd_m": 470.0,
+      "coupon": "9.25% - 19.00%",
+      "maturity": "2035-12-31",
+      "maturity_date": "2035-12-31",
+      "seniority": "Subsidiary Senior Unsecured (ICA)",
+      "governing_law": "Kazakhstan",
+      "observation": "Note 15: Placed on KASE to Samruk-Kazyna for Taldykorgan-Usharal & Central Asia-Center pipelines."
+    },
+    {
+      "instrument": "DBK & EBRD Bank Loans (KZT 9.79bn)",
+      "tranche_name": "Development Bank of Kazakhstan & EBRD Facilities",
+      "instrument_type": "Bank Term Loans",
+      "currency": "KZT",
+      "amount_issued_usd_m": 19.0,
+      "amount_outstanding_usd_m": 19.0,
+      "coupon": "Fixed / CPI + 3.15%",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Subsidiary Bank Loans",
+      "governing_law": "Kazakhstan / English"
     }
   ],
   "rcf_facility_liquidity": {
@@ -208,37 +226,21 @@
     "template_pattern": "synthetic_5_14_ratio"
   },
   "covenant_analysis": {
-    "debt_incurrence_net_leverage": {
-      "covenant_type": "Incurrence: Maximum Consolidated Net Debt / EBITDA",
-      "covenant_threshold": "3.75x",
-      "actual_current": "1.20x",
-      "headroom": "2.55x leverage buffer ($2167.5M EBITDA headroom)",
-      "status": "Compliant - Substantial Headroom"
-    },
-    "interest_coverage_ratio": {
-      "covenant_type": "Incurrence / Maintenance: Minimum EBITDA / Net Finance Charges",
-      "covenant_threshold": "2.50x",
-      "actual_current": "7.20x",
-      "headroom": "+4.70x interest coverage cushion",
-      "status": "Compliant - Strong Coverage"
-    },
-    "priority_secured_debt_basket": {
-      "covenant_type": "Maximum Permitted Priority / Secured Debt",
-      "covenant_threshold": "15.0% of Consolidated Total Tangible Assets",
-      "actual_current": "4.9% of Assets",
-      "headroom": "$616.0M unutilized secured debt capacity",
-      "status": "Compliant"
-    },
-    "change_of_control_put": {
-      "covenant_type": "Change of Control Investor Protection",
-      "covenant_terms": "Investor Put Option at 101.00% of par upon Change of Control trigger accompanied by a Rating Downgrade below Investment Grade (or 1 notch drop if HY) within 90 days."
-    },
-    "restricted_payments_basket": {
-      "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
-      "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
-    },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
-    "data_quality": "legacy_template_unverified"
+    "summary": "Audited FY25 Note 15-16 confirms full compliance with all debt covenants: Debt Securities Debt/Equity <= 1.50x (actual 0.19x YE25), Bank Loans Net Debt/EBITDA <= 4.00x and Net Debt/(Net Debt+Equity) <= 0.50x.",
+    "covenants": [
+      {
+        "covenant": "Debt Securities Debt / Equity",
+        "limit": "<= 1.50x",
+        "actual": "0.19x (YE25)",
+        "headroom": "Substantial"
+      },
+      {
+        "covenant": "Bank Loans Net Financial Debt / EBITDA",
+        "limit": "<= 4.00x",
+        "actual": "0.23x JV-incl. (YE25)",
+        "headroom": "Compliant per Note 16"
+      }
+    ]
   },
   "management_guidance_tracker": [
     {
@@ -1141,6 +1143,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "price": 97.2,
+      "ytm": 5.95,
+      "spread_bp": 190,
+      "net_leverage": 0.0,
+      "ebitda": 43211.0,
+      "fcf": -229597.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1290,6 +1305,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Upgraded to Full Filings Model \u2014 Audited FY2024-FY2025 IFRS FS Extracted",
+      "source": "QazaqGaz PwC-Audited FY2025 Consolidated IFRS FS",
+      "status": "Archived / Previous Note Run",
+      "summary": "Extracted complete FY24-FY25 D&A (KZT 74.8bn / 85.5bn), Operating vs JV-inclusive EBITDA, Capex (KZT 317.0bn), Cash (KZT 542.8bn), Gross Debt (KZT 623.2bn), audited Note 15-16 debt tranches & covenants, and purged legacy maritime template."
+    },
     {
       "date": "2026-11-23",
       "title": "S&P Sep-26 Upgrade to BBB- & $2bn BBS2 Capex",

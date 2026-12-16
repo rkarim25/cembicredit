@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "id": "boi_nigeria",
+    "name": "Bank of Industry Limited (BOI)",
+    "ticker": "BOING",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+    "tier": "High Yield",
+    "benchmark_bond": "BOING 7.500% Feb 2027 FGN-Gtd EUR 750m Eurobond (BOI Finance B.V.)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_of_Industry_Nigeria_Credit_Model.xlsx",
+    "notion_id": "4381d0ad-68c6-81fb-83c7-f38b16ef1da0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_of_Industry_Nigeria_Credit_Model.xlsx",
+    "last_updated": "2026-12-16",
+    "model_type": "bank",
+    "financials_currency": "NGN",
+    "provenance": "financials built 16-Dec-26 from Bank of Industry Audited 2025 Annual Report & Accounts (5-Year Summary 2021A-2025A, NGN m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "Bank of Industry Audited 2025 Annual Report & Accounts (5-Year Financial Summary, pp. 305-307)",
+      "assets": 3912081.4,
+      "loans": 1139482.5,
+      "deposits": 0.0,
+      "equity": 676937.6,
+      "nii": 142367.7,
+      "revenue": 219558.2,
+      "net_profit": 102456.9,
+      "observations": {
+        "notes": "FY23 audited: Assets NGN 3.91trn, Loans NGN 1.14trn, Debt securities NGN 1.59trn, Borrowings NGN 2.64trn, NII NGN 142.4bn, PAT NGN 102.5bn."
+      }
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "Bank of Industry Audited 2025 Annual Report & Accounts (Note 45 & Summary, pp. 296, 305-307)",
+      "assets": 6791124.1,
+      "loans": 1341607.5,
+      "deposits": 0.0,
+      "equity": 840592.6,
+      "nii": 257218.5,
+      "revenue": 408609.2,
+      "net_profit": 160261.5,
+      "tier1_pct": 30.03,
+      "car_pct": 39.98,
+      "npl_pct": 1.9,
+      "observations": {
+        "notes": "FY24 audited: Assets +73.6% YoY to NGN 6.79trn on FX revaluation & €1.88bn Afreximbank Syndicated IV facility; CAR 39.98%, Tier 1 30.03%, NPL ~1.9%, PAT NGN 160.3bn. Wholesale DFI with zero retail deposits."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "Bank of Industry Audited 2025 Annual Report & Accounts (Note 32, Note 45 & Summary, pp. 256-307)",
+      "assets": 6733677.6,
+      "loans": 1418088.3,
+      "deposits": 0.0,
+      "equity": 909502.3,
+      "nii": 497889.5,
+      "revenue": 159863.0,
+      "net_profit": 76133.6,
+      "tier1_pct": 28.07,
+      "car_pct": 37.05,
+      "observations": {
+        "notes": "FY25 audited: Core NII nearly doubled (+93.6% YoY) to NGN 497.9bn on NGN 4.14trn debt securities & NGN 1.42trn loans; headline operating income compressed to NGN 159.9bn on NGN 172.5bn FX loss + NGN 157.3bn FV loss. CAR 37.05%, Tier 1 28.07%, Borrowings NGN 4,892.3bn (incl. NGN 1,342.0bn EUR 750m Feb-27 Eurobond)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "BOI Finance B.V. 7.500% Senior Notes due Feb 2027 (FGN-Guaranteed)",
+      "tranche_name": "BOI EUR 750m 7.500% Senior Unsecured Eurobond due Feb 2027",
+      "instrument_type": "Senior Unsecured Eurobond (FGN Guaranteed)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 810.0,
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "7.500%",
+      "maturity": "2027-02-16",
+      "maturity_date": "2027-02-16",
+      "seniority": "Senior Unsecured (FGN Sovereign Guarantee)",
+      "governing_law": "English",
+      "observation": "Note 32.1(iii): EUR 750m (carrying NGN 1,342.0bn at YE25), unconditionally guaranteed by Federal Government of Nigeria."
+    },
+    {
+      "instrument": "Afreximbank Syndicated Lending IV Facility",
+      "tranche_name": "Afreximbank Syndicated Facility IV (NGN 2,679bn)",
+      "instrument_type": "Syndicated Foreign-Currency Facility",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1850.0,
+      "amount_outstanding_usd_m": 1850.0,
+      "coupon": "EURIBOR + Margin",
+      "maturity": "2029-12-31",
+      "maturity_date": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "observation": "Note 32.1(v): Carrying NGN 2,679.0bn at YE25 (NGN 374.9bn principal repaid during FY25)."
+    },
+    {
+      "instrument": "CBN Industrial & Long-Term Intervention Borrowings (NGN 700bn)",
+      "tranche_name": "Central Bank of Nigeria Low-Cost Intervention Facilities",
+      "instrument_type": "Central Bank / Sovereign Facility",
+      "currency": "NGN",
+      "amount_issued_usd_m": 465.0,
+      "amount_outstanding_usd_m": 465.0,
+      "coupon": "2.000%",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "Senior / Tier 2 Qualifying",
+      "governing_law": "Nigerian",
+      "observation": "NGN 500bn 2% 8Y facility + NGN 200bn new FY25 long-term facility (NGN 560bn qualifies as Tier 2 capital)."
+    },
+    {
+      "instrument": "AFD Credit Line (NGN 169.7bn)",
+      "tranche_name": "Agence Francaise de Developpement (AFD) Facility",
+      "instrument_type": "DFI Term Loan",
+      "currency": "EUR",
+      "amount_issued_usd_m": 115.0,
+      "amount_outstanding_usd_m": 115.0,
+      "coupon": "Concessional",
+      "maturity": "2032-12-31",
+      "maturity_date": "2032-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "French / English"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 350.0,
+    "2027": 1160.0,
+    "2028": 450.0,
+    "2029": 800.0,
+    "2030_plus": 480.0,
+    "total_outstanding_usd_m": 3240.0,
+    "source": "BOI FY2025 Annual Report Note 32 (Borrowings NGN 4,892.3bn / ~$3.24bn at ~1,510 NGN/USD; includes EUR 750m FGN-guaranteed Eurobond maturing 16-Feb-27)."
+  },
+  "covenant_analysis": {
+    "summary": "CBN wholesale DFI minimum capital NGN 100bn (actual equity NGN 909.5bn) and minimum CAR 10.0% (actual 37.05% CAR / 28.07% Tier 1 at YE25); Note 32.2 confirms zero covenant breaches.",
+    "covenants": [
+      {
+        "covenant": "CBN Wholesale DFI Minimum CAR",
+        "limit": ">= 10.00%",
+        "actual": "37.05% (31-Dec-25)",
+        "headroom": "+2,705 bps"
+      },
+      {
+        "covenant": "CBN Minimum Capital Base",
+        "limit": ">= NGN 100.0bn",
+        "actual": "NGN 906.3bn Bank / 909.5bn Group",
+        "headroom": ">9x statutory floor"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash, Fixed Deposits & FGN/CBN Debt Securities Portfolio",
+    "total_committed_capacity_usd_m": 3350.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 3350.0,
+    "cash_and_equivalents_usd_m": 609.2,
+    "total_liquidity_usd_m": 3350.0,
+    "maturity_date": "2027-02-16",
+    "notes": "YE25 cash & bank balances NGN 200.0bn + fixed deposits NGN 719.9bn (NGN 919.9bn / ~$609m cash liquidity) plus NGN 4.14trn (~$2.74bn) liquid sovereign/CBN debt securities covering Feb-27 EUR 750m Eurobond."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-16",
+    "verdict": {
+      "stance": "Overweight / Sovereign-Guaranteed Nigerian DFI Ahead of Feb-27 EUR 750m Maturity (Fitch B / Moody's B3)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bank of Industry (Fitch B / AAA(nga); Moody's B3) is Nigeria's flagship sovereign-backed industrial DFI (NGN 6.73trn assets) whose EUR 750m 7.50% Feb-27 Eurobond carries an explicit unconditional Federal Government of Nigeria guarantee. Core NII nearly doubled in FY25 (+94% YoY to NGN 497.9bn), capital is exceptionally thick (37.05% CAR / 28.07% Tier 1), and NGN 920bn cash/fixed deposits plus NGN 4.14trn debt securities comfortably cover the imminent Feb-27 maturity."
+    },
+    "positives": [
+      "Unconditional Federal Government of Nigeria guarantee on EUR 750m 7.50% Feb-27 Eurobond; rating aligned with Nigeria sovereign (B Stable).",
+      "Fortress balance sheet liquidity: NGN 920bn cash & fixed deposits + NGN 4.14trn (~61% of assets) FGN/CBN debt securities vs NGN 1.34trn Eurobond.",
+      "Exceptional capitalization (37.05% CAR, 28.07% Tier 1 vs 10% CBN min) and low ~1.9% NPL ratio.",
+      "Core NII nearly doubled to NGN 497.9bn in FY25 (+93.6% YoY) alongside record NGN 636bn SME/industrial disbursements."
+    ],
+    "negatives": [
+      "Imminent 16-Feb-2027 EUR 750m Eurobond bullet maturity requires FX liquidity conversion / refinancing.",
+      "High sovereign nexus (~61% of assets in sovereign/CBN instruments) and Naira FX/FV volatility (-NGN 329.9bn combined FX & FV losses in FY25).",
+      "High single-lender concentration to Afreximbank (NGN 2.68trn syndicated facility IV)."
+    ],
+    "background": "Bank of Industry Limited (BOI) is Nigeria's oldest and largest Development Finance Institution, owned by the Ministry of Finance Incorporated (MoFI), CBN, and private minority holders, mandated to provide long-term industrial, SME, and infrastructure financing.",
+    "recent_drivers": [
+      "FY25 Audited Accounts (Nov-26 Release): Core NII surged +93.6% YoY to NGN 497.9bn, CAR held at 37.05% (Tier 1 28.07%), Equity rose to NGN 909.5bn, PAT NGN 76.1bn.",
+      "Feb-25 Debt Paydown: Fully repaid EUR 1.0bn Afreximbank Syndicated Lending II facility on schedule (Note 32.1(ii)).",
+      "FY25 Disbursements: Deployed record NGN 636bn–645bn across 7,000+ Nigerian industrial & MSME enterprises while keeping NPLs near 1.9%.",
+      "New CBN Funding: Secured NGN 200bn new CBN long-term facility in FY25 alongside NGN 374.9bn paydown on Afreximbank Syndicated IV."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-16",
+        "event": "BOI Finance B.V. EUR 750m 7.500% Senior Eurobond Maturity",
+        "impact": "Major near-term liquidity test; fully backed by NGN 5.06trn cash/deposits/debt securities & FGN guarantee."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "FY 2026 Audited Financial Statements & New Eurobond / Syndication Refi Plan",
+        "impact": "Clarifies post-Feb-27 FX funding mix."
+      },
+      {
+        "date": "2027-05-31",
+        "event": "Fitch / Moody's Nigeria Sovereign & BOI Review",
+        "impact": "Ratings move 1:1 with Federal Republic of Nigeria."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm FX liquidity sourcing and refinancing mix ahead of the 16-Feb-2027 EUR 750m Eurobond maturity.",
+        "focus_area": "Near-Term Maturity",
+        "relevance": "Maturity is 2 months away."
+      },
+      {
+        "question": "Detail currency matching and derivative hedge positions on the NGN 2.68trn Afreximbank Syndicated IV facility.",
+        "focus_area": "FX Mismatch",
+        "relevance": "FY25 incurred NGN 172.5bn FX loss + NGN 157.3bn FV loss."
+      },
+      {
+        "question": "Explain tax credit (NGN 31.0bn in FY25) and underlying Stage 2/3 loan provisioning trends.",
+        "focus_area": "Earnings Quality",
+        "relevance": "NII surged while headline PAT fell 52% YoY."
+      },
+      {
+        "question": "Outline 2027 planned DFI / syndicated Euro fundraising targets.",
+        "focus_area": "Funding Pipeline",
+        "relevance": "Sustains NGN 600bn+ annual disbursement pace."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "CBN Capital Adequacy Ratio (CAR)",
+      "management_target": ">= 10.0% regulatory floor",
+      "current_runrate": "37.05% (YE25 audited; Tier 1 28.07%)",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "+2,705 bps headroom above CBN requirement; equity expanded to NGN 909.5bn.",
+      "last_guided_source": "BOI Audited 2025 Annual Report Note 45",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-06-30",
+    "period": "FY 2026 Audited",
+    "source": "BOI Annual Report Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Initial Institutional Coverage — Bank of Industry Nigeria (Fitch B / Moody's B3)",
+      "source": "BOI Audited 2025 Annual Report & Accounts (352p PDF)",
+      "status": "Active",
+      "summary": "Built 2023A-2025A NGN DFI model directly from audited 5-year summary, Note 32 borrowings (EUR 750m Feb-27 Eurobond), and Note 45 Basel II CAR (37.05%)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "boi_nigeria",
+      "section": "Maturity Wall",
+      "date": "2026-12-16",
+      "source": "BOI AR25 Note 32",
+      "note": "EUR 750m 7.50% FGN-guaranteed Eurobond matures 16-Feb-2027; NGN 920bn cash/deposits + NGN 4.14trn sovereign debt securities provide ample cover."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

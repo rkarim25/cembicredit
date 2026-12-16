@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T05:30:48Z",
-  "verified_count": 302,
-  "excluded_count": 8,
+  "generated_at": "2026-12-16T05:30:22Z",
+  "verified_count": 309,
+  "excluded_count": 6,
   "issuers": {
     "abb_az": {
       "verified": true,
@@ -797,6 +797,18 @@
       ],
       "audit_passed": true
     },
+    "boi_nigeria": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bank_of_Industry_Nigeria_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "borouge": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1224,6 +1236,18 @@
       "periods": [
         "2024A",
         "2025A"
+      ],
+      "audit_passed": true
+    },
+    "eesti_energia": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Eesti_Energia_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -1824,6 +1848,19 @@
       ],
       "audit_passed": true
     },
+    "ignitis": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "AB_Ignitis_Grupe_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "ihs": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2024,6 +2061,18 @@
       ],
       "audit_passed": true
     },
+    "kib_kuwait": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Kuwait_International_Bank_Credit_Model.xlsx",
+      "currency": "KWD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "kipco": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2176,6 +2225,18 @@
         "2025A",
         "2026A",
         "Q1_FY27"
+      ],
+      "audit_passed": true
+    },
+    "luminor": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Luminor_Bank_AS_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2420,16 +2481,16 @@
       "audit_passed": true
     },
     "naftogaz": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "Naftogaz_Credit_Model.xlsx",
       "currency": "UAH",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "9M26"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+      "audit_passed": true
     },
     "nakilat": {
       "verified": true,
@@ -2810,8 +2871,8 @@
       "audit_passed": true
     },
     "qazaqgaz": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "QazaqGaz_Credit_Model.xlsx",
       "currency": "KZT",
       "periods": [
@@ -2819,8 +2880,7 @@
         "2025A",
         "H126"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1, debt_or_leverage=0<1"
+      "audit_passed": true
     },
     "qib": {
       "verified": true,

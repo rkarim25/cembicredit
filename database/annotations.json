@@ -470,6 +470,13 @@
   {
     "issuer_id": "aragvi",
     "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "15-Dec-26 RNS Consent Solicitation Results",
+    "note": "15-Dec-26 RNS Consent Results: Aragvi Finance International DAC published consent solicitation results showing 93.51% electronic consents on $650m 11.125% 2029s and 99.19% on $300m 12.75% 2031s; PXF lenders confirmed support to extend facility maturity to 30-Jun-27 ahead of 18-Dec first rolling 3M cash flow delivery."
+  },
+  {
+    "issuer_id": "aragvi",
+    "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
     "note": "07-Dec-26 Consent & Grace Deadline: Aragvi navigated 07-Dec-26 consent/amendment thresholds after late-Nov coupon misses (S&P SD / Fitch RD), offering enhanced cash flow reporting & business plan transparency for early-2027 deferral."
@@ -703,6 +710,13 @@
   },
   {
     "issuer_id": "bank_aljazira",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "Tadawul / Mubasher (Dec-26)",
+    "note": "08-Dec-26 Tier-2 Capital Reset: Redeemed SAR 2.0bn Tier 2 Sukuk (SA15EFK0JH39, due Dec-31) at 100% par on 08-Dec-26 call date following late-Nov-26 SAR 2.2bn T2 private placement."
+  },
+  {
+    "issuer_id": "bank_aljazira",
     "sector": "Banks",
     "topic": "9M26 Results & AT1/T2 Call Management",
     "source": "Bank AlJazira FY25 Audited & 9M 2026 Tadawul Results, read 2026-12-02",
@@ -883,6 +897,13 @@
     "note": "BOAD is the development bank for the 8 WAEMU states (XOF 3.89trn / EUR 5.94bn FY24 assets), rated Baa1 (Moody's) and BBB (Fitch) on preferred creditor status, CFA franc EUR-peg stability, and 35.7% equity-to-assets (177.4% debt/equity vs 300% cap). Its EUR 1bn 15yr Oct-40 deal underscored deep institutional demand despite regional Sahel sovereign noise."
   },
   {
+    "issuer_id": "boi_nigeria",
+    "section": "Maturity Wall",
+    "date": "2026-12-16",
+    "source": "BOI AR25 Note 32",
+    "note": "EUR 750m 7.50% FGN-guaranteed Eurobond matures 16-Feb-2027; NGN 920bn cash/deposits + NGN 4.14trn sovereign debt securities provide ample cover."
+  },
+  {
     "issuer_id": "borouge",
     "sector": "Materials",
     "topic": "Nov-26 Fitch 'A-' Stable & $2.7bn 9M26 EBITDA",
@@ -895,6 +916,13 @@
     "topic": "9M26 Results (Assets KWD 11.01bn, NPAT KWD 82.2m)",
     "source": "Boubyan Boursa Kuwait Filing (Nov-26)",
     "note": "9M26 NPAT KWD 82.2m (+5.4%), assets KWD 11.011bn (+7.9% YTD), NPL ~0.9-1.0%."
+  },
+  {
+    "issuer_id": "braskem",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "SDNY Bankruptcy Docket / ElevenFlo (Dec-26)",
+    "note": "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap."
   },
   {
     "issuer_id": "braskem",
@@ -1223,6 +1251,13 @@
   {
     "issuer_id": "dangote_ref",
     "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "NGX / Moneyweb / Dangote Group (Dec-26)",
+    "note": "01-Dec-26 NGX Debut & Botswana DR: Shares began trading on NGX following NGN 2.80trn IPO, accompanied by mid-Dec-26 Botswana Stock Exchange depository receipt listing and $68bn 2030 Africa expansion blueprint."
+  },
+  {
+    "issuer_id": "dangote_ref",
+    "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
     "note": "Dec-26 Vision 2030 Expansion: Post-NGX IPO (`DANGREF`), unveiled $68bn Vision 2030 roadmap to double Lagos to 1.4m bbl/d and build 700 kbbl/d refineries in Egypt (New Alamein) & Kenya using cash flow, Eurobonds & green bonds."
@@ -1504,6 +1539,13 @@
     "topic": "FY25 Financials & $3.31bn Equity Conversion",
     "source": "EDO / S&P / Fitch (2026)",
     "note": "FY25 revenue $14.77bn, equity $11.63bn post-$3.31bn shareholder loan conversion, <1x leverage; Jan-36 sukuk XS3037926865."
+  },
+  {
+    "issuer_id": "eesti_energia",
+    "section": "Capital Structure",
+    "date": "2026-12-16",
+    "source": "Q3 2026 Report p. 26",
+    "note": "EUR 313m Enefit OU loans centralized to parent in Aug-26; EUR 300m 4.60% May-31 green bond (XS3338741567) issued May-26."
   },
   {
     "issuer_id": "elbit_systems",
@@ -2061,6 +2103,13 @@
     "note": "Fitch BBB- Stable / S&P BB; H126 debt cut €133.4m (incl. €125m 6.25% 2029 redemption), EPRA +35.6% to €24m."
   },
   {
+    "issuer_id": "golar",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "Golar LNG / Argentina Press (Dec-26)",
+    "note": "15-Dec-26 Hilli S&LB & SESA Milestone: Executed amendment to upsize FLNG Hilli sale-and-leaseback to up to $960m (~$500m release in Dec-26), while Southern Energy S.A. (SESA) started subsea pipeline laying in Argentina's San Matias Gulf."
+  },
+  {
     "sector": "Energy",
     "topic": "Q326 Transition & $2.27bn Liquidity",
     "source": "Golar LNG Q326 (18-Nov-26)",
@@ -2338,6 +2387,13 @@
     "note": "Israel Electric Corp (99.85% state-owned) lifted FY25 adj. EBITDA to ILS 7.7bn (from ILS 5.5bn) on 11% lower fuel costs and completed Eshkol monetization debt paydown (~4.4x net leverage). S&P rates IEC 'BBB+' Stable (mirroring Israel's sovereign outlook) while Moody's keeps 'Baa2' Negative; annual grid capex of ILS 7bn-8bn and $1.6bn 2027–2028 USD maturities drive steady issuance."
   },
   {
+    "issuer_id": "ignitis",
+    "section": "Capital Structure",
+    "date": "2026-12-16",
+    "source": "Ignitis 9M26 Report / Nasdaq",
+    "note": "Issued EUR 300m 4.50% Oct-31 EuGB (XS3518604056) on 27-Oct-26 and tendered EUR 173m of Jul-27s (XS1646530565)."
+  },
+  {
     "issuer_id": "ihs",
     "sector": "Technology",
     "topic": "Q326 Results: Net Leverage Cut to 1.8x (from 3.3x)",
@@ -2567,6 +2623,13 @@
     "topic": "9M26 EBITDA Surge & 0.3x Net Leverage",
     "source": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02",
     "note": "9M26 rev PLN 36.75bn (+42% YoY), adj. EBITDA PLN 13.2bn, net debt cut to PLN 3,765m (0.3x net leverage)."
+  },
+  {
+    "issuer_id": "kib_kuwait",
+    "section": "Capital & Sukuks",
+    "date": "2026-12-16",
+    "source": "KIB FY25 / H126 Pillar III",
+    "note": "H126 CAR 21.00%, CET1 13.07%; 9M26 net profit +30.4% YoY to KD 26.60m."
   },
   {
     "issuer_id": "kipco",
@@ -2887,6 +2950,13 @@
     "topic": "Apr-26 2031 Refinancing & Fitch B-",
     "source": "Liquid Telecom / Fitch (Apr/May 2026)",
     "note": "Apr-26 priced $300m 10.75% 2031 notes + term loans + Cassava equity to retire $620m 5.5% 2026s; Fitch upgraded to B- Stable May-26."
+  },
+  {
+    "issuer_id": "luminor",
+    "section": "Funding & MREL",
+    "date": "2026-12-16",
+    "source": "Luminor 3Q26 Report",
+    "note": "Called EUR 300m 7.75% Jun-27 notes in Jun-26; remaining EMTN benchmark stack is XS2888497067 (Sep-28) & XS3079969104 (Jun-29)."
   },
   {
     "issuer_id": "maaden",
@@ -3551,6 +3621,13 @@
     "topic": "Filings & Credit Assessment",
     "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
     "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+  },
+  {
+    "issuer_id": "petra_diamonds",
+    "section": "Recent News & Credit Catalysts",
+    "date": "2026-12-16",
+    "source": "Mining.com / LSE / Rapaport (Dec-26)",
+    "note": "Dec-26 Finsch Mine Fallout: South African Finsch mine subsidiary business rescue progressed to employee retrenchments and asset liquidation process amid depressed rough diamond pricing, alongside ongoing group strategic review."
   },
   {
     "issuer_id": "petra_diamonds",

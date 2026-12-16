@@ -1,0 +1,321 @@
+{
+  "metadata": {
+    "id": "eesti_energia",
+    "name": "Eesti Energia AS (Enefit)",
+    "ticker": "EESTEN",
+    "country": "Estonia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "EESTEN 4.600% May 2031 Green (EUR 300m, XS3338741567)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Eesti_Energia_Credit_Model.xlsx",
+    "notion_id": "4381d0ad-68c6-815a-9f76-ee8d8e2a0cda",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eesti_Energia_Credit_Model.xlsx",
+    "last_updated": "2026-12-16",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 16-Dec-26 from Eesti Energia Q3 2026 Interim Report, Annual Report 2025 Disclosures, Moody's Apr-26 & Fitch Credit Opinions (EUR m); quotes await [BBG]",
+    "net_leverage_2024a": 3.02,
+    "fcf_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Eesti Energia Annual Report 2025 (2024 comparative) & Q3 2026 Report Note 12 / Moody's Apr-26",
+      "revenue": 1785.2,
+      "ebitda": 398.2,
+      "reported_ebitda": 398.2,
+      "calculated_ebitda": 398.2,
+      "cfo": 703.7,
+      "cash": 468.9,
+      "gross_debt": 1695.7,
+      "net_debt": 1201.0,
+      "net_leverage": 3.02,
+      "assets": 5070.0,
+      "equity": 2383.4,
+      "observations": {
+        "notes": "FY24 revenue EUR 1,785.2m, EBITDA EUR 398.2m, Cash generated from ops EUR 703.7m, Net Debt EUR 1,201m (3.02x), Gross borrowings EUR 1,695.7m (ex-interest EUR 1,670m), Cash EUR 468.9m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Eesti Energia Annual Report 2025 & Q3 2026 Report Comparative Balance Sheet",
+      "revenue": 1646.9,
+      "ebitda": 317.2,
+      "reported_ebitda": 317.2,
+      "calculated_ebitda": 317.2,
+      "net_profit": -82.6,
+      "cfo": 362.8,
+      "capex": 459.2,
+      "cash_interest": 92.4,
+      "tax_expense": 2.1,
+      "fcf": -96.4,
+      "cash": 358.2,
+      "gross_debt": 1631.3,
+      "net_debt": 1254.0,
+      "net_leverage": 3.95,
+      "assets": 4781.5,
+      "equity": 1992.6,
+      "observations": {
+        "notes": "FY25 revenue EUR 1,646.9m (-8% YoY), EBITDA EUR 317.2m (-20% YoY), net loss -EUR 82.6m due to EUR 197.6m oil-shale impairments (underlying profit EUR 111.9m). OCF EUR 362.8m vs capex EUR 459.2m; Net Debt EUR 1,254m (3.95x). State injected EUR 100m equity in 2025."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Eesti Energia Q3 2026 Unaudited Interim Report (EUR m)",
+      "revenue": 1328.6,
+      "ebitda": 235.0,
+      "reported_ebitda": 235.0,
+      "calculated_ebitda": 235.0,
+      "da": 140.5,
+      "ebit": 94.5,
+      "net_profit": 42.1,
+      "cfo": 198.1,
+      "capex": 238.2,
+      "cash_interest": 62.7,
+      "tax_expense": 8.3,
+      "fcf": -40.1,
+      "cash": 344.2,
+      "gross_debt": 1645.8,
+      "net_debt": 1290.0,
+      "net_leverage": 3.9,
+      "assets": 4875.9,
+      "equity": 2114.1,
+      "observations": {
+        "notes": "9M26 revenue EUR 1,328.6m (+12.2% YoY), EBIT EUR 94.5m, D&A EUR 140.5m -> EBITDA EUR 235.0m (+7.3% YoY), Net Profit EUR 42.1m (+35.8% YoY) as Enefit 280-2 shale oil output ramped and Q3 EBITDA more than doubled YoY to EUR 60.3m. Net debt EUR 1,290m (3.9x LTM)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "EESTEN 5.000% Baltic Senior Unsecured Bonds due Jun 2028",
+      "tranche_name": "Eesti Energia 5.000% Senior Bonds due Jun 2028 (Nasdaq Tallinn)",
+      "instrument_type": "Senior Unsecured Domestic Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 54.0,
+      "amount_outstanding_usd_m": 54.0,
+      "coupon": "5.000%",
+      "maturity": "2028-06-04",
+      "maturity_date": "2028-06-04",
+      "seniority": "Senior Unsecured",
+      "isin": "EE0000001303",
+      "governing_law": "Estonian"
+    },
+    {
+      "instrument": "EESTEN 4.600% Senior Green Bond due May 2031",
+      "tranche_name": "Eesti Energia EUR 300m 4.600% Green Senior Notes due May 2031",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "4.600%",
+      "maturity": "2031-05-28",
+      "maturity_date": "2031-05-28",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3338741567",
+      "governing_law": "English",
+      "observation": "Issued May-26 under April-26 Green Finance Framework; listed on LuxSE Euro MTF."
+    },
+    {
+      "instrument": "EESTEN Inaugural Green Hybrid Bond (Perpetual)",
+      "tranche_name": "Eesti Energia EUR 400m Perpetual Green Hybrid Bond",
+      "instrument_type": "Subordinated Perpetual Hybrid",
+      "currency": "EUR",
+      "amount_issued_usd_m": 432.0,
+      "amount_outstanding_usd_m": 432.0,
+      "coupon": "7.875%",
+      "maturity": "2099-12-31",
+      "maturity_date": "2099-12-31",
+      "seniority": "Junior Subordinated Hybrid (accounted in Equity)",
+      "isin": "XS2824761188",
+      "governing_law": "English",
+      "observation": "Recognized under Equity (EUR 422.1m at 30-Sep-26); 50% equity credit from rating agencies."
+    },
+    {
+      "instrument": "EIB / EBRD / NIB & Commercial Bank Investment Loans",
+      "tranche_name": "Multilateral & Bank Investment Loans (Parent + Enefit OU)",
+      "instrument_type": "Bank Term Loans & Leases",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1390.0,
+      "amount_outstanding_usd_m": 1390.0,
+      "coupon": "4.73% WAIR (Q326)",
+      "maturity": "2030-12-31",
+      "maturity_date": "2030-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Estonian / EU",
+      "observation": "EUR 313m Enefit OU loans transferred to parent in Aug-26 to centralize funding."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 116.1,
+    "2027": 250.0,
+    "2028": 320.0,
+    "2029": 300.0,
+    "2030_plus": 791.4,
+    "total_outstanding_usd_m": 1777.5,
+    "source": "Q3 2026 Report (EUR 1,645.8m gross borrowings & leases at 30-Sep-26 at 1.08 USD/EUR; EUR 107.5m short-term)."
+  },
+  "covenant_analysis": {
+    "summary": "Financial policy targets Net Debt/EBITDA <3.5x (actual 3.9x at Q326, down from 4.1x Q226) and IG credit rating maintenance; Moody's BCA 'ba3' requires FFO/Net Debt >= mid-teens %.",
+    "covenants": [
+      {
+        "covenant": "Financial Policy Net Debt / EBITDA",
+        "limit": "< 3.50x long-term",
+        "actual": "3.90x (30-Sep-26)",
+        "headroom": "Above policy target during post-Enefit Green buyout; declining from 4.1x Q226"
+      },
+      {
+        "covenant": "Moody's BCA Trigger (FFO / Net Debt)",
+        "limit": ">= ~15% (mid-teens)",
+        "actual": "Recovering toward 21.7%-22.1% forward view (Apr-26)",
+        "headroom": "Rating supported by 3-notch sovereign uplift (Estonia A1)"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Committed Regional Bank RCFs & Cash Reserve",
+    "total_committed_capacity_usd_m": 324.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 324.0,
+    "cash_and_equivalents_usd_m": 371.7,
+    "total_liquidity_usd_m": 695.7,
+    "maturity_date": "2028-12-31",
+    "notes": "Q3 2026 Report p. 27: EUR 344.2m cash + EUR 300m undrawn RCF (EUR 270m parent + EUR 30m Enefit OU) = EUR 644.2m (~$696m) total liquidity vs EUR 107.5m short-term debt."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 82.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 82.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
+    "restructuring_framework": "Estonian Bankruptcy / Restructuring Law",
+    "thesis": "100% Republic of Estonia (A1/A+) owned national utility with 3-notch Moody's uplift (Baa3 Stable) and 2-notch Fitch uplift (BBB- Stable). Full Enefit Green takeover and parent-level debt centralization remove structural subordination; regulated grid + contracted renewables stabilize cash flows."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-16",
+    "verdict": {
+      "stance": "Neutral / State-Backed IG Crossover Utility Deleveraging Post-Enefit Green Buyout (Baa3 / BBB- / BB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Eesti Energia (100% Estonian state-owned; Baa3/BBB-/BB+) inflected positively in Q3 2026 with EBITDA doubling YoY to EUR 60.3m (9M26 EUR 235.0m) as Enefit 280-2 shale oil ramped and capex fell, reducing Net Debt/EBITDA from 4.1x (Q226) to 3.9x. May-26's EUR 300m 2031 green bond and EUR 644m total liquidity comfortably cover EUR 107.5m short-term debt, though negative FCF and legacy oil-shale phase-out constrain standalone metrics (BCA ba3 / SCP bb)."
+    },
+    "positives": [
+      "100% Republic of Estonia (A1/A+) ownership with proven equity support (EUR 100m state injection in 2025) driving 2-3 notch rating uplift.",
+      "Strong liquidity buffer: EUR 344.2m cash + EUR 300m undrawn RCFs (EUR 644.2m total) vs EUR 107.5m short-term debt.",
+      "Q326 earnings inflection: EBITDA more than doubled YoY to EUR 60.3m and Enefit Green minority buyout (~97.2%->100%) + EUR 313m debt transfer eliminates structural subordination."
+    ],
+    "negatives": [
+      "Net Debt/EBITDA (3.9x at Q326) remains above internal 3.5x policy target.",
+      "Earnings volatility from merchant Baltic power prices, CO2 EUA purchases (-EUR 81.7m Q3 cash drag), and oil shale phase-out.",
+      "Split IG/HY rating profile (Moody's Baa3 / Fitch BBB- vs S&P BB+)."
+    ],
+    "background": "Eesti Energia AS is Estonia's state-owned integrated utility operating regulated electricity distribution (Elektrilevi), Baltic/Polish/Finnish renewable wind & solar generation (Enefit), dispatchable power/shale oil units, and retail supply.",
+    "recent_drivers": [
+      "Q3 2026 Report: 9M26 revenue EUR 1,328.6m (+12% YoY), EBITDA EUR 235.0m (+7% YoY), Q3 EBITDA EUR 60.3m (+116% YoY), Net Debt EUR 1,290m (3.9x).",
+      "Aug-26 Debt Centralization: Transferred EUR 313m of Enefit OU loans to parent Eesti Energia AS to streamline group funding.",
+      "May-26 Green Bond: Issued EUR 300m 4.600% May-2031 Senior Green Notes (XS3338741567) under April-26 Green Finance Framework.",
+      "Apr-26 Moody's Action: Affirmed Baa3 with Stable outlook (3-notch uplift from ba3 BCA) projecting FFO/Net Debt recovery above 21%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-27",
+        "event": "FY 2026 Audited Annual Results & Deleveraging Check vs 3.5x Target",
+        "impact": "Tests full-year Enefit 280-2 contribution and CO2 working capital swings."
+      },
+      {
+        "date": "2027-05-31",
+        "event": "S&P / Fitch Annual Sovereign & GRE Review",
+        "impact": "Potential outlook revision if Net Debt/EBITDA trends back below 3.5x."
+      },
+      {
+        "date": "2028-06-04",
+        "event": "EE0000001303 5.00% Baltic Bond Maturity",
+        "impact": "Minor EUR 50m domestic maturity easily absorbed by liquidity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Timeline for returning Net Debt/EBITDA below the 3.5x policy ceiling and potential asset disposals or equity support.",
+        "focus_area": "Deleveraging Path",
+        "relevance": "Protects Baa3/BBB- IG status and narrows spread to Ignitis."
+      },
+      {
+        "question": "Provide Enefit 280-2 chemical pyrolysis ramp-up utilization and FY27 shale oil hedging coverage.",
+        "focus_area": "Cash Flow Volatility",
+        "relevance": "Shale oil drove FY25 EUR 197.6m impairments."
+      },
+      {
+        "question": "Confirm 2027 capex floor and maintenance vs discretionary renewables spend.",
+        "focus_area": "FCF Breakeven",
+        "relevance": "Determines net debt inflection."
+      },
+      {
+        "question": "Clarify plans for refinancing or calling the EUR 400m perpetual green hybrid (XS2824761188).",
+        "focus_area": "Hybrid Capital",
+        "relevance": "Carries 50% equity credit and coupon step-up risk."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Debt / EBITDA Policy Ceiling",
+      "management_target": "< 3.5x long-term financial policy",
+      "current_runrate": "3.90x at 30-Sep-26 (improved from 4.10x Q226)",
+      "tracking_status": "Slightly Behind",
+      "variance_analysis": "Temporarily elevated following Enefit Green minority buyout and FY25 capex; Q326 earnings recovery initiating deleveraging.",
+      "last_guided_source": "Eesti Energia Q3 2026 Interim Report (p. 27)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-27",
+    "period": "FY 2026 Audited",
+    "source": "Eesti Energia Investor Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Initial Institutional Coverage — Eesti Energia AS (Baa3 / BBB- / BB+)",
+      "source": "Eesti Energia Q3 2026 Interim Report, Moody's Apr-26 & Fitch Credit Opinions",
+      "status": "Active",
+      "summary": "Built 2024A-9M26 EUR model from primary interim statements and rating agency disclosures, capturing May-26 EUR 300m 2031 green bond and Aug-26 Enefit debt centralization."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "eesti_energia",
+      "section": "Capital Structure",
+      "date": "2026-12-16",
+      "source": "Q3 2026 Report p. 26",
+      "note": "EUR 313m Enefit OU loans centralized to parent in Aug-26; EUR 300m 4.60% May-31 green bond (XS3338741567) issued May-26."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.02,
+      "ebitda": 398.2,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

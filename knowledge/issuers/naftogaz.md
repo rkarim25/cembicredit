@@ -4,14 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/naftogaz.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Restructured (Jul-26) / CCC.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 256360.0 |  |  |  |  |  |
-| 2025A | 270910.0 |  |  |  |  |  |
+| 2024A | 256360.0 |  |  | 27751.0 |  |  |
+| 2025A | 270910.0 |  |  | 153185.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=naftogaz) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/naftogaz.json)

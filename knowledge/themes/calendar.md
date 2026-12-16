@@ -40,7 +40,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 | 04-Dec-26 | NBK (Kazakhstan) | Base rate decision | as above |
 | 08/09-Dec-26 | FOMC | Raised target range +25bps to 4.00%–4.25% (12–0 unanimous; SAMA/CBUAE/QCB/CBB matched +25bps on 10-Dec-26) | Federal Reserve / GCC CBs, Dec-26 |
 | 10-Dec-26 | TCMB (Turkey) | Held 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%) | TCMB press release, 10-Dec-26 |
-| 15-Dec-26 | MNB (Hungary) | Rate-setting meeting, Inflation Report | as above |
+| 15-Dec-26 | MNB (Hungary) | Held base rate unchanged at 5.50% (4th straight hold; o/n deposit 4.50%, o/n loan 6.50% eff. 16-Dec-26) | MNB press release, 15-Dec-26 |
 | 17-Dec-26 | CNB (Czech Republic) | Bank Board monetary policy meeting | as above |
 | tbc | NBR (Romania) | Autumn monetary policy meeting date not found in the sources checked (2025 pattern: 12-Nov); confirm on bnr.ro | [REZA] or next Romania run |
 
@@ -77,7 +77,8 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 18-Nov-31: Ahli Bank Qatar $500m 6.125% Senior Unsecured EMTN maturity (Moody's A2) (Cbonds / Ahli Bank, Nov-26)
 - 15-Aug-34: First Quantum Minerals $1.0bn 7.250% Senior Notes maturity (First Quantum / Fitch, Aug-25)
 - 08-Dec-26: Braskem NY SDNY Chapter 15 recognition hearing (Case No. 26-11522, Judge Michael E. Wiles) with dissenting funds opposing recognition of Braskem America Finance; São Paulo court granted 20-business-day extension on $4.9bn rescue docs (SDNY / ICIS, Dec-26)
-- 15-Dec-26: Bank AlJazira Tier 2 SAR Sukuk (SA15EFK0JH39, due Dec-31) early call option execution window (Tadawul / Bank AlJazira, Dec-26)
+- 08-Dec-26: Bank AlJazira completed full 100% par early redemption of SAR 2.0bn Tier 2 Sukuk (`SA15EFK0JH39`, originally due Dec-31), replaced by Nov-26 SAR 2.2bn T2 private placement (Tadawul / Bank AlJazira, Dec-26)
+- 15-Dec-26: Aragvi / Trans-Oil consent solicitation passed via RNS with 93.51% approval on 2029s and 99.19% on 2031s; PXF extended to 30-Jun-27 ahead of 18-Dec-26 first rolling 3M cash flow delivery (RNS / Aragvi, 15-Dec-26)
 - 07-Feb-27: CEC Bank EUR 281.9m 7.50% SNP (CECRO28E / XS2574275280) first call date / step-to-float reset (CEC Bank H1 2026 Note 16)
 - 08-Nov-27: Nama Electricity Distribution / Mazoon Assets $500m 5.20% Sukuk (XS1577945824) maturity (NEDC FY25 FS Note 19)
 - 04-Dec-27: EXIM Hungary $1,250m 6.125% State-Guaranteed Notes (XS2618838564) maturity (EXIMBANK FY25 FS Note 18)
@@ -91,11 +92,11 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 28-Oct-29: Telekom Srbija $900m 7.000% Senior Unsecured Eurobond maturity (XS2921374273) (Telekom Srbija / Cbonds, Dec-26)
 - 30-Jun-30: Energo-Pro EUR 750m 8.000% Green Senior Notes maturity (XS3063695715) (Energo-Pro / Fitch, Dec-26)
 - 30-Apr-31: Energo-Pro EUR 300m 6.450% Green Senior Notes maturity (XS3201977918) (Energo-Pro / Fitch, Dec-26)
-- 15-Dec-26: Golar LNG FLNG Hilli sale-and-leaseback upsize to $960m targeted closing, releasing ~$472m net liquidity toward ~$2.27bn pro-forma total liquidity (Golar LNG Q326 release, Nov-26)
+- 15-Dec-26: Golar LNG executed Hilli FLNG S&LB $960m upsize amendment and commenced SESA subsea pipeline installation (Golar LNG RNS, 15-Dec-26)
 - 15-Dec-26: Zorlu Enerji post-RD cure & 6-month coupon deferral implementation watch following 01-Dec-26 Fitch downgrade to RD and immediate upgrade to CC after >95% bondholder consent (Fitch / KAP, Dec-26)
 - 31-Dec-26: Vodafone Ukraine early full Eurobond redemption at par ($273.66m remaining principal on 9.625% Feb-27 notes XS2114201622 via up to $350m US DFC financing) (VF Ukraine, Dec-26)
 - 11–12 Dec-26: IMF Executive Board completed 8th and final EFF review + 3rd and final RSF review unlocking ~$2.3B ($1.5B EFF + $800M RSF; $9.5B cumulative), with Egypt signaling no follow-up IMF loan program (IMF / Daily News Egypt, Dec-26)
-- 11-Dec-26: Ethiopia $1.0B Eurobond exchange offer voting/submission deadline ahead of 18-Dec-26 expected settlement into $880M 6.15% Jul-2029 amortizing bond (Fitch expected B-; China cancelled $39M interest-free loans) (BirrMetrics / MoFED, Dec-26)
+- 11-Dec-26: Ethiopia $1.0B Eurobond exchange offer cleared creditor voting with 98.46% approval ahead of 18-Dec-26 settlement into $880M 6.15% Jul-2029 amortizing bond (Capital Ethiopia / MoFED, Dec-26)
 - 11-Dec-26: Zorlu Enerji applied to Turkey's SPK via KAP for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji without capital change (KAP, 11-Dec-26)
 - 15-Dec-26: Braskem SDNY Chapter 15 docket (Case No. 26-11522, Judge Michael E. Wiles) & Brazil RJ court documentation extension watch following contested Braskem America Finance 2041 notes hearings (SDNY / ICIS, Dec-26)
 - 18-Dec-26: Ethiopia expected settlement of $880M 6.15% Jul-2029 restructured Eurobond exchange exiting 3-year sovereign default (MoFED / Fitch, Dec-26)
@@ -184,6 +185,11 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, 09-Oct-26) (Metinvest, run 2026-10-30_1955_metinvest)
 - 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, 09-Oct-26) (Metinvest Barclays report and model, run 2026-11-03_1200_metinvest-barclays-report-and-model)
 - 28-Nov-27: $1.50B 6.500% Eurobond maturity (DMO, Sep-26) (Nigeria sovereign credit, run 2026-11-04_0800_nigeria-sovereign-credit)
+- 16-Feb-27: Bank of Industry (Nigeria) EUR 750m 7.500% FGN-guaranteed Eurobond (XS2442763699) final maturity (BOI Nigeria FY25 Annual Report, Dec-26)
+- 16-Nov-27: Luminor Bank EUR 300m Senior Preferred EMTN (XS2888497067) first call window ahead of Sep-28 maturity (Moody's / Luminor IR, Dec-26)
+- 17-May-27: Ignitis grupė EUR 300m 2.000% Green Senior Unsecured EMTN (XS1646530565) maturity (Ignitis 9M26 Fact Sheet, Nov-26)
+- 30-Nov-30: Kuwait International Bank (KIB) $300m Tier 2 Subordinated Sukuk (XS2262982072) maturity after Nov-25 reset (KIB IR / Fitch, Dec-26)
+- 19-May-31: Eesti Energia EUR 500m Green Senior Notes (XS3338741567) final maturity (Eesti Energia Q326 Report, Nov-26)
 - 01-Jan-28 Enactment of 5% Personal Income Tax under Royal Decree No. 56/2025 (Official Gazette, Jul-25). (Oman sovereign credit, run 2026-10-08_1337_oman-sovereign-credit)
 - 15-Jan-28 Maturity of $1.0bn JOR 7.750% Eurobond (XS2490731721) (Ministry of Finance, Sep-26). (Jordan sovereign credit, run 2026-10-08_1404_jordan-sovereign-credit)
 - 15-Jan-28: USD 5.80% Eurobond maturity amortisation tranche of $506.25m (ISIN XS0240295575). (Luxembourg Stock Exchange, 08-Oct-26) (Iraq sovereign credit, run 2026-10-08_1433_iraq-sovereign-credit)

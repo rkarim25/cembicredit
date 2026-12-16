@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/qazaqgaz.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- QAZGAS 5.625% May 2036 ($700M, S&P BBB-): price 97.2, YTM 5.95%, spread 190bp (as of 2026-12-13).
+- QAZGAS 5.625% May 2036 ($700M, S&P BBB-): price 97.2, YTM 5.95%, spread 190bp (as of 2026-12-16).
 - Rating as recorded: BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 1259400.2 |  |  |  |  |  |
-| 2025A | 1349814.0 |  |  |  |  |  |
+| 2024A | 1259400.0 | 43211.0 | -229597.0 | -25329.0 | 0.0 |  |
+| 2025A | 1349814.0 | 4194.0 | -256846.0 | 80412.0 | 0.23 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=qazaqgaz) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/qazaqgaz.json)

@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 14-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 16-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -163,3 +163,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 24-Nov-26: CBN 308th MPC meeting (CBN calendar, Sep-26)
 - [Calendar] 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26)
 - [Calendar] 28-Nov-27: $1.50B 6.500% Eurobond maturity (DMO, Sep-26)
+
+### 16-Dec-26 (CEMBI credit & macro desk update)
+- [Market] Nigeria's DMO offered NGN 2.0 trillion across domestic bonds at its 14-Dec-26 auction with coupons ranging from 17.945% to 21.00%; investor demand declined ~29% as yields adjusted higher (Intellinews, Dec-26).

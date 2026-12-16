@@ -16,7 +16,7 @@
     "model_file": "Dangote_Refinery_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810dbe29cf68d8e1ebf3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dangote_Refinery_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-16",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -95,6 +95,13 @@
     "thesis": "Dangote Refinery swung to $5.52bn EBITDA and $4.73bn net profit on $22.48bn revenue in 9M26, flipping from $1.73bn YE25 net debt to $650.8m net cash. However, 9M26 margins benefited from Middle East disruption, 30-40% of crude is imported, and $15-16bn Lamu/1.4mbpd capex plus $3.99bn DIL parent loans require covenant clarity. Structural recovery anchored by Nigeria energy asset perimeter and DAPERE 7.50% Jul 2031 ($750m 144A, issued Jul-26) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "dangote_ref",
+      "section": "Recent News & Credit Catalysts",
+      "date": "2026-12-16",
+      "source": "NGX / Moneyweb / Dangote Group (Dec-26)",
+      "note": "01-Dec-26 NGX Debut & Botswana DR: Shares began trading on NGX following NGN 2.80trn IPO, accompanied by mid-Dec-26 Botswana Stock Exchange depository receipt listing and $68bn 2030 Africa expansion blueprint."
+    },
     {
       "issuer_id": "dangote_ref",
       "section": "Recent News & Credit Catalysts",
@@ -1165,6 +1172,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1271,7 +1291,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-16",
     "verdict": {
       "stance": "Neutral / Cash Surge vs Feedstock, DIL Governance & Lamu Capex Risk",
       "target_price": null,
@@ -1296,6 +1316,7 @@
       "ownership_governance": "Dangote Industries Limited (DIL) parent; Oct-26 partial IPO."
     },
     "recent_drivers": [
+      "01-Dec-26 NGX Debut & Botswana DR: Shares began trading on NGX following NGN 2.80trn IPO, accompanied by mid-Dec-26 Botswana Stock Exchange depository receipt listing and $68bn 2030 Africa expansion blueprint.",
       "Dec-26 Vision 2030 Expansion: Post-NGX IPO (`DANGREF`), unveiled $68bn Vision 2030 roadmap to double Lagos to 1.4m bbl/d and build 700 kbbl/d refineries in Egypt (New Alamein) & Kenya using cash flow, Eurobonds & green bonds.",
       "Dec-26 Milestone: Executed Africa's largest retail IPO on NGX (ticker DANGREF, 5.33bn shares / ~N2.798trn [$2.05bn], >N5.85trn demand) and announced plans for a rated 10-year corporate bond.",
       "Nov-26 9M26 Results: Rev $22.48bn, EBITDA $5.52bn, PAT $4.73bn, CFO $3.68bn, net cash $650.8m.",

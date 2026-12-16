@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "id": "luminor",
+    "name": "Luminor Bank AS",
+    "ticker": "LUMINOR",
+    "country": "Estonia",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "LUMINOR 3.551% Jun 2029 Senior Preferred (EUR 300m, XS3079969104)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Luminor_Bank_AS_Credit_Model.xlsx",
+    "notion_id": "4381d0ad-68c6-81f4-bae4-da553ef613af",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Luminor_Bank_AS_Credit_Model.xlsx",
+    "last_updated": "2026-12-16",
+    "model_type": "bank",
+    "financials_currency": "EUR",
+    "provenance": "financials built 16-Dec-26 from Luminor Bank AS Annual Report 2025 & 3Q 2026 Interim Report (EUR m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Luminor Bank AS Annual Report 2025 (2024 comparative, luminor.ee)",
+      "assets": 15900.0,
+      "loans": 10535.4,
+      "deposits": 11400.0,
+      "nii": 507.7,
+      "revenue": 632.9,
+      "net_profit": 202.2,
+      "cet1_pct": 20.1,
+      "car_pct": 20.1,
+      "ldr_pct": 92.4,
+      "observations": {
+        "notes": "FY24 NII EUR 507.7m, Total Op Income EUR 632.9m, Net Profit EUR 202.2m, Loans EUR 10.54bn, CET1 20.1%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Luminor Bank AS Annual Report 2025 (published 27-Mar-26, luminor.ee)",
+      "assets": 15902.0,
+      "loans": 11491.4,
+      "deposits": 11510.7,
+      "nii": 419.8,
+      "revenue": 537.2,
+      "net_profit": 157.7,
+      "cet1_pct": 20.2,
+      "car_pct": 20.2,
+      "npl_pct": 2.0,
+      "cost_to_income_pct": 64.2,
+      "roe_pct": 8.6,
+      "lcr_pct": 174.6,
+      "ldr_pct": 99.8,
+      "observations": {
+        "notes": "FY25 audited: Assets EUR 15,902.0m, Loans EUR 11,491.4m (+EUR 956m YoY), Deposits EUR 11,510.7m, CET1 20.2% (incl. retained profit), MREL 35.54%, Stage 3 NPL 2.0%, LCR 174.6%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Luminor Bank AS 3Q 2026 Interim Report (Nov-26, luminor.ee)",
+      "assets": 16907.2,
+      "loans": 12295.2,
+      "deposits": 12386.8,
+      "nii": 114.6,
+      "revenue": 143.8,
+      "net_profit": 36.1,
+      "cet1_pct": 16.2,
+      "car_pct": 20.2,
+      "npl_pct": 1.8,
+      "cost_to_income_pct": 70.5,
+      "roe_pct": 8.0,
+      "lcr_pct": 169.3,
+      "ldr_pct": 99.3,
+      "observations": {
+        "notes": "Q326 balance sheet at 30-Sep-26 (Assets EUR 16.91bn, Loans EUR 12.30bn, Deposits EUR 12.39bn); Q326 standalone P&L: NII EUR 114.6m (+8.2% YoY), Op Income EUR 143.8m (+6.8% YoY), Net Profit EUR 36.1m (incl. EUR 8.0m Maksekeskus goodwill write-down). Regulatory CET1 16.2% (16.8% incl. profit), CAR 20.2%, Stage 3 NPL improved to 1.8%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "LUMINOR 4.042% Senior Preferred Fix-to-Float due Sep 2028",
+      "tranche_name": "Luminor EUR 300m 4.042% Senior Preferred EMTN due Sep 2028",
+      "instrument_type": "Senior Preferred MREL EMTN",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "4.042%",
+      "maturity": "2028-09-10",
+      "maturity_date": "2028-09-10",
+      "seniority": "Senior Preferred",
+      "isin": "XS2888497067",
+      "governing_law": "English",
+      "observation": "MREL-eligible Senior Preferred EMTN; 2026 (XS2576365188) and 2027 (XS2633112565) notes early redeemed."
+    },
+    {
+      "instrument": "LUMINOR 3.551% Senior Preferred Fix-to-Float due Jun 2029",
+      "tranche_name": "Luminor EUR 300m 3.551% Senior Preferred EMTN due Jun 2029",
+      "instrument_type": "Senior Preferred MREL EMTN",
+      "currency": "EUR",
+      "amount_issued_usd_m": 324.0,
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "3.551%",
+      "maturity": "2029-06-12",
+      "maturity_date": "2029-06-12",
+      "seniority": "Senior Preferred",
+      "isin": "XS3079969104",
+      "governing_law": "English"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 324.0,
+    "2029": 324.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 648.0,
+    "source": "Luminor EMTN outstanding benchmark Senior Preferred notes (EUR 600m at 1.08 USD/EUR) post Jan-25 & Jun-26 calls of 2026/2027 notes."
+  },
+  "covenant_analysis": {
+    "summary": "ECB SSM-supervised Baltic bank maintaining 16.2% regulatory CET1 (16.8% incl. Q3 profit) vs 15.0% management target, 20.2% Total CAR, and 35.54% MREL (YE25) well above SRB requirements.",
+    "covenants": [
+      {
+        "covenant": "Management CET1 Target",
+        "limit": "15.0% target",
+        "actual": "16.2% reg / 16.8% incl. profit (30-Sep-26)",
+        "headroom": "+120-180 bps above management floor"
+      },
+      {
+        "covenant": "Total Capital Ratio (CAR)",
+        "limit": ">= 13.5% SREP",
+        "actual": "20.2% (30-Sep-26)",
+        "headroom": "+670 bps"
+      },
+      {
+        "covenant": "MREL / LCR",
+        "limit": "LCR >= 100%",
+        "actual": "MREL 35.54% (YE25) / LCR 169.3% (3Q26)",
+        "headroom": "Robust"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Customer Deposit Base, Covered Bond Programme & ECB Liquidity",
+    "total_committed_capacity_usd_m": 13377.7,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 13377.7,
+    "cash_and_equivalents_usd_m": 2500.0,
+    "total_liquidity_usd_m": 2500.0,
+    "maturity_date": "2029-06-12",
+    "notes": "EUR 12.39bn customer deposits (99.3% LDR), 169.3% LCR at 30-Sep-26, and Baltic covered bond market access."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-16",
+    "verdict": {
+      "stance": "Overweight / High-Capital Pan-Baltic Bank Clearing 2026-2027 MREL Refis (Moody's A3)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Luminor Bank AS (Moody's A3 Senior / A2 Deposits; 80% Blackstone / 20% DNB & Nordea) is the third-largest bank across Estonia, Latvia, and Lithuania with EUR 16.9bn assets, clean 1.8% Stage 3 NPLs, and 20.2% Total CAR. Proactive early calls of its 7.25% 2026 and 7.75% 2027 notes leave a clean runway until Sep-28, while Q326 NII inflected +8.2% YoY."
+    },
+    "positives": [
+      "Strong capitalization & MREL: 20.2% Total CAR, 16.2%-16.8% CET1 (post-capital distributions), and 35.54% MREL.",
+      "Clean and improving asset quality: Stage 3 NPL ratio dropped to 1.8% at Q326 (EUR 224.3m gross) with net EUR 4.3m ECL writeback.",
+      "Eliminated 2026-2027 high-coupon debt wall via calls of 7.25% 2026 and 7.75% 2027 notes; next benchmark maturity is Sep-28 (XS2888497067).",
+      "High liquidity buffer (169.3% LCR) and balanced 99.3% loan-to-deposit ratio across EUR 12.39bn deposits."
+    ],
+    "negatives": [
+      "Elevated cost-to-income ratio (70.5% in Q326 vs 64.2% FY25) due to IT migration and EUR 8.0m Maksekeskus goodwill impairment.",
+      "Baltic macroeconomic sensitivity and geopolitical tail risk bordering Russia/Belarus.",
+      "Private equity (Blackstone) majority ownership drives periodic capital distributions toward 15% CET1 target."
+    ],
+    "background": "Luminor Bank AS is a leading pan-Baltic universal bank formed from the merger of Nordea and DNB Baltic operations, headquartered in Tallinn with branches in Latvia and Lithuania and majority-owned by a Blackstone-led consortium (~80%).",
+    "recent_drivers": [
+      "Nov-26 3Q26 Interim Report: NII rose +8.2% YoY to EUR 114.6m, Assets reached EUR 16.91bn, Deposits EUR 12.39bn, Stage 3 NPL improved to 1.8%, LCR 169.3%.",
+      "Jun-26 Early Redemption: Called and redeemed EUR 300m 7.75% Jun-27 Senior Preferred notes (XS2633112565) ahead of schedule.",
+      "Mar-26 FY25 Annual Report: Net profit EUR 157.7m, Loans +EUR 956m to EUR 11.49bn, CET1 20.2%, MREL 35.54%.",
+      "Q326 Capital Update: Regulatory CET1 normalized to 16.2% (16.8% incl. period profit) with Total CAR stable at 20.2%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-20",
+        "event": "FY 2026 Preliminary & Audited Annual Results",
+        "impact": "Tests IT cost normalization and full-year NII recovery."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Blackstone Exit / Strategic Ownership Review Watch",
+        "impact": "Potential strategic bank acquirer would support spread tightening toward Nordic peers."
+      },
+      {
+        "date": "2028-09-10",
+        "event": "XS2888497067 EUR 300m 4.042% Senior Preferred Maturity",
+        "impact": "Next benchmark EMTN refinancing window."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm 2027 cost-to-income normalization path as IT platform transformation spending winds down.",
+        "focus_area": "Operating Efficiency",
+        "relevance": "Q326 C/I hit 70.5%."
+      },
+      {
+        "question": "Clarify dividend and capital return cadence relative to the 15.0% management CET1 target.",
+        "focus_area": "Capital Buffers",
+        "relevance": "CET1 moved from 20.2% YE25 to 16.2% reg at Q326."
+      },
+      {
+        "question": "Detail 2027 MREL senior/covered bond issuance appetite after redeeming 2026 and 2027 notes.",
+        "focus_area": "Funding Plan",
+        "relevance": "Guides secondary curve supply."
+      },
+      {
+        "question": "Assess Baltic mortgage and SME credit demand sensitivity to ECB rate trajectory.",
+        "focus_area": "NIM & Asset Quality",
+        "relevance": "NII represents ~80% of operating income."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Management CET1 Target",
+      "management_target": "15.0% CET1 target floor",
+      "current_runrate": "16.2% regulatory / 16.8% incl. Q3 profit",
+      "tracking_status": "On Track",
+      "variance_analysis": "Maintains 120-180 bps buffer above internal 15% target despite capital distributions.",
+      "last_guided_source": "Luminor 3Q 2026 Interim Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-20",
+    "period": "FY 2026 Audited",
+    "source": "Luminor Investor Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-16",
+      "title": "Initial Institutional Coverage — Luminor Bank AS (Moody's A3)",
+      "source": "Luminor Annual Report 2025 & 3Q 2026 Interim Report",
+      "status": "Active",
+      "summary": "Built 2024A-3Q26 EUR bank model with assets, loans, deposits, CET1/CAR, NPL, LCR, MREL, and verified EMTN curve."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "luminor",
+      "section": "Funding & MREL",
+      "date": "2026-12-16",
+      "source": "Luminor 3Q26 Report",
+      "note": "Called EUR 300m 7.75% Jun-27 notes in Jun-26; remaining EMTN benchmark stack is XS2888497067 (Sep-28) & XS3079969104 (Jun-29)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-16",
+      "period_name": "2026-12-16",
+      "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}
