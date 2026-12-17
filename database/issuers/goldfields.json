@@ -1197,6 +1197,19 @@
       "ebitda": 2847.4,
       "fcf": 423.6,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": 2847.4,
+      "fcf": 423.6,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {

@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-17",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials built 27-Nov-26 from VF Ukraine FY24/FY25 Annual Reports & H126 Results; quotes await [BBG]"
@@ -71,7 +71,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-17",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -96,6 +96,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing.",
       "Implemented 01-Dec-26 fixed broadband ('Gigabit Net') tariff hike to cover autonomous backup-power diesel/battery costs and crossed 1m 5G testers in Kyiv ahead of 31-Dec par call on $273.66m Feb-27 notes via DFC.",
       "Dec-26 Early Redemption Notice (31-Dec-26): Set early full redemption date of 31-Dec-26 at par plus accrued interest for remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) funded via up to $350m US DFC facility.",
       "Dec-26 Refinancing Catalyst: Announced plan to deploy up to $350m US DFC financing to redeem the entire $271m 9.625% Feb-2027 Eurobond at par ahead of maturity.",
@@ -150,12 +151,9 @@
     }
   ],
   "next_earnings_release": {
-    "scheduled_date": "2026-12-15",
-    "period_reporting": "Feb-2027 Maturity / LME Update",
-    "confirmation_status": "Estimated",
-    "call_time": "14:00 Local",
-    "ir_webcast_url": "https://www.vodafone.ua/en/about/investors",
-    "days_to_earnings": 18
+    "expected_date": "2027-03-30",
+    "period": "FY 2026 Audited",
+    "source": "Vodafone Ukraine Annual Cycle"
   },
   "management_questions": [
     {
@@ -177,6 +175,13 @@
   "annotations": [
     {
       "issuer_id": "vodafone_ukraine",
+      "section": "News & Catalysts",
+      "date": "2026-12-17",
+      "source": "Vodafone Ukraine / Cbonds (Dec-26)",
+      "note": "Countdown to 31-Dec-26 full par call eliminating 2027 Eurobond refinancing wall via US DFC facility."
+    },
+    {
+      "issuer_id": "vodafone_ukraine",
       "sector": "Technology",
       "topic": "H126 $262m Cash (0.9x Leverage) Ahead of Feb-27 Maturity",
       "source": "VF Ukraine / Fitch (2026)",
@@ -184,6 +189,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "31-Dec Par Redemption via DFC Facility Watch",
+      "source": "Vodafone Ukraine / Cbonds (Dec-26)",
+      "status": "Active",
+      "summary": "Countdown to 31-Dec-26 full par call eliminating 2027 Eurobond refinancing wall via US DFC facility."
+    },
     {
       "date": "2026-12-12",
       "title": "Dec-26 Eurobond Early Par Redemption Set for 31-Dec-26",
@@ -367,6 +379,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

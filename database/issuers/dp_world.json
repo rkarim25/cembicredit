@@ -1205,6 +1205,19 @@
       "ebitda": 5450.0,
       "fcf": 3309.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+      "price": 98,
+      "ytm": 5.35,
+      "spread_bp": 120,
+      "net_leverage": 4.1,
+      "ebitda": 5450.0,
+      "fcf": 3309.0,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [

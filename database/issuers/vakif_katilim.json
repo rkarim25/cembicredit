@@ -123,10 +123,9 @@
     }
   ],
   "next_earnings_release": {
-    "date": "2027-02-26",
-    "event": "FY2026 Audited BRSA Consolidated Results (Est.)",
-    "source": "KAP / Vak\u0131f Kat\u0131l\u0131m",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-02-25",
+    "period": "FY 2026 Audited",
+    "source": "Vak\u0131f Kat\u0131l\u0131m KAP Cycle"
   },
   "management_questions": [
     {
@@ -265,6 +264,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "BB- Stable (Fitch)",
       "price": null,
       "ytm": null,

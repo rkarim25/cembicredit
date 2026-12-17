@@ -54,7 +54,7 @@
       "car_pct": 39.98,
       "npl_pct": 1.9,
       "observations": {
-        "notes": "FY24 audited: Assets +73.6% YoY to NGN 6.79trn on FX revaluation & €1.88bn Afreximbank Syndicated IV facility; CAR 39.98%, Tier 1 30.03%, NPL ~1.9%, PAT NGN 160.3bn. Wholesale DFI with zero retail deposits."
+        "notes": "FY24 audited: Assets +73.6% YoY to NGN 6.79trn on FX revaluation & \u20ac1.88bn Afreximbank Syndicated IV facility; CAR 39.98%, Tier 1 30.03%, NPL ~1.9%, PAT NGN 160.3bn. Wholesale DFI with zero retail deposits."
       }
     },
     {
@@ -194,7 +194,7 @@
     "recent_drivers": [
       "FY25 Audited Accounts (Nov-26 Release): Core NII surged +93.6% YoY to NGN 497.9bn, CAR held at 37.05% (Tier 1 28.07%), Equity rose to NGN 909.5bn, PAT NGN 76.1bn.",
       "Feb-25 Debt Paydown: Fully repaid EUR 1.0bn Afreximbank Syndicated Lending II facility on schedule (Note 32.1(ii)).",
-      "FY25 Disbursements: Deployed record NGN 636bn–645bn across 7,000+ Nigerian industrial & MSME enterprises while keeping NPLs near 1.9%.",
+      "FY25 Disbursements: Deployed record NGN 636bn\u2013645bn across 7,000+ Nigerian industrial & MSME enterprises while keeping NPLs near 1.9%.",
       "New CBN Funding: Secured NGN 200bn new CBN long-term facility in FY25 alongside NGN 374.9bn paydown on Afreximbank Syndicated IV."
     ],
     "catalysts": [
@@ -256,7 +256,7 @@
   "historical_notes": [
     {
       "date": "2026-12-16",
-      "title": "Initial Institutional Coverage — Bank of Industry Nigeria (Fitch B / Moody's B3)",
+      "title": "Initial Institutional Coverage \u2014 Bank of Industry Nigeria (Fitch B / Moody's B3)",
       "source": "BOI Audited 2025 Annual Report & Accounts (352p PDF)",
       "status": "Active",
       "summary": "Built 2023A-2025A NGN DFI model directly from audited 5-year summary, Note 32 borrowings (EUR 750m Feb-27 Eurobond), and Note 45 Basel II CAR (37.05%)."
@@ -276,6 +276,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
       "price": null,
       "ytm": null,

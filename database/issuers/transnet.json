@@ -192,12 +192,9 @@
     }
   ],
   "next_earnings_release": {
-    "scheduled_date": "2026-12-15",
-    "period_reporting": "H1 FY27 Interim",
-    "confirmation_status": "Estimated",
-    "call_time": "11:00 Johannesburg",
-    "ir_webcast_url": "https://www.transnet.net/InvestorRelations/",
-    "days_to_earnings": 19
+    "expected_date": "2027-01-15",
+    "period": "H1 FY27 Interim (Est.)",
+    "source": "Transnet IR Reporting Cycle"
   },
   "market_history": [
     {
@@ -399,6 +396,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "Ba3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "Ba3 (Moody's)",
       "price": null,
       "ytm": null,

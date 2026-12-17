@@ -16,7 +16,7 @@
     "model_file": "Petra_Diamonds_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petra_Diamonds_Credit_Model.xlsx",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Petra Diamonds FY25/FY26 Reports, S&P SD Action (Jul-26) & Nov-26 LSE Suspension; quotes await [BBG]",
@@ -90,7 +90,7 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "verdict": {
       "stance": "Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline",
       "target_price": null,
@@ -115,6 +115,7 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
+      "Mid-Dec-26 Rough Tender & Liquidity Watch: Navigating Q4 rough tender cash collections ahead of 15-Jan-27 deferred senior debt interest date and delayed FY26 audited accounts.",
       "Dec-26 Finsch Mine Fallout: South African Finsch mine subsidiary business rescue progressed to employee retrenchments and asset liquidation process amid depressed rough diamond pricing, alongside ongoing group strategic review.",
       "Dec-26 strategic review continues under interim chair Lerato Molebatsi weighing asset disposals alongside reporting delays and 15-Jan-27 deferred interest milestone.",
       "Dec-26 Refinancing & Operational Watch: Executed multi-faceted balance sheet package extending $228m 2L notes to Mar-2030 and RCF to Dec-2029 with cash-or-equity interest toggle and rights issue.",
@@ -185,6 +186,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "petra_diamonds",
+      "section": "News & Catalysts",
+      "date": "2026-12-17",
+      "source": "Petra Diamonds / Bonas Group (Dec-26)",
+      "note": "Managing $348m net debt / $7m cash liquidity through December rough tender cycle ahead of 15-Jan-27 interest milestone."
+    },
     {
       "issuer_id": "petra_diamonds",
       "section": "Recent News & Credit Catalysts",
@@ -424,6 +432,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Lagging"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -436,6 +457,13 @@
     "thesis": "In Nov-26 Petra Diamonds' LSE shares were suspended after delaying FY26 audited accounts and its CEO resigned amid Finsch business rescue proceedings. Liquidity was temporarily patched by a $20m Cullinan diamond advance-payment offtake and a 12-month senior lender extension ahead of the Jan-27 deferred interest deadline. Structural recovery anchored by South Africa materials asset perimeter and PDL 10.5%/11.5% 2L Notes Mar 2030 ($228M, XS2289895927) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Dec-26 Rough Diamond Tender & Jan-27 Interest Watch",
+      "source": "Petra Diamonds / Bonas Group (Dec-26)",
+      "status": "Active",
+      "summary": "Managing $348m net debt / $7m cash liquidity through December rough tender cycle ahead of 15-Jan-27 interest milestone."
+    },
     {
       "date": "2026-12-12",
       "title": "Multi-Faceted 2029/2030 Maturity Extension & PIK/Equity Toggle",

@@ -291,12 +291,24 @@
       "ebitda": 6806.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.46,
+      "ebitda": 6806.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
-    "date": "2027-03-24",
-    "event": "FY2026 Consolidated Financial Report (Est.)",
-    "source": "WSE / Enea IR",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-03-24",
+    "period": "FY 2026 Audited",
+    "source": "Enea S.A. WSE Reporting Cycle"
   }
 }

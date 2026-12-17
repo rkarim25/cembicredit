@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -610,6 +610,13 @@
     }
   },
   "annotations": [
+    {
+      "issuer_id": "aragvi",
+      "section": "News & Catalysts",
+      "date": "2026-12-17",
+      "source": "Aragvi RNS Consent Notice (15\u201317 Dec-26)",
+      "note": "Following overwhelming 15-Dec consent approval and PXF extension to Jun-27, first monthly rolling 3-month cash flow forecast is due 18-Dec-26 under $1.342bn debt cap."
+    },
     {
       "issuer_id": "aragvi",
       "section": "Recent News & Credit Catalysts",
@@ -1729,6 +1736,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1890,7 +1910,7 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-17",
     "verdict": {
       "stance": "Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)",
       "target_price": null,
@@ -1915,6 +1935,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "18-Dec-26 First Rolling 3M Cash Flow Delivery: Follows 15-Dec-26 RNS consent approval (93.51% on 2029s / 99.19% on 2031s) and PXF facility extension to 30-Jun-27.",
       "15-Dec-26 RNS Consent Results: Aragvi Finance International DAC published consent solicitation results showing 93.51% electronic consents on $650m 11.125% 2029s and 99.19% on $300m 12.75% 2031s; PXF lenders confirmed support to extend facility maturity to 30-Jun-27 ahead of 18-Dec first rolling 3M cash flow delivery.",
       "Early Dec-26: S&P downgraded Aragvi to 'SD' (notes 'D') and Fitch downgraded to 'RD' after grace period expired on the $450m notes' Nov-20 coupon amid PXF refinancing failure and $44m coupon deferral consent.",
       "07-Dec-26 Consent & Grace Deadline: Aragvi navigated 07-Dec-26 consent/amendment thresholds after late-Nov coupon misses (S&P SD / Fitch RD), offering enhanced cash flow reporting & business plan transparency for early-2027 deferral.",
@@ -1967,6 +1988,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Post-Consent Monitoring & 18-Dec Cash Flow Milestone",
+      "source": "Aragvi RNS Consent Notice (15\u201317 Dec-26)",
+      "status": "Active",
+      "summary": "Following overwhelming 15-Dec consent approval and PXF extension to Jun-27, first monthly rolling 3-month cash flow forecast is due 18-Dec-26 under $1.342bn debt cap."
+    },
     {
       "date": "2026-12-12",
       "title": "07-Dec-26 Consent Solicitation & Reporting Stipulations",

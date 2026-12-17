@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "id": "avilease",
+    "name": "AviLease (Aircraft Leasing Company)",
+    "ticker": "AVILSE",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Transportation",
+    "type": "corp",
+    "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "AVILSE 4.750% Nov 2030 Sr Unsec ($850m, XS3227332080) & 5.500% Jun 2031 ($650m, XS3424466806)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "AviLease_Credit_Model.xlsx",
+    "notion_id": "4391d0ad-68c6-81cd-9ce6-ef98b66ed468",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AviLease_Credit_Model.xlsx",
+    "last_updated": "2026-12-17",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "financials built 17-Dec-26 from AviLease Audited Consolidated FS for FY2025 (LSE RNS 8876V, 09-Mar-26) & Fitch/Moody's bond filings (USD m); quotes await [BBG]",
+    "net_leverage_2025a": 6.54,
+    "fcf_2025a": -1629.0
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "AviLease Audited Consolidated FS FY2025 (Comparative FY24, LSE RNS 8876V, 1 USD = 3.75 SAR)",
+      "revenue": 557.5,
+      "ebitda": 468.3,
+      "reported_ebitda": 467.1,
+      "calculated_ebitda": 468.3,
+      "da": 232.2,
+      "ebit": 236.1,
+      "net_profit": 61.0,
+      "cfo": 509.8,
+      "capex": 1175.9,
+      "cash_interest": 165.9,
+      "tax_expense": 2.2,
+      "fcf": -832.0,
+      "cash": 906.9,
+      "gross_debt": 3488.6,
+      "net_debt": 2581.7,
+      "net_leverage": 5.51,
+      "assets": 7990.6,
+      "equity": 3954.7,
+      "observations": {
+        "notes": "Audited FY24 lease rev $549.4m + other $8.1m = $557.5m; net op profit $236.1m + aircraft depr $232.2m = $468.3m calc EBITDA; OCF $509.8m vs aircraft additions $1,172.0m + PPE $3.8m; cash interest paid $165.9m; net loans/borrowings $3,488.6m ($3,523.8m face)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+      "revenue": 663.8,
+      "ebitda": 556.0,
+      "reported_ebitda": 528.2,
+      "calculated_ebitda": 556.0,
+      "da": 251.4,
+      "ebit": 304.6,
+      "net_profit": 108.4,
+      "cfo": 548.7,
+      "capex": 1956.9,
+      "cash_interest": 220.8,
+      "tax_expense": 1.5,
+      "fcf": -1629.0,
+      "cash": 952.4,
+      "gross_debt": 4607.2,
+      "net_debt": 3654.8,
+      "net_leverage": 6.57,
+      "assets": 9255.6,
+      "equity": 3999.9,
+      "observations": {
+        "notes": "Audited FY25 rev $663.8m (+19.1% YoY); net op profit $304.6m + aircraft depr $251.4m = $556.0m calc EBITDA (CF op profit before WC $528.2m); gross capex $1,956.9m ($1,698.3m aircraft + $258.3m PDP + $0.3m PPE, offset by $529.5m aircraft sale proceeds -> net investing -$1,402.3m); net loans $4,607.2m ($4,643.8m face), Note 28 Net Debt/Equity 0.91x."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "AVILSE 4.750% Senior Unsecured Notes due Nov 2030",
+      "tranche_name": "AviLease Capital Ltd $850m 4.750% Senior Unsecured Notes due Nov 2030",
+      "instrument_type": "Senior Unsecured Eurobond (144A/Reg S)",
+      "currency": "USD",
+      "amount_issued_usd_m": 850.0,
+      "amount_outstanding_usd_m": 850.0,
+      "coupon": "4.750%",
+      "maturity": "2030-11-18",
+      "maturity_date": "2030-11-18",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3227332080",
+      "governing_law": "English",
+      "observation": "Reg S XS3227332080 / 144A US05370HAA14; debuted Nov-25 under GMTN programme guaranteed by Aircraft Leasing Company."
+    },
+    {
+      "instrument": "AVILSE 5.500% Senior Unsecured Notes due Jun 2031",
+      "tranche_name": "AviLease Capital Ltd $650m 5.500% Senior Unsecured Notes due Jun 2031",
+      "instrument_type": "Senior Unsecured Eurobond (144A/Reg S)",
+      "currency": "USD",
+      "amount_issued_usd_m": 650.0,
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "5.500%",
+      "maturity": "2031-06-30",
+      "maturity_date": "2031-06-30",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3424466806",
+      "governing_law": "English",
+      "observation": "Reg S XS3424466806 / 144A US05369MAA36; mid-2026 GMTN senior unsecured follow-on issuance."
+    },
+    {
+      "instrument": "Unsecured Syndicated Bank Term Loans & RCF Drawdowns",
+      "tranche_name": "Unsecured Bank Term Facilities (2026-2029 Maturities)",
+      "instrument_type": "Unsecured Bank Loans",
+      "currency": "USD",
+      "amount_issued_usd_m": 3793.8,
+      "amount_outstanding_usd_m": 3793.8,
+      "coupon": "5.44% avg floating (5.54% post-swap)",
+      "maturity": "2029-12-31",
+      "maturity_date": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Saudi",
+      "observation": "YE25 face unsecured bank loans $3,793.8m ($3,343.8m 2026-2029 + $450.0m 2026); 100% unsecured balance sheet."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 630.0,
+    "2027": 180.0,
+    "2028": 983.8,
+    "2029": 2000.0,
+    "2030_plus": 1500.0,
+    "total_outstanding_usd_m": 5293.8,
+    "source": "AviLease FY25 FS Note 14 principal maturity schedule ($4,643.8m at 31-Dec-25) plus mid-2026 $650m 2031 senior unsecured notes."
+  },
+  "covenant_analysis": {
+    "summary": "100% unsecured funding model with Net Debt / Equity maintenance covenant per bank facility agreements; YE25 actual Net Debt/Equity 0.91x (YE24: 0.66x) with full compliance.",
+    "covenants": [
+      {
+        "covenant": "Net Debt / Equity (Excl. Cash Flow Hedge Reserve)",
+        "limit": "Bank facility covenant (<1.5x–2.0x IG threshold)",
+        "actual": "0.91x (31-Dec-25)",
+        "headroom": "Substantial cushion (equity $4.07bn ex-hedge reserve)"
+      },
+      {
+        "covenant": "Unencumbered Asset Coverage",
+        "limit": "GMTN negative pledge / unencumbered fleet pool",
+        "actual": "100% unsecured debt stack",
+        "headroom": "$7.29bn aircraft + $0.62bn HFS assets unencumbered"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Unsecured Syndicated Revolving Credit Facilities & Cash",
+    "total_committed_capacity_usd_m": 1800.0,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": 1350.0,
+    "cash_and_equivalents_usd_m": 952.4,
+    "total_liquidity_usd_m": 2302.4,
+    "maturity_date": "2029-12-31",
+    "notes": "Per FY25 FS Note 14: Unsecured RCF aggregate borrowing capacity expanded to ~$1.8bn at YE25 (from $750m at YE24), supplemented by $952.4m cash and mid-2026 $650m 2031 bond proceeds."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
+    "restructuring_framework": "Saudi / English Unsecured GMTN",
+    "thesis": "100% PIF-owned Saudi aviation lessor (Baa2/BBB) backed by $4.0bn paid-in equity, 100% fleet utilization across 202 owned/managed new-tech aircraft ($9.3bn assets), and 100% unsecured debt architecture with $952m cash."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-17",
+    "verdict": {
+      "stance": "Overweight / High-Grade PIF Aviation Platform (Baa2 / BBB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Wholly owned by Saudi Arabia's PIF ($4.0bn equity base), AviLease combines 100% fleet utilization across 202 aircraft ($9.3bn assets) with a low 0.91x Net Debt/Equity ratio and 100% unsecured debt structure. FY25 revenue rose +19.1% to $663.8m and calculated EBITDA climbed +18.7% to $556.0m. Heavy growth capex ($1.96bn in FY25) is absorbed by strong OCF ($548.7m), aircraft trading proceeds ($529.5m), $952.4m cash, and $1.8bn RCF capacity."
+    },
+    "positives": [
+      "100% Public Investment Fund (PIF) ownership with $3.93bn paid-in share capital anchoring Baa2 (Moody's) / BBB (Fitch) ratings.",
+      "Conservative 0.91x Net Debt/Equity at YE25 vs global investment-grade aircraft lessors (2.0x–3.0x), leaving ample balance sheet headroom.",
+      "100% unsecured debt structure following Nov-25 $850m 2030 and mid-26 $650m 2031 GMTN issuances, preserving full fleet unencumberment.",
+      "100% fleet utilization across young, fuel-efficient Airbus/Boeing narrowbody/widebody fleet with $1.8bn RCF + $952m cash."
+    ],
+    "negatives": [
+      "Deeply negative post-capex FCF (-$1.63bn gross / -$1.10bn net of disposals in FY25) driven by ambitious Airbus/Boeing orderbook and PDP commitments.",
+      "High 2029 bank loan maturity wall ($2.0bn per Note 14) requiring continued capital markets term-out execution.",
+      "Lessee airline credit concentration and OEM delivery delay risks across narrowbody programs."
+    ],
+    "background": "Aircraft Leasing Company (AviLease) is a PIF-owned global aircraft lessor headquartered in Riyadh managing 202 owned and managed aircraft ($9.26bn total assets at YE25) with direct OEM orderbooks.",
+    "recent_drivers": [
+      "FY25 Audited Results (09-Mar-26 RNS): Revenue $663.8m (+19.1% YoY), Net Op Profit $304.6m (+29.0%), Calc EBITDA $556.0m, Net Profit $108.4m (+77.7%).",
+      "Mid-2026 Senior Unsecured Follow-On: Issued $650m 5.500% Notes due Jun 2031 (XS3424466806) to diversify bank debt and prefund deliveries.",
+      "Nov-25 Debut Eurobond: Issued $850m 4.750% Senior Unsecured Notes due Nov 2030 (XS3227332080) after securing Baa2/BBB ratings."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-10",
+        "event": "FY 2026 Audited Annual Financial Report (LSE RNS)",
+        "impact": "Confirms 2026 fleet deliveries, Net Debt/Equity trajectory vs 1.0x–1.5x comfort zone, and RCF term-out."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Ongoing EMTN / GMTN Issuance & 2028-2029 Bank Loan Refinancing",
+        "impact": "Smooths $2.0bn 2029 maturity wall into longer-dated USD bonds."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide updated 2026–2028 committed OEM aircraft capex and expected aircraft disposal proceeds.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Quantifies annual external funding needs ahead of 2028–2029 bank maturities."
+      },
+      {
+        "question": "Clarify target steady-state Net Debt/Equity ceiling under Moody's Baa2 and Fitch BBB rating thresholds.",
+        "focus_area": "Leverage Policy",
+        "relevance": "Tests equity support vs debt funding mix as portfolio scales beyond $10bn."
+      },
+      {
+        "question": "Detail strategy and timing to refinance the $2.0bn 2029 unsecured bank facility wall.",
+        "focus_area": "Maturity Wall",
+        "relevance": "Assesses annual USD bond supply cadence."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Debt / Equity",
+      "management_target": "Prudent IG cushion (YE25 actual 0.91x vs ~1.0x–1.5x lessor threshold)",
+      "current_runrate": "0.91x at 31-Dec-25 (up from 0.66x at 31-Dec-24)",
+      "tracking_status": "On Track",
+      "variance_analysis": "Backed by $4.0bn PIF equity and $548.7m OCF alongside active asset recycling ($529.5m FY25 disposals).",
+      "last_guided_source": "AviLease FY25 Consolidated FS Note 28",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-10",
+    "period": "FY 2026 Audited",
+    "source": "LSE RNS Annual Reporting Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Initial Institutional Coverage — AviLease (Baa2 / BBB)",
+      "source": "AviLease FY2025 Audited Consolidated FS (LSE RNS 8876V)",
+      "status": "Active",
+      "summary": "Built 2024A–2025A USD model directly from LSE RNS audited FS ($663.8m rev, $556.0m calc EBITDA, $4,607.2m net borrowings, $952.4m cash, 0.91x Net Debt/Equity) plus $1.5bn USD 2030–2031 Eurobond curve."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "avilease",
+      "section": "Financials & Capital Structure",
+      "date": "2026-12-17",
+      "source": "AviLease FY25 RNS 8876V / Fitch",
+      "note": "Audited FY25 rev $663.8m, calc EBITDA $556.0m, OCF $548.7m, gross aircraft+PDP capex $1,956.9m, cash $952.4m, face debt $4,643.8m ($3,691.3m net debt); $850m 4.75% Nov-30 & $650m 5.50% Jun-31 notes."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.51,
+      "ebitda": 468.3,
+      "fcf": -832.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

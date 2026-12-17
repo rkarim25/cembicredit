@@ -122,10 +122,9 @@
     }
   ],
   "next_earnings_release": {
-    "date": "2027-02-04",
-    "event": "FY2026 Audited Financial Results (Est.)",
-    "source": "Tadawul / Bank Albilad",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-02-04",
+    "period": "FY 2026 Audited",
+    "source": "Bank Albilad Tadawul Cycle"
   },
   "management_questions": [
     {
@@ -264,6 +263,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
       "price": null,
       "ytm": null,

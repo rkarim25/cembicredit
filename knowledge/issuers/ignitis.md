@@ -4,7 +4,7 @@ _Page created 16-Dec-26 from `database/issuers/ignitis.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ Stable (S&P) / Baa1 Stable (Moody's).
 

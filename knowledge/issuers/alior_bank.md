@@ -4,7 +4,7 @@ _Page created 14-Dec-26 from `database/issuers/alior_bank.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- Stable (Fitch) / BBB- (S&P).
 

@@ -123,10 +123,9 @@
     }
   ],
   "next_earnings_release": {
-    "date": "2027-04-30",
-    "event": "FY2026 Audited Financial Statements (Est.)",
-    "source": "MFB IR (mfb.hu)",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-04-29",
+    "period": "FY 2026 Audited",
+    "source": "MFB Hungary Annual Cycle"
   },
   "management_questions": [
     {
@@ -252,6 +251,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
       "price": null,
       "ytm": null,

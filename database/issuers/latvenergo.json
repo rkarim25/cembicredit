@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "id": "latvenergo",
+    "name": "Latvenergo AS",
+    "ticker": "LATVEN",
+    "country": "Latvia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "Baa2 Stable (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "LATVEN European Green Bond due Nov 2030 (€400m, XS3227294132)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Latvenergo_Credit_Model.xlsx",
+    "notion_id": "4391d0ad-68c6-81f1-9032-e88580bbee37",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Latvenergo_Credit_Model.xlsx",
+    "last_updated": "2026-12-17",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 17-Dec-26 from Latvenergo Group Audited FY2025 & Unaudited 9M 2026 Consolidated Statements via Nasdaq Baltic / Elektrum (EUR m); quotes await [BBG]",
+    "net_leverage_2025a": 2.62,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Latvenergo Group Audited Consolidated Annual Report 2025 (FY24 Comparative, Nasdaq Baltic)",
+      "revenue": 1703.6,
+      "ebitda": 588.4,
+      "reported_ebitda": 588.4,
+      "calculated_ebitda": 588.4,
+      "capex": 530.2,
+      "net_debt": 656.9,
+      "net_leverage": 1.12,
+      "observations": {
+        "notes": "Audited FY24 revenue EUR 1,703.6m, EBITDA EUR 588.4m, capex EUR 530.2m, net debt EUR 656.9m (1.12x Net Debt/EBITDA)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Latvenergo Group Audited Consolidated Annual Report 2025 & 9M26 Comparative (Nasdaq Baltic)",
+      "revenue": 1566.1,
+      "ebitda": 439.7,
+      "reported_ebitda": 440.1,
+      "calculated_ebitda": 439.7,
+      "net_profit": 198.5,
+      "capex": 792.2,
+      "cash": 117.8,
+      "gross_debt": 1270.5,
+      "net_debt": 1152.7,
+      "net_leverage": 2.62,
+      "observations": {
+        "notes": "FY25 revenue EUR 1,566.1m, audited EBITDA EUR 439.7m (unaudited EUR 440.1m), net profit EUR 198.5m, record RES capex EUR 792.2m (+49% YoY). YE25 cash EUR 117.8m, net debt EUR 1,152.7m -> gross borrowings EUR 1,270.5m (2.62x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Latvenergo Group Unaudited 9M 2026 Condensed Consolidated Interim Report (30-Nov-26, Nasdaq Baltic)",
+      "revenue": 1208.6,
+      "ebitda": 344.5,
+      "reported_ebitda": 344.5,
+      "calculated_ebitda": 344.5,
+      "net_profit": 146.3,
+      "capex": 372.7,
+      "cash": 170.5,
+      "gross_debt": 1532.3,
+      "net_debt": 1361.8,
+      "net_leverage": 2.6,
+      "assets": 5344.6,
+      "equity": 3036.0,
+      "observations": {
+        "notes": "9M26 rev EUR 1,208.6m (+4.2% YoY), EBITDA EUR 344.5m (26.9% margin), net profit EUR 146.3m, capex EUR 372.7m (vs EUR 613.9m 9M25); cash EUR 170.5m, net debt EUR 1,361.8m -> gross debt EUR 1,532.3m (2.6x LTM Net Debt/EBITDA, 35.2% Adj FFO/Net Debt); assets EUR 5,344.6m, equity EUR 3,036.0m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "LATVEN European Green Bond due Nov 2030",
+      "tranche_name": "Latvenergo EUR 400m European Green Bond due Nov 2030",
+      "instrument_type": "Senior Unsecured European Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 432.0,
+      "amount_outstanding_usd_m": 432.0,
+      "coupon": "Fixed",
+      "maturity": "2030-11-13",
+      "maturity_date": "2030-11-13",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3227294132",
+      "governing_law": "English / EU",
+      "observation": "EUR 400m European Green Bond issued Nov-25 under EMTN programme."
+    },
+    {
+      "instrument": "LATVEN 4.952% Green Notes due Feb 2029",
+      "tranche_name": "Latvenergo 4.952% Baltic Green Bond due Feb 2029",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 108.0,
+      "amount_outstanding_usd_m": 108.0,
+      "coupon": "4.952%",
+      "maturity": "2029-02-22",
+      "maturity_date": "2029-02-22",
+      "seniority": "Senior Unsecured",
+      "isin": "LV0000802684",
+      "governing_law": "Latvian / Nasdaq Baltic"
+    },
+    {
+      "instrument": "LATVEN 2.420% 5Y Green Bond & Baltic Series + EIB/NIB Loans",
+      "tranche_name": "Baltic Green Bonds (LV0000870129 / LV0000801777) & IFI/Bank Term Loans",
+      "instrument_type": "Green Bonds & IFI Loans",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1114.9,
+      "amount_outstanding_usd_m": 1114.9,
+      "coupon": "Fixed / EURIBOR",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "isin": "LV0000870129",
+      "governing_law": "Latvian / EU",
+      "observation": "Remainder of EUR 1,532.3m gross borrowings at 30-Sep-26 across EIB, NIB, commercial bank & Nasdaq Baltic green notes."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 120.0,
+    "2027": 200.0,
+    "2028": 220.0,
+    "2029": 320.0,
+    "2030_plus": 794.9,
+    "total_outstanding_usd_m": 1654.9,
+    "source": "Latvenergo 9M26 gross borrowings EUR 1,532.3m (converted at 1.08 USD/EUR) & Nasdaq Baltic bond schedule."
+  },
+  "covenant_analysis": {
+    "summary": "Moody's Baa2 Stable state-owned utility maintaining conservative leverage (2.6x Net Debt/EBITDA and 35.2% Adj. FFO/Net Debt at 9M26) well inside bank/IFI covenants and sovereign policy bands.",
+    "covenants": [
+      {
+        "covenant": "Net Debt / LTM EBITDA",
+        "limit": "<= 3.5x internal/IFI threshold",
+        "actual": "2.60x (30-Sep-26)",
+        "headroom": "0.90x headroom"
+      },
+      {
+        "covenant": "Adj. FFO / Net Debt",
+        "limit": ">= 20%–25% Baa2 Moody's threshold",
+        "actual": "35.2% (30-Sep-26)",
+        "headroom": "Comfortable IG cushion"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Committed Bank Credit Lines, EIB/NIB Undrawn Tranches & Cash",
+    "total_committed_capacity_usd_m": 400.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 400.0,
+    "cash_and_equivalents_usd_m": 184.1,
+    "total_liquidity_usd_m": 584.1,
+    "maturity_date": "2029-12-31",
+    "notes": "9M26 cash and cash equivalents EUR 170.5m ($184.1m eq) plus committed bank/IFI credit facilities supporting RES capex rollout."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "IG (N/A - Par Coverage)",
+    "restructuring_framework": "Latvian / EU State-Owned Utility Framework",
+    "thesis": "100% Republic of Latvia owned Baltic power champion (Moody's Baa2 Stable) with 72% renewable generation (Daugava HPPs + rapid solar/wind buildout) and regulated distribution grid (Sadales tikls), keeping Net Debt/EBITDA at 2.6x."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-17",
+    "verdict": {
+      "stance": "Overweight / High-Grade Baltic State Green Utility (Baa2 Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% owned by the Republic of Latvia (Moody's Baa2 Stable), Latvenergo combines low-cost Daugava hydro generation, regulated domestic distribution (Sadales tikls), and a rapidly scaling Baltic solar/wind portfolio (7x solar/wind output growth in 9M26 to 1.0 TWh; 72% RES share). 9M26 revenue grew +4.2% to EUR 1,208.6m with EUR 344.5m EBITDA, while capex moderated -39% YoY to EUR 372.7m, keeping Net Debt/EBITDA conservative at 2.6x."
+    },
+    "positives": [
+      "100% Republic of Latvia ownership with Moody's Baa2 Stable rating and strategic Baltic energy security mandate.",
+      "Conservative 2.6x Net Debt/EBITDA and 35.2% Adj. FFO/Net Debt at 9M26 despite multi-year renewable investment wave.",
+      "72% renewable generation mix in 9M26 buffered lower Daugava hydro inflows as wind/solar generation jumped nearly 7x to 1.0 TWh.",
+      "Proactive European Green Bond access (EUR 400m Nov-30 XS3227294132) alongside EIB/NIB long-dated IFI funding."
+    ],
+    "negatives": [
+      "Net debt doubled over 2024–9M26 (from EUR 656.9m to EUR 1,361.8m) to finance EUR 1.16bn of 2025–9M26 RES/grid capex.",
+      "Earnings sensitivity to Daugava River hydrological inflow variability and Nordic/Baltic spot power prices.",
+      "Annual dividend payout obligation to the Latvian state limits organic deleveraging speed."
+    ],
+    "background": "Latvenergo Group is Latvia's 100% state-owned integrated electricity utility operating the Daugava hydropower cascade, Riga CHP plants, growing Baltic wind/solar parks, and regulated distribution network Sadales tikls.",
+    "recent_drivers": [
+      "30-Nov-26 9M26 Results: Revenue EUR 1,208.6m (+4.2% YoY), EBITDA EUR 344.5m, Net Profit EUR 146.3m, Net Debt EUR 1,361.8m (2.6x), Capex EUR 372.7m (-39% YoY).",
+      "Nov-25 EUR 400m European Green Bond: Priced 5Y EuGB due Nov 2030 (XS3227294132) plus LV0000870129 domestic green notes to fund solar/wind expansion.",
+      "FY25 Audited Results: Revenue EUR 1,566.1m, EBITDA EUR 439.7m, Net Profit EUR 198.5m, record Capex EUR 792.2m (+49% YoY)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-27",
+        "event": "Latvenergo FY 2026 Unaudited / Audited Full-Year Results",
+        "impact": "Verifies full-year capex moderation and 2027 RES commissioning cash flow inflection."
+      },
+      {
+        "date": "2027-05-31",
+        "event": "Annual State Dividend Decision & Moody's Periodic Review",
+        "impact": "Confirms payout ratio vs Baa2 >20% FFO/Net Debt commitment."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide 2027–2028 capex guidance now that peak 2025 solar/wind buildout (EUR 792m) is tapering.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Determines when FCF turns sustainably positive and net debt peaks."
+      },
+      {
+        "question": "Detail forward hedged retail/PPA sales coverage against Baltic NordPool spot price volatility.",
+        "focus_area": "Margin Stability",
+        "relevance": "Protects >EUR 430m annual EBITDA run-rate during low-hydro years."
+      },
+      {
+        "question": "Outline 2027 European Green Bond / IFI drawdown plans and dividend policy flexibility.",
+        "focus_area": "Funding & Capital Allocation",
+        "relevance": "Maintains 2.6x–3.0x leverage headroom."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Net Debt / EBITDA & Capital Structure",
+      "management_target": "Maintain Moody's Baa2 IG metrics (FFO/Net Debt >20%, Net Debt/EBITDA <3.5x)",
+      "current_runrate": "2.6x Net Debt/EBITDA & 35.2% Adj. FFO/Net Debt at 9M26",
+      "tracking_status": "On Track",
+      "variance_analysis": "9M26 capex slowed -39% YoY while retail volumes (+8% to 6.1 TWh) and RES output cushioned hydro dip.",
+      "last_guided_source": "Latvenergo 9M 2026 Interim Report (30-Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-27",
+    "period": "FY 2026 Full-Year Results",
+    "source": "Latvenergo / Nasdaq Baltic Reporting Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Initial Institutional Coverage — Latvenergo AS (Moody's Baa2)",
+      "source": "Latvenergo AR 2025 & 9M 2026 Interim Report (Nasdaq Baltic)",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 EUR model from Nasdaq Baltic primary disclosures (9M26 rev EUR 1,208.6m, EBITDA EUR 344.5m, cash EUR 170.5m, net debt EUR 1,361.8m, 2.6x) plus EUR 400m Nov-30 EuGB (XS3227294132)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "latvenergo",
+      "section": "Financials & Green Debt",
+      "date": "2026-12-17",
+      "source": "Latvenergo 9M26 Interim Report",
+      "note": "9M26 rev EUR 1,208.6m, EBITDA EUR 344.5m, net debt EUR 1,361.8m (2.6x), cash EUR 170.5m, 35.2% Adj FFO/Net Debt, capex EUR 372.7m (-39% YoY)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.12,
+      "ebitda": 588.4,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

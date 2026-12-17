@@ -1,10 +1,10 @@
 {
-  "generated_at": "16-Dec-26",
+  "generated_at": "17-Dec-26",
   "summary": {
-    "improving": 162,
-    "deteriorating": 72,
-    "watch": 24,
-    "total_flagged": 258
+    "improving": 163,
+    "deteriorating": 76,
+    "watch": 25,
+    "total_flagged": 264
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -316,6 +316,72 @@
           "period": "LTM_1H26",
           "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Rolling LTM' ($mm, Jun year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_1H26 net leverage stands at 5.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    "airbaltic": {
+      "id": "airbaltic",
+      "name": "airBaltic (Air Baltic Corporation AS)",
+      "ticker": "AIRBAL",
+      "sector": "Transportation",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -100,
+      "flags": [
+        {
+          "code": "rating_default_distressed",
+          "category": "rating_distress",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Default / Distressed Rating Territory",
+          "metric_label": "Credit Rating",
+          "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-17)",
+          "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 8.08,
+          "period": "2024A",
+          "source": "airBaltic Audited Annual Report 2024 (Euronext Dublin / IR)",
+          "explanation": "Reported 2024A net leverage stands at 8.08x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 366.9,
+          "period": "2025A",
+          "source": "airBaltic Chapter 11 capital structure (EUR 350m DIP maturing Jun-27 exit + EUR 380m 2029 notes + lease/state debt at 1.08 USD/EUR), subject to SDNY reorganization plan.",
+          "explanation": "Scheduled 2026-2027 maturities total USD 378.0m versus USD 11.1m cash at 2025A, leaving a USD 366.9m refinancing gap."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Distressed",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-17)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
         }
       ]
     },
@@ -488,7 +554,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -512,7 +578,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -604,6 +670,114 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-24)",
           "explanation": "World's 4th-largest gold producer (3.15Moz/yr) delivering exceptional cash conversion: H126 revenue jumped 49.9% YoY to $7.07bn with Adj EBITDA of $4.89bn (69.2% margin) and net leverage just 0.3x ($2.36bn net debt YE25 vs $6.95bn FY25 EBITDA). Fitch assesses"
+        }
+      ]
+    },
+    "avilease": {
+      "id": "avilease",
+      "name": "AviLease (Aircraft Leasing Company)",
+      "ticker": "AVILSE",
+      "sector": "Transportation",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1629.0,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,629.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 6.57,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Reported 2025A net leverage stands at 6.57x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.06,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Net leverage expanded by +1.06x from 5.51x (2024A) to 6.57x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    "ctp": {
+      "id": "ctp",
+      "name": "CTP N.V.",
+      "ticker": "CTPNV",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -761.8,
+          "period": "2025A",
+          "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+          "explanation": "Reported 2025A free cash flow was -EUR 761.8m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.3,
+          "period": "2025A",
+          "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 9.30x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 217.5,
+          "period": "9M26",
+          "source": "CTP Q3-26 Results (EUR 9,609.2m gross debt at 30-Sep-26, converted at 1.08 USD/EUR; EUR 275m Sep-26 bond repaid; next bond maturity EUR 500m Feb-27).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 622.0m versus USD 404.5m cash at 9M26, leaving a USD 217.5m refinancing gap."
         }
       ]
     },
@@ -762,7 +936,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-815a-9f76-ee8d8e2a0cda",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -65,
@@ -914,7 +1088,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -926,7 +1100,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1536,7 +1710,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81d8-b972-f0286752c182",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -50,
@@ -1633,6 +1807,48 @@
         }
       ]
     },
+    "latvenergo": {
+      "id": "latvenergo",
+      "name": "Latvenergo AS",
+      "ticker": "LATVEN",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "Baa2 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -50,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.5,
+          "period": "2025A",
+          "source": "Latvenergo Group Audited Consolidated Annual Report 2025 & 9M26 Comparative (Nasdaq Baltic)",
+          "explanation": "Net leverage expanded by +1.50x from 1.12x (2024A) to 2.62x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 149.5,
+          "period": "9M26",
+          "source": "Latvenergo 9M26 gross borrowings EUR 1,532.3m (converted at 1.08 USD/EUR) & Nasdaq Baltic bond schedule.",
+          "explanation": "Scheduled 2026-2027 maturities total USD 320.0m versus USD 170.5m cash at 9M26, leaving a USD 149.5m refinancing gap."
+        }
+      ]
+    },
     "halkbank": {
       "id": "halkbank",
       "name": "Halkbank",
@@ -1714,6 +1930,60 @@
           "period": "2025A",
           "source": "Koç Holding FY2025 Audited KAP Financial Statements, read 26-Nov-26; Koc Holding FY2025 Audited Consolidated Financial Statements (KAP / IFRS)",
           "explanation": "Reported 2025A net leverage stands at 5.39x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    "orlen": {
+      "id": "orlen",
+      "name": "PKN Orlen",
+      "ticker": "PKN",
+      "sector": "Energy",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB+ / A3",
+      "spread_bp": 100,
+      "ytm": 5.05,
+      "price": 98.8,
+      "notion_id": "3e01d0ad-68c6-811f-a5e8-fb8bd58107fa",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (PLN M)",
+          "metric_value": 15370.0,
+          "period": "2025A",
+          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
+          "explanation": "Generated PLN 15,370.0m of positive free cash flow in 2025A (37% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.06,
+          "period": "2025A",
+          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
+          "explanation": "Conservative 2025A net leverage of -0.06x (net cash PLN 1,400.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "ORLEN generated PLN 42.8bn 9M26 LIFO EBITDA (PLN 36.4bn CFO) on PLN 232.4bn revenue, keeping net leverage negligible at 0.10x (after PLN 1.4bn net cash at YE25). Heavy energy-transition capex pipeline is comfortably funded internally."
         }
       ]
     },
@@ -3427,48 +3697,6 @@
         }
       ]
     },
-    "orlen": {
-      "id": "orlen",
-      "name": "PKN Orlen",
-      "ticker": "PKN",
-      "sector": "Energy",
-      "region": "CEE",
-      "country": "Poland",
-      "rating": "BBB+ / A3",
-      "spread_bp": 100,
-      "ytm": 5.05,
-      "price": 98.8,
-      "notion_id": "3e01d0ad-68c6-811f-a5e8-fb8bd58107fa",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": -0.06,
-          "period": "2025A",
-          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
-          "explanation": "Conservative 2025A net leverage of -0.06x (net cash PLN 1,400.0m) provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "ORLEN generated PLN 42.8bn 9M26 LIFO EBITDA (PLN 36.4bn CFO) on PLN 232.4bn revenue, keeping net leverage negligible at 0.10x (after PLN 1.4bn net cash at YE25). Heavy energy-transition capex pipeline is comfortably funded internally."
-        }
-      ]
-    },
     "fab": {
       "id": "fab",
       "name": "First Abu Dhabi Bank",
@@ -4182,7 +4410,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81fb-83c7-f38b16ef1da0",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -4369,6 +4597,48 @@
         }
       ]
     },
+    "dewa": {
+      "id": "dewa",
+      "name": "Dubai Electricity & Water Authority (DEWA)",
+      "ticker": "DEWA",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8191-933f-f73ff84a3485",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 11260.0,
+          "period": "2025A",
+          "source": "DEWA FY2025 Audited Consolidated Financial Statements (DFM / WAM)",
+          "explanation": "Generated AED 11,260.0m of positive free cash flow in 2025A (65% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "DEWA delivered record 9M26 revenue of AED 25.74bn (+3.3% YoY), AED 13.43bn EBITDA (52.2% margin), and AED 14.59bn operating cash flow against ~AED 44.7bn consolidated debt (~2.4x gross leverage). Exclusive Dubai franchise and 82% government ownership anchor in"
+        }
+      ]
+    },
     "digi": {
       "id": "digi",
       "name": "Digi Communications N.V.",
@@ -4438,36 +4708,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-14)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
-        }
-      ]
-    },
-    "epif": {
-      "id": "epif",
-      "name": "EP Infrastructure, a.s. (EPIF)",
-      "ticker": "EPINF",
-      "sector": "Utilities",
-      "region": "CEE",
-      "country": "Czech Republic",
-      "rating": "BBB (S&P) / BBB- (Fitch)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4251d0ad68c681da9202f6fd00084bcf",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -25,
-      "flags": [
-        {
-          "code": "lev_releveraging_yoy",
-          "category": "leverage",
-          "direction": "deteriorating",
-          "severity": "high",
-          "title": "Balance-Sheet Releveraging Pressure",
-          "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": 2.0,
-          "period": "2025A",
-          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
-          "explanation": "Net leverage expanded by +2.00x from 2.30x (2024A) to 4.30x (2025A), eroding debt-service headroom."
         }
       ]
     },
@@ -4582,6 +4822,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "LSE & NGX-listed premier Nigerian Tier-1 banking group (FY25 assets NGN 17.8trn / $12.9bn). Holds an exceptional 43.8% CAR and ultra-conservative 24.3% Loan-to-Deposit Ratio (NGN 3.13trn loans vs NGN 12.87trn deposits), generating NGN 614.6bn 9M26 PAT."
+        }
+      ]
+    },
+    "hikma": {
+      "id": "hikma",
+      "name": "Hikma Pharmaceuticals PLC",
+      "ticker": "HIKLN",
+      "sector": "Healthcare & Pharmaceuticals",
+      "region": "MENA",
+      "country": "Jordan",
+      "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 63.0,
+          "period": "H126",
+          "source": "Hikma AR25 Note 22/26 & H126 gross debt $1,957m (incl. $500m Jul-30 Eurobond XS3066661185).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 326.0m versus USD 263.0m cash at H126, leaving a USD 63.0m refinancing gap."
         }
       ]
     },
@@ -4734,7 +5004,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-811b-998d-fde227012e64",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -6214,6 +6484,36 @@
           "period": "2025A",
           "source": "Riyad Bank FY2025 Audited Consolidated Financial Statements (Saudi Exchange / IR), read 25-Nov-26",
           "explanation": "Strong 2025A cet1 ratio (%) of 15.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    "cez": {
+      "id": "cez",
+      "name": "ČEZ Group",
+      "ticker": "CEZ",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "A- / A3",
+      "spread_bp": 90,
+      "ytm": 4.95,
+      "price": 99.8,
+      "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (CZK M)",
+          "metric_value": 67600.0,
+          "period": "2025A",
+          "source": "ČEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
+          "explanation": "Generated CZK 67,600.0m of positive free cash flow in 2025A (49% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -8689,36 +8989,6 @@
         }
       ]
     },
-    "dewa": {
-      "id": "dewa",
-      "name": "Dubai Electricity & Water Authority (DEWA)",
-      "ticker": "DEWA",
-      "sector": "Utilities",
-      "region": "GCC",
-      "country": "UAE",
-      "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-8191-933f-f73ff84a3485",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "DEWA delivered record 9M26 revenue of AED 25.74bn (+3.3% YoY), AED 13.43bn EBITDA (52.2% margin), and AED 14.59bn operating cash flow against ~AED 44.7bn consolidated debt (~2.4x gross leverage). Exclusive Dubai franchise and 82% government ownership anchor in"
-        }
-      ]
-    },
     "edo": {
       "id": "edo",
       "name": "Energy Development Oman (EDO)",
@@ -8896,6 +9166,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "Enerjisa Enerji (40% Sabancı / 40% E.ON) is Turkey's #1 electricity distributor and retailer (TRY 84bn RAB). Under the 5th Regulatory Period (WACC lifted to 13.49%), 9M26 real operational earnings jumped +12% YoY to TRY 62.1bn and underlying net income surged"
+        }
+      ]
+    },
+    "epif": {
+      "id": "epif",
+      "name": "EP Infrastructure, a.s. (EPIF)",
+      "ticker": "EPINF",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "BBB (S&P) / BBB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c681da9202f6fd00084bcf",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 2.0,
+          "period": "2025A",
+          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
+          "explanation": "Net leverage expanded by +2.00x from 2.30x (2024A) to 4.30x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 667.0,
+          "period": "2025A",
+          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
+          "explanation": "Generated EUR 667.0m of positive free cash flow in 2025A (67% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -9668,7 +9980,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-14)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -9870,7 +10182,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81f4-bae4-da553ef613af",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -9926,7 +10238,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -10468,7 +10780,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10504,7 +10816,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -10612,7 +10924,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10648,7 +10960,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -10662,6 +10974,72 @@
           "period": "LTM_1H26",
           "source": "Cognitive Credit workbook cognitive-credit-transoil-financials-23-Sep-2026.xlsx, sheet 'Rolling LTM' ($mm, Jun year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_1H26 net leverage stands at 5.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
+      "id": "airbaltic",
+      "name": "airBaltic (Air Baltic Corporation AS)",
+      "ticker": "AIRBAL",
+      "sector": "Transportation",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -100,
+      "flags": [
+        {
+          "code": "rating_default_distressed",
+          "category": "rating_distress",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Default / Distressed Rating Territory",
+          "metric_label": "Credit Rating",
+          "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-17)",
+          "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 8.08,
+          "period": "2024A",
+          "source": "airBaltic Audited Annual Report 2024 (Euronext Dublin / IR)",
+          "explanation": "Reported 2024A net leverage stands at 8.08x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 366.9,
+          "period": "2025A",
+          "source": "airBaltic Chapter 11 capital structure (EUR 350m DIP maturing Jun-27 exit + EUR 380m 2029 notes + lease/state debt at 1.08 USD/EUR), subject to SDNY reorganization plan.",
+          "explanation": "Scheduled 2026-2027 maturities total USD 378.0m versus USD 11.1m cash at 2025A, leaving a USD 366.9m refinancing gap."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Distressed",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-17)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
         }
       ]
     },
@@ -10834,7 +11212,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
           "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10858,7 +11236,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-16)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
         }
       ]
@@ -10950,6 +11328,114 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-24)",
           "explanation": "World's 4th-largest gold producer (3.15Moz/yr) delivering exceptional cash conversion: H126 revenue jumped 49.9% YoY to $7.07bn with Adj EBITDA of $4.89bn (69.2% margin) and net leverage just 0.3x ($2.36bn net debt YE25 vs $6.95bn FY25 EBITDA). Fitch assesses"
+        }
+      ]
+    },
+    {
+      "id": "avilease",
+      "name": "AviLease (Aircraft Leasing Company)",
+      "ticker": "AVILSE",
+      "sector": "Transportation",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1629.0,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,629.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 6.57,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Reported 2025A net leverage stands at 6.57x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.06,
+          "period": "2025A",
+          "source": "AviLease Audited Consolidated FS FY2025 (LSE RNS 8876V, 09-Mar-26, 1 USD = 3.75 SAR)",
+          "explanation": "Net leverage expanded by +1.06x from 5.51x (2024A) to 6.57x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    {
+      "id": "ctp",
+      "name": "CTP N.V.",
+      "ticker": "CTPNV",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -761.8,
+          "period": "2025A",
+          "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+          "explanation": "Reported 2025A free cash flow was -EUR 761.8m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.3,
+          "period": "2025A",
+          "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 9.30x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 217.5,
+          "period": "9M26",
+          "source": "CTP Q3-26 Results (EUR 9,609.2m gross debt at 30-Sep-26, converted at 1.08 USD/EUR; EUR 275m Sep-26 bond repaid; next bond maturity EUR 500m Feb-27).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 622.0m versus USD 404.5m cash at 9M26, leaving a USD 217.5m refinancing gap."
         }
       ]
     },
@@ -11108,7 +11594,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-815a-9f76-ee8d8e2a0cda",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -65,
@@ -11260,7 +11746,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11272,7 +11758,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -11882,7 +12368,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81d8-b972-f0286752c182",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -50,
@@ -11980,6 +12466,48 @@
       ]
     },
     {
+      "id": "latvenergo",
+      "name": "Latvenergo AS",
+      "ticker": "LATVEN",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "Baa2 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -50,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.5,
+          "period": "2025A",
+          "source": "Latvenergo Group Audited Consolidated Annual Report 2025 & 9M26 Comparative (Nasdaq Baltic)",
+          "explanation": "Net leverage expanded by +1.50x from 1.12x (2024A) to 2.62x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 149.5,
+          "period": "9M26",
+          "source": "Latvenergo 9M26 gross borrowings EUR 1,532.3m (converted at 1.08 USD/EUR) & Nasdaq Baltic bond schedule.",
+          "explanation": "Scheduled 2026-2027 maturities total USD 320.0m versus USD 170.5m cash at 9M26, leaving a USD 149.5m refinancing gap."
+        }
+      ]
+    },
+    {
       "id": "halkbank",
       "name": "Halkbank",
       "ticker": "HALKB",
@@ -12060,6 +12588,60 @@
           "period": "2025A",
           "source": "Koç Holding FY2025 Audited KAP Financial Statements, read 26-Nov-26; Koc Holding FY2025 Audited Consolidated Financial Statements (KAP / IFRS)",
           "explanation": "Reported 2025A net leverage stands at 5.39x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
+      "id": "orlen",
+      "name": "PKN Orlen",
+      "ticker": "PKN",
+      "sector": "Energy",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "BBB+ / A3",
+      "spread_bp": 100,
+      "ytm": 5.05,
+      "price": 98.8,
+      "notion_id": "3e01d0ad-68c6-811f-a5e8-fb8bd58107fa",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (PLN M)",
+          "metric_value": 15370.0,
+          "period": "2025A",
+          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
+          "explanation": "Generated PLN 15,370.0m of positive free cash flow in 2025A (37% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.06,
+          "period": "2025A",
+          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
+          "explanation": "Conservative 2025A net leverage of -0.06x (net cash PLN 1,400.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "ORLEN generated PLN 42.8bn 9M26 LIFO EBITDA (PLN 36.4bn CFO) on PLN 232.4bn revenue, keeping net leverage negligible at 0.10x (after PLN 1.4bn net cash at YE25). Heavy energy-transition capex pipeline is comfortably funded internally."
         }
       ]
     },
@@ -13774,48 +14356,6 @@
       ]
     },
     {
-      "id": "orlen",
-      "name": "PKN Orlen",
-      "ticker": "PKN",
-      "sector": "Energy",
-      "region": "CEE",
-      "country": "Poland",
-      "rating": "BBB+ / A3",
-      "spread_bp": 100,
-      "ytm": 5.05,
-      "price": 98.8,
-      "notion_id": "3e01d0ad-68c6-811f-a5e8-fb8bd58107fa",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": -0.06,
-          "period": "2025A",
-          "source": "ORLEN Group FY2025 Audited Consolidated Statements (WSE / IR), read 25-Nov-26",
-          "explanation": "Conservative 2025A net leverage of -0.06x (net cash PLN 1,400.0m) provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "ORLEN generated PLN 42.8bn 9M26 LIFO EBITDA (PLN 36.4bn CFO) on PLN 232.4bn revenue, keeping net leverage negligible at 0.10x (after PLN 1.4bn net cash at YE25). Heavy energy-transition capex pipeline is comfortably funded internally."
-        }
-      ]
-    },
-    {
       "id": "fab",
       "name": "First Abu Dhabi Bank",
       "ticker": "FABUH",
@@ -14528,7 +15068,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81fb-83c7-f38b16ef1da0",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -14716,6 +15256,48 @@
       ]
     },
     {
+      "id": "dewa",
+      "name": "Dubai Electricity & Water Authority (DEWA)",
+      "ticker": "DEWA",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8191-933f-f73ff84a3485",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 11260.0,
+          "period": "2025A",
+          "source": "DEWA FY2025 Audited Consolidated Financial Statements (DFM / WAM)",
+          "explanation": "Generated AED 11,260.0m of positive free cash flow in 2025A (65% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-26)",
+          "explanation": "DEWA delivered record 9M26 revenue of AED 25.74bn (+3.3% YoY), AED 13.43bn EBITDA (52.2% margin), and AED 14.59bn operating cash flow against ~AED 44.7bn consolidated debt (~2.4x gross leverage). Exclusive Dubai franchise and 82% government ownership anchor in"
+        }
+      ]
+    },
+    {
       "id": "digi",
       "name": "Digi Communications N.V.",
       "ticker": "DIGI",
@@ -14784,36 +15366,6 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-14)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
-        }
-      ]
-    },
-    {
-      "id": "epif",
-      "name": "EP Infrastructure, a.s. (EPIF)",
-      "ticker": "EPINF",
-      "sector": "Utilities",
-      "region": "CEE",
-      "country": "Czech Republic",
-      "rating": "BBB (S&P) / BBB- (Fitch)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4251d0ad68c681da9202f6fd00084bcf",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -25,
-      "flags": [
-        {
-          "code": "lev_releveraging_yoy",
-          "category": "leverage",
-          "direction": "deteriorating",
-          "severity": "high",
-          "title": "Balance-Sheet Releveraging Pressure",
-          "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": 2.0,
-          "period": "2025A",
-          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
-          "explanation": "Net leverage expanded by +2.00x from 2.30x (2024A) to 4.30x (2025A), eroding debt-service headroom."
         }
       ]
     },
@@ -14928,6 +15480,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "LSE & NGX-listed premier Nigerian Tier-1 banking group (FY25 assets NGN 17.8trn / $12.9bn). Holds an exceptional 43.8% CAR and ultra-conservative 24.3% Loan-to-Deposit Ratio (NGN 3.13trn loans vs NGN 12.87trn deposits), generating NGN 614.6bn 9M26 PAT."
+        }
+      ]
+    },
+    {
+      "id": "hikma",
+      "name": "Hikma Pharmaceuticals PLC",
+      "ticker": "HIKLN",
+      "sector": "Healthcare & Pharmaceuticals",
+      "region": "MENA",
+      "country": "Jordan",
+      "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 63.0,
+          "period": "H126",
+          "source": "Hikma AR25 Note 22/26 & H126 gross debt $1,957m (incl. $500m Jul-30 Eurobond XS3066661185).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 326.0m versus USD 263.0m cash at H126, leaving a USD 63.0m refinancing gap."
         }
       ]
     },
@@ -15080,7 +15662,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-811b-998d-fde227012e64",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -16560,6 +17142,36 @@
           "period": "2025A",
           "source": "Riyad Bank FY2025 Audited Consolidated Financial Statements (Saudi Exchange / IR), read 25-Nov-26",
           "explanation": "Strong 2025A cet1 ratio (%) of 15.80% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
+      "id": "cez",
+      "name": "ČEZ Group",
+      "ticker": "CEZ",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "A- / A3",
+      "spread_bp": 90,
+      "ytm": 4.95,
+      "price": 99.8,
+      "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (CZK M)",
+          "metric_value": 67600.0,
+          "period": "2025A",
+          "source": "ČEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
+          "explanation": "Generated CZK 67,600.0m of positive free cash flow in 2025A (49% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -19036,36 +19648,6 @@
       ]
     },
     {
-      "id": "dewa",
-      "name": "Dubai Electricity & Water Authority (DEWA)",
-      "ticker": "DEWA",
-      "sector": "Utilities",
-      "region": "GCC",
-      "country": "UAE",
-      "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-8191-933f-f73ff84a3485",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "DEWA delivered record 9M26 revenue of AED 25.74bn (+3.3% YoY), AED 13.43bn EBITDA (52.2% margin), and AED 14.59bn operating cash flow against ~AED 44.7bn consolidated debt (~2.4x gross leverage). Exclusive Dubai franchise and 82% government ownership anchor in"
-        }
-      ]
-    },
-    {
       "id": "edo",
       "name": "Energy Development Oman (EDO)",
       "ticker": "EDO",
@@ -19242,6 +19824,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "Enerjisa Enerji (40% Sabancı / 40% E.ON) is Turkey's #1 electricity distributor and retailer (TRY 84bn RAB). Under the 5th Regulatory Period (WACC lifted to 13.49%), 9M26 real operational earnings jumped +12% YoY to TRY 62.1bn and underlying net income surged"
+        }
+      ]
+    },
+    {
+      "id": "epif",
+      "name": "EP Infrastructure, a.s. (EPIF)",
+      "ticker": "EPINF",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Czech Republic",
+      "rating": "BBB (S&P) / BBB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c681da9202f6fd00084bcf",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 2.0,
+          "period": "2025A",
+          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
+          "explanation": "Net leverage expanded by +2.00x from 2.30x (2024A) to 4.30x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 667.0,
+          "period": "2025A",
+          "source": "EPIF FY25 Audited Annual Report (epinfrastructure.cz Filing), read 28-Nov-26",
+          "explanation": "Generated EUR 667.0m of positive free cash flow in 2025A (67% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -20014,7 +20638,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-14)",
+          "source": "Desk Credit View (2026-12-17)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -20216,7 +20840,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4381d0ad-68c6-81f4-bae4-da553ef613af",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -20272,7 +20896,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-16)",
+          "source": "Issuer Credit Rating (2026-12-17)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]

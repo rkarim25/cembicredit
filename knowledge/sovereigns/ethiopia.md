@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 17-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -84,3 +84,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 16-Dec-26 (CEMBI credit & macro desk update)
 - [Restructuring] Creditor voting on Ethiopia's $1.0bn Eurobond exchange cleared with 98.46% approval (well above the 75% threshold) to swap into an $880m 6.15% Jul-2029 amortizing Eurobond (12% principal haircut) plus cash PDI and new-money warrants, with settlement scheduled for 18-Dec-26 (Capital Ethiopia / StockMarket.et, Dec-26).
+
+### 17-Dec-26 (CEMBI credit & macro desk update)
+- [Ratings] Moody's upgraded Ethiopia to Caa1 ahead of 18-Dec-26 settlement of the $880m 6.15% Jul-2029 replacement Eurobond after 98.46% bondholder approval (StockMarket.et / Capital Ethiopia, Dec-26).

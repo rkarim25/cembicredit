@@ -1,0 +1,265 @@
+{
+  "metadata": {
+    "id": "airbaltic",
+    "name": "airBaltic (Air Baltic Corporation AS)",
+    "ticker": "AIRBAL",
+    "country": "Latvia",
+    "region": "CEE",
+    "sector": "Transportation",
+    "type": "corp",
+    "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+    "tier": "High Yield / Distressed",
+    "benchmark_bond": "AIRBAL 14.500%/16.500% Senior Secured Notes due Aug 2029 (€380m, XS2800678224)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "airBaltic_Credit_Model.xlsx",
+    "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
+    "last_updated": "2026-12-17",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
+    "net_leverage_2024a": 8.08,
+    "fcf_2024a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "airBaltic Audited Annual Report 2024 (Euronext Dublin / IR)",
+      "revenue": 747.8,
+      "ebitda": 158.3,
+      "reported_ebitda": 158.3,
+      "calculated_ebitda": 158.3,
+      "net_profit": -118.2,
+      "cash": 32.9,
+      "gross_debt": 1311.7,
+      "net_debt": 1278.8,
+      "net_leverage": 8.08,
+      "observations": {
+        "notes": "FY24 revenue EUR 747.8m (+12% YoY), Adj. EBITDA EUR 158.3m (Adj. EBITDAR EUR 184.2m), net loss -EUR 118.2m; unrestricted cash EUR 32.9m (EUR 46.9m incl restricted), borrowings EUR 400.5m + IFRS 16 leases EUR 911.2m = EUR 1,311.7m gross debt."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "airBaltic Annual Report 2025 & Chapter 11 Petition Disclosures",
+      "revenue": 779.3,
+      "net_profit": -44.3,
+      "cash": 11.1,
+      "gross_debt": 1298.0,
+      "net_debt": 1286.9,
+      "observations": {
+        "notes": "FY25 revenue EUR 779.3m (+4% YoY), Adj. EBITDAR EUR 143.9m (-21.8% YoY on Pratt & Whitney AOG/maintenance costs), net loss -EUR 44.3m; unrestricted cash EUR 11.1m (EUR 28.4m incl EUR 17.2m bond coupon reserve); borrowings ~EUR 444m + lease liabilities ~EUR 854m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "airBaltic Unaudited 9M 2026 Results (Nov-26) & SDNY Ch.11 Case 26-12188 Filings",
+      "revenue": 683.6,
+      "ebitda": 81.1,
+      "reported_ebitda": 81.1,
+      "calculated_ebitda": 81.1,
+      "net_profit": -154.8,
+      "net_debt": 1400.0,
+      "observations": {
+        "notes": "9M26 revenue EUR 683.6m (+15.0% YoY), Adj. EBITDA EUR 81.1m (down from EUR 113.5m in 9M25; Adj. EBITDAR EUR 92.4m vs EUR 128.6m), net loss -EUR 154.8m (vs +EUR 4.2m 9M25 on fuel spike & -EUR 24.1m FX swing); ~EUR 1.4bn net debt & EUR 1.88bn total liabilities under SDNY Ch.11."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Superpriority Priming DIP Term Loan (SVP / Barclays / Oaktree)",
+      "tranche_name": "airBaltic EUR 350m Superpriority DIP Facility (Sep-26 / Dec-26 Priming)",
+      "instrument_type": "Superpriority DIP Term Loan",
+      "currency": "EUR",
+      "amount_issued_usd_m": 378.0,
+      "amount_outstanding_usd_m": 378.0,
+      "coupon": "DIP Margin + Fees",
+      "maturity": "2027-06-30",
+      "maturity_date": "2027-06-30",
+      "seniority": "Superpriority DIP (Priming)",
+      "governing_law": "US SDNY Bankruptcy Court",
+      "observation": "Arranged by SVP w/ Barclays, Morgan Stanley, Oaktree, Hayfin; >75% bondholder priming consent passed 04-Dec-26 ahead of 17-Dec-26 SDNY hearing."
+    },
+    {
+      "instrument": "AIRBAL 14.500%/16.500% Senior Secured Notes due Aug 2029",
+      "tranche_name": "airBaltic EUR 380m 14.500%/16.500% Senior Secured Notes due Aug 2029",
+      "instrument_type": "Senior Secured Eurobond (Primed in Ch.11)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 410.4,
+      "amount_outstanding_usd_m": 410.4,
+      "coupon": "14.500% (16.500% step-up / PIK toggle)",
+      "maturity": "2029-08-14",
+      "maturity_date": "2029-08-14",
+      "seniority": "Senior Secured (Subordinated to DIP)",
+      "isin": "XS2800678224",
+      "governing_law": "English / SDNY Ch.11",
+      "observation": "Reg S XS2800678224 / 144A XS2819725966; >75% voted 04-Dec-26 to permit DIP priming in exchange for secondary liens on ~EUR 255m assets (8 A220s, 7 spare engines, simulator)."
+    },
+    {
+      "instrument": "Aircraft Lease Liabilities (IFRS 16) & Latvian State Loans",
+      "tranche_name": "A220-300 Lease Liabilities & State Rescue/Shareholder Facilities",
+      "instrument_type": "Aircraft Leases & State Debt",
+      "currency": "EUR",
+      "amount_issued_usd_m": 990.0,
+      "amount_outstanding_usd_m": 990.0,
+      "coupon": "Various",
+      "maturity": "2032-12-31",
+      "maturity_date": "2032-12-31",
+      "seniority": "Secured / Lease Claims",
+      "governing_law": "Various / SDNY Ch.11",
+      "observation": "Resizing active fleet from 54 to 36 A220-300s under Ch.11 lease rejections/renegotiations; EC approved EUR 175m Latvian state rescue guarantee."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 378.0,
+    "2028": 150.0,
+    "2029": 560.4,
+    "2030_plus": 690.0,
+    "total_outstanding_usd_m": 1778.4,
+    "source": "airBaltic Chapter 11 capital structure (EUR 350m DIP maturing Jun-27 exit + EUR 380m 2029 notes + lease/state debt at 1.08 USD/EUR), subject to SDNY reorganization plan."
+  },
+  "covenant_analysis": {
+    "summary": "In voluntary US Chapter 11 (SDNY Case No. 26-12188, filed 14-Sep-26); pre-petition covenants in default/stayed, governed by EUR 350m DIP budget milestones and 17-Dec-26 SDNY priming hearing.",
+    "covenants": [
+      {
+        "covenant": "DIP Financing Budget & Priming Milestones",
+        "limit": "Court-approved liquidity draw & fleet plan milestones",
+        "actual": ">75% bondholder priming vote passed 04-Dec-26; 17-Dec-26 SDNY hearing",
+        "headroom": "Critical liquidity lifeline avoiding Dec-26 cash exhaustion"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "EUR 350m DIP Facility & EUR 175m EC-Approved Latvian State Guarantee",
+    "total_committed_capacity_usd_m": 567.0,
+    "drawn_amount_usd_m": 189.0,
+    "undrawn_available_usd_m": 378.0,
+    "cash_and_equivalents_usd_m": 12.0,
+    "total_liquidity_usd_m": 390.0,
+    "maturity_date": "2027-06-30",
+    "notes": "Unrestricted cash fell to ~EUR 1.1m pre-petition; subsequent EUR 125m + EUR 50m DIP tranche draws gated by 17-Dec-26 SDNY priming approval, alongside EUR 175m EC-approved Latvian state rescue guarantee."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 35.0,
+    "base_case_px": 65.0,
+    "recovery_floor_pct": 35.0,
+    "recovery_base_pct": 65.0,
+    "implied_stress_ev_multiple": "Ch.11 Reorganization (Target Exit Jun-27)",
+    "restructuring_framework": "US Chapter 11 (SDNY Case No. 26-12188)",
+    "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-17",
+    "verdict": {
+      "stance": "Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Latvia's flag carrier airBaltic filed voluntary SDNY Chapter 11 on 14-Sep-26 after fuel spikes (90% unhedged), Pratt & Whitney AOG groundings, and heavy lease/interest burden pushed 9M26 net loss to -EUR 154.8m and drained unrestricted cash. On 04-Dec-26, >75% of EUR 380m 2029 bondholders (XS2800678224) approved priming by the EUR 350m SVP-led DIP in exchange for secondary liens on EUR 255m of aircraft/engine collateral ahead of today's decisive 17-Dec-26 SDNY priming hearing."
+    },
+    "positives": [
+      ">75% bondholder vote (04-Dec-26) cleared DIP priming hurdle, unlocking remaining EUR 175m DIP tranches to avert Dec-26 liquidation.",
+      "EC-approved EUR 175m Latvian state rescue guarantee underscores sovereign strategic commitment to Baltic air connectivity.",
+      "Secondary collateral package (~EUR 255m value: 8 A220-300s, 7 spare engines, simulator) provides tangible recovery floor for primed 2029 noteholders.",
+      "9M26 top-line demand remained strong (+15.0% YoY to EUR 683.6m) with fleet resizing from 54 to 36 A220-300s targeting sustainable unit economics."
+    ],
+    "negatives": [
+      "EUR 350m superpriority DIP primes the EUR 380m 2029 secured notes, compressing bondholder recovery margin if exit valuation disappoints.",
+      "9M26 Adj. EBITDA fell -28.5% YoY to EUR 81.1m and net loss widened to -EUR 154.8m on unhedged jet fuel shocks and FX losses.",
+      "Substantial execution risk through June 2027 target Ch.11 exit around lessor lease-rejection negotiations and exit equity raise."
+    ],
+    "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
+    "recent_drivers": [
+      "17-Dec-26 SDNY Priming Hearing: Crucial court hearing today to approve remaining EUR 125m + EUR 50m DIP draws after 04-Dec-26 >75% bondholder consent.",
+      "Nov-26 9M26 Results: Revenue EUR 683.6m (+15.0% YoY), Adj. EBITDA EUR 81.1m (vs EUR 113.5m), Adj. EBITDAR EUR 92.4m, Net loss -EUR 154.8m, Net debt ~EUR 1.4bn.",
+      "14-Sep-26 Chapter 11 Filing (SDNY 26-12188): Entered Ch.11 w/ EUR 350m SVP/Barclays/Oaktree DIP facility; resizing fleet from 54 to 36 A220s targeting Jun-27 exit."
+    ],
+    "catalysts": [
+      {
+        "date": "2026-12-17",
+        "event": "SDNY Bankruptcy Court DIP Priming Hearing",
+        "impact": "Approves final DIP tranche access to fund winter 2026/27 liquidity and avert cash exhaustion."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Target Chapter 11 Plan Confirmation & Exit",
+        "impact": "Determines debt-for-equity / takeback debt recovery for EUR 380m 2029 bondholders (XS2800678224)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm post-17-Dec DIP priming draw schedule and weekly cash burn trajectory through Q1 2027 low season.",
+        "focus_area": "DIP Liquidity",
+        "relevance": "Ensures zero liquidity gap prior to summer 2027 cash generation."
+      },
+      {
+        "question": "Detail expected lease rejection savings and final A220-300 fleet size (36 vs 40 aircraft) in the Ch.11 business plan.",
+        "focus_area": "Restructuring Economics",
+        "relevance": "Sets normalized post-exit EBITDAR and debt capacity."
+      },
+      {
+        "question": "Clarify proposed recovery split (takeback debt vs exit equity) for primed 2029 secured bondholders.",
+        "focus_area": "Recovery Waterfall",
+        "relevance": "Anchors fair value vs secondary distressed pricing."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Chapter 11 Reorganization & Fleet Resizing",
+      "management_target": "Exit SDNY Ch.11 by June 2027 with right-sized 36-aircraft A220 fleet",
+      "current_runrate": "04-Dec >75% DIP priming vote cleared; 17-Dec SDNY hearing",
+      "tracking_status": "Watch",
+      "variance_analysis": "Bondholder consent resolved near-term liquidation cliff; exit financing and lessor settlements remain ahead.",
+      "last_guided_source": "airBaltic SDNY Ch.11 & 9M26 Filings",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Results / Ch.11 Disclosure",
+    "source": "airBaltic IR / SDNY Bankruptcy Docket"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Initial Institutional Coverage — airBaltic (SDNY Chapter 11 Restructuring)",
+      "source": "airBaltic AR 2024/2025, 9M26 Unaudited Results & SDNY Case 26-12188",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 EUR model and Ch.11 recovery view: 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m; EUR 350m DIP priming vote passed 04-Dec-26 ahead of today's 17-Dec-26 SDNY hearing."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "airbaltic",
+      "section": "Restructuring & Financials",
+      "date": "2026-12-17",
+      "source": "airBaltic 9M26 / SDNY 26-12188",
+      "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

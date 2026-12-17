@@ -16,14 +16,15 @@
     "model_file": "CEZ_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEZ_Group_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-17",
     "cognitive_credit_id": "cez",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/cez/description",
     "model_type": "corp",
     "fcf_2024a": -1083.6,
     "net_leverage_2024a": 1.4,
     "provenance": "financials rebuilt 25-Nov-26 from \u010cEZ FY2025 Audited & 9M 2026 Financial Statements (Nov-26)",
-    "financials_currency": "CZK"
+    "financials_currency": "CZK",
+    "fcf_2025a": 67600.0
   },
   "financials_multi_year": [
     {
@@ -36,9 +37,12 @@
       "reported_ebitda": 137000.0,
       "ebitda_margin_pct": 41.1,
       "observations": {
-        "notes": "FY25 revenue CZK 333.0bn (-3.3% YoY), EBITDA CZK 137.0bn."
+        "notes": "FY25 revenue CZK 333.0bn (-3.3% YoY), EBITDA CZK 137.0bn. FY25 OCF CZK 124.4bn, capex CZK 56.8bn -> FCF CZK 67.6bn (CEZ Group IR)."
       },
-      "calculated_ebitda": 137000.0
+      "calculated_ebitda": 137000.0,
+      "cfo": 124400.0,
+      "capex": 56800.0,
+      "fcf": 67600.0
     },
     {
       "period": "9M26",
@@ -85,6 +89,13 @@
     "thesis": "\u010cEZ 9M26 net income jumped 24% YoY to CZK 26.6bn on the expiry of the Czech windfall tax even as EBITDA eased 17% to CZK 86.1bn on lower power realizations; net debt rose 14% YTD to CZK 236bn (2.0x vs 1.5x prior year) on transition capex. Structural recovery anchored by Czech Republic utilities asset perimeter and CEZ 4.875% 2028 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "cez",
+      "section": "Cash Flow & Macro",
+      "date": "2026-12-17",
+      "source": "CEZ Group FY25 Financial Results / CNB",
+      "note": "Deepened FY25 OCF CZK 124.4bn, capex CZK 56.8bn, FCF CZK 67.6bn; monitoring 17-Dec-26 CNB rate decision."
+    },
     {
       "issuer_id": "cez",
       "sector": "Utilities",
@@ -1185,6 +1196,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "A- / A3",
+      "price": 99.8,
+      "ytm": 4.95,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1302,6 +1326,11 @@
       "9M26 rev CZK 238.5bn (-1% YoY), EBITDA CZK 86.1bn (-17% YoY on lower European power prices/nuclear output), NPAT rose 24% YoY to CZK 26.6bn on windfall tax expiry; net debt CZK 236.0bn (+14% YTD, 2.0x leverage)."
     ],
     "catalysts": [
+      {
+        "date": "2026-12-17",
+        "event": "Czech National Bank (CNB) 17-Dec-26 Monetary Policy Decision (14:30 CET)",
+        "impact": "Repo rate currently 4.00%; shapes domestic CZK yield curve and utility funding benchmarks."
+      },
       {
         "date": "Mar 2027",
         "event": "FY2026 Results & Dukovany Nuclear Financing Structure",

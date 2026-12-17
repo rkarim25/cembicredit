@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/orlen.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- PKN 4.75% 2030: price 98.8, YTM 5.05%, spread 100bp (as of 2026-11-25).
+- PKN 4.75% 2030: price 98.8, YTM 5.05%, spread 100bp (as of 2026-12-17).
 - Rating as recorded: BBB+ / A3.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 294900.0 |  |  |  |  |  |
-| 2025A | 267800.0 | 41500.0 |  | -1400.0 | -0.06 |  |
+| 2024A | 294900.0 |  | 4270.0 |  |  |  |
+| 2025A | 267800.0 | 41500.0 | 15370.0 | -1400.0 | -0.06 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=orlen) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/orlen.json)

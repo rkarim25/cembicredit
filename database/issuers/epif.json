@@ -16,10 +16,11 @@
     "model_file": "EP_Infrastructure_as_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681da9202f6fd00084bcf",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EP_Infrastructure_as_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-17",
     "model_type": "corp",
     "financials_currency": "EUR",
-    "provenance": "financials built 28-Nov-26 from EPIF FY25 Audited Annual Report & H126 Consolidated Filing; quotes await [BBG]"
+    "provenance": "financials built 28-Nov-26 from EPIF FY25 Audited Annual Report & H126 Consolidated Filing; quotes await [BBG]",
+    "fcf_2025a": 667.0
   },
   "financials_multi_year": [
     {
@@ -30,12 +31,13 @@
       "ebitda": 990.0,
       "net_leverage": 4.3,
       "observations": {
-        "notes": "FY25 consolidated revenue \u20ac2,857m, Adjusted EBITDA ~\u20ac990m, proportional capex ~\u20ac170m, total net financial debt \u20ac2,551m (4.3x prop. net leverage); ~77% regulated/quasi-regulated utility networks."
+        "notes": "FY25 consolidated revenue \u20ac2,857m, Adjusted EBITDA ~\u20ac990m, proportional capex ~\u20ac170m, total net financial debt \u20ac2,551m (4.3x prop. net leverage); ~77% regulated/quasi-regulated utility networks. FY25 Adjusted FCF EUR 667m (-15% YoY) vs EUR 320m dividends paid (EPIF FY25 IR)."
       },
       "revenue": 2857.0,
       "capex": 170.0,
       "net_debt": 2551.0,
-      "calculated_ebitda": 990.0
+      "calculated_ebitda": 990.0,
+      "fcf": 667.0
     },
     {
       "period": "H126",
@@ -57,9 +59,13 @@
       "revenue": 2473.0,
       "ebitda": 1379.0,
       "calculated_ebitda": 1379.0,
-      "reported_ebitda": 1379.0,
+      "reported_ebitda": 1360.0,
       "cash": 1754.0,
-      "net_leverage": 2.3
+      "net_leverage": 2.3,
+      "fcf": 782.0,
+      "observations": {
+        "notes": "FY24 Adj. EBITDA EUR 1,360m, Adjusted FCF EUR 782m (EPIF FY24/FY25 Presentations)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -203,6 +209,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "epif",
+      "section": "Cash Flow & FCF",
+      "date": "2026-12-17",
+      "source": "EP Infrastructure FY24/FY25 Reports",
+      "note": "Deepened Adjusted FCF: FY24 EUR 782m (Adj EBITDA EUR 1,360m), FY25 EUR 667m."
+    },
     {
       "issuer_id": "epif",
       "sector": "Utilities",
@@ -400,6 +413,19 @@
       "net_leverage": 2.3,
       "ebitda": 1379.0,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB (S&P) / BBB- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.3,
+      "ebitda": 1379.0,
+      "fcf": 782.0,
       "guidance_status": "On Track"
     }
   ],

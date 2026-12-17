@@ -224,7 +224,7 @@
   "historical_notes": [
     {
       "date": "2026-12-16",
-      "title": "Initial Institutional Coverage — Kuwait International Bank (Fitch A)",
+      "title": "Initial Institutional Coverage \u2014 Kuwait International Bank (Fitch A)",
       "source": "KIB FY2025 Audited FS, H126 Pillar III & 9M26 Boursa Kuwait Release",
       "status": "Active",
       "summary": "Built 2024A-9M26 KWD bank model capturing KD 4.64bn assets, 21.0%-22.1% CAR, 13.07% CET1, and $600m T2/AT1 USD sukuk stack."
@@ -244,6 +244,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "A Stable (Fitch)",
       "price": null,
       "ytm": null,

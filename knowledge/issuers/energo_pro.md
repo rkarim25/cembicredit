@@ -4,7 +4,7 @@ _Page created 12-Dec-26 from `database/issuers/energo_pro.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- Stable (Fitch) / B+ Stable (S&P).
 

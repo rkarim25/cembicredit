@@ -288,7 +288,7 @@
   "historical_notes": [
     {
       "date": "2026-12-16",
-      "title": "Initial Institutional Coverage — Eesti Energia AS (Baa3 / BBB- / BB+)",
+      "title": "Initial Institutional Coverage \u2014 Eesti Energia AS (Baa3 / BBB- / BB+)",
       "source": "Eesti Energia Q3 2026 Interim Report, Moody's Apr-26 & Fitch Credit Opinions",
       "status": "Active",
       "summary": "Built 2024A-9M26 EUR model from primary interim statements and rating agency disclosures, capturing May-26 EUR 300m 2031 green bond and Aug-26 Enefit debt centralization."
@@ -308,6 +308,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.02,
+      "ebitda": 398.2,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
       "price": null,
       "ytm": null,

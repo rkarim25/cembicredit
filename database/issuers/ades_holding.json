@@ -280,12 +280,24 @@
       "ebitda": 3036.8,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.73,
+      "ebitda": 3036.8,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
-    "date": "2027-03-04",
-    "event": "FY2026 Full-Year Financial Results (Est.)",
-    "source": "Tadawul / ADES IR",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-03-04",
+    "period": "FY 2026 Audited",
+    "source": "ADES Holding Tadawul Calendar"
   }
 }

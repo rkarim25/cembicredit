@@ -253,12 +253,24 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
-    "date": "2027-02-26",
-    "event": "H1 FY2027 Interim Financial Results (Est.)",
-    "source": "WSE / Kernel IR",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-02-26",
+    "period": "H1 FY27 Interim",
+    "source": "Kernel Holding WSE Reporting Cycle"
   }
 }

@@ -327,7 +327,7 @@
   "historical_notes": [
     {
       "date": "2026-12-16",
-      "title": "Initial Institutional Coverage — Ignitis Group (Baa1 / BBB+)",
+      "title": "Initial Institutional Coverage \u2014 Ignitis Group (Baa1 / BBB+)",
       "source": "KPMG-Audited AR 2025 & 9M 2026 Interim Report / Fact Sheet",
       "status": "Active",
       "summary": "Built 2023A-9M26 multi-period EUR model from primary KPMG-audited AR25 and 9M26 Fact Sheet Excel, plus Oct-26 EUR 300m EuGB and Jul-27 tender."
@@ -347,6 +347,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.05,
+      "ebitda": 532.7,
+      "fcf": -166.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
       "price": null,
       "ytm": null,

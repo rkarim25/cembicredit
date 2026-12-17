@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/cez.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- CEZ 4.875% 2028: price 99.8, YTM 4.95%, spread 90bp (as of 2026-11-25).
+- CEZ 4.875% 2028: price 99.8, YTM 4.95%, spread 90bp (as of 2026-12-17).
 - Rating as recorded: A- / A3.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 333000.0 | 137000.0 |  |  |  |  |
+| 2025A | 333000.0 | 137000.0 | 67600.0 |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=cez) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/cez.json)

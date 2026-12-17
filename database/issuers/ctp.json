@@ -1,0 +1,342 @@
+{
+  "metadata": {
+    "id": "ctp",
+    "name": "CTP N.V.",
+    "ticker": "CTPNV",
+    "country": "Czech Republic",
+    "region": "CEE",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "CTPNV 3.375% Jul 2030 Green (€500m, XS3261863412) & 3.625% 2032 Green (€600m, XS3202199066)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "CTP_NV_Credit_Model.xlsx",
+    "notion_id": "4391d0ad-68c6-812f-92cf-d1de337a6804",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CTP_NV_Credit_Model.xlsx",
+    "last_updated": "2026-12-17",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 17-Dec-26 from CTP N.V. Audited FY2025 Results & Unaudited Q3/9M 2026 Financial Results PDFs (EUR m); quotes await [BBG]",
+    "net_leverage_2025a": 9.3,
+    "fcf_2025a": -1004.0
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "CTP N.V. FY-2025 Results Release (Comparative FY24 Consolidated FS, EUR m)",
+      "revenue": 870.8,
+      "ebitda": 560.0,
+      "reported_ebitda": 560.0,
+      "calculated_ebitda": 574.2,
+      "da": 15.3,
+      "ebit": 558.9,
+      "net_profit": 1081.4,
+      "cfo": 340.0,
+      "capex": 1152.7,
+      "cash_interest": 207.0,
+      "tax_expense": 44.9,
+      "fcf": -1019.7,
+      "cash": 855.4,
+      "gross_debt": 8099.5,
+      "net_debt": 7244.1,
+      "net_leverage": 9.1,
+      "assets": 17381.2,
+      "equity": 7351.2,
+      "observations": {
+        "notes": "FY24 Gross Rental Income EUR 664.1m, NRI EUR 646.8m, Total Rev EUR 870.8m; company-reported normalised Net Debt/EBITDA 9.1x, LTV 45.3%. CF operating profit before WC EUR 574.2m; capex includes EUR 793.1m dev + EUR 326.2m inv prop acq + EUR 33.4m PPE; interest paid EUR 207.0m (in OCF)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+      "revenue": 972.5,
+      "ebitda": 651.0,
+      "reported_ebitda": 651.0,
+      "calculated_ebitda": 638.5,
+      "da": 14.2,
+      "ebit": 624.3,
+      "net_profit": 1081.8,
+      "cfo": 382.7,
+      "capex": 1144.5,
+      "cash_interest": 242.2,
+      "tax_expense": 74.0,
+      "fcf": -761.8,
+      "cash": 708.4,
+      "gross_debt": 9228.6,
+      "net_debt": 8520.2,
+      "net_leverage": 9.3,
+      "assets": 19967.9,
+      "equity": 8462.2,
+      "observations": {
+        "notes": "FY25 Gross Rental Income EUR 759.8m (+14.4% YoY), NRI EUR 738.0m, Adj. EPRA Earnings EUR 405.0m; S&P Adj. EBITDA EUR 651.0m, CF op profit before WC EUR 638.5m; OCF EUR 382.7m (after EUR 242.2m interest paid) vs EUR 1,144.5m capex (EUR 965.5m dev + EUR 134.5m acq + EUR 44.5m PPE) -> -EUR 761.8m FCF before M&A; LTV 46.1%, ICR 2.5x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "CTP N.V. Q3/9M 2026 Results Release (29-Oct-26, EUR m)",
+      "revenue": 780.1,
+      "ebitda": 562.1,
+      "reported_ebitda": 562.1,
+      "calculated_ebitda": 562.1,
+      "da": 18.3,
+      "ebit": 543.8,
+      "net_profit": 320.1,
+      "cfo": 235.9,
+      "capex": 819.6,
+      "cash_interest": 236.8,
+      "tax_expense": 53.3,
+      "fcf": -583.7,
+      "cash": 404.5,
+      "gross_debt": 9609.2,
+      "net_debt": 9204.7,
+      "net_leverage": 9.5,
+      "assets": 20615.9,
+      "equity": 8781.1,
+      "observations": {
+        "notes": "9M26 Gross Rental Income EUR 632.0m (+12.5% YoY), NRI EUR 619.0m (+12.8% YoY), CF op profit before WC EUR 562.1m; OCF EUR 235.9m (after EUR 236.8m interest paid) vs EUR 819.6m capex -> -EUR 583.7m FCF; LTV 46.6%, Normalised Net Debt/EBITDA 9.5x, ICR 2.5x, Liquidity EUR 2.1bn (EUR 404.5m cash + ~EUR 1.7bn RCF)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "CTPNV 0.750% Green Notes due Feb 2027",
+      "tranche_name": "CTP N.V. EUR 500m 0.750% Green EMTN due Feb 2027",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 540.0,
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "0.750%",
+      "maturity": "2027-02-18",
+      "maturity_date": "2027-02-18",
+      "seniority": "Senior Unsecured",
+      "isin": "XS2303052695",
+      "governing_law": "English / Dutch"
+    },
+    {
+      "instrument": "CTPNV 1.250% Green Notes due Jun 2029",
+      "tranche_name": "CTP N.V. EUR 500m 1.250% Green EMTN due Jun 2029",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 540.0,
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "1.250%",
+      "maturity": "2029-06-21",
+      "maturity_date": "2029-06-21",
+      "seniority": "Senior Unsecured",
+      "isin": "XS2356030556",
+      "governing_law": "English / Dutch"
+    },
+    {
+      "instrument": "CTPNV 3.375% Green Notes due Jul 2030",
+      "tranche_name": "CTP N.V. EUR 500m 3.375% Green EMTN due Jul 2030 (Jan-26 Issue)",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 540.0,
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "3.375%",
+      "maturity": "2030-07-15",
+      "maturity_date": "2030-07-15",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3261863412",
+      "governing_law": "English / Dutch"
+    },
+    {
+      "instrument": "CTPNV 3.625% Green Notes due 2029 (Aug-26 Issue) & 2032",
+      "tranche_name": "CTP N.V. EUR 500m 3.625% 3Y Green (Aug-26) & EUR 600m 3.625% 2032 Green",
+      "instrument_type": "Senior Unsecured Green Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1188.0,
+      "amount_outstanding_usd_m": 1188.0,
+      "coupon": "3.625%",
+      "maturity": "2032-10-15",
+      "maturity_date": "2032-10-15",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3202199066",
+      "governing_law": "English / Dutch",
+      "observation": "Plus other EMTN green series totaling EUR 5,293.4m bonds issued on 30-Sep-26 balance sheet."
+    },
+    {
+      "instrument": "Secured & Unsecured Bank Term Facilities",
+      "tranche_name": "Bank Borrowings (EUR 4,315.8m at 30-Sep-26)",
+      "instrument_type": "Bank Loans",
+      "currency": "EUR",
+      "amount_issued_usd_m": 4661.0,
+      "amount_outstanding_usd_m": 4661.0,
+      "coupon": "~3.3% avg portfolio cost (99.9% fixed/hedged)",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "Senior Secured / Unsecured",
+      "governing_law": "CEE / Dutch"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 622.0,
+    "2028": 650.0,
+    "2029": 1200.0,
+    "2030_plus": 7905.9,
+    "total_outstanding_usd_m": 10377.9,
+    "source": "CTP Q3-26 Results (EUR 9,609.2m gross debt at 30-Sep-26, converted at 1.08 USD/EUR; EUR 275m Sep-26 bond repaid; next bond maturity EUR 500m Feb-27)."
+  },
+  "covenant_analysis": {
+    "summary": "EMTN Eurobond maintenance covenants strictly satisfied at 30-Sep-26: LTV 46.6% vs <=60% cap, ICR 2.5x vs >=1.5x floor, Unencumbered Assets well above 125% unsecured debt.",
+    "covenants": [
+      {
+        "covenant": "Loan-to-Value (LTV)",
+        "limit": "<= 60.0% (Internal target 40%–45%)",
+        "actual": "46.6% (30-Sep-26)",
+        "headroom": "13.4 percentage points below covenant"
+      },
+      {
+        "covenant": "Interest Coverage Ratio (ICR)",
+        "limit": ">= 1.50x",
+        "actual": "2.50x (30-Sep-26)",
+        "headroom": "+1.00x above covenant"
+      },
+      {
+        "covenant": "Normalised Net Debt / EBITDA",
+        "limit": "< 10.0x internal policy ceiling",
+        "actual": "9.5x (30-Sep-26)",
+        "headroom": "0.5x headroom"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Committed Revolving Credit Facility & Cash Balance",
+    "total_committed_capacity_usd_m": 1836.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1836.0,
+    "cash_and_equivalents_usd_m": 436.9,
+    "total_liquidity_usd_m": 2272.9,
+    "maturity_date": "2029-12-31",
+    "notes": "CTP Q3-26 Results: EUR 2.1bn total liquidity (EUR 404.5m cash + ~EUR 1.7bn undrawn committed RCF) covering all 2027 maturities (EUR 500m Feb-27 bond)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "IG (N/A - Asset Coverage >2.0x)",
+    "restructuring_framework": "Dutch / EU EMTN Senior Unsecured",
+    "thesis": "CEE's dominant logistics REIT (15.1m sqm GLA, EUR 19.1bn investment property + development portfolio, 93% occupancy, 6.3y WAULT). Moody's Baa2 / S&P BBB investment-grade ratings backed by 72% unsecured debt and EUR 2.1bn liquidity."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-17",
+    "verdict": {
+      "stance": "Neutral / Core CEE Investment-Grade Logistics REIT (Baa2 / BBB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "CTP N.V. (Moody's Baa2 / S&P BBB Stable) is Europe's largest listed industrial/logistics landlord (15.1m sqm GLA across 12 CEE/European countries, 93% occupancy, 4.8% LFL rental growth). 9M26 NRI climbed +12.8% YoY to EUR 619.0m while liquidity stands at EUR 2.1bn. Watch elevated 9.5x Net Debt/EBITDA (close to 10x ceiling) and 46.6% LTV above the 40–45% target range due to heavy development capex."
+    },
+    "positives": [
+      "Market-leading CEE industrial/logistics platform (15.1m sqm standing GLA, 90% client retention, 6.3y WAULT, 98% NRI margin).",
+      "Upgraded investment-grade profile: Moody's Baa2 (Stable) and S&P BBB (Stable) with 72% unsecured debt and 99.9% fixed/hedged debt at 3.3% average cost.",
+      "EUR 2.1bn liquidity (EUR 404.5m cash + ~EUR 1.7bn RCF) easily covers zero remaining 2026 maturities and the EUR 500m Feb-27 bond."
+    ],
+    "negatives": [
+      "LTV at 46.6% (30-Sep-26) sits above management's 40%–45% medium-term target following Italy expansion and ongoing development spend.",
+      "Normalised Net Debt/EBITDA crept up to 9.5x (vs 9.1x YE24), leaving modest 0.5x cushion to the <10.0x internal ceiling.",
+      "Negative post-development FCF (-EUR 583.7m in 9M26) requires continuous capex discipline or equity/asset recycling to prevent LTV drift."
+    ],
+    "background": "CTP N.V. develops, owns, and operates modern logistics and light-industrial business parks (CTParks) predominantly across Czechia, Romania, Hungary, Slovakia, Poland, and Germany/Western Europe (15.1m sqm GLA; EUR 20.6bn total assets).",
+    "recent_drivers": [
+      "29-Oct-26 Q3/9M26 Results: Gross Rental Income EUR 632.0m (+12.5% YoY), NRI EUR 619.0m (+12.8%), Annualised Rental Income EUR 871.3m, LTV 46.6%, Net Debt/EBITDA 9.5x.",
+      "Aug-26 & Jan-26 Green Bond Issuance: Priced EUR 500m 3.625% 3Y green notes (MS+65bps) in Aug-26 and EUR 500m 3.375% Jul-30 green notes in Jan-26; repaid EUR 275m Sep-26 bond in cash.",
+      "FY25 Audited Results: NRI EUR 738.0m (+14.1% YoY), S&P Adj. EBITDA EUR 651.0m, Portfolio GAV EUR 18.5bn (+15.6% YoY)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-18",
+        "event": "EUR 500m 0.750% Green EMTN (XS2303052695) Maturity",
+        "impact": "Already prefunded via EUR 2.1bn liquidity and Aug-26 green bond issuance."
+      },
+      {
+        "date": "2027-02-25",
+        "event": "CTP N.V. FY 2026 Full-Year Results Release",
+        "impact": "Key test for LTV return toward 45% and Net Debt/EBITDA <9.5x."
+      },
+      {
+        "date": "2026-12-17",
+        "event": "Czech National Bank (CNB) 17-Dec-26 Monetary Policy Decision",
+        "impact": "Sets CEE financing and cap-rate benchmark alongside Eurozone swap curve."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline the timeline and asset-recycling vs capex moderation steps to bring LTV from 46.6% back inside the 40%–45% target band.",
+        "focus_area": "Leverage & LTV",
+        "relevance": "Protects Baa2 / BBB headroom if valuation gains remain muted."
+      },
+      {
+        "question": "Confirm refinancing plan for the EUR 500m Feb-27 bond (cash/RCF drawdown vs early 2027 green bond issuance).",
+        "focus_area": "Refinancing",
+        "relevance": "Shapes 1Q27 EUR supply pipeline."
+      },
+      {
+        "question": "Detail leasing pre-let rates and yield-on-cost (>10%) across the 1.7m sqm under-construction pipeline.",
+        "focus_area": "Development Discipline",
+        "relevance": "Supports EBITDA step-up toward EUR 1bn annualised rental income in 2027."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Normalised Net Debt / EBITDA & LTV",
+      "management_target": "Net Debt/EBITDA <10.0x; LTV 40%–45% medium-term",
+      "current_runrate": "9.5x Net Debt/EBITDA & 46.6% LTV at 30-Sep-26",
+      "tracking_status": "Watch",
+      "variance_analysis": "Net Debt/EBITDA inside <10x cap, though LTV remains 160bps above 45% upper bound due to development spend.",
+      "last_guided_source": "CTP N.V. Q3-2026 Results Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-25",
+    "period": "FY 2026 Audited",
+    "source": "CTP Q3-2026 Financial Calendar (p. 8)"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-17",
+      "title": "Initial Institutional Coverage — CTP N.V. (Baa2 / BBB)",
+      "source": "CTP N.V. FY-2025 & Q3-2026 Financial Results PDFs",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 EUR model directly from CTP primary IFRS statements (9M26 rev EUR 780.1m, GRI EUR 632.0m, cash EUR 404.5m, gross debt EUR 9,609.2m, LTV 46.6%, 9.5x Net Debt/EBITDA)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ctp",
+      "section": "Financials & Liquidity",
+      "date": "2026-12-17",
+      "source": "CTP Q3-2026 Results PDF",
+      "note": "9M26 Gross Rental Income EUR 632.0m (+12.5% YoY), Gross Debt EUR 9,609.2m, Cash EUR 404.5m, Net Debt EUR 9,204.7m, LTV 46.6%, 9.5x Net Debt/EBITDA, Liquidity EUR 2.1bn, Baa2/BBB."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.1,
+      "ebitda": 560.0,
+      "fcf": -1019.7,
+      "guidance_status": "On Track"
+    }
+  ]
+}

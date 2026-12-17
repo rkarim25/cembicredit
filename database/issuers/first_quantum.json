@@ -278,12 +278,24 @@
       "ebitda": 1443.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.83,
+      "ebitda": 1443.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
-    "date": "2027-02-18",
-    "event": "FY2026 Annual Results & Production Guidance (Est.)",
-    "source": "First Quantum IR",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-02-18",
+    "period": "FY 2026 Audited",
+    "source": "First Quantum TSX/IR Calendar"
   }
 }

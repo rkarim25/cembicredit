@@ -169,10 +169,9 @@
     }
   ],
   "next_earnings_release": {
-    "date": "2027-01-25",
-    "event": "FY2026 Consolidated Financial Results (Est.)",
-    "source": "Emirates NBD / Emirates Islamic IR",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-01-25",
+    "period": "FY 2026 Audited",
+    "source": "Emirates Islamic DFM Cycle"
   },
   "management_questions": [
     {
@@ -298,6 +297,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "A+ Stable (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

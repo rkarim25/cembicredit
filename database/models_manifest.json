@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:30:22Z",
-  "verified_count": 309,
+  "generated_at": "2026-12-17T06:52:52Z",
+  "verified_count": 314,
   "excluded_count": 6,
   "issuers": {
     "abb_az": {
@@ -244,6 +244,18 @@
       "model_file": "Air_Global_Credit_Model.xlsx",
       "currency": "USD",
       "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "airbaltic": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "airBaltic_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
         "2025A",
         "9M26"
       ],
@@ -509,6 +521,17 @@
       "provenance": "Filings-Full",
       "model_file": "Attijariwafa_Credit_Model.xlsx",
       "currency": "MAD",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
+    "avilease": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "AviLease_Credit_Model.xlsx",
+      "currency": "USD",
       "periods": [
         "2024A",
         "2025A"
@@ -1001,6 +1024,18 @@
       "periods": [
         "2025A",
         "H126"
+      ],
+      "audit_passed": true
+    },
+    "ctp": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CTP_NV_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -1824,6 +1859,18 @@
       ],
       "audit_passed": true
     },
+    "hikma": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Hikma_Pharmaceuticals_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "icl": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2150,6 +2197,18 @@
       "provenance": "Filings-Full",
       "model_file": "Kuveyt_Turk_Credit_Model.xlsx",
       "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "latvenergo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Latvenergo_Credit_Model.xlsx",
+      "currency": "EUR",
       "periods": [
         "2024A",
         "2025A",

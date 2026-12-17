@@ -288,6 +288,13 @@
     "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
   },
   {
+    "issuer_id": "airbaltic",
+    "section": "Restructuring & Financials",
+    "date": "2026-12-17",
+    "source": "airBaltic 9M26 / SDNY 26-12188",
+    "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m."
+  },
+  {
     "sector": "TMT",
     "topic": "Deleveraging & Margin Expansion",
     "source": "Airtel Africa H1 FY27 LSE",
@@ -469,6 +476,13 @@
   },
   {
     "issuer_id": "aragvi",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "Aragvi RNS Consent Notice (15–17 Dec-26)",
+    "note": "Following overwhelming 15-Dec consent approval and PXF extension to Jun-27, first monthly rolling 3-month cash flow forecast is due 18-Dec-26 under $1.342bn debt cap."
+  },
+  {
+    "issuer_id": "aragvi",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-16",
     "source": "15-Dec-26 RNS Consent Solicitation Results",
@@ -591,6 +605,13 @@
     "topic": "S&P BB+ Upgrade & FY24 (MAD 11.7bn NPAT, 36.1% CIR)",
     "source": "Attijariwafa / S&P (2025/26)",
     "note": "FY24 assets MAD 726.5bn, NBI MAD 34.5bn, NPAT MAD 11.7bn, CIR 36.1%, RoaTE 22.5%; S&P BB+ Stable."
+  },
+  {
+    "issuer_id": "avilease",
+    "section": "Financials & Capital Structure",
+    "date": "2026-12-17",
+    "source": "AviLease FY25 RNS 8876V / Fitch",
+    "note": "Audited FY25 rev $663.8m, calc EBITDA $556.0m, OCF $548.7m, gross aircraft+PDP capex $1,956.9m, cash $952.4m, face debt $4,643.8m ($3,691.3m net debt); $850m 4.75% Nov-30 & $650m 5.50% Jun-31 notes."
   },
   {
     "sector": "TMT",
@@ -919,6 +940,13 @@
   },
   {
     "issuer_id": "braskem",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "SDNY Docket / ICIS (Dec-26)",
+    "note": "Dissenting 2041 noteholders contested Braskem America Finance Ch.15 recognition while São Paulo court extended documentation window by 20 business days."
+  },
+  {
+    "issuer_id": "braskem",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-16",
     "source": "SDNY Bankruptcy Docket / ElevenFlo (Dec-26)",
@@ -1077,6 +1105,13 @@
   },
   {
     "issuer_id": "cez",
+    "section": "Cash Flow & Macro",
+    "date": "2026-12-17",
+    "source": "CEZ Group FY25 Financial Results / CNB",
+    "note": "Deepened FY25 OCF CZK 124.4bn, capex CZK 56.8bn, FCF CZK 67.6bn; monitoring 17-Dec-26 CNB rate decision."
+  },
+  {
+    "issuer_id": "cez",
     "sector": "Utilities",
     "topic": "9M26 Results: NPAT +24% Ex-Windfall Tax & 2.0x Leverage",
     "source": "ČEZ IR Filings (Nov-26)",
@@ -1158,6 +1193,13 @@
     "topic": "9M26 Disposals & Unencumbered Drop to 43%",
     "source": "CPIPG FY25 Audited, H1 2026 & 9M 2026 Financial Reports, read 2026-12-02",
     "note": "9M26 EBITDA €516m, net debt €8.8bn, ICR 2.2x, disposals €756m; H126 liquidity €1.6bn; unencumbered ratio down to 43%."
+  },
+  {
+    "issuer_id": "ctp",
+    "section": "Financials & Liquidity",
+    "date": "2026-12-17",
+    "source": "CTP Q3-2026 Results PDF",
+    "note": "9M26 Gross Rental Income EUR 632.0m (+12.5% YoY), Gross Debt EUR 9,609.2m, Cash EUR 404.5m, Net Debt EUR 9,204.7m, LTV 46.6%, 9.5x Net Debt/EBITDA, Liquidity EUR 2.1bn, Baa2/BBB."
   },
   {
     "period": "FY25 / Q326",
@@ -1359,6 +1401,13 @@
   },
   {
     "issuer_id": "dewa",
+    "section": "Cash Flow & Capex",
+    "date": "2026-12-17",
+    "source": "DEWA FY25 Financial Disclosures",
+    "note": "Deepened FY25 capex AED 12,100.3m and reported FCF AED 11,260.0m."
+  },
+  {
+    "issuer_id": "dewa",
     "sector": "Utilities",
     "topic": "9M26 Record Results (AED 13.43bn EBITDA, AED 14.59bn CFO)",
     "source": "DEWA DFM Filing (Nov-26)",
@@ -1453,6 +1502,13 @@
     "topic": "Holding Company Structural Priority",
     "source": "Offering Circular Waterfall",
     "note": "Ring-fenced operational subsidiaries upstream robust dividends to service holding company debt without structural entrapment."
+  },
+  {
+    "issuer_id": "dtek",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "RBC Ukraine / HRW (15–17 Dec-26)",
+    "note": "Sustained mid-December strikes damaged DTEK grid equipment in Dnipropetrovsk region, maintaining elevated winter emergency restoration capex pressure."
   },
   {
     "issuer_id": "dtek",
@@ -1699,6 +1755,13 @@
     "topic": "9M26 Op. Earnings +12% & 1.1x Leverage",
     "source": "Enerjisa FY25/9M26 KAP",
     "note": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
+  },
+  {
+    "issuer_id": "epif",
+    "section": "Cash Flow & FCF",
+    "date": "2026-12-17",
+    "source": "EP Infrastructure FY24/FY25 Reports",
+    "note": "Deepened Adjusted FCF: FY24 EUR 782m (Adj EBITDA EUR 1,360m), FY25 EUR 667m."
   },
   {
     "issuer_id": "epif",
@@ -2366,6 +2429,13 @@
     "note": "Strategic national utility champions benefit from government balancing accounts or explicit fuel supply guarantees, mitigating commodity price volatility."
   },
   {
+    "issuer_id": "hikma",
+    "section": "Financials & Ratings",
+    "date": "2026-12-17",
+    "source": "Hikma AR25 & H126 RNS",
+    "note": "Upgraded to BBB by S&P and Fitch in 2025; H126 rev $1,728m, Core EBITDA $463m, OCF $214m (+33%), net debt $1,694m (1.9x); $500m 5.125% Jul-30 (XS3066661185)."
+  },
+  {
     "issuer_id": "icl",
     "sector": "Materials",
     "topic": "FY25 FCF $700m, Net Debt $2,488m & $1.55bn RCF",
@@ -2770,6 +2840,13 @@
     "topic": "KFH Parentage & Capital Buffer",
     "source": "Kuveyt Türk 9M26 / Fitch",
     "note": "62.24% KFH ownership; 9M26 CAR 17.86% / CET1 ~17.8% (incl. BRSA participation RW rules)."
+  },
+  {
+    "issuer_id": "latvenergo",
+    "section": "Financials & Green Debt",
+    "date": "2026-12-17",
+    "source": "Latvenergo 9M26 Interim Report",
+    "note": "9M26 rev EUR 1,208.6m, EBITDA EUR 344.5m, net debt EUR 1,361.8m (2.6x), cash EUR 170.5m, 35.2% Adj FFO/Net Debt, capex EUR 372.7m (-39% YoY)."
   },
   {
     "issuer_id": "leumi",
@@ -3278,6 +3355,13 @@
   },
   {
     "issuer_id": "naftogaz",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "Ukrainska Pravda / bne IntelliNews (16-Dec-26)",
+    "note": "Production facility in Sumy Oblast struck 15–16 Dec-26 forcing operational suspension; over 400 attacks on Naftogaz facilities recorded in 2026 (double 2025)."
+  },
+  {
+    "issuer_id": "naftogaz",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
@@ -3513,6 +3597,13 @@
   },
   {
     "issuer_id": "orlen",
+    "section": "Cash Flow & FCF",
+    "date": "2026-12-17",
+    "source": "ORLEN Group FY24/FY25 Financial Statements",
+    "note": "Deepened FY24-FY25 cash flows: FY24 OCF PLN 36.63bn / capex PLN 32.36bn (FCF +PLN 4.27bn); FY25 OCF PLN 47.22bn / capex PLN 31.85bn (FCF +PLN 15.37bn)."
+  },
+  {
+    "issuer_id": "orlen",
     "sector": "Energy",
     "topic": "9M26 Results: PLN 42.8bn LIFO EBITDA & 0.10x Leverage",
     "source": "ORLEN WSE Filings (Nov-26)",
@@ -3621,6 +3712,13 @@
     "topic": "Filings & Credit Assessment",
     "source": "Petkim FY24/FY25 Audited & 9M 2026 KAP Statements + Fitch Sep-26 Review",
     "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
+  },
+  {
+    "issuer_id": "petra_diamonds",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "Petra Diamonds / Bonas Group (Dec-26)",
+    "note": "Managing $348m net debt / $7m cash liquidity through December rough tender cycle ahead of 15-Jan-27 interest milestone."
   },
   {
     "issuer_id": "petra_diamonds",
@@ -4197,6 +4295,13 @@
     "topic": "Filings & Capital Adequacy",
     "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
     "note": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+  },
+  {
+    "issuer_id": "sibanye",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "Sibanye-Stillwater SENS / IR (16–17 Dec-26)",
+    "note": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted $500m 4.25% 2028 CBs (XS2725834043) alongside routine Kwezi shaft avoidance filings."
   },
   {
     "issuer_id": "sibanye",
@@ -4859,6 +4964,13 @@
   },
   {
     "issuer_id": "turkcell",
+    "section": "Cash Flow & 5G Capex",
+    "date": "2026-12-17",
+    "source": "Turkcell 9M26 / FY25 Financial Statements",
+    "note": "Deepened FY25 total capex TRY 89.96bn and 9M26 OCF TRY 74.38bn, cash interest TRY 14.33bn, total capex TRY 136.5bn (incl. 5G spectrum), FCF -TRY 62.12bn."
+  },
+  {
+    "issuer_id": "turkcell",
     "sector": "Technology",
     "topic": "Q326 Results: 44.2% Margin & 0.31x Net Leverage",
     "source": "Turkcell KAP / IR (Nov-26)",
@@ -5040,6 +5152,13 @@
     "topic": "Safaricom Consolidation & H1 FY27 Results",
     "source": "Vodacom Group H1 FY27 (6M ended 30-Sep-26) Reviewed Interim Results, read 2026-12-02",
     "note": "H1 FY27 rev R102.5bn, EBITDA R42.7bn (41.6%), net debt R135.6bn (1.6x rep / 1.3x pro-forma) post Safaricom."
+  },
+  {
+    "issuer_id": "vodafone_ukraine",
+    "section": "News & Catalysts",
+    "date": "2026-12-17",
+    "source": "Vodafone Ukraine / Cbonds (Dec-26)",
+    "note": "Countdown to 31-Dec-26 full par call eliminating 2027 Eurobond refinancing wall via US DFC facility."
   },
   {
     "issuer_id": "vodafone_ukraine",

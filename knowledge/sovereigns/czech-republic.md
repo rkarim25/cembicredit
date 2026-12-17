@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 16-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 17-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -56,3 +56,6 @@ _(levels from Reza via [BBG]; never from memory)_
 Verify a URL the first time it is used; replace it here if it has moved.
 
 ## Dated facts log
+
+### 17-Dec-26 (CEMBI credit & macro desk update)
+- [Monetary] Czech National Bank (CNB) Bank Board convenes its final 2026 monetary policy meeting on 17-Dec-26 (decision 14:30 CET; two-week repo rate entered meeting at 4.00% after Nov-26 25bps hike) (CNB / AroundPrague, Dec-26).

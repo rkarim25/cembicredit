@@ -181,10 +181,9 @@
     }
   ],
   "next_earnings_release": {
-    "date": "2027-04-30",
-    "event": "FY2026 Audited Financial Statements",
-    "source": "Nama Electricity Distribution IR (distribution.nama.om)",
-    "status": "Estimated IR Calendar"
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Audited",
+    "source": "NEDC / MSX Annual Reporting Cycle"
   },
   "management_questions": [
     "1. With the $500m 5.20% Nov-27 Ijara Sukuk entering the 12-month window in late 2026 and current liabilities exceeding current assets by OMR 175m at YE25, when does NEDC plan its refinancing Sukuk?",
@@ -279,6 +278,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.32,
+      "ebitda": 193.951,
+      "fcf": -14.592,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
       "price": null,
       "ytm": null,

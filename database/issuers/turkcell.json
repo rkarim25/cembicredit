@@ -16,7 +16,7 @@
     "model_file": "Turkcell_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-814c-a20f-eb55f1553927",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Turkcell_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-17",
     "cognitive_credit_id": "turkcell",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/turkcell/description",
     "model_type": "corp",
@@ -44,8 +44,9 @@
       "revenue": 229010.0,
       "net_debt": 18500.0,
       "observations": {
-        "notes": "FY25 IFRS revenue TRY 229.01bn (TRY 241.47bn incl. finance ops), continuing profit TRY 17.8bn (+22.6% YoY), net debt TRY 18.5bn at YE25."
-      }
+        "notes": "FY25 IFRS revenue TRY 229.01bn (TRY 241.47bn incl. finance ops), continuing profit TRY 17.8bn (+22.6% YoY), net debt TRY 18.5bn at YE25. FY25 total capex TRY 89.96bn (operational TRY 54.65bn + licenses/IFRS 16) (Turkcell FY25 IR)."
+      },
+      "capex": 89960.0
     },
     {
       "period": "9M26",
@@ -59,9 +60,13 @@
       "net_debt": 40700.0,
       "net_leverage": 0.31,
       "observations": {
-        "notes": "Q326 real revenue TRY 82.0bn (+6.2% YoY), Q3 EBITDA TRY 36.24bn (+6.8% YoY, 44.2% margin); net debt rose to TRY 40.7bn (from TRY 18.5bn YE25) on 5G license outlays ($1.2bn component) while net leverage stayed conservative at 0.31x."
+        "notes": "Q326 real revenue TRY 82.0bn (+6.2% YoY), Q3 EBITDA TRY 36.24bn (+6.8% YoY, 44.2% margin); net debt rose to TRY 40.7bn (from TRY 18.5bn YE25) on 5G license outlays ($1.2bn component) while net leverage stayed conservative at 0.31x. 9M26 OCF TRY 74.38bn, cash interest TRY 14.33bn, total capex TRY 136.5bn (incl. $1.2bn 5G license) -> FCF -TRY 62.12bn."
       },
-      "calculated_ebitda": 36240.0
+      "calculated_ebitda": 36240.0,
+      "cfo": 74380.0,
+      "capex": 136500.0,
+      "cash_interest": 14330.0,
+      "fcf": -62120.0
     }
   ],
   "supplementary_data": {
@@ -91,6 +96,13 @@
     "thesis": "Turkcell posted 6.2% real Q326 revenue growth (TRY 82.0bn) and 44.2% EBITDA margin (TRY 36.24bn), keeping net leverage ultra-low at 0.31x (TRY 40.7bn net debt) even after absorbing major 5G spectrum/license outlays. Structural recovery anchored by Turkey technology asset perimeter and TCELL 5.75% 2028 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "turkcell",
+      "section": "Cash Flow & 5G Capex",
+      "date": "2026-12-17",
+      "source": "Turkcell 9M26 / FY25 Financial Statements",
+      "note": "Deepened FY25 total capex TRY 89.96bn and 9M26 OCF TRY 74.38bn, cash interest TRY 14.33bn, total capex TRY 136.5bn (incl. 5G spectrum), FCF -TRY 62.12bn."
+    },
     {
       "issuer_id": "turkcell",
       "sector": "Technology",
@@ -1184,6 +1196,19 @@
       "date": "2026-12-16",
       "period_name": "2026-12-16",
       "timestamp": "2026-12-16T05:18:10.987074",
+      "rating": "BB / BB-",
+      "price": 96.8,
+      "ytm": 6.95,
+      "spread_bp": 290,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-17",
+      "period_name": "2026-12-17",
+      "timestamp": "2026-12-17T06:53:20.194897",
       "rating": "BB / BB-",
       "price": 96.8,
       "ytm": 6.95,
