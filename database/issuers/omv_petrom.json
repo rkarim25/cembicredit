@@ -16,7 +16,7 @@
     "model_file": "OMV_Petrom_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-8148-a825-ea85a5c06bdf",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OMV_Petrom_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-18",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "RON",
     "provenance": "OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30; quotes await [BBG]"
@@ -54,6 +54,19 @@
       "ebitda": 2390.0,
       "observations": "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes.",
       "net_debt": -2782.0
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "RON",
+      "source": "OMV Petrom S.A. 9M 2026 Consolidated Interim Report (BVB, RON m)",
+      "revenue": 35160.0,
+      "ebit": 5750.0,
+      "net_profit": 4060.0,
+      "cfo": 3700.0,
+      "capex": 6600.0,
+      "fcf": -2900.0,
+      "observations": "9M26 sales rev RON 35.16bn (+31% YoY), Clean CCS Op. Result RON 5.75bn (+51% YoY), Net income RON 4.06bn (+18% YoY); OCF RON 3.70bn (RON 4.40bn pre-WC) vs peak Neptun Deep capex RON 6.60bn (+27% YoY) -> -RON 2.90bn FCF."
     }
   ],
   "capital_structure_tranches": [
@@ -130,6 +143,7 @@
       "ownership_governance": "Rated A3 / A- (Aligned with OMV Group) / Romania BBB-; disclosures sourced from OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30."
     },
     "recent_drivers": [
+      "9M26 BVB Results: Sales RON 35.16bn (+31% YoY), Clean CCS Op. Result RON 5.75bn (+51%), Net Profit RON 4.06bn (+18%), OCF RON 3.70bn vs peak Neptun Deep capex RON 6.60bn.",
       "Nov 2026 \u2014 2026 Interim Performance: Q1 EBITDA RON 2.39bn & Q3 Sales +41% YoY: Strong petroleum & electricity volumes sustaining capex self-funding.",
       "Q126 EBITDA RON 2.39bn; Q326 sales revenue +41% YoY on commodity prices & petroleum/electricity sales volumes.",
       "2025A: FY25 sales revenues RON 36.59bn; EBITDA ~RON 6.48bn; Clean CCS Op. Result RON 5,961m; group net income ~RON 3.06bn."
@@ -204,6 +218,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-18",
+      "title": "9M26 BVB Results & Neptun Deep Capex Cash Flow Deepening",
+      "source": "OMV Petrom 9M26 Interim Report",
+      "status": "Active",
+      "summary": "Added 9M26 revenue RON 35.16bn (+31% YoY), Clean CCS EBIT RON 5.75bn (+51%), net profit RON 4.06bn, OCF RON 3.70bn, and record Neptun Deep capex RON 6.60bn (-RON 2.90bn FCF)."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: OMV Petrom S.A. (FY24-2026 BVB Results)",
       "source": "OMV Petrom FY24/FY25 Audited BVB Reports & 2026 Interim Filings, read 2026-11-30; quotes await [BBG]",
@@ -212,6 +233,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "omv_petrom",
+      "section": "9M26 Earnings & Capex",
+      "date": "2026-12-18",
+      "source": "OMV Petrom 9M26 Report",
+      "note": "9M26 sales RON 35.16bn (+31% YoY), Clean CCS EBIT RON 5.75bn (+51%), OCF RON 3.70bn vs record Neptun Deep capex RON 6.60bn (FCF -RON 2.90bn)."
+    },
     {
       "sector": "Energy",
       "topic": "Neptun Deep & Fortress Balance Sheet",
@@ -354,6 +382,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
       "price": null,
       "ytm": null,

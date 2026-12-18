@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -610,6 +610,13 @@
     }
   },
   "annotations": [
+    {
+      "issuer_id": "aragvi",
+      "section": "Restructuring & Trade Finance",
+      "date": "2026-12-18",
+      "source": "Mold-Street / RNS (17\u201318 Dec-26)",
+      "note": "17-Dec: TOI Commodities SA negotiated 6M extension/modification of Borrowing Base export finance facility; 18-Dec first rolling 3M CF forecast due under Feb-27 deferral."
+    },
     {
       "issuer_id": "aragvi",
       "section": "News & Catalysts",
@@ -1749,6 +1756,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1935,6 +1955,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "17\u201318 Dec-26 TOI Borrowing Base & 3M CF Milestone: Trans-Oil extended/modified the Borrowing Base export finance facility for Swiss trading arm TOI Commodities SA by 6 months (17-Dec), ahead of today's (18-Dec) first rolling 3M cash flow forecast delivery under SD/RD.",
       "18-Dec-26 First Rolling 3M Cash Flow Delivery: Follows 15-Dec-26 RNS consent approval (93.51% on 2029s / 99.19% on 2031s) and PXF facility extension to 30-Jun-27.",
       "15-Dec-26 RNS Consent Results: Aragvi Finance International DAC published consent solicitation results showing 93.51% electronic consents on $650m 11.125% 2029s and 99.19% on $300m 12.75% 2031s; PXF lenders confirmed support to extend facility maturity to 30-Jun-27 ahead of 18-Dec first rolling 3M cash flow delivery.",
       "Early Dec-26: S&P downgraded Aragvi to 'SD' (notes 'D') and Fitch downgraded to 'RD' after grace period expired on the $450m notes' Nov-20 coupon amid PXF refinancing failure and $44m coupon deferral consent.",
@@ -1988,6 +2009,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "17-Dec TOI Commodities 6M Facility Extension & 18-Dec Rolling CF Delivery",
+      "source": "Mold-Street / Aragvi RNS (17\u201318 Dec-26)",
+      "status": "Active",
+      "summary": "Swiss subsidiary TOI Commodities SA secured a 6-month Borrowing Base export finance extension (17-Dec) while Aragvi remains under S&P SD / Fitch RD ahead of 18-Dec first rolling 3M CF forecast."
+    },
     {
       "date": "2026-12-17",
       "title": "Post-Consent Monitoring & 18-Dec Cash Flow Milestone",

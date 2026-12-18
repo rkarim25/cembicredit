@@ -29,10 +29,10 @@
       "asof": "Oct-26"
     },
     "policy_rate_pct": {
-      "value": 19.0,
-      "period": "24-Sep-26 (overnight deposit rate; lending rate 20.00%)",
-      "source": "Central Bank of Egypt MPC via press (BNOK24)",
-      "asof": "24-Sep-26"
+      "value": 20.0,
+      "period": "17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold)",
+      "source": "Central Bank of Egypt MPC (17-Dec-26)",
+      "asof": "17-Dec-26"
     },
     "net_reserves_usd_bn": {
       "value": 57.35,
@@ -192,7 +192,7 @@
   "asof": "02-Nov-26",
   "run": "2026-11-02_1200_egypt-sovereign-credit",
   "derived": {
-    "ex_ante_real_rate_pct": 6.2,
+    "ex_ante_real_rate_pct": 7.2,
     "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
     "reserves_12m_pct": 16.2,
     "reserves_12m_pct_note": "gross reserves incl. gold, 2025-08 to 2026-08 (IMF International Liquidity)",

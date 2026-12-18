@@ -16,10 +16,10 @@
     "model_file": "Energo_Pro_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-81a3-a8d3-d78f010189e5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energo_Pro_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-18",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
-    "provenance": "Energo-Pro FY24/FY25 Audited Consolidated Financial Statements & Green Bond Filings, read 12-Dec-26; quotes await [BBG]"
+    "provenance": "Energo-Pro FY24/FY25 Audited FS & 9M 2026 Results Release (EUR m), updated 18-Dec-26; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -51,6 +51,25 @@
       "net_leverage": 4.47,
       "observations": {
         "notes": "FY25 revenue EUR 1,491m (+4% YoY), EBITDA EUR 348m (-2% YoY on weaker hydrology), cash EUR 133m, gross debt EUR 1,687m (net debt EUR 1,554m, 4.47x) post Baixo Iguacu & Karakurt HPP acquisitions."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Energo-Pro a.s. 9M 2026 Financial Results Release (energo-pro.com, EUR m)",
+      "revenue": 1290.0,
+      "ebitda": 356.0,
+      "reported_ebitda": 356.0,
+      "calculated_ebitda": 356.0,
+      "cfo": 294.2,
+      "capex": 164.3,
+      "fcf": 129.9,
+      "cash": 216.0,
+      "gross_debt": 1755.0,
+      "net_debt": 1539.0,
+      "observations": {
+        "notes": "9M26 record EBITDA EUR 356.0m (+28% YoY on strong hydrology 4,846 GWh & Baixo Iguacu full contribution), rev EUR 1,290.0m (+17% YoY), OCF EUR 294.2m (+34% YoY), capex EUR 164.3m (+31% YoY) -> pre-interest FCF +EUR 129.9m; gross debt EUR 1,755.0m, cash EUR 216.0m, net debt EUR 1,539.0m + EUR 132.0m undrawn RCF = EUR 348.0m total liquidity."
       }
     }
   ],
@@ -104,11 +123,13 @@
     "data_quality": "Filings-Backed (Energo-Pro FY25 Audited FS & Fitch/S&P Reports)"
   },
   "rcf_facility_liquidity": {
-    "facility_name": "Energo-Pro Group Revolving Credit & Cash Liquidity",
-    "total_committed_capacity_usd_m": null,
-    "drawn_amount_usd_m": null,
-    "undrawn_available_usd_m": 144.0,
-    "source": "Energo-Pro FY25 Audited FS (Cash EUR 133m / ~$144m; 2030-2031 bond maturities)"
+    "facility_name": "Energo-Pro Committed Revolving Credit & Cash Liquidity",
+    "total_committed_capacity_usd_m": 142.6,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 142.6,
+    "cash_and_equivalents_usd_m": 233.3,
+    "total_liquidity_usd_m": 375.8,
+    "source": "Energo-Pro 9M26 Results (EUR 216m cash + EUR 132m undrawn committed facilities = EUR 348m liquidity at 1.08 USD/EUR)."
   },
   "management_guidance_tracker": [
     {
@@ -120,14 +141,14 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-18",
     "verdict": {
       "stance": "Neutral / HY Hydro & Regulated Grid Yield Play (BB-/B+)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "CEEMEA-anchored regulated power distributor (Bulgaria/Georgia) and hydro IPP (Georgia/Turkey/Bulgaria/Brazil). FY25 EBITDA held at EUR 348m despite weak hydrology, while debt-funded M&A raised net leverage to 4.47x\u2014mitigated by EUR 1.05bn of 2030-2031 green Eurobond term-outs."
+      "summary": "CEEMEA-anchored regulated power distributor (Bulgaria/Georgia) and hydro IPP (Georgia/Turkey/Bulgaria/Brazil). 9M26 EBITDA surged +28% YoY to a record EUR 356m (rev EUR 1,290m, +17% YoY) and OCF jumped +34% to EUR 294.2m, keeping net debt stable at EUR 1,539m with EUR 348m liquidity and zero bond maturities before 2030."
     },
     "positives": [
       "Regulated electricity distribution monopolies in Bulgaria and Georgia deliver sticky, inflation-indexed cash flows.",
@@ -145,6 +166,7 @@
       "ownership_governance": "100% owned by DK Holding Investments s.r.o. (Jaromir Tesar)."
     },
     "recent_drivers": [
+      "9M26 Record Results: Revenue EUR 1,290m (+17% YoY), record EBITDA EUR 356m (+28% YoY), OCF EUR 294.2m (+34%) vs capex EUR 164.3m -> +EUR 129.9m FCF; liquidity EUR 348m (EUR 216m cash + EUR 132m RCF).",
       "Green Bond Refinancing: Priced EUR 750m 8.00% 2030 (XS3063695715) and EUR 300m 6.45% Apr-2031 (XS3201977918) notes, clearing 2027-2028 walls.",
       "FY25 Audited Results: Revenue EUR 1,491m (+4% YoY), EBITDA EUR 348m (-2% YoY), gross debt EUR 1,687m, cash EUR 133m.",
       "M&A Integration: Consolidated Baixo Iguacu HPP (Brazil) and Karakurt HPP (Turkey) into generation portfolio.",
@@ -183,8 +205,23 @@
       }
     ]
   },
-  "annotations": [],
+  "annotations": [
+    {
+      "issuer_id": "energo_pro",
+      "section": "9M26 Earnings & Cash Flow",
+      "date": "2026-12-18",
+      "source": "Energo-Pro 9M26 Results",
+      "note": "9M26 rev EUR 1,290m, record EBITDA EUR 356m (+28% YoY), OCF EUR 294.2m, capex EUR 164.3m, cash EUR 216m + EUR 132m undrawn RCF (EUR 348m liquidity), gross debt EUR 1,755m."
+    }
+  ],
   "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "9M26 Results & Cash Flow Enrichment \u2014 Record EUR 356m EBITDA",
+      "source": "Energo-Pro 9M 2026 Financial Results",
+      "status": "Active",
+      "summary": "Added 9M26 revenue EUR 1,290m (+17% YoY), record EBITDA EUR 356m (+28%), OCF EUR 294.2m, capex EUR 164.3m (+EUR 129.9m FCF), cash EUR 216m, gross debt EUR 1,755m, and EUR 132m undrawn RCF."
+    },
     {
       "date": "2026-12-13",
       "title": "Energo-Pro \u2014 FY25 Audited (\u20ac1.49bn Rev / \u20ac348m EBITDA) & \u20ac1.05bn Green Bonds",
@@ -263,6 +300,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 355.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
       "price": null,
       "ytm": null,

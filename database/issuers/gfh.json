@@ -1,0 +1,265 @@
+{
+  "metadata": {
+    "id": "gfh",
+    "name": "GFH Financial Group B.S.C. (GFH Bank)",
+    "ticker": "GFH",
+    "country": "Bahrain",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+    "tier": "High Yield / B",
+    "benchmark_bond": "GFH 7.500% Nov 2029 Senior Unsecured Sukuk ($500m, XS2928674253)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "GFH_Financial_Group_Credit_Model.xlsx",
+    "notion_id": "43a1d0ad-68c6-8151-a38c-f2bfa4ba53aa",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/GFH_Financial_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-18",
+    "model_type": "bank",
+    "financials_currency": "USD",
+    "provenance": "financials built 18-Dec-26 from GFH KPMG-Audited FY2025 Consolidated FS, KPMG-Reviewed Q3/9M 2026 Interim FS & CBB RegCap Disclosures (USD m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "GFH Financial Group B.S.C. KPMG-Audited FY2025 Consolidated FS (Comparative FY24, USD m)",
+      "assets": 11031.0,
+      "loans": 2058.2,
+      "deposits": 2980.8,
+      "revenue": 665.4,
+      "net_profit": 128.5,
+      "car_pct": 16.67,
+      "npl_pct": 7.24,
+      "ldr_pct": 69.0,
+      "equity": 1115.1,
+      "observations": {
+        "notes": "Audited FY24 (AAOIFI FAS): Total assets $11,031.0m, net financing contracts $2,058.2m ($2,115.0m gross, Stage 3 $153.1m = 7.24%), quasi-equity IAH $2,980.8m, total income $665.4m, consolidated net profit $128.5m ($118.5m attributable), CAR 16.67%, total owners' equity $1,115.1m ($980.9m attributable)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "GFH Financial Group B.S.C. KPMG-Audited FY2025 Consolidated FS (11-Feb-26, USD m)",
+      "assets": 12202.1,
+      "loans": 2529.9,
+      "deposits": 4933.4,
+      "revenue": 719.5,
+      "net_profit": 145.5,
+      "cet1_pct": 15.87,
+      "car_pct": 16.62,
+      "npl_pct": 4.99,
+      "ldr_pct": 51.3,
+      "equity": 1137.2,
+      "observations": {
+        "notes": "Audited FY25: Assets $12,202.1m (+10.6% YoY), net financing contracts $2,529.9m (Stage 3 down to 4.99% from 7.24%), customer & quasi-equity funding $4,933.4m ($335.4m clients + $1,280.1m non-FI + $3,317.9m quasi-equity; plus $3,044.1m FI placements & $2,523.5m term financing), total income $719.5m, consolidated PAT $145.5m ($140.1m attributable), CET1 15.87%, Tier 1 15.92%, CAR 16.62%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "GFH Bank B.S.C. KPMG-Reviewed 9M 2026 FS & CBB RegCap Q3-26 Disclosure (11-Nov-26, USD m)",
+      "assets": 12233.1,
+      "loans": 2748.9,
+      "deposits": 4400.3,
+      "revenue": 440.4,
+      "net_profit": 117.2,
+      "cet1_pct": 13.58,
+      "car_pct": 14.33,
+      "lcr_pct": 127.0,
+      "ldr_pct": 62.5,
+      "equity": 1136.3,
+      "observations": {
+        "notes": "9M26 reviewed: Assets $12,233.1m (incl. $5.11bn cash & treasury portfolio), net financing contracts $2,748.9m (+8.7% YTD), non-FI deposits & quasi-equity $4,400.3m ($354.6m clients + $1,195.0m non-FI + $2,850.8m quasi-equity; plus $3,443.3m FI placements & $2,790.6m term financing), total income $440.4m, consolidated PAT $117.2m ($116.3m attributable, +14.8% YoY), CET1 13.58%, Tier 1 13.63%, Total CAR 14.33% (vs 12.50% CBB min), LCR 127%, NSFR 144.1%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "GFH 7.500% Senior Unsecured Sukuk due Nov 2029",
+      "tranche_name": "GFH Senior Sukuk Ltd. $500m 7.500% Trust Certificates due Nov 2029",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "7.500%",
+      "maturity": "2029-11-06",
+      "maturity_date": "2029-11-06",
+      "seniority": "Senior Unsecured (Fitch B / RR4)",
+      "isin": "XS2928674253",
+      "governing_law": "English / Bahrain",
+      "observation": "Refinanced legacy 2025 sukuk (XS2100582142); net carrying value ~$458.7m at YE25 (incl. treasury holdings) within $2,790.6m total term financing at 30-Sep-26."
+    },
+    {
+      "instrument": "Term Murabaha & Repo Financing Facilities",
+      "tranche_name": "Murabaha Term Financing & Treasury Repos (~$2.33bn ex-Sukuk at 30-Sep-26)",
+      "instrument_type": "Islamic Term Financing / Repo",
+      "currency": "USD",
+      "amount_issued_usd_m": 2290.6,
+      "amount_outstanding_usd_m": 2290.6,
+      "coupon": "SOFR + margin",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Secured / Senior Wholesale",
+      "governing_law": "Bahrain / English",
+      "observation": "Part of $2,790.6m term financing ($1.04bn current at YE25) alongside $3,443.3m FI placements."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 300.0,
+    "2027": 1100.0,
+    "2028": 890.6,
+    "2029": 500.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 2790.6,
+    "source": "GFH Q3-26 FS ($2,790.6m term financing incl. $500m 7.50% Nov-29 Sukuk XS2928674253 & Murabaha facilities)."
+  },
+  "covenant_analysis": {
+    "summary": "Central Bank of Bahrain (CBB) Basel III / Islamic bank minimums satisfied at 30-Sep-26: Total CAR 14.33% vs >=12.50% minimum, Tier 1 13.63%, CET1 13.58%, LCR 127.0%, NSFR 144.1%.",
+    "covenants": [
+      {
+        "covenant": "CBB Total Capital Adequacy Ratio (CAR)",
+        "limit": ">= 12.50%",
+        "actual": "14.33% (30-Sep-26; down from 16.62% YE25)",
+        "headroom": "+183 bps"
+      },
+      {
+        "covenant": "CET1 / Tier 1 Ratio",
+        "limit": ">= 9.0% / 10.5%",
+        "actual": "13.58% CET1 / 13.63% Tier 1 (30-Sep-26)",
+        "headroom": "+313 bps Tier 1 cushion"
+      },
+      {
+        "covenant": "LCR & NSFR",
+        "limit": ">= 100%",
+        "actual": "LCR 127.0% / NSFR 144.1% (30-Sep-26)",
+        "headroom": "Comfortable liquidity cushion"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash, Treasury Sukuk Portfolio ($5.11bn) & Customer/FI Funding",
+    "total_committed_capacity_usd_m": 5111.6,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 5111.6,
+    "cash_and_equivalents_usd_m": 302.4,
+    "total_liquidity_usd_m": 5111.6,
+    "maturity_date": "2029-11-06",
+    "notes": "Cash & bank balances $302.4m + Treasury portfolio $4,809.2m = $5.11bn at 30-Sep-26 (partially encumbered by repo/FI placements); LCR 127% and NSFR 144.1%."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-18",
+    "verdict": {
+      "stance": "Neutral / High-Yield GCC Islamic Investment & Commercial Bank (Fitch B / RR4)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "GFH Bank B.S.C. (formerly GFH Financial Group; Fitch B Stable, RR4 on $500m 7.50% Nov-29 Sukuk) combines Bahrain commercial banking (Khaleeji Bank), $24.1bn AUM wealth/investment management, and a $3.19bn proprietary real-estate/private-equity book. 9M26 attributable profit rose +14.8% YoY to $116.3m and liquidity ratios remain sound (NSFR 144.1%, LCR 127%), though Total CAR narrowed 229bps YTD to 14.33% post dividends and treasury-share purchases while unquoted/RE assets remain large."
+    },
+    "positives": [
+      "Diversified fee & treasury earnings engine: 9M26 attributable net profit up +14.8% YoY to $116.3m ($140.1m in FY25) alongside $24.1bn AUM.",
+      "Clean $500m 7.50% Nov-29 Sukuk runway (XS2928674253) with strong regulatory liquidity (LCR 127%, NSFR 144.1%, $5.11bn cash & treasury book).",
+      "Improving financing quality at Khaleeji/credit book (Stage 3 financing ratio fell from 7.24% YE24 to 4.99% YE25)."
+    ],
+    "negatives": [
+      "Capital buffer compression: Total CAR declined from 16.62% YE25 to 14.33% at 30-Sep-26 (183bps above 12.50% CBB floor) amid $80m 2025 dividends and $109.9m treasury-share buybacks.",
+      "High balance-sheet illiquidity & concentration: $3.19bn proprietary real-estate/co-investment assets (~2.8x owners' equity) drive Fitch 'B' constraint.",
+      "Wholesale funding sensitivity: $3.44bn FI placements and $2.79bn term financing (partially short-term repo/murabaha) require active rollovers."
+    ],
+    "background": "Manama-headquartered Islamic wholesale bank (rebranded GFH Bank B.S.C., listed on Bahrain Bourse, ADX, DFM, Boursa Kuwait) operating Khaleeji Bank (retail/commercial), global real-estate/alternatives asset management ($24.1bn AUM), and a $4.81bn treasury sukuk book.",
+    "recent_drivers": [
+      "11-Nov-26 Q3/9M26 Reviewed FS & RegCap: Attributable profit +14.8% YoY to $116.3m, assets $12.23bn, net financing $2.75bn (+8.7% YTD), CET1 13.58%, CAR 14.33%, NSFR 144.1%.",
+      "11-Feb-26 FY25 Audited AR: Total income $719.5m, consolidated net profit $145.5m ($140.1m attributable, +18.2% YoY), Stage 3 ratio cut to 4.99%.",
+      "Capital Returns in 9M26: Paid $80m FY25 dividend and bought back $109.9m treasury shares (treasury share deduction widened to $163.7m at 30-Sep-26)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY 2026 Audited Consolidated Financial Statements",
+        "impact": "Monitors CAR trajectory above 12.50% CBB minimum and 2027 dividend payout discipline."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Proprietary Real Estate Exits & AUM Deployment",
+        "impact": "Reducing $3.19bn proprietary book is key to any Fitch outlook/rating upgrade."
+      },
+      {
+        "date": "2029-11-06",
+        "event": "XS2928674253 $500m 7.500% Senior Sukuk Maturity",
+        "impact": "Primary international capital market maturity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline target CAR/CET1 floor and 2027 buyback/dividend moderation after CAR declined 229bps YTD to 14.33%.",
+        "focus_area": "Capital Buffers",
+        "relevance": "183bps cushion to CBB 12.50% floor is tighter than GCC bank peers."
+      },
+      {
+        "question": "Detail planned monetizations across the $3.19bn proprietary real-estate and co-investment portfolio.",
+        "focus_area": "Asset Liquidity",
+        "relevance": "Proprietary assets exceed 2.8x consolidated equity."
+      },
+      {
+        "question": "Break down maturity profile and collateralization of the $3.44bn FI placements and $2.79bn term financing.",
+        "focus_area": "Wholesale Rollover",
+        "relevance": "Tracks asset encumbrance ahead of 2027 wholesale maturities."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "CBB Capital Adequacy & Liquidity Buffers",
+      "management_target": "Maintain Total CAR >12.50%, LCR >100%, NSFR >100%",
+      "current_runrate": "CAR 14.33%, CET1 13.58%, LCR 127.0%, NSFR 144.1% at 30-Sep-26",
+      "tracking_status": "Watch",
+      "variance_analysis": "Strong earnings (+14.8% YoY) and liquidity, but CAR dropped 229bps YTD on $110m buybacks & $80m dividends.",
+      "last_guided_source": "GFH 9M 2026 FS & RegCap Disclosure (11-Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-15",
+    "period": "FY 2026 Audited",
+    "source": "GFH Bahrain Bourse / DFM Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "Initial Institutional Coverage — GFH Bank B.S.C. (Fitch B Stable)",
+      "source": "GFH Audited FY25 FS, KPMG-Reviewed 9M26 FS & CBB RegCap Q3-26 (USD m)",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 USD Islamic bank model (9M26 assets $12.23bn, financing $2.75bn, deposits/quasi-equity $4.40bn, PAT $117.2m, CET1 13.58%, CAR 14.33%, $500m 7.50% Nov-29 Sukuk XS2928674253)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "gfh",
+      "section": "Capital & Liquidity",
+      "date": "2026-12-18",
+      "source": "GFH Q3-26 FS & RegCap",
+      "note": "9M26 assets $12.23bn, net financing $2.75bn, attributable PAT $116.3m (+14.8% YoY), CET1 13.58%, CAR 14.33% (vs 16.62% YE25), LCR 127%, NSFR 144.1%, $500m 7.50% Nov-29 Sukuk XS2928674253."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

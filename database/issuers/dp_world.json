@@ -16,7 +16,7 @@
     "model_file": "DP_World_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681138b90f1177936cd35",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DP_World_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-18",
     "cognitive_credit_id": "dpworld",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dpworld/description",
     "model_type": "corp",
@@ -42,7 +42,9 @@
         "notes": "FY24 revenue $20,023m (+9.7%), Adj EBITDA $5,450m, CFO $5,514m, capex $2,205m, net leverage 4.1x post-IFRS 16 (3.4x pre-IFRS 16)."
       },
       "calculated_ebitda": 5450.0,
-      "fcf": 3309.0
+      "fcf": 3309.0,
+      "cash_interest": 1383.0,
+      "tax_expense": 490.0
     },
     {
       "period": "2025A",
@@ -64,7 +66,9 @@
       },
       "calculated_ebitda": 6400.0,
       "fcf": 3200.0,
-      "operating_cash_flow": 6300.0
+      "operating_cash_flow": 6300.0,
+      "cash_interest": 1380.0,
+      "tax_expense": 725.0
     },
     {
       "period": "H126",
@@ -117,6 +121,13 @@
     "thesis": "Resilient global ports & logistics platform (77% non-UAE footprint): 1H26 revenue rose 13.1% to $12.7bn and Adj EBITDA dipped only 5.6% to $2.86bn (+9.7% ex-Jebel Ali) despite Jebel Ali throughput falling 59.5% (Q2 -90.1%) from regional conflict. Pre-IFRS 16 leverage ticked up to 3.7x (vs 4.0x policy cap). Priced EUR 750m 6Y green + USD 750m 10Y notes in Sep-26 25bp inside IPT. Structural recovery anchored by UAE infrastructure asset perimeter and DPW 6.25% 2036 ($750m) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "dp_world",
+      "section": "Cash Flow & Tax Depth",
+      "date": "2026-12-18",
+      "source": "DP World FY24/FY25 LSE Filings",
+      "note": "Populated FY24/FY25 net finance costs ($1,383m / $1,380m) and income tax before SDIs ($490m / $725m incl. $109m Pillar II top-up) alongside capex ($2.2bn / $3.1bn)."
+    },
     {
       "issuer_id": "dp_world",
       "sector": "Infrastructure",
@@ -1210,6 +1221,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+      "price": 98,
+      "ytm": 5.35,
+      "spread_bp": 120,
+      "net_leverage": 4.1,
+      "ebitda": 5450.0,
+      "fcf": 3309.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
       "price": 98,
       "ytm": 5.35,

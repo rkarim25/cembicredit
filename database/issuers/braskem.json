@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -793,6 +793,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "braskem",
+      "section": "Restructuring Timeline",
+      "date": "2026-12-18",
+      "source": "S\u00e3o Paulo Court / Braskem (17-Dec-26)",
+      "note": "S\u00e3o Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Cama\u00e7ari specialty DCPD launch."
+    },
     {
       "issuer_id": "braskem",
       "section": "News & Catalysts",
@@ -1866,6 +1873,19 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
@@ -1895,6 +1915,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "Mid-Dec 2026 S\u00e3o Paulo Stay Extension: Bankruptcy court granted a 180-day stay extension and 30-day window to finalize the $10.9bn restructuring plan; launched new Cama\u00e7ari specialty DCPD product on 17-Dec.",
       "Mid-Dec-26 SDNY Ch.15 & Brazil RJ Docket Watch: Contested Braskem America Finance 2041 recognition hearings (Case 26-11522) and S\u00e3o Paulo 20-business-day court extension on $4.9bn rescue package.",
       "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap.",
       "Mid-Dec-26 SDNY Ch. 15 docket (Case 26-11522, Judge Wiles): recognition mostly unopposed while dissenting funds (Bracebridge/FFI) contest Braskem America Finance 2041 notes alongside 20-day Brazil court extension.",
@@ -1967,6 +1988,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "Mid-Dec S\u00e3o Paulo 180-Day Stay Extension on $10.9bn Restructuring",
+      "source": "S\u00e3o Paulo Bankruptcy Court / El-Fondo / Braskem (17-Dec-26)",
+      "status": "Active",
+      "summary": "S\u00e3o Paulo court granted a 180-day stay extension with a 30-day documentation window to finalize the $10.9bn bondholder/Petrobras recapitalization plan; operational specialty DCPD launch at Cama\u00e7ari (17-Dec)."
+    },
     {
       "date": "2026-12-17",
       "title": "Mid-Dec SDNY Chapter 15 & S\u00e3o Paulo RJ Extension Watch",

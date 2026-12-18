@@ -1,0 +1,282 @@
+{
+  "metadata": {
+    "id": "gtc",
+    "name": "Globe Trade Centre S.A. (GTC)",
+    "ticker": "GTC",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+    "tier": "High Yield / B",
+    "benchmark_bond": "GTC Aurora 6.500% Oct 2030 Senior Secured Notes (€455m, XS3201265769)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Globe_Trade_Centre_Credit_Model.xlsx",
+    "notion_id": "43a1d0ad-68c6-81dd-94cb-cc925a9749ee",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Globe_Trade_Centre_Credit_Model.xlsx",
+    "last_updated": "2026-12-18",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 18-Dec-26 from GTC Group FY2025 Audited Results & Q3/9M 2026 Consolidated Interim Report (30-Nov-26, EUR m); quotes await [BBG]",
+    "net_leverage_2025a": 15.37,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Globe Trade Centre S.A. FY2025 Results Release (Comparative FY24, EUR m)",
+      "revenue": 188.0,
+      "ebitda": 108.0,
+      "reported_ebitda": 106.0,
+      "calculated_ebitda": 108.0,
+      "net_profit": 53.0,
+      "cfo": 98.0,
+      "cash": 99.0,
+      "gross_debt": 1635.0,
+      "net_debt": 1536.0,
+      "net_leverage": 14.22,
+      "assets": 3224.0,
+      "equity": 1176.3,
+      "observations": {
+        "notes": "Audited FY24 rental & service rev EUR 188m, Adj. EBITDA EUR 108m (reported EUR 106m), FFO I EUR 68m, net profit EUR 53m, OCF EUR 98m, cash & deposits EUR 99m, debt EUR 1,635m, Net LTV 52.7%, equity EUR 1,176.3m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Globe Trade Centre S.A. FY2025 Audited Annual Results (29-Apr-26, EUR m)",
+      "revenue": 202.0,
+      "ebitda": 102.0,
+      "reported_ebitda": 75.0,
+      "calculated_ebitda": 102.0,
+      "net_profit": -155.0,
+      "cfo": 76.0,
+      "cash": 107.2,
+      "gross_debt": 1914.2,
+      "net_debt": 1568.0,
+      "net_leverage": 15.37,
+      "assets": 3268.1,
+      "equity": 1034.4,
+      "observations": {
+        "notes": "Audited FY25 rental & service rev EUR 202m (+8% YoY on German resi acquisition), Adj. EBITDA EUR 102m (reported EUR 75m post one-off refi costs), net loss -EUR 155m (EUR 146m reval loss), FFO I EUR 33m; cash EUR 107.2m + EUR 290m deposits (incl. EUR 238.8m escrow for Mar-26 Aurora bond payoff), gross debt EUR 1,914.2m, net debt EUR 1,568m, Net LTV 57.0%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Globe Trade Centre S.A. Q3/9M 2026 Consolidated Interim Report (30-Nov-26, EUR m)",
+      "revenue": 156.4,
+      "ebitda": 92.2,
+      "reported_ebitda": 88.4,
+      "calculated_ebitda": 87.8,
+      "da": 0.9,
+      "ebit": 34.6,
+      "net_profit": -38.1,
+      "cfo": 75.9,
+      "capex": 59.4,
+      "cash_interest": 60.8,
+      "tax_expense": 5.2,
+      "fcf": -44.3,
+      "cash": 96.0,
+      "gross_debt": 1594.6,
+      "net_debt": 1510.0,
+      "assets": 2888.6,
+      "equity": 1005.1,
+      "observations": {
+        "notes": "9M26 rental & service rev EUR 156.4m (+3% YoY; +4% LFL ex-Germany), Gross margin EUR 105.1m (+6%), Adj. EBITDA EUR 92.2m (+12% YoY; reported EUR 88.4m; OCF before WC EUR 87.8m), FFO I EUR 29.0m (+20% YoY); OCF EUR 75.9m less interest paid EUR 60.8m less inv prop capex EUR 59.4m = -EUR 44.3m FCF (funded by EUR 122.1m asset disposals incl. Avenue Mall Zagreb); cash EUR 96.0m (+EUR 40m deposits), gross debt cut to EUR 1,594.6m (ST debt EUR 184.1m vs EUR 889.0m YE25), Net LTV 57.7%, ICR 1.83x."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "GTC Aurora 6.500% Senior Secured Notes due Oct 2030",
+      "tranche_name": "GTC Aurora Luxembourg S.A. EUR 455m 6.500% Senior Secured Notes due Oct 2030",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 491.4,
+      "amount_outstanding_usd_m": 491.4,
+      "coupon": "6.500%",
+      "maturity": "2030-10-15",
+      "maturity_date": "2030-10-15",
+      "seniority": "Senior Secured (Fitch B+ / RR3)",
+      "isin": "XS3201265769",
+      "governing_law": "English / Luxembourg",
+      "observation": "Issued Oct-25 by GTC Finance DAC and assumed by GTC Aurora on 25-Mar-26 upon full redemption of old EUR 494m 2.25% Jun-26 notes (XS2356039268)."
+    },
+    {
+      "instrument": "Project-Level Secured Bank Mortgages (CEE & German Residential)",
+      "tranche_name": "Secured Commercial & German Resi Bank Loans (~EUR 1,139.6m at 30-Sep-26)",
+      "instrument_type": "Secured Bank Loans",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1230.8,
+      "amount_outstanding_usd_m": 1230.8,
+      "coupon": "5.67% portfolio WAIR (80% fixed/hedged)",
+      "maturity": "2042-06-30",
+      "maturity_date": "2042-06-30",
+      "seniority": "Project-Level Secured",
+      "governing_law": "Polish / German / Hungarian / CEE",
+      "observation": "Weighted average debt maturity extended to 4.2 years; EUR 330.5m ST bank loans refinanced in 2026 incl. EUR 148.8m German resi loan to Mar-31 & EUR 77.6m Hungary HQ to 2042."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 30.0,
+    "2027": 168.8,
+    "2028": 180.0,
+    "2029": 200.0,
+    "2030_plus": 1143.4,
+    "total_outstanding_usd_m": 1722.2,
+    "source": "GTC Q3/9M 2026 Report (EUR 1,594.6m total debt at 30-Sep-26 at 1.08 USD/EUR: EUR 184.1m current incl. Polish debt repaid in Nov-26 FOC sale + EUR 1,410.5m LT; WA maturity 4.2y)."
+  },
+  "covenant_analysis": {
+    "summary": "All Eurobond maintenance covenants satisfied at 30-Sep-26: Eurobond LTV 55.7% vs <=60.0% ceiling and FCCR 1.59x vs >=1.25x minimum (overall ICR 1.83x).",
+    "covenants": [
+      {
+        "covenant": "Eurobond Consolidated LTV",
+        "limit": "<= 60.0%",
+        "actual": "55.7% (30-Sep-26; Net LTV 57.7%)",
+        "headroom": "4.3 percentage points"
+      },
+      {
+        "covenant": "Fixed Charge Coverage Ratio (FCCR)",
+        "limit": ">= 1.25x",
+        "actual": "1.59x (30-Sep-26; ICR 1.83x)",
+        "headroom": "+0.34x above covenant"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash, Deposits & Asset Disposal Liquidity Pipeline",
+    "total_committed_capacity_usd_m": 146.9,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 146.9,
+    "cash_and_equivalents_usd_m": 103.7,
+    "total_liquidity_usd_m": 146.9,
+    "maturity_date": "2030-10-15",
+    "notes": "EUR 96.0m cash + EUR 40.0m deposits (EUR 136m total) at 30-Sep-26, plus Nov-26 Francuska Office Centre sale proceeds repaying Polish ST bank debt; EUR 55.8m Kompakt Land loan (due Jun-27) in refi talks."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 72.0,
+    "base_case_px": 98.0,
+    "recovery_floor_pct": 72.0,
+    "recovery_base_pct": 98.0,
+    "implied_stress_ev_multiple": "Fitch RR3 (51%–70% Secured Recovery) / 57.7% Net LTV",
+    "restructuring_framework": "Polish / Luxembourg / English Law Collateral Package",
+    "thesis": "CEE/SEE commercial & German residential landlord (EUR 2.41bn investment properties + EUR 156m financial assets vs EUR 1.51bn net debt = 57.7% Net LTV). March-26 payoff of old Aurora 2026 notes removed near-term bond default risk (auditor going-concern emphasis removed), while EUR 455m 2030 notes carry senior security rated B+/RR3 by Fitch."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-18",
+    "verdict": {
+      "stance": "Neutral / Post-Refinancing CEE Real Estate Yield Play (Fitch B / B+ Secured)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Globe Trade Centre (Fitch B Stable; EUR 455m 6.50% Oct-2030 senior secured notes rated B+/RR3) cleared its 2026 maturity wall via the Mar-26 payoff of the old EUR 299m Aurora notes and EUR 330.5m of bank extensions (extending WA maturity to 4.2y). 9M26 Adj. EBITDA rose +12% YoY to EUR 92.2m and FFO I +20% to EUR 29.0m, though Net LTV stays elevated at 57.7% (Eurobond LTV 55.7% vs 60% cap) and WA interest cost rose to 5.67%."
+    },
+    "positives": [
+      "2026 bond cliff eliminated: redeemed remaining EUR 299m Aurora 2026 notes in Mar-26 and refinanced EUR 330.5m bank loans, cutting ST debt from EUR 889m to EUR 184m and removing FY25 audit emphasis of matter.",
+      "Operational recovery in 9M26: LFL rental growth +4% (ex-Germany), Adj. EBITDA +12% YoY to EUR 92.2m, FFO I +20% to EUR 29.0m, admin costs down 16%.",
+      "Active asset recycling: EUR 122.1m 9M26 disposals (incl. EUR 98m Avenue Mall Zagreb) plus Nov-26 Francuska Office Centre sale funding Polish debt paydown."
+    ],
+    "negatives": [
+      "Elevated Net LTV of 57.7% (Eurobond LTV 55.7% vs 60% cap) leaves limited headroom against further CEE office or German residential yield expansion (-EUR 53m 9M26 reval loss).",
+      "Rising average debt cost (5.67% vs 4.56% YE25) keeps FCCR tight at 1.59x (vs 1.25x covenant) and post-capex/post-interest FCF negative (-EUR 44.3m in 9M26).",
+      "Corporate governance overhang tied to Hungarian parent Optimum Ventures / Pallas Athéné foundation."
+    ],
+    "background": "Warsaw- and Johannesburg-listed CEE commercial real estate landlord (41 completed commercial buildings / 686k sqm GLA at 87% occupancy across Poland, Hungary, Romania, Serbia, Bulgaria, Croatia plus ~4,900 German residential flats).",
+    "recent_drivers": [
+      "30-Nov-26 Q3/9M26 Interim Report: Rental rev EUR 156.4m (+3% YoY), Adj. EBITDA EUR 92.2m (+12% YoY), FFO I EUR 29.0m (+20%), Net debt EUR 1,510m, Net LTV 57.7%, ST debt cut to EUR 184.1m.",
+      "Nov-26 Disposal: Completed Francuska Office Centre (Katowice) sale post quarter-end to pay down Polish ST bank debt.",
+      "Mar-Jul-26 Debt Term-Out: Redeemed EUR 299m remaining Aurora 2026 notes on 25-Mar-26 and refinanced EUR 148.8m German resi loan to Mar-31 & EUR 77.6m Hungary loan to 2042."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY 2026 Audited Annual Report & Asset Valuation Review",
+        "impact": "Tests Eurobond LTV cushion (<60%) and German resi / Pixel disposal execution."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "EUR 55.8m Kompakt Land (Hungary) Bank Loan Maturity",
+        "impact": "Largest single 2027 debt maturity; refinancing discussions underway."
+      },
+      {
+        "date": "2030-10-15",
+        "event": "EUR 455m 6.500% Senior Secured Notes (XS3201265769) Maturity",
+        "impact": "Primary benchmark bond maturity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail target asset disposal proceeds for 2027 (German residential units, Pixel Poznań, Budapest land) to bring Net LTV below 55%.",
+        "focus_area": "Deleveraging & LTV",
+        "relevance": "Eurobond LTV at 55.7% sits 4.3pp from the 60% covenant."
+      },
+      {
+        "question": "Confirm refinancing status of the EUR 55.8m Kompakt Land facility due Jun-27 and remaining 2027 maturities.",
+        "focus_area": "Short-Term Refinancing",
+        "relevance": "Addresses remaining EUR 184m current debt."
+      },
+      {
+        "question": "Quantify Centerpoint 3 Budapest leasing uptake and annualised NOI contribution post Q4-26 completion.",
+        "focus_area": "EBITDA Growth",
+        "relevance": "Offsets lost NOI from Avenue Mall Zagreb and FOC disposals."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Deleveraging & Eurobond Covenants",
+      "management_target": "LTV <= 60% Eurobond cap & FCCR >= 1.25x; deleverage via asset sales",
+      "current_runrate": "Eurobond LTV 55.7% (Net LTV 57.7%), FCCR 1.59x, ST debt cut to EUR 184.1m",
+      "tracking_status": "Watch",
+      "variance_analysis": "2026 refinancing wall cleared and 9M26 Adj. EBITDA +12% YoY, though LTV headroom remains tight at 4.3pp.",
+      "last_guided_source": "GTC Q3/9M 2026 Interim Report (30-Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-28",
+    "period": "FY 2026 Audited",
+    "source": "GTC Investor Relations Reporting Schedule"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "Initial Institutional Coverage — Globe Trade Centre S.A. (Fitch B / B+ Secured)",
+      "source": "GTC FY25 Results & Q3/9M 2026 Consolidated Interim Report (EUR m)",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 EUR model from GTC IFRS reports (9M26 rental rev EUR 156.4m, Adj. EBITDA EUR 92.2m, OCF EUR 75.9m, capex EUR 59.4m, interest paid EUR 60.8m, gross debt EUR 1,594.6m, Net LTV 57.7%, XS3201265769 EUR 455m 6.50% Oct-30 secured notes)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "gtc",
+      "section": "Financials & Refinancing",
+      "date": "2026-12-18",
+      "source": "GTC Q3/9M 2026 Interim Report (30-Nov-26)",
+      "note": "9M26 Adj. EBITDA EUR 92.2m (+12% YoY), FFO I EUR 29.0m (+20%), OCF EUR 75.9m, capex EUR 59.4m, interest paid EUR 60.8m, Net Debt EUR 1,510m, Net LTV 57.7%, Eurobond LTV 55.7%, FCCR 1.59x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 14.22,
+      "ebitda": 108.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

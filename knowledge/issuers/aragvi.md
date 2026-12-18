@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/aragvi.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ARAGVI 11.125% 2029: price 89.0, YTM 12.15%, spread 780bp (as of 2026-12-17).
+- ARAGVI 11.125% 2029: price 89.0, YTM 12.15%, spread 780bp (as of 2026-12-18).
 - Rating as recorded: RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D').
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

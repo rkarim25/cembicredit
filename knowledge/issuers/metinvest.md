@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/metinvest.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - METINV 7.65% 2027 ($322-332m): price 93.27, YTM 14.98%, spread 1022bp (as of 2026-12-13).
 - Rating as recorded: CCC+ (S&P) / CCC- (Fitch).

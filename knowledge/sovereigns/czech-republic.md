@@ -4,12 +4,12 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 18-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 2.51 % | 2026-09 | IMF CPI database |
-| Policy rate | 4 % | 2026-11 | BIS |
+| Policy rate | 4 % | 17-Dec-26 (2W repo 4.00% unanimous hold; discount 3.00%, lombard 5.00%) | Czech National Bank MPC (17-Dec-26) |
 | Real policy rate | 1.49 % | derived |  |
 | Gross reserves | 179.13 USD bn | 2026-10 | IMF International Liquidity |
 | Reserves, 12m change | 4.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
@@ -59,3 +59,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 17-Dec-26 (CEMBI credit & macro desk update)
 - [Monetary] Czech National Bank (CNB) Bank Board convenes its final 2026 monetary policy meeting on 17-Dec-26 (decision 14:30 CET; two-week repo rate entered meeting at 4.00% after Nov-26 25bps hike) (CNB / AroundPrague, Dec-26).
+
+### 18-Dec-26 (CEMBI credit & macro desk update)
+- [Monetary] On 17-Dec-26, CNB Bank Board unanimously held the 2-week repo rate at 4.00% (discount 3.00%, lombard 5.00%), maintaining a restrictive data-dependent stance against wage and services inflation (CNB / ING, Dec-26).

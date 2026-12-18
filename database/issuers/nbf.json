@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "id": "nbf",
+    "name": "National Bank of Fujairah PJSC (NBF)",
+    "ticker": "NBF",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "NBF Term Borrowings (AED 1,046.8m / $285m) & Repos; AT1 Converted Dec-24",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "National_Bank_of_Fujairah_Credit_Model.xlsx",
+    "notion_id": "43a1d0ad-68c6-8146-9795-f503a40e03d1",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/National_Bank_of_Fujairah_Credit_Model.xlsx",
+    "last_updated": "2026-12-18",
+    "model_type": "bank",
+    "financials_currency": "AED",
+    "provenance": "financials built 18-Dec-26 from NBF Audited FY2025 FS, PwC-Reviewed 9M 2026 Consolidated FS & Basel Pillar 3 Disclosures (AED m); quotes await [BBG]"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "National Bank of Fujairah PJSC Audited FY2024 FS & ADX Filings (AED m)",
+      "assets": 60880.0,
+      "loans": 32390.0,
+      "deposits": 45760.0,
+      "nii": 1790.0,
+      "revenue": 2470.0,
+      "net_profit": 850.1,
+      "cet1_pct": 15.5,
+      "car_pct": 16.6,
+      "npl_pct": 5.12,
+      "cost_to_income_pct": 33.3,
+      "ldr_pct": 70.8,
+      "observations": {
+        "notes": "Audited FY24: Assets AED 60.88bn, Net Loans AED 32.39bn, Deposits AED 45.76bn, NII AED 1.79bn, Op Income AED 2.47bn, PAT AED 850.1m, NPL 5.12% (coverage 119.4%), CET1 15.5%, CAR 16.6%; converted $275m AT1 into AED 2.6bn common equity on 31-Dec-24."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "National Bank of Fujairah PJSC Audited FY2025 FS & Pillar 3 KM1 (AED m)",
+      "assets": 69373.9,
+      "loans": 37466.9,
+      "deposits": 50981.4,
+      "nii": 1890.0,
+      "revenue": 2700.0,
+      "net_profit": 1200.0,
+      "cet1_pct": 14.88,
+      "car_pct": 16.0,
+      "npl_pct": 3.95,
+      "cost_to_income_pct": 29.5,
+      "ldr_pct": 73.5,
+      "equity": 7749.9,
+      "observations": {
+        "notes": "Audited FY25: Assets AED 69,373.9m, Net Loans AED 37,466.9m, Deposits AED 50,981.4m, NII AED 1.89bn (+5.7% YoY), Op Income AED 2.70bn (+9.3% YoY), PAT AED 1.20bn (+41.8% YoY), CET1/Tier 1 14.88%, CAR 16.00%, NPL 3.95% (coverage 139.0%), ELAR 28.23%, ASRR 69.19%, Equity AED 7,749.9m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "NBF PwC-Reviewed 9M 2026 FS (28-Oct-26) & Basel Pillar 3 Q3-26 (AED m)",
+      "assets": 71138.3,
+      "loans": 38026.4,
+      "deposits": 52033.2,
+      "nii": 1488.3,
+      "revenue": 2075.9,
+      "net_profit": 1044.4,
+      "cet1_pct": 16.39,
+      "car_pct": 17.5,
+      "npl_pct": 3.93,
+      "cost_to_income_pct": 27.7,
+      "ldr_pct": 73.1,
+      "equity": 8102.0,
+      "observations": {
+        "notes": "9M26 reviewed: Assets AED 71,138.3m, Net Loans AED 38,026.4m, Deposits AED 52,033.2m, NII AED 1,488.3m (+5.4% YoY), Op Income AED 2,075.9m (+2.7% YoY), Record 9M PAT AED 1,044.4m (+10.5% YoY), CET1/Tier 1 16.39% (RWA AED 47.30bn), CAR 17.50%, Basel Leverage 9.43%, NPL 3.93% (coverage 152.9%), C/I 27.7%, ELAR 30.53%, ASRR 63.53%, Equity AED 8,102.0m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Term Borrowings & Bilateral/Syndicated Facilities",
+      "tranche_name": "NBF Term Borrowings (AED 1,046.8m / $285m at 30-Sep-26)",
+      "instrument_type": "Senior Unsecured Term Borrowings",
+      "currency": "USD",
+      "amount_issued_usd_m": 285.0,
+      "amount_outstanding_usd_m": 285.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "UAE / English",
+      "observation": "Plus AED 6,214.4m repurchase agreements against AED 21.30bn investment portfolio; legacy $275m AT1 perpetuals converted to CET1 common equity on 31-Dec-24."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 50.0,
+    "2027": 110.0,
+    "2028": 125.0,
+    "2029": 0.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 285.0,
+    "source": "NBF 9M 2026 FS Note 4(d) Term Borrowings (AED 1,046.8m at 3.6725 AED/USD); customer deposits AED 52.03bn & repos AED 6.21bn excluded."
+  },
+  "covenant_analysis": {
+    "summary": "CBUAE Basel III capital & liquidity ratios well above regulatory floors at 30-Sep-26: CET1 16.39% vs >=9.50% (incl. CCB/CCyB), Total CAR 17.50% vs >=13.00%, ELAR 30.53% vs >=10%, ASRR 63.53% vs <=100%.",
+    "covenants": [
+      {
+        "covenant": "CBUAE CET1 Ratio (Incl. 2.5% CCB + 0.15% CCyB)",
+        "limit": ">= 9.65%",
+        "actual": "16.39% (30-Sep-26)",
+        "headroom": "+674 bps"
+      },
+      {
+        "covenant": "CBUAE Total Capital Adequacy Ratio (CAR)",
+        "limit": ">= 13.00%",
+        "actual": "17.50% (30-Sep-26)",
+        "headroom": "+450 bps"
+      },
+      {
+        "covenant": "Liquidity (ELAR / ASRR)",
+        "limit": "ELAR >= 10% / ASRR <= 100%",
+        "actual": "ELAR 30.53% / ASRR 63.53% (30-Sep-26)",
+        "headroom": "Abundant liquidity"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Customer Deposits, CBUAE M-Bills & Liquid Bond Book",
+    "total_committed_capacity_usd_m": 14168.3,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 14168.3,
+    "cash_and_equivalents_usd_m": 2566.4,
+    "total_liquidity_usd_m": 5250.8,
+    "maturity_date": "2028-12-31",
+    "notes": "AED 19.28bn ($5.25bn) HQLA yielding 30.53% ELAR, AED 52.03bn customer deposits (73.1% LDR), and 63.53% ASRR at 30-Sep-26."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-18",
+    "verdict": {
+      "stance": "Overweight / High-Capital Emirate-Backed UAE Corporate Bank (Baa1 / BBB+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "National Bank of Fujairah (Moody's Baa1 / S&P BBB+ Stable; ~49.7% Government of Fujairah & ICD Dubai ownership) is a specialized UAE corporate, trade-finance, and precious-metals bank with AED 71.1bn assets. Record 9M26 PAT topped AED 1.04bn (+10.5% YoY) with elite 27.7% cost-to-income, 16.39% pure CET1 (post Dec-24 AT1-to-equity conversion), 152.9% NPL coverage, and 30.53% ELAR."
+    },
+    "positives": [
+      "Pure-equity CET1 fortress: 16.39% CET1 and 17.50% Total CAR at 30-Sep-26 (9.43% Basel leverage ratio) after converting $275m AT1 into AED 2.6bn common equity in Dec-24.",
+      "Record earnings & efficiency: 9M26 PAT rose +10.5% YoY to AED 1,044.4m (FY25 AED 1.20bn, +41.8% YoY) on a 27.7% cost-to-income ratio.",
+      "Improving asset quality & high liquidity: NPL fell to 3.93% (from 5.12% YE24) with 152.9% total provision coverage, 73.1% LDR, and 30.53% ELAR.",
+      "Strong UAE government support (Government of Fujairah ~40.9% + Investment Corp of Dubai ~8.7%; 3-notch Moody's uplift to Baa1)."
+    ],
+    "negatives": [
+      "Concentrated UAE corporate/SME and trade-finance borrower book (NPL 3.93% remains above large Abu Dhabi/Dubai peers).",
+      "Elevated interest-rate sensitivity and repo funding balance (AED 6.21bn repos vs AED 4.72bn YE25) supporting the AED 21.3bn bond book.",
+      "Smaller standalone scale (~AED 71.1bn assets) and limited secondary Eurobond liquidity pending potential EMTN issuance."
+    ],
+    "background": "Fujairah-headquartered, ADX-listed UAE commercial bank (est. 1982) majority-backed by the Government of Fujairah and Investment Corporation of Dubai, specializing in mid-cap corporate, trade finance, bullion/commodities, and treasury.",
+    "recent_drivers": [
+      "28-Oct-26 9M26 Reviewed FS & Pillar 3: Assets AED 71.14bn, Loans AED 38.03bn, Deposits AED 52.03bn, Record 9M PAT AED 1,044.4m (+10.5% YoY), CET1 16.39%, CAR 17.50%, NPL 3.93% (152.9% coverage).",
+      "FY25 Audited Results: Net profit jumped +41.8% YoY to AED 1.20bn as NPL fell 117bps to 3.95% and cost-to-income dropped to 29.5%.",
+      "31-Dec-24 Capital Strengthening: Converted $275m AT1 securities into paid-up common equity, eliminating AT1 coupon drag and lifting pure CET1 capacity."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-10",
+        "event": "FY 2026 Audited Annual Results & Dividend Announcement",
+        "impact": "Monitors full-year PAT >AED 1.35bn, CET1 retention, and any EMTN senior/AT1 issuance plans."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "UAE Interest Rate Trajectory & Corporate Credit Cycle",
+        "impact": "Tests NIM resilience as Fed/CBUAE rates normalize."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline 2027 wholesale funding and potential USD EMTN senior or AT1 issuance plans following the Dec-24 AT1 equity conversion.",
+        "focus_area": "Capital & Funding",
+        "relevance": "CET1 at 16.39% provides ample room for optimization or growth."
+      },
+      {
+        "question": "Detail Stage 2/3 trends across construction, contracting, and bullion trade-finance exposures.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tracks sustainability of 152.9% coverage and lower credit costs."
+      },
+      {
+        "question": "Explain the 31.6% YTD rise in repurchase agreements to AED 6.21bn and duration/carry of the AED 21.3bn securities book.",
+        "focus_area": "Treasury & ALM",
+        "relevance": "90% of securities are A-/AA- rated, though repo funding sensitivity bears watching."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy, Efficiency & Asset Quality",
+      "management_target": "Maintain CET1 >>10% CBUAE floor, C/I <30%, and >140% NPL coverage",
+      "current_runrate": "CET1 16.39%, CAR 17.50%, C/I 27.7%, NPL 3.93% (152.9% coverage) at 30-Sep-26",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Record 9M26 PAT AED 1,044.4m (+10.5% YoY) drove +151bps YTD CET1 expansion.",
+      "last_guided_source": "NBF 9M 2026 FS & Pillar 3 Q3-26 Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-10",
+    "period": "FY 2026 Audited",
+    "source": "NBF ADX Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "Initial Institutional Coverage — National Bank of Fujairah PJSC (Baa1 / BBB+)",
+      "source": "NBF Audited FY25 FS, PwC-Reviewed 9M26 FS & Basel Pillar 3 Q3-26 (AED m)",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 AED bank model (9M26 assets AED 71.14bn, loans AED 38.03bn, deposits AED 52.03bn, record 9M PAT AED 1,044.4m, CET1 16.39%, CAR 17.50%, NPL 3.93%, ELAR 30.53%)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "nbf",
+      "section": "Financials & Capital",
+      "date": "2026-12-18",
+      "source": "NBF 9M26 FS & Pillar 3",
+      "note": "9M26 assets AED 71.14bn, loans AED 38.03bn, deposits AED 52.03bn, PAT AED 1,044.4m (+10.5% YoY), CET1 16.39%, CAR 17.50%, NPL 3.93% (152.9% coverage), C/I 27.7%, Baa1/BBB+ Stable."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

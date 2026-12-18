@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "id": "akropolis",
+    "name": "Akropolis Group, UAB",
+    "ticker": "AKROPO",
+    "country": "Lithuania",
+    "region": "CEE",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+    "tier": "High Yield / BB",
+    "benchmark_bond": "AKROPO 6.000% May 2030 Green Notes (€350m, XS3046302488)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Akropolis_Group_Credit_Model.xlsx",
+    "notion_id": "43a1d0ad-68c6-8138-8199-c1aa1b4ca6ed",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Akropolis_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-18",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 18-Dec-26 from Akropolis Group PwC-Audited FY2025 Consolidated FS & PwC-Reviewed H1 2026 Interim FS (EUR m); quotes await [BBG]",
+    "net_leverage_2025a": 5.37,
+    "fcf_2025a": 54.9
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (Comparative FY24, EUR m)",
+      "revenue": 123.8,
+      "ebitda": 87.8,
+      "reported_ebitda": 87.8,
+      "calculated_ebitda": 87.3,
+      "da": 0.9,
+      "ebit": 93.0,
+      "net_profit": 61.6,
+      "cfo": 67.2,
+      "capex": 14.0,
+      "cash_interest": 16.6,
+      "tax_expense": 11.1,
+      "fcf": 53.2,
+      "cash": 206.1,
+      "gross_debt": 445.3,
+      "net_debt": 239.2,
+      "net_leverage": 2.72,
+      "assets": 1300.4,
+      "equity": 710.5,
+      "observations": {
+        "notes": "Audited FY24 rental income EUR 91.4m + service charge EUR 32.4m = EUR 123.8m rev; management EBITDA EUR 87.8m (CF before WC EUR 87.3m); Net OCF EUR 67.2m (after EUR 16.6m interest paid & EUR 11.1m tax paid) less EUR 14.0m capex = EUR 53.2m FCF; YE24 cash EUR 206.1m, borrowings EUR 445.3m, net debt EUR 239.2m (2.72x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+      "revenue": 138.1,
+      "ebitda": 98.3,
+      "reported_ebitda": 98.3,
+      "calculated_ebitda": 97.7,
+      "da": 1.9,
+      "ebit": 132.7,
+      "net_profit": 88.1,
+      "cfo": 64.0,
+      "capex": 9.1,
+      "cash_interest": 17.9,
+      "tax_expense": 13.9,
+      "fcf": 54.9,
+      "cash": 193.0,
+      "gross_debt": 720.5,
+      "net_debt": 527.5,
+      "net_leverage": 5.37,
+      "assets": 1714.3,
+      "equity": 799.6,
+      "observations": {
+        "notes": "Audited FY25 rental income EUR 102.8m (+12.6% YoY), total rev EUR 138.1m, management EBITDA EUR 98.3m (+12% YoY; CF before WC EUR 97.7m); Net OCF EUR 64.0m (after EUR 17.9m interest paid & EUR 13.9m tax paid) less EUR 9.1m PP&E/inv prop capex = EUR 54.9m organic FCF (excl. EUR 210.3m Galio Group cash acquisition on 25-Sep-25); YE25 cash EUR 193.0m, borrowings EUR 720.5m, net debt EUR 527.5m."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Akropolis Group, UAB H1 2026 PwC-Reviewed Interim FS (14-Sep-26, EUR m)",
+      "revenue": 81.6,
+      "ebitda": 56.6,
+      "reported_ebitda": 56.6,
+      "calculated_ebitda": 55.9,
+      "da": 1.5,
+      "ebit": 59.2,
+      "net_profit": 37.0,
+      "cfo": -0.2,
+      "capex": 7.5,
+      "cash_interest": 27.8,
+      "tax_expense": 11.3,
+      "fcf": -7.7,
+      "cash": 107.1,
+      "gross_debt": 691.7,
+      "net_debt": 584.6,
+      "assets": 1616.6,
+      "equity": 746.6,
+      "observations": {
+        "notes": "H126 rev EUR 81.6m (+29% YoY incl. Galio consolidation), rental income EUR 59.9m (+29% YoY), NOI EUR 57.2m (+27% YoY), EBITDA EUR 56.6m (+28% YoY; CF before WC EUR 55.9m), occupancy 99.2%; Net OCF -EUR 0.2m (after semi-annual EUR 27.8m bond/bank interest paid & EUR 11.3m tax paid), capex EUR 7.5m, dividend paid EUR 90.0m -> cash EUR 107.1m, borrowings EUR 691.7m, net debt EUR 584.6m (excl. EUR 8.0m leases)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "AKROPO 6.000% Green Senior Unsecured Notes due May 2030",
+      "tranche_name": "Akropolis Group, UAB EUR 350m 6.000% Green Notes due May 2030",
+      "instrument_type": "Senior Unsecured Green Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 378.0,
+      "amount_outstanding_usd_m": 378.0,
+      "coupon": "6.000%",
+      "maturity": "2030-05-15",
+      "maturity_date": "2030-05-15",
+      "seniority": "Senior Unsecured",
+      "isin": "XS3046302488",
+      "governing_law": "English / Lithuanian",
+      "observation": "Listed on Euronext Dublin & Nasdaq Vilnius; issued May-25 (>3x oversubscribed) to refinance EUR 300m 2.875% 2026 notes; carrying value EUR 350.6m at 30-Jun-26."
+    },
+    {
+      "instrument": "Secured Bank Borrowings (Baltic Commercial Portfolio & Swedbank)",
+      "tranche_name": "Secured Bank Term Loans (EUR 338.6m at 30-Jun-26 + EUR 2.5m Related Party)",
+      "instrument_type": "Secured Bank Loans",
+      "currency": "EUR",
+      "amount_issued_usd_m": 368.4,
+      "amount_outstanding_usd_m": 368.4,
+      "coupon": "EURIBOR + margin",
+      "maturity": "2033-12-31",
+      "maturity_date": "2033-12-31",
+      "seniority": "Senior Secured (OpCo Mortgages)",
+      "governing_law": "Lithuanian / Latvian / Estonian",
+      "observation": "EUR 338.6m bank debt + EUR 2.5m related-party debt at 30-Jun-26 secured by EUR 770.9m of investment properties; EUR 130m 7Y Swedbank facility added in late 2026."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 10.0,
+    "2027": 10.1,
+    "2028": 40.0,
+    "2029": 40.0,
+    "2030_plus": 646.9,
+    "total_outstanding_usd_m": 747.0,
+    "source": "Akropolis H1 2026 FS Note 10 (EUR 691.7m borrowings at 30-Jun-26 at 1.08 USD/EUR: EUR 18.6m current + EUR 322.7m LT bank + EUR 347.9m May-30 green bonds + EUR 2.5m related)."
+  },
+  "covenant_analysis": {
+    "summary": "May-2030 Green Eurobond Base Prospectus financial covenants fully satisfied at 30-Jun-26: Net LTV comfortably below 45% internal/bond policy anchor (36.2% net debt / total assets; 41.8% net debt / inv property), secured debt capped below bond unencumbered tests.",
+    "covenants": [
+      {
+        "covenant": "Maximum Net LTV / Consolidated Leverage",
+        "limit": "<= 45% policy anchor / 60% Eurobond incurrence cap",
+        "actual": "41.8% Net Debt / Inv. Property (30-Jun-26)",
+        "headroom": "Substantial cushion"
+      },
+      {
+        "covenant": "Priority / Secured Debt Subordination",
+        "limit": "Secured bank debt EUR 338.6m vs EUR 1,397.5m investment property",
+        "actual": "EUR 626.6m unencumbered inv. properties (excl. EUR 770.9m pledged)",
+        "headroom": "Strong unencumbered asset cover for EUR 350m bond"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash on Hand & Swedbank Long-Term Financing",
+    "total_committed_capacity_usd_m": 140.4,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 140.4,
+    "cash_and_equivalents_usd_m": 115.7,
+    "total_liquidity_usd_m": 256.1,
+    "maturity_date": "2033-12-31",
+    "notes": "EUR 107.1m cash at 30-Jun-26 (excl. EUR 27.9m restricted/pledged accounts) vs just EUR 18.6m short-term debt, reinforced by late-2026 EUR 130m 7Y Swedbank facility."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 78.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 78.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "BB+ / Real Estate Asset Cover (~2.0x Net Debt)",
+    "restructuring_framework": "Lithuanian / EU Insolvency & Euronext Dublin Trust Deed",
+    "thesis": "Baltic market leader in dominant urban shopping centres (99.2% occupancy across Vilnius, Klaipėda, Šiauliai, Riga, Alfa plus 55 Galio assets; EUR 1.40bn inv property vs EUR 584.6m net debt). Senior unsecured 2030 green notes sit behind EUR 338.6m secured bank loans but benefit from EUR 626.6m unencumbered property coverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-18",
+    "verdict": {
+      "stance": "Overweight / High-Occupancy Baltic Retail Landlord (BB+ / BB+ Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Akropolis Group (S&P BB+ / Fitch BB+ Stable) owns the dominant flagship shopping centres across Lithuania and Latvia (99.2% occupancy, EUR 1.40bn investment property) and integrated Galio Group's 55 Baltic properties in late 2025. H126 EBITDA rose +28% YoY to EUR 56.6m with just EUR 18.6m short-term debt against EUR 107.1m cash and a clean runway to May-2030 (EUR 350m 6.000% green notes)."
+    },
+    "positives": [
+      "Dominant Baltic retail monopoly positioning (Akropolis Vilnius, Klaipėda, Šiauliai; Akropole Riga & Alfa) with 99.2% occupancy and inflation-linked leases.",
+      "Diversified income mix following EUR 257.4m Galio Group acquisition (55 Baltic retail/office/logistics assets; H126 rev +29% YoY to EUR 81.6m, EBITDA +28% to EUR 56.6m).",
+      "Long-dated maturity profile: May-2030 EUR 350m green bond + EUR 130m 7Y Swedbank facility against minimal EUR 18.6m short-term borrowings."
+    ],
+    "negatives": [
+      "Material step-up in net debt (EUR 584.6m at H126 vs EUR 239.2m YE24) from the Galio acquisition and EUR 90m H126 upstream dividend to Vilniaus Prekyba.",
+      "Structural subordination of EUR 350m senior unsecured green notes behind EUR 338.6m secured bank mortgages (EUR 770.9m pledged assets).",
+      "Geographic concentration in the Baltics and Akropolis Vingis mixed-use development capex commitments."
+    ],
+    "background": "Baltic commercial real estate leader headquartered in Vilnius (100% owned by Vilniaus Prekyba / Metodika B.V.), operating 5 flagship Akropolis/Akropole shopping centres plus 55 Galio IPP assets across Lithuania, Latvia, and Estonia.",
+    "recent_drivers": [
+      "14-Sep-26 H126 PwC-Reviewed FS: Revenue EUR 81.6m (+29% YoY), EBITDA EUR 56.6m (+28% YoY), Net profit EUR 37.0m (+21% YoY), occupancy 99.2%, cash EUR 107.1m post EUR 90m dividend.",
+      "Late-2026 Swedbank Facility: Secured 7-year EUR 130m bank facility to extend debt maturities and support Baltic portfolio financing.",
+      "07-Apr-26 FY25 Audited AR: Rental income EUR 102.8m (+13% YoY), EBITDA EUR 98.3m, organic FCF EUR 54.9m; consolidated Galio Group (EUR 293.2m inv property added)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-07",
+        "event": "FY 2026 Audited Annual Report Release",
+        "impact": "First full-year consolidation of Galio Group; tests net leverage normalization toward 5.0x."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Shareholder Dividend & Akropolis Vingis Capex Allocation",
+        "impact": "Determines free cash retention vs upstream payouts after EUR 90m H126 dividend."
+      },
+      {
+        "date": "2030-05-15",
+        "event": "AKROPO EUR 350m 6.000% Green Bond (XS3046302488) Maturity",
+        "impact": "Primary benchmark bond refinancing milestone."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Clarify annual dividend policy following the EUR 90m H126 distribution and target net debt/EBITDA ceiling.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Cash fell from EUR 193m to EUR 107m in H126 post dividend."
+      },
+      {
+        "question": "Provide capex phasing and pre-let commitments for Akropolis Vingis and Galio/Grupo Lar Polish residential JV.",
+        "focus_area": "Development Risk",
+        "relevance": "Tracks incremental non-yielding capex drag."
+      },
+      {
+        "question": "Detail unencumbered asset ratio and secured bank debt share after closing the EUR 130m Swedbank facility.",
+        "focus_area": "Structural Subordination",
+        "relevance": "Key for EUR 350m unsecured green bondholders."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Galio Leverage & Portfolio Integration",
+      "management_target": "Maintain <45% LTV & BB+ Stable ratings (Fitch projects 5.2x–5.9x Net Debt/EBITDA)",
+      "current_runrate": "41.8% Net Debt/Inv Prop & 99.2% occupancy at H126; BB+/BB+ affirmed",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong H126 NOI (+27% YoY) offsets EUR 90m dividend cash outflow.",
+      "last_guided_source": "Akropolis H1 2026 Interim FS & Fitch Jul-26 Review",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-07",
+    "period": "FY 2026 Audited",
+    "source": "Akropolis Nasdaq Vilnius Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-18",
+      "title": "Initial Institutional Coverage — Akropolis Group, UAB (BB+ / BB+)",
+      "source": "Akropolis FY25 Audited AR & H126 PwC-Reviewed FS (EUR m)",
+      "status": "Active",
+      "summary": "Built 2024A–H126 EUR model directly from PwC-audited FY25 & reviewed H126 consolidated FS (H126 rev EUR 81.6m, EBITDA EUR 56.6m, cash EUR 107.1m, gross debt EUR 691.7m, XS3046302488 EUR 350m May-30 green notes)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "akropolis",
+      "section": "Financials & Capital Structure",
+      "date": "2026-12-18",
+      "source": "Akropolis H126 FS & FY25 AR",
+      "note": "H126 rev EUR 81.6m (+29% YoY), EBITDA EUR 56.6m (+28% YoY), cash EUR 107.1m (post EUR 90m div), gross debt EUR 691.7m (incl. EUR 350m 6.000% May-30 green bond XS3046302488), 99.2% occupancy, BB+/BB+ Stable."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.72,
+      "ebitda": 87.8,
+      "fcf": 53.2,
+      "guidance_status": "On Track"
+    }
+  ]
+}

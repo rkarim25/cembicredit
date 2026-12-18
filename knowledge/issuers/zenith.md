@@ -4,7 +4,7 @@ _Page created 23-Nov-26 from `database/issuers/zenith.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch) / B3 Stable (Moody's).
 

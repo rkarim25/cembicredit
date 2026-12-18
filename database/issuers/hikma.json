@@ -198,7 +198,7 @@
     ],
     "background": "Hikma Pharmaceuticals PLC (FTSE 100, founded in Jordan in 1978) develops, manufactures, and markets branded, injectable, and generic medicines across MENA, North America, and Europe ($3.35bn FY25 revenue).",
     "recent_drivers": [
-      "06-Aug-26 H126 Results: Revenue $1,728m (+4% YoY), Core EBIT $405m (+9%), Core EBITDA $463m (+8%), OCF $214m (+33%), Net Debt $1,694m (1.9x); reiterated FY26 guidance (2%–4% rev growth, $720m–$770m Core EBIT).",
+      "06-Aug-26 H126 Results: Revenue $1,728m (+4% YoY), Core EBIT $405m (+9%), Core EBITDA $463m (+8%), OCF $214m (+33%), Net Debt $1,694m (1.9x); reiterated FY26 guidance (2%\u20134% rev growth, $720m\u2013$770m Core EBIT).",
       "26-Feb-26 FY25 Audited Results: Revenue $3,349m (+7%), Core EBITDA $853m (+4%), $250m share buyback announced; upgraded to BBB by S&P and Fitch.",
       "08-Jul-25 $500m 5.125% 2030 Eurobond (XS3066661185): Refinanced matured $500m Jul-25 notes, extending maturity profile to 2030."
     ],
@@ -206,7 +206,7 @@
       {
         "date": "2027-02-25",
         "event": "Hikma Pharmaceuticals FY 2026 Audited Full-Year Results",
-        "impact": "Verifies delivery on $720m–$770m Core EBIT guidance and deleveraging back below 1.7x post-buyback."
+        "impact": "Verifies delivery on $720m\u2013$770m Core EBIT guidance and deleveraging back below 1.7x post-buyback."
       },
       {
         "date": "2027-08-05",
@@ -221,7 +221,7 @@
         "relevance": "Protects BBB Stable ratings from both S&P and Fitch."
       },
       {
-        "question": "Detail 2026–2027 capex cadence for the US CMO contract manufacturing expansion.",
+        "question": "Detail 2026\u20132027 capex cadence for the US CMO contract manufacturing expansion.",
         "focus_area": "Capex & FCF",
         "relevance": "Determines post-buyback FCF conversion recovery from FY25's $36m trough."
       },
@@ -235,7 +235,7 @@
   "management_guidance_tracker": [
     {
       "guidance_metric": "FY26 Core Revenue & Core Operating Profit",
-      "management_target": "+2% to +4% constant-ccy revenue growth; $720m–$770m Core EBIT",
+      "management_target": "+2% to +4% constant-ccy revenue growth; $720m\u2013$770m Core EBIT",
       "current_runrate": "H126 rev $1,728m (+4% YoY) & Core EBIT $405m (+9% YoY)",
       "tracking_status": "On Track",
       "variance_analysis": "H126 Core EBIT reached 54% of guidance midpoint; net leverage 1.9x well inside IG cushion.",
@@ -251,10 +251,10 @@
   "historical_notes": [
     {
       "date": "2026-12-17",
-      "title": "Initial Institutional Coverage — Hikma Pharmaceuticals (S&P BBB / Fitch BBB)",
+      "title": "Initial Institutional Coverage \u2014 Hikma Pharmaceuticals (S&P BBB / Fitch BBB)",
       "source": "Hikma Annual Report 2025 & H1 2026 Interim Results",
       "status": "Active",
-      "summary": "Built 2024A–H126 USD model from audited AR25 & H126 LSE RNS ($3,349m FY25 rev, $853m Core EBITDA, $1,694m H126 net debt / 1.9x) plus $500m 5.125% Jul-30 Eurobond (XS3066661185)."
+      "summary": "Built 2024A\u2013H126 USD model from audited AR25 & H126 LSE RNS ($3,349m FY25 rev, $853m Core EBITDA, $1,694m H126 net debt / 1.9x) plus $500m 5.125% Jul-30 Eurobond (XS3066661185)."
     }
   ],
   "annotations": [
@@ -271,6 +271,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.36,
+      "ebitda": 824.0,
+      "fcf": 245.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

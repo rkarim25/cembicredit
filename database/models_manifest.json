@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T06:52:52Z",
-  "verified_count": 314,
+  "generated_at": "2026-12-18T05:22:44Z",
+  "verified_count": 319,
   "excluded_count": 6,
   "issuers": {
     "abb_az": {
@@ -214,6 +214,18 @@
       ],
       "audit_passed": true
     },
+    "agrobank_uzb": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "JSCB_Agrobank_Uzbekistan_Credit_Model.xlsx",
+      "currency": "UZS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "ahli_bank_qatar": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -281,6 +293,18 @@
       "periods": [
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "akropolis": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Akropolis_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -534,7 +558,9 @@
       "currency": "USD",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -1426,7 +1452,8 @@
       "currency": "EUR",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -1689,6 +1716,18 @@
       ],
       "audit_passed": true
     },
+    "gfh": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "GFH_Financial_Group_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "gib": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1762,6 +1801,18 @@
       "periods": [
         "2025A",
         "FY26"
+      ],
+      "audit_passed": true
+    },
+    "gtc": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Globe_Trade_Centre_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2611,6 +2662,18 @@
       ],
       "audit_passed": true
     },
+    "nbf": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "National_Bank_of_Fujairah_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "nbk": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2746,7 +2809,8 @@
       "periods": [
         "2024A",
         "2025A",
-        "Q126"
+        "Q126",
+        "9M26"
       ],
       "audit_passed": true
     },

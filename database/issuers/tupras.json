@@ -16,7 +16,7 @@
     "model_file": "Tupras_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81f7-91db-f79841d25390",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tupras_Credit_Model.xlsx",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-18",
     "model_type": "corp",
     "fcf_2024a": -179.5,
     "net_leverage_2024a": 0.75,
@@ -38,7 +38,9 @@
       "observations": {
         "notes": "FY25 revenue TRY 830.36bn, EBITDA TRY 64.5bn, net cash TRY 57.0bn, capex $476m."
       },
-      "calculated_ebitda": 64500.0
+      "calculated_ebitda": 64500.0,
+      "cash": 133300.0,
+      "assets": 735900.0
     },
     {
       "period": "9M26",
@@ -58,8 +60,9 @@
       "reported_ebitda": 166906.0,
       "calculated_ebitda": 166906.0,
       "ebitda_margin_pct": 14.2,
-      "assets": 972083.0,
-      "equity": 530826.0
+      "assets": 972100.0,
+      "equity": 530826.0,
+      "cash": 255500.0
     }
   ],
   "supplementary_data": {
@@ -90,6 +93,13 @@
     "thesis": "T\u00fcpra\u015f delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex. Structural recovery anchored by Turkey energy asset perimeter and TUPRAS 6.95% 2027 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "tupras",
+      "section": "9M26 Balance Sheet & Guidance",
+      "date": "2026-12-18",
+      "source": "T\u00fcpra\u015f 9M26 KAP / IR",
+      "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m."
+    },
     {
       "issuer_id": "tupras",
       "sector": "Energy",
@@ -1196,6 +1206,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "BB / BB-",
+      "price": 99.5,
+      "ytm": 7.2,
+      "spread_bp": 315,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "BB / BB-",
       "price": 99.5,
       "ytm": 7.2,

@@ -256,6 +256,13 @@
     "note": "Contracted multi-year revenue backlog exceeding 6-8x annual revenues guarantees high earnings visibility and predictable debt service capacity."
   },
   {
+    "issuer_id": "agrobank_uzb",
+    "section": "Credit Profile & Funding",
+    "date": "2026-12-18",
+    "source": "Agrobank IFRS / Fitch / CBU",
+    "note": "Uzbekistan's #2 state bank (BB Positive Fitch / Ba3 Moody's); late-2026 assets UZS 127.5trn, loans UZS 96.4trn, deposits UZS 45.2trn; XS2891726296 $400m 9.25% Oct-29 Green Eurobond."
+  },
+  {
     "sector": "Industrials",
     "topic": "Fleet Expansion & 1.89x Leverage",
     "source": "Air Astana 9M26 LSE/KASE",
@@ -286,6 +293,13 @@
     "topic": "Deleveraging & Balance Sheet Headroom",
     "source": "Desk Credit Profile",
     "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
+  },
+  {
+    "issuer_id": "airbaltic",
+    "section": "Restructuring & Ch.11 DIP",
+    "date": "2026-12-18",
+    "source": "SDNY Case 26-12188 (17-Dec-26)",
+    "note": "Final DIP priming order entered 17-Dec-26 unlocking €125m Tranche 2 DIP (€350m total framework); operations uninterrupted toward mid-2027 exit."
   },
   {
     "issuer_id": "airbaltic",
@@ -330,6 +344,13 @@
     "topic": "Asset Quality & Stage 2 Risk",
     "source": "BRSA / Audit Reports",
     "note": "Non-performing loan (NPL) ratio firmly contained with >115% specific coverage; Stage 2 underperforming loans have stabilized."
+  },
+  {
+    "issuer_id": "akropolis",
+    "section": "Financials & Capital Structure",
+    "date": "2026-12-18",
+    "source": "Akropolis H126 FS & FY25 AR",
+    "note": "H126 rev EUR 81.6m (+29% YoY), EBITDA EUR 56.6m (+28% YoY), cash EUR 107.1m (post EUR 90m div), gross debt EUR 691.7m (incl. EUR 350m 6.000% May-30 green bond XS3046302488), 99.2% occupancy, BB+/BB+ Stable."
   },
   {
     "issuer_id": "alba",
@@ -476,6 +497,13 @@
   },
   {
     "issuer_id": "aragvi",
+    "section": "Restructuring & Trade Finance",
+    "date": "2026-12-18",
+    "source": "Mold-Street / RNS (17–18 Dec-26)",
+    "note": "17-Dec: TOI Commodities SA negotiated 6M extension/modification of Borrowing Base export finance facility; 18-Dec first rolling 3M CF forecast due under Feb-27 deferral."
+  },
+  {
+    "issuer_id": "aragvi",
     "section": "News & Catalysts",
     "date": "2026-12-17",
     "source": "Aragvi RNS Consent Notice (15–17 Dec-26)",
@@ -605,6 +633,13 @@
     "topic": "S&P BB+ Upgrade & FY24 (MAD 11.7bn NPAT, 36.1% CIR)",
     "source": "Attijariwafa / S&P (2025/26)",
     "note": "FY24 assets MAD 726.5bn, NBI MAD 34.5bn, NPAT MAD 11.7bn, CIR 36.1%, RoaTE 22.5%; S&P BB+ Stable."
+  },
+  {
+    "issuer_id": "avilease",
+    "section": "Operations & Liquidity",
+    "date": "2026-12-18",
+    "source": "AviLease IR (Dec-26)",
+    "note": "9M26 revenue $591m (+21% YoY, 202 aircraft, 100% util); Dec-26 expanded unsecured RCF to $3.0bn and delivered first A321neo to Riyadh Air."
   },
   {
     "issuer_id": "avilease",
@@ -937,6 +972,13 @@
     "topic": "9M26 Results (Assets KWD 11.01bn, NPAT KWD 82.2m)",
     "source": "Boubyan Boursa Kuwait Filing (Nov-26)",
     "note": "9M26 NPAT KWD 82.2m (+5.4%), assets KWD 11.011bn (+7.9% YTD), NPL ~0.9-1.0%."
+  },
+  {
+    "issuer_id": "braskem",
+    "section": "Restructuring Timeline",
+    "date": "2026-12-18",
+    "source": "São Paulo Court / Braskem (17-Dec-26)",
+    "note": "São Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Camaçari specialty DCPD launch."
   },
   {
     "issuer_id": "braskem",
@@ -1474,6 +1516,13 @@
   },
   {
     "issuer_id": "dp_world",
+    "section": "Cash Flow & Tax Depth",
+    "date": "2026-12-18",
+    "source": "DP World FY24/FY25 LSE Filings",
+    "note": "Populated FY24/FY25 net finance costs ($1,383m / $1,380m) and income tax before SDIs ($490m / $725m incl. $109m Pillar II top-up) alongside capex ($2.2bn / $3.1bn)."
+  },
+  {
+    "issuer_id": "dp_world",
     "sector": "Infrastructure",
     "topic": "FY25 & H126 LSE Filings Upgrade",
     "source": "DP World LSE (Aug-26)",
@@ -1749,6 +1798,13 @@
     "topic": "FY25 EBITDAX $1.12bn & 2026 Israel Operational Interruptions",
     "source": "Energean LSE / Filings (2026)",
     "note": "FY25 group revenue $1.77bn, EBITDAX $1.12bn, net debt $3.26bn (2.9x); IL0011736738 & IL0011736811 senior secured notes."
+  },
+  {
+    "issuer_id": "energo_pro",
+    "section": "9M26 Earnings & Cash Flow",
+    "date": "2026-12-18",
+    "source": "Energo-Pro 9M26 Results",
+    "note": "9M26 rev EUR 1,290m, record EBITDA EUR 356m (+28% YoY), OCF EUR 294.2m, capex EUR 164.3m, cash EUR 216m + EUR 132m undrawn RCF (EUR 348m liquidity), gross debt EUR 1,755m."
   },
   {
     "sector": "Utilities",
@@ -2152,6 +2208,13 @@
     "note": "H126 rev GEL 306.8m, 5M26 Adj EBITDA GEL 122.9m (+91% YoY), cash $150m Sep-26; XS2340149439 $500m Jun-28."
   },
   {
+    "issuer_id": "gfh",
+    "section": "Capital & Liquidity",
+    "date": "2026-12-18",
+    "source": "GFH Q3-26 FS & RegCap",
+    "note": "9M26 assets $12.23bn, net financing $2.75bn, attributable PAT $116.3m (+14.8% YoY), CET1 13.58%, CAR 14.33% (vs 16.62% YE25), LCR 127%, NSFR 144.1%, $500m 7.50% Nov-29 Sukuk XS2928674253."
+  },
+  {
     "issuer_id": "gib",
     "sector": "Banks",
     "topic": "PIF Support, 17.7% CAR & 2029 EMTN",
@@ -2248,6 +2311,13 @@
     "topic": "FY26 LTV 38.7%, EBITDA R8.75bn & GRT74 (Nov-26)",
     "source": "Growthpoint FY26 Audited Results (ended 30-Jun-26), Moody's Ba2 Pos & Nov-26 DMTN Filings, read 28-Nov-26",
     "note": "FY26 distributable income R5.2bn, EBITDA R8.75bn, LTV 38.7%; Moody's Ba2 Positive / Aaa(za); GRT74 ZAG000230426 listed Nov-26."
+  },
+  {
+    "issuer_id": "gtc",
+    "section": "Financials & Refinancing",
+    "date": "2026-12-18",
+    "source": "GTC Q3/9M 2026 Interim Report (30-Nov-26)",
+    "note": "9M26 Adj. EBITDA EUR 92.2m (+12% YoY), FFO I EUR 29.0m (+20%), OCF EUR 75.9m, capex EUR 59.4m, interest paid EUR 60.8m, Net Debt EUR 1,510m, Net LTV 57.7%, Eurobond LTV 55.7%, FCCR 1.59x."
   },
   {
     "sector": "Banks",
@@ -2689,6 +2759,13 @@
   },
   {
     "issuer_id": "kghm",
+    "section": "Cash Flow & FCF",
+    "date": "2026-12-18",
+    "source": "KGHM 9M26 WSE Report",
+    "note": "9M26 OCF surged to PLN 4,498m (vs PLN 2,682m 9M25) against PLN 4,036m PP&E capex (FCF +PLN 462m); Adj. EBITDA PLN 13,194m, net leverage 0.3x."
+  },
+  {
+    "issuer_id": "kghm",
     "sector": "Materials",
     "topic": "9M26 EBITDA Surge & 0.3x Net Leverage",
     "source": "KGHM FY25 Audited & 9M 2026 WSE Financial Results, read 2026-12-02",
@@ -3034,6 +3111,13 @@
     "date": "2026-12-16",
     "source": "Luminor 3Q26 Report",
     "note": "Called EUR 300m 7.75% Jun-27 notes in Jun-26; remaining EMTN benchmark stack is XS2888497067 (Sep-28) & XS3079969104 (Jun-29)."
+  },
+  {
+    "issuer_id": "maaden",
+    "section": "9M26 Earnings",
+    "date": "2026-12-18",
+    "source": "Ma'aden Tadawul 9M26",
+    "note": "9M26 rev SAR 30.87bn ($8,232m, +10.5% YoY), net profit SAR 5.49bn ($1,464m) on strong gold/aluminium offsetting phosphate input costs."
   },
   {
     "issuer_id": "maaden",
@@ -3409,6 +3493,13 @@
     "note": "FY25 record PAT BHD 85.1m, assets +14% to BHD 6.28bn; Q226 core PAT +16% YoY (BHD 22.5m); Mumtalakat-backed."
   },
   {
+    "issuer_id": "nbf",
+    "section": "Financials & Capital",
+    "date": "2026-12-18",
+    "source": "NBF 9M26 FS & Pillar 3",
+    "note": "9M26 assets AED 71.14bn, loans AED 38.03bn, deposits AED 52.03bn, PAT AED 1,044.4m (+10.5% YoY), CET1 16.39%, CAR 17.50%, NPL 3.93% (152.9% coverage), C/I 27.7%, Baa1/BBB+ Stable."
+  },
+  {
     "issuer_id": "nbk",
     "sector": "Banks",
     "topic": "9M26 Earnings & 1.29% NPL / 12.8% CET1",
@@ -3512,6 +3603,13 @@
     "topic": "FY25 EBITDA OMR 1.16bn & H126 +73.5% Profit",
     "source": "Omantel MSX Filings (2026)",
     "note": "FY25 rev OMR 3,413.1m, EBITDA OMR 1,155.4m, NPAT OMR 371m; H126 NPAT OMR 292.8m (+73.5%)."
+  },
+  {
+    "issuer_id": "omv_petrom",
+    "section": "9M26 Earnings & Capex",
+    "date": "2026-12-18",
+    "source": "OMV Petrom 9M26 Report",
+    "note": "9M26 sales RON 35.16bn (+31% YoY), Clean CCS EBIT RON 5.75bn (+51%), OCF RON 3.70bn vs record Neptun Deep capex RON 6.60bn (FCF -RON 2.90bn)."
   },
   {
     "sector": "Energy",
@@ -4885,6 +4983,13 @@
     "topic": "Commercial Reserve Life (1P/2P)",
     "source": "DeGolyer and MacNaughton / Ryder Scott",
     "note": "Proved plus probable commercial reserves provide a durable 12-18 year production life, underpinning long-dated senior paper."
+  },
+  {
+    "issuer_id": "tupras",
+    "section": "9M26 Balance Sheet & Guidance",
+    "date": "2026-12-18",
+    "source": "Tüpraş 9M26 KAP / IR",
+    "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m."
   },
   {
     "issuer_id": "tupras",

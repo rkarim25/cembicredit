@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "Baa2 Stable (Moody's)",
     "tier": "Investment Grade",
-    "benchmark_bond": "LATVEN European Green Bond due Nov 2030 (€400m, XS3227294132)",
+    "benchmark_bond": "LATVEN European Green Bond due Nov 2030 (\u20ac400m, XS3227294132)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -147,7 +147,7 @@
       },
       {
         "covenant": "Adj. FFO / Net Debt",
-        "limit": ">= 20%–25% Baa2 Moody's threshold",
+        "limit": ">= 20%\u201325% Baa2 Moody's threshold",
         "actual": "35.2% (30-Sep-26)",
         "headroom": "Comfortable IG cushion"
       }
@@ -189,7 +189,7 @@
       "Proactive European Green Bond access (EUR 400m Nov-30 XS3227294132) alongside EIB/NIB long-dated IFI funding."
     ],
     "negatives": [
-      "Net debt doubled over 2024–9M26 (from EUR 656.9m to EUR 1,361.8m) to finance EUR 1.16bn of 2025–9M26 RES/grid capex.",
+      "Net debt doubled over 2024\u20139M26 (from EUR 656.9m to EUR 1,361.8m) to finance EUR 1.16bn of 2025\u20139M26 RES/grid capex.",
       "Earnings sensitivity to Daugava River hydrological inflow variability and Nordic/Baltic spot power prices.",
       "Annual dividend payout obligation to the Latvian state limits organic deleveraging speed."
     ],
@@ -213,7 +213,7 @@
     ],
     "management_questions": [
       {
-        "question": "Provide 2027–2028 capex guidance now that peak 2025 solar/wind buildout (EUR 792m) is tapering.",
+        "question": "Provide 2027\u20132028 capex guidance now that peak 2025 solar/wind buildout (EUR 792m) is tapering.",
         "focus_area": "Capex & FCF",
         "relevance": "Determines when FCF turns sustainably positive and net debt peaks."
       },
@@ -225,7 +225,7 @@
       {
         "question": "Outline 2027 European Green Bond / IFI drawdown plans and dividend policy flexibility.",
         "focus_area": "Funding & Capital Allocation",
-        "relevance": "Maintains 2.6x–3.0x leverage headroom."
+        "relevance": "Maintains 2.6x\u20133.0x leverage headroom."
       }
     ]
   },
@@ -248,10 +248,10 @@
   "historical_notes": [
     {
       "date": "2026-12-17",
-      "title": "Initial Institutional Coverage — Latvenergo AS (Moody's Baa2)",
+      "title": "Initial Institutional Coverage \u2014 Latvenergo AS (Moody's Baa2)",
       "source": "Latvenergo AR 2025 & 9M 2026 Interim Report (Nasdaq Baltic)",
       "status": "Active",
-      "summary": "Built 2024A–9M26 EUR model from Nasdaq Baltic primary disclosures (9M26 rev EUR 1,208.6m, EBITDA EUR 344.5m, cash EUR 170.5m, net debt EUR 1,361.8m, 2.6x) plus EUR 400m Nov-30 EuGB (XS3227294132)."
+      "summary": "Built 2024A\u20139M26 EUR model from Nasdaq Baltic primary disclosures (9M26 rev EUR 1,208.6m, EBITDA EUR 344.5m, cash EUR 170.5m, net debt EUR 1,361.8m, 2.6x) plus EUR 400m Nov-30 EuGB (XS3227294132)."
     }
   ],
   "annotations": [
@@ -268,6 +268,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.12,
+      "ebitda": 588.4,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "Baa2 Stable (Moody's)",
       "price": null,
       "ytm": null,

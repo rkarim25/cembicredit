@@ -71,16 +71,16 @@
       "asof": "15-Jul-26"
     },
     "eurobonds_outstanding_usd_bn": {
-      "value": 1.0,
-      "period": "Jun-26 (defaulted 6.625% due 11-Dec-24, XS1151974877; agreement in principle to exchange into USD 880m)",
-      "source": "MoFED",
-      "asof": "29-Jun-26"
+      "value": 0.88,
+      "period": "18-Dec-26 (new 6.15% amortising notes due 15-Jul-29 post 98.46% exchange settlement)",
+      "source": "Ethiopia MoF / Fitch / Moody's (16–18 Dec-26)",
+      "asof": "18-Dec-26"
     },
     "next_eurobond_maturity": {
       "value": "15-Jul-29",
-      "note": "15-Jul-29, USD 880m new 6.15% notes under the 29-Jun-26 agreement in principle, amortising USD 180m Jul-26, USD 100m Jul-27, USD 300m Jul-28, USD 300m Jul-29; subject to exchange closing",
-      "source": "MoFED",
-      "asof": "29-Jun-26"
+      "note": "15-Jul-29, USD 880m new 6.15% amortising notes settled 18-Dec-26 (98.46% bondholder vote; $880 per $1,000 + missed-coupon cash + new-money warrants).",
+      "source": "Ethiopia MoF (14–18 Dec-26)",
+      "asof": "18-Dec-26"
     },
     "current_account_4q_usd_bn": {
       "value": -3.79,
@@ -92,19 +92,19 @@
   },
   "ratings": {
     "fitch": {
-      "rating": "RD (New $880m Jul-29 bond assigned B-(EXP))",
-      "outlook": "Pending Dec 11-18 exchange settlement",
-      "date": "11-Dec-26"
+      "rating": "B- (new $880m Jul-29 notes; exiting RD upon 18-Dec settlement)",
+      "outlook": "Stable / Post-Default Exit",
+      "date": "18-Dec-26"
     },
     "sp": {
-      "rating": "SD",
-      "outlook": null,
-      "date": "20-Dec-23"
+      "rating": "CCC+",
+      "outlook": "Stable (post-restructuring)",
+      "date": "18-Dec-26"
     },
     "moodys": {
-      "rating": "Caa3 (On review for upgrade; new bond (P)Caa1)",
-      "outlook": "Review for Upgrade",
-      "date": "01-Dec-26"
+      "rating": "Caa1 (upgraded 2 notches from Caa3)",
+      "outlook": "Positive",
+      "date": "16-Dec-26"
     }
   },
   "series": {},

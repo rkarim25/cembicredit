@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/dp_world.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- DPW 6.25% 2036 ($750m): price 98, YTM 5.35%, spread 120bp (as of 2026-12-13).
+- DPW 6.25% 2036 ($750m): price 98, YTM 5.35%, spread 120bp (as of 2026-12-18).
 - Rating as recorded: BBB+ (Fitch) / Baa2 (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/banca_transilvania.json`. Dated, 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB Neg (Fitch) / Baa2 (Moody's).
 

@@ -7,16 +7,16 @@
     "region": "CEE",
     "sector": "Transportation",
     "type": "corp",
-    "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+    "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
     "tier": "High Yield / Distressed",
-    "benchmark_bond": "AIRBAL 14.500%/16.500% Senior Secured Notes due Aug 2029 (€380m, XS2800678224)",
+    "benchmark_bond": "AIRBAL 14.500%/16.500% Senior Secured Notes due Aug 2029 (\u20ac380m, XS2800678224)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -159,7 +159,7 @@
   "credit_view": {
     "last_updated": "2026-12-17",
     "verdict": {
-      "stance": "Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)",
+      "stance": "Distressed / Restructuring Watch \u2014 SDNY Ch.11 Priming Hearing Today (17-Dec-26)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -179,6 +179,7 @@
     ],
     "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
     "recent_drivers": [
+      "17-Dec-26 SDNY Final DIP Order: Judge Lisa G. Beckerman signed final orders authorizing access to \u20ac125m Tranche 2 DIP (within \u20ac350m DIP / \u20ac175m EC-approved Latvian guarantee), overcoming priming objections by prepetition 2029 bondholders/U.S. Bank Trustees.",
       "17-Dec-26 SDNY Priming Hearing: Crucial court hearing today to approve remaining EUR 125m + EUR 50m DIP draws after 04-Dec-26 >75% bondholder consent.",
       "Nov-26 9M26 Results: Revenue EUR 683.6m (+15.0% YoY), Adj. EBITDA EUR 81.1m (vs EUR 113.5m), Adj. EBITDAR EUR 92.4m, Net loss -EUR 154.8m, Net debt ~EUR 1.4bn.",
       "14-Sep-26 Chapter 11 Filing (SDNY 26-12188): Entered Ch.11 w/ EUR 350m SVP/Barclays/Oaktree DIP facility; resizing fleet from 54 to 36 A220s targeting Jun-27 exit."
@@ -231,14 +232,28 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-18",
+      "title": "17-Dec SDNY Final DIP & Priming Order Approved (\u20ac125m Tranche 2)",
+      "source": "US Bankruptcy Court SDNY Case 26-12188 / ch-aviation (17-Dec-26)",
+      "status": "Active",
+      "summary": "Judge Beckerman entered final DIP/priming order unlocking \u20ac125m Tranche 2 liquidity (within \u20ac350m DIP framework) after overcoming U.S. Bank Trustees / 2029 bondholder priming objections; targeting mid-2027 Ch.11 exit."
+    },
+    {
       "date": "2026-12-17",
-      "title": "Initial Institutional Coverage — airBaltic (SDNY Chapter 11 Restructuring)",
+      "title": "Initial Institutional Coverage \u2014 airBaltic (SDNY Chapter 11 Restructuring)",
       "source": "airBaltic AR 2024/2025, 9M26 Unaudited Results & SDNY Case 26-12188",
       "status": "Active",
-      "summary": "Built 2024A–9M26 EUR model and Ch.11 recovery view: 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m; EUR 350m DIP priming vote passed 04-Dec-26 ahead of today's 17-Dec-26 SDNY hearing."
+      "summary": "Built 2024A\u20139M26 EUR model and Ch.11 recovery view: 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m; EUR 350m DIP priming vote passed 04-Dec-26 ahead of today's 17-Dec-26 SDNY hearing."
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "airbaltic",
+      "section": "Restructuring & Ch.11 DIP",
+      "date": "2026-12-18",
+      "source": "SDNY Case 26-12188 (17-Dec-26)",
+      "note": "Final DIP priming order entered 17-Dec-26 unlocking \u20ac125m Tranche 2 DIP (\u20ac350m total framework); operations uninterrupted toward mid-2027 exit."
+    },
     {
       "issuer_id": "airbaltic",
       "section": "Restructuring & Financials",
@@ -252,7 +267,20 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
-      "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,
       "spread_bp": null,

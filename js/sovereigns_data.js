@@ -26012,7 +26012,7 @@ window.SOVEREIGNS = [
    "gross_reserves_usd_bn": "IMF International Liquidity 30-Nov-26 | Gross official reserves incl. gold at national valuation, end-month (auto-filled; a run's sourced point replaces it unless older)",
    "import_cover_months": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "policy_rate_pct": "BIS 07-Dec-26 | BIS WS_CBPOL monthly series (auto-filled; a run's sourced point replaces it)",
+   "policy_rate_pct": "Czech National Bank MPC (17-Dec-26) 17-Dec-26",
    "cpi_latest_yoy_pct": "IMF CPI database 07-Dec-26 | IMF CPI database, all items, y/y % change, monthly (auto-filled; a run's sourced point replaces it unless older)",
    "current_account_4q_usd_bn": "IMF BOP 30-Nov-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 30-Nov-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
@@ -28934,7 +28934,7 @@ window.SOVEREIGNS = [
    "gross_reserves_usd_bn": "2026-10",
    "import_cover_months": "2025",
    "fdi_net_pct_gdp": "2025",
-   "policy_rate_pct": "2026-11",
+   "policy_rate_pct": "17-Dec-26 (2W repo 4.00% unanimous hold; discount 3.00%, lombard 5.00%)",
    "cpi_latest_yoy_pct": "2026-09",
    "current_account_4q_usd_bn": "2025-Q3 to 2026-Q2",
    "reserves_net_of_drains_usd_bn": "2026-10",
@@ -28988,7 +28988,7 @@ window.SOVEREIGNS = [
   "politics": {},
   "ind": {
    "cpi_latest_yoy_pct": 12.8,
-   "policy_rate_pct": 19.0,
+   "policy_rate_pct": 20.0,
    "net_reserves_usd_bn": 57.35,
    "import_cover_months": 7.5,
    "primary_balance_pct_gdp": 4.9,
@@ -29004,13 +29004,13 @@ window.SOVEREIGNS = [
    "parallel_fx_premium_pct": 0.0,
    "current_account_4q_usd_bn": -16.76,
    "reserves_net_of_drains_usd_bn": 17.224,
-   "ex_ante_real_rate_pct": 6.2,
+   "ex_ante_real_rate_pct": 7.2,
    "reserves_12m_pct": 16.2,
    "ctot_12m_pct": -0.7
   },
   "src": {
    "cpi_latest_yoy_pct": "CAPMAS via Arab Finance (press) Oct-26",
-   "policy_rate_pct": "Central Bank of Egypt MPC via press (BNOK24) 24-Sep-26",
+   "policy_rate_pct": "Central Bank of Egypt MPC (17-Dec-26) 17-Dec-26",
    "net_reserves_usd_bn": "Central Bank of Egypt (07-Oct-26) 07-Oct-26 | CBE-reported net international reserves; definition not stated and not reconciled with IMF gross $54.4B (Aug-26) or S&P $54.5B (Sep-26)",
    "import_cover_months": "Central Bank of Egypt (07-Oct-26) 07-Oct-26",
    "primary_balance_pct_gdp": "Moody's and S&P via press (MoF budgeted 4.0%) Oct-26",
@@ -29031,7 +29031,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 6.2,
+   "ex_ante_real_rate_pct": 7.2,
    "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
    "reserves_12m_pct": 16.2,
    "reserves_12m_pct_note": "gross reserves incl. gold, 2025-08 to 2026-08 (IMF International Liquidity)",
@@ -31480,7 +31480,7 @@ window.SOVEREIGNS = [
   },
   "asof_ind": {
    "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "24-Sep-26 (overnight deposit rate; lending rate 20.00%)",
+   "policy_rate_pct": "17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold)",
    "net_reserves_usd_bn": "Sep-26",
    "import_cover_months": "Sep-26 (reported as over 7.5 months)",
    "primary_balance_pct_gdp": "FY25/26",
@@ -31547,19 +31547,19 @@ window.SOVEREIGNS = [
   "commodity": "Artisanal gold purchases by the NBE (above USD 2.5bn annualised) support reserves; imported fuel and fertiliser prices drive inflation and the balance of payments; agriculture is the main output sector",
   "ratings": {
    "fitch": {
-    "rating": "RD (New $880m Jul-29 bond assigned B-(EXP))",
-    "outlook": "Pending Dec 11-18 exchange settlement",
-    "date": "11-Dec-26"
+    "rating": "B- (new $880m Jul-29 notes; exiting RD upon 18-Dec settlement)",
+    "outlook": "Stable / Post-Default Exit",
+    "date": "18-Dec-26"
    },
    "sp": {
-    "rating": "SD",
-    "outlook": null,
-    "date": "20-Dec-23"
+    "rating": "CCC+",
+    "outlook": "Stable (post-restructuring)",
+    "date": "18-Dec-26"
    },
    "moodys": {
-    "rating": "Caa3 (On review for upgrade; new bond (P)Caa1)",
-    "outlook": "Review for Upgrade",
-    "date": "01-Dec-26"
+    "rating": "Caa1 (upgraded 2 notches from Caa3)",
+    "outlook": "Positive",
+    "date": "16-Dec-26"
    }
   },
   "imf": {
@@ -31588,7 +31588,7 @@ window.SOVEREIGNS = [
    "nominal_gdp_usd_bn": 121.527,
    "cpi_latest_yoy_pct": 13.4,
    "revenue_pct_gdp": 7.0,
-   "eurobonds_outstanding_usd_bn": 1.0,
+   "eurobonds_outstanding_usd_bn": 0.88,
    "next_eurobond_maturity": "15-Jul-29",
    "current_account_4q_usd_bn": -3.79,
    "reserves_12m_pct": 86.6,
@@ -31605,8 +31605,8 @@ window.SOVEREIGNS = [
    "nominal_gdp_usd_bn": "IMF WEO 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "cpi_latest_yoy_pct": "StatEt 31-May-26",
    "revenue_pct_gdp": "IMF (tax revenue only, approx.) 15-Jul-26",
-   "eurobonds_outstanding_usd_bn": "MoFED 29-Jun-26",
-   "next_eurobond_maturity": "MoFED 29-Jun-26",
+   "eurobonds_outstanding_usd_bn": "Ethiopia MoF / Fitch / Moody's (16\u201318 Dec-26) 18-Dec-26",
+   "next_eurobond_maturity": "Ethiopia MoF (14\u201318 Dec-26) 18-Dec-26",
    "current_account_4q_usd_bn": "IMF BOP 30-Nov-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_12m_pct": "derived from the inputs above (gross reserves incl. gold, 2023-12 to 2024-12 (IMF International Liquidity))",
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
@@ -33228,8 +33228,8 @@ window.SOVEREIGNS = [
    "nominal_gdp_usd_bn": "2026E",
    "cpi_latest_yoy_pct": "May-26",
    "revenue_pct_gdp": "FY26",
-   "eurobonds_outstanding_usd_bn": "Jun-26 (defaulted 6.625% due 11-Dec-24, XS1151974877; agreement in principle to exchange into USD 880m)",
-   "next_eurobond_maturity": "29-Jun-26",
+   "eurobonds_outstanding_usd_bn": "18-Dec-26 (new 6.15% amortising notes due 15-Jul-29 post 98.46% exchange settlement)",
+   "next_eurobond_maturity": "18-Dec-26",
    "current_account_4q_usd_bn": "2024-Q1 to 2024-Q4",
    "reserves_12m_pct": "derived",
    "ctot_12m_pct": "derived"

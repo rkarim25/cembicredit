@@ -4,7 +4,7 @@ _Page created 16-Dec-26 from `database/issuers/kib_kuwait.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A Stable (Fitch).
 

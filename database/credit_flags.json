@@ -1,10 +1,10 @@
 {
-  "generated_at": "17-Dec-26",
+  "generated_at": "18-Dec-26",
   "summary": {
-    "improving": 163,
-    "deteriorating": 76,
-    "watch": 25,
-    "total_flagged": 264
+    "improving": 165,
+    "deteriorating": 78,
+    "watch": 26,
+    "total_flagged": 269
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -330,7 +330,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -100,
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -684,7 +684,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81cd-9ce6-ef98b66ed468",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -738,7 +738,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-812f-92cf-d1de337a6804",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -778,6 +778,60 @@
           "period": "9M26",
           "source": "CTP Q3-26 Results (EUR 9,609.2m gross debt at 30-Sep-26, converted at 1.08 USD/EUR; EUR 275m Sep-26 bond repaid; next bond maturity EUR 500m Feb-27).",
           "explanation": "Scheduled 2026-2027 maturities total USD 622.0m versus USD 404.5m cash at 9M26, leaving a USD 217.5m refinancing gap."
+        }
+      ]
+    },
+    "gtc": {
+      "id": "gtc",
+      "name": "Globe Trade Centre S.A. (GTC)",
+      "ticker": "GTC",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 15.37,
+          "period": "2025A",
+          "source": "Globe Trade Centre S.A. FY2025 Audited Annual Results (29-Apr-26, EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 15.37x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.15,
+          "period": "2025A",
+          "source": "Globe Trade Centre S.A. FY2025 Audited Annual Results (29-Apr-26, EUR m)",
+          "explanation": "Net leverage expanded by +1.15x from 14.22x (2024A) to 15.37x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 102.8,
+          "period": "9M26",
+          "source": "GTC Q3/9M 2026 Report (EUR 1,594.6m total debt at 30-Sep-26 at 1.08 USD/EUR: EUR 184.1m current incl. Polish debt repaid in Nov-26 FOC sale + EUR 1,410.5m LT; WA maturity 4.2y).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 198.8m versus USD 96.0m cash at 9M26, leaving a USD 102.8m refinancing gap."
         }
       ]
     },
@@ -1818,7 +1872,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81f1-9032-e88580bbee37",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -50,
@@ -3073,6 +3127,60 @@
         }
       ]
     },
+    "nbf": {
+      "id": "nbf",
+      "name": "National Bank of Fujairah PJSC (NBF)",
+      "ticker": "NBF",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.39,
+          "period": "9M26",
+          "source": "NBF PwC-Reviewed 9M 2026 FS (28-Oct-26) & Basel Pillar 3 Q3-26 (AED m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.39% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 1.51,
+          "period": "9M26",
+          "source": "NBF PwC-Reviewed 9M 2026 FS (28-Oct-26) & Basel Pillar 3 Q3-26 (AED m)",
+          "explanation": "CET1 ratio strengthened by +1.51pp from 14.88% (2025A) to 16.39% (9M26)."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-18)",
+          "explanation": "National Bank of Fujairah (Moody's Baa1 / S&P BBB+ Stable; ~49.7% Government of Fujairah & ICD Dubai ownership) is a specialized UAE corporate, trade-finance, and precious-metals bank with AED 71.1bn assets. Record 9M26 PAT topped AED 1.04bn (+10.5% YoY) with"
+        }
+      ]
+    },
     "pearl": {
       "id": "pearl",
       "name": "Pearl Petroleum",
@@ -3340,6 +3448,48 @@
           "period": "9M26",
           "source": "ADES Holding 9M26 Release (Cash SAR 2,024m / ~$540m on balance sheet)",
           "explanation": "Verified undrawn committed credit facility headroom of USD 540.0m (ADES Syndicated RCF & Acquisition Facilities) reinforces near-term liquidity."
+        }
+      ]
+    },
+    "agrobank_uzb": {
+      "id": "agrobank_uzb",
+      "name": "JSCB Agrobank (Uzbekistan)",
+      "ticker": "AGROUZ",
+      "sector": "Banks",
+      "region": "CIS",
+      "country": "Uzbekistan",
+      "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 14.7,
+          "period": "2025A",
+          "source": "JSCB Agrobank FY2025 IFRS FS & Fitch / Moody's Reviews (UZS bn)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 14.70% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-18)",
+          "explanation": "Agency rating (BB Positive (Fitch) / Ba3 (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -4030,6 +4180,60 @@
           "period": "H127",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Airtel Africa (FTSE 100, Bharti Airtel backed) operates across 14 African countries with 60.9m Airtel Money users. Following Nigerian Naira stabilization and tariff hikes, FY26 EBITDA jumped +37.2% to $3.16bn and H1 FY27 (Sep-26) reached $3.82bn revenue at a 5"
+        }
+      ]
+    },
+    "akropolis": {
+      "id": "akropolis",
+      "name": "Akropolis Group, UAB",
+      "ticker": "AKROPO",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 2.65,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Net leverage expanded by +2.65x from 2.72x (2024A) to 5.37x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.37,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 5.37x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 54.9,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Generated EUR 54.9m of positive free cash flow in 2025A (56% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -4836,7 +5040,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81fb-a2c9-f2fa5fa086f9",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -9829,7 +10033,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "Q126",
+          "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "OMV Petrom is Romania's largest integrated oil, gas, and power company (51.2% owned by OMV AG, 20.7% Romanian State). Generates ~RON 6.5bn+ annual EBITDA with minimal financial debt (14% group leverage ratio) while advancing the strategic Neptun Deep offshore"
         }
@@ -10168,6 +10372,48 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-25)",
           "explanation": "MHP scaled H126 revenue 32% YoY to $2.16bn via UVESA Spain integration ($738m EU revenue) and kept pro forma net leverage at 2.8x (inside 3.0x Eurobond incurrence covenant) with $348m cash, though FX losses (-$85m) and war operating risks weigh ahead of maturi"
+        }
+      ]
+    },
+    "gfh": {
+      "id": "gfh",
+      "name": "GFH Financial Group B.S.C. (GFH Bank)",
+      "ticker": "GFH",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -2.25,
+          "period": "2025A",
+          "source": "GFH Financial Group B.S.C. KPMG-Audited FY2025 Consolidated FS (11-Feb-26, USD m)",
+          "explanation": "NPL ratio improved by 2.25pp from 7.24% (2024A) to 4.99% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -2.29,
+          "period": "9M26",
+          "source": "GFH Bank B.S.C. KPMG-Reviewed 9M 2026 FS & CBB RegCap Q3-26 Disclosure (11-Nov-26, USD m)",
+          "explanation": "CET1 ratio declined by -2.29pp from 15.87% (2025A) to 13.58% (9M26)."
         }
       ]
     },
@@ -10780,7 +11026,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10924,7 +11170,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10988,7 +11234,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -100,
@@ -11002,7 +11248,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11342,7 +11588,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81cd-9ce6-ef98b66ed468",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -11396,7 +11642,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-812f-92cf-d1de337a6804",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -11436,6 +11682,60 @@
           "period": "9M26",
           "source": "CTP Q3-26 Results (EUR 9,609.2m gross debt at 30-Sep-26, converted at 1.08 USD/EUR; EUR 275m Sep-26 bond repaid; next bond maturity EUR 500m Feb-27).",
           "explanation": "Scheduled 2026-2027 maturities total USD 622.0m versus USD 404.5m cash at 9M26, leaving a USD 217.5m refinancing gap."
+        }
+      ]
+    },
+    {
+      "id": "gtc",
+      "name": "Globe Trade Centre S.A. (GTC)",
+      "ticker": "GTC",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Poland",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 15.37,
+          "period": "2025A",
+          "source": "Globe Trade Centre S.A. FY2025 Audited Annual Results (29-Apr-26, EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 15.37x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.15,
+          "period": "2025A",
+          "source": "Globe Trade Centre S.A. FY2025 Audited Annual Results (29-Apr-26, EUR m)",
+          "explanation": "Net leverage expanded by +1.15x from 14.22x (2024A) to 15.37x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 102.8,
+          "period": "9M26",
+          "source": "GTC Q3/9M 2026 Report (EUR 1,594.6m total debt at 30-Sep-26 at 1.08 USD/EUR: EUR 184.1m current incl. Polish debt repaid in Nov-26 FOC sale + EUR 1,410.5m LT; WA maturity 4.2y).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 198.8m versus USD 96.0m cash at 9M26, leaving a USD 102.8m refinancing gap."
         }
       ]
     },
@@ -12476,7 +12776,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81f1-9032-e88580bbee37",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -50,
@@ -13732,6 +14032,60 @@
       ]
     },
     {
+      "id": "nbf",
+      "name": "National Bank of Fujairah PJSC (NBF)",
+      "ticker": "NBF",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 35,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.39,
+          "period": "9M26",
+          "source": "NBF PwC-Reviewed 9M 2026 FS (28-Oct-26) & Basel Pillar 3 Q3-26 (AED m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.39% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 1.51,
+          "period": "9M26",
+          "source": "NBF PwC-Reviewed 9M 2026 FS (28-Oct-26) & Basel Pillar 3 Q3-26 (AED m)",
+          "explanation": "CET1 ratio strengthened by +1.51pp from 14.88% (2025A) to 16.39% (9M26)."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-18)",
+          "explanation": "National Bank of Fujairah (Moody's Baa1 / S&P BBB+ Stable; ~49.7% Government of Fujairah & ICD Dubai ownership) is a specialized UAE corporate, trade-finance, and precious-metals bank with AED 71.1bn assets. Record 9M26 PAT topped AED 1.04bn (+10.5% YoY) with"
+        }
+      ]
+    },
+    {
       "id": "pearl",
       "name": "Pearl Petroleum",
       "ticker": "PEARL",
@@ -13998,6 +14352,48 @@
           "period": "9M26",
           "source": "ADES Holding 9M26 Release (Cash SAR 2,024m / ~$540m on balance sheet)",
           "explanation": "Verified undrawn committed credit facility headroom of USD 540.0m (ADES Syndicated RCF & Acquisition Facilities) reinforces near-term liquidity."
+        }
+      ]
+    },
+    {
+      "id": "agrobank_uzb",
+      "name": "JSCB Agrobank (Uzbekistan)",
+      "ticker": "AGROUZ",
+      "sector": "Banks",
+      "region": "CIS",
+      "country": "Uzbekistan",
+      "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 14.7,
+          "period": "2025A",
+          "source": "JSCB Agrobank FY2025 IFRS FS & Fitch / Moody's Reviews (UZS bn)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 14.70% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-18)",
+          "explanation": "Agency rating (BB Positive (Fitch) / Ba3 (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -14688,6 +15084,60 @@
           "period": "H127",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "Airtel Africa (FTSE 100, Bharti Airtel backed) operates across 14 African countries with 60.9m Airtel Money users. Following Nigerian Naira stabilization and tariff hikes, FY26 EBITDA jumped +37.2% to $3.16bn and H1 FY27 (Sep-26) reached $3.82bn revenue at a 5"
+        }
+      ]
+    },
+    {
+      "id": "akropolis",
+      "name": "Akropolis Group, UAB",
+      "ticker": "AKROPO",
+      "sector": "Real Estate",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 2.65,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Net leverage expanded by +2.65x from 2.72x (2024A) to 5.37x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 5.37,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Reported 2025A net leverage stands at 5.37x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 54.9,
+          "period": "2025A",
+          "source": "Akropolis Group, UAB FY2025 PwC-Audited Consolidated FS (07-Apr-26, EUR m)",
+          "explanation": "Generated EUR 54.9m of positive free cash flow in 2025A (56% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -15494,7 +15944,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4391d0ad-68c6-81fb-a2c9-f2fa5fa086f9",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -20487,7 +20937,7 @@
           "title": "Desk Stance: Overweight Fundamental Conviction",
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
-          "period": "Q126",
+          "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "OMV Petrom is Romania's largest integrated oil, gas, and power company (51.2% owned by OMV AG, 20.7% Romanian State). Generates ~RON 6.5bn+ annual EBITDA with minimal financial debt (14% group leverage ratio) while advancing the strategic Neptun Deep offshore"
         }
@@ -20826,6 +21276,48 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-25)",
           "explanation": "MHP scaled H126 revenue 32% YoY to $2.16bn via UVESA Spain integration ($738m EU revenue) and kept pro forma net leverage at 2.8x (inside 3.0x Eurobond incurrence covenant) with $348m cash, though FX losses (-$85m) and war operating risks weigh ahead of maturi"
+        }
+      ]
+    },
+    {
+      "id": "gfh",
+      "name": "GFH Financial Group B.S.C. (GFH Bank)",
+      "ticker": "GFH",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Bahrain",
+      "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -2.25,
+          "period": "2025A",
+          "source": "GFH Financial Group B.S.C. KPMG-Audited FY2025 Consolidated FS (11-Feb-26, USD m)",
+          "explanation": "NPL ratio improved by 2.25pp from 7.24% (2024A) to 4.99% (2025A)."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -2.29,
+          "period": "9M26",
+          "source": "GFH Bank B.S.C. KPMG-Reviewed 9M 2026 FS & CBB RegCap Q3-26 Disclosure (11-Nov-26, USD m)",
+          "explanation": "CET1 ratio declined by -2.29pp from 15.87% (2025A) to 13.58% (9M26)."
         }
       ]
     },

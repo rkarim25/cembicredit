@@ -242,3 +242,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 08-Jul-30: Hikma Pharmaceuticals (Hikma Finance USA LLC) $500m 5.125% Guaranteed Notes (XS3066661185) maturity (Hikma AR25, Feb-26)
 - 13-Nov-30: Latvenergo EUR 400m European Green Bond (XS3227294132) maturity (Latvenergo / Nasdaq Baltic, Nov-25)
 - 18-Nov-30: AviLease Capital Ltd $850m 4.750% Senior Unsecured Notes (XS3227332080) maturity (AviLease FY25 RNS Note 14)
+- 17-Dec-26: airBaltic (AIRBAL) SDNY Ch.11 Case 26-12188 Judge Beckerman entered final DIP/priming order unlocking €125m Tranche 2 DIP (€350m total framework / €175m EC-approved Latvian state guarantee), overcoming 2029 bondholder priming objections (SDNY / ch-aviation, Dec-26)
+- 17-Dec-26: CNB (Czech Republic) unanimously held 2W repo rate at 4.00%; Central Bank of Egypt (CBE) held overnight deposit/lending at 20.00%/21.00%; ECB hiked +25bps (deposit 2.75% eff. 23-Dec-26); BoE held 5-4 at 4.00% (CNB / CBE / ECB / BoE, Dec-26)
+- 17-Dec-26: Aragvi / Trans-Oil (ARAGVI) negotiated 6M extension & modification of Borrowing Base export finance facility for TOI Commodities SA ahead of 18-Dec rolling 3M cash flow forecast delivery; Braskem (BRASKEM) secured 180-day São Paulo bankruptcy court stay extension on $10.9bn restructuring (Mold-Street / El-Fondo, Dec-26)
+- 18-Dec-26: Ethiopia $1.0bn Eurobond exchange settled into $880m 6.15% amortising notes due 15-Jul-29 (98.46% vote); Moody's upgraded to Caa1 Positive (16-Dec), Fitch B- / RD exit upon settlement, S&P CCC+ (MoFED / Fitch / Moody's, Dec-26)

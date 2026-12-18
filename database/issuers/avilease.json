@@ -16,10 +16,10 @@
     "model_file": "AviLease_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-81cd-9ce6-ef98b66ed468",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AviLease_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-18",
     "model_type": "corp",
     "financials_currency": "USD",
-    "provenance": "financials built 17-Dec-26 from AviLease Audited Consolidated FS for FY2025 (LSE RNS 8876V, 09-Mar-26) & Fitch/Moody's bond filings (USD m); quotes await [BBG]",
+    "provenance": "financials updated 18-Dec-26 from AviLease Audited FY25 FS (LSE RNS 8876V), H126/9M26 IR Releases & Dec-26 $3bn RCF / Riyadh Air disclosures (USD m); quotes await [BBG]",
     "net_leverage_2025a": 6.54,
     "fcf_2025a": -1629.0
   },
@@ -76,6 +76,28 @@
       "equity": 3999.9,
       "observations": {
         "notes": "Audited FY25 rev $663.8m (+19.1% YoY); net op profit $304.6m + aircraft depr $251.4m = $556.0m calc EBITDA (CF op profit before WC $528.2m); gross capex $1,956.9m ($1,698.3m aircraft + $258.3m PDP + $0.3m PPE, offset by $529.5m aircraft sale proceeds -> net investing -$1,402.3m); net loans $4,607.2m ($4,643.8m face), Note 28 Net Debt/Equity 0.91x."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "AviLease H1 2026 Financial Results Release (27-Jul-26, avilease.com)",
+      "revenue": 391.0,
+      "assets": 9400.0,
+      "observations": {
+        "notes": "H126 total revenue $391m (+24% YoY); 199 owned/managed aircraft leased to 51 airlines across 31 countries with $9.4bn asset value and 100% utilization; closed $650m 5.50% Jun-31 notes."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "AviLease Q3/9M 2026 Financial Results Release (28-Oct-26, avilease.com)",
+      "revenue": 591.0,
+      "assets": 9500.0,
+      "observations": {
+        "notes": "9M26 total revenue $591m (+21% YoY); portfolio scaled to 202 owned/managed aircraft ($9.5bn asset value, 54 airlines, 34 countries) at 100% utilization; unsecured RCF expanded to $3.0bn in Dec-26; first A321neo delivered to Riyadh Air on 11-Dec-26."
       }
     }
   ],
@@ -139,7 +161,7 @@
     "covenants": [
       {
         "covenant": "Net Debt / Equity (Excl. Cash Flow Hedge Reserve)",
-        "limit": "Bank facility covenant (<1.5x–2.0x IG threshold)",
+        "limit": "Bank facility covenant (<1.5x\u20132.0x IG threshold)",
         "actual": "0.91x (31-Dec-25)",
         "headroom": "Substantial cushion (equity $4.07bn ex-hedge reserve)"
       },
@@ -153,13 +175,13 @@
   },
   "rcf_facility_liquidity": {
     "facility_name": "Unsecured Syndicated Revolving Credit Facilities & Cash",
-    "total_committed_capacity_usd_m": 1800.0,
+    "total_committed_capacity_usd_m": 3000.0,
     "drawn_amount_usd_m": null,
     "undrawn_available_usd_m": 1350.0,
     "cash_and_equivalents_usd_m": 952.4,
     "total_liquidity_usd_m": 2302.4,
     "maturity_date": "2029-12-31",
-    "notes": "Per FY25 FS Note 14: Unsecured RCF aggregate borrowing capacity expanded to ~$1.8bn at YE25 (from $750m at YE24), supplemented by $952.4m cash and mid-2026 $650m 2031 bond proceeds."
+    "notes": "Expanded unsecured revolving credit facility to $3.0bn in December 2026 alongside $952.4m YE25 cash and $1.5bn GMTN issuance."
   },
   "recovery_analysis": {
     "distressed_floor_px": 85.0,
@@ -182,7 +204,7 @@
     },
     "positives": [
       "100% Public Investment Fund (PIF) ownership with $3.93bn paid-in share capital anchoring Baa2 (Moody's) / BBB (Fitch) ratings.",
-      "Conservative 0.91x Net Debt/Equity at YE25 vs global investment-grade aircraft lessors (2.0x–3.0x), leaving ample balance sheet headroom.",
+      "Conservative 0.91x Net Debt/Equity at YE25 vs global investment-grade aircraft lessors (2.0x\u20133.0x), leaving ample balance sheet headroom.",
       "100% unsecured debt structure following Nov-25 $850m 2030 and mid-26 $650m 2031 GMTN issuances, preserving full fleet unencumberment.",
       "100% fleet utilization across young, fuel-efficient Airbus/Boeing narrowbody/widebody fleet with $1.8bn RCF + $952m cash."
     ],
@@ -193,6 +215,7 @@
     ],
     "background": "Aircraft Leasing Company (AviLease) is a PIF-owned global aircraft lessor headquartered in Riyadh managing 202 owned and managed aircraft ($9.26bn total assets at YE25) with direct OEM orderbooks.",
     "recent_drivers": [
+      "14-Dec-26 Riyadh Air & RCF Expansion: Delivered first of four Airbus A321neo leases to Riyadh Air (11-Dec-26) and expanded unsecured RCF to $3.0bn after 9M26 revenue climbed +21% YoY to $591m (202 aircraft, 100% utilization).",
       "FY25 Audited Results (09-Mar-26 RNS): Revenue $663.8m (+19.1% YoY), Net Op Profit $304.6m (+29.0%), Calc EBITDA $556.0m, Net Profit $108.4m (+77.7%).",
       "Mid-2026 Senior Unsecured Follow-On: Issued $650m 5.500% Notes due Jun 2031 (XS3424466806) to diversify bank debt and prefund deliveries.",
       "Nov-25 Debut Eurobond: Issued $850m 4.750% Senior Unsecured Notes due Nov 2030 (XS3227332080) after securing Baa2/BBB ratings."
@@ -201,7 +224,7 @@
       {
         "date": "2027-03-10",
         "event": "FY 2026 Audited Annual Financial Report (LSE RNS)",
-        "impact": "Confirms 2026 fleet deliveries, Net Debt/Equity trajectory vs 1.0x–1.5x comfort zone, and RCF term-out."
+        "impact": "Confirms 2026 fleet deliveries, Net Debt/Equity trajectory vs 1.0x\u20131.5x comfort zone, and RCF term-out."
       },
       {
         "date": "2027-06-30",
@@ -211,9 +234,9 @@
     ],
     "management_questions": [
       {
-        "question": "Provide updated 2026–2028 committed OEM aircraft capex and expected aircraft disposal proceeds.",
+        "question": "Provide updated 2026\u20132028 committed OEM aircraft capex and expected aircraft disposal proceeds.",
         "focus_area": "Capex & FCF",
-        "relevance": "Quantifies annual external funding needs ahead of 2028–2029 bank maturities."
+        "relevance": "Quantifies annual external funding needs ahead of 2028\u20132029 bank maturities."
       },
       {
         "question": "Clarify target steady-state Net Debt/Equity ceiling under Moody's Baa2 and Fitch BBB rating thresholds.",
@@ -230,7 +253,7 @@
   "management_guidance_tracker": [
     {
       "guidance_metric": "Net Debt / Equity",
-      "management_target": "Prudent IG cushion (YE25 actual 0.91x vs ~1.0x–1.5x lessor threshold)",
+      "management_target": "Prudent IG cushion (YE25 actual 0.91x vs ~1.0x\u20131.5x lessor threshold)",
       "current_runrate": "0.91x at 31-Dec-25 (up from 0.66x at 31-Dec-24)",
       "tracking_status": "On Track",
       "variance_analysis": "Backed by $4.0bn PIF equity and $548.7m OCF alongside active asset recycling ($529.5m FY25 disposals).",
@@ -245,14 +268,28 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-18",
+      "title": "9M26 Revenue ($591m), $3bn RCF Expansion & Riyadh Air A321neo Lease",
+      "source": "AviLease IR Releases (Oct\u2013Dec 2026)",
+      "status": "Active",
+      "summary": "Added H126 ($391m rev, +24% YoY) and 9M26 ($591m rev, +21% YoY; 202 aircraft / $9.5bn assets, 100% utilization) periods, Dec-26 $3.0bn unsecured RCF expansion, and 14-Dec Riyadh Air first A321neo delivery."
+    },
+    {
       "date": "2026-12-17",
-      "title": "Initial Institutional Coverage — AviLease (Baa2 / BBB)",
+      "title": "Initial Institutional Coverage \u2014 AviLease (Baa2 / BBB)",
       "source": "AviLease FY2025 Audited Consolidated FS (LSE RNS 8876V)",
       "status": "Active",
-      "summary": "Built 2024A–2025A USD model directly from LSE RNS audited FS ($663.8m rev, $556.0m calc EBITDA, $4,607.2m net borrowings, $952.4m cash, 0.91x Net Debt/Equity) plus $1.5bn USD 2030–2031 Eurobond curve."
+      "summary": "Built 2024A\u20132025A USD model directly from LSE RNS audited FS ($663.8m rev, $556.0m calc EBITDA, $4,607.2m net borrowings, $952.4m cash, 0.91x Net Debt/Equity) plus $1.5bn USD 2030\u20132031 Eurobond curve."
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "avilease",
+      "section": "Operations & Liquidity",
+      "date": "2026-12-18",
+      "source": "AviLease IR (Dec-26)",
+      "note": "9M26 revenue $591m (+21% YoY, 202 aircraft, 100% util); Dec-26 expanded unsecured RCF to $3.0bn and delivered first A321neo to Riyadh Air."
+    },
     {
       "issuer_id": "avilease",
       "section": "Financials & Capital Structure",
@@ -266,6 +303,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.51,
+      "ebitda": 468.3,
+      "fcf": -832.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

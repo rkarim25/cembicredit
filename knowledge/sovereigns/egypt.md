@@ -4,13 +4,13 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 17-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 18-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 12.8 % | Sep-26 | CAPMAS via Arab Finance (press) |
-| Policy rate | 19 % | 24-Sep-26 (overnight deposit rate; lending rate 20.00%) | Central Bank of Egypt MPC via press (BNOK24) |
-| Real policy rate | 6.2 % | derived |  |
+| Policy rate | 20 % | 17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold) | Central Bank of Egypt MPC (17-Dec-26) |
+| Real policy rate | 7.2 % | derived |  |
 | Gross reserves | 54.43 USD bn | Aug-26 | IMF International Liquidity |
 | Reserves, 12m change | 16.2 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
 | Reserves net of 1y drains | 17.22 USD bn | 2026-05 | IMF reserve template |
@@ -156,3 +156,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 ### 12-Dec-26 (CEMBI credit & macro desk update)
 - [IMF] IMF Executive Board completed the 8th and final EFF review and 3rd and final RSF review, unlocking ~$2.3bn ($1.5bn EFF + $0.8bn RSF; ~$9.5bn total over 4 years); President al-Sisi indicated Egypt will not seek a follow-on IMF loan (Forbes Middle East / Egypt Today / Daily News Egypt, Dec-26).
 - [Monetary] Nov-26 CPI decelerated to 14.3% y/y; IMF noted 5.1% GDP growth in FY2025/26 while urging faster state divestment and debt reduction (Egypt Today, Dec-26).
+
+### 18-Dec-26 (CEMBI credit & macro desk update)
+- [Monetary] At its final 2026 MPC meeting on 17-Dec-26, the Central Bank of Egypt (CBE) held key policy rates unchanged (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50%), pausing after October's 100bps hike (CBE / Arab Finance / Egypt Independent, 17-Dec-26).

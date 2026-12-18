@@ -60,10 +60,9 @@
     },
     "policy_rate_pct": {
       "value": 4.0,
-      "period": "2026-11",
-      "source": "BIS",
-      "asof": "07-Dec-26",
-      "definition": "BIS WS_CBPOL monthly series (auto-filled; a run's sourced point replaces it)"
+      "period": "17-Dec-26 (2W repo 4.00% unanimous hold; discount 3.00%, lombard 5.00%)",
+      "source": "Czech National Bank MPC (17-Dec-26)",
+      "asof": "17-Dec-26"
     },
     "cpi_latest_yoy_pct": {
       "value": 2.5127,

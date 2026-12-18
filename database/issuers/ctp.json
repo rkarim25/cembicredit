@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
     "tier": "Investment Grade",
-    "benchmark_bond": "CTPNV 3.375% Jul 2030 Green (€500m, XS3261863412) & 3.625% 2032 Green (€600m, XS3202199066)",
+    "benchmark_bond": "CTPNV 3.375% Jul 2030 Green (\u20ac500m, XS3261863412) & 3.625% 2032 Green (\u20ac600m, XS3202199066)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -192,7 +192,7 @@
     "covenants": [
       {
         "covenant": "Loan-to-Value (LTV)",
-        "limit": "<= 60.0% (Internal target 40%–45%)",
+        "limit": "<= 60.0% (Internal target 40%\u201345%)",
         "actual": "46.6% (30-Sep-26)",
         "headroom": "13.4 percentage points below covenant"
       },
@@ -237,7 +237,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "CTP N.V. (Moody's Baa2 / S&P BBB Stable) is Europe's largest listed industrial/logistics landlord (15.1m sqm GLA across 12 CEE/European countries, 93% occupancy, 4.8% LFL rental growth). 9M26 NRI climbed +12.8% YoY to EUR 619.0m while liquidity stands at EUR 2.1bn. Watch elevated 9.5x Net Debt/EBITDA (close to 10x ceiling) and 46.6% LTV above the 40–45% target range due to heavy development capex."
+      "summary": "CTP N.V. (Moody's Baa2 / S&P BBB Stable) is Europe's largest listed industrial/logistics landlord (15.1m sqm GLA across 12 CEE/European countries, 93% occupancy, 4.8% LFL rental growth). 9M26 NRI climbed +12.8% YoY to EUR 619.0m while liquidity stands at EUR 2.1bn. Watch elevated 9.5x Net Debt/EBITDA (close to 10x ceiling) and 46.6% LTV above the 40\u201345% target range due to heavy development capex."
     },
     "positives": [
       "Market-leading CEE industrial/logistics platform (15.1m sqm standing GLA, 90% client retention, 6.3y WAULT, 98% NRI margin).",
@@ -245,7 +245,7 @@
       "EUR 2.1bn liquidity (EUR 404.5m cash + ~EUR 1.7bn RCF) easily covers zero remaining 2026 maturities and the EUR 500m Feb-27 bond."
     ],
     "negatives": [
-      "LTV at 46.6% (30-Sep-26) sits above management's 40%–45% medium-term target following Italy expansion and ongoing development spend.",
+      "LTV at 46.6% (30-Sep-26) sits above management's 40%\u201345% medium-term target following Italy expansion and ongoing development spend.",
       "Normalised Net Debt/EBITDA crept up to 9.5x (vs 9.1x YE24), leaving modest 0.5x cushion to the <10.0x internal ceiling.",
       "Negative post-development FCF (-EUR 583.7m in 9M26) requires continuous capex discipline or equity/asset recycling to prevent LTV drift."
     ],
@@ -274,7 +274,7 @@
     ],
     "management_questions": [
       {
-        "question": "Outline the timeline and asset-recycling vs capex moderation steps to bring LTV from 46.6% back inside the 40%–45% target band.",
+        "question": "Outline the timeline and asset-recycling vs capex moderation steps to bring LTV from 46.6% back inside the 40%\u201345% target band.",
         "focus_area": "Leverage & LTV",
         "relevance": "Protects Baa2 / BBB headroom if valuation gains remain muted."
       },
@@ -293,7 +293,7 @@
   "management_guidance_tracker": [
     {
       "guidance_metric": "Normalised Net Debt / EBITDA & LTV",
-      "management_target": "Net Debt/EBITDA <10.0x; LTV 40%–45% medium-term",
+      "management_target": "Net Debt/EBITDA <10.0x; LTV 40%\u201345% medium-term",
       "current_runrate": "9.5x Net Debt/EBITDA & 46.6% LTV at 30-Sep-26",
       "tracking_status": "Watch",
       "variance_analysis": "Net Debt/EBITDA inside <10x cap, though LTV remains 160bps above 45% upper bound due to development spend.",
@@ -309,10 +309,10 @@
   "historical_notes": [
     {
       "date": "2026-12-17",
-      "title": "Initial Institutional Coverage — CTP N.V. (Baa2 / BBB)",
+      "title": "Initial Institutional Coverage \u2014 CTP N.V. (Baa2 / BBB)",
       "source": "CTP N.V. FY-2025 & Q3-2026 Financial Results PDFs",
       "status": "Active",
-      "summary": "Built 2024A–9M26 EUR model directly from CTP primary IFRS statements (9M26 rev EUR 780.1m, GRI EUR 632.0m, cash EUR 404.5m, gross debt EUR 9,609.2m, LTV 46.6%, 9.5x Net Debt/EBITDA)."
+      "summary": "Built 2024A\u20139M26 EUR model directly from CTP primary IFRS statements (9M26 rev EUR 780.1m, GRI EUR 632.0m, cash EUR 404.5m, gross debt EUR 9,609.2m, LTV 46.6%, 9.5x Net Debt/EBITDA)."
     }
   ],
   "annotations": [
@@ -329,6 +329,19 @@
       "date": "2026-12-17",
       "period_name": "2026-12-17",
       "timestamp": "2026-12-17T06:53:20.194897",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.1,
+      "ebitda": 560.0,
+      "fcf": -1019.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
       "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
       "price": null,
       "ytm": null,

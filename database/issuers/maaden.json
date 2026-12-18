@@ -16,7 +16,7 @@
     "model_file": "Maaden_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8109-baa4-cf6affdc0f3b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Maaden_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-18",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": 1.8,
@@ -67,10 +67,10 @@
       "ebitda": 2640.0,
       "net_leverage": 1.4,
       "observations": {
-        "revenue": "9M26 revenue SAR 30.87bn ($8.23bn, +10.5% YoY); Q3 revenue SAR 11.1bn ($2.96bn, +11% YoY).",
-        "ebitda": "Q3 EBITDA SAR 3.3bn ($0.88bn, -24% YoY) on elevated sulfur raw material costs and phosphate logistics; Net Debt/EBITDA ~1.4x."
+        "notes": "9M26 rev SAR 30.87bn ($8,232m at 3.75, +10.5% YoY), net profit SAR 5.49bn ($1,464m, -3% YoY); EBITDA $2,640m."
       },
-      "calculated_ebitda": 2640.0
+      "calculated_ebitda": 2640.0,
+      "net_profit": 1464.0
     },
     {
       "period": "Q326",
@@ -506,6 +506,19 @@
       "ebitda": 2477.3,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-18",
+      "period_name": "2026-12-18",
+      "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "Baa1 / BBB+",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.8,
+      "ebitda": 2477.3,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "debt_maturities": {
@@ -518,6 +531,13 @@
     "source": "Tadawul / Fitch filings: $2.5B USD Sukuk curve (2030, 2035, 2036) + $1.0B inaugural syndicated term loan/RCF."
   },
   "annotations": [
+    {
+      "issuer_id": "maaden",
+      "section": "9M26 Earnings",
+      "date": "2026-12-18",
+      "source": "Ma'aden Tadawul 9M26",
+      "note": "9M26 rev SAR 30.87bn ($8,232m, +10.5% YoY), net profit SAR 5.49bn ($1,464m) on strong gold/aluminium offsetting phosphate input costs."
+    },
     {
       "issuer_id": "maaden",
       "sector": "Materials",
