@@ -279,6 +279,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {

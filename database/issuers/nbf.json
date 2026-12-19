@@ -219,10 +219,10 @@
   "historical_notes": [
     {
       "date": "2026-12-18",
-      "title": "Initial Institutional Coverage — National Bank of Fujairah PJSC (Baa1 / BBB+)",
+      "title": "Initial Institutional Coverage \u2014 National Bank of Fujairah PJSC (Baa1 / BBB+)",
       "source": "NBF Audited FY25 FS, PwC-Reviewed 9M26 FS & Basel Pillar 3 Q3-26 (AED m)",
       "status": "Active",
-      "summary": "Built 2024A–9M26 AED bank model (9M26 assets AED 71.14bn, loans AED 38.03bn, deposits AED 52.03bn, record 9M PAT AED 1,044.4m, CET1 16.39%, CAR 17.50%, NPL 3.93%, ELAR 30.53%)."
+      "summary": "Built 2024A\u20139M26 AED bank model (9M26 assets AED 71.14bn, loans AED 38.03bn, deposits AED 52.03bn, record 9M PAT AED 1,044.4m, CET1 16.39%, CAR 17.50%, NPL 3.93%, ELAR 30.53%)."
     }
   ],
   "annotations": [
@@ -239,6 +239,19 @@
       "date": "2026-12-18",
       "period_name": "2026-12-18",
       "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
       "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
       "price": null,
       "ytm": null,

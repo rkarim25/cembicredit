@@ -1,0 +1,329 @@
+{
+  "metadata": {
+    "id": "united_group",
+    "name": "United Group B.V.",
+    "ticker": "ADRIAB",
+    "country": "Netherlands (SEE / EU Core Ops)",
+    "region": "CEE",
+    "sector": "Technology, Media & Telecoms",
+    "type": "corp",
+    "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+    "tier": "HY",
+    "benchmark_bond": "ADRIAB 6.500% Oct 2031 (XS2919880679) / 6.375% May 2033",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "United_Group_Credit_Model.xlsx",
+    "notion_id": "43b1d0ad-68c6-8161-94f4-c3839e03490b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/United_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-19",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "financials built 19-Dec-26 from United Group Official Results Releases (FY23A, 9M25, H126, 9M26), Refinancing Disclosures & S&P Perimeter Summaries (EUR m); quotes await [BBG]",
+    "net_leverage_2025a": 4.27,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "United Group B.V. FY2023 Audited Results Release (united.group, EUR m)",
+      "revenue": 2791.0,
+      "calculated_ebitda": 988.0,
+      "reported_ebitda": 988.0,
+      "ebitda": 988.0,
+      "observations": {
+        "notes": "Audited FY23 consolidated revenue EUR 2,791m and Adjusted EBITDAaL EUR 988m (35.4% margin) prior to April-2025 EUR 1.5bn Serbia SBB divestment."
+      }
+    },
+    {
+      "period": "9M25",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "United Group B.V. 9M 2025 Official Results Release (united.group, continuing ops ex-Serbia, EUR m)",
+      "revenue": 2000.0,
+      "calculated_ebitda": 680.0,
+      "reported_ebitda": 680.0,
+      "ebitda": 680.0,
+      "net_leverage": 4.27,
+      "observations": {
+        "notes": "Continuing operations post-Serbia exit: 9M25 revenue EUR 2.00bn (+3% YoY), Adjusted EBITDAaL EUR 680m (+7% YoY; LTM Adjusted EBITDAaL EUR 909m), reported net leverage 4.27x (gross leverage 4.44x) after using EUR 375m of EUR 1.5bn Serbia divestment proceeds for partial 2027 debt paydown."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "United Group B.V. H1 2026 Official Results Release (united.group, EUR m)",
+      "revenue": 1452.6,
+      "calculated_ebitda": 487.5,
+      "reported_ebitda": 487.5,
+      "ebitda": 487.5,
+      "capex": 293.1,
+      "cash": 305.8,
+      "net_leverage": 4.59,
+      "observations": {
+        "notes": "H126 revenue EUR 1,452.6m (+5% YoY), Adjusted EBITDAaL EUR 487.5m (+9% YoY; LTM EUR 949m), ex-lease capex EUR 293.1m, cash EUR 305.8m, reported net leverage 4.59x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "United Group B.V. 9M 2026 Official Results Release (united.group, EUR m)",
+      "revenue": 2150.0,
+      "calculated_ebitda": 734.5,
+      "reported_ebitda": 734.5,
+      "ebitda": 734.5,
+      "capex": 502.3,
+      "net_debt": 4464.0,
+      "net_leverage": 4.56,
+      "observations": {
+        "notes": "9M26 revenue EUR 2,150.0m (+8% YoY; LTM EUR 2,900.0m), Adjusted EBITDAaL EUR 734.5m (+10% YoY, 34.2% margin; LTM EBITDAaL EUR 979.0m), capex ex-leases EUR 502.3m (-8% YoY, heavy Greek FTTH build easing). Reported net leverage 4.56x against LTM EBITDAaL EUR 979m implies ~EUR 4,464m net debt (S&P adjusted gross/net leverage higher incl. leases/PIK)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "ADRIAB 5.250% Senior Secured Notes due 2030",
+      "tranche_name": "Summer BidCo / United Group 5.250% Senior Secured Notes due 2030",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 650.0,
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "5.250%",
+      "maturity": "2030-02-01",
+      "maturity_date": "2030-02-01",
+      "seniority": "Senior Secured",
+      "isin": "XS2434783911",
+      "governing_law": "New York Law",
+      "observation": "Shortest bond maturity in complex after 2026/2027/2028/2029 notes were refinanced in Dec-25 and early-26."
+    },
+    {
+      "instrument": "ADRIAB 6.750% Senior Secured Notes due Feb 2031",
+      "tranche_name": "United Group B.V. 6.750% Senior Secured Notes due Feb 2031",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 700.0,
+      "amount_outstanding_usd_m": 700.0,
+      "coupon": "6.750%",
+      "maturity": "2031-02-15",
+      "maturity_date": "2031-02-15",
+      "seniority": "Senior Secured",
+      "isin": "XS2758078930",
+      "governing_law": "New York Law",
+      "observation": "Senior secured notes across EU core markets (Nova Greece, Vivacom Bulgaria, Telemach Croatia/Slovenia)."
+    },
+    {
+      "instrument": "ADRIAB 6.500% Senior Secured Notes due Oct 2031",
+      "tranche_name": "United Group B.V. 6.500% Senior Secured Notes due Oct 2031",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 750.0,
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "6.500%",
+      "maturity": "2031-10-15",
+      "maturity_date": "2031-10-15",
+      "seniority": "Senior Secured",
+      "isin": "XS2919880679",
+      "governing_law": "New York Law",
+      "observation": "Liquid benchmark 2031 EUR senior secured tranche."
+    },
+    {
+      "instrument": "ADRIAB 6.250% Senior Secured Notes due Jan 2032",
+      "tranche_name": "United Group B.V. EUR 400m 6.250% Senior Secured Notes due Jan 2032",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 432.0,
+      "amount_outstanding_usd_m": 432.0,
+      "coupon": "6.250%",
+      "maturity": "2032-01-15",
+      "maturity_date": "2032-01-15",
+      "seniority": "Senior Secured",
+      "isin": "XS3250465385",
+      "governing_law": "New York Law",
+      "observation": "Issued Dec-25 (EUR 400m at 1.08 USD/EUR) to take out 2027 notes and repay RCF."
+    },
+    {
+      "instrument": "ADRIAB Floating Rate Senior Secured Notes due Jan 2033",
+      "tranche_name": "United Group B.V. Senior Secured FRN due Jan 2033 (+ HoldCo PIYC 2031 Refinancing)",
+      "instrument_type": "Senior Secured FRN",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1620.0,
+      "amount_outstanding_usd_m": 1620.0,
+      "coupon": "EURIBOR + margin",
+      "maturity": "2033-01-15",
+      "maturity_date": "2033-01-15",
+      "seniority": "Senior Secured / HoldCo PIK",
+      "isin": "XS3274827933",
+      "governing_law": "New York Law",
+      "observation": "Part of EUR 1.5bn early-26 refinancing clearing pre-2030 maturities alongside PIYC PIK notes."
+    },
+    {
+      "instrument": "ADRIAB 6.375% Senior Secured Notes due May 2033",
+      "tranche_name": "United Group B.V. 6.375% Senior Secured Notes due May 2033",
+      "instrument_type": "Senior Secured Eurobond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 800.0,
+      "amount_outstanding_usd_m": 800.0,
+      "coupon": "6.375%",
+      "maturity": "2033-05-15",
+      "maturity_date": "2033-05-15",
+      "seniority": "Senior Secured",
+      "isin": "XS3367705640",
+      "governing_law": "New York Law",
+      "observation": "Longest-dated fixed senior secured bond; zero bond maturities before 2030."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 4952.0,
+    "total_outstanding_usd_m": 4952.0,
+    "source": "United Group 9M26 release (zero bond maturities prior to Feb-2030 following Dec-25 EUR 400m & early-26 EUR 1.5bn liability management; LTM implied net debt EUR 4.46bn ex-PIK)."
+  },
+  "covenant_analysis": {
+    "summary": "NY-law HY Senior Secured Note incurrence covenants (2.0x FCCR, 4.75x–5.00x Consolidated Net Leverage builder/incurrence baskets) paired with springing Super Senior RCF maintenance test (~5.75x–6.00x when >40% drawn). Clean maturity wall until 2030.",
+    "covenants": [
+      {
+        "covenant": "Consolidated Net Senior Secured Leverage",
+        "limit": "4.56x reported LTM EBITDAaL vs HY incurrence baskets",
+        "actual": "4.56x at 30-Sep-26 (improved from 4.59x H126)",
+        "headroom": "Refinanced to 2030-2033; zero near-term wall"
+      },
+      {
+        "covenant": "Super Senior RCF Springing Maintenance",
+        "limit": "Tested only if EUR 384.9m RCF >40% drawn",
+        "actual": "Substantial undrawn RCF capacity reported in H126/9M26",
+        "headroom": "Supported by EUR 305.8m H126 cash & LTM EBITDAaL EUR 979m"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Super Senior Revolving Credit Facility (EUR 384.9m) + Cash (EUR 305.8m)",
+    "total_committed_capacity_usd_m": 415.7,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 415.7,
+    "cash_and_equivalents_usd_m": 330.3,
+    "total_liquidity_usd_m": 746.0,
+    "maturity_date": "2029-12-31",
+    "notes": "H126 EUR 305.8m ($330.3m) cash and committed EUR 384.9m ($415.7m at 1.08 USD/EUR) RCF underpin liquidity; zero bond maturities before 2030."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": null,
+    "base_case_px": null,
+    "recovery_floor_pct": null,
+    "recovery_base_pct": null,
+    "implied_stress_ev_multiple": "6.5x LTM EBITDAaL (EU Telco Infrastructure: Nova Greece, Vivacom Bulgaria, Telemach)",
+    "restructuring_framework": "Dutch WHOA / English Scheme / NY Law Indenture",
+    "thesis": "Post-April 2025 EUR 1.5bn Serbia SBB exit, United Group operates as a focused EU-4 converged telecom and fiber challenger (Greece, Bulgaria, Croatia, Slovenia) generating LTM Adjusted EBITDAaL of EUR 979m (+10% YoY in 9M26) with moderating FTTH capex (-8% YoY in 9M26 to EUR 502m) and a cleared bond maturity wall to Feb-2030."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-19",
+    "verdict": {
+      "stance": "Marketweight / EU-Focused HY Telecom Refinancing Play (B2 / B Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "United Group successfully pivoted out of non-EU Serbia (EUR 1.5bn divestment in Apr-25) into a core EU telecom portfolio (Greece, Bulgaria, Croatia, Slovenia), growing 9M26 revenue +8% YoY to EUR 2.15bn and Adjusted EBITDAaL +10% YoY to EUR 734.5m (LTM EUR 979m) while cutting capex -8% YoY to EUR 502.3m. Liability management eliminated all bond maturities until 2030, though high S&P-adjusted gross leverage (~6.0x–6.5x incl. leases/PIK) keeps ratings firmly in single-B territory."
+    },
+    "positives": [
+      "100% EU-4 telecom portfolio post-Serbia exit: Vivacom (#1 Bulgaria convergent), Nova (#2 Greece fiber/mobile), and Telemach (Croatia/Slovenia) growing LTM EBITDAaL to EUR 979m (+10% YoY).",
+      "Clear runway: Dec-25 EUR 400m (Jan-32) and early-26 EUR 1.5bn (2031/2033) refinancings wiped out all bond maturities prior to Feb-2030.",
+      "Capex inflection: 9M26 ex-lease capex fell -8% YoY to EUR 502.3m as heavy Greek FTTH rollout moderates, narrowing FCF burn."
+    ],
+    "negatives": [
+      "Elevated adjusted leverage (~4.56x reported net debt/EBITDAaL, ~6.0x–6.5x S&P adjusted incl. leases & HoldCo PIK) restricts rating upside above B2/B.",
+      "Only partial debt reduction from EUR 1.5bn Serbia proceeds (EUR 375m applied to 2027 debt), alongside prior BC Partners / HoldCo governance noise.",
+      "Dense competitive landscape in Greek and Croatian fiber/mobile requiring sustained capital intensity and ARPU discipline."
+    ],
+    "background": "BC Partners-backed United Group B.V. (headquartered in the Netherlands) is Southeast Europe's leading alternative converged telecom and pay-TV operator across Greece (Nova), Bulgaria (Vivacom), Croatia, and Slovenia (Telemach), following the April-25 EUR 1.5bn sale of SBB Serbia and Balkan sports rights.",
+    "recent_drivers": [
+      "9M26 Results (united.group): Revenue EUR 2,150.0m (+8% YoY; LTM EUR 2.90bn), Adjusted EBITDAaL EUR 734.5m (+10% YoY; LTM EUR 979m), ex-lease capex EUR 502.3m (-8% YoY), reported net leverage edged down to 4.56x (from 4.59x H126).",
+      "2025–2026 Refinancing Wave: Issued EUR 400m 6.25% Jan-32 notes in Dec-25 and completed EUR 1.5bn 2033 FRN / PIYC PIK transaction in early 2026, leaving zero bond maturities before 2030.",
+      "H126 Results & April-25 Serbia Sale: H126 revenue EUR 1,452.6m (+5% YoY), EBITDAaL EUR 487.5m (+9% YoY), cash EUR 305.8m; post-Serbia (EUR 1.5bn EV) portfolio focused 100% on EU core."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY 2026 Audited Annual Results & Full-Year FCF Release",
+        "impact": "Verifies positive post-interest FCF inflection as Greek FTTH capex steps down and LTM EBITDAaL approaches EUR 1.0bn."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Potential TowerCo / Fiber JV Monetization or BC Partners Sponsor Review",
+        "impact": "Deleveraging catalyst vs HoldCo PIK/sponsor distribution risk."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide full audited FY25–FY26 cash flow bridge (OCF less capex, lease payments, and cash interest incl. PIK elections) to test FCF breakeven.",
+        "focus_area": "FCF & Lease Burden",
+        "relevance": "S&P flags heavy lease/interest burden keeping adjusted leverage ~6.5x."
+      },
+      {
+        "question": "Detail Greek FTTH passings completion curve and target 2027 capex-to-sales ratio across Nova and Vivacom.",
+        "focus_area": "Capex Moderation",
+        "relevance": "Primary driver of 2027 organic deleveraging below 4.3x."
+      },
+      {
+        "question": "Confirm HoldCo PIYC PIK interest terms and restricted payments capacity ahead of any future asset monetizations.",
+        "focus_area": "Sponsor Governance",
+        "relevance": "Monitors leakage risk after partial Serbia proceeds use."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "EU-4 Organic Growth & Capex Intensity Moderation",
+      "management_target": "Mid-to-high single-digit EBITDAaL growth while tapering capex below EUR 650m annually",
+      "current_runrate": "9M26 EBITDAaL +10% YoY (EUR 734.5m; LTM EUR 979m), capex -8% YoY (EUR 502.3m), net leverage 4.56x",
+      "tracking_status": "On Track",
+      "variance_analysis": "Margin and growth outpacing initial post-Serbia run-rate while capex reduction is materializing.",
+      "last_guided_source": "United Group 9M 2026 & H1 2026 Results Releases",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Audited",
+    "source": "United Group B.V. Annual Bondholder Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "Initial Institutional Coverage — United Group B.V. (B2 / B Stable)",
+      "source": "United Group Official Releases (FY23A, 9M25, H126, 9M26) & Refinancing Disclosures (EUR m)",
+      "status": "Active",
+      "summary": "Built 2023A–9M26 EUR corporate model (9M26 rev EUR 2,150.0m +8% YoY, EBITDAaL EUR 734.5m +10% YoY, LTM EUR 979m, capex EUR 502.3m -8% YoY, net leverage 4.56x) and mapped 6 Eurobonds (2030–2033)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "united_group",
+      "section": "Financials & Capital Structure",
+      "date": "2026-12-19",
+      "source": "United Group 9M26 Release & Refinancing Docs",
+      "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

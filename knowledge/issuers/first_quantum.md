@@ -4,7 +4,7 @@ _Page created 07-Dec-26 from `database/issuers/first_quantum.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Fitch / S&P HY Copper Producer (Zambia / Panama).
 

@@ -16,12 +16,13 @@
     "model_file": "Mubadala_MDGH_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8119-9d20-c8ca094198fe",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mubadala_MDGH_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-19",
     "model_type": "corp",
     "financials_currency": "AED",
-    "provenance": "financials built 25-Nov-26 from Mubadala 2024 & 2025 Annual Reviews (AUM AED 1.41tn / $385bn)",
-    "fcf_2024a": null,
-    "net_leverage_2024a": null
+    "provenance": "financials deepened 19-Dec-26 from Mamoura Diversified Global Holding PJSC (MDGH) FY2025 Audited & H12026 Reviewed Consolidated IFRS FS + Mubadala Annual Reviews (AED m); quotes await [BBG]",
+    "fcf_2024a": 13172.0,
+    "net_leverage_2024a": null,
+    "fcf_2025a": 16008.0
   },
   "financials_multi_year": [
     {
@@ -31,29 +32,76 @@
       "source": "Mubadala Investment Company 2024 Annual Review, read 25-Nov-26; Mamoura Diversified Global Holding PJSC (MDGH) FY2025 Audited Consolidated IFRS Financial Statements (2024 comparative, mubadala.com)",
       "assets": 1210000.0,
       "observations": {
-        "notes": "YE24 AUM c. AED 1.21tn (~$330bn)."
+        "notes": "FY24 Group rev AED 39,528m, EBITDA AED 11,290m, NPAT AED 37,376m; MDGH Net OCF AED 21,576m (after AED 8,528m cash interest & AED 461m tax paid) less AED 8,404m PP&E/intangible capex = AED +13,172m FCF; YE24 cash AED 29,649m, borrowings+leases AED 143,561m, equity AED 388,894m; AUM ~AED 1.21tn."
       },
       "revenue": 39528.0,
       "net_profit": 37376.0,
       "calculated_ebitda": 11290.0,
       "reported_ebitda": 11290.0,
-      "ebitda": 11290.0
+      "ebitda": 11290.0,
+      "cfo": 21576.0,
+      "ocf": 21576.0,
+      "capex": 8404.0,
+      "cash_interest": 8528.0,
+      "tax_expense": 461.0,
+      "fcf": 13172.0,
+      "cash": 29649.0,
+      "gross_debt": 143561.0,
+      "net_debt": 113912.0,
+      "equity": 388894.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
       "source": "MDGH FY2025 Audited Consolidated IFRS Financial Statements (PwC / LSE RNS, 27-Mar-26), read 24-Nov-26; Mamoura Diversified Global Holding PJSC (MDGH) FY2025 Audited Consolidated IFRS Financial Statements (mubadala.com)",
-      "gross_debt": 190300.0,
+      "gross_debt": 194104.0,
       "observations": {
-        "notes": "Group AUM reached AED 1,414bn (~$385bn, up from AED 1,212bn FY24); FY25 investments AED 143bn (~$39bn). MDGH total borrowings AED 190.3bn (~$51.8bn) and total consolidated liabilities AED 303.48bn (vs AED 211.74bn YE24) following CI Financial acquisition."
+        "notes": "FY25 rev AED 50,935m, EBITDA AED 14,280m (D&A AED 8,704m), NPAT AED 41,990m; MDGH Net OCF AED 21,529m (after AED 7,685m cash interest & AED 714m tax paid) less AED 5,521m capex = AED +16,008m FCF. Cash AED 36,192m, total borrowings+leases AED 194,104m (borrowings AED 190,317m + leases AED 3,787m), equity AED 438,050m, consolidated assets AED 739,001m; Group AUM AED 1,414bn."
       },
       "revenue": 50935.0,
       "net_profit": 41990.0,
       "assets": 739001.0,
       "calculated_ebitda": 14280.0,
       "reported_ebitda": 14280.0,
-      "ebitda": 14280.0
+      "ebitda": 14280.0,
+      "da": 8704.0,
+      "cfo": 21529.0,
+      "ocf": 21529.0,
+      "capex": 5521.0,
+      "cash_interest": 7685.0,
+      "tax_expense": 714.0,
+      "fcf": 16008.0,
+      "cash": 36192.0,
+      "net_debt": 157912.0,
+      "equity": 438050.0
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Mamoura Diversified Global Holding PJSC (MDGH) H1 2026 Reviewed Consolidated IFRS FS (AED m)",
+      "revenue": 27857.0,
+      "gross_profit": 8985.0,
+      "da": 4147.0,
+      "calculated_ebitda": 8985.0,
+      "reported_ebitda": 8985.0,
+      "ebitda": 8985.0,
+      "net_profit": 46226.0,
+      "cfo": 1057.0,
+      "ocf": 1057.0,
+      "capex": 3304.0,
+      "cash_interest": 4616.0,
+      "tax_expense": 201.0,
+      "fcf": -2247.0,
+      "cash": 38386.0,
+      "gross_debt": 198705.0,
+      "net_debt": 160319.0,
+      "assets": 776900.0,
+      "equity": 489899.0,
+      "observations": {
+        "notes": "MDGH H126 IAS 34 FS: Revenue AED 27,857m, gross profit AED 8,985m (D&A AED 4,147m), net profit surged to AED 46,226m (aided by strong portfolio revaluations/investment income). Net OCF AED 1,057m (after AED 4,616m cash interest & AED 201m tax paid) less AED 3,304m capex = AED -2,247m. Cash AED 38,386m, borrowings+leases AED 198,705m (net debt AED 160,319m), total assets AED 776,900m, equity AED 489,899m."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -138,6 +186,7 @@
       "ownership_governance": "100% Government of Abu Dhabi; PwC-audited IFRS consolidated accounts."
     },
     "recent_drivers": [
+      "19-Dec-26 Primary IFRS Deepening (MDGH H126 & FY25): Mapped full OCF/Capex/Cash Interest/Tax & H126 interim statements \u2014 FY25 OCF AED 21.53bn, FCF AED +16.01bn; H126 rev AED 27.86bn, NPAT AED 46.23bn, cash AED 38.39bn, borrowings+leases AED 198.71bn, equity AED 489.90bn.",
       "12-Dec-26 MDGH Filing Refresh: Added MDGH FY24-FY25 EBITDA (AED 11.29bn -> AED 14.28bn) alongside audited MDGH revenue (AED 39.53bn -> AED 50.94bn) and gross debt AED 190.3bn.",
       "2025 Annual Review: AUM grew ~17% YoY to AED 1.41tn ($385bn); deployments AED 143bn, monetizations AED 138bn, 10Y return 10.3%.",
       "Mar-26 (FY25 Audited): AUM AED 1,414bn (~$385bn), FY25 investments AED 143bn, consolidated borrowings AED 190.3bn.",
@@ -191,6 +240,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "mubadala",
+      "section": "FCF & H126 Balance Sheet",
+      "date": "2026-12-19",
+      "source": "MDGH FY25 & H126 IFRS FS",
+      "note": "Deepened MDGH FCF (2024A OCF AED 21.58bn/FCF +13.17bn; 2025A OCF AED 21.53bn/FCF +16.01bn) & H126 interim (assets AED 776.9bn, equity AED 489.9bn, cash AED 38.39bn, debt AED 198.71bn)."
+    },
     {
       "issuer_id": "mubadala",
       "sector": "Financials",
@@ -448,6 +504,19 @@
       "ebitda": 11290.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 11290.0,
+      "fcf": 13172.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -480,6 +549,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "Primary IFRS Cash Flow & H126 Interim Deepening",
+      "source": "MDGH Audited FY25 & Reviewed H126 Consolidated IFRS FS (AED m)",
+      "status": "Active",
+      "summary": "Added full 2024A/2025A OCF, Capex, Cash Interest, Tax, Cash, Gross Debt & Equity plus H126 interim (rev AED 27.86bn, NPAT AED 46.23bn, cash AED 38.39bn, debt AED 198.71bn)."
+    },
     {
       "date": "2026-11-25",
       "title": "Mubadala (Mamoura Diversified Global Holding) \u2014 Verified Filings & Credit Profile",

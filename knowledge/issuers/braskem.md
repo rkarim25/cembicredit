@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/braskem.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- BRASKM 4.500% 2030: price 51.8, YTM 19.8%, spread 1580bp (as of 2026-12-18).
+- BRASKM 4.500% 2030: price 51.8, YTM 19.8%, spread 1580bp (as of 2026-12-19).
 - Rating as recorded: D (S&P) / RD (Fitch) / Ca (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

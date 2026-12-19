@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T05:22:44Z",
-  "verified_count": 319,
+  "generated_at": "2026-12-19T05:18:05Z",
+  "verified_count": 324,
   "excluded_count": 6,
   "issuers": {
     "abb_az": {
@@ -66,6 +66,7 @@
       "model_file": "AD_Ports_Credit_Model.xlsx",
       "currency": "AED",
       "periods": [
+        "2024A",
         "2025A",
         "9M26"
       ],
@@ -175,6 +176,18 @@
       ],
       "audit_passed": false,
       "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+    },
+    "adq": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ADQ_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
     },
     "afc": {
       "verified": true,
@@ -385,6 +398,17 @@
       "provenance": "Filings-Full",
       "model_file": "Almarai_Credit_Model.xlsx",
       "currency": "SAR",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "alsalam_bh": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Al_Salam_Bank_Bahrain_Credit_Model.xlsx",
+      "currency": "BHD",
       "periods": [
         "2025A",
         "9M26"
@@ -900,6 +924,18 @@
         "2025A",
         "H126",
         "LTM_2Q26"
+      ],
+      "audit_passed": true
+    },
+    "brd_ro": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "BRD_Groupe_Societe_Generale_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2563,7 +2599,8 @@
       "currency": "AED",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -3518,6 +3555,18 @@
       ],
       "audit_passed": true
     },
+    "telecom_egypt": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Telecom_Egypt_Credit_Model.xlsx",
+      "currency": "EGP",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "telekom_srbija": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3716,6 +3765,19 @@
       ],
       "audit_passed": true
     },
+    "united_group": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "United_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2023A",
+        "9M25",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "uzauto": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3782,7 +3844,9 @@
       "currency": "UAH",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126",
+        "9M26"
       ],
       "audit_passed": true
     },

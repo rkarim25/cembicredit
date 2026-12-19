@@ -1153,6 +1153,19 @@
       "ebitda": 1010.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B / B2 Implied (Unrated Publicly)",
+      "price": 97.5,
+      "ytm": 10.4,
+      "spread_bp": 600,
+      "net_leverage": null,
+      "ebitda": 1010.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [

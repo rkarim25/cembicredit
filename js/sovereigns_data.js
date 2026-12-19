@@ -31542,18 +31542,18 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "09-Oct-26",
+  "asof": "18-Dec-26",
   "fx_regime": "float",
   "commodity": "Artisanal gold purchases by the NBE (above USD 2.5bn annualised) support reserves; imported fuel and fertiliser prices drive inflation and the balance of payments; agriculture is the main output sector",
   "ratings": {
    "fitch": {
-    "rating": "B- (new $880m Jul-29 notes; exiting RD upon 18-Dec settlement)",
-    "outlook": "Stable / Post-Default Exit",
+    "rating": "CCC+ (exited RD; new $880m Jul-29 notes B-)",
+    "outlook": "Stable (Post-Default Exit)",
     "date": "18-Dec-26"
    },
    "sp": {
-    "rating": "CCC+",
-    "outlook": "Stable (post-restructuring)",
+    "rating": "CCC+ (upgraded from SD)",
+    "outlook": "Stable (Post-Restructuring)",
     "date": "18-Dec-26"
    },
    "moodys": {
@@ -31605,7 +31605,7 @@ window.SOVEREIGNS = [
    "nominal_gdp_usd_bn": "IMF WEO 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "cpi_latest_yoy_pct": "StatEt 31-May-26",
    "revenue_pct_gdp": "IMF (tax revenue only, approx.) 15-Jul-26",
-   "eurobonds_outstanding_usd_bn": "Ethiopia MoF / Fitch / Moody's (16\u201318 Dec-26) 18-Dec-26",
+   "eurobonds_outstanding_usd_bn": "Ethiopia MoF / Fitch / S&P / Moody's (16\u201318 Dec-26) 18-Dec-26",
    "next_eurobond_maturity": "Ethiopia MoF (14\u201318 Dec-26) 18-Dec-26",
    "current_account_4q_usd_bn": "IMF BOP 30-Nov-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_12m_pct": "derived from the inputs above (gross reserves incl. gold, 2023-12 to 2024-12 (IMF International Liquidity))",
@@ -33228,7 +33228,7 @@ window.SOVEREIGNS = [
    "nominal_gdp_usd_bn": "2026E",
    "cpi_latest_yoy_pct": "May-26",
    "revenue_pct_gdp": "FY26",
-   "eurobonds_outstanding_usd_bn": "18-Dec-26 (new 6.15% amortising notes due 15-Jul-29 post 98.46% exchange settlement)",
+   "eurobonds_outstanding_usd_bn": "18-Dec-26 ($880m 6.15% amortising notes due 15-Jul-29 after 98.46% exchange settlement)",
    "next_eurobond_maturity": "18-Dec-26",
    "current_account_4q_usd_bn": "2024-Q1 to 2024-Q4",
    "reserves_12m_pct": "derived",
@@ -124462,7 +124462,7 @@ window.SOVEREIGNS = [
   "region": "CEEMEA",
   "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "05-Nov-26",
+  "asof": "19-Dec-26",
   "fx_regime": "managed float",
   "commodity": "Net energy importer; Brent is the price that matters (USD 112.44 on 30-Oct-26, +13% in October; S&P names Turkey among the importers most exposed to the oil shock)",
   "ratings": {
@@ -124508,7 +124508,7 @@ window.SOVEREIGNS = [
    "fiscal_balance_pct_gdp": -5.2,
    "import_cover_months": 5.128,
    "fdi_net_pct_gdp": 0.81,
-   "real_gdp_growth_pct": 2.8,
+   "real_gdp_growth_pct": 2.6,
    "nominal_gdp_usd_bn": 1640.2,
    "inflation_expectation_12m_pct": 23.89,
    "gefr_usd_bn": 208.0,
@@ -124534,7 +124534,7 @@ window.SOVEREIGNS = [
    "fiscal_balance_pct_gdp": "HMB, FY26 deficit tracking Aug-26",
    "import_cover_months": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "fdi_net_pct_gdp": "World Bank WDI (FDI liabilities) 2025",
-   "real_gdp_growth_pct": "Fitch forecast via H\u00fcrriyet Daily News 18-Jul-26",
+   "real_gdp_growth_pct": "Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) 18-Dec-26",
    "nominal_gdp_usd_bn": "IMF WEO 2026 08-Oct-26",
    "inflation_expectation_12m_pct": "Market participants survey via H\u00fcrriyet Daily News (date unconfirmed) Oct-26",
    "gefr_usd_bn": "TCMB/HMB 30-Jun-26 | CA deficit + external amortisation due in 12m",
@@ -124576,7 +124576,7 @@ window.SOVEREIGNS = [
    },
    "real_gdp_growth_pct": {
     "2026E": 2.8,
-    "2026F": 2.8
+    "2026F": 2.6
    },
    "nominal_gdp_usd_bn": {
     "2026E": 1640.2
@@ -127709,7 +127709,7 @@ window.SOVEREIGNS = [
    "fiscal_balance_pct_gdp": "2026E",
    "import_cover_months": "2025",
    "fdi_net_pct_gdp": "2025",
-   "real_gdp_growth_pct": "2026F",
+   "real_gdp_growth_pct": "2026F (Fitch Dec-26 outlook)",
    "nominal_gdp_usd_bn": "2026E",
    "inflation_expectation_12m_pct": "Oct-26",
    "gefr_usd_bn": "Jun-26",

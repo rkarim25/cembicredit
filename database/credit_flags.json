@@ -1,10 +1,10 @@
 {
-  "generated_at": "18-Dec-26",
+  "generated_at": "19-Dec-26",
   "summary": {
-    "improving": 165,
-    "deteriorating": 78,
-    "watch": 26,
-    "total_flagged": 269
+    "improving": 167,
+    "deteriorating": 79,
+    "watch": 28,
+    "total_flagged": 274
   },
   "issuers": {
     "zorlu": {
@@ -32,7 +32,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -56,7 +56,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-RD Cure (Fitch CC on 95%+ 6M Coupon Deferral)) due to fundamental or liquidity headwinds."
         },
         {
@@ -92,7 +92,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -236,7 +236,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,7 +380,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
         }
       ]
@@ -792,7 +792,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-81dd-94cb-cc925a9749ee",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -1142,7 +1142,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1154,7 +1154,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1366,6 +1366,72 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Bank CenterCredit holds Moody's investment-grade 'Baa3' Stable and S&P 'BB+' Positive ratings following full repayment of legacy state support and surging profitability (FY25 PAT +32.6% to KZT 268.3bn, ROE 31.61%). 9M26 NII grew +17.4% YoY to KZT 271.1bn, posi"
+        }
+      ]
+    },
+    "telecom_egypt": {
+      "id": "telecom_egypt",
+      "name": "Telecom Egypt S.A.E.",
+      "ticker": "ETEL",
+      "sector": "Technology, Media & Telecoms",
+      "region": "Africa",
+      "country": "Egypt",
+      "rating": "B- Stable (Fitch) / B- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 60,
+      "flags": [
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (EGP M)",
+          "metric_value": 21618.8,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Free cash flow swung from -EGP 13,612.1m (2024A) to +EGP 8,006.7m (2025A), turning self-funding for debt reduction."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EGP M)",
+          "metric_value": 8006.7,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Generated EGP 8,006.7m of positive free cash flow in 2025A (17% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.82,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Net leverage improved by 0.82x from 2.22x (2024A) to 1.40x (2025A) in EGP reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-19)",
+          "explanation": "Telecom Egypt executed a sharp balance-sheet turnaround in 2025–9M26: 9M26 revenue climbed +19.5% YoY to EGP 93.57bn, EBITDA expanded +24.3% YoY to EGP 43.14bn (46.1% margin), organic FCF reached EGP 12.86bn (EGP 28.0bn FCFF incl. EGP 6.92bn Vodafone Egypt div"
         }
       ]
     },
@@ -3138,7 +3204,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8146-9795-f503a40e03d1",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 35,
@@ -3462,7 +3528,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-81c5-800f-d8807cd91931",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 30,
@@ -4194,7 +4260,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8138-8199-c1aa1b4ca6ed",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -5977,6 +6043,36 @@
         }
       ]
     },
+    "adq": {
+      "id": "adq",
+      "name": "Abu Dhabi Developmental Holding Company PJSC (ADQ)",
+      "ticker": "ADQABU",
+      "sector": "Financials / Diversified Sovereign Holding",
+      "region": "GCC/Middle East",
+      "country": "United Arab Emirates",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 20,
+      "flags": [
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (AED M)",
+          "metric_value": 43683.0,
+          "period": "2025A",
+          "source": "ADQ Audited Consolidated IFRS Financial Statements FY2025 (AED m)",
+          "explanation": "Free cash flow swung from -AED 20,424.0m (2024A) to +AED 23,259.0m (2025A), turning self-funding for debt reduction."
+        }
+      ]
+    },
     "cbd": {
       "id": "cbd",
       "name": "Commercial Bank of Dubai PSC (CBD)",
@@ -6868,6 +6964,36 @@
           "period": "9M26",
           "source": "Access Bank Unaudited 9M 2026 Consolidated FS Nigeria (NGN m)",
           "explanation": "Strong 9M26 total car (%) of 20.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    "ad_ports": {
+      "id": "ad_ports",
+      "name": "AD Ports Group",
+      "ticker": "ADPORTS",
+      "sector": "Infrastructure",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA- (Fitch) / A1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ef-8ca6-cdaa5be5d492",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (AED M)",
+          "metric_value": -479.1,
+          "period": "2025A",
+          "source": "AD Ports Group FY2025 Audited Consolidated Financial Statements (ADX), read 25-Nov-26",
+          "explanation": "Reported 2025A free cash flow was -AED 479.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -7858,6 +7984,36 @@
           "period": "9M26",
           "source": "Mizrahi Tefahot Bank Q3/9M 2026 Financial Statements (TASE), read 23-Nov-26",
           "explanation": "Reported 9M26 CET1 ratio of 10.10% leaves narrow core equity headroom above regulatory minima against asset-quality or FX volatility."
+        }
+      ]
+    },
+    "mubadala": {
+      "id": "mubadala",
+      "name": "Mubadala (Mamoura Diversified Global Holding)",
+      "ticker": "MDGH",
+      "sector": "Financials",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8119-9d20-c8ca094198fe",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 16008.0,
+          "period": "2025A",
+          "source": "MDGH FY2025 Audited Consolidated IFRS Financial Statements (PwC / LSE RNS, 27-Mar-26), read 24-Nov-26; Mamoura Diversified Global Holding PJSC (MDGH) FY2025 Audited Consolidated IFRS Financial Statements (mubadala.com)",
+          "explanation": "Generated AED 16,008.0m of positive free cash flow in 2025A (112% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -8902,36 +9058,6 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-22)",
           "explanation": "South Africa Tier-1 peer to Standard Bank & FirstRand: H126 headline earnings rose 8% YoY to R12.8bn (15.0% ROE) with CET1 strengthening to 12.8% (above 11.0-12.5% board target) and Total CAR 16.1%. Credit loss ratio compressed to 88bp in FY25; Fitch lifted na"
-        }
-      ]
-    },
-    "ad_ports": {
-      "id": "ad_ports",
-      "name": "AD Ports Group",
-      "ticker": "ADPORTS",
-      "sector": "Infrastructure",
-      "region": "Middle East",
-      "country": "UAE",
-      "rating": "AA- (Fitch) / A1 (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ef-8ca6-cdaa5be5d492",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
-          "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
         }
       ]
     },
@@ -10375,6 +10501,48 @@
         }
       ]
     },
+    "brd_ro": {
+      "id": "brd_ro",
+      "name": "BRD - Groupe Société Générale S.A.",
+      "ticker": "BRD",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 18.3,
+          "period": "9M26",
+          "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 18.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -5.0,
+          "period": "9M26",
+          "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
+          "explanation": "CET1 ratio declined by -5.00pp from 23.30% (2024A) to 18.30% (9M26)."
+        }
+      ]
+    },
     "gfh": {
       "id": "gfh",
       "name": "GFH Financial Group B.S.C. (GFH Bank)",
@@ -10386,7 +10554,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8151-a38c-f2bfa4ba53aa",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -10484,7 +10652,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -10654,6 +10822,48 @@
           "period": "2025A",
           "source": "Hidroelectrica FY2025 Audited Annual Report (BVB), read 26-Nov-26",
           "explanation": "EBITDA margin contracted by -12.0pp from 60.3% (2024A) to 48.3% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    "alsalam_bh": {
+      "id": "alsalam_bh",
+      "name": "Al Salam Bank B.S.C.",
+      "ticker": "SALAM",
+      "sector": "Banks",
+      "region": "GCC/Middle East",
+      "country": "Bahrain",
+      "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.7,
+          "period": "9M26",
+          "source": "Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Consolidated Interim FS (10-Nov-26, BHD m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.70% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.1,
+          "period": "9M26",
+          "source": "Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Consolidated Interim FS (10-Nov-26, BHD m)",
+          "explanation": "NPL ratio deteriorated by +1.10pp from 3.20% (2025A) to 4.30% (9M26)."
         }
       ]
     },
@@ -10936,7 +11146,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -10960,7 +11170,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-15)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-RD Cure (Fitch CC on 95%+ 6M Coupon Deferral)) due to fundamental or liquidity headwinds."
         },
         {
@@ -10996,7 +11206,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-15)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -11026,7 +11236,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11062,7 +11272,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -11104,7 +11314,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11140,7 +11350,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -11170,7 +11380,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11206,7 +11416,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -11248,7 +11458,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-18)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11284,7 +11494,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
         }
       ]
@@ -11696,7 +11906,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-81dd-94cb-cc925a9749ee",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -75,
@@ -12046,7 +12256,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12058,7 +12268,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-19)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -12270,6 +12480,72 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Bank CenterCredit holds Moody's investment-grade 'Baa3' Stable and S&P 'BB+' Positive ratings following full repayment of legacy state support and surging profitability (FY25 PAT +32.6% to KZT 268.3bn, ROE 31.61%). 9M26 NII grew +17.4% YoY to KZT 271.1bn, posi"
+        }
+      ]
+    },
+    {
+      "id": "telecom_egypt",
+      "name": "Telecom Egypt S.A.E.",
+      "ticker": "ETEL",
+      "sector": "Technology, Media & Telecoms",
+      "region": "Africa",
+      "country": "Egypt",
+      "rating": "B- Stable (Fitch) / B- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 60,
+      "flags": [
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (EGP M)",
+          "metric_value": 21618.8,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Free cash flow swung from -EGP 13,612.1m (2024A) to +EGP 8,006.7m (2025A), turning self-funding for debt reduction."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EGP M)",
+          "metric_value": 8006.7,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Generated EGP 8,006.7m of positive free cash flow in 2025A (17% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.82,
+          "period": "2025A",
+          "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+          "explanation": "Net leverage improved by 0.82x from 2.22x (2024A) to 1.40x (2025A) in EGP reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-19)",
+          "explanation": "Telecom Egypt executed a sharp balance-sheet turnaround in 2025–9M26: 9M26 revenue climbed +19.5% YoY to EGP 93.57bn, EBITDA expanded +24.3% YoY to EGP 43.14bn (46.1% margin), organic FCF reached EGP 12.86bn (EGP 28.0bn FCFF incl. EGP 6.92bn Vodafone Egypt div"
         }
       ]
     },
@@ -14042,7 +14318,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8146-9795-f503a40e03d1",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 35,
@@ -14366,7 +14642,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-81c5-800f-d8807cd91931",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 30,
@@ -15098,7 +15374,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8138-8199-c1aa1b4ca6ed",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -16882,6 +17158,36 @@
       ]
     },
     {
+      "id": "adq",
+      "name": "Abu Dhabi Developmental Holding Company PJSC (ADQ)",
+      "ticker": "ADQABU",
+      "sector": "Financials / Diversified Sovereign Holding",
+      "region": "GCC/Middle East",
+      "country": "United Arab Emirates",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 20,
+      "flags": [
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (AED M)",
+          "metric_value": 43683.0,
+          "period": "2025A",
+          "source": "ADQ Audited Consolidated IFRS Financial Statements FY2025 (AED m)",
+          "explanation": "Free cash flow swung from -AED 20,424.0m (2024A) to +AED 23,259.0m (2025A), turning self-funding for debt reduction."
+        }
+      ]
+    },
+    {
       "id": "cbd",
       "name": "Commercial Bank of Dubai PSC (CBD)",
       "ticker": "CBD",
@@ -17772,6 +18078,36 @@
           "period": "9M26",
           "source": "Access Bank Unaudited 9M 2026 Consolidated FS Nigeria (NGN m)",
           "explanation": "Strong 9M26 total car (%) of 20.40% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
+      "id": "ad_ports",
+      "name": "AD Ports Group",
+      "ticker": "ADPORTS",
+      "sector": "Infrastructure",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA- (Fitch) / A1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ef-8ca6-cdaa5be5d492",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (AED M)",
+          "metric_value": -479.1,
+          "period": "2025A",
+          "source": "AD Ports Group FY2025 Audited Consolidated Financial Statements (ADX), read 25-Nov-26",
+          "explanation": "Reported 2025A free cash flow was -AED 479.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -18762,6 +19098,36 @@
           "period": "9M26",
           "source": "Mizrahi Tefahot Bank Q3/9M 2026 Financial Statements (TASE), read 23-Nov-26",
           "explanation": "Reported 9M26 CET1 ratio of 10.10% leaves narrow core equity headroom above regulatory minima against asset-quality or FX volatility."
+        }
+      ]
+    },
+    {
+      "id": "mubadala",
+      "name": "Mubadala (Mamoura Diversified Global Holding)",
+      "ticker": "MDGH",
+      "sector": "Financials",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8119-9d20-c8ca094198fe",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 16008.0,
+          "period": "2025A",
+          "source": "MDGH FY2025 Audited Consolidated IFRS Financial Statements (PwC / LSE RNS, 27-Mar-26), read 24-Nov-26; Mamoura Diversified Global Holding PJSC (MDGH) FY2025 Audited Consolidated IFRS Financial Statements (mubadala.com)",
+          "explanation": "Generated AED 16,008.0m of positive free cash flow in 2025A (112% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -19806,36 +20172,6 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-22)",
           "explanation": "South Africa Tier-1 peer to Standard Bank & FirstRand: H126 headline earnings rose 8% YoY to R12.8bn (15.0% ROE) with CET1 strengthening to 12.8% (above 11.0-12.5% board target) and Total CAR 16.1%. Credit loss ratio compressed to 88bp in FY25; Fitch lifted na"
-        }
-      ]
-    },
-    {
-      "id": "ad_ports",
-      "name": "AD Ports Group",
-      "ticker": "ADPORTS",
-      "sector": "Infrastructure",
-      "region": "Middle East",
-      "country": "UAE",
-      "rating": "AA- (Fitch) / A1 (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ef-8ca6-cdaa5be5d492",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
-          "explanation": "Q3 2026 EBITDA jumped 63% YoY to AED 1.97bn (24.6% margin) and 9M26 net profit hit AED 2.46bn despite Strait of Hormuz disruptions, driving Net Debt/EBITDA sequentially down to 3.5x (AED 23.95bn net debt) even after closing Brazil's CLI Group acquisition on 1-"
         }
       ]
     },
@@ -21280,6 +21616,48 @@
       ]
     },
     {
+      "id": "brd_ro",
+      "name": "BRD - Groupe Société Générale S.A.",
+      "ticker": "BRD",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 18.3,
+          "period": "9M26",
+          "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 18.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -5.0,
+          "period": "9M26",
+          "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
+          "explanation": "CET1 ratio declined by -5.00pp from 23.30% (2024A) to 18.30% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "gfh",
       "name": "GFH Financial Group B.S.C. (GFH Bank)",
       "ticker": "GFH",
@@ -21290,7 +21668,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43a1d0ad-68c6-8151-a38c-f2bfa4ba53aa",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -21388,7 +21766,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-17)",
+          "source": "Issuer Credit Rating (2026-12-19)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -21558,6 +21936,48 @@
           "period": "2025A",
           "source": "Hidroelectrica FY2025 Audited Annual Report (BVB), read 26-Nov-26",
           "explanation": "EBITDA margin contracted by -12.0pp from 60.3% (2024A) to 48.3% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    {
+      "id": "alsalam_bh",
+      "name": "Al Salam Bank B.S.C.",
+      "ticker": "SALAM",
+      "sector": "Banks",
+      "region": "GCC/Middle East",
+      "country": "Bahrain",
+      "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.7,
+          "period": "9M26",
+          "source": "Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Consolidated Interim FS (10-Nov-26, BHD m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.70% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.1,
+          "period": "9M26",
+          "source": "Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Consolidated Interim FS (10-Nov-26, BHD m)",
+          "explanation": "NPL ratio deteriorated by +1.10pp from 3.20% (2025A) to 4.30% (9M26)."
         }
       ]
     },

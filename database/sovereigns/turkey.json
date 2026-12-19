@@ -25,13 +25,13 @@
     "cpi_latest_yoy_pct": {
       "value": 29.77,
       "period": "Oct-26",
-      "source": "TurkStat via RT\u00c9 and Daily Sabah",
+      "source": "TurkStat via RTÉ and Daily Sabah",
       "asof": "03-Nov-26"
     },
     "policy_rate_pct": {
       "value": 36.0,
       "period": "Oct-26",
-      "source": "TCMB one-week repo rate, MPC decision via H\u00fcrriyet Daily News",
+      "source": "TCMB one-week repo rate, MPC decision via Hürriyet Daily News",
       "asof": "22-Oct-26"
     },
     "current_account_pct_gdp": {
@@ -88,10 +88,10 @@
       "asof": "2025"
     },
     "real_gdp_growth_pct": {
-      "value": 2.8,
-      "period": "2026F",
-      "source": "Fitch forecast via H\u00fcrriyet Daily News",
-      "asof": "18-Jul-26"
+      "value": 2.6,
+      "period": "2026F (Fitch Dec-26 outlook)",
+      "source": "Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26)",
+      "asof": "18-Dec-26"
     },
     "nominal_gdp_usd_bn": {
       "value": 1640.2,
@@ -102,7 +102,7 @@
     "inflation_expectation_12m_pct": {
       "value": 23.89,
       "period": "Oct-26",
-      "source": "Market participants survey via H\u00fcrriyet Daily News (date unconfirmed)",
+      "source": "Market participants survey via Hürriyet Daily News (date unconfirmed)",
       "asof": "Oct-26"
     },
     "gefr_usd_bn": {
@@ -166,7 +166,7 @@
     },
     "real_gdp_growth_pct": {
       "2026E": 2.8,
-      "2026F": 2.8
+      "2026F": 2.6
     },
     "nominal_gdp_usd_bn": {
       "2026E": 1640.2
@@ -179,12 +179,12 @@
   "series_sources": {
     "current_account_pct_gdp": "TCMB, Jul-26 (midpoint of 2.6% to 2.8% deficit projection)",
     "fiscal_balance_pct_gdp": "HMB, FY26 deficit tracking, Aug-26",
-    "real_gdp_growth_pct": "Fitch forecast via H\u00fcrriyet Daily News, 18-Jul-26",
+    "real_gdp_growth_pct": "Fitch Ratings Dec-26 2026F GDP forecast (2.6%) & CBRT 2027 Monetary Policy Framework",
     "nominal_gdp_usd_bn": "IMF WEO 2026, 08-Oct-26",
-    "gross_reserves_usd_bn": "Fitch end-2026 forecast via H\u00fcrriyet Daily News, 18-Jul-26"
+    "gross_reserves_usd_bn": "Fitch end-2026 forecast via Hürriyet Daily News, 18-Jul-26"
   },
   "slug": "turkey",
-  "asof": "05-Nov-26",
+  "asof": "19-Dec-26",
   "run": "2026-11-05_1000_turkey-sovereign-credit",
   "derived": {
     "ex_ante_real_rate_pct": 12.11,
@@ -2651,8 +2651,8 @@
     }
   },
   "series_monthly_sources": {
-    "policy_rate_pct": "BIS central bank policy rates (monthly, end of period);  Central bank policy rates - T\u00fcrkiye - Monthly - End of period",
-    "fx_per_usd": "BIS exchange rates, monthly average, local currency per USD;  Exchange rates against USD T\u00fcrkiye - Turkish lira - Monthly - Average of observations through period",
+    "policy_rate_pct": "BIS central bank policy rates (monthly, end of period);  Central bank policy rates - Türkiye - Monthly - End of period",
+    "fx_per_usd": "BIS exchange rates, monthly average, local currency per USD;  Exchange rates against USD Türkiye - Turkish lira - Monthly - Average of observations through period",
     "reer_broad_real": "BIS real effective exchange rate, broad basket (64 economies), 2020=100",
     "cpi_yoy_pct": "IMF CPI database, all items, y/y % change, monthly",
     "policy_rate_imf_pct": "IMF MFS interest rates, monetary policy-related rate, % p.a., monthly",
@@ -3517,7 +3517,7 @@
           "value": 167.4,
           "definition": "gross incl. gold (FX USD 60.3bn, gold USD 107.1bn)",
           "period": "week to 02-Oct-26",
-          "source": "TCMB via T\u00fcrkiye Today",
+          "source": "TCMB via Türkiye Today",
           "asof": "02-Oct-26"
         },
         "short_term_external_debt_usd_bn": {
@@ -3633,7 +3633,7 @@
         "policy_rate_pct": {
           "value": 36.0,
           "period": "Oct-26",
-          "source": "TCMB one-week repo rate via H\u00fcrriyet Daily News",
+          "source": "TCMB one-week repo rate via Hürriyet Daily News",
           "asof": "22-Oct-26"
         },
         "current_account_pct_gdp": {
@@ -3692,7 +3692,7 @@
         "real_gdp_growth_pct": {
           "value": 2.8,
           "period": "2026F",
-          "source": "Fitch projection via H\u00fcrriyet Daily News",
+          "source": "Fitch projection via Hürriyet Daily News",
           "asof": "18-Jul-26"
         },
         "nominal_gdp_usd_bn": {
@@ -3704,7 +3704,7 @@
         "inflation_expectation_12m_pct": {
           "value": 23.89,
           "period": "Oct-26",
-          "source": "TCMB market participants survey via H\u00fcrriyet Daily News (date unconfirmed)",
+          "source": "TCMB market participants survey via Hürriyet Daily News (date unconfirmed)",
           "asof": "Oct-26"
         },
         "gefr_usd_bn": {
@@ -3756,13 +3756,13 @@
         "cpi_latest_yoy_pct": {
           "value": 29.77,
           "period": "Oct-26",
-          "source": "TurkStat via RT\u00c9 and Daily Sabah",
+          "source": "TurkStat via RTÉ and Daily Sabah",
           "asof": "03-Nov-26"
         },
         "policy_rate_pct": {
           "value": 36.0,
           "period": "Oct-26",
-          "source": "TCMB one-week repo rate, MPC decision via H\u00fcrriyet Daily News",
+          "source": "TCMB one-week repo rate, MPC decision via Hürriyet Daily News",
           "asof": "22-Oct-26"
         },
         "current_account_pct_gdp": {
@@ -3821,7 +3821,7 @@
         "real_gdp_growth_pct": {
           "value": 2.8,
           "period": "2026F",
-          "source": "Fitch forecast via H\u00fcrriyet Daily News",
+          "source": "Fitch forecast via Hürriyet Daily News",
           "asof": "18-Jul-26"
         },
         "nominal_gdp_usd_bn": {
@@ -3833,7 +3833,7 @@
         "inflation_expectation_12m_pct": {
           "value": 23.89,
           "period": "Oct-26",
-          "source": "Market participants survey via H\u00fcrriyet Daily News (date unconfirmed)",
+          "source": "Market participants survey via Hürriyet Daily News (date unconfirmed)",
           "asof": "Oct-26"
         },
         "gefr_usd_bn": {

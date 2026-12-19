@@ -4,7 +4,7 @@ _Page created 29-Nov-26 from `database/issuers/bbk.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B2 Stable (Moody's).
 

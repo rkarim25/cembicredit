@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
     "tier": "High Yield / BB",
-    "benchmark_bond": "AKROPO 6.000% May 2030 Green Notes (€350m, XS3046302488)",
+    "benchmark_bond": "AKROPO 6.000% May 2030 Green Notes (\u20ac350m, XS3046302488)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -179,7 +179,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": "BB+ / Real Estate Asset Cover (~2.0x Net Debt)",
     "restructuring_framework": "Lithuanian / EU Insolvency & Euronext Dublin Trust Deed",
-    "thesis": "Baltic market leader in dominant urban shopping centres (99.2% occupancy across Vilnius, Klaipėda, Šiauliai, Riga, Alfa plus 55 Galio assets; EUR 1.40bn inv property vs EUR 584.6m net debt). Senior unsecured 2030 green notes sit behind EUR 338.6m secured bank loans but benefit from EUR 626.6m unencumbered property coverage."
+    "thesis": "Baltic market leader in dominant urban shopping centres (99.2% occupancy across Vilnius, Klaip\u0117da, \u0160iauliai, Riga, Alfa plus 55 Galio assets; EUR 1.40bn inv property vs EUR 584.6m net debt). Senior unsecured 2030 green notes sit behind EUR 338.6m secured bank loans but benefit from EUR 626.6m unencumbered property coverage."
   },
   "credit_view": {
     "last_updated": "2026-12-18",
@@ -192,7 +192,7 @@
       "summary": "Akropolis Group (S&P BB+ / Fitch BB+ Stable) owns the dominant flagship shopping centres across Lithuania and Latvia (99.2% occupancy, EUR 1.40bn investment property) and integrated Galio Group's 55 Baltic properties in late 2025. H126 EBITDA rose +28% YoY to EUR 56.6m with just EUR 18.6m short-term debt against EUR 107.1m cash and a clean runway to May-2030 (EUR 350m 6.000% green notes)."
     },
     "positives": [
-      "Dominant Baltic retail monopoly positioning (Akropolis Vilnius, Klaipėda, Šiauliai; Akropole Riga & Alfa) with 99.2% occupancy and inflation-linked leases.",
+      "Dominant Baltic retail monopoly positioning (Akropolis Vilnius, Klaip\u0117da, \u0160iauliai; Akropole Riga & Alfa) with 99.2% occupancy and inflation-linked leases.",
       "Diversified income mix following EUR 257.4m Galio Group acquisition (55 Baltic retail/office/logistics assets; H126 rev +29% YoY to EUR 81.6m, EBITDA +28% to EUR 56.6m).",
       "Long-dated maturity profile: May-2030 EUR 350m green bond + EUR 130m 7Y Swedbank facility against minimal EUR 18.6m short-term borrowings."
     ],
@@ -245,7 +245,7 @@
   "management_guidance_tracker": [
     {
       "guidance_metric": "Post-Galio Leverage & Portfolio Integration",
-      "management_target": "Maintain <45% LTV & BB+ Stable ratings (Fitch projects 5.2x–5.9x Net Debt/EBITDA)",
+      "management_target": "Maintain <45% LTV & BB+ Stable ratings (Fitch projects 5.2x\u20135.9x Net Debt/EBITDA)",
       "current_runrate": "41.8% Net Debt/Inv Prop & 99.2% occupancy at H126; BB+/BB+ affirmed",
       "tracking_status": "On Track",
       "variance_analysis": "Strong H126 NOI (+27% YoY) offsets EUR 90m dividend cash outflow.",
@@ -261,10 +261,10 @@
   "historical_notes": [
     {
       "date": "2026-12-18",
-      "title": "Initial Institutional Coverage — Akropolis Group, UAB (BB+ / BB+)",
+      "title": "Initial Institutional Coverage \u2014 Akropolis Group, UAB (BB+ / BB+)",
       "source": "Akropolis FY25 Audited AR & H126 PwC-Reviewed FS (EUR m)",
       "status": "Active",
-      "summary": "Built 2024A–H126 EUR model directly from PwC-audited FY25 & reviewed H126 consolidated FS (H126 rev EUR 81.6m, EBITDA EUR 56.6m, cash EUR 107.1m, gross debt EUR 691.7m, XS3046302488 EUR 350m May-30 green notes)."
+      "summary": "Built 2024A\u2013H126 EUR model directly from PwC-audited FY25 & reviewed H126 consolidated FS (H126 rev EUR 81.6m, EBITDA EUR 56.6m, cash EUR 107.1m, gross debt EUR 691.7m, XS3046302488 EUR 350m May-30 green notes)."
     }
   ],
   "annotations": [
@@ -281,6 +281,19 @@
       "date": "2026-12-18",
       "period_name": "2026-12-18",
       "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.72,
+      "ebitda": 87.8,
+      "fcf": 53.2,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
       "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
       "price": null,
       "ytm": null,

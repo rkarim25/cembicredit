@@ -1,0 +1,238 @@
+{
+  "metadata": {
+    "id": "alsalam_bh",
+    "name": "Al Salam Bank B.S.C.",
+    "ticker": "SALAM",
+    "country": "Bahrain",
+    "region": "GCC/Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+    "tier": "HY",
+    "benchmark_bond": "SALAM BD 169.7m ($450m) 6.0% Perpetual AT1 Mudaraba + Murabaha Facilities",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Al_Salam_Bank_Bahrain_Credit_Model.xlsx",
+    "notion_id": "43b1d0ad-68c6-81b1-bdb5-c537b3a594b5",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Al_Salam_Bank_Bahrain_Credit_Model.xlsx",
+    "last_updated": "2026-12-19",
+    "model_type": "bank",
+    "financials_currency": "BHD",
+    "provenance": "financials built 19-Dec-26 from Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Interim Sharia IFRS FS & Audited FY25 Comparative (BHD m); quotes await [BBG]",
+    "net_leverage_2025a": null,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "Al Salam Bank B.S.C. FY2025 Audited Comparative inside 9M26 Condensed Interim FS (BHD m)",
+      "assets": 8053.9,
+      "loans": 4066.8,
+      "deposits": 5317.5,
+      "revenue": 240.2,
+      "net_profit": 76.8,
+      "equity": 749.7,
+      "cet1_pct": 16.5,
+      "car_pct": 27.2,
+      "npl_pct": 3.2,
+      "ldr_pct": 76.5,
+      "observations": {
+        "notes": "Audited YE25 total assets BHD 8,053.9m, financing contracts BHD 4,066.8m, customer deposits BHD 5,317.5m (current accounts BHD 1,486.3m + quasi-equity Wakala/Mudaraba BHD 3,831.1m; LDR 76.5%), FY25 total income BHD 240.2m, FY25 net profit BHD 76.8m, total equity BHD 749.7m (incl. BHD 169.7m AT1 Mudaraba). CET1 16.5%, Total CAR 27.2%, NPF ratio 3.2% (ex-POCI; 4.2% incl-POCI)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "BHD",
+      "source": "Al Salam Bank B.S.C. KPMG-Reviewed 9M26 Condensed Consolidated Interim FS (10-Nov-26, BHD m)",
+      "assets": 8094.4,
+      "loans": 4014.3,
+      "deposits": 5395.1,
+      "nii": 243.3,
+      "revenue": 286.6,
+      "net_profit": 77.9,
+      "equity": 701.2,
+      "cet1_pct": 15.7,
+      "car_pct": 24.9,
+      "npl_pct": 4.3,
+      "ldr_pct": 74.4,
+      "observations": {
+        "notes": "9M26 total assets BHD 8,094.4m ($21.47bn at 0.377 BHD/USD), financing contracts BHD 4,014.3m, customer deposits BHD 5,395.1m (LDR 74.4%), net finance income BHD 243.3m, total operating income pre-quasi-equity BHD 286.6m, 9M26 net profit BHD 77.9m (BHD 70.1m attributable to shareholders vs BHD 58.9m 9M25, +19% YoY). Equity BHD 701.2m; CET1 15.7%, Total CAR 24.9%, NPF 4.3% (ex-POCI; 5.1% incl-POCI)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "SALAM $450m (BD 169.675m) 6.0% Perpetual AT1 Mudaraba Capital",
+      "tranche_name": "BHD 169.675m ($450m) Subordinated Perpetual Mudaraba AT1 Securities",
+      "instrument_type": "Additional Tier 1 (AT1) Perpetual Mudaraba",
+      "currency": "USD / BHD",
+      "amount_issued_usd_m": 450.1,
+      "amount_outstanding_usd_m": 450.1,
+      "coupon": "6.000% (perpetual discretionary distribution)",
+      "maturity": "Perpetual",
+      "maturity_date": "Perpetual",
+      "seniority": "Additional Tier 1 Subordinated",
+      "governing_law": "Bahrain / CBB Islamic Capital Framework",
+      "observation": "Note 8 9M26 FS: Classified in equity (BHD 169.675m) with BHD 10.1m semi-annual/annual profit distributions paid in H126; lifts Total CAR to 24.9%."
+    },
+    {
+      "instrument": "Murabaha Term Financings (BHD 1,286.1m / $3,411m)",
+      "tranche_name": "Senior Unsecured Murabaha Term Facilities & Repo Financings",
+      "instrument_type": "Senior Murabaha Term Financings",
+      "currency": "BHD / USD",
+      "amount_issued_usd_m": 3411.4,
+      "amount_outstanding_usd_m": 3411.4,
+      "coupon": "Fixed / SOFR-linked Sharia Profit Rate",
+      "maturity": "2029-12-31",
+      "maturity_date": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Bahrain Law / AAOIFI",
+      "observation": "BHD 1,286.1m at 30-Sep-26 (up from BHD 1,038.1m YE25) used alongside customer deposits to fund BHD 2,096.0m high-grade Sukuk/treasury portfolio."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 650.0,
+    "2027": 1200.0,
+    "2028": 850.0,
+    "2029": 711.4,
+    "2030_plus": 450.1,
+    "total_outstanding_usd_m": 3861.5,
+    "source": "Al Salam Bank 9M26 FS (BHD 1,286.1m Murabaha term financings + BHD 169.7m Perpetual AT1 converted at 0.377 BHD/USD peg)."
+  },
+  "covenant_analysis": {
+    "summary": "Central Bank of Bahrain (CBB) DSIB Islamic bank supervision under AAOIFI/Basel III rules. CET1 (15.7%) and Total CAR (24.9%) carry >1,200bp headroom above CBB 12.5% minimum CAR.",
+    "covenants": [
+      {
+        "covenant": "CBB Total Capital Adequacy Ratio (CAR) & CET1",
+        "limit": ">= 12.5% CBB Total CAR / >= 9.0% CET1 incl. CCB",
+        "actual": "CAR 24.9% / CET1 15.7% at 30-Sep-26",
+        "headroom": "+1,240bps Total CAR buffer"
+      },
+      {
+        "covenant": "Financing-to-Deposit Ratio (LDR)",
+        "limit": "Prudential CBB liquidity guidelines",
+        "actual": "74.4% at 30-Sep-26 (vs 76.5% YE25)",
+        "headroom": "Ample deposit + BHD 2.10bn Sukuk liquidity buffer"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Bahrain/CBB Sukuk Book (BHD 2.10bn) + Cash & CBB Balances (BHD 442m)",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 1172.0,
+    "total_liquidity_usd_m": 6732.0,
+    "maturity_date": "Perpetual",
+    "notes": "BHD 5,395.1m deposit franchise (74.4% LDR) paired with BHD 2,096.0m Sukuk investment portfolio and BHD 1,286.1m Murabaha term lines."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-19",
+    "verdict": {
+      "stance": "Marketweight / High-CAR GCC Islamic Banking Consolidator",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Al Salam Bank B.S.C. (Bahrain's largest Islamic bank with BHD 8.09bn / $21.5bn assets at 30-Sep-26) delivered +19% YoY parent net profit growth in 9M26 (BHD 70.1m; BHD 77.9m total) backed by a 24.9% Total CAR (15.7% CET1) and 74.4% financing-to-deposit ratio. Rising ex-POCI non-performing financing (4.3% vs 3.2% YE25), Bahrain sovereign linkage, and higher Murabaha repo/term wholesale reliance (BHD 1.29bn) are the key monitoring variables."
+    },
+    "positives": [
+      "Dominant Bahraini Islamic banking market share following serial M&A integrations (Ithmaar/KFH Bahrain acquisitions), reaching BHD 8.09bn ($21.5bn) total assets.",
+      "High capital buffer: Total CAR 24.9% and CET1 15.7% at 30-Sep-26 (BHD 701.2m equity incl. $450m perpetual AT1), providing >1,240bp headroom over CBB 12.5% floor.",
+      "Conservative financing-to-deposit ratio (74.4%) and BHD 2.10bn liquid Sukuk portfolio supporting strong 9M26 parent earnings growth (+19% YoY)."
+    ],
+    "negatives": [
+      "Asset quality softening: Non-performing financing (NPF ex-POCI) rose +110bps YTD from 3.2% at YE25 to 4.3% at 30-Sep-26 (5.1% incl-POCI).",
+      "Increased reliance on wholesale Murabaha term financings (BHD 1,286.1m at 30-Sep-26 vs BHD 1,038.1m YE25) alongside elevated sovereign Bahrain exposure.",
+      "Post-M&A integration complexity across real estate/private equity investment assets (associate & investment properties on balance sheet)."
+    ],
+    "background": "Bahrain Bourse and DFM-listed Al Salam Bank B.S.C. (est. 2006) is Bahrain's largest Sharia-compliant banking group ($21.5bn assets) providing retail, corporate, private banking, and treasury services across Bahrain, Algeria (Al Salam Bank Algeria), and regional GCC markets.",
+    "recent_drivers": [
+      "9M26 KPMG-Reviewed IFRS Results: Total assets BHD 8,094.4m, financing BHD 4,014.3m, deposits BHD 5,395.1m (74.4% LDR), net profit BHD 77.9m (attributable BHD 70.1m, +19% YoY); CET1 15.7%, CAR 24.9%.",
+      "Asset Quality Watch: NPF ratio increased from 3.2% ex-POCI at YE25 (4.2% incl-POCI) to 4.3% ex-POCI (5.1% incl-POCI) at 30-Sep-26.",
+      "Funding & Capital Mix: Murabaha term financings expanded +23.9% YTD to BHD 1,286.1m ($3.41bn) to fund Sukuk holdings (BHD 2.10bn), while $450m 6.0% AT1 remained in equity."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY 2026 Audited Consolidated IFRS Financial Statements",
+        "impact": "Tracks whether NPF ratio peaks below 4.5% ex-POCI and full-year net profit growth."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "GCC Rate Cycle & Bahrain Sovereign Fiscal Progress",
+        "impact": "Guides Murabaha funding costs and sovereign Sukuk portfolio yields."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Identify the specific sectors or borrowers driving the +110bps YTD increase in ex-POCI NPF ratio from 3.2% to 4.3% at 30-Sep-26.",
+        "focus_area": "Asset Quality & Provisioning",
+        "relevance": "Tests Stage 3 provisioning adequacy and legacy KFH Bahrain portfolio cleanup."
+      },
+      {
+        "question": "Clarify the duration, asset quality, and sovereign vs corporate mix of the BHD 2.10bn Sukuk portfolio funded in part by BHD 1.29bn Murabaha term lines.",
+        "focus_area": "Treasury & Wholesale Funding",
+        "relevance": "Monitors asset-liability spread and wholesale funding sensitivity."
+      },
+      {
+        "question": "Detail call/reset mechanics and distribution plans on the BHD 169.7m ($450m) 6.0% perpetual AT1 Mudaraba.",
+        "focus_area": "Capital Structure",
+        "relevance": "CET1 at 15.7% leaves flexibility for future capital optimization."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy, Earnings Growth & Liquidity",
+      "management_target": "Sustain Total CAR >20% and double-digit attributable net profit growth post-M&A synergies",
+      "current_runrate": "9M26 Total CAR 24.9%, CET1 15.7%, attributable NPAT +19% YoY (BHD 70.1m), LDR 74.4%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Profitability and capital buffers remain above targets, though NPF uptick to 4.3% requires monitoring.",
+      "last_guided_source": "Al Salam Bank 9M26 KPMG-Reviewed Interim FS",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-15",
+    "period": "FY 2026 Audited",
+    "source": "Al Salam Bank Bahrain Bourse / DFM Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "Initial Institutional Coverage — Al Salam Bank B.S.C.",
+      "source": "Al Salam Bank KPMG-Reviewed 9M26 Interim FS & Audited FY25 Comparative (BHD m)",
+      "status": "Active",
+      "summary": "Built 2025A–9M26 BHD Islamic bank model (9M26 assets BHD 8,094.4m, financing BHD 4,014.3m, deposits BHD 5,395.1m, NPAT BHD 77.9m, CET1 15.7%, CAR 24.9%, NPF 4.3%)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "alsalam_bh",
+      "section": "Financials & Capital",
+      "date": "2026-12-19",
+      "source": "Al Salam Bank 9M26 Interim FS",
+      "note": "9M26 assets BHD 8.09bn ($21.5bn), financing BHD 4.01bn, deposits BHD 5.40bn (LDR 74.4%), NPAT BHD 77.9m (+19% owner YoY), CAR 24.9%, CET1 15.7%, NPF 4.3% ex-POCI, $450m AT1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

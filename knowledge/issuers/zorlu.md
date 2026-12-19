@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/zorlu.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- ZOREN 11.00% 2030: price 63.5, YTM 27.2%, spread 2250bp (as of 2026-12-15).
+- ZOREN 11.00% 2030: price 63.5, YTM 27.2%, spread 2250bp (as of 2026-12-19).
 - Rating as recorded: Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

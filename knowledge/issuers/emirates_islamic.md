@@ -4,7 +4,7 @@ _Page created 14-Dec-26 from `database/issuers/emirates_islamic.json`. Dated, so
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A+ Stable (Fitch) / A2 (Moody's).
 

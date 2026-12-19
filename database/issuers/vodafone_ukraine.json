@@ -16,10 +16,10 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-19",
     "model_type": "corp",
     "financials_currency": "UAH",
-    "provenance": "financials built 27-Nov-26 from VF Ukraine FY24/FY25 Annual Reports & H126 Results; quotes await [BBG]"
+    "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -45,6 +45,36 @@
       "net_leverage": 1.55,
       "observations": {
         "notes": "FY25 revenue UAH 27.8bn (~$639m, +14% YoY), OIBDA UAH 14.0bn (+15% YoY, 50.4% margin); repaid $99.9m of $400m Eurobond in Feb-25 and extended ~$300m at 9.625% to Feb-27 (adj leverage ~1.5x-1.6x)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "UAH",
+      "source": "Vodafone Ukraine (PrJSC VF Ukraine) H1 2026 Financial Results Release (UAH m)",
+      "revenue": 14950.0,
+      "ebitda": 7320.0,
+      "reported_ebitda": 7320.0,
+      "calculated_ebitda": 7320.0,
+      "net_profit": 1950.0,
+      "capex": 3510.0,
+      "observations": {
+        "notes": "H126 revenue UAH 14.95bn (+12% YoY), OIBDA UAH 7.32bn (+8% YoY, 49.0% margin), net profit UAH 1.95bn (+14% YoY), capex UAH 3.51bn (+32% YoY on battery/grid resilience and 4G network density)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "UAH",
+      "source": "Vodafone Ukraine (PrJSC VF Ukraine) 9M 2026 Financial Results Release (UAH m)",
+      "revenue": 22880.0,
+      "ebitda": 11210.0,
+      "reported_ebitda": 11210.0,
+      "calculated_ebitda": 11210.0,
+      "net_profit": 3030.0,
+      "capex": 5510.0,
+      "observations": {
+        "notes": "9M26 revenue UAH 22.88bn (+13% YoY), OIBDA UAH 11.21bn (+9% YoY, 49.0% margin), net profit UAH 3.03bn (+20% YoY), capex UAH 5.51bn. 12 days to 31-Dec-26 par call step-down on $300m 9.625% Feb-27 Eurobonds ahead of imminent refinancing execution."
       }
     }
   ],
@@ -96,6 +126,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "19-Dec-26 Par Call & 9M26 Operational Update: 12 days remaining until the 31-Dec-26 par redemption call step-down on the ~$300m 9.625% Feb-27 Eurobond; 9M26 revenue +13% YoY to UAH 22.88bn, OIBDA UAH 11.21bn (49.0%), NPAT +20% to UAH 3.03bn, capex UAH 5.51bn.",
       "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing.",
       "Implemented 01-Dec-26 fixed broadband ('Gigabit Net') tariff hike to cover autonomous backup-power diesel/battery costs and crossed 1m 5G testers in Kyiv ahead of 31-Dec par call on $273.66m Feb-27 notes via DFC.",
       "Dec-26 Early Redemption Notice (31-Dec-26): Set early full redemption date of 31-Dec-26 at par plus accrued interest for remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) funded via up to $350m US DFC facility.",
@@ -189,6 +220,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "H126/9M26 Interims Added & 31-Dec-26 Par Call Countdown",
+      "source": "VF Ukraine H126 & 9M26 Releases (UAH m)",
+      "status": "Active",
+      "summary": "Added H126 (rev UAH 14.95bn, OIBDA UAH 7.32bn, NPAT UAH 1.95bn, capex UAH 3.51bn) & 9M26 (rev UAH 22.88bn, OIBDA UAH 11.21bn, NPAT UAH 3.03bn, capex UAH 5.51bn); tracked 31-Dec-26 par call window."
+    },
     {
       "date": "2026-12-17",
       "title": "31-Dec Par Redemption via DFC Facility Watch",
@@ -405,6 +443,19 @@
       "date": "2026-12-18",
       "period_name": "2026-12-18",
       "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

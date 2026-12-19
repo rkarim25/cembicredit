@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 19-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -22,7 +22,7 @@ _Auto data snapshot, 18-Dec-26: latest sourced values from the data record; the 
 | Government debt | 29.5 % GDP | Q2-26 | HMB |
 | Fiscal balance | -5.2 % GDP | 2026E | HMB, FY26 deficit tracking |
 | External debt | 31.8 % GDP | 30-Jun-26 | HMB (Treasury and Finance Ministry) |
-| Real GDP growth | 2.8 % | 2026F | Fitch forecast via Hürriyet Daily News |
+| Real GDP growth | 2.6 % | 2026F (Fitch Dec-26 outlook) | Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) |
 | Nominal GDP | 1,640 USD bn | 2026E | IMF WEO 2026 |
 | Bank NPL ratio | 2.6 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 16.59 % | 2026-Q2 | IMF FSI |
@@ -315,3 +315,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 12-Dec-26 (CEMBI credit & macro desk update)
 - [Monetary] 10-Dec-26 MPC: TCMB held the 1-week repo policy rate unchanged at 36.00% (overnight lending 39.00%, borrowing 34.50%), citing decelerating underlying inflation and softer domestic demand while maintaining readiness to tighten if inflation deteriorates (TCMB / Investing.com / Intellinews, 10-Dec-26).
+
+### 19-Dec-26 (CEMBI credit & macro desk update)
+- [Monetary] CBRT 2027 Monetary Policy Framework reiterated tight monetary stance post the 36.00% repo hold toward a 5.0% medium-term inflation target; Fitch expects 2026 real GDP growth at 2.6% with a neutral outlook on Turkish banks entering 2027 on margin/asset-quality stabilization (CBRT / Fitch Ratings, 18–19 Dec-26).

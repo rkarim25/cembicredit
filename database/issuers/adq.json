@@ -1,0 +1,368 @@
+{
+  "metadata": {
+    "id": "adq",
+    "name": "Abu Dhabi Developmental Holding Company PJSC (ADQ)",
+    "ticker": "ADQABU",
+    "country": "United Arab Emirates",
+    "region": "GCC/Middle East",
+    "sector": "Financials / Diversified Sovereign Holding",
+    "type": "corp",
+    "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "ADQABU 5.500% May 2034 ($1.25bn, XS2816006725)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ADQ_Credit_Model.xlsx",
+    "notion_id": "43b1d0ad-68c6-812c-8176-fa3726d00c03",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADQ_Credit_Model.xlsx",
+    "last_updated": "2026-12-19",
+    "model_type": "corp",
+    "financials_currency": "AED",
+    "provenance": "financials built 19-Dec-26 from ADQ Audited FY24/FY25 Consolidated IFRS FS, PwC-Reviewed H126 IAS 34 FS, and GMTN Final Terms (AED m); quotes await [BBG]",
+    "net_leverage_2025a": 2.61,
+    "fcf_2025a": 23259.0
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "ADQ Audited Consolidated IFRS Financial Statements FY2024 / FY2025 Comparative (AED m)",
+      "revenue": 127890.0,
+      "ebit": 27744.0,
+      "da": 19982.0,
+      "calculated_ebitda": 47726.0,
+      "reported_ebitda": 47726.0,
+      "ebitda": 47726.0,
+      "net_profit": 25890.0,
+      "cfo": 87381.0,
+      "ocf": 87381.0,
+      "capex": 107805.0,
+      "cash_interest": 6493.0,
+      "tax_expense": 1158.0,
+      "fcf": -20424.0,
+      "cash": 81717.0,
+      "gross_debt": 223446.0,
+      "net_debt": 139535.0,
+      "net_leverage": 2.92,
+      "assets": 921741.0,
+      "equity": 482560.0,
+      "observations": {
+        "notes": "Audited FY24 consolidated revenue AED 127,890m, operating profit AED 27,744m + D&A AED 19,982m = calculated EBITDA AED 47,726m (reported IFRS base; includes consolidated portfolio ops incl. TAQA, AD Ports, Etihad Airways, PureHealth, Louis Dreyfus Co). Net OCF AED 87,381m (after AED 6,493m finance cost paid & AED 1,158m tax paid; aided by AED 44bn+ working capital / government grant inflows) less AED 107,805m PP&E/intangible/investment capex = AED -20,424m. Cash AED 81,717m (excl. AED 2,194m restricted); borrowings AED 207,276m + leases AED 16,170m = AED 223,446m gross debt (Note 25.4 net debt AED 139,535m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "ADQ Audited Consolidated IFRS Financial Statements FY2025 (AED m)",
+      "revenue": 148152.0,
+      "ebit": 43552.0,
+      "da": 21489.0,
+      "calculated_ebitda": 65041.0,
+      "reported_ebitda": 65041.0,
+      "ebitda": 65041.0,
+      "net_profit": 43037.0,
+      "cfo": 55843.0,
+      "ocf": 55843.0,
+      "capex": 32584.0,
+      "cash_interest": 11224.0,
+      "tax_expense": 1826.0,
+      "fcf": 23259.0,
+      "cash": 82489.0,
+      "gross_debt": 255520.0,
+      "net_debt": 169536.0,
+      "net_leverage": 2.61,
+      "assets": 996777.0,
+      "equity": 521383.0,
+      "observations": {
+        "notes": "Audited FY25 rev AED 148,152m (+15.8% YoY), operating profit AED 43,552m (incl. AED 23,539m other operating income of which AED 20,243m FVTPL gain, plus AED 2,786m gov grants) + D&A AED 21,489m = EBITDA AED 65,041m (ex-FVTPL recurring EBITDA ~AED 44.8bn). Net OCF AED 55,843m (after AED 11,224m interest paid & AED 1,826m tax paid) less AED 32,584m PP&E/intangible capex = AED +23,259m FCF. Cash AED 82,489m (excl. AED 3,495m restricted); borrowings AED 233,126m + leases AED 22,394m = AED 255,520m gross debt (Note 25.4 net debt AED 169,536m; 2.61x headline / 3.78x ex-FVTPL)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "ADQ Condensed Consolidated Interim IFRS FS (PwC-Reviewed IAS 34) H1 2026 (AED m)",
+      "revenue": 77931.0,
+      "ebit": 33767.0,
+      "da": 11312.0,
+      "calculated_ebitda": 45079.0,
+      "reported_ebitda": 45079.0,
+      "ebitda": 45079.0,
+      "net_profit": 30741.0,
+      "cfo": 23522.0,
+      "ocf": 23522.0,
+      "capex": 12384.0,
+      "cash_interest": 5785.0,
+      "tax_expense": 16.0,
+      "fcf": 11138.0,
+      "cash": 88731.0,
+      "gross_debt": 276683.0,
+      "net_debt": 184320.0,
+      "net_leverage": 2.3,
+      "assets": 1048028.0,
+      "equity": 520356.0,
+      "observations": {
+        "notes": "H126 IAS 34 rev AED 77,931m, EBIT AED 33,767m + D&A AED 11,312m = AED 45,079m EBITDA, net profit AED 30,741m. Net OCF AED 23,522m (after AED 5,785m interest paid & AED 16m tax paid) less AED 12,384m PP&E/intangible capex = AED 11,138m FCF. Cash AED 88,731m (excl. AED 3,632m restricted); borrowings AED 254,792m + leases AED 21,891m = AED 276,683m gross debt (net debt AED 184,320m) after acquiring extra 8.09% in TAQA for AED 25,244m (to 98.12%) and TAQA repaying $1.0bn bond on 24-Jun-26."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "ADQABU 5.375% Notes due May 2029",
+      "tranche_name": "ADQ GMTN $1.25bn 5.375% Senior Unsecured Notes due 08-May-2029",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1250.0,
+      "amount_outstanding_usd_m": 1250.0,
+      "coupon": "5.375%",
+      "maturity": "2029-05-08",
+      "maturity_date": "2029-05-08",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS2816006303 (RegS) / US00402D2A25 (144A)",
+      "governing_law": "English Law",
+      "observation": "Issued May-24 at 99.469% (5.498% reoffer yield); listed on LSE and ADX."
+    },
+    {
+      "instrument": "ADQABU 4.500% Notes due May 2030",
+      "tranche_name": "ADQ GMTN $1.00bn 4.500% Senior Unsecured Notes due 06-May-2030",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "4.500%",
+      "maturity": "2030-05-06",
+      "maturity_date": "2030-05-06",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS3061310101 (RegS) / US00402AAA97 (144A)",
+      "governing_law": "English Law",
+      "observation": "Issued May-25 at 99.404% (4.635% reoffer yield); listed on LSE and ADX."
+    },
+    {
+      "instrument": "ADQABU 4.375% Notes due October 2031",
+      "tranche_name": "ADQ GMTN $1.00bn 4.375% Senior Unsecured Notes due 02-Oct-2031",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "4.375%",
+      "maturity": "2031-10-02",
+      "maturity_date": "2031-10-02",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS2907161363 (RegS) / US00402D2C80 (144A)",
+      "governing_law": "English Law",
+      "observation": "Issued Oct-24 at 99.357% (4.483% reoffer yield); listed on LSE and ADX."
+    },
+    {
+      "instrument": "ADQABU 5.500% Notes due May 2034",
+      "tranche_name": "ADQ GMTN $1.25bn 5.500% Senior Unsecured Notes due 08-May-2034",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1250.0,
+      "amount_outstanding_usd_m": 1250.0,
+      "coupon": "5.500%",
+      "maturity": "2034-05-08",
+      "maturity_date": "2034-05-08",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS2816006725 (RegS) / US00402D2B08 (144A)",
+      "governing_law": "English Law",
+      "observation": "10Y benchmark tranche issued May-24 at 99.507% (5.565% reoffer yield); LSE/ADX."
+    },
+    {
+      "instrument": "ADQABU 5.000% Notes due May 2035",
+      "tranche_name": "ADQ GMTN $1.00bn 5.000% Senior Unsecured Notes due 06-May-2035",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "5.000%",
+      "maturity": "2035-05-06",
+      "maturity_date": "2035-05-06",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS3061312909 (RegS) / US00402AAB70 (144A)",
+      "governing_law": "English Law",
+      "observation": "Issued May-25 at 99.001% (5.129% reoffer yield); listed on LSE and ADX."
+    },
+    {
+      "instrument": "ADQABU 5.250% Notes due October 2054",
+      "tranche_name": "ADQ GMTN $1.00bn 5.250% Senior Unsecured Notes due 02-Oct-2054",
+      "instrument_type": "Senior Unsecured Eurobond (GMTN RegS/144A)",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "5.250%",
+      "maturity": "2054-10-02",
+      "maturity_date": "2054-10-02",
+      "seniority": "Senior Unsecured (HoldCo)",
+      "isin": "XS2907245208 (RegS) / US00402D2D63 (144A)",
+      "governing_law": "English Law",
+      "observation": "30Y long-bond tranche issued Oct-24 at 98.794% (5.331% reoffer yield); LSE/ADX."
+    },
+    {
+      "instrument": "Consolidated HoldCo/OpCo Loans, RCFs, Murabaha & DoF ENEC Facility",
+      "tranche_name": "HoldCo Syndicated Facilities + Subsidiaries Debt (TAQA, AD Ports, Etihad, LDC, DoF ENEC)",
+      "instrument_type": "Bank Loans, RCFs, Subsidiary Bonds & Shareholder Loan",
+      "currency": "Multi (USD/AED/EUR)",
+      "amount_issued_usd_m": 62872.0,
+      "amount_outstanding_usd_m": 62872.0,
+      "coupon": "SOFR/EIBOR + margin & Fixed",
+      "maturity": "2053-12-31",
+      "maturity_date": "2053-12-31",
+      "seniority": "HoldCo Pari Passu / OpCo Structurally Senior",
+      "governing_law": "UAE / English Law",
+      "observation": "H126 total consolidated borrowings AED 254.79bn ($69.37bn at 3.6725 AED/USD) less $6.50bn HoldCo GMTNs = $62.87bn across HoldCo $5bn Oct-30 term loan, $9bn syndicated RCFs (Jun-27/Dec-27/Jun-28), AED 8bn Murabaha Sep-30, AED 66.7bn DoF ENEC loan due 2053, and OpCo debt (TAQA, AD Ports, Etihad, LDC)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 6400.0,
+    "2027": 4500.0,
+    "2028": 4200.0,
+    "2029": 3250.0,
+    "2030_plus": 51022.0,
+    "total_outstanding_usd_m": 69372.0,
+    "source": "ADQ H126 Consolidated FS (AED 254.79bn borrowings + Note 12 GMTN Final Terms USD 6.50bn due 2029-2054; converted at pegged 3.6725 AED/USD); OpCo/ENEC DoF amortisation anchored post-2030."
+  },
+  "covenant_analysis": {
+    "summary": "Investment-grade Sovereign HoldCo GMTN documentation (Aa2/AA) carries standard negative pledge (limiting HoldCo secured indebtedness), cross-acceleration ($100m threshold), and 100% Government of Abu Dhabi ownership framework; HoldCo has no financial maintenance leverage covenants under GMTNs.",
+    "covenants": [
+      {
+        "covenant": "GMTN HoldCo Negative Pledge & Priority Debt Guardrail",
+        "limit": "Restrictions on HoldCo Security Interests without equal & ratable security",
+        "actual": "Unencumbered HoldCo portfolio; OpCo debt non-recourse to ADQ PJSC",
+        "headroom": "Substantial IG cushion (100% Gov of Abu Dhabi owned)"
+      },
+      {
+        "covenant": "Change of Government Control / GRE Support Framework",
+        "limit": "Abu Dhabi Emirate sovereign ownership & strategic mandate",
+        "actual": "100% owned by Government of Abu Dhabi",
+        "headroom": "Core GRE pillar alongside ADIA and Mubadala"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ADQ HoldCo Undrawn Syndicated RCFs ($9.0bn) + Consolidated Cash (AED 88.7bn)",
+    "total_committed_capacity_usd_m": 9000.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 9000.0,
+    "cash_and_equivalents_usd_m": 24161.0,
+    "total_liquidity_usd_m": 33161.0,
+    "maturity_date": "2028-06-30",
+    "notes": "H126 consolidated unrestricted cash AED 88,731m ($24.16bn at 3.6725) plus $9.0bn HoldCo RCF tranches maturing Jun-27 ($4.0bn), Dec-27 ($2.5bn), and Jun-28 ($2.5bn), alongside $5.0bn Oct-30 term loan and AED 8.0bn Murabaha."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": null,
+    "base_case_px": null,
+    "recovery_floor_pct": null,
+    "recovery_base_pct": null,
+    "implied_stress_ev_multiple": "IG Sovereign HoldCo (Aa2 / AA Stable; AED 1,048bn consolidated assets)",
+    "restructuring_framework": "UAE / Abu Dhabi Law & English Law GMTN Programme",
+    "thesis": "ADQ (Aa2/AA) is Abu Dhabi's AED 1,048bn ($285bn) consolidated sovereign operating holding company controlling critical infrastructure and strategic champions (TAQA 98.12%, AD Ports 75.4%, Etihad Airways, PureHealth, EGA 50%, Louis Dreyfus 45%). HoldCo GMTN bondholders sit structurally subordinated to non-recourse OpCo debt (TAQA, AD Ports, ENEC's AED 66.7bn DoF loan) but are protected by diversified dividend capacity, AED 88.7bn cash, and 100% Emirate of Abu Dhabi ownership."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-19",
+    "verdict": {
+      "stance": "Marketweight / Core Abu Dhabi Sovereign Proxy (Aa2 / AA Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "ADQ delivers sovereign-grade credit stability (Aa2/AA) backed by AED 1,048.0bn consolidated assets at 30-Jun-26, H126 revenue of AED 77.93bn, and AED 88.73bn unrestricted cash. Structural subordination at HoldCo behind non-recourse OpCo debt (TAQA, AD Ports, ENEC) and heavy portfolio M&A (AED 25.24bn TAQA stake buy-in in H126) are offset by $9.0bn undrawn HoldCo RCFs and direct Government of Abu Dhabi capitalization."
+    },
+    "positives": [
+      "Direct 100% Government of Abu Dhabi ownership and Aa2/AA parity with Abu Dhabi sovereign credit via strategic domestic utilities, ports, aviation, and healthcare monopolies.",
+      "Large consolidated scale: FY25 revenue AED 148.15bn (+15.8% YoY), H126 revenue AED 77.93bn, FY25 net OCF AED 55.84bn, FCF AED 23.26bn, and H126 unrestricted cash AED 88.73bn ($24.16bn).",
+      "Long-dated HoldCo GMTN curve ($6.50bn across 2029, 2030, 2031, 2034, 2035, 2054) supplemented by $9.0bn committed HoldCo RCFs through Jun-28."
+    ],
+    "negatives": [
+      "Structural subordination of HoldCo GMTN creditors behind OpCo debt across TAQA, AD Ports, Etihad Airways, and ENEC's AED 66.7bn DoF facility.",
+      "Recurring consolidated FVTPL valuation swings (FY25 EBIT included AED 20.24bn FVTPL gains) and opportunistic M&A cash deployment (AED 25.24bn H126 TAQA minority buyout).",
+      "Elevated gross consolidated borrowings (AED 254.79bn / $69.37bn ex-leases at 30-Jun-26) tied to strategic national infrastructure build-out."
+    ],
+    "background": "Established in 2018 and 100% owned by the Government of Abu Dhabi, ADQ is an Abu Dhabi-based holding company consolidating strategic sovereign operating assets across energy/utilities (TAQA 98.12%, ENEC), transport/logistics (AD Ports, Etihad Airways, Abu Dhabi Airports), healthcare (PureHealth), agri-food (LDC 45%, Silal), and industrial/financial holdings.",
+    "recent_drivers": [
+      "H126 IAS 34 Financial Statements: Consolidated revenue AED 77,931m, EBIT AED 33,767m, EBITDA AED 45,079m, net profit AED 30,741m, OCF AED 23,522m, FCF AED 11,138m; acquired extra 8.09% of TAQA for AED 25,244m (to 98.12%) while TAQA repaid $1.0bn bond on 24-Jun-26.",
+      "FY25 Audited Consolidated IFRS Results: Revenue rose +15.8% YoY to AED 148,152m, EBITDA reached AED 65,041m (ex-FVTPL ~AED 44.8bn), OCF AED 55,843m, FCF AED +23,259m; issued $2.0bn GMTN 2030/2035 tranches in May-25.",
+      "Capital Structure Refinancing (2024–2026): Built a liquid $6.50bn HoldCo USD curve across 6 benchmarks (2029–2054) alongside $5bn Oct-30 term loan, $9bn RCFs, and AED 8bn Murabaha."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY 2026 Audited Consolidated IFRS Financial Statements",
+        "impact": "Monitors HoldCo dividend inflows from TAQA (now 98.12% owned), AD Ports, and Etihad alongside consolidated capex discipline."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "$4.0bn Tranche of Syndicated HoldCo RCF Maturity",
+        "impact": "Routine refinancing / extension of short-dated RCF tranche ahead of mid-2027."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide HoldCo-only dividend inflow vs interest/opex coverage following the H126 AED 25.24bn buy-in raising TAQA ownership to 98.12%.",
+        "focus_area": "HoldCo Cash Flow & Structural Subordination",
+        "relevance": "Separates standalone HoldCo debt service from consolidated OpCo EBITDA."
+      },
+      {
+        "question": "Clarify expected 2027 GMTN issuance pace vs $5bn Oct-30 term loan drawdown and AED 8bn Murabaha utilization.",
+        "focus_area": "Funding & Curve Supply",
+        "relevance": "Tracks technical supply across the USD ADQABU 2029-2054 curve."
+      },
+      {
+        "question": "Detail recurring cash EBITDA ex-FVTPL fair-value gains and timing of Etihad / PureHealth / AD Ports dividend distributions.",
+        "focus_area": "Earnings Quality",
+        "relevance": "FY25 consolidated EBIT benefited from AED 20.24bn non-cash FVTPL gains."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Abu Dhabi GRE Rating Parity & HoldCo Liquidity Buffer",
+      "management_target": "Maintain Aa2/AA parity with Abu Dhabi and multi-year HoldCo cash + RCF runway",
+      "current_runrate": "Aa2/AA Stable; $24.16bn consolidated unrestricted cash + $9.0bn RCFs at 30-Jun-26",
+      "tracking_status": "On Track",
+      "variance_analysis": "H126 net leverage 2.30x annualized (2.61x FY25 headline); funded TAQA buyout without pressuring IG liquidity.",
+      "last_guided_source": "ADQ Audited FY25 & H126 IFRS Statements",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-30",
+    "period": "FY 2026 Audited",
+    "source": "ADQ / LSE Annual GMTN Reporting Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "Initial Institutional Coverage — ADQ (Aa2 / AA Stable)",
+      "source": "ADQ Audited FY24/FY25 FS, PwC-Reviewed H126 IAS 34 FS & 6 GMTN Final Terms (AED m)",
+      "status": "Active",
+      "summary": "Built 2024A–H126 AED corporate model (H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn) and mapped all $6.50bn HoldCo GMTNs (2029–2054)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "adq",
+      "section": "Financials & Capital Structure",
+      "date": "2026-12-19",
+      "source": "ADQ FY24/FY25 & H126 IFRS FS + Final Terms",
+      "note": "H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn (net AED 184.32bn); $6.50bn GMTNs (2029–2054) Aa2/AA."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.92,
+      "ebitda": 47726.0,
+      "fcf": -20424.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

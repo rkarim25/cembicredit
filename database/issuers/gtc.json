@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
     "tier": "High Yield / B",
-    "benchmark_bond": "GTC Aurora 6.500% Oct 2030 Senior Secured Notes (€455m, XS3201265769)",
+    "benchmark_bond": "GTC Aurora 6.500% Oct 2030 Senior Secured Notes (\u20ac455m, XS3201265769)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -165,7 +165,7 @@
     "base_case_px": 98.0,
     "recovery_floor_pct": 72.0,
     "recovery_base_pct": 98.0,
-    "implied_stress_ev_multiple": "Fitch RR3 (51%–70% Secured Recovery) / 57.7% Net LTV",
+    "implied_stress_ev_multiple": "Fitch RR3 (51%\u201370% Secured Recovery) / 57.7% Net LTV",
     "restructuring_framework": "Polish / Luxembourg / English Law Collateral Package",
     "thesis": "CEE/SEE commercial & German residential landlord (EUR 2.41bn investment properties + EUR 156m financial assets vs EUR 1.51bn net debt = 57.7% Net LTV). March-26 payoff of old Aurora 2026 notes removed near-term bond default risk (auditor going-concern emphasis removed), while EUR 455m 2030 notes carry senior security rated B+/RR3 by Fitch."
   },
@@ -187,7 +187,7 @@
     "negatives": [
       "Elevated Net LTV of 57.7% (Eurobond LTV 55.7% vs 60% cap) leaves limited headroom against further CEE office or German residential yield expansion (-EUR 53m 9M26 reval loss).",
       "Rising average debt cost (5.67% vs 4.56% YE25) keeps FCCR tight at 1.59x (vs 1.25x covenant) and post-capex/post-interest FCF negative (-EUR 44.3m in 9M26).",
-      "Corporate governance overhang tied to Hungarian parent Optimum Ventures / Pallas Athéné foundation."
+      "Corporate governance overhang tied to Hungarian parent Optimum Ventures / Pallas Ath\u00e9n\u00e9 foundation."
     ],
     "background": "Warsaw- and Johannesburg-listed CEE commercial real estate landlord (41 completed commercial buildings / 686k sqm GLA at 87% occupancy across Poland, Hungary, Romania, Serbia, Bulgaria, Croatia plus ~4,900 German residential flats).",
     "recent_drivers": [
@@ -214,7 +214,7 @@
     ],
     "management_questions": [
       {
-        "question": "Detail target asset disposal proceeds for 2027 (German residential units, Pixel Poznań, Budapest land) to bring Net LTV below 55%.",
+        "question": "Detail target asset disposal proceeds for 2027 (German residential units, Pixel Pozna\u0144, Budapest land) to bring Net LTV below 55%.",
         "focus_area": "Deleveraging & LTV",
         "relevance": "Eurobond LTV at 55.7% sits 4.3pp from the 60% covenant."
       },
@@ -249,10 +249,10 @@
   "historical_notes": [
     {
       "date": "2026-12-18",
-      "title": "Initial Institutional Coverage — Globe Trade Centre S.A. (Fitch B / B+ Secured)",
+      "title": "Initial Institutional Coverage \u2014 Globe Trade Centre S.A. (Fitch B / B+ Secured)",
       "source": "GTC FY25 Results & Q3/9M 2026 Consolidated Interim Report (EUR m)",
       "status": "Active",
-      "summary": "Built 2024A–9M26 EUR model from GTC IFRS reports (9M26 rental rev EUR 156.4m, Adj. EBITDA EUR 92.2m, OCF EUR 75.9m, capex EUR 59.4m, interest paid EUR 60.8m, gross debt EUR 1,594.6m, Net LTV 57.7%, XS3201265769 EUR 455m 6.50% Oct-30 secured notes)."
+      "summary": "Built 2024A\u20139M26 EUR model from GTC IFRS reports (9M26 rental rev EUR 156.4m, Adj. EBITDA EUR 92.2m, OCF EUR 75.9m, capex EUR 59.4m, interest paid EUR 60.8m, gross debt EUR 1,594.6m, Net LTV 57.7%, XS3201265769 EUR 455m 6.50% Oct-30 secured notes)."
     }
   ],
   "annotations": [
@@ -269,6 +269,19 @@
       "date": "2026-12-18",
       "period_name": "2026-12-18",
       "timestamp": "2026-12-18T05:14:09.537644",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 14.22,
+      "ebitda": 108.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
       "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
       "price": null,
       "ytm": null,

@@ -204,6 +204,13 @@
     "note": "Fitch affirmed AA Stable on ADNOC Murban RSC Ltd (~$5.5bn raised across 2029/2035/2054 USD bonds & sukuk)."
   },
   {
+    "issuer_id": "adq",
+    "section": "Financials & Capital Structure",
+    "date": "2026-12-19",
+    "source": "ADQ FY24/FY25 & H126 IFRS FS + Final Terms",
+    "note": "H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn (net AED 184.32bn); $6.50bn GMTNs (2029–2054) Aa2/AA."
+  },
+  {
     "issuer_id": "afc",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
@@ -293,6 +300,13 @@
     "topic": "Deleveraging & Balance Sheet Headroom",
     "source": "Desk Credit Profile",
     "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
+  },
+  {
+    "issuer_id": "airbaltic",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "SDNY Bankruptcy Court Filing / Latvian Gov (17–18 Dec-26)",
+    "note": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming liquidity; extends binding investment deadline to 13-Mar-27 and plan approval to 12-May-27."
   },
   {
     "issuer_id": "airbaltic",
@@ -417,6 +431,13 @@
     "note": "9M26 rev +10% to SAR 18.22bn, PAT SAR 1.99bn, company net lev ~2.1x; S&P BBB- Stable on SAR 18bn 2024-28 capex; $1.25bn USD sukuks."
   },
   {
+    "issuer_id": "alsalam_bh",
+    "section": "Financials & Capital",
+    "date": "2026-12-19",
+    "source": "Al Salam Bank 9M26 Interim FS",
+    "note": "9M26 assets BHD 8.09bn ($21.5bn), financing BHD 4.01bn, deposits BHD 5.40bn (LDR 74.4%), NPAT BHD 77.9m (+19% owner YoY), CAR 24.9%, CET1 15.7%, NPF 4.3% ex-POCI, $450m AT1."
+  },
+  {
     "issuer_id": "ameriabank",
     "sector": "Banks",
     "topic": "FY25 Profit AMD 72.6bn (25% ROE) & $100m AT1",
@@ -494,6 +515,13 @@
     "topic": "Oct-26 $400m Sukuk & 2027 Tender",
     "source": "Arada Oct-26 Issuance Release",
     "note": "Issued $400m 5Y senior unsecured sukuk at 8.875% (>$700m book) and launched $180m tender cap on 2027 trust certificates."
+  },
+  {
+    "issuer_id": "aragvi",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "Aragvi Holding International / ING Syndicate Disclosure (17–18 Dec-26)",
+    "note": "Borrowing Base PXF extended 6 months to 30-Jun-27 alongside first rolling 3-month cash flow test delivery on 18-Dec-26."
   },
   {
     "issuer_id": "aragvi",
@@ -975,6 +1003,13 @@
   },
   {
     "issuer_id": "braskem",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "São Paulo 2nd Bankruptcy Court / Braskem CVM Filing (18-Dec-26)",
+    "note": "Court grants 30 days to formalize creditor adhesions and file definitive extrajudicial plan while extending stay protection to 20-Jun-27; Bahia 20 ktpa DCPD plant launched."
+  },
+  {
+    "issuer_id": "braskem",
     "section": "Restructuring Timeline",
     "date": "2026-12-18",
     "source": "São Paulo Court / Braskem (17-Dec-26)",
@@ -1052,6 +1087,13 @@
     "topic": "Maceió Liabilities De-risking",
     "source": "Fitch Ratings",
     "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Maceió relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises."
+  },
+  {
+    "issuer_id": "brd_ro",
+    "section": "Financials & Capital",
+    "date": "2026-12-19",
+    "source": "BRD FY24/FY25 & 9M26 IFRS FS",
+    "note": "9M26 assets RON 99.60bn, loans RON 60.08bn, deposits RON 73.49bn, NPAT RON 1,175.6m, CET1 18.3%, CAR 21.1%, MREL 31.8%, LCR 165%, NPL 2.7%, EUR 1.20bn SG MREL/T2."
   },
   {
     "issuer_id": "bsf",
@@ -1551,6 +1593,13 @@
     "topic": "Holding Company Structural Priority",
     "source": "Offering Circular Waterfall",
     "note": "Ring-fenced operational subsidiaries upstream robust dividends to service holding company debt without structural entrapment."
+  },
+  {
+    "issuer_id": "dtek",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "DTEK Renewables / Group Energy Updates (18–19 Dec-26)",
+    "note": "Seeking ~70% project debt financing for 650MW Poltava wind capacity while managing winter substation restoration."
   },
   {
     "issuer_id": "dtek",
@@ -3227,6 +3276,13 @@
   },
   {
     "issuer_id": "metinvest",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "Metinvest B.V. December 2026 Operational Commentary (18–19 Dec-26)",
+    "note": "Revenue running ~50% below pre-war baseline amid logistics and labor constraints around Kryvyi Rih iron ore and Zaporizhstal hubs."
+  },
+  {
+    "issuer_id": "metinvest",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
@@ -3405,6 +3461,13 @@
   },
   {
     "issuer_id": "mubadala",
+    "section": "FCF & H126 Balance Sheet",
+    "date": "2026-12-19",
+    "source": "MDGH FY25 & H126 IFRS FS",
+    "note": "Deepened MDGH FCF (2024A OCF AED 21.58bn/FCF +13.17bn; 2025A OCF AED 21.53bn/FCF +16.01bn) & H126 interim (assets AED 776.9bn, equity AED 489.9bn, cash AED 38.39bn, debt AED 198.71bn)."
+  },
+  {
+    "issuer_id": "mubadala",
     "sector": "Financials",
     "topic": "2024-2025 AUM Growth (+17% to $385bn)",
     "source": "Mubadala Annual Reviews (2025/2026)",
@@ -3436,6 +3499,13 @@
     "topic": "Nov-26 Moody's Baa2 Stable & USD 2028/2031 Curve",
     "source": "MVM IR / Moody's (Nov-26)",
     "note": "Moody's revised Baa2 to Stable (Nov-26); FY24 NPAT HUF 323.9bn; 7.50% Jun-28 (XS2634075399) & 6.50% Mar-31."
+  },
+  {
+    "issuer_id": "naftogaz",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "Naftogaz Group / Ukrainian Energy Updates (18–19 Dec-26)",
+    "note": "Continued Russian attacks on Kharkiv/Sumy gas infrastructure (>400 cumulative attacks) reinforce reliance on EBRD/IFI winter gas purchase facilities."
   },
   {
     "issuer_id": "naftogaz",
@@ -4777,6 +4847,13 @@
     "note": "Assets ~$10bn+, CAR ~35% (floor 30%), NPL ~3.7%; Fitch BB / Moody's Ba1; benchmark XS2356571559 $650m 4.125% Jun-28."
   },
   {
+    "issuer_id": "telecom_egypt",
+    "section": "Financials & Deleveraging",
+    "date": "2026-12-19",
+    "source": "Telecom Egypt 9M26 FactBook & IFRS FS",
+    "note": "9M26 rev EGP 93.57bn (+19.5%), EBITDA EGP 43.14bn (46.1%), OCF EGP 39.18bn, FCF EGP 12.86bn (FCFF EGP 28.0bn w/ VFE divs), gross debt EGP 58.13bn (-22.6% YTD), net leverage 0.87x."
+  },
+  {
     "issuer_id": "teva",
     "sector": "Healthcare & Pharma",
     "topic": "Innovative Pivot & Deleveraging",
@@ -5187,6 +5264,13 @@
     "note": "FY25 rev TRY 112bn (16.5% margin, 0.97x); 9M26 rev TRY 95.7bn, net lev 1.45x; XS2855391533 ($550m 7.875% Jul-31)."
   },
   {
+    "issuer_id": "united_group",
+    "section": "Financials & Capital Structure",
+    "date": "2026-12-19",
+    "source": "United Group 9M26 Release & Refinancing Docs",
+    "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes."
+  },
+  {
     "issuer_id": "uzauto",
     "sector": "Consumer",
     "topic": "Fitch BB Upgrade & $350m 7.375% Nov-30 Eurobond",
@@ -5344,6 +5428,13 @@
     "topic": "9M26 Asset Scale & Nov-26 Sukuk Maturity",
     "source": "KAP 9M26 & Fitch/Cbonds",
     "note": "Assets TRY 969.1bn (+29% YTD), YE25 CAR 23.66%; $500m 9.375% Nov-26 senior sukuk matured; 8.25% Dec-34 Tier-2 (XS2954917873) outstanding."
+  },
+  {
+    "issuer_id": "zorlu",
+    "section": "Credit News Update",
+    "date": "2026-12-19",
+    "source": "Zorlu Enerji KAP Disclosure (17-Dec-26)",
+    "note": "Awarded CDP Climate & Water 'A' list ratings; SPK review ongoing on internal renewable subsidiary merger aimed at balance sheet simplification."
   },
   {
     "issuer_id": "zorlu",

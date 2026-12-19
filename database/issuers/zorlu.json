@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-19",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -683,6 +683,13 @@
     }
   },
   "annotations": [
+    {
+      "issuer_id": "zorlu",
+      "section": "Credit News Update",
+      "date": "2026-12-19",
+      "source": "Zorlu Enerji KAP Disclosure (17-Dec-26)",
+      "note": "Awarded CDP Climate & Water 'A' list ratings; SPK review ongoing on internal renewable subsidiary merger aimed at balance sheet simplification."
+    },
     {
       "issuer_id": "zorlu",
       "section": "Recent News & Credit Catalysts",
@@ -1940,6 +1947,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -2137,6 +2157,7 @@
       "ownership_governance": "Controlled by Korteks Mensucat / Zorlu Holding. Financial advisors retained for capital structure and debt advisory."
     },
     "recent_drivers": [
+      "17-Dec-26 CDP Double 'A' List & Merger Track: Achieved CDP 'A' list leadership on Climate Change and Water Security following 11-Dec SPK filing for simplified Zorlu Enerji \u2013 Zorlu Yenilenebilir Enerji merger.",
       "01-Dec-26: Fitch upgraded Zorlu Enerji from 'RD' to 'CC' after >95% bondholder consent deferred the $60.5m senior secured coupon by six months to Apr-27 with stronger covenants while broader debt talks continue.",
       "11-Dec-26 SPK filing: applied for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (geothermal/renewables holdco) with TRY 5bn share capital unchanged and zero cash outflow, streamlining intra-group collateral.",
       "11-Dec-26 SPK Merger Filing: Zorlu Enerji applied via KAP to Turkey's CMB (SPK) for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji (all assets/liabilities) without altering TRY 5.0bn share capital.",
@@ -2151,6 +2172,11 @@
       "Spot Power Price Compression: Average Turkish spot prices dropped to $20/MWh in 2Q26 (vs $61/MWh in 2Q25), demonstrating importance of FiT insulation."
     ],
     "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "SPK Decision on Zorlu Yenilenebilir Enerji Simplified Merger",
+        "impact": "Streamlines group cash flows and sustainability-linked funding access."
+      },
       {
         "date": "2026-09-30",
         "event": "ADB $95M Distribution Loan Closing & Initial Disbursement",
@@ -2194,7 +2220,7 @@
       "What is the binding repayment agreement for Zorlu Holding's related-party receivables to upstream cash to HoldCo?",
       "Can management mitigate the $20M annual regulatory capex penalty through accelerated grid investments under the ADB facility?"
     ],
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-19"
   },
   "aljomaih_stake_sale_analysis": {
     "target_company": "Zorlu Yenilenebilir Enerji A.\u015e.",
@@ -2288,6 +2314,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "CDP Double 'A' Leadership Following 11-Dec SPK Merger Filing",
+      "source": "Zorlu Enerji KAP Disclosure (17-Dec-26)",
+      "status": "Active",
+      "summary": "Awarded CDP Climate & Water 'A' list ratings; SPK review ongoing on internal renewable subsidiary merger aimed at balance sheet simplification."
+    },
     {
       "date": "2026-12-12",
       "title": "11-Dec-26 Simplified Merger Application (Zorlu Yenilenebilir Enerji)",

@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-19",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -610,6 +610,13 @@
     }
   },
   "annotations": [
+    {
+      "issuer_id": "aragvi",
+      "section": "Credit News Update",
+      "date": "2026-12-19",
+      "source": "Aragvi Holding International / ING Syndicate Disclosure (17\u201318 Dec-26)",
+      "note": "Borrowing Base PXF extended 6 months to 30-Jun-27 alongside first rolling 3-month cash flow test delivery on 18-Dec-26."
+    },
     {
       "issuer_id": "aragvi",
       "section": "Restructuring & Trade Finance",
@@ -1769,6 +1776,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1930,7 +1950,7 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-19",
     "verdict": {
       "stance": "Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)",
       "target_price": null,
@@ -1955,6 +1975,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "17\u201318 Dec 26 ING Borrowing Base PXF Extension: Lead syndicate agent ING extended the Group Borrowing Base PXF by 6 months to 30-Jun-27 ahead of the 18-Dec first rolling 3-month cash flow delivery milestone under restructured terms.",
       "17\u201318 Dec-26 TOI Borrowing Base & 3M CF Milestone: Trans-Oil extended/modified the Borrowing Base export finance facility for Swiss trading arm TOI Commodities SA by 6 months (17-Dec), ahead of today's (18-Dec) first rolling 3M cash flow forecast delivery under SD/RD.",
       "18-Dec-26 First Rolling 3M Cash Flow Delivery: Follows 15-Dec-26 RNS consent approval (93.51% on 2029s / 99.19% on 2031s) and PXF facility extension to 30-Jun-27.",
       "15-Dec-26 RNS Consent Results: Aragvi Finance International DAC published consent solicitation results showing 93.51% electronic consents on $650m 11.125% 2029s and 99.19% on $300m 12.75% 2031s; PXF lenders confirmed support to extend facility maturity to 30-Jun-27 ahead of 18-Dec first rolling 3M cash flow delivery.",
@@ -1969,6 +1990,11 @@
       "20-26 Nov 26: Missed 20-Nov coupon on \u20ac450m 11.125% Nov-29 notes (10-day grace expires 30-Nov) and sought deferral on 26-Nov coupon for $300m 12.75% May-31 notes (~$44m total) to Mar-27 with 0.75% consent fee; Fitch cut to C (warns RD), S&P CCC- (warns SD)."
     ],
     "catalysts": [
+      {
+        "date": "2027-06-30",
+        "event": "Extended ING Borrowing Base PXF Maturity",
+        "impact": "Requires ongoing 3-month rolling cash flow sweeps and crush utilization recovery."
+      },
       {
         "date": "2027-02-26",
         "event": "Proposed Coupon Deferral & PXF Rollover Sunset",
@@ -2009,6 +2035,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "ING 6M PXF Extension to Jun-27 & 18-Dec Cash Flow Test",
+      "source": "Aragvi Holding International / ING Syndicate Disclosure (17\u201318 Dec-26)",
+      "status": "Active",
+      "summary": "Borrowing Base PXF extended 6 months to 30-Jun-27 alongside first rolling 3-month cash flow test delivery on 18-Dec-26."
+    },
     {
       "date": "2026-12-18",
       "title": "17-Dec TOI Commodities 6M Facility Extension & 18-Dec Rolling CF Delivery",

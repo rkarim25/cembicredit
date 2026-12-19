@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "id": "telecom_egypt",
+    "name": "Telecom Egypt S.A.E.",
+    "ticker": "ETEL",
+    "country": "Egypt",
+    "region": "Africa",
+    "sector": "Technology, Media & Telecoms",
+    "type": "corp",
+    "rating": "B- Stable (Fitch) / B- (S&P)",
+    "tier": "HY",
+    "benchmark_bond": "TE Syndicate Term Facilities ($500m USD / EGP 18bn 7Y Term Loan)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Telecom_Egypt_Credit_Model.xlsx",
+    "notion_id": "43b1d0ad-68c6-8168-b33e-d5da1814f47b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Telecom_Egypt_Credit_Model.xlsx",
+    "last_updated": "2026-12-19",
+    "model_type": "corp",
+    "financials_currency": "EGP",
+    "provenance": "financials built 19-Dec-26 from Telecom Egypt 9M 2026 FactBook, Condensed Consolidated IFRS FS (Grant Thornton Reviewed) & Earnings Release (EGP m); quotes await [BBG]",
+    "net_leverage_2025a": 1.4,
+    "fcf_2025a": 8006.7
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EGP",
+      "source": "Telecom Egypt 9M 2026 FactBook (FY2024 Comparative Consolidated IFRS, EGP m)",
+      "revenue": 82036.9,
+      "ebit": 17657.8,
+      "da": 14994.5,
+      "calculated_ebitda": 32652.3,
+      "reported_ebitda": 32953.1,
+      "ebitda": 32953.1,
+      "net_profit": 10111.3,
+      "cfo": 21520.2,
+      "ocf": 21520.2,
+      "capex": 35132.3,
+      "cash_interest": 10565.4,
+      "tax_expense": 828.3,
+      "fcf": -13612.1,
+      "cash": 9327.9,
+      "gross_debt": 82448.8,
+      "net_debt": 73120.9,
+      "net_leverage": 2.22,
+      "assets": 203982.2,
+      "equity": 51743.7,
+      "observations": {
+        "notes": "FY24 rev EGP 82,036.9m, operating profit EGP 17,657.8m + D&A EGP 14,994.5m = calc EBITDA EGP 32,652.3m (reported EBITDA EGP 32,953.1m, 40.2% margin). Net OCF EGP 21,520.2m (after EGP 10,565.4m interest paid, EGP 828.3m income tax & EGP 7,677.7m other taxes) less cash capex EGP 35,132.3m (PP&E EGP 28,945.9m + intangibles/5G EGP 6,186.4m) = EGP -13,612.1m FCF. Gross debt EGP 82,448.8m (incl. EGP 1,498.5m leases); net debt EGP 73,120.9m (2.22x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EGP",
+      "source": "Telecom Egypt FY2025 Audited Consolidated IFRS / 9M26 FactBook (EGP m)",
+      "revenue": 107021.8,
+      "ebit": 28347.5,
+      "da": 17391.4,
+      "calculated_ebitda": 45738.9,
+      "reported_ebitda": 47815.2,
+      "ebitda": 47815.2,
+      "net_profit": 22578.1,
+      "cfo": 37623.5,
+      "ocf": 37623.5,
+      "capex": 29616.8,
+      "cash_interest": 13032.6,
+      "tax_expense": 1176.2,
+      "fcf": 8006.7,
+      "cash": 8312.5,
+      "gross_debt": 75106.3,
+      "net_debt": 66793.8,
+      "net_leverage": 1.4,
+      "assets": 231058.7,
+      "equity": 63687.8,
+      "observations": {
+        "notes": "FY25 rev EGP 107,021.8m (+30.5% YoY), reported EBITDA EGP 47,815.2m (44.7% margin; EBIT EGP 28,347.5m + D&A EGP 17,391.4m = EGP 45,738.9m excl. net other/provision reversals), NPAT EGP 22,578.1m (incl. EGP 14,828.2m VFE 45% associate profit). Inflected FCF positive: OCF EGP 37,623.5m less cash capex EGP 29,616.8m = EGP +8,006.7m (before EGP 2,231.5m VFE cash dividends). Gross debt EGP 75,106.3m; net debt EGP 66,793.8m (1.40x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EGP",
+      "source": "Telecom Egypt 9M 2026 Earnings Release, IFRS FS (Grant Thornton Reviewed) & FactBook (EGP m)",
+      "revenue": 93568.2,
+      "ebit": 28702.0,
+      "da": 14399.0,
+      "calculated_ebitda": 43101.1,
+      "reported_ebitda": 43139.1,
+      "ebitda": 43139.1,
+      "net_profit": 24393.0,
+      "cfo": 39182.6,
+      "ocf": 39182.6,
+      "capex": 26321.4,
+      "cash_interest": 6601.8,
+      "tax_expense": 3012.1,
+      "fcf": 12861.2,
+      "cash": 7958.0,
+      "gross_debt": 58127.2,
+      "net_debt": 50169.2,
+      "net_leverage": 0.87,
+      "assets": 242594.6,
+      "equity": 82750.9,
+      "observations": {
+        "notes": "9M26 rev EGP 93,568.2m (+19.5% YoY), EBITDA EGP 43,139.1m (46.1% margin, +24.3% YoY; EBIT EGP 28,702.0m + D&A EGP 14,399.0m = calc EBITDA EGP 43,101.1m), NPAT EGP 24,393.0m (+43.6% YoY, aided by EGP 14,415.0m 45% Vodafone Egypt income). OCF EGP 39,182.6m less cash capex EGP 26,321.4m = EGP +12,861.2m FCF (management FCFF incl. EGP 6,915.7m VFE dividends & T-bill interest reached EGP 28.0bn); deleveraged gross debt by EGP 17bn YTD to EGP 58,127.2m (net debt EGP 50,169.2m incl. leases, or EGP 48,751m ex-leases = 0.8x annualized)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "EGP 18bn 7-Year Domestic Syndicated Term Facility",
+      "tranche_name": "EGP 18bn Syndicated Facility (13 Egyptian Banks led by CIB, NBE, Banque Misr)",
+      "instrument_type": "Senior Unsecured Local Term Loan",
+      "currency": "EGP",
+      "amount_issued_usd_m": 346.6,
+      "amount_outstanding_usd_m": 346.6,
+      "coupon": "CBE Corridor-linked Floating",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Egyptian Law",
+      "observation": "Arranged in late-24 to term out short-term EGP overdrafts into a 7Y amortising facility; converted at 51.93 EGP/USD 9M26 end rate."
+    },
+    {
+      "instrument": "USD Syndicated / Medium-Term Bank Facilities & Leases",
+      "tranche_name": "FX Medium-Term Syndicated Loans + Remaining EGP Overdrafts + Leases",
+      "instrument_type": "Bank Facilities & Finance Leases",
+      "currency": "USD / EGP",
+      "amount_issued_usd_m": 772.7,
+      "amount_outstanding_usd_m": 772.7,
+      "coupon": "SOFR + margin / CBE Corridor + margin",
+      "maturity": "2029-12-31",
+      "maturity_date": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Egyptian / English Law",
+      "observation": "9M26 total borrowings & leases EGP 58,127.2m ($1,119.3m at 51.93 EGP/USD: EGP 26,364.6m LT loans, EGP 30,344.2m ST loans, EGP 1,418.3m leases), down EGP 16.98bn YTD via rapid organic cash generation and VFE dividends."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 434.3,
+    "2028": 180.0,
+    "2029": 150.0,
+    "2030_plus": 205.0,
+    "total_outstanding_usd_m": 1119.3,
+    "source": "Telecom Egypt 9M 2026 Condensed Consolidated Balance Sheet & Cash Flow (EGP 30,344.2m current bank facilities/short-term portions + EGP 26,364.6m LT loans + EGP 1,418.3m leases at 51.93 EGP/USD; active EGP 20.5bn YTD paydown across 9M26)."
+  },
+  "covenant_analysis": {
+    "summary": "Bank facility financial maintenance covenants centered on Net Debt / EBITDA and Interest Coverage ratios are comfortably passed at 9M26 (net leverage 0.87x vs peak 2.22x in FY24; cash interest fell 34% YoY in 9M26 to EGP 6.60bn).",
+    "covenants": [
+      {
+        "covenant": "Consolidated Net Debt / EBITDA",
+        "limit": "<= 2.50x - 3.00x bank syndicate threshold",
+        "actual": "0.87x (9M26 annualized; 0.8x reported ex-leases)",
+        "headroom": "Substantial (>1.6x headroom)"
+      },
+      {
+        "covenant": "Interest Coverage Ratio (EBITDA / Net Interest Paid)",
+        "limit": ">= 2.50x",
+        "actual": "6.53x (9M26 EBITDA EGP 43.14bn / EGP 6.60bn cash interest)",
+        "headroom": "Strong improvement as debt shrinks and CBE rates ease"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash on Hand (EGP 7.96bn) + Undisclosed Bilateral EGP Overdraft Lines + VFE Dividend Stream",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 153.2,
+    "total_liquidity_usd_m": 153.2,
+    "maturity_date": "2031-12-31",
+    "notes": "EGP 7,958.0m cash & T-bills at 30-Sep-26 ($153.2m) supplemented by strong EGP 39.18bn 9M26 operating cash flow and EGP 6.92bn VFE dividends collected in 9M26."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": null,
+    "base_case_px": null,
+    "recovery_floor_pct": null,
+    "recovery_base_pct": null,
+    "implied_stress_ev_multiple": "4.0x EV/EBITDA (Monopoly Fixed-Line / Subsea Gateways + 45% VFE Equity Stake BV EGP 36.8bn)",
+    "restructuring_framework": "Egyptian Commercial Law / Central Bank Syndicate Workouts",
+    "thesis": "80% Government of Egypt-owned incumbent integrated telecom operator owning Egypt's monopoly fixed broadband/subsea cable landing rights plus a 45% stake in Vodafone Egypt (carrying value EGP 36.8bn, contributing EGP 14.4bn 9M26 associate profit and EGP 6.92bn dividends). 9M26 deleveraging cut net debt to EGP 48.8bn ex-leases (0.8x), providing strong asset coverage over bank facilities."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-19",
+    "verdict": {
+      "stance": "Overweight Fundamentals / Rapid Deleveraging Egyptian Sovereign Proxy (B- / B-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Telecom Egypt executed a sharp balance-sheet turnaround in 2025–9M26: 9M26 revenue climbed +19.5% YoY to EGP 93.57bn, EBITDA expanded +24.3% YoY to EGP 43.14bn (46.1% margin), organic FCF reached EGP 12.86bn (EGP 28.0bn FCFF incl. EGP 6.92bn Vodafone Egypt dividends), and gross debt dropped EGP 17bn YTD to EGP 58.13bn (net leverage 0.87x)."
+    },
+    "positives": [
+      "Monopoly fixed-line/FTTH network, international subsea transit corridors (~USD-linked wholesale cash flows), and 80% Egyptian sovereign ownership.",
+      "45% equity stake in Vodafone Egypt (BV EGP 36.8bn at 30-Sep-26), delivering EGP 14.42bn 9M26 equity income and EGP 6.92bn cash dividends.",
+      "Aggressive 9M26 deleveraging: cut gross debt by EGP 16.98bn YTD to EGP 58.13bn and lowered net debt/annualized EBITDA to ~0.8x–0.87x while expanding EBITDA margin to 46.1%."
+    ],
+    "negatives": [
+      "Residual short-term debt roll (EGP 30.34bn current bank facilities at 30-Sep-26) and FX translation exposure on remaining hard-currency vendor/loan obligations.",
+      "Grant Thornton 9M26 qualified review conclusion regarding limitations on direct access to Vodafone Egypt interim audit working papers (IAS 28 valuation risk).",
+      "Sovereign ceiling constraint (Egypt B-/B) and elevated domestic EGP interest rates (EGP 6.60bn cash interest paid in 9M26)."
+    ],
+    "background": "Telecom Egypt S.A.E. (80% Government of Egypt, 20% EGX free float) is Egypt's national integrated telecom incumbent spanning consumer fixed broadband, mobile ('WE'), wholesale subsea cable gateways connecting Europe-Africa-Asia, and a 45% associate stake in Vodafone Egypt.",
+    "recent_drivers": [
+      "9M26 Earnings & Condensed IFRS FS: Revenue EGP 93,568m (+19.5% YoY), EBITDA EGP 43,139m (46.1% margin), NPAT EGP 24,393m (+43.6% YoY), OCF EGP 39,183m, FCF EGP 12,861m (EGP 28.0bn incl. VFE divs); cut gross debt to EGP 58,127m (0.8x reported net leverage).",
+      "FY25 Audited Turnaround: Revenue EGP 107,022m (+30.5% YoY), EBITDA EGP 47,815m (44.7%), FCF inflected from EGP -13.61bn in FY24 to EGP +8.01bn in FY25.",
+      "Grant Thornton Qualified Review Note: 9M26 IAS 34 auditor review noted inability to inspect Vodafone Egypt's separate audit file despite EGP 36.8bn carrying value and EGP 14.42bn 9M26 share of profit."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-15",
+        "event": "FY 2026 Audited Consolidated IFRS Financial Statements",
+        "impact": "Verifies full-year deleveraging trajectory (<EGP 45bn net debt target) and VFE dividend upstreaming."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "CBE Policy Rate Easing & Short-Term Facility Term-Out",
+        "impact": "Reduces EGP interest expense burden as short-term bank facilities are paid down."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify the exact USD vs EGP currency split of the EGP 56.71bn bank debt stock at 30-Sep-26 and vendor-financing maturities due in 2027.",
+        "focus_area": "FX & Liquidity Profile",
+        "relevance": "Tests natural USD hedge against subsea wholesale revenues."
+      },
+      {
+        "question": "Outline 2027 cash capex envelope now that 5G/spectrum payments have peaked, and explain how Vodafone Egypt dividends will be allocated between debt elimination and dividends.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Management targets zero net debt within 4-5 years."
+      },
+      {
+        "question": "Address steps to resolve Grant Thornton's IAS 28 review qualification on Vodafone Egypt's associate audit access ahead of FY26 audited results.",
+        "focus_area": "Governance & Audit",
+        "relevance": "VFE represents 59% of 9M26 consolidated net profit."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Margin, Capex Intensity & Net Leverage",
+      "management_target": "Sustain >40% EBITDA margin, moderate cash capex, and trend toward debt-free balance sheet over 4-5 years",
+      "current_runrate": "9M26 EBITDA margin 46.1% (EGP 43.14bn), Net Debt/EBITDA 0.87x (down from 2.22x FY24), 9M26 OCF EGP 39.18bn",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "9M26 debt reduction (-EGP 17bn YTD) exceeded initial schedule on higher VFE dividends and data pricing.",
+      "last_guided_source": "Telecom Egypt 9M 2026 Earnings Release & FactBook",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-15",
+    "period": "FY 2026 Audited",
+    "source": "Telecom Egypt EGX/LSE IR Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-19",
+      "title": "Initial Institutional Coverage — Telecom Egypt S.A.E. (B- / B-)",
+      "source": "Telecom Egypt 9M26 FactBook, Grant Thornton-Reviewed 9M26 IFRS FS & Earnings Release (EGP m)",
+      "status": "Active",
+      "summary": "Built 2024A–9M26 EGP corporate model (9M26 rev EGP 93.57bn, EBITDA EGP 43.14bn, OCF EGP 39.18bn, FCF EGP 12.86bn, gross debt EGP 58.13bn, net leverage 0.87x)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "telecom_egypt",
+      "section": "Financials & Deleveraging",
+      "date": "2026-12-19",
+      "source": "Telecom Egypt 9M26 FactBook & IFRS FS",
+      "note": "9M26 rev EGP 93.57bn (+19.5%), EBITDA EGP 43.14bn (46.1%), OCF EGP 39.18bn, FCF EGP 12.86bn (FCFF EGP 28.0bn w/ VFE divs), gross debt EGP 58.13bn (-22.6% YTD), net leverage 0.87x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-19",
+      "period_name": "2026-12-19",
+      "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B- Stable (Fitch) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.22,
+      "ebitda": 32953.1,
+      "fcf": -13612.1,
+      "guidance_status": "On Track"
+    }
+  ]
+}

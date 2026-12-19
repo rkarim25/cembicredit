@@ -72,8 +72,8 @@
     },
     "eurobonds_outstanding_usd_bn": {
       "value": 0.88,
-      "period": "18-Dec-26 (new 6.15% amortising notes due 15-Jul-29 post 98.46% exchange settlement)",
-      "source": "Ethiopia MoF / Fitch / Moody's (16–18 Dec-26)",
+      "period": "18-Dec-26 ($880m 6.15% amortising notes due 15-Jul-29 after 98.46% exchange settlement)",
+      "source": "Ethiopia MoF / Fitch / S&P / Moody's (16–18 Dec-26)",
       "asof": "18-Dec-26"
     },
     "next_eurobond_maturity": {
@@ -92,13 +92,13 @@
   },
   "ratings": {
     "fitch": {
-      "rating": "B- (new $880m Jul-29 notes; exiting RD upon 18-Dec settlement)",
-      "outlook": "Stable / Post-Default Exit",
+      "rating": "CCC+ (exited RD; new $880m Jul-29 notes B-)",
+      "outlook": "Stable (Post-Default Exit)",
       "date": "18-Dec-26"
     },
     "sp": {
-      "rating": "CCC+",
-      "outlook": "Stable (post-restructuring)",
+      "rating": "CCC+ (upgraded from SD)",
+      "outlook": "Stable (Post-Restructuring)",
       "date": "18-Dec-26"
     },
     "moodys": {
@@ -660,7 +660,7 @@
     "ctot_12m_pct": -0.9,
     "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
   },
-  "asof": "09-Oct-26",
+  "asof": "18-Dec-26",
   "series_monthly": {
     "fx_per_usd": {
       "2015-01": 20.139585,

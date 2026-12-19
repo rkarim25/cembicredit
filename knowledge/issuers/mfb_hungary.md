@@ -4,7 +4,7 @@ _Page created 14-Dec-26 from `database/issuers/mfb_hungary.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 18-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB (Fitch/S&P) / Baa2 (Moody's).
 
