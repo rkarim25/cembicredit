@@ -16,7 +16,7 @@
     "model_file": "Aldar_Properties_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aldar_Properties_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "fcf_2024a": -185.4,
     "net_leverage_2024a": 0.51,
@@ -50,11 +50,14 @@
       "revenue": 26200.0,
       "cash": 18300.0,
       "net_profit": 7100.0,
-      "observations": "9M26 revenue AED 26.2bn (+11% YoY, $7.1bn); Group EBITDA AED 9.4bn (+20% YoY, $2.56bn; 35.9% margin); NPAT AED 7.1bn (+19% YoY); Aldar Investment Adj. EBITDA AED 2.8bn (+21% YoY).",
+      "observations": {
+        "notes": "9M26 rev AED 26.2bn, EBITDA AED 9.4bn, NPAT AED 7.1bn, cash AED 18.3bn, gross debt AED 36,241.0m, group liquidity AED 38.2bn, revenue backlog AED 71.6bn, AUM AED 57bn."
+      },
       "calculated_ebitda": 9400.0,
       "reported_ebitda": 9400.0,
       "ebitda": 9400.0,
-      "ebitda_margin_pct": 35.9
+      "ebitda_margin_pct": 35.9,
+      "gross_debt": 36241.0
     },
     {
       "period": "Q326",
@@ -1237,6 +1240,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BBB- / Baa2",
+      "price": 100.1,
+      "ytm": 5.25,
+      "spread_bp": 105,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1386,6 +1402,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "9M26 Gross Debt, Group Liquidity (AED 38.2bn) & Backlog (AED 71.6bn) Update",
+      "source": "Aldar Properties Q3/9M 2026 ADX Results (`5836097.pdf`)",
+      "status": "Verified / Deepened",
+      "summary": "Added 9M26 gross debt (AED 36,241.0m) alongside AED 38.2bn total liquidity, AED 71.6bn development backlog, and AED 57bn AUM."
+    },
     {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (9M26)",

@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "id": "citadele",
+    "name": "AS Citadele banka",
+    "ticker": "CITADE",
+    "country": "Latvia",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "CITADE 3.875% Dec 2029 (EUR 300m SP, XS3148256913)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Citadele_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Citadele_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "bank",
+    "financials_currency": "EUR",
+    "provenance": "Initiated 20-Dec-26 from Citadele Base Prospectus (Oct-2026) & CBL Group 9M26 Financial Report; bond quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "notion_id": "43c1d0ad-68c6-81d2-a6fa-c875c0aae649"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Citadele Base Prospectus Oct-2026 Audited 2024 Financial Summary (EUR m)",
+      "assets": 5137.0,
+      "loans": 3275.0,
+      "deposits": 4023.0,
+      "equity": 563.0,
+      "nii": 192.5,
+      "revenue": 234.8,
+      "net_profit": 89.8,
+      "cet1_pct": 19.2,
+      "car_pct": 21.4,
+      "npl_pct": 2.3,
+      "ldr_pct": 81.4,
+      "gross_debt": 315.0,
+      "observations": {
+        "notes": "FY24 assets EUR 5,137m, loans EUR 3,275m, deposits EUR 4,023m, revenue EUR 234.8m, NII EUR 192.5m, NPAT EUR 89.8m, CET1 19.2%, CAR 21.4%, Stage 3 NPL 2.3%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Citadele Base Prospectus Oct-2026 Audited 2025 Financial Summary (EUR m)",
+      "assets": 5425.0,
+      "loans": 3764.0,
+      "deposits": 4304.0,
+      "equity": 597.0,
+      "nii": 177.2,
+      "revenue": 221.5,
+      "net_profit": 81.5,
+      "cet1_pct": 18.2,
+      "car_pct": 22.3,
+      "npl_pct": 1.7,
+      "ldr_pct": 87.5,
+      "gross_debt": 359.0,
+      "observations": {
+        "notes": "FY25 assets EUR 5,425m, loans +14.9% to EUR 3,764m, deposits EUR 4,304m, NII EUR 177.2m, NPAT EUR 81.5m, CET1 18.2%, CAR 22.3%, NPL down to 1.7%."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Citadele Base Prospectus Oct-2026 Reviewed H1 2026 Financial Summary (EUR m)",
+      "assets": 5425.0,
+      "loans": 3947.0,
+      "deposits": 4325.0,
+      "equity": 562.0,
+      "nii": 89.5,
+      "revenue": 109.4,
+      "net_profit": 39.8,
+      "cet1_pct": 17.8,
+      "car_pct": 21.6,
+      "npl_pct": 1.9,
+      "ldr_pct": 91.3,
+      "gross_debt": 365.0,
+      "observations": {
+        "notes": "H126 loans EUR 3,947m, deposits EUR 4,325m, NII EUR 89.5m, NPAT EUR 39.8m, CET1 17.8%, CAR 21.6%, NPL 1.9%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "CBL Group / Citadele 9M 2026 Financial Report (EUR m)",
+      "assets": 5634.0,
+      "loans": 4119.0,
+      "deposits": 4452.0,
+      "equity": 585.0,
+      "nii": 138.6,
+      "revenue": 169.2,
+      "net_profit": 63.4,
+      "cet1_pct": 17.3,
+      "car_pct": 20.9,
+      "ldr_pct": 92.5,
+      "observations": {
+        "notes": "9M26 assets EUR 5,634m, loan book passed EUR 4.12bn (+13% YTD), deposits EUR 4,452m (LDR 92.5%), 9M NII EUR 138.6m, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%; followed by Q4-26 EUR 50m 5.15% Dec-29 SP & 6.25% Dec-36 T2 issuances."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Citadele 3.875% Senior Preferred Notes due Dec 2029",
+      "instrument_type": "Senior Preferred Eurobond (MREL Eligible)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 330.0,
+      "coupon": "3.875% Fixed",
+      "maturity": "2029-12-10",
+      "seniority": "Senior Preferred",
+      "governing_law": "English / Irish",
+      "isin": "XS3148256913",
+      "observation": "EUR 300m flagship Senior Preferred benchmark (Moody's Baa2)."
+    },
+    {
+      "tranche_name": "Citadele 5.15% Senior Preferred Notes due Dec 2029 (Sep-26 Baltic Issue)",
+      "instrument_type": "Senior Preferred Domestic Note",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 55.0,
+      "coupon": "5.15% Fixed",
+      "maturity": "2029-12-15",
+      "seniority": "Senior Preferred",
+      "governing_law": "Latvian / Nasdaq Baltic",
+      "isin": "LV0000113439",
+      "observation": "EUR 50m tranche issued Sep-26 under EMTN/Baltic Base Prospectus."
+    },
+    {
+      "tranche_name": "Citadele 6.25% Tier 2 (Dec-36) & 8.00% Tier 2 (Apr-34)",
+      "instrument_type": "Subordinated Tier 2 Notes",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 60.0,
+      "coupon": "6.25% / 8.00%",
+      "maturity": "2036-12-15",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "Latvian / Nasdaq Baltic",
+      "isin": "LV0000114403",
+      "observation": "Includes Dec-26 EUR 35m 6.25% Dec-36 Tier 2 & EUR 20m 8.00% Apr-34 Tier 2 bolstering TCR >21%."
+    },
+    {
+      "tranche_name": "Citadele 7.125% Perpetual NC5 AT1 Notes",
+      "instrument_type": "Additional Tier 1",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 55.0,
+      "coupon": "7.125% Fixed Reset",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English",
+      "isin": "XS3060301168",
+      "observation": "EUR 50m AT1 rated Ba3 by Moody's."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 40.0,
+    "2028": 40.0,
+    "2029": 385.0,
+    "2030_plus": 115.0,
+    "total_outstanding_usd_m": 580.0,
+    "source": "Citadele Oct-26 Base Prospectus & Sep/Dec-26 Nasdaq Baltic Issuance Notices"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "EU BRRD / 17.3% CET1 & 20.9% CAR",
+    "restructuring_framework": "SRB / FKTK Latvian Bank Resolution (EU BRRD)",
+    "thesis": "Pan-Baltic universal bank regulated in the Eurozone with a 17.3% CET1 / 20.9% CAR capital fortress (9M26), sub-2% NPLs, and EUR 4.45bn retail/SME deposit base. Moody's Baa2 Senior Preferred / Ba3 AT1 ratings are underpinned by clean asset quality and Dec-26 Tier 2 reinforcement."
+  },
+  "covenant_analysis": {
+    "regulatory_capital": "SREP / ECB & Bank of Latvia CET1 and TCR requirements cleared with >500bps CET1 headroom (9M26 CET1 17.3%, CAR 20.9%).",
+    "mrel_framework": "SRB MREL comfortably met via Senior Preferred (XS3148256913, LV0000113439), Tier 2, and AT1 stack."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Eurosystem ECB Marginal Lending / HQLA Sovereign Bond Portfolio",
+    "total_committed_capacity_usd_m": 1200.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1200.0,
+    "drawn_margin": "ECB Deposit / MRO corridor",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Bank of Latvia / ECB",
+    "rcf_financial_covenants": "EUR 4.45bn sticky Baltic deposit franchise (92.5% LDR) & >EUR 1.1bn liquid securities/cash.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Pan-Baltic Loan Growth & Capital Preservation",
+      "previous_target": "Double-digit Baltic SME/retail loan expansion while holding CET1 >16%",
+      "management_target": "Maintain ~17% CET1, ~21% CAR & <2% NPLs as ECB rates normalize",
+      "tracking_status": "On Track (9M26 loans EUR 4.12bn, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%)",
+      "forecasting_impact": "AT1/T2 layers shield Baa2 Senior Preferred holders."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-26",
+    "period": "FY 2026 Unaudited Preliminary",
+    "source": "Citadele Nasdaq Baltic Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is the pro-forma CAR/MREL ratio after the Dec-26 6.25% Dec-2036 Tier 2 and Sep-26 EUR 50m SP issues?",
+      "relevance": "Measures subordinated buffer for XS3148256913 SP holders.",
+      "conviction_trigger": "Total CAR back >21.5%."
+    },
+    {
+      "question": "How is NIM stabilizing across the Latvian and Lithuanian mortgage/SME books as ECB rates settle?",
+      "relevance": "Core NII revenue trajectory (9M26 EUR 138.6m).",
+      "conviction_trigger": "Stabilized NII + loan growth preserves 14-15% ROE."
+    },
+    {
+      "question": "Update on PE shareholder (Ripplewood/consortium) exit or IPO timeline.",
+      "relevance": "Ownership/strategic event risk.",
+      "conviction_trigger": "Orderly strategic bank sale or IPO preserving IG governance."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Overweight / High-Capitalized Pan-Baltic Eurozone Bank (Baa2 SP / 17.3% CET1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Citadele is a top-4 pan-Baltic Eurozone bank generating EUR 63.4m 9M26 net profit (FY25 EUR 81.5m) on a rapidly growing EUR 4.12bn loan book with sub-2% NPLs. Capital ratios are exceptionally strong at 17.3% CET1 and 20.9% CAR in 9M26 (further fortified by Dec-26 Tier 2 issuance), providing ample protection for its EUR 300m 3.875% Dec-2029 Senior Preferred and EUR 50m AT1 notes."
+    },
+    "positives": [
+      "Eurozone-regulated pan-Baltic franchise with 17.3% CET1 and 20.9% CAR (pre-Dec-26 Tier 2) and sub-2% NPLs (1.7%-1.9%).",
+      "13% YTD loan expansion to EUR 4,119m funded by EUR 4,452m granular deposits (92.5% LDR).",
+      "Full regulatory capital stack (AT1 Ba3, Tier 2, SP Baa2) creates strong subordination cushion for Senior Preferred bondholders."
+    ],
+    "negatives": [
+      "Loan growth rising faster than deposits lifted LDR from 81.4% (FY24) to 92.5% (9M26).",
+      "Baltic windfall bank tax / solidarity levy drags effective tax and net profitability vs 2023-24 peaks.",
+      "Private equity consortium ownership (Ripplewood) creates periodic M&A/IPO headline noise."
+    ],
+    "background": {
+      "franchise": "Leading Baltic commercial bank operating in Latvia, Lithuania (post-UniCredit Leasing integration), and Estonia.",
+      "ownership": "24.7% EBRD, ~75% international institutional consortium led by Ripplewood Advisors."
+    },
+    "recent_drivers": [
+      "9M26 CBL Report: Assets EUR 5,634m, loans EUR 4,119m, deposits EUR 4,452m, NII EUR 138.6m, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%.",
+      "Oct-26 Base Prospectus & Q4-26 issuance: Issued EUR 50m 5.15% Dec-29 SP (LV0000113439, Sep-26) and 6.25% Dec-36 Tier 2 (LV0000114403, Dec-26).",
+      "Asset quality remained clean across Baltic downturns (NPL 1.7%-1.9% vs 2.3% FY24)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Preliminary Results & Dividend/Capital Update",
+        "impact": "Tests pro-forma CAR >21.5% and FY26 ROE."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the pro-forma CAR/MREL ratio after Dec-26 Tier 2 and Sep-26 EUR 50m SP issues?",
+        "relevance": "SP subordination cushion.",
+        "conviction_trigger": "CAR >= 21.5%."
+      },
+      {
+        "question": "How is NIM trending as ECB rates plateau?",
+        "relevance": "Core NII sustainability.",
+        "conviction_trigger": "NII growth returns YoY."
+      },
+      {
+        "question": "Update on PE shareholder exit/IPO timeline?",
+        "relevance": "Control change risk.",
+        "conviction_trigger": "IG-neutral exit."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26 / Oct-26 BP",
+      "metric": "9M26 Balance Sheet & Capital Buffers",
+      "value": "Assets EUR 5.63bn, Loans EUR 4.12bn, Deposits EUR 4.45bn, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%",
+      "source": "Citadele Base Prospectus Oct-26 & 9M26 Report"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — Base Prospectus (Oct-26) & 9M26 Eurozone Bank Financials",
+      "source": "Citadele Base Prospectus Oct-2026 & 9M26 Financial Report",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated multi-currency EUR bank model (FY24, FY25, H126, 9M26). 9M26 loans rose to EUR 4,119m, deposits EUR 4,452m (LDR 92.5%), NII EUR 138.6m, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%; added EUR 300m 3.875% Dec-29 SP, Sep-26 EUR 50m SP, Dec-26 Tier 2, and EUR 50m AT1."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

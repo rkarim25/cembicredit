@@ -186,7 +186,7 @@
     "source": "United Group 9M26 release (zero bond maturities prior to Feb-2030 following Dec-25 EUR 400m & early-26 EUR 1.5bn liability management; LTM implied net debt EUR 4.46bn ex-PIK)."
   },
   "covenant_analysis": {
-    "summary": "NY-law HY Senior Secured Note incurrence covenants (2.0x FCCR, 4.75x–5.00x Consolidated Net Leverage builder/incurrence baskets) paired with springing Super Senior RCF maintenance test (~5.75x–6.00x when >40% drawn). Clean maturity wall until 2030.",
+    "summary": "NY-law HY Senior Secured Note incurrence covenants (2.0x FCCR, 4.75x\u20135.00x Consolidated Net Leverage builder/incurrence baskets) paired with springing Super Senior RCF maintenance test (~5.75x\u20136.00x when >40% drawn). Clean maturity wall until 2030.",
     "covenants": [
       {
         "covenant": "Consolidated Net Senior Secured Leverage",
@@ -229,7 +229,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "United Group successfully pivoted out of non-EU Serbia (EUR 1.5bn divestment in Apr-25) into a core EU telecom portfolio (Greece, Bulgaria, Croatia, Slovenia), growing 9M26 revenue +8% YoY to EUR 2.15bn and Adjusted EBITDAaL +10% YoY to EUR 734.5m (LTM EUR 979m) while cutting capex -8% YoY to EUR 502.3m. Liability management eliminated all bond maturities until 2030, though high S&P-adjusted gross leverage (~6.0x–6.5x incl. leases/PIK) keeps ratings firmly in single-B territory."
+      "summary": "United Group successfully pivoted out of non-EU Serbia (EUR 1.5bn divestment in Apr-25) into a core EU telecom portfolio (Greece, Bulgaria, Croatia, Slovenia), growing 9M26 revenue +8% YoY to EUR 2.15bn and Adjusted EBITDAaL +10% YoY to EUR 734.5m (LTM EUR 979m) while cutting capex -8% YoY to EUR 502.3m. Liability management eliminated all bond maturities until 2030, though high S&P-adjusted gross leverage (~6.0x\u20136.5x incl. leases/PIK) keeps ratings firmly in single-B territory."
     },
     "positives": [
       "100% EU-4 telecom portfolio post-Serbia exit: Vivacom (#1 Bulgaria convergent), Nova (#2 Greece fiber/mobile), and Telemach (Croatia/Slovenia) growing LTM EBITDAaL to EUR 979m (+10% YoY).",
@@ -237,14 +237,14 @@
       "Capex inflection: 9M26 ex-lease capex fell -8% YoY to EUR 502.3m as heavy Greek FTTH rollout moderates, narrowing FCF burn."
     ],
     "negatives": [
-      "Elevated adjusted leverage (~4.56x reported net debt/EBITDAaL, ~6.0x–6.5x S&P adjusted incl. leases & HoldCo PIK) restricts rating upside above B2/B.",
+      "Elevated adjusted leverage (~4.56x reported net debt/EBITDAaL, ~6.0x\u20136.5x S&P adjusted incl. leases & HoldCo PIK) restricts rating upside above B2/B.",
       "Only partial debt reduction from EUR 1.5bn Serbia proceeds (EUR 375m applied to 2027 debt), alongside prior BC Partners / HoldCo governance noise.",
       "Dense competitive landscape in Greek and Croatian fiber/mobile requiring sustained capital intensity and ARPU discipline."
     ],
     "background": "BC Partners-backed United Group B.V. (headquartered in the Netherlands) is Southeast Europe's leading alternative converged telecom and pay-TV operator across Greece (Nova), Bulgaria (Vivacom), Croatia, and Slovenia (Telemach), following the April-25 EUR 1.5bn sale of SBB Serbia and Balkan sports rights.",
     "recent_drivers": [
       "9M26 Results (united.group): Revenue EUR 2,150.0m (+8% YoY; LTM EUR 2.90bn), Adjusted EBITDAaL EUR 734.5m (+10% YoY; LTM EUR 979m), ex-lease capex EUR 502.3m (-8% YoY), reported net leverage edged down to 4.56x (from 4.59x H126).",
-      "2025–2026 Refinancing Wave: Issued EUR 400m 6.25% Jan-32 notes in Dec-25 and completed EUR 1.5bn 2033 FRN / PIYC PIK transaction in early 2026, leaving zero bond maturities before 2030.",
+      "2025\u20132026 Refinancing Wave: Issued EUR 400m 6.25% Jan-32 notes in Dec-25 and completed EUR 1.5bn 2033 FRN / PIYC PIK transaction in early 2026, leaving zero bond maturities before 2030.",
       "H126 Results & April-25 Serbia Sale: H126 revenue EUR 1,452.6m (+5% YoY), EBITDAaL EUR 487.5m (+9% YoY), cash EUR 305.8m; post-Serbia (EUR 1.5bn EV) portfolio focused 100% on EU core."
     ],
     "catalysts": [
@@ -261,7 +261,7 @@
     ],
     "management_questions": [
       {
-        "question": "Provide full audited FY25–FY26 cash flow bridge (OCF less capex, lease payments, and cash interest incl. PIK elections) to test FCF breakeven.",
+        "question": "Provide full audited FY25\u2013FY26 cash flow bridge (OCF less capex, lease payments, and cash interest incl. PIK elections) to test FCF breakeven.",
         "focus_area": "FCF & Lease Burden",
         "relevance": "S&P flags heavy lease/interest burden keeping adjusted leverage ~6.5x."
       },
@@ -296,10 +296,10 @@
   "historical_notes": [
     {
       "date": "2026-12-19",
-      "title": "Initial Institutional Coverage — United Group B.V. (B2 / B Stable)",
+      "title": "Initial Institutional Coverage \u2014 United Group B.V. (B2 / B Stable)",
       "source": "United Group Official Releases (FY23A, 9M25, H126, 9M26) & Refinancing Disclosures (EUR m)",
       "status": "Active",
-      "summary": "Built 2023A–9M26 EUR corporate model (9M26 rev EUR 2,150.0m +8% YoY, EBITDAaL EUR 734.5m +10% YoY, LTM EUR 979m, capex EUR 502.3m -8% YoY, net leverage 4.56x) and mapped 6 Eurobonds (2030–2033)."
+      "summary": "Built 2023A\u20139M26 EUR corporate model (9M26 rev EUR 2,150.0m +8% YoY, EBITDAaL EUR 734.5m +10% YoY, LTM EUR 979m, capex EUR 502.3m -8% YoY, net leverage 4.56x) and mapped 6 Eurobonds (2030\u20132033)."
     }
   ],
   "annotations": [
@@ -316,6 +316,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "B2 Stable (Moody's) / B Stable (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials rebuilt 16-Dec-26 from Naftogaz FY2024-FY2025 Audited & Unaudited 9M 2026 Condensed Consolidated IFRS FS (UAH m); quotes await [BBG]",
@@ -501,6 +501,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -513,6 +526,13 @@
     "thesis": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Late Dec-26 Russian Winter Gas Infrastructure Strikes & EU Import Buffer Watch",
+      "source": "Naftogaz / Ukrainian Energy Ministry / Reuters (18-20 Dec-26)",
+      "status": "Geopolitical Operating Risk",
+      "summary": "Continued Dec-26 strikes on eastern gas production/storage hubs maintain winter import financing pressure despite the Jul-26 Eurobond maturity reset to 2032-33."
+    },
     {
       "date": "2026-12-19",
       "title": "Kharkiv/Sumy Strikes Escalate Winter Gas Security Pressure",

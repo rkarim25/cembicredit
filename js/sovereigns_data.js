@@ -40576,7 +40576,23 @@ window.SOVEREIGNS = [
   "asof": "08-Oct-26",
   "fx_regime": null,
   "commodity": null,
-  "ratings": {},
+  "ratings": {
+   "moodys": {
+    "rating": "Baa2",
+    "outlook": "Stable",
+    "date": "2026-11"
+   },
+   "sp": {
+    "rating": "BBB-",
+    "outlook": "Stable",
+    "date": "2026-11"
+   },
+   "fitch": {
+    "rating": "BBB",
+    "outlook": "Stable",
+    "date": "2026-12-04"
+   }
+  },
   "imf": {},
   "politics": {},
   "ind": {
@@ -97608,7 +97624,23 @@ window.SOVEREIGNS = [
   "asof": "08-Oct-26",
   "fx_regime": null,
   "commodity": null,
-  "ratings": {},
+  "ratings": {
+   "moodys": {
+    "rating": "A3",
+    "outlook": "Stable",
+    "date": "2026-09"
+   },
+   "sp": {
+    "rating": "A-",
+    "outlook": "Negative",
+    "date": "2026-11"
+   },
+   "fitch": {
+    "rating": "A-",
+    "outlook": "Negative",
+    "date": "2026-11"
+   }
+  },
   "imf": {},
   "politics": {},
   "ind": {
@@ -102470,7 +102502,23 @@ window.SOVEREIGNS = [
   "asof": "08-Oct-26",
   "fx_regime": null,
   "commodity": null,
-  "ratings": {},
+  "ratings": {
+   "moodys": {
+    "rating": "Baa3",
+    "outlook": "Negative",
+    "date": "2026-12"
+   },
+   "sp": {
+    "rating": "BBB-",
+    "outlook": "Negative",
+    "date": "2026-12"
+   },
+   "fitch": {
+    "rating": "BBB-",
+    "outlook": "Negative",
+    "date": "2026-12"
+   }
+  },
   "imf": {},
   "politics": {},
   "ind": {

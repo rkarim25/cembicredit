@@ -87,7 +87,23 @@
       "definition": "Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)"
     }
   },
-  "ratings": {},
+  "ratings": {
+    "moodys": {
+      "rating": "Baa2",
+      "outlook": "Stable",
+      "date": "2026-11"
+    },
+    "sp": {
+      "rating": "BBB-",
+      "outlook": "Stable",
+      "date": "2026-11"
+    },
+    "fitch": {
+      "rating": "BBB",
+      "outlook": "Stable",
+      "date": "2026-12-04"
+    }
+  },
   "series": {},
   "series_sources": {},
   "series_official": {

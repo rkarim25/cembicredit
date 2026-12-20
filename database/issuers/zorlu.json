@@ -16,7 +16,7 @@
     "model_file": "Zorlu_Enerji_Model.xlsx",
     "notion_id": "3df1d0ad68c6814f921ef33f2b2f199b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Zorlu_Enerji_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "fcf_2024a": -4991.7,
     "net_leverage_2024a": 3.62,
@@ -1960,6 +1960,19 @@
       "ebitda": 15958.0,
       "fcf": -4991.7,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+      "price": 63.5,
+      "ytm": 27.2,
+      "spread_bp": 2250,
+      "net_leverage": 3.62,
+      "ebitda": 15958.0,
+      "fcf": -4991.7,
+      "guidance_status": "Under Watch"
     }
   ],
   "broker_snapshots": [
@@ -2314,6 +2327,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": ">95% 6M Coupon Deferral & Sister Company Vestel 14-Dec DDE Read-Across",
+      "source": "Zorlu Enerji KAP & Fitch / Market Notices (Dec-26)",
+      "status": "Distressed / Zorlu Group LME Watch",
+      "summary": "Following Zorlu Enerji's >95% consent to defer coupons by 6 months (Fitch 'CC' post-RD cure), sister Zorlu Holding subsidiary Vestel closed its $500m Eurobond DDE on 14-Dec-26 and sold its 23% TOGG stake for EUR 184m, highlighting group-wide parent liquidity triage."
+    },
     {
       "date": "2026-12-19",
       "title": "CDP Double 'A' Leadership Following 11-Dec SPK Merger Filing",

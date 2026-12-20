@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T05:18:05Z",
-  "verified_count": 324,
+  "generated_at": "2026-12-20T05:16:47Z",
+  "verified_count": 330,
   "excluded_count": 6,
   "issuers": {
     "abb_az": {
@@ -56,7 +56,8 @@
       "currency": "SAR",
       "periods": [
         "2025A",
-        "H126"
+        "H126",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -526,6 +527,18 @@
       "provenance": "Filings-Full",
       "model_file": "Ardshinbank_Credit_Model.xlsx",
       "currency": "AMD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "artea_bankas": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Artea_Bankas_Credit_Model.xlsx",
+      "currency": "EUR",
       "periods": [
         "2024A",
         "2025A",
@@ -1067,6 +1080,19 @@
       ],
       "audit_passed": true
     },
+    "citadele": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Citadele_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "cpi_pg": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1357,6 +1383,18 @@
         "2024A",
         "2025A",
         "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "electrica": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Electrica_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
         "9M26"
       ],
       "audit_passed": true
@@ -2446,6 +2484,18 @@
       ],
       "audit_passed": true
     },
+    "maxima_grupe": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Maxima_Grupe_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "mbank": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3046,6 +3096,18 @@
       "verified": true,
       "provenance": "Filings-Full",
       "model_file": "Qatar_Islamic_Bank_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "qic": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "QIC_Credit_Model.xlsx",
       "currency": "QAR",
       "periods": [
         "2024A",
@@ -3816,6 +3878,18 @@
       "verified": true,
       "provenance": "Filings-Full",
       "model_file": "Vakifbank_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "vestel": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Vestel_Credit_Model.xlsx",
       "currency": "TRY",
       "periods": [
         "2024A",

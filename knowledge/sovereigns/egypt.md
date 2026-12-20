@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 20-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -159,3 +159,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 18-Dec-26 (CEMBI credit & macro desk update)
 - [Monetary] At its final 2026 MPC meeting on 17-Dec-26, the Central Bank of Egypt (CBE) held key policy rates unchanged (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50%), pausing after October's 100bps hike (CBE / Arab Finance / Egypt Independent, 17-Dec-26).
+
+### 20-Dec-26 (CEMBI credit & macro desk update)
+- [IMF] With the IMF Executive Board's 8th EFF + 3rd RSF completion unlocking the final $2.3bn disbursement ($1.5bn EFF + $0.8bn RSF), policy focus pivots to post-programme external reserve durability, privatization velocity, and CBE's 20.00%/21.00% policy corridor into 2027 (IMF / CBE, Dec-26).

@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 20-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -56,3 +56,4 @@ _(levels from Reza via [BBG]; never from memory)_
 Verify a URL the first time it is used; replace it here if it has moved.
 
 ## Dated facts log
+- [Ratings] Confirmed end-2026 investment-grade cusp standings across agencies: Moody's 'Baa3' (Negative), S&P 'BBB-' (Negative), and Fitch 'BBB-' (Negative), highlighting fiscal consolidation delivery toward EU EDP targets as the key IG defence trigger for Romanian corporates such as Electrica ('BBB-' Stable Fitch), Hidroelectrica, and OMV Petrom (Moody's / S&P / Fitch, Dec-26).

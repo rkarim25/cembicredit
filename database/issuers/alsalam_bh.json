@@ -205,10 +205,10 @@
   "historical_notes": [
     {
       "date": "2026-12-19",
-      "title": "Initial Institutional Coverage — Al Salam Bank B.S.C.",
+      "title": "Initial Institutional Coverage \u2014 Al Salam Bank B.S.C.",
       "source": "Al Salam Bank KPMG-Reviewed 9M26 Interim FS & Audited FY25 Comparative (BHD m)",
       "status": "Active",
-      "summary": "Built 2025A–9M26 BHD Islamic bank model (9M26 assets BHD 8,094.4m, financing BHD 4,014.3m, deposits BHD 5,395.1m, NPAT BHD 77.9m, CET1 15.7%, CAR 24.9%, NPF 4.3%)."
+      "summary": "Built 2025A\u20139M26 BHD Islamic bank model (9M26 assets BHD 8,094.4m, financing BHD 4,014.3m, deposits BHD 5,395.1m, NPAT BHD 77.9m, CET1 15.7%, CAR 24.9%, NPF 4.3%)."
     }
   ],
   "annotations": [
@@ -225,6 +225,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
       "price": null,
       "ytm": null,

@@ -4,14 +4,14 @@ _Page created 27-Nov-26 from `database/issuers/adnoc_dist.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA- (Implied ADNOC Group).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 35460.0 | 3860.0 |  |  | 0.7 |  |
-| 2025A | 35890.0 | 4280.0 |  |  | 0.7 |  |
+| 2025A | 35890.0 | 4280.0 | 2721.3 |  | 0.7 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=adnoc_dist) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/adnoc_dist.json)

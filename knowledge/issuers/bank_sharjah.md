@@ -4,7 +4,7 @@ _Page created 13-Dec-26 from `database/issuers/bank_sharjah.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB+ Stable (Fitch).
 

@@ -1,15 +1,15 @@
 {
   "metadata": {
     "id": "brd_ro",
-    "name": "BRD - Groupe Société Générale S.A.",
+    "name": "BRD - Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale S.A.",
     "ticker": "BRD",
     "country": "Romania",
     "region": "CEE",
     "sector": "Banks",
     "type": "bank",
-    "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
+    "rating": "Baa1 / BBB+ (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Group-linked, IG)",
     "tier": "IG",
-    "benchmark_bond": "BRD EUR 1.20bn Société Générale MREL (EUR 950m SNP) & Tier 2 (EUR 250m)",
+    "benchmark_bond": "BRD EUR 1.20bn Soci\u00e9t\u00e9 G\u00e9n\u00e9rale MREL (EUR 950m SNP) & Tier 2 (EUR 250m)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -86,8 +86,8 @@
   ],
   "capital_structure_tranches": [
     {
-      "instrument": "Société Générale Senior Non-Preferred (SNP) MREL Loans (EUR 950m Total)",
-      "tranche_name": "5 EUR SNP MREL Intercompany Loans from Société Générale (2028–2031)",
+      "instrument": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Senior Non-Preferred (SNP) MREL Loans (EUR 950m Total)",
+      "tranche_name": "5 EUR SNP MREL Intercompany Loans from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale (2028\u20132031)",
       "instrument_type": "Senior Non-Preferred (SNP) MREL Loan",
       "currency": "EUR",
       "amount_issued_usd_m": 1026.0,
@@ -97,11 +97,11 @@
       "maturity_date": "2031-12-31",
       "seniority": "Senior Non-Preferred (MREL Eligible)",
       "governing_law": "Romanian / French Law",
-      "observation": "Note 18–19 9M26 FS: EUR 450m due Dec-28 + EUR 100m due Dec-28 + EUR 150m due Jun-30 + EUR 100m due Dec-30 + EUR 150m due Dec-31 (converted at 1.08 USD/EUR), upstreamed from parent Société Générale S.A. to satisfy NBR MREL requirements."
+      "observation": "Note 18\u201319 9M26 FS: EUR 450m due Dec-28 + EUR 100m due Dec-28 + EUR 150m due Jun-30 + EUR 100m due Dec-30 + EUR 150m due Dec-31 (converted at 1.08 USD/EUR), upstreamed from parent Soci\u00e9t\u00e9 G\u00e9n\u00e9rale S.A. to satisfy NBR MREL requirements."
     },
     {
-      "instrument": "Société Générale Tier 2 Subordinated Loans (EUR 250m Total)",
-      "tranche_name": "2 EUR Tier 2 Subordinated Loans from Société Générale (Dec-31 & Jun-32)",
+      "instrument": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Tier 2 Subordinated Loans (EUR 250m Total)",
+      "tranche_name": "2 EUR Tier 2 Subordinated Loans from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale (Dec-31 & Jun-32)",
       "instrument_type": "Tier 2 Subordinated Loan",
       "currency": "EUR",
       "amount_issued_usd_m": 270.0,
@@ -115,7 +115,7 @@
     },
     {
       "instrument": "Senior Unsecured Parent (SG RON 1,982.5m) & EIB Borrowings (RON 545.7m)",
-      "tranche_name": "Société Générale Senior Funding + EIB IFI Lines",
+      "tranche_name": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Senior Funding + EIB IFI Lines",
       "instrument_type": "Senior Unsecured Bank Borrowings",
       "currency": "RON / EUR",
       "amount_issued_usd_m": 545.0,
@@ -135,7 +135,7 @@
     "2029": 150.0,
     "2030_plus": 641.0,
     "total_outstanding_usd_m": 1841.0,
-    "source": "BRD 9M26 Note 18–19 (EUR 550m SNP maturing Dec-28, EUR 250m SNP maturing 2030, EUR 150m SNP + EUR 100m T2 due Dec-31, EUR 150m T2 due Jun-32, plus SG RON & EIB funding)."
+    "source": "BRD 9M26 Note 18\u201319 (EUR 550m SNP maturing Dec-28, EUR 250m SNP maturing 2030, EUR 150m SNP + EUR 100m T2 due Dec-31, EUR 150m T2 due Jun-32, plus SG RON & EIB funding)."
   },
   "covenant_analysis": {
     "summary": "Regulated by National Bank of Romania (NBR) under EU CRR/CRD V Basel III rules. CET1 (18.3%), Total CAR (21.1%), MREL (31.8% vs 31.4% requirement), and LCR (165%) exceed statutory minima by wide margins.",
@@ -162,33 +162,33 @@
     "cash_and_equivalents_usd_m": 3250.0,
     "total_liquidity_usd_m": 3250.0,
     "maturity_date": "2032-06-30",
-    "notes": "Self-funded Romanian top-4 universal bank with 81.8% loan-to-deposit ratio, 165% LCR, and committed EUR 1.20bn internal MREL/T2 stack from 60.17%-owner Société Générale."
+    "notes": "Self-funded Romanian top-4 universal bank with 81.8% loan-to-deposit ratio, 165% LCR, and committed EUR 1.20bn internal MREL/T2 stack from 60.17%-owner Soci\u00e9t\u00e9 G\u00e9n\u00e9rale."
   },
   "credit_view": {
     "last_updated": "2026-12-19",
     "verdict": {
-      "stance": "Marketweight / High-Capital Romanian Banking Franchise (Société Générale Subsidiary)",
+      "stance": "Marketweight / High-Capital Romanian Banking Franchise (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Subsidiary)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "BRD – Groupe Société Générale (Romania's #4 bank with RON 99.6bn assets at 30-Sep-26) combines 17% ex-tax ROE, a low 2.7% NPL ratio (67.4% coverage), and an 18.3% CET1 / 21.1% CAR buffer supported by EUR 1.20bn of internal MREL/T2 funding from 60.17% parent Société Générale. Key headwinds are Romania's bank turnover tax (lifting C/I by +6.3pp to 49.1%) and higher 9M26 corporate cost of risk (58bp)."
+      "summary": "BRD \u2013 Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale (Romania's #4 bank with RON 99.6bn assets at 30-Sep-26) combines 17% ex-tax ROE, a low 2.7% NPL ratio (67.4% coverage), and an 18.3% CET1 / 21.1% CAR buffer supported by EUR 1.20bn of internal MREL/T2 funding from 60.17% parent Soci\u00e9t\u00e9 G\u00e9n\u00e9rale. Key headwinds are Romania's bank turnover tax (lifting C/I by +6.3pp to 49.1%) and higher 9M26 corporate cost of risk (58bp)."
     },
     "positives": [
-      "Majority ownership (60.17%) and direct MREL/Tier 2 capital backing (EUR 950m SNP + EUR 250m T2) from Société Générale, insulating local market access.",
+      "Majority ownership (60.17%) and direct MREL/Tier 2 capital backing (EUR 950m SNP + EUR 250m T2) from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale, insulating local market access.",
       "Robust capitalization and liquidity: CET1 18.3% (excluding 9M26 interim profit), Total CAR 21.1%, MREL 31.8%, LCR 165%, and 81.8% LDR across RON 73.49bn deposits.",
       "Strong loan growth (+12% YoY to RON 60.08bn, +24% large corporates) with 17% ROE excluding turnover tax and disciplined underlying C/I (42.8% ex-tax)."
     ],
     "negatives": [
       "Romanian bank turnover tax and fiscal austerity weigh on net profitability (+6.3pp C/I drag in 9M26) amid Romania's fiscal consolidation cycle.",
       "Rising cost of risk (58bp annualized in 9M26, Q3 standalone +93% YoY to RON 100m) and mild NPL uptick from 2.1% (YE24) to 2.7% (Sep-26).",
-      "Wholesale MREL/T2 stack is entirely captive intercompany to Société Générale with no public Eurobond liquidity yet."
+      "Wholesale MREL/T2 stack is entirely captive intercompany to Soci\u00e9t\u00e9 G\u00e9n\u00e9rale with no public Eurobond liquidity yet."
     ],
-    "background": "BRD – Groupe Société Générale S.A. (BVB: BRD) is Romania's fourth-largest commercial bank by assets (RON 99.6bn), 60.17%-owned by Société Générale S.A. and 39.83% listed on the Bucharest Stock Exchange (major domestic pension fund shareholders), serving retail, SME, corporate, and leasing clients.",
+    "background": "BRD \u2013 Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale S.A. (BVB: BRD) is Romania's fourth-largest commercial bank by assets (RON 99.6bn), 60.17%-owned by Soci\u00e9t\u00e9 G\u00e9n\u00e9rale S.A. and 39.83% listed on the Bucharest Stock Exchange (major domestic pension fund shareholders), serving retail, SME, corporate, and leasing clients.",
     "recent_drivers": [
       "9M26 Consolidated IFRS Results: Assets RON 99.60bn, net loans RON 60.08bn (+12% YoY), deposits RON 73.49bn, NBI RON 3,341.0m, net profit RON 1,175.6m (+7% YoY ex-turnover tax); CAR 21.1%, CET1 18.3%, MREL 31.8%, LCR 165%, NPL 2.7%.",
       "FY25 Audited Results: Assets RON 98.04bn (+10.8%), net loans RON 56.13bn, deposits RON 75.05bn, NBI RON 4,349.6m (+7.9%), net profit RON 1,545.7m, NPL 2.4%.",
-      "Parent MREL Stack Completion: Maintained EUR 950m SNP MREL and EUR 250m Tier 2 loans from Société Générale (31.8% MREL vs 31.4% NBR requirement)."
+      "Parent MREL Stack Completion: Maintained EUR 950m SNP MREL and EUR 250m Tier 2 loans from Soci\u00e9t\u00e9 G\u00e9n\u00e9rale (31.8% MREL vs 31.4% NBR requirement)."
     ],
     "catalysts": [
       {
@@ -214,7 +214,7 @@
         "relevance": "Tests organic capital generation vs LDR expansion (81.8%)."
       },
       {
-        "question": "Indicate whether BRD plans any external Senior Preferred/SNP Eurobond issuance or remains 100% funded via Société Générale internal MREL.",
+        "question": "Indicate whether BRD plans any external Senior Preferred/SNP Eurobond issuance or remains 100% funded via Soci\u00e9t\u00e9 G\u00e9n\u00e9rale internal MREL.",
         "focus_area": "MREL & Funding Strategy",
         "relevance": "Assess potential future CEE financial Eurobond supply."
       }
@@ -239,10 +239,10 @@
   "historical_notes": [
     {
       "date": "2026-12-19",
-      "title": "Initial Institutional Coverage — BRD - Groupe Société Générale S.A.",
+      "title": "Initial Institutional Coverage \u2014 BRD - Groupe Soci\u00e9t\u00e9 G\u00e9n\u00e9rale S.A.",
       "source": "BRD Audited FY24/FY25 FS & 9M26 Condensed IFRS FS / Presentation (RON m)",
       "status": "Active",
-      "summary": "Built 2024A–9M26 RON bank model (9M26 assets RON 99.60bn, loans RON 60.08bn, deposits RON 73.49bn, NPAT RON 1,175.6m, CET1 18.3%, CAR 21.1%, MREL 31.8%, NPL 2.7%)."
+      "summary": "Built 2024A\u20139M26 RON bank model (9M26 assets RON 99.60bn, loans RON 60.08bn, deposits RON 73.49bn, NPAT RON 1,175.6m, CET1 18.3%, CAR 21.1%, MREL 31.8%, NPL 2.7%)."
     }
   ],
   "annotations": [
@@ -259,7 +259,20 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
-      "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
+      "rating": "Baa1 / BBB+ (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Group-linked, IG)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Baa1 / BBB+ (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Group-linked, IG)",
       "price": null,
       "ytm": null,
       "spread_bp": null,

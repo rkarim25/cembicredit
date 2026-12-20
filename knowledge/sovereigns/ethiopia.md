@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 20-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -93,3 +93,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 19-Dec-26 (CEMBI credit & macro desk update)
 - [Ratings] Post-settlement sovereign normalization confirmed: S&P lifted Ethiopia's LT FC rating out of 'SD' to 'CCC+' (Stable), Fitch exited 'RD' to 'CCC+' alongside 'B-' on the new $880m Jul-29 amortising notes, and Moody's maintains 'Caa1' (Positive outlook) following its 16-Dec two-notch upgrade (S&P / Fitch / Moody's, 18-19 Dec-26).
+
+### 20-Dec-26 (CEMBI credit & macro desk update)
+- [Ratings] Post-exchange sovereign normalization confirmed after the 98.46% $1.0bn exchange: Moody's 'Caa1' (Positive outlook) and S&P 'CCC+' (Stable), with the new $880m 6.15% Jul-2029 amortising notes clearing Ethiopia's 3-year default (MoFED / Moody's / S&P, Dec-26).

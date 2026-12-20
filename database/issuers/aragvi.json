@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -1789,6 +1789,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -2035,6 +2048,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Bondholder Consent Deferring ~$44m Coupons to Mar-27; S&P DDE / Fitch RD Update",
+      "source": "Aragvi / Trans-Oil RNS, S&P & Fitch (Dec-26)",
+      "status": "Distressed Exchange / Defaulted",
+      "summary": "Noteholders approved consent solicitation deferring ~$44m of accrued/upcoming coupon payments to Mar-2027 alongside ING PXF extension; S&P treats deferral as distressed debt exchange (SD) while Fitch maintains 'RD'."
+    },
     {
       "date": "2026-12-19",
       "title": "ING 6M PXF Extension to Jun-27 & 18-Dec Cash Flow Test",

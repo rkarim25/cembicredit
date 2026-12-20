@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 20-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -58,3 +58,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 ## Dated facts log
 - [Monetary] NBP held reference rate unchanged at 3.75% on 01/02-Dec-26 (9th consecutive hold; Nov-26 flash CPI 3.1% y/y, Q326 GDP 3.5%) (NBP, 02-Dec-26)
 - [Snapshot] Moody's downgraded Poland A2 -> A3 (Stable) in Sep-26; S&P lowered local currency to A- and revised outlook to Negative in Nov-26; Fitch A- Negative (Moody's / S&P / Fitch, Nov-26)
+
+### 20-Dec-26 (CEMBI credit & macro desk update)
+- [Ratings] Confirmed sovereign rating stance at end-2026: Moody's 'A3' (Stable), S&P 'A-' (Negative), and Fitch 'A-' (Negative), reflecting elevated fiscal deficits (~6.7% GDP in IMF WEO) offset by 3.3%-3.5% real growth and NBP policy rate stability at 3.75% (Moody's / S&P / Fitch / NBP, Dec-26).

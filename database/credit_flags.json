@@ -1,10 +1,10 @@
 {
-  "generated_at": "19-Dec-26",
+  "generated_at": "20-Dec-26",
   "summary": {
-    "improving": 167,
-    "deteriorating": 79,
+    "improving": 174,
+    "deteriorating": 80,
     "watch": 28,
-    "total_flagged": 274
+    "total_flagged": 282
   },
   "issuers": {
     "zorlu": {
@@ -32,7 +32,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -92,7 +92,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,8 +380,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-19)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
     },
@@ -529,21 +529,21 @@
         }
       ]
     },
-    "petra_diamonds": {
-      "id": "petra_diamonds",
-      "name": "Petra Diamonds",
-      "ticker": "PDL",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+    "vestel": {
+      "id": "vestel",
+      "name": "Vestel Elektronik Sanayi ve Ticaret A.S.",
+      "ticker": "VESTEL",
+      "sector": "Consumer",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
+      "notion_id": null,
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
-      "score": -85,
+      "score": -100,
       "flags": [
         {
           "code": "rating_default_distressed",
@@ -552,10 +552,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
-          "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-17)",
-          "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "metric_value": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-20)",
+          "explanation": "Issuer carries distressed/default rating (CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "lev_elevated_stress",
@@ -564,10 +564,22 @@
           "severity": "high",
           "title": "Elevated Net Leverage Burden",
           "metric_label": "Net Leverage (x)",
-          "metric_value": 9.67,
+          "metric_value": 61.42,
+          "period": "2024A",
+          "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (2024 comparative in 31-Dec-25 purchasing power, TL m)",
+          "explanation": "Reported 2024A net leverage stands at 61.42x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "margin_negative_ebitda",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Operating EBITDA / Margin",
+          "metric_label": "EBITDA Margin (%)",
+          "metric_value": -0.2,
           "period": "2025A",
-          "source": "Petra Diamonds FY2025 Annual Report (YE Jun-25), read 25-Nov-26",
-          "explanation": "Reported 2025A net leverage stands at 9.67x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+          "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (TL m)",
+          "explanation": "Operating profitability turned negative in 2025A (EBITDA Margin (%): -0.2), indicating structural earnings stress that cannot support debt service organically."
         },
         {
           "code": "stance_underweight_distressed",
@@ -577,9 +589,87 @@
           "title": "Desk Stance: Underweight / Distressed Caution",
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
-          "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-17)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
+    "electrica": {
+      "id": "electrica",
+      "name": "Societatea Energetica Electrica S.A.",
+      "ticker": "ELSA",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "BBB- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 85,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.41,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Net leverage improved by 1.41x from 3.08x (2024A) to 1.67x (2025A) in RON reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (RON M)",
+          "metric_value": 1168.8,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Free cash flow swung from -RON 550.7m (2024A) to +RON 618.1m (2025A), turning self-funding for debt reduction."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (RON M)",
+          "metric_value": 618.1,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Generated RON 618.1m of positive free cash flow in 2025A (26% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 5.7,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "EBITDA margin expanded by +5.7pp from 16.2% (2024A) to 21.8% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Electrica has executed a dramatic cash flow turnaround since 2024 as Romanian electricity tariff-cap subsidies unwound and ANRE RP5 regulated returns stepped up. EBITDA surged 64% in FY25 to RON 2,383m and reached RON 1,688m in 9M26, generating RON 864m positi"
         }
       ]
     },
@@ -1142,7 +1232,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1380,7 +1470,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-8168-b33e-d5da1814f47b",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 60,
@@ -2269,6 +2359,60 @@
         }
       ]
     },
+    "artea_bankas": {
+      "id": "artea_bankas",
+      "name": "AB Artea Bankas (formerly Siauliu Bankas)",
+      "ticker": "ARTBANK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.77,
+          "period": "9M26",
+          "source": "Artea Bankas 3Q/9M 2026 Consolidated Interim FS (`2026_q3_en_00.pdf`) & 3Q26 Presentation (EUR m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.77% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-20)",
+          "explanation": "Agency rating (A3 Pos Deposit / Baa1 Pos Senior (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "AB Artea Bankas (formerly Siauliu Bankas) is Lithuania's largest domestic-capital bank with EUR 6.48bn 9M26 assets, 16.77% CET1, and 20.98% CAR, carrying a Positive Outlook from Moody's on its Baa1 Senior Preferred rating (EUR 300m 4.597% Jun-2030, XS302521310"
+        }
+      ]
+    },
     "dae": {
       "id": "dae",
       "name": "Dubai Aerospace Enterprise (DAE)",
@@ -2470,6 +2614,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Kuveyt Türk (TRY 1.76tn assets at 9M26) is Turkey's largest participation bank, generating TRY 43bn 9M26 net profit (+26% YoY) with a 17.86% CAR. Majority ownership by Kuwait Finance House (62.24%, rated A/A2) and Turkey's participation banking risk-weight fra"
+        }
+      ]
+    },
+    "maxima_grupe": {
+      "id": "maxima_grupe",
+      "name": "Maxima Grupe, UAB",
+      "ticker": "MAXIMA",
+      "sector": "Consumer & Retail",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 313.5,
+          "period": "2025A",
+          "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (EUR m)",
+          "explanation": "Generated EUR 313.5m of positive free cash flow in 2025A (84% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.8,
+          "period": "2025A",
+          "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (EUR m)",
+          "explanation": "Net leverage improved by 0.80x from 2.29x (2024A) to 1.49x (2025A) in EUR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Maxima Grupe is the dominant grocery retailer in Lithuania, Latvia, and Estonia after divesting Poland and Bulgaria in FY25. Continuing Baltic operations delivered EUR 4,070m revenue (+4.0%) and EUR 375m EBITDA (9.2% margin) in FY25 with EUR 313.5m FCF, follow"
         }
       ]
     },
@@ -4795,6 +4993,48 @@
         }
       ]
     },
+    "citadele": {
+      "id": "citadele",
+      "name": "AS Citadele banka",
+      "ticker": "CITADE",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 17.3,
+          "period": "9M26",
+          "source": "CBL Group / Citadele 9M 2026 Financial Report (EUR m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 17.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Citadele is a top-4 pan-Baltic Eurozone bank generating EUR 63.4m 9M26 net profit (FY25 EUR 81.5m) on a rapidly growing EUR 4.12bn loan book with sub-2% NPLs. Capital ratios are exceptionally strong at 17.3% CET1 and 20.9% CAR in 9M26 (further fortified by Dec"
+        }
+      ]
+    },
     "cpi_pg": {
       "id": "cpi_pg",
       "name": "CPI Property Group S.A.",
@@ -5431,6 +5671,36 @@
         }
       ]
     },
+    "petra_diamonds": {
+      "id": "petra_diamonds",
+      "name": "Petra Diamonds",
+      "ticker": "PDL",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "B- Stable (S&P Dec-26 post-restructuring, up from SD)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.67,
+          "period": "2025A",
+          "source": "Petra Diamonds FY2025 Annual Report (YE Jun-25), read 25-Nov-26",
+          "explanation": "Reported 2025A net leverage stands at 9.67x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
     "pif": {
       "id": "pif",
       "name": "Public Investment Fund (PIF)",
@@ -5542,6 +5812,48 @@
           "period": "9M26",
           "source": "Qatar Islamic Bank 9M 2026 Unaudited FS & Investor Presentation (QAR m)",
           "explanation": "CET1 ratio strengthened by +1.50pp from 18.50% (2025A) to 20.00% (9M26)."
+        }
+      ]
+    },
+    "qic": {
+      "id": "qic",
+      "name": "Qatar Insurance Company Q.S.P.C.",
+      "ticker": "QICQAT",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Qatar",
+      "rating": "A- Stable (S&P & AM Best)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.09,
+          "period": "2025A",
+          "source": "QIC Audited Annual Report FY2025 (IFRS 17, QAR m)",
+          "explanation": "Conservative 2025A net leverage of 0.09x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Qatar Insurance Company is the GCC's largest insurer (QAR 25.3bn assets, QAR 9.85bn equity), rated A- Stable by both S&P and AM Best with a 209% QCB solvency ratio. Following exit from unprofitable UK motor lines, QIC generated QAR 806m net profit in FY25 and"
         }
       ]
     },
@@ -6054,7 +6366,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-812c-8176-fa3726d00c03",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 20,
@@ -6877,6 +7189,36 @@
         }
       ]
     },
+    "stc": {
+      "id": "stc",
+      "name": "Saudi Telecom Company (STC)",
+      "ticker": "STC",
+      "sector": "Technology",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A1 / A+",
+      "spread_bp": 80,
+      "ytm": 4.85,
+      "price": 97.5,
+      "notion_id": "3e01d0ad-68c6-8100-a93a-e95f56d5978b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": 6488.5,
+          "period": "2025A",
+          "source": "Saudi Telecom Company Q3 2026 FS (Audited Dec-25 Comparative BS, SAR m)",
+          "explanation": "Generated SAR 6,488.5m of positive free cash flow in 2025A (26% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
     "snb": {
       "id": "snb",
       "name": "Saudi National Bank",
@@ -6994,6 +7336,36 @@
           "period": "2025A",
           "source": "AD Ports Group FY2025 Audited Consolidated Financial Statements (ADX), read 25-Nov-26",
           "explanation": "Reported 2025A free cash flow was -AED 479.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    "adnoc_dist": {
+      "id": "adnoc_dist",
+      "name": "ADNOC Distribution",
+      "ticker": "ADNOCDIST",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- (Implied ADNOC Group)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6813586cfcd10e0c8a6f4",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 2721.3,
+          "period": "2025A",
+          "source": "ADNOC Distribution FY25 Audited Statements (ADX), read 27-Nov-26",
+          "explanation": "Generated AED 2,721.3m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -10512,7 +10884,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-810f-8d5e-edc2a340e5d2",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -10652,7 +11024,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -10836,7 +11208,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-81b1-bdb5-c537b3a594b5",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 0,
@@ -11146,7 +11518,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11206,7 +11578,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Agency rating (Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -11236,7 +11608,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11380,7 +11752,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11458,7 +11830,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11494,8 +11866,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-19)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Restructuring Watch — SDNY Ch.11 Priming Hearing Today (17-Dec-26)) due to fundamental or liquidity headwinds."
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
     },
@@ -11644,20 +12016,20 @@
       ]
     },
     {
-      "id": "petra_diamonds",
-      "name": "Petra Diamonds",
-      "ticker": "PDL",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
+      "id": "vestel",
+      "name": "Vestel Elektronik Sanayi ve Ticaret A.S.",
+      "ticker": "VESTEL",
+      "sector": "Consumer",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
+      "notion_id": null,
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
-      "score": -85,
+      "score": -100,
       "flags": [
         {
           "code": "rating_default_distressed",
@@ -11666,10 +12038,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "SD (S&P, Jul-26) / LSE Suspended (Nov-26)",
-          "period": "Q1_FY27",
-          "source": "Issuer Credit Rating (2026-12-17)",
-          "explanation": "Issuer carries distressed/default rating (SD (S&P, Jul-26) / LSE Suspended (Nov-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "metric_value": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-20)",
+          "explanation": "Issuer carries distressed/default rating (CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "lev_elevated_stress",
@@ -11678,10 +12050,22 @@
           "severity": "high",
           "title": "Elevated Net Leverage Burden",
           "metric_label": "Net Leverage (x)",
-          "metric_value": 9.67,
+          "metric_value": 61.42,
+          "period": "2024A",
+          "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (2024 comparative in 31-Dec-25 purchasing power, TL m)",
+          "explanation": "Reported 2024A net leverage stands at 61.42x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "margin_negative_ebitda",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Operating EBITDA / Margin",
+          "metric_label": "EBITDA Margin (%)",
+          "metric_value": -0.2,
           "period": "2025A",
-          "source": "Petra Diamonds FY2025 Annual Report (YE Jun-25), read 25-Nov-26",
-          "explanation": "Reported 2025A net leverage stands at 9.67x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+          "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (TL m)",
+          "explanation": "Operating profitability turned negative in 2025A (EBITDA Margin (%): -0.2), indicating structural earnings stress that cannot support debt service organically."
         },
         {
           "code": "stance_underweight_distressed",
@@ -11691,9 +12075,87 @@
           "title": "Desk Stance: Underweight / Distressed Caution",
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
-          "period": "Q1_FY27",
-          "source": "Desk Credit View (2026-12-17)",
-          "explanation": "Credit desk maintains a cautious positioning (Distressed / Nov-26 LSE Share Suspension, CEO Exit & $20m Offtake Lifeline) due to fundamental or liquidity headwinds."
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
+    {
+      "id": "electrica",
+      "name": "Societatea Energetica Electrica S.A.",
+      "ticker": "ELSA",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "BBB- Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 85,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.41,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Net leverage improved by 1.41x from 3.08x (2024A) to 1.67x (2025A) in RON reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_inflection_positive",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Positive Free Cash Flow Inflection",
+          "metric_label": "FCF YoY Inflection (RON M)",
+          "metric_value": 1168.8,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Free cash flow swung from -RON 550.7m (2024A) to +RON 618.1m (2025A), turning self-funding for debt reduction."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (RON M)",
+          "metric_value": 618.1,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "Generated RON 618.1m of positive free cash flow in 2025A (26% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 5.7,
+          "period": "2025A",
+          "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+          "explanation": "EBITDA margin expanded by +5.7pp from 16.2% (2024A) to 21.8% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Electrica has executed a dramatic cash flow turnaround since 2024 as Romanian electricity tariff-cap subsidies unwound and ANRE RP5 regulated returns stepped up. EBITDA surged 64% in FY25 to RON 2,383m and reached RON 1,688m in 9M26, generating RON 864m positi"
         }
       ]
     },
@@ -12256,7 +12718,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12494,7 +12956,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-8168-b33e-d5da1814f47b",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 60,
@@ -13384,6 +13846,60 @@
       ]
     },
     {
+      "id": "artea_bankas",
+      "name": "AB Artea Bankas (formerly Siauliu Bankas)",
+      "ticker": "ARTBANK",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 16.77,
+          "period": "9M26",
+          "source": "Artea Bankas 3Q/9M 2026 Consolidated Interim FS (`2026_q3_en_00.pdf`) & 3Q26 Presentation (EUR m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 16.77% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-20)",
+          "explanation": "Agency rating (A3 Pos Deposit / Baa1 Pos Senior (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "AB Artea Bankas (formerly Siauliu Bankas) is Lithuania's largest domestic-capital bank with EUR 6.48bn 9M26 assets, 16.77% CET1, and 20.98% CAR, carrying a Positive Outlook from Moody's on its Baa1 Senior Preferred rating (EUR 300m 4.597% Jun-2030, XS302521310"
+        }
+      ]
+    },
+    {
       "id": "dae",
       "name": "Dubai Aerospace Enterprise (DAE)",
       "ticker": "DAE",
@@ -13584,6 +14100,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Kuveyt Türk (TRY 1.76tn assets at 9M26) is Turkey's largest participation bank, generating TRY 43bn 9M26 net profit (+26% YoY) with a 17.86% CAR. Majority ownership by Kuwait Finance House (62.24%, rated A/A2) and Turkey's participation banking risk-weight fra"
+        }
+      ]
+    },
+    {
+      "id": "maxima_grupe",
+      "name": "Maxima Grupe, UAB",
+      "ticker": "MAXIMA",
+      "sector": "Consumer & Retail",
+      "region": "CEE",
+      "country": "Lithuania",
+      "rating": "BB+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 313.5,
+          "period": "2025A",
+          "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (EUR m)",
+          "explanation": "Generated EUR 313.5m of positive free cash flow in 2025A (84% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.8,
+          "period": "2025A",
+          "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (EUR m)",
+          "explanation": "Net leverage improved by 0.80x from 2.29x (2024A) to 1.49x (2025A) in EUR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Maxima Grupe is the dominant grocery retailer in Lithuania, Latvia, and Estonia after divesting Poland and Bulgaria in FY25. Continuing Baltic operations delivered EUR 4,070m revenue (+4.0%) and EUR 375m EBITDA (9.2% margin) in FY25 with EUR 313.5m FCF, follow"
         }
       ]
     },
@@ -15910,6 +16480,48 @@
       ]
     },
     {
+      "id": "citadele",
+      "name": "AS Citadele banka",
+      "ticker": "CITADE",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Latvia",
+      "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 17.3,
+          "period": "9M26",
+          "source": "CBL Group / Citadele 9M 2026 Financial Report (EUR m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 17.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Citadele is a top-4 pan-Baltic Eurozone bank generating EUR 63.4m 9M26 net profit (FY25 EUR 81.5m) on a rapidly growing EUR 4.12bn loan book with sub-2% NPLs. Capital ratios are exceptionally strong at 17.3% CET1 and 20.9% CAR in 9M26 (further fortified by Dec"
+        }
+      ]
+    },
+    {
       "id": "cpi_pg",
       "name": "CPI Property Group S.A.",
       "ticker": "CPIPGR",
@@ -16546,6 +17158,36 @@
       ]
     },
     {
+      "id": "petra_diamonds",
+      "name": "Petra Diamonds",
+      "ticker": "PDL",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "B- Stable (S&P Dec-26 post-restructuring, up from SD)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.67,
+          "period": "2025A",
+          "source": "Petra Diamonds FY2025 Annual Report (YE Jun-25), read 25-Nov-26",
+          "explanation": "Reported 2025A net leverage stands at 9.67x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
       "id": "pif",
       "name": "Public Investment Fund (PIF)",
       "ticker": "PIF",
@@ -16656,6 +17298,48 @@
           "period": "9M26",
           "source": "Qatar Islamic Bank 9M 2026 Unaudited FS & Investor Presentation (QAR m)",
           "explanation": "CET1 ratio strengthened by +1.50pp from 18.50% (2025A) to 20.00% (9M26)."
+        }
+      ]
+    },
+    {
+      "id": "qic",
+      "name": "Qatar Insurance Company Q.S.P.C.",
+      "ticker": "QICQAT",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Qatar",
+      "rating": "A- Stable (S&P & AM Best)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.09,
+          "period": "2025A",
+          "source": "QIC Audited Annual Report FY2025 (IFRS 17, QAR m)",
+          "explanation": "Conservative 2025A net leverage of 0.09x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-20)",
+          "explanation": "Qatar Insurance Company is the GCC's largest insurer (QAR 25.3bn assets, QAR 9.85bn equity), rated A- Stable by both S&P and AM Best with a 209% QCB solvency ratio. Following exit from unprofitable UK motor lines, QIC generated QAR 806m net profit in FY25 and"
         }
       ]
     },
@@ -17168,7 +17852,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-812c-8176-fa3726d00c03",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 20,
@@ -17992,6 +18676,36 @@
       ]
     },
     {
+      "id": "stc",
+      "name": "Saudi Telecom Company (STC)",
+      "ticker": "STC",
+      "sector": "Technology",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A1 / A+",
+      "spread_bp": 80,
+      "ytm": 4.85,
+      "price": 97.5,
+      "notion_id": "3e01d0ad-68c6-8100-a93a-e95f56d5978b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": 6488.5,
+          "period": "2025A",
+          "source": "Saudi Telecom Company Q3 2026 FS (Audited Dec-25 Comparative BS, SAR m)",
+          "explanation": "Generated SAR 6,488.5m of positive free cash flow in 2025A (26% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
       "id": "snb",
       "name": "Saudi National Bank",
       "ticker": "SNB",
@@ -18108,6 +18822,36 @@
           "period": "2025A",
           "source": "AD Ports Group FY2025 Audited Consolidated Financial Statements (ADX), read 25-Nov-26",
           "explanation": "Reported 2025A free cash flow was -AED 479.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    {
+      "id": "adnoc_dist",
+      "name": "ADNOC Distribution",
+      "ticker": "ADNOCDIST",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- (Implied ADNOC Group)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4251d0ad68c6813586cfcd10e0c8a6f4",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 2721.3,
+          "period": "2025A",
+          "source": "ADNOC Distribution FY25 Audited Statements (ADX), read 27-Nov-26",
+          "explanation": "Generated AED 2,721.3m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -21626,7 +22370,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-810f-8d5e-edc2a340e5d2",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -21766,7 +22510,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-20)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -21950,7 +22694,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43b1d0ad-68c6-81b1-bdb5-c537b3a594b5",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 0,

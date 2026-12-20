@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -1906,6 +1906,19 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
@@ -2014,6 +2027,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "S\u00e3o Paulo Court Stay Extended to Jun-27 & 30-Day Window on $4.9bn Extrajudicial Plan",
+      "source": "Braskem 6-K / Brazilian Bankruptcy Court Filings (Mid-Dec-26)",
+      "status": "Distressed Restructuring",
+      "summary": "S\u00e3o Paulo court extended Braskem's protective stay through Jun-2027 and opened a 30-day creditor objection/implementation window covering the $4.9bn extrajudicial restructuring plan."
+    },
     {
       "date": "2026-12-19",
       "title": "30-Day Extrajudicial Filing Window & Stay Extended to Jun-27",

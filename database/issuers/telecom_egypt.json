@@ -192,12 +192,12 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Telecom Egypt executed a sharp balance-sheet turnaround in 2025–9M26: 9M26 revenue climbed +19.5% YoY to EGP 93.57bn, EBITDA expanded +24.3% YoY to EGP 43.14bn (46.1% margin), organic FCF reached EGP 12.86bn (EGP 28.0bn FCFF incl. EGP 6.92bn Vodafone Egypt dividends), and gross debt dropped EGP 17bn YTD to EGP 58.13bn (net leverage 0.87x)."
+      "summary": "Telecom Egypt executed a sharp balance-sheet turnaround in 2025\u20139M26: 9M26 revenue climbed +19.5% YoY to EGP 93.57bn, EBITDA expanded +24.3% YoY to EGP 43.14bn (46.1% margin), organic FCF reached EGP 12.86bn (EGP 28.0bn FCFF incl. EGP 6.92bn Vodafone Egypt dividends), and gross debt dropped EGP 17bn YTD to EGP 58.13bn (net leverage 0.87x)."
     },
     "positives": [
       "Monopoly fixed-line/FTTH network, international subsea transit corridors (~USD-linked wholesale cash flows), and 80% Egyptian sovereign ownership.",
       "45% equity stake in Vodafone Egypt (BV EGP 36.8bn at 30-Sep-26), delivering EGP 14.42bn 9M26 equity income and EGP 6.92bn cash dividends.",
-      "Aggressive 9M26 deleveraging: cut gross debt by EGP 16.98bn YTD to EGP 58.13bn and lowered net debt/annualized EBITDA to ~0.8x–0.87x while expanding EBITDA margin to 46.1%."
+      "Aggressive 9M26 deleveraging: cut gross debt by EGP 16.98bn YTD to EGP 58.13bn and lowered net debt/annualized EBITDA to ~0.8x\u20130.87x while expanding EBITDA margin to 46.1%."
     ],
     "negatives": [
       "Residual short-term debt roll (EGP 30.34bn current bank facilities at 30-Sep-26) and FX translation exposure on remaining hard-currency vendor/loan obligations.",
@@ -259,10 +259,10 @@
   "historical_notes": [
     {
       "date": "2026-12-19",
-      "title": "Initial Institutional Coverage — Telecom Egypt S.A.E. (B- / B-)",
+      "title": "Initial Institutional Coverage \u2014 Telecom Egypt S.A.E. (B- / B-)",
       "source": "Telecom Egypt 9M26 FactBook, Grant Thornton-Reviewed 9M26 IFRS FS & Earnings Release (EGP m)",
       "status": "Active",
-      "summary": "Built 2024A–9M26 EGP corporate model (9M26 rev EGP 93.57bn, EBITDA EGP 43.14bn, OCF EGP 39.18bn, FCF EGP 12.86bn, gross debt EGP 58.13bn, net leverage 0.87x)."
+      "summary": "Built 2024A\u20139M26 EGP corporate model (9M26 rev EGP 93.57bn, EBITDA EGP 43.14bn, OCF EGP 39.18bn, FCF EGP 12.86bn, gross debt EGP 58.13bn, net leverage 0.87x)."
     }
   ],
   "annotations": [
@@ -279,6 +279,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "B- Stable (Fitch) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.22,
+      "ebitda": 32953.1,
+      "fcf": -13612.1,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "B- Stable (Fitch) / B- (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "TAV_Airports_Credit_Model.xlsx",
     "notion_id": "4281d0ad-68c6-81a6-b458-c57e0875fa4a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TAV_Airports_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-20",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]"
@@ -38,7 +38,9 @@
       "net_profit": 183.0,
       "cfo": 315.9,
       "capex": 255.6,
-      "fcf": 154.4
+      "fcf": 154.4,
+      "cash_interest": 127.6,
+      "tax_expense": 57.2
     },
     {
       "period": "2025A",
@@ -59,7 +61,8 @@
       "capex": 200.6,
       "cash_interest": 125.2,
       "cash": 477.3,
-      "gross_debt": 1799.0
+      "gross_debt": 1799.0,
+      "tax_expense": 42.0
     },
     {
       "period": "9M26",
@@ -71,7 +74,11 @@
       "reported_ebitda": 502.0,
       "ebitda": 502.0,
       "ebitda_margin_pct": 34.4,
-      "observations": "9M26 revenue EUR 1,461m (+5% YoY); EBITDA EUR 502m (+7% YoY); net profit doubled to EUR 173m; duty-free spend/pax EUR 10.00 (+21% YoY)."
+      "observations": {
+        "notes": "9M26 rev EUR 1,461.0m, EBITDA EUR 502.0m, FCF EUR 214.0m, net debt EUR 1,649.0m."
+      },
+      "fcf": 214.0,
+      "net_debt": 1649.0
     },
     {
       "period": "H126",
@@ -256,6 +263,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-20",
+      "title": "Cash Interest, Tax & 9M26 FCF/Net Debt Deepening (9M26 FCF EUR 214m / Net Debt EUR 1,649m)",
+      "source": "TAV Airports FY24-9M26 KAP/IR Filings",
+      "status": "Verified / Deepened",
+      "summary": "Added FY24-FY25 cash interest (EUR 127.6m / EUR 125.2m) and cash tax (EUR 57.2m / EUR 42.0m) plus 9M26 FCF (EUR 214.0m) and net debt (EUR 1,649.0m)."
+    },
+    {
       "date": "2026-11-30",
       "title": "Initial Coverage: TAV Airports (FY24-9M26 EUR Results & 2.89x Leverage)",
       "source": "TAV Airports FY24/FY25 Audited KAP Reports & 9M 2026 Results, read 2026-11-30; quotes await [BBG]",
@@ -432,6 +446,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.52,
+      "ebitda": 489.4,
+      "fcf": 154.4,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
       "price": null,
       "ytm": null,

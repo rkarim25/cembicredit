@@ -16,7 +16,7 @@
     "model_file": "ADNOC_Distribution_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c6813586cfcd10e0c8a6f4",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADNOC_Distribution_Credit_Model.xlsx",
-    "last_updated": "2026-11-27",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "financials_currency": "AED",
     "provenance": "financials built 27-Nov-26 from ADNOC Distribution FY24/FY25 Annual Reports & 9M26 ADX Earnings Release; quotes await [BBG]"
@@ -46,7 +46,9 @@
       "net_leverage": 0.7,
       "observations": {
         "notes": "FY25 revenue AED 35.89bn ($9.77bn), EBITDA AED 4.28bn ($1.17bn, +11% YoY), net debt/EBITDA 0.70x."
-      }
+      },
+      "net_profit": 2790.0,
+      "fcf": 2721.3
     },
     {
       "period": "9M26",
@@ -56,12 +58,13 @@
       "revenue": 35010.0,
       "ebitda": 4100.0,
       "calculated_ebitda": 4100.0,
-      "net_profit": 2900.0,
+      "net_profit": 2902.0,
       "cash": 5400.0,
       "net_leverage": 0.59,
       "observations": {
-        "notes": "9M26 revenue AED 35.01bn (+32.4% YoY), EBITDA AED 4.10bn ($1.12bn, +26.2% YoY), net profit AED 2.90bn ($791m), cash/liquidity >AED 5.4bn, net debt/EBITDA improved to 0.59x."
-      }
+        "notes": "9M26 rev AED 35,010m, EBITDA AED 4,100m, NPAT AED 2,902m, FCF AED 2,979m, cash AED 5,400m, net leverage 0.59x."
+      },
+      "fcf": 2979.0
     }
   ],
   "capital_structure_tranches": [
@@ -191,6 +194,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "FY25-9M26 Net Profit & FCF Deepening (9M26 FCF AED 2,979m / 0.59x)",
+      "source": "ADNOC Distribution FY25 / 9M26 ADX Releases",
+      "status": "Verified / Deepened",
+      "summary": "Added FY25 FCF (AED 2,721.3m, NPAT AED 2,790.0m) and 9M26 FCF (AED 2,979.0m, NPAT AED 2,902.0m) confirming 0.59x net leverage."
+    },
     {
       "date": "2026-11-27",
       "title": "Initiation \u2014 9M26 Results & 0.59x Leverage",
@@ -398,6 +408,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "AA- (Implied ADNOC Group)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.7,
+      "ebitda": 3860.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "AA- (Implied ADNOC Group)",
       "price": null,
       "ytm": null,

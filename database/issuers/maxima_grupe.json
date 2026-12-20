@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "id": "maxima_grupe",
+    "name": "Maxima Grupe, UAB",
+    "ticker": "MAXIMA",
+    "country": "Lithuania",
+    "region": "CEE",
+    "sector": "Consumer & Retail",
+    "type": "corp",
+    "rating": "BB+ Stable (S&P)",
+    "tier": "High Yield / BB",
+    "benchmark_bond": "MAXIMA 4.750% May 2031 (EUR 350m EMTN)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Maxima_Grupe_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Maxima_Grupe_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "Initiated 20-Dec-26 from Maxima Grupe Audited IFRS Consolidated Reports (FY24, FY25) & Unaudited H126 IAS 34 Interim FS; bond quotes await [BBG]",
+    "fcf_2024a": 216.5,
+    "net_leverage_2024a": 2.29,
+    "notion_id": "43c1d0ad-68c6-81eb-8587-d729c32d664f"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (2024 restated continuing ops P&L / group BS & CF, EUR m)",
+      "revenue": 3911.3,
+      "ebit": 223.1,
+      "da": 109.0,
+      "calculated_ebitda": 332.0,
+      "reported_ebitda": 335.4,
+      "ebitda": 335.4,
+      "ebitda_margin_pct": 8.58,
+      "net_profit": 160.4,
+      "ocf": 444.2,
+      "cfo": 444.2,
+      "capex": 227.7,
+      "cash_interest": 76.5,
+      "tax_expense": 38.8,
+      "fcf": 216.5,
+      "cash": 264.1,
+      "gross_debt": 1307.2,
+      "net_debt": 1043.1,
+      "net_leverage": 2.29,
+      "assets": 2826.8,
+      "equity": 572.9,
+      "observations": {
+        "notes": "2024A restated continuing Baltic/Barbora ops rev EUR 3,911.3m & EBITDA EUR 335.4m (pre-Poland/Bulgaria disposal total group rev EUR 6,097.8m, EBITDA EUR 455.6m). Group OCF EUR 444.2m, FCF EUR 216.5m, net debt EUR 1,043.1m (2.29x total group EBITDA)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Maxima Grupe FY2025 Audited Consolidated Annual Report (EUR m)",
+      "revenue": 4069.7,
+      "ebit": 254.0,
+      "da": 121.0,
+      "calculated_ebitda": 375.0,
+      "reported_ebitda": 375.0,
+      "ebitda": 375.0,
+      "ebitda_margin_pct": 9.21,
+      "net_profit": 149.4,
+      "ocf": 486.9,
+      "cfo": 486.9,
+      "capex": 173.4,
+      "cash_interest": 101.4,
+      "tax_expense": 28.7,
+      "fcf": 313.5,
+      "cash": 260.2,
+      "gross_debt": 817.3,
+      "net_debt": 557.1,
+      "net_leverage": 1.49,
+      "assets": 1725.7,
+      "equity": 262.9,
+      "observations": {
+        "notes": "FY25 continuing Baltic ops rev +4.0% YoY to EUR 4,069.7m, EBITDA EUR 375.0m (+11.8%, 9.2% margin), cont. NPAT EUR 149.4m (total group NPAT EUR 208.7m incl. EUR 59.3m Poland/Bulgaria disposal). Consolidated OCF EUR 486.9m, FCF EUR 313.5m; net debt cut to EUR 557.1m (1.49x) & EUR 240m 6.25% 2027 notes redeemed Oct-25."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Maxima Grupe Unaudited H1 2026 IAS 34 Interim Condensed Consolidated FS (EUR m)",
+      "revenue": 2026.4,
+      "ebit": 114.1,
+      "da": 57.8,
+      "calculated_ebitda": 171.9,
+      "reported_ebitda": 169.9,
+      "ebitda": 169.9,
+      "ebitda_margin_pct": 8.38,
+      "net_profit": 85.7,
+      "ocf": 105.6,
+      "cfo": 105.6,
+      "capex": 48.4,
+      "cash_interest": 18.8,
+      "tax_expense": 27.3,
+      "fcf": 57.2,
+      "cash": 256.3,
+      "gross_debt": 1020.7,
+      "net_debt": 764.5,
+      "net_leverage": 2.0,
+      "assets": 1763.8,
+      "equity": 147.4,
+      "observations": {
+        "notes": "H126 continuing ops rev EUR 2,026.4m (+3.1% YoY), adj EBITDA EUR 169.9m (8.4% margin), NPAT EUR 85.7m, OCF EUR 105.6m, FCF EUR 57.2m. Issued EUR 350m 4.75% May-2031 EMTN (19-May-26) to fund EUR 200m+ shareholder distributions; net debt EUR 764.5m / 2.00x LTM EBITDA."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Maxima Grupe 4.750% Senior Unsecured EMTN Notes due May 2031",
+      "instrument_type": "Senior Unsecured EMTN Bond (Euronext Dublin / Nasdaq Vilnius)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 385.0,
+      "coupon": "4.750% Fixed",
+      "maturity": "2031-05-19",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Irish / EMTN",
+      "observation": "EUR 350m issued 19-May-26; proceeds refied capex/distributions after Oct-25 early redemption of EUR 240m 6.25% 2027 notes."
+    },
+    {
+      "tranche_name": "SEB & Swedbank Term Loans & Revolving Facilities",
+      "instrument_type": "Senior Bank Loans",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 285.2,
+      "coupon": "EURIBOR + Margin",
+      "maturity": "2028-2030",
+      "seniority": "Senior Unsecured / Pari Passu",
+      "governing_law": "Lithuanian",
+      "observation": "EUR 259.3m bank borrowings at 30-Jun-26."
+    },
+    {
+      "tranche_name": "IFRS 16 Store & Logistics Lease Liabilities",
+      "instrument_type": "Lease Liabilities",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 452.8,
+      "coupon": "Implied Lease Rate",
+      "maturity": "2026-2040",
+      "seniority": "Operational Store Leases",
+      "governing_law": "Baltics",
+      "observation": "EUR 411.6m lease liabilities across Lithuania, Latvia, and Estonia retail network."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 30.0,
+    "2027": 70.0,
+    "2028": 110.0,
+    "2029": 120.0,
+    "2030_plus": 793.0,
+    "total_outstanding_usd_m": 1123.0,
+    "source": "Maxima Grupe H1 2026 Interim FS (borrowings EUR 609.1m + leases EUR 411.6m converted at 1.10 EUR/USD)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "5.5x-6.5x Grocery Retail EV/EBITDA",
+    "restructuring_framework": "Lithuanian Insolvency / Eurozone Holding",
+    "thesis": "Post-2025 portfolio exit from Poland (Stokrotka) and Bulgaria (T-Market), Maxima is a pure-play #1 Baltic grocery champion generating EUR 375m EBITDA and EUR 313m FY25 FCF. At 2.0x H126 net leverage (EUR 764.5m net debt), asset coverage is high though dividend upstreaming to Vilniaus Prekyba limits further organic deleveraging."
+  },
+  "covenant_analysis": {
+    "emtn_covenants": "Negative pledge, cross-default, Change of Control put, and subsidiary limitation covenants standard for BB+ European EMTN.",
+    "financial_policy": "Management targets conservative ~2.0x Net Debt/EBITDA ceiling while distributing excess FCF to Vilniaus Prekyba."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash Reserves & Baltic Bank Working Capital Lines",
+    "total_committed_capacity_usd_m": 282.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 282.0,
+    "drawn_margin": "EURIBOR + ~1.5%",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028+",
+    "syndicate_banks": "SEB, Swedbank",
+    "rcf_financial_covenants": "EUR 256.3m unrestricted cash on hand at 30-Jun-26; negative working-capital retail cash conversion.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Pure-Play Baltic Grocery Margins & Capex Discipline",
+      "previous_target": "De-risk ex-Baltic exposure and keep Net Debt/EBITDA ~2.0x",
+      "management_target": "Sustain 8.5-9.2% Baltic EBITDA margin post-Poland/Bulgaria disposal",
+      "tracking_status": "On Track (FY25 9.21% EBITDA margin; H126 2.00x net leverage post May-26 EUR 350m bond)",
+      "forecasting_impact": "Low earnings cyclicality offsets shareholder dividend extraction."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Audited IFRS",
+    "source": "Maxima Grupe Nasdaq Vilnius / IR Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "Will dividend distributions remain strictly capped so Net Debt/EBITDA stays at or below 2.0x?",
+      "relevance": "H126 net leverage rose from 1.49x to 2.00x on EUR 200m+ distributions funded by the May-26 EMTN.",
+      "conviction_trigger": "Formalized <=2.0x leverage guardrail preserves BB+ / crossover trajectory."
+    },
+    {
+      "question": "What are the post-disposal working-capital dynamics and capex intensity across Lithuania, Latvia, and Estonia in H2 2026?",
+      "relevance": "Lithuania (EUR 2.2bn+ revenue) drives 57% of sales and >60% of EBITDA.",
+      "conviction_trigger": "Capex <= EUR 120m/yr keeps recurring FCF above EUR 200m."
+    },
+    {
+      "question": "Any further store network M&A or real-estate lease buyout plans following the Stokrotka/T-Market exit?",
+      "relevance": "Balance between lease-adjusted leverage and freehold ownership.",
+      "conviction_trigger": "Bolt-on Baltic expansion funded entirely out of operating cash flow."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Overweight / Defensive #1 Baltic Food Retailer at 2.0x Net Leverage (BB+ S&P)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Maxima Grupe is the dominant grocery retailer in Lithuania, Latvia, and Estonia after divesting Poland and Bulgaria in FY25. Continuing Baltic operations delivered EUR 4,070m revenue (+4.0%) and EUR 375m EBITDA (9.2% margin) in FY25 with EUR 313.5m FCF, followed by EUR 2,026m rev and EUR 170m EBITDA in H126. May-26 debut of EUR 350m 4.75% 2031s pushed net leverage from 1.49x to a still-conservative 2.00x."
+    },
+    "positives": [
+      "Market-leading grocery scale across Lithuania (~57% sales), Latvia (~28%), and Estonia (~15%) with 9.2% FY25 EBITDA margin.",
+      "Exit from lower-margin Poland and Bulgaria structurally boosted continuing EBITDA margin and simplified risk.",
+      "Conservative 2.00x H126 Net Debt/EBITDA backed by EUR 256m cash and EUR 313.5m FY25 group FCF."
+    ],
+    "negatives": [
+      "Aggressive dividend payouts to parent Vilniaus Prekyba reduced equity to EUR 147.4m at Jun-26 and lifted net debt to EUR 764.5m.",
+      "Holdco structure reliant on subsidiary retail dividends, though operating cash flows are strongly cash-generative.",
+      "Baltic wage inflation and Lidl/Rimi price competition limit margin upside above 9%."
+    ],
+    "background": {
+      "franchise": "Largest Baltic food retail group operating Maxima stores and Barbora e-grocery across LT, LV, EE.",
+      "ownership": "100% owned by Lithuanian conglomerate Vilniaus Prekyba UAB."
+    },
+    "recent_drivers": [
+      "19-May-26: Issued EUR 350m 4.750% May-2031 Senior Unsecured EMTN after redeeming EUR 240m 6.25% 2027 bonds in Oct-25.",
+      "H126 FS: Continuing rev EUR 2,026.4m (+3.1% YoY), adj EBITDA EUR 169.9m, NPAT EUR 85.7m, FCF EUR 57.2m, net leverage 2.00x.",
+      "FY25 portfolio streamlining: Carved out Poland/Bulgaria retail arms, leaving pure-play 9.2% EBITDA margin Baltic core."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Full-Year Results & Dividend Allocation",
+        "impact": "Confirms full-year pure-play Baltic FCF and leverage discipline."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Will dividend distributions remain strictly capped so Net Debt/EBITDA stays at or below 2.0x?",
+        "relevance": "Primary credit policy sensitivity.",
+        "conviction_trigger": "Leverage <= 2.0x."
+      },
+      {
+        "question": "What are post-disposal capex requirements in Baltics?",
+        "relevance": "Free cash flow conversion.",
+        "conviction_trigger": "Capex < EUR 120m."
+      },
+      {
+        "question": "Any bolt-on M&A or real estate buyouts planned?",
+        "relevance": "Capital allocation discipline.",
+        "conviction_trigger": "Self-funded from FCF."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "H126",
+      "metric": "EUR 350m 4.75% May-2031 EMTN & Pure-Play Baltic Metrics",
+      "value": "Rev EUR 2,026.4m, EBITDA EUR 169.9m, FCF EUR 57.2m, Net Debt EUR 764.5m (2.00x)",
+      "source": "Maxima Grupe H1 2026 IAS 34 FS & FY25 Annual Report"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — Audited FY24-FY25 & H126 Baltic Pure-Play Financials + EUR 350m 2031 EMTN",
+      "source": "Maxima Grupe FY25 Annual Report & H126 Interim FS",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated multi-currency EUR credit model covering audited FY24-FY25 and H126 interims. Continuing Baltic revenue grew 4.0% in FY25 to EUR 4,069.7m (EBITDA EUR 375.0m, FCF EUR 313.5m) and +3.1% in H126 to EUR 2,026.4m (EBITDA EUR 169.9m, FCF EUR 57.2m); net leverage stands at 2.00x after May-26 EUR 350m 4.75% 2031 EMTN issuance."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.29,
+      "ebitda": 335.4,
+      "fcf": 216.5,
+      "guidance_status": "On Track"
+    }
+  ]
+}

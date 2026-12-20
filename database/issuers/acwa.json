@@ -16,7 +16,7 @@
     "model_file": "ACWA_Power_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8150-a7d3-e1d310024720",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ACWA_Power_Credit_Model.xlsx",
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "fcf_2024a": -1205.0,
     "net_leverage_2024a": 3.85,
@@ -36,7 +36,8 @@
       "observations": {
         "notes": "FY25 rev SAR 7.41bn (+17.7% YoY), operating income before impairment SAR 3.59bn (+20.5%), net debt/cash flow reduced to 5.18x (from 6.36x)."
       },
-      "calculated_ebitda": 3590.0
+      "calculated_ebitda": 3590.0,
+      "net_profit": 1852.2
     },
     {
       "period": "H126",
@@ -53,6 +54,18 @@
         "notes": "H126 rev SAR 4.03bn (+8.6% YoY), operating income SAR 1.44bn (vs SAR 2.21bn H125 on project timing/DPC); parent-level debt SAR 27.55bn less SAR 5.90bn cash = SAR 21.65bn parent net debt."
       },
       "calculated_ebitda": 1440.0
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "SAR",
+      "source": "ACWA Power 9M 2026 Tadawul Consolidated Interim Results Release (SAR m)",
+      "revenue": 6236.6,
+      "ebit": 1497.9,
+      "net_profit": 1288.3,
+      "observations": {
+        "notes": "9M26 revenue SAR 6,236.6m, EBIT SAR 1,497.9m, net profit SAR 1,288.3m backed by SAR 30bn YTD non-recourse project financing."
+      }
     }
   ],
   "supplementary_data": {
@@ -1221,6 +1234,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Baa2 / BBB",
+      "price": 96.5,
+      "ytm": 6.45,
+      "spread_bp": 235,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1370,6 +1396,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "9M26 Revenue, EBIT & Net Profit Integration (SAR 6,237m / SAR 1,288m)",
+      "source": "ACWA Power FY25 / 9M26 Tadawul Filings",
+      "status": "Verified / Deepened",
+      "summary": "Added 9M26 top-line and earnings (revenue SAR 6,236.6m, EBIT SAR 1,497.9m, NPAT SAR 1,288.3m) and refined FY25 NPAT (SAR 1,852.2m)."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: Q3 Operating Profit +88% YoY & SAR 30bn Non-Recourse Funding",

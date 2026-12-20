@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "id": "electrica",
+    "name": "Societatea Energetica Electrica S.A.",
+    "ticker": "ELSA",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB- Stable (Fitch)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "ELSA 4.375% Jul 2030 (EUR 500m Green Senior Unsecured)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Electrica_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Electrica_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "corp",
+    "financials_currency": "RON",
+    "provenance": "Initiated 20-Dec-26 from Electrica Audited FY25 IFRS-EU FS (2024 restated), H126 & KPMG-Reviewed 9M26 IAS 34 FS & 9M26 Summary; bond quotes await [BBG]",
+    "fcf_2024a": -550.7,
+    "net_leverage_2024a": 3.08,
+    "notion_id": "43c1d0ad-68c6-81e7-a33f-c5b557f00631"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (Restated 2024 comparative, RON m)",
+      "revenue": 8979.4,
+      "ebit": 852.7,
+      "da": 598.2,
+      "calculated_ebitda": 1450.9,
+      "reported_ebitda": 1450.9,
+      "ebitda": 1450.9,
+      "ebitda_margin_pct": 16.16,
+      "net_profit": 470.2,
+      "ocf": 700.6,
+      "cfo": 700.6,
+      "capex": 1251.4,
+      "cash_interest": 294.9,
+      "tax_expense": 147.3,
+      "fcf": -550.7,
+      "cash": 454.5,
+      "gross_debt": 4922.7,
+      "net_debt": 4468.3,
+      "net_leverage": 3.08,
+      "assets": 13921.7,
+      "equity": 5781.6,
+      "observations": {
+        "notes": "Restated FY24 IFRS-EU (RON m): rev RON 8,979.4m (tot op inc 10,772.8m incl. subsidy), EBITDA RON 1,450.9m, NPAT RON 470.2m, OCF RON 700.6m, capex RON 1,251.4m (FCF -550.7m due to Romanian energy tariff-cap receivables), net debt RON 4,468.3m (3.08x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "Electrica FY2025 Audited Consolidated IFRS-EU FS (RON m)",
+      "revenue": 10910.3,
+      "ebit": 1782.5,
+      "da": 600.8,
+      "calculated_ebitda": 2383.3,
+      "reported_ebitda": 2383.3,
+      "ebitda": 2383.3,
+      "ebitda_margin_pct": 21.84,
+      "net_profit": 1218.9,
+      "ocf": 1597.3,
+      "cfo": 1597.3,
+      "capex": 979.1,
+      "cash_interest": 330.7,
+      "tax_expense": 147.3,
+      "fcf": 618.1,
+      "cash": 2032.9,
+      "gross_debt": 8173.5,
+      "net_debt": 3975.8,
+      "net_leverage": 1.67,
+      "assets": 18446.1,
+      "equity": 6937.1,
+      "observations": {
+        "notes": "FY25 IFRS-EU (RON m): rev +21.5% to RON 10,910.3m (op inc 12,165.3m), EBITDA +64.3% to RON 2,383.3m, NPAT 2.6x to RON 1,218.9m; OCF RON 1,597.3m & FCF +RON 618.1m as tariff subsidies were collected. Liquidity bolstered by RON 2,032.9m cash + RON 2,164.8m deposits/T-bills (tot cash+deposits RON 4,197.7m), slashing net debt to RON 3,975.8m (1.67x) post Jul-25 EUR 500m Green Bond."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "RON",
+      "source": "Electrica KPMG-Reviewed 9M 2026 IAS 34 Interim FS & 9M26 Summary (RON m)",
+      "revenue": 8997.6,
+      "ebit": 1228.4,
+      "da": 459.6,
+      "calculated_ebitda": 1688.0,
+      "reported_ebitda": 1688.0,
+      "ebitda": 1688.0,
+      "ebitda_margin_pct": 18.76,
+      "net_profit": 801.3,
+      "ocf": 1551.7,
+      "cfo": 1551.7,
+      "capex": 688.0,
+      "cash_interest": 352.9,
+      "tax_expense": 110.3,
+      "fcf": 863.8,
+      "cash": 2230.3,
+      "gross_debt": 7357.0,
+      "net_debt": 3135.9,
+      "net_leverage": null,
+      "assets": 18019.8,
+      "equity": 7638.5,
+      "observations": {
+        "notes": "9M26 (RON m): rev RON 8,997.6m, EBITDA RON 1,688.0m, NPAT RON 801.3m, OCF RON 1,551.7m, capex RON 688.0m, positive FCF RON 863.8m! Cash RON 2,230.3m + deposits/T-bills RON 1,990.8m (RON 4,221.1m liquidity) cut net debt further to RON 3,135.9m (~1.3x annualized)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Electrica 4.375% Green Senior Unsecured Notes due July 2030",
+      "instrument_type": "Green Senior Unsecured Eurobond (LuxSE / BVB)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 550.0,
+      "coupon": "4.375% Fixed",
+      "maturity": "2030-07-14",
+      "seniority": "Senior Unsecured Holdco",
+      "governing_law": "English",
+      "observation": "EUR 500m issued July 2025 (RON ~2,571m carrying value at FY25); prefunded capex & repaid short-term bank bridge facilities."
+    },
+    {
+      "tranche_name": "Romanian DSO / EBRD / EIB & Domestic Commercial Bank Loans",
+      "instrument_type": "Term Loans, Overdrafts & Leases",
+      "currency": "RON",
+      "amount_outstanding_usd_m": 1020.0,
+      "coupon": "ROBOR / EURIBOR + Margin",
+      "maturity": "2026-2034",
+      "seniority": "Operating Subsidiary / Senior",
+      "governing_law": "Romanian",
+      "observation": "Total 9M26 consolidated gross debt RON 7,357.0m (RON 2.57bn Green Bond + RON ~4.79bn bank/lease lines, down RON 816m vs YE25)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 180.0,
+    "2027": 290.0,
+    "2028": 280.0,
+    "2029": 270.0,
+    "2030_plus": 550.0,
+    "total_outstanding_usd_m": 1570.0,
+    "source": "Electrica 9M26 IAS 34 FS (RON 7,357.0m gross debt converted at ~4.68 RON/USD)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 80.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Regulated RAB Distribution Franchise (~1.3x net leverage)",
+    "restructuring_framework": "Romanian Regulated Utility / State-Anchored Strategic Infrastructure",
+    "thesis": "Electrica operates regulated power distribution across ~40% of Romania (Muntenia Nord, Transilvania Nord, Transilvania Sud) alongside supply and expanding utility-scale renewables. End of emergency subsidy delays unlocked RON 1.60bn FY25 OCF and RON 1.55bn 9M26 OCF, cutting net debt to RON 3.14bn (~1.3x EBITDA) with RON 4.22bn cash & T-bills."
+  },
+  "covenant_analysis": {
+    "green_bond_covenants": "Consolidated Net Debt / EBITDA <= 3.5x-4.0x incurrence / maintenance thresholds; standard negative pledge and CoC protection.",
+    "regulatory_framework": "ANRE RP5 (2025-2029) regulated tariff methodology ensures WACC pass-through & RAB growth."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Group Cash, T-Bills & Undrawn Multilateral/Commercial Bank Lines",
+    "total_committed_capacity_usd_m": 1050.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1050.0,
+    "drawn_margin": "ROBOR / EURIBOR + Spread",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2027-2030",
+    "syndicate_banks": "EBRD, EIB, BCR, BRD, Banca Transilvania, ING",
+    "rcf_financial_covenants": "9M26 cash & cash equivalents RON 2,230.3m + RON 1,990.8m T-bills/deposits = RON 4,221.1m liquidity.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Distribution RAB Expansion & Renewables Build-Out",
+      "previous_target": "Normalize supply subsidy receivables and maintain net leverage <2.5x",
+      "management_target": "Fund RP5 grid capex & 300MW+ renewable build while keeping net debt ~1.3-2.0x",
+      "tracking_status": "Outperforming (9M26 FCF +RON 863.8m; net debt down RON 840m YTD to RON 3,135.9m)",
+      "forecasting_impact": "Zero near-term refinancing stress ahead of 2030 Green Bond maturity."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-27",
+    "period": "FY 2026 Preliminary Unaudited",
+    "source": "Electrica BVB Financial Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "How rapidly are remaining legacy supply subsidy receivables from the Romanian state collecting in Q4-26 / Q1-27?",
+      "relevance": "Drives further net working-capital release above RON 4.2bn cash/T-bills.",
+      "conviction_trigger": "Full settlement lifts cash/liquidity cushion without new debt."
+    },
+    {
+      "question": "What is the capex run-rate split between ANRE-regulated grid RAB additions vs merchant solar/battery assets in 2027?",
+      "relevance": "Determines regulated EBITDA floor share (>70%).",
+      "conviction_trigger": "Regulated distribution remains >= 65-75% of consolidated EBITDA."
+    },
+    {
+      "question": "Does management see any structural subordination tightening at DEER vs Holdco ELSA 2030 bonds?",
+      "relevance": "Bank lines sit partly at operating subsidiaries.",
+      "conviction_trigger": "Gross sub-level debt continues declining below RON 4.5bn."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Overweight / Deleveraging Romanian IG Utility (BBB- Fitch; ~1.3x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Electrica has executed a dramatic cash flow turnaround since 2024 as Romanian electricity tariff-cap subsidies unwound and ANRE RP5 regulated returns stepped up. EBITDA surged 64% in FY25 to RON 2,383m and reached RON 1,688m in 9M26, generating RON 864m positive 9M26 FCF. Cash and T-bills hit RON 4,221m against RON 7,357m gross debt, driving net debt down to RON 3,136m (~1.3x)."
+    },
+    "positives": [
+      "Monopolistic electricity distribution across ~40% of Romania (18 counties) under ANRE RP5 (2025-2029) framework.",
+      "Rapid FCF inflection: RON 618m FY25 FCF and RON 864m 9M26 FCF reduced net debt from RON 4.47bn (3.08x) in FY24 to RON 3.14bn (~1.3x).",
+      "Fortress liquidity of RON 4,221m cash & T-bills covers >57% of total consolidated debt including the EUR 500m 2030 Green Bond."
+    ],
+    "negatives": [
+      "49.78% Romanian state anchor shareholder ties credit ceiling closely to Romania sovereign (Baa3/BBB- Negative).",
+      "Historic exposure to supply segment regulatory intervention if power prices spike.",
+      "Structural subordination of Holdco EUR 500m bonds behind ~RON 4.8bn subsidiary/operating bank debt."
+    ],
+    "background": {
+      "franchise": "Romania's flagship electricity distributor (DEER) and leading supplier, expanding into solar/wind generation & storage.",
+      "ownership": "49.78% Romanian Ministry of Energy; listed on Bucharest Stock Exchange (ELSA) and LSE GDRs."
+    },
+    "recent_drivers": [
+      "9M26 KPMG-reviewed FS: Revenue RON 8,998m, EBITDA RON 1,688m, NPAT RON 801m, OCF RON 1,552m, FCF RON 864m.",
+      "Net debt compressed by RON 840m YTD in 9M26 to RON 3,136m as cash+deposits reached RON 4,221m.",
+      "Fitch 'BBB-' Stable affirmed backed by strong RP5 distribution earnings and EUR 500m 4.375% Jul-2030 Green Bond."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-27",
+        "event": "FY2026 Preliminary Results & Capex Guidance",
+        "impact": "Tests full-year FCF & 2027 RAB growth budget."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How rapidly are remaining legacy supply subsidy receivables collecting in Q4-26 / Q1-27?",
+        "relevance": "Liquidity upside.",
+        "conviction_trigger": "Additional WC release."
+      },
+      {
+        "question": "What is the 2027 capex split between regulated DEER distribution and renewables?",
+        "relevance": "Regulated earnings mix.",
+        "conviction_trigger": ">=70% regulated EBITDA."
+      },
+      {
+        "question": "Will subsidiary bank debt continue amortizing relative to Holdco Green Bonds?",
+        "relevance": "Structural subordination.",
+        "conviction_trigger": "Sub debt trending <RON 4.5bn."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26 / FY25",
+      "metric": "Deleveraging Turnaround & EUR 500m 2030 Green Bond Coverage",
+      "value": "9M26 EBITDA RON 1,688m, FCF +RON 863.8m, Cash+Bills RON 4,221m, Net Debt RON 3,135.9m",
+      "source": "Electrica 9M26 KPMG-Reviewed IAS 34 FS & FY25 IFRS FS"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — Audited FY24-FY25 & KPMG-Reviewed 9M26 IFRS-EU Filings + EUR 500m Green Bond",
+      "source": "Electrica IR / BVB Filings (FY25, H126, 9M26)",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated full RON multi-currency credit model (2024A-9M26). EBITDA jumped 64% in FY25 to RON 2,383.3m (net leverage 1.67x) and held RON 1,688.0m in 9M26 with RON 863.8m positive FCF; RON 4,221.1m cash+deposits cut net debt to RON 3,135.9m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BBB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.08,
+      "ebitda": 1450.9,
+      "fcf": -550.7,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -625,6 +625,12 @@
     "note": "Ardshinbank is Armenia's largest commercial bank (AMD 2.87trn assets at 9M26), holding Positive outlooks from both Fitch ('BB-') and Moody's ('Ba3'). Exceptional profitability ($354m FY25 net profit), ~22.6% CAR, and its oversubscribed $600m 6.60% Jan-31 Eurobond ($2.1bn book) anchor credit against regional geopolitical tail risk."
   },
   {
+    "period": "9M26",
+    "metric": "9M26 Balance Sheet, LDR Improvement & Capital Buffers",
+    "value": "Assets EUR 6.48bn, Loans EUR 4.02bn, Deposits EUR 4.35bn (LDR 92.5%), CET1 16.77%, CAR 20.98%",
+    "source": "Artea Bankas 3Q26 Consolidated FS (`2026_q3_en_00.pdf`)"
+  },
+  {
     "issuer_id": "asg",
     "sector": "Transportation",
     "topic": "2026-2028 Maturity Runway",
@@ -1272,6 +1278,12 @@
     "note": "Net leverage rose to 2.3x (expected 2.5-3.0x peak by YE26) following $30M post-period dividend and capex ramp. Net debt $410M against $104M cash. Interest coverage >7x offers attractive defensive carry in CIMKOC 30s at z+391 (8.6% YTW)."
   },
   {
+    "period": "9M26 / Oct-26 BP",
+    "metric": "9M26 Balance Sheet & Capital Buffers",
+    "value": "Assets EUR 5.63bn, Loans EUR 4.12bn, Deposits EUR 4.45bn, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%",
+    "source": "Citadele Base Prospectus Oct-26 & 9M26 Report"
+  },
+  {
     "issuer_id": "cpi_pg",
     "sector": "Real Estate",
     "topic": "9M26 Disposals & Unencumbered Drop to 43%",
@@ -1707,6 +1719,12 @@
     "topic": "9M26 $636m FCF & $33bn Backlog",
     "source": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02",
     "note": "9M26 rev $6.73bn, CFO $862.5m, capex $226.2m, net cash $913m, record $33.0bn backlog (74% outside Israel)."
+  },
+  {
+    "period": "9M26 / FY25",
+    "metric": "Deleveraging Turnaround & EUR 500m 2030 Green Bond Coverage",
+    "value": "9M26 EBITDA RON 1,688m, FCF +RON 863.8m, Cash+Bills RON 4,221m, Net Debt RON 3,135.9m",
+    "source": "Electrica 9M26 KPMG-Reviewed IAS 34 FS & FY25 IFRS FS"
   },
   {
     "issuer_id": "emaar",
@@ -3248,6 +3266,12 @@
     "note": "Settled $500m 5.875% Nov-31 sukuk (>$2bn book) on 19-Nov-26; 9M26 CAR 25.6% / LCR 157.2%."
   },
   {
+    "period": "H126",
+    "metric": "EUR 350m 4.75% May-2031 EMTN & Pure-Play Baltic Metrics",
+    "value": "Rev EUR 2,026.4m, EBITDA EUR 169.9m, FCF EUR 57.2m, Net Debt EUR 764.5m (2.00x)",
+    "source": "Maxima Grupe H1 2026 IAS 34 FS & FY25 Annual Report"
+  },
+  {
     "issuer_id": "mbank",
     "sector": "Banks",
     "topic": "Filings & Capital Adequacy",
@@ -3882,6 +3906,12 @@
     "note": "Petkim (Turkey's sole integrated petrochemical producer) remains under severe margin and balance sheet strain: despite 9M26 gross profit turning positive (TRY 3.33bn on Q2 spread spike), operating loss was -TRY 6.29bn and net debt climbed to ~TRY 48.8bn (~65% ST debt). Fitch affirmed 'CCC' in Sep-26, forecasting ~$100m FY26 EBITDA (~12.6x net leverage) and continued reliance on SOCAR liquidity support."
   },
   {
+    "period": "Dec-26",
+    "metric": "Restructuring Close & S&P Upgrade",
+    "value": "RCF -> Dec-29, 2L -> Mar-30, £18.8m rights closed; S&P 'SD' -> 'B-' Stable",
+    "source": "Petra Diamonds / S&P Global Ratings"
+  },
+  {
     "issuer_id": "petra_diamonds",
     "section": "News & Catalysts",
     "date": "2026-12-17",
@@ -4046,6 +4076,12 @@
     "topic": "9M26 Results (CAR 23.6%, Financing +16.1% YTD)",
     "source": "QIB QSE (2026)",
     "note": "9M26 assets QAR 235.5bn, financing QAR 160.7bn, deposits QAR 145.0bn, net profit QAR 3,525m, CAR 23.6%, NPL 1.51%."
+  },
+  {
+    "period": "9M26 / FY25",
+    "metric": "IFRS 17 Underwriting, Solvency & Perp T2 Profile",
+    "value": "9M26 Ins. Rev QAR 7.44bn, NPAT QAR 562.5m, Cash QAR 4.21bn, QCB Solvency 209%, T2 QAR 3.25bn",
+    "source": "QIC 9M26 FS & FY25 Annual Report"
   },
   {
     "issuer_id": "qiib",
@@ -5334,6 +5370,12 @@
     "topic": "9M26 TRY 6.2tn Assets",
     "source": "VakıfBank 9M 2026 Filing",
     "note": "9M26 NI TRY 45.5bn (+8.5% YoY), total assets exceeded TRY 6.2tn (+24.8% YoY)."
+  },
+  {
+    "period": "Dec-26 / 9M26",
+    "metric": "14-Dec-26 DDE Settlement & EUR 184m TOGG Sale",
+    "value": "Exchanged 9.75% 2029s -> $447.57m 4% 2035 + $40.1m 6% 2032; TOGG sold for EUR 184m; 9M26 Net Debt TL 127.9bn",
+    "source": "Vestel KAP / 9M26 CMB FS"
   },
   {
     "issuer_id": "vodacom",

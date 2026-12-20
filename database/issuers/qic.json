@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "id": "qic",
+    "name": "Qatar Insurance Company Q.S.P.C.",
+    "ticker": "QICQAT",
+    "country": "Qatar",
+    "region": "GCC",
+    "sector": "Financials",
+    "type": "corp",
+    "rating": "A- Stable (S&P & AM Best)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "QICQAT 6.150% Perp T2 ($500m, XS3097000668) & 6.750% Perp T2 ($400m, XS2451768720)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "QIC_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/QIC_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "corp",
+    "financials_currency": "QAR",
+    "provenance": "Initiated 20-Dec-26 from QIC Audited Annual Report 2025 (FY24/FY25 IFRS 17) & Unaudited 9M 2026 Consolidated FS / Investor Presentation (QAR m); bond quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": 0.13,
+    "notion_id": "43c1d0ad-68c6-81a7-97ff-c1ac2d235744"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "QIC Audited Annual Report FY2025 (2024 IFRS 17 comparative, QAR m)",
+      "revenue": 8600.0,
+      "ebit": 746.4,
+      "da": 61.6,
+      "calculated_ebitda": 513.7,
+      "reported_ebitda": 513.7,
+      "ebitda": 513.7,
+      "ebitda_margin_pct": 5.97,
+      "net_profit": 734.8,
+      "cash": 4777.9,
+      "gross_debt": 4843.8,
+      "net_debt": 65.9,
+      "net_leverage": 0.13,
+      "assets": 26671.4,
+      "equity": 9003.1,
+      "observations": {
+        "notes": "FY24 IFRS 17 Insurance Revenue QAR 8,600.0m, IFRS 17 Insurance Service Result (EBITDA proxy) QAR 513.7m, PBT QAR 746.4m, Net Profit QAR 734.8m; Cash & cash equivalents QAR 4,777.9m vs ST borrowings QAR 2,322.9m + Perpetual T2 QAR 2,520.9m (Total Debt QAR 4,843.8m, Net Debt QAR 65.9m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "QIC Audited Annual Report FY2025 (IFRS 17, QAR m)",
+      "revenue": 8861.0,
+      "ebit": 820.0,
+      "da": 63.0,
+      "calculated_ebitda": 506.5,
+      "reported_ebitda": 506.5,
+      "ebitda": 506.5,
+      "ebitda_margin_pct": 5.72,
+      "net_profit": 806.2,
+      "cash": 4475.4,
+      "gross_debt": 4523.5,
+      "net_debt": 48.1,
+      "net_leverage": 0.09,
+      "assets": 25371.3,
+      "equity": 10228.7,
+      "observations": {
+        "notes": "FY25 IFRS 17 Insurance Revenue QAR 8,861.0m, Insurance Service Result QAR 506.5m, Net Profit QAR 806.2m (+9.7% YoY), QCB Solvency 210%; issued $500m 6.15% Perp T2 (lifting T2 capital to QAR 3,246.9m) while cutting ST borrowings to QAR 1,276.6m (Net Debt QAR 48.1m, 0.09x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "QAR",
+      "source": "QIC Unaudited 9M 2026 Consolidated Interim FS & Q3 2026 Investor Presentation (QAR m)",
+      "revenue": 7439.6,
+      "ebit": 580.0,
+      "da": 47.0,
+      "calculated_ebitda": 336.4,
+      "reported_ebitda": 336.4,
+      "ebitda": 336.4,
+      "ebitda_margin_pct": 4.52,
+      "net_profit": 562.5,
+      "ocf": -486.3,
+      "cfo": -486.3,
+      "capex": 9.4,
+      "cash_interest": 47.3,
+      "tax_expense": 2.2,
+      "fcf": -495.7,
+      "cash": 4209.1,
+      "gross_debt": 3246.9,
+      "net_debt": -962.2,
+      "net_leverage": null,
+      "assets": 25281.0,
+      "equity": 9846.0,
+      "observations": {
+        "notes": "9M26 Insurance Revenue QAR 7,439.6m, Insurance Service Result QAR 336.4m, Net Profit QAR 562.5m; 9M OCF QAR -486.3m (ex-investment deployment into QAR 17bn+ portfolio; perp T2 coupon distributions QAR 210.2m booked in equity). Cash QAR 4,209.1m exceeds disclosed QAR 3,246.9m Perp T2 Notes (ST repo/borrowings not split on interim BS); QCB Solvency 209% (H126)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "QIC (Cayman) 6.150% Perpetual NC5.5 Subordinated Tier 2 Notes",
+      "instrument_type": "Subordinated Perpetual Tier 2 (IFRS Equity-Accounted Hybrid)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.150% Fixed Reset",
+      "maturity": "Perpetual",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "English",
+      "isin": "XS3097000668",
+      "observation": "Guaranteed by QIC; rated BBB by S&P (2 notches below A- ICR). Proceeds redeemed part of 2022 T2 / strengthened QCB Tier 2."
+    },
+    {
+      "tranche_name": "QIC (Cayman) 6.750% Perpetual NC5.5 Subordinated Tier 2 Notes",
+      "instrument_type": "Subordinated Perpetual Tier 2 (IFRS Equity-Accounted Hybrid)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "6.750% Fixed Reset",
+      "maturity": "Perpetual (First Call 2027)",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "English",
+      "isin": "XS2451768720",
+      "observation": "Guaranteed by QIC; carries optional coupon deferral and regulatory capital qualification (~QAR 3,246.9m combined T2 carrying value)."
+    },
+    {
+      "tranche_name": "Short-Term Repo & Bank Borrowings",
+      "instrument_type": "Investment Repo / Short-Term Credit Facilities",
+      "currency": "QAR",
+      "amount_outstanding_usd_m": 350.7,
+      "coupon": "SOFR / QIBOR+",
+      "maturity": "2026-2027",
+      "seniority": "Senior / Collateralized",
+      "governing_law": "Qatari / International",
+      "observation": "QAR 1,276.6m at YE25 (down sharply from QAR 2,322.9m YE24); matched against QAR 17bn+ liquid fixed-income/investment portfolio."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 175.0,
+    "2027": 575.7,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 500.0,
+    "total_outstanding_usd_m": 1250.7,
+    "source": "QIC FY25 AR & 9M26 FS (2027 reflects first call on $400m 6.75% Perp T2; $500m 6.15% T2 in 2030+)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "A- Rated / 209% QCB Solvency & QAR 9.85bn Equity",
+    "restructuring_framework": "Qatar Central Bank Insurance Solvency / QFC Framework",
+    "thesis": "MENA's flagship composite P&C/specialty insurer rated A- Stable (S&P & AM Best) with 209% QCB solvency, QAR 9.85bn shareholders' equity, and QAR 4.21bn cash (exceeding T2 hybrids). Structural de-risking away from volatile UK motor lines lifted annual net profits above QAR 800m in FY25."
+  },
+  "covenant_analysis": {
+    "solvency_covenant": "QCB Regulatory Solvency ratio of 209% (H126) / 210% (YE25), maintaining >100pp cushion over QCB minimums.",
+    "hybrid_features": "Optional/mandatory coupon deferral tied to QCB solvency breach; guaranteed subordinated obligations of QIC Q.S.P.C."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash & Liquid Investment Grade Fixed Income Portfolio",
+    "total_committed_capacity_usd_m": 1156.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1156.0,
+    "drawn_margin": "N/A",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Liquid Cash & Repo Lines",
+    "syndicate_banks": "Qatar National Bank & Global Prime Brokers",
+    "rcf_financial_covenants": "QAR 4,209.1m unrestricted cash & equivalents plus liquid bond/equity assets backing QAR 9.85bn capital base.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Combined Ratio & MENA Growth vs UK Legacy Run-Off",
+      "previous_target": "Sustain QCB Solvency >190% and grow high-margin MENA/personal & specialty lines",
+      "management_target": "Maintain ~200%+ QCB solvency and compound net investment + underwriting profit",
+      "tracking_status": "On Track (9M26 GWP/rev QAR 7.44bn, NPAT QAR 562.5m, QCB Solvency 209%)",
+      "forecasting_impact": "Supports orderly 2027 call evaluation on $400m 6.75% Perp T2."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-12",
+    "period": "FY 2026 Audited IFRS 17",
+    "source": "QIC Qatar Stock Exchange Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "What is management's call vs extend economic decision framework for the $400m 6.75% Perp T2 ahead of its 2027 first call?",
+      "relevance": "Primary near-term hybrid bond catalyst (XS2451768720).",
+      "conviction_trigger": "QCB solvency >205% & $500m 6.15% reserve enable smooth refinancing/call."
+    },
+    {
+      "question": "How has 9M26 Antares international/specialty claims experience evolved alongside MENA motor growth?",
+      "relevance": "Explains 9M26 insurance service result moderation to QAR 336.4m.",
+      "conviction_trigger": "Net combined ratio remaining comfortably <95%."
+    },
+    {
+      "question": "What is the fixed-income investment yield and duration profile backing the QAR 17bn+ asset book?",
+      "relevance": "Investment income stabilized net earnings (~QAR 562.5m 9M26 PAT).",
+      "conviction_trigger": "IG portfolio yield >5% sustaining >QAR 700m annual investment income."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Overweight / High-Solvency A- Qatari Insurer Hybrid (209% QCB Solvency)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Qatar Insurance Company is the GCC's largest insurer (QAR 25.3bn assets, QAR 9.85bn equity), rated A- Stable by both S&P and AM Best with a 209% QCB solvency ratio. Following exit from unprofitable UK motor lines, QIC generated QAR 806m net profit in FY25 and QAR 563m in 9M26, supporting strong Tier 2 coupon coverage on its $500m 6.15% and $400m 6.75% Perpetual Notes."
+    },
+    "positives": [
+      "Dual A- Stable ratings (S&P / AM Best) and 209%-210% QCB regulatory solvency ratio.",
+      "De-risked underwriting book focused on profitable MENA P&C/digital and Lloyd's/Antares specialty lines (QAR 806m FY25 PAT; QAR 563m 9M26 PAT).",
+      "QAR 4,209m cash and liquid fixed-income book provides massive liquidity relative to QAR 3,247m perpetual T2 notes."
+    ],
+    "negatives": [
+      "Perpetual T2 notes (XS3097000668 / XS2451768720) carry coupon-deferral & subordination features (S&P BBB).",
+      "9M26 operating cash flow was QAR -486m on technical/working-capital timing and higher claims/investment allocation.",
+      "Extension risk on the $400m 6.75% T2 if credit spreads widen sharply near its 2027 call."
+    ],
+    "background": {
+      "franchise": "Leading Qatari/MENA insurer and Lloyd's Antares specialty underwriter operating across Qatar, GCC, and Europe.",
+      "ownership": "10.3%+ Qatar Investment Authority / sovereign-linked Qatari institutions; publicly listed on Qatar Stock Exchange."
+    },
+    "recent_drivers": [
+      "9M26 Interim FS: Insurance revenue QAR 7,439.6m, insurance service result QAR 336.4m, net profit QAR 562.5m, equity QAR 9,846.0m, cash QAR 4,209.1m.",
+      "QCB Solvency stood at 209% at H126 (210% YE25) after 2025 issuance of $500m 6.15% Perp T2 (XS3097000668).",
+      "Short-term borrowings halved from QAR 2,323m (YE24) to QAR 1,277m (YE25)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-12",
+        "event": "FY2026 Audited Results & $400m 6.75% T2 Call Messaging",
+        "impact": "Signals call intention ahead of 2027 first call date."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is management's call vs extend economic decision framework for the $400m 6.75% Perp T2?",
+        "relevance": "2027 call catalyst.",
+        "conviction_trigger": "Solvency >205% enables call."
+      },
+      {
+        "question": "How has Antares specialty claims experience trended in 9M26?",
+        "relevance": "Underwriting margin.",
+        "conviction_trigger": "Combined ratio <95%."
+      },
+      {
+        "question": "What is the investment yield and duration of the fixed-income book?",
+        "relevance": "Recurring earnings floor.",
+        "conviction_trigger": "Annualized inv. income >QAR 700m."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26 / FY25",
+      "metric": "IFRS 17 Underwriting, Solvency & Perp T2 Profile",
+      "value": "9M26 Ins. Rev QAR 7.44bn, NPAT QAR 562.5m, Cash QAR 4.21bn, QCB Solvency 209%, T2 QAR 3.25bn",
+      "source": "QIC 9M26 FS & FY25 Annual Report"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — Audited FY24-FY25 & 9M26 IFRS 17 Financials + $900m Perp T2 Stack",
+      "source": "QIC AR 2025, 9M26 FS & Q326 Investor Presentation",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated multi-currency QAR insurer credit model matching PZU schema (2024A-9M26). FY25 net profit QAR 806.2m (210% QCB solvency) and 9M26 net profit QAR 562.5m on QAR 7,439.6m insurance revenue (209% H126 solvency), backed by QAR 4,209m cash and $500m 6.15% / $400m 6.75% Perpetual T2 notes."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A- Stable (S&P & AM Best)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.13,
+      "ebitda": 513.7,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

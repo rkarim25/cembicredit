@@ -16,7 +16,7 @@
     "model_file": "STC_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8100-a93a-e95f56d5978b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/STC_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-20",
     "cognitive_credit_id": "stc",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/stc/description",
     "model_type": "corp",
@@ -37,10 +37,14 @@
       "ebitda_margin_pct": 31.5,
       "gross_debt": 15191.4,
       "observations": {
-        "notes": "FY25 record revenue SAR 77.8bn (+2.5%), EBITDA SAR 24.5bn (+6.1% ex-one-offs), long-term loans SAR 14.4bn."
+        "notes": "FY25 record revenue SAR 77.8bn (+2.5%), EBITDA SAR 24.5bn (+6.1% ex-one-offs), OCF SAR 18,283.2m, capex SAR 11,794.7m -> FCF SAR 6,488.5m; long-term loans SAR 14.4bn."
       },
       "calculated_ebitda": 24500.0,
-      "cash": 15079.9
+      "cash": 15079.9,
+      "ocf": 18283.2,
+      "cfo": 18283.2,
+      "capex": 11794.7,
+      "fcf": 6488.5
     },
     {
       "period": "9M26",
@@ -1234,6 +1238,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A1 / A+",
+      "price": 97.5,
+      "ytm": 4.85,
+      "spread_bp": 80,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1383,6 +1400,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "FY25 Cash Flow Waterfall Verification (OCF SAR 18.28bn / FCF SAR 6.49bn)",
+      "source": "stc FY25 / Q3 2026 Consolidated Cash Flow Filing",
+      "status": "Verified / Deepened",
+      "summary": "Added full audited FY25 cash flow line items: OCF SAR 18,283.2m, Capex SAR 11,794.7m, Free Cash Flow SAR 6,488.5m, reinforcing 9M26 FCF (SAR 4,140.7m)."
+    },
     {
       "id": "stc-filings-20261124",
       "date": "2026-11-24",

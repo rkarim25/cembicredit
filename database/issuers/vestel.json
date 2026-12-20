@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "id": "vestel",
+    "name": "Vestel Elektronik Sanayi ve Ticaret A.S.",
+    "ticker": "VESTEL",
+    "country": "Turkey",
+    "region": "Turkey",
+    "sector": "Consumer",
+    "type": "corp",
+    "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+    "tier": "Distressed",
+    "benchmark_bond": "VESTEL 4.000% May 2035 ($447.57m) & 6.000% May 2032 ($40.1m) ex-XS2820954434",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Vestel_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vestel_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "corp",
+    "financials_currency": "TRY",
+    "provenance": "Initiated 20-Dec-26 from Vestel CMB IAS 29 Consolidated FS (FY24, FY25, 9M26), 3Q26 IR Presentation, 14-Dec-26 DDE settlement & early Dec-26 EUR 184m TOGG sale disclosures; bond quotes await [BBG]",
+    "fcf_2024a": -13774.6,
+    "net_leverage_2024a": 61.42,
+    "notion_id": "43c1d0ad-68c6-814d-b71f-e463c28d6190"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (2024 comparative in 31-Dec-25 purchasing power, TL m)",
+      "revenue": 186831.1,
+      "ebit": -5739.5,
+      "da": 6627.6,
+      "calculated_ebitda": 888.2,
+      "reported_ebitda": 1254.5,
+      "ebitda": 1254.5,
+      "ebitda_margin_pct": 0.67,
+      "net_profit": -14198.1,
+      "ocf": -4529.7,
+      "cfo": -4529.7,
+      "capex": 9244.9,
+      "cash_interest": 15971.3,
+      "tax_expense": 46.3,
+      "fcf": -13774.6,
+      "cash": 3560.3,
+      "gross_debt": 80611.6,
+      "net_debt": 77051.3,
+      "net_leverage": 61.42,
+      "assets": 228399.2,
+      "equity": 68597.0,
+      "observations": {
+        "notes": "IAS 29 restated (Dec-25 TL m): revenue TL 186.83bn, core reported EBITDA TL 1,254.5m (calculated EBITDA TL 888.2m incl. other op exp), OCF TL -4,529.7m, capex TL 9,244.9m, cash interest TL 15,971.3m, net debt TL 77.05bn (61.42x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "TRY",
+      "source": "Vestel Elektronik Audited CMB IAS 29 Consolidated FS FY2025 (TL m)",
+      "revenue": 138249.5,
+      "ebit": -23390.6,
+      "da": 8489.5,
+      "calculated_ebitda": -14901.1,
+      "reported_ebitda": -293.4,
+      "ebitda": -293.4,
+      "ebitda_margin_pct": -0.21,
+      "net_profit": -31114.2,
+      "ocf": 8280.5,
+      "cfo": 8280.5,
+      "capex": 6740.2,
+      "cash_interest": 15432.1,
+      "tax_expense": 57.4,
+      "fcf": 1540.4,
+      "cash": 2054.8,
+      "gross_debt": 88777.6,
+      "net_debt": 86722.8,
+      "net_leverage": null,
+      "assets": 196443.1,
+      "equity": 35192.6,
+      "observations": {
+        "notes": "IAS 29 (Dec-25 TL m): revenue -26% YoY to TL 138.25bn on weak European appliance/TV demand & real TRY appreciation; core reported EBITDA TL -293.4m (other op exp TL -14.61bn pulled EBIT to TL -23.39bn); WC liquidation boosted OCF to TL +8.28bn despite TL 15.43bn cash interest; net debt TL 86.72bn (neg EBITDA)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "TRY",
+      "source": "Vestel Elektronik Unaudited CMB IAS 29 Consolidated FS 9M2026 & 3Q26 IR Presentation (Sep-26 purchasing power, TL m)",
+      "revenue": 74435.7,
+      "ebit": -18311.3,
+      "da": 7194.2,
+      "calculated_ebitda": -11117.2,
+      "reported_ebitda": -1943.0,
+      "ebitda": -1943.0,
+      "ebitda_margin_pct": -2.61,
+      "net_profit": -17604.4,
+      "ocf": -29662.2,
+      "cfo": -29662.2,
+      "capex": 3501.3,
+      "cash_interest": 8566.4,
+      "tax_expense": 29.0,
+      "fcf": -33163.5,
+      "cash": 2061.0,
+      "gross_debt": 129987.9,
+      "net_debt": 127926.9,
+      "net_leverage": null,
+      "assets": 219188.6,
+      "equity": 26547.2,
+      "observations": {
+        "notes": "9M26 IAS 29 (Sep-26 TL m): rev -47% YoY to TL 74.44bn, though Q3 gross margin bounced to 21.8% (+3.7pp YoY) and Q3 core EBITDA turned +3.6%. 9M OCF swung to TL -29.66bn on payables unwind; gross debt jumped to TL 129.99bn (incl. overdue ST bank debt prior to Dec-26 EUR 184m TOGG sale & DDE settlement)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "VESTEL 4.000% Senior Notes due May 2035 (ex-9.75% 2029 DDE Par Exchange)",
+      "instrument_type": "Senior Unsecured Notes (PIK Toggle through Nov-2028)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 447.57,
+      "coupon": "4.00% cash/PIK through Nov-2028",
+      "maturity": "2035-05-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / New York",
+      "isin": "XS2820954434 (exchanged)",
+      "observation": "Settled 14-Dec-26 in Distressed Debt Exchange of $500m 9.75% May-2029s; 1% p.a. amortization from 2029."
+    },
+    {
+      "tranche_name": "VESTEL 6.000% Senior Notes due May 2032 (DDE Discount Option)",
+      "instrument_type": "Senior Unsecured Notes (PIK Toggle through Nov-2028)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 40.1,
+      "coupon": "6.00% cash/PIK through Nov-2028",
+      "maturity": "2032-05-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / New York",
+      "observation": "Issued 14-Dec-26 at ~45% principal haircut to holders choosing shorter 2032 maturity."
+    },
+    {
+      "tranche_name": "Short-Term & Long-Term Bank Loans (FX & TRY Bilateral/Consortium)",
+      "instrument_type": "Bank Loans & Supplier/Working Capital Facilities",
+      "currency": "MULTI",
+      "amount_outstanding_usd_m": 2520.0,
+      "coupon": "TLREF+ / EURIBOR+ / SOFR+",
+      "maturity": "2026-2028",
+      "seniority": "Senior Bank Debt (domestic structural proximity)",
+      "governing_law": "Turkish",
+      "observation": "9M26 bank book: USD 947.9m + EUR 605.1m + TL 17.77bn + GBP 23.0m + CNY 351.2m; EUR 184m TOGG sale proceeds applied to overdue bank lines in Dec-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 680.0,
+    "2027": 1200.0,
+    "2028": 640.0,
+    "2029": 4.5,
+    "2030_plus": 483.2,
+    "total_outstanding_usd_m": 3007.7,
+    "source": "Vestel 9M26 Note 6 (repricing/maturity buckets) pro forma for 14-Dec-26 Eurobond DDE"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 35.0,
+    "base_case_px": 55.0,
+    "recovery_floor_pct": 35.0,
+    "recovery_base_pct": 55.0,
+    "implied_stress_ev_multiple": "Deep restructuring / working-capital liquidation",
+    "restructuring_framework": "Post-14-Dec-26 Consensual Bond DDE + Turkish Bank Standstill/Deleveraging",
+    "thesis": "The 14-Dec-26 DDE eliminated the May-2029 Eurobond maturity cliff and cut cash coupon strain via PIK toggle through Nov-2028, while the EUR 184m TOGG sale cured overdue bank arrears. However, TL 127.9bn net debt vs negative 9M26 EBITDA and 9M26 OCF of TL -29.7bn leave unsecured recovery highly sensitive to European TV/appliance demand and Zorlu parent liquidity."
+  },
+  "covenant_analysis": {
+    "eurobond_dde_terms": "4.00% 2035 ($447.57m) and 6.00% 2032 ($40.1m) allow PIK interest through Nov-2028; 1% annual amortization starts 2029 on 2035 tranche.",
+    "bank_facilities": "Post-9M26 breaches / overdue bank lines addressed via Dec-26 EUR 184m TOGG divestment proceeds and ongoing bank rollovers."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Turkish Eximbank & Bilateral Commercial Bank Credit Lines",
+    "total_committed_capacity_usd_m": 2520.0,
+    "drawn_amount_usd_m": 2520.0,
+    "undrawn_available_usd_m": 0.0,
+    "drawn_margin": "High TRY policy-linked & FX bank spreads",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Revolving / ST heavy",
+    "syndicate_banks": "Turkish commercial banks & Eximbank",
+    "rcf_financial_covenants": "9M26 cash TL 2,061m vs TL 129,988m gross debt; liquidity supplemented in Dec-26 by EUR 184m TOGG sale.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Strategic Transformation & Gross Margin Recovery",
+      "previous_target": "Stabilize core EBITDA via SKU rationalization and headcount/opex cuts",
+      "management_target": "Sustain Q3 21.8% gross margin / +3.6% core EBITDA turnaround into 2027",
+      "tracking_status": "Early Inflection (3Q26 GP margin +800bps QoQ; 9M26 OCF still TL -29.7bn)",
+      "forecasting_impact": "Needs multi-quarter positive FCF to rebuild cash buffer before Nov-2028 PIK expiry."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-10",
+    "period": "FY 2026 Audited CMB",
+    "source": "KAP / Vestel IR Historical Release Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "How were the EUR 184m TOGG proceeds allocated across overdue vs maturing bank credit lines in Dec-26?",
+      "relevance": "Measures remaining near-term bank rollover risk.",
+      "conviction_trigger": "Full elimination of overdue bank balances and committed 2027 Turkish bank extension lines."
+    },
+    {
+      "question": "What normalized payables and working-capital level is sustainable after the TL 29.7bn 9M26 OCF outflow?",
+      "relevance": "Supplier financing normalized faster than inventory liquidation.",
+      "conviction_trigger": "Neutral-to-positive quarterly WC cash flow starting 4Q26-1H27."
+    },
+    {
+      "question": "Will management use the PIK toggle through Nov-2028 on the new 4% 2035 / 6% 2032 notes?",
+      "relevance": "Preserves cash during transformation while compounding principal.",
+      "conviction_trigger": "PIK election paired with bank debt reduction below TL 90bn."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Vestel completed a landmark consensual DDE on 14-Dec-26 swapping its $500m 9.75% May-2029 Eurobond into $447.57m 4% May-2035 (1% amort from 2029) and $40.1m 6% May-2032 notes with PIK flexibility through Nov-2028, alongside selling its 23% TOGG stake to TVF for EUR 184m cash to pay down overdue bank loans. While immediate bond default risk is defused and 3Q26 gross margin jumped to 21.8% (+3.6% core EBITDA), 9M26 net debt surged to TL 127.9bn on TL -29.7bn OCF and heavy bank maturities."
+    },
+    "positives": [
+      "14-Dec-26 DDE eliminated the May-2029 Eurobond maturity wall and inserted PIK flexibility through Nov-2028.",
+      "Early Dec-26 sale of 23% TOGG stake to Turkey Wealth Fund injected EUR 184m cash directly toward overdue bank loans.",
+      "3Q26 gross margin expanded +800bps QoQ to 21.8% (+3.7pp YoY) and core EBITDA turned positive (+3.6%)."
+    ],
+    "negatives": [
+      "9M26 operating cash flow collapsed to TL -29.66bn on working-capital unwind and TL 8.57bn cash interest, lifting net debt to TL 127.93bn.",
+      "9M26 revenue contracted 47% YoY to TL 74.44bn under real TRY appreciation and weak European consumer demand.",
+      "Contagion risk within Zorlu Holding (sister Zorlu Enerji also completed a 6-month Eurobond coupon deferral in Dec-26)."
+    ],
+    "background": {
+      "franchise": "Leading Turkish consumer electronics and white-goods OEM/ODM manufacturer supplying Europe and domestic markets.",
+      "ownership": "Controlled by Zorlu Holding (~53%), whose broader group leverage drove dual liability-management exercises in Q4-26."
+    },
+    "recent_drivers": [
+      "14-Dec-26: Settled DDE of $500m 9.75% 2029 notes into $447.57m 4% May-2035 (par, 1% amort from 2029) and $40.1m 6% May-2032 (45% haircut); both allow PIK through Nov-2028.",
+      "Early Dec-26: Divested 23% stake in EV maker TOGG to TVF for EUR 184m cash to clear overdue bank debt.",
+      "9M26 CMB FS: Revenue TL 74.4bn (-47% YoY), core EBITDA TL -1.94bn (3Q26 +3.6% margin inflection), net debt TL 127.9bn."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-10",
+        "event": "FY2026 CMB Results & Post-TOGG Bank Debt Bridge",
+        "impact": "Tests Q4 WC stabilization and post-asset-sale bank maturity profile."
+      },
+      {
+        "date": "2028-11-15",
+        "event": "Eurobond PIK Toggle Expiry Window",
+        "impact": "Hard test of whether core FCF can resume cash coupons."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How were the EUR 184m TOGG proceeds allocated across overdue vs maturing bank credit lines in Dec-26?",
+        "relevance": "Measures remaining near-term bank rollover risk.",
+        "conviction_trigger": "Elimination of overdue bank balances."
+      },
+      {
+        "question": "What normalized payables and working-capital level is sustainable after the TL 29.7bn 9M26 OCF outflow?",
+        "relevance": "WC drain drove TL 33.2bn 9M26 negative FCF.",
+        "conviction_trigger": "Flat/positive quarterly WC cash flow."
+      },
+      {
+        "question": "Will management use the PIK toggle through Nov-2028 on the new 4% 2035 / 6% 2032 notes?",
+        "relevance": "Cash preservation vs principal accretion.",
+        "conviction_trigger": "Bank debt reduction below TL 90bn."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "Dec-26 / 9M26",
+      "metric": "14-Dec-26 DDE Settlement & EUR 184m TOGG Sale",
+      "value": "Exchanged 9.75% 2029s -> $447.57m 4% 2035 + $40.1m 6% 2032; TOGG sold for EUR 184m; 9M26 Net Debt TL 127.9bn",
+      "source": "Vestel KAP / 9M26 CMB FS"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — 14-Dec-26 DDE Settlement, EUR 184m TOGG Sale & FY24-9M26 CMB Filings",
+      "source": "Vestel CMB IAS 29 FS (FY24, FY25, 9M26) & Dec-26 Market Notices",
+      "status": "Distressed Restructuring / Verified Intake",
+      "summary": "Initiated full multi-currency TRY CMB model (FY24 rev TL 186.8bn / FCF TL -13.8bn; FY25 rev TL 138.2bn / FCF TL +1.5bn; 9M26 rev TL 74.4bn / FCF TL -33.2bn / net debt TL 127.9bn). Integrated 14-Dec-26 Eurobond DDE ($447.57m 4% May-2035 & $40.1m 6% May-2032 with PIK to Nov-2028) and early Dec-26 EUR 184m TOGG sale to TVF."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 61.42,
+      "ebitda": 1254.5,
+      "fcf": -13774.6,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1272,6 +1272,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1426,6 +1439,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Dec-26 Thermal/Grid Strikes Offset by 650MW Poltava Wind & Solar Expansion",
+      "source": "DTEK Group Operational Updates (18-20 Dec-26)",
+      "status": "Wartime Recovery Watch",
+      "summary": "Dec-26 grid and thermal generation strikes continue testing repair capex, even as DFI-backed 650MW Poltava wind and renewables pipelines anchor post-restructuring asset value."
+    },
     {
       "date": "2026-12-19",
       "title": "650MW Poltava Wind DFI Debt Process & Grid Recovery",

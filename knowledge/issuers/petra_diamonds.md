@@ -4,9 +4,9 @@ _Page created 25-Nov-26 from `database/issuers/petra_diamonds.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 19-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- Rating as recorded: SD (S&P, Jul-26) / LSE Suspended (Nov-26).
+- Rating as recorded: B- Stable (S&P Dec-26 post-restructuring, up from SD).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|

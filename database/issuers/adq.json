@@ -284,7 +284,7 @@
     "recent_drivers": [
       "H126 IAS 34 Financial Statements: Consolidated revenue AED 77,931m, EBIT AED 33,767m, EBITDA AED 45,079m, net profit AED 30,741m, OCF AED 23,522m, FCF AED 11,138m; acquired extra 8.09% of TAQA for AED 25,244m (to 98.12%) while TAQA repaid $1.0bn bond on 24-Jun-26.",
       "FY25 Audited Consolidated IFRS Results: Revenue rose +15.8% YoY to AED 148,152m, EBITDA reached AED 65,041m (ex-FVTPL ~AED 44.8bn), OCF AED 55,843m, FCF AED +23,259m; issued $2.0bn GMTN 2030/2035 tranches in May-25.",
-      "Capital Structure Refinancing (2024–2026): Built a liquid $6.50bn HoldCo USD curve across 6 benchmarks (2029–2054) alongside $5bn Oct-30 term loan, $9bn RCFs, and AED 8bn Murabaha."
+      "Capital Structure Refinancing (2024\u20132026): Built a liquid $6.50bn HoldCo USD curve across 6 benchmarks (2029\u20132054) alongside $5bn Oct-30 term loan, $9bn RCFs, and AED 8bn Murabaha."
     ],
     "catalysts": [
       {
@@ -335,10 +335,10 @@
   "historical_notes": [
     {
       "date": "2026-12-19",
-      "title": "Initial Institutional Coverage — ADQ (Aa2 / AA Stable)",
+      "title": "Initial Institutional Coverage \u2014 ADQ (Aa2 / AA Stable)",
       "source": "ADQ Audited FY24/FY25 FS, PwC-Reviewed H126 IAS 34 FS & 6 GMTN Final Terms (AED m)",
       "status": "Active",
-      "summary": "Built 2024A–H126 AED corporate model (H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn) and mapped all $6.50bn HoldCo GMTNs (2029–2054)."
+      "summary": "Built 2024A\u2013H126 AED corporate model (H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn) and mapped all $6.50bn HoldCo GMTNs (2029\u20132054)."
     }
   ],
   "annotations": [
@@ -347,7 +347,7 @@
       "section": "Financials & Capital Structure",
       "date": "2026-12-19",
       "source": "ADQ FY24/FY25 & H126 IFRS FS + Final Terms",
-      "note": "H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn (net AED 184.32bn); $6.50bn GMTNs (2029–2054) Aa2/AA."
+      "note": "H126 rev AED 77.93bn, EBITDA AED 45.08bn, OCF AED 23.52bn, FCF AED 11.14bn, cash AED 88.73bn, gross debt AED 276.68bn (net AED 184.32bn); $6.50bn GMTNs (2029\u20132054) Aa2/AA."
     }
   ],
   "market_history": [
@@ -355,6 +355,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.92,
+      "ebitda": 47726.0,
+      "fcf": -20424.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-20",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
@@ -220,6 +220,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Dec-26 Telecom Grid Resilience, Solar Backup Rollout & 31-Dec-26 Par Call Watch",
+      "source": "Vodafone Ukraine Operational & Bond Disclosures (18-20 Dec-26)",
+      "status": "FX / Call Catalyst",
+      "summary": "Accelerated solar/battery backup deployment across cell towers reinforces wartime EBITDA resilience (0.9x net leverage) ahead of the 31-Dec-26 par call window and Feb-27 NBU cross-border FX coupon test."
+    },
     {
       "date": "2026-12-19",
       "title": "H126/9M26 Interims Added & 31-Dec-26 Par Call Countdown",
@@ -456,6 +463,19 @@
       "date": "2026-12-19",
       "period_name": "2026-12-19",
       "timestamp": "2026-12-19T05:18:12.594956",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

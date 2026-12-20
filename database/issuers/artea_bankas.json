@@ -1,0 +1,267 @@
+{
+  "metadata": {
+    "id": "artea_bankas",
+    "name": "AB Artea Bankas (formerly Siauliu Bankas)",
+    "ticker": "ARTBANK",
+    "country": "Lithuania",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "ARTBANK 4.597% Jun 2030 (EUR 300m SP, XS3025213102)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Artea_Bankas_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Artea_Bankas_Credit_Model.xlsx",
+    "last_updated": "2026-12-20",
+    "model_type": "bank",
+    "financials_currency": "EUR",
+    "provenance": "Initiated 20-Dec-26 from Artea Bankas Audited FY25 Consolidated FS (`2025_q4_en_con.pdf`), 4Q25 Presentation, & 3Q/9M26 Interim FS & Presentation (`2026_q3_en_00.pdf`); bond quotes await [BBG]",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "notion_id": "43c1d0ad-68c6-81ac-97bb-f928e4a1e9c6"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Artea Bankas FY2025 Consolidated FS & 4Q25 Results Presentation (2024 comparative, EUR m)",
+      "assets": 4922.6,
+      "loans": 3434.6,
+      "deposits": 3397.0,
+      "equity": 585.2,
+      "nii": 160.2,
+      "revenue": 203.0,
+      "net_profit": 78.8,
+      "cet1_pct": 17.3,
+      "car_pct": 21.0,
+      "npl_pct": 2.2,
+      "ldr_pct": 101.1,
+      "gross_debt": 448.2,
+      "observations": {
+        "notes": "FY24 assets EUR 4,922.6m, loans EUR 3,434.6m, deposits EUR 3,397.0m (LDR 101.1%), NII EUR 160.2m, revenue EUR 203.0m, NPAT EUR 78.8m, CET1 17.3%, Stage 3 NPL 2.2%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Artea Bankas FY2025 Consolidated FS (`2025_q4_en_con.pdf`) & 4Q25 Presentation (EUR m)",
+      "assets": 6075.5,
+      "loans": 3713.7,
+      "deposits": 3961.2,
+      "equity": 603.1,
+      "nii": 138.3,
+      "revenue": 189.8,
+      "net_profit": 60.7,
+      "cet1_pct": 16.62,
+      "car_pct": 21.15,
+      "npl_pct": 2.8,
+      "ldr_pct": 93.8,
+      "gross_debt": 1034.5,
+      "observations": {
+        "notes": "FY25 assets +23.4% to EUR 6,075.5m, deposits +16.6% to EUR 3,961.2m (cutting LDR from 101.1% to 93.8%), loans EUR 3,713.7m, NII EUR 138.3m, net fee inc +6% to EUR 31.0m, NPAT EUR 60.7m, CET1 16.62%, CAR 21.15%, debt securities EUR 1,034.5m post EUR 300m SP Eurobond."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Artea Bankas 3Q/9M 2026 Consolidated Interim FS (`2026_q3_en_00.pdf`) & 3Q26 Presentation (EUR m)",
+      "assets": 6482.0,
+      "loans": 4024.3,
+      "deposits": 4352.2,
+      "equity": 600.2,
+      "nii": 113.7,
+      "revenue": 142.3,
+      "net_profit": 27.9,
+      "cet1_pct": 16.77,
+      "car_pct": 20.98,
+      "npl_pct": 2.7,
+      "ldr_pct": 92.5,
+      "gross_debt": 1039.8,
+      "observations": {
+        "notes": "9M26 assets hit EUR 6,482.0m (+23% YoY vs 3Q25 / +6.7% YTD), loans passed EUR 4,024.3m, deposits EUR 4,352.2m (LDR 92.5%), NII EUR 113.7m. 9M26 NPAT EUR 27.9m compressed by strategic core-banking platform migration/rebranding opex & risk costs; CET1 edged up to 16.77% and CAR stood at 20.98%, NPL 2.70%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Artea Bankas 4.597% Senior Preferred Notes due June 2030",
+      "instrument_type": "Senior Preferred Eurobond (MREL Eligible)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 330.0,
+      "coupon": "4.597% Fixed",
+      "maturity": "2030-06-18",
+      "seniority": "Senior Preferred",
+      "governing_law": "English / Lithuanian",
+      "isin": "XS3025213102",
+      "observation": "EUR 300m Senior Preferred benchmark rated Baa1 Positive by Moody's; anchor of EUR 1,039.8m wholesale debt stack."
+    },
+    {
+      "tranche_name": "Domestic MREL / Covered / Senior & Subordinated Tier 2 Notes",
+      "instrument_type": "Senior Preferred & Tier 2 Subordinated",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 813.8,
+      "coupon": "Fixed / EURIBOR+",
+      "maturity": "2027-2034",
+      "seniority": "Senior Preferred & Tier 2",
+      "governing_law": "Lithuanian / EU",
+      "observation": "Total debt securities & subordinated liabilities EUR 1,039.8m at 30-Sep-26; supports 20.98% CAR."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 30.0,
+    "2027": 190.0,
+    "2028": 220.0,
+    "2029": 220.0,
+    "2030_plus": 483.8,
+    "total_outstanding_usd_m": 1143.8,
+    "source": "Artea Bankas 3Q26 Interim FS (`2026_q3_en_00.pdf`, EUR 1,039.8m debt securities/sub debt converted at 1.10 EUR/USD)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 80.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "EU BRRD / 16.77% CET1 & 20.98% CAR",
+    "restructuring_framework": "ECB / Bank of Lithuania EU BRRD Resolution",
+    "thesis": "Lithuania's largest domestically owned Eurozone bank (rebranded Artea from Siauliu Bankas in 2025) holding Baa1 Positive senior / A3 Positive deposit ratings from Moody's, 16.77% CET1, and 20.98% CAR. Deposit gathering lifted deposits +28% since 2024 to EUR 4.35bn, reducing LDR to 92.5%."
+  },
+  "covenant_analysis": {
+    "regulatory_capital": "Bank of Lithuania / ECB CET1 16.77% & CAR 20.98% at 30-Sep-26, comfortably exceeding SREP minimums.",
+    "mrel_compliance": "MREL comfortably satisfied via XS3025213102 EUR 300m SP benchmark and Tier 2 notes."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Eurosystem ECB Facilities & Baltic Sovereign Debt Securities Book",
+    "total_committed_capacity_usd_m": 1600.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1600.0,
+    "drawn_margin": "ECB corridor",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "Standing",
+    "syndicate_banks": "Bank of Lithuania / ECB / EIB",
+    "rcf_financial_covenants": "9M26 cash equivalents EUR 547.0m + liquid sovereign/investment-grade debt securities + EUR 4.35bn deposit base.",
+    "data_quality": "filings_verified"
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Core Banking Platform Rollout & ROE Normalization",
+      "previous_target": "Complete Siauliu -> Artea rebranding & launch new core platform in 2026",
+      "management_target": "Finish IT cutover to lift CIR and sustain >12-15% normalized ROE with CET1 >16%",
+      "tracking_status": "Transition Year (9M26 NPAT EUR 27.9m on IT/transformation opex; CET1 rose to 16.77%)",
+      "forecasting_impact": "2027 profitability rebounds once IT transformation spend drops off."
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-27",
+    "period": "FY 2026 Unaudited Results",
+    "source": "Artea Bankas Nasdaq Vilnius Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "When do one-off IT core-banking platform implementation and rebranding costs roll off in 2027?",
+      "relevance": "Explains 9M26 NPAT drop to EUR 27.9m despite EUR 113.7m NII and EUR 6.48bn asset growth.",
+      "conviction_trigger": "Q4-26/Q1-27 cost-to-income ratio trending back below 50%."
+    },
+    {
+      "question": "What drove the Stage 3 NPL tick-up from 2.2% (FY24) to 2.7%-2.8% in SME/corporate loans?",
+      "relevance": "Tracks credit quality in EUR 2.28bn corporate portfolio.",
+      "conviction_trigger": "Peak corporate NPL formation with Stage 3 stabilizing <2.7%."
+    },
+    {
+      "question": "Update on Moody's Positive Outlook upgrade catalyst to A3 Senior / A2 Deposit?",
+      "relevance": "Could tighten ARTBANK 4.597% Jun-30 SP spread toward Nordic-Baltic peers.",
+      "conviction_trigger": "Post-core-banking earnings rebound unlocks Moody's upgrade."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-20",
+    "verdict": {
+      "stance": "Overweight / High-Capitalized Moody's Positive-Outlook Lithuanian Bank (Baa1 Pos SP / 16.77% CET1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "AB Artea Bankas (formerly Siauliu Bankas) is Lithuania's largest domestic-capital bank with EUR 6.48bn 9M26 assets, 16.77% CET1, and 20.98% CAR, carrying a Positive Outlook from Moody's on its Baa1 Senior Preferred rating (EUR 300m 4.597% Jun-2030, XS3025213102). Rapid deposit growth to EUR 4.35bn lowered LDR from 101.1% to 92.5%, compensating for temporary 9M26 core-banking platform migration costs."
+    },
+    "positives": [
+      "Moody's Baa1 Positive senior / A3 Positive deposit rating underpinned by 16.77% CET1 and 20.98% CAR in Eurozone Lithuania.",
+      "Deposits surged +28% since FY24 to EUR 4,352m, improving LDR from 101.1% to 92.5% and expanding assets to EUR 6,482m.",
+      "Strategic minority backing by EBRD & domestic institutional shareholders with clean capital discipline."
+    ],
+    "negatives": [
+      "9M26 net profit compressed to EUR 27.9m (vs EUR 60.7m FY25) due to core-banking IT platform migration, rebranding, and provisioning.",
+      "NPLs rose from 2.2% (FY24) to 2.7%-2.8% across SME corporate borrowers (EUR 2.28bn business loan book).",
+      "Eurobond investor familiarity still building post-2025 Siauliu -> Artea rebrand."
+    ],
+    "background": {
+      "franchise": "Top-4 Lithuanian commercial bank and leading SME lender; rebranded from Siauliu Bankas to Artea Bankas in 2025 with Baltic life insurance/asset-mgmt arms.",
+      "ownership": "Listed on Nasdaq Vilnius Baltic Main List; institutional anchor led by Tesonet/Invalda INVL and EBRD."
+    },
+    "recent_drivers": [
+      "9M26 Interim FS: Assets EUR 6,482m (+6.7% YTD), loans EUR 4,024m, deposits EUR 4,352m (LDR 92.5%), NII EUR 113.7m, NPAT EUR 27.9m, CET1 16.77%, CAR 20.98%, NPL 2.70%.",
+      "2025 rebrand to Artea and EUR 300m 4.597% Jun-2030 Senior Preferred benchmark (XS3025213102) deepened MREL buffer.",
+      "Zero direct Russia/Belarus/Ukraine operations; Moody's affirmed A3 Pos / Baa1 Pos."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-27",
+        "event": "FY2026 Earnings & Post-IT Platform Cost Normalization",
+        "impact": "Potential trigger for Moody's upgrade to A3 senior."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "When do core-banking IT migration and rebranding expenses normalize?",
+        "relevance": "9M26 PAT compression.",
+        "conviction_trigger": "CIR normalizing <50%."
+      },
+      {
+        "question": "What drove SME Stage 3 NPLs to 2.70%?",
+        "relevance": "Asset quality trajectory.",
+        "conviction_trigger": "NPL trending <2.5%."
+      },
+      {
+        "question": "Update on Moody's Positive Outlook conversion?",
+        "relevance": "Spread compression catalyst.",
+        "conviction_trigger": "Upgrade to A3 senior."
+      }
+    ]
+  },
+  "annotations": [
+    {
+      "period": "9M26",
+      "metric": "9M26 Balance Sheet, LDR Improvement & Capital Buffers",
+      "value": "Assets EUR 6.48bn, Loans EUR 4.02bn, Deposits EUR 4.35bn (LDR 92.5%), CET1 16.77%, CAR 20.98%",
+      "source": "Artea Bankas 3Q26 Consolidated FS (`2026_q3_en_00.pdf`)"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-20",
+      "title": "Coverage Initiation — FY24-FY25 Audited & 9M26 Consolidated Bank Filings + EUR 300m 2030 SP",
+      "source": "Artea Bankas FY25 (`2025_q4_en_con.pdf`) & 9M26 (`2026_q3_en_00.pdf`)",
+      "status": "Current / Verified Intake",
+      "summary": "Initiated multi-currency EUR bank model (2024A-9M26). Assets grew to EUR 6,482m, loans EUR 4,024.3m, deposits EUR 4,352.2m (LDR 92.5%), NII EUR 113.7m, NPAT EUR 27.9m (IT platform spend), CET1 16.77%, CAR 20.98%, NPL 2.70%; benchmark EUR 300m 4.597% Jun-2030 SP (XS3025213102)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-20",
+      "period_name": "2026-12-20",
+      "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}
