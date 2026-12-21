@@ -16,7 +16,7 @@
     "model_file": "Saudi_Aramco_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8124-ae10-c81b1a3bf939",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Saudi_Aramco_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Saudi Aramco FY24/FY25 Annual Reports & Q3/9M 2026 IFRS Results (Tadawul / IR, Nov-26); quotes await [BBG]",
@@ -52,11 +52,12 @@
       "fcf": 85400.0,
       "net_profit": 93400.0,
       "observations": {
-        "notes": "FY25 sales SAR 1,559.34bn (~$415.8bn), reported NI $93.4bn (adj NI $104.7bn), CFO $136.2bn, capex $52.2bn, FCF $85.4bn, gearing 3.8%. FY25 EBITDA ~SAR 825.1bn (~$220.0bn), FCF ~$85.4bn, Fitch net leverage 0.1x-0.4x."
+        "notes": "FY25 audited (USDm): Rev $415.8bn, EBITDA $220.0bn, OCF $136.2bn (SAR 510.8bn), Capex $52.2bn (SAR 195.9bn), FCF $85.4bn (SAR 320.4bn)."
       },
       "ebitda": 220000.0,
       "net_leverage": 0.25,
-      "calculated_ebitda": 220000.0
+      "calculated_ebitda": 220000.0,
+      "ocf": 136200.0
     },
     {
       "period": "9M26",
@@ -228,6 +229,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "saudi_aramco",
+      "sector": "Energy",
+      "topic": "FY25 Operating Cash Flow ($136.2bn / SAR 510.8bn)",
+      "source": "Saudi Aramco FY25 Results / Argaam",
+      "note": "FY25 OCF $136.2bn, Capex $52.2bn, FCF $85.4bn; 9M26 net income SAR 379bn (+36% YoY), Q326 OCF SAR 145.2bn."
+    },
     {
       "issuer_id": "saudi_aramco",
       "sector": "Energy",
@@ -490,6 +498,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Aa3 (Moody's) / A+ (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.2,
+      "ebitda": 232600.0,
+      "fcf": 85300.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "Aa3 (Moody's) / A+ (Fitch)",
       "price": null,
       "ytm": null,

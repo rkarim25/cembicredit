@@ -16,7 +16,7 @@
     "model_file": "Implats_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81c8-9121-e3d81ebf059b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Implats_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "financials_currency": "ZAR",
     "provenance": "financials built 26-Nov-26 from Impala Platinum FY2025 & FY2026 (ended 30-Jun-26) Audited JSE Statements; quotes await [BBG]",
@@ -48,9 +48,13 @@
       "net_leverage": -0.5,
       "net_profit": 22900.0,
       "observations": {
-        "notes": "FY26 rev surged 58% YoY to ZAR 135.1bn, EBITDA >4x to ZAR 43.6bn (32.3% margin), headline earnings ZAR 22.9bn, capex ZAR 7.2bn, closing adjusted net cash ZAR 22.0bn."
+        "notes": "FY26 (ended 30-Jun-26, ZARm): Rev ZAR 135.1bn (+58%), EBITDA ZAR 43.6bn, Cash gen from ops ZAR 34.45bn, Tax paid ZAR 7.32bn, Capex ZAR 7.20bn, FCF ZAR 22.0bn (adj. FCF ZAR 20.9bn), Net Cash ZAR 22.0bn."
       },
-      "calculated_ebitda": 43600.0
+      "calculated_ebitda": 43600.0,
+      "ocf": 34446.0,
+      "cfo": 34446.0,
+      "tax_expense": 7320.0,
+      "fcf": 22000.0
     }
   ],
   "capital_structure_tranches": [
@@ -82,7 +86,7 @@
     "source": "Implats FY26 Annual Report (ZAR 22.0bn net cash)."
   },
   "credit_view": {
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-21",
     "verdict": {
       "stance": "Overweight / Fortress Net-Cash South African PGM Major",
       "target_price": null,
@@ -107,6 +111,7 @@
       "ownership_governance": "JSE listed (IMP)."
     },
     "recent_drivers": [
+      "18-Dec-26 Mimosa Buyout: Agreed to acquire Sibanye-Stillwater's 50% stake in Mimosa Investments (Zimbabwe PGM) for $220m cash + dividend share, lifting Implats to 100% ownership funded from ZAR 22.0bn net cash.",
       "FY26 (Jun-26): Rev ZAR 135.1bn (+58%), EBITDA ZAR 43.6bn (>4x), net cash ZAR 22.0bn.",
       "2025A: FY25 (ended Jun-25) revenue ZAR 85.5bn.",
       "2026A: FY26 rev surged 58% YoY to ZAR 135.1bn, EBITDA >4x to ZAR 43.6bn (32.3% margin), headline earnings ZAR 22.9bn, capex ZAR 7.2bn, closing adjusted net cash ZAR 22.0bn."
@@ -170,6 +175,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "implats",
+      "sector": "Metals & Mining",
+      "topic": "18-Dec-26 $220m Mimosa Buyout & FY26 OCF/FCF",
+      "source": "Implats SENS / FY26 Audited Results (18-Dec-26)",
+      "note": "FY26 OCF ZAR 34.45bn, Tax ZAR 7.32bn, FCF ZAR 22.0bn; 18-Dec agreed $220m cash buyout of Sibanye's 50% Mimosa stake."
+    },
     {
       "issuer_id": "implats",
       "sector": "Materials",
@@ -420,9 +432,29 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "BB / Ba2 (Implied, Net Cash)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Dec-26 Update \u2014 $220m Mimosa Stake Acquisition & FY26 Cash Flow Depth",
+      "source": "Implats JSE SENS / Moneyweb (18-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Added FY26 OCF (ZAR 34.45bn), tax (ZAR 7.32bn), FCF (ZAR 22.0bn) and 18-Dec-26 $220m cash purchase of Sibanye's 50% Mimosa stake."
+    },
     {
       "date": "2026-11-26",
       "title": "Initial Filings Dossier \u2014 Impala Platinum Holdings (Implats)",

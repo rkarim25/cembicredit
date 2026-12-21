@@ -16,7 +16,7 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials rebuilt 16-Dec-26 from Naftogaz FY2024-FY2025 Audited & Unaudited 9M 2026 Condensed Consolidated IFRS FS (UAH m); quotes await [BBG]",
@@ -130,7 +130,7 @@
     "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-21",
     "verdict": {
       "stance": "Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes",
       "target_price": null,
@@ -155,6 +155,7 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
+      "18-20 Dec-26 Aerial Strikes (>400 YTD): Russian drone/missile attacks struck Kharkiv and Sumy gas facilities, pushing cumulative 2026 strikes on Naftogaz past 400 and causing temporary localized production suspensions.",
       "18\u201319 Dec 26 Winter Infrastructure Strikes: Kharkiv and Sumy gas production and transmission facilities struck again (400+ cumulative attacks on energy/gas assets), heightening winter import working-capital needs ahead of the Jan-27 Eurobond coupon.",
       "15\u201316 Dec-26 Infrastructure Strikes: Russian forces struck a Naftogaz production facility in Sumy Oblast triggering fire and halting site operations; cumulative 2026 strikes topped 400 (2x 2025).",
       "9M 2026 Interim IFRS FS (30-Sep-26): Revenue surged +36.3% YoY to UAH 262.0bn, Calculated Cash EBITDA UAH 44.31bn (16.9% margin), OCF turned +UAH 37.74bn covering UAH 32.93bn capex, while cash stood at UAH 10.00bn against UAH 185.59bn bank/Eurobond debt.",
@@ -223,6 +224,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "naftogaz",
+      "sector": "Energy",
+      "topic": "Dec-26 >400 YTD Attacks & Kharkiv/Sumy Suspensions",
+      "source": "Kyiv Independent / Ukrainska Pravda (18-20 Dec-26)",
+      "note": "Cumulative 2026 attacks surpassed 400 with mid-Dec strikes causing temporary gas production halts in Kharkiv/Sumy."
+    },
     {
       "issuer_id": "naftogaz",
       "section": "Credit News Update",
@@ -506,6 +514,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "Restructured (Jul-26) / CCC",
       "price": null,
       "ytm": null,

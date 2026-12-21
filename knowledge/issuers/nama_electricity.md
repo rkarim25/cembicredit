@@ -4,7 +4,7 @@ _Page created 15-Dec-26 from `database/issuers/nama_electricity.json`. Dated, so
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's).
 

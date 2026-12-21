@@ -4,7 +4,7 @@ _Page created 20-Dec-26 from `database/issuers/citadele.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's).
 

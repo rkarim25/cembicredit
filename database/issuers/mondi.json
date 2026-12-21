@@ -1,0 +1,323 @@
+{
+  "metadata": {
+    "id": "mondi",
+    "name": "Mondi plc",
+    "ticker": "MONDI",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "MONDI 3.75% May 2033 (EUR 600m) / 2.375% Apr 2028 (EUR 750m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Mondi_plc_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Mondi_plc_Credit_Model.xlsx",
+    "last_updated": "2026-12-21",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "fcf_2024a": null,
+    "net_leverage_2024a": 1.65,
+    "provenance": "Initiated 21-Dec-26 from Mondi H1 2026 Reviewed IAS 34 FS, Q3 2026 Trading Update (15-Oct-26), and FY25 Full Year Results (mondigroup.com); bond quotes await [BBG]",
+    "notion_id": "43d1d0ad-68c6-8138-8e6c-d9f9ba863522"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Mondi plc FY2025 Full Year Results (2024 comparative, EURm)",
+      "revenue": 7416.0,
+      "calculated_ebitda": 1049.0,
+      "reported_ebitda": 1049.0,
+      "ebitda": 1049.0,
+      "ebitda_margin_pct": 14.15,
+      "ocf": 970.0,
+      "cfo": 970.0,
+      "capex": 933.0,
+      "net_debt": 1732.0,
+      "net_leverage": 1.65,
+      "observations": {
+        "notes": "FY24 EURm: rev EUR 7,416m, Underlying EBITDA EUR 1,049m (14.1%), cash generated from operations EUR 970m, capex EUR 933m, Net Debt EUR 1,732m (1.65x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Mondi plc FY2025 Full Year Results & H1 2026 IAS 34 BS Comparative (EURm)",
+      "revenue": 7663.0,
+      "calculated_ebitda": 1001.0,
+      "reported_ebitda": 1001.0,
+      "ebitda": 1001.0,
+      "ebitda_margin_pct": 13.06,
+      "ocf": 985.0,
+      "cfo": 985.0,
+      "capex": 690.0,
+      "cash_interest": 95.0,
+      "tax_expense": 87.0,
+      "fcf": 200.0,
+      "cash": 292.0,
+      "gross_debt": 2882.0,
+      "net_debt": 2599.0,
+      "net_leverage": 2.6,
+      "assets": 10144.0,
+      "equity": 5200.0,
+      "observations": {
+        "notes": "FY25 EURm: rev EUR 7,663m, Underlying EBITDA EUR 1,001m (13.1%), OCF EUR 985m (EUR 1,072m cash gen from ops - EUR 87m tax paid), Capex EUR 690m (673 PPE + 17 intangibles), Interest paid EUR 95m -> FCF EUR 200m (prior to EUR 609m Schumacher M&A). Net Debt rose to EUR 2,599m (2.60x)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Mondi plc H1 2026 PwC-Reviewed IAS 34 Interim Announcement (30-Jul-26, EURm)",
+      "revenue": 3975.0,
+      "ebit": 142.0,
+      "da": 237.0,
+      "calculated_ebitda": 379.0,
+      "reported_ebitda": 355.0,
+      "ebitda": 379.0,
+      "ebitda_margin_pct": 9.53,
+      "net_profit": -243.0,
+      "ocf": 319.0,
+      "cfo": 319.0,
+      "capex": 241.0,
+      "cash_interest": 86.0,
+      "tax_expense": 28.0,
+      "fcf": -8.0,
+      "cash": 157.0,
+      "gross_debt": 2793.0,
+      "net_debt": 2632.0,
+      "net_leverage": 3.2,
+      "assets": 9994.0,
+      "equity": 4989.0,
+      "observations": {
+        "notes": "H126 EURm: rev EUR 3,975m, Underlying EBITDA EUR 379m (excl. EUR 35m forestry FV loss: EUR 414m; Reported EBITDA EUR 355m post EUR 24m special items), OCF EUR 319m, Capex EUR 241m (211 PPE + 3 intangibles + 27 forestry), Interest paid EUR 86m -> FCF -EUR 8m. Net Debt EUR 2,632m (3.2x LTM). Q3-26 trading update (15-Oct-26): Q3 underlying EBITDA EUR 196m, FY26 capex guided down to ~EUR 500m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Mondi Finance 2.375% Eurobond due Apr 2028",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 810.0,
+      "coupon": "2.375% Fixed",
+      "maturity": "2028-04-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS2151059205"
+    },
+    {
+      "tranche_name": "Mondi Finance 3.375% Eurobond due May 2031",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 594.0,
+      "coupon": "3.375% Fixed",
+      "maturity": "2031-05-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS2797367231"
+    },
+    {
+      "tranche_name": "Mondi Finance 3.750% Eurobond due May 2032",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "3.750% Fixed",
+      "maturity": "2032-05-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS2819118873"
+    },
+    {
+      "tranche_name": "Mondi Finance 3.750% Eurobond due May 2033",
+      "instrument_type": "Senior Unsecured EMTN",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 648.0,
+      "coupon": "3.750% Fixed",
+      "maturity": "2033-05-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS3068001588"
+    },
+    {
+      "tranche_name": "Bank Loans, Overdrafts & Lease Liabilities",
+      "instrument_type": "Bank Debt & Leases",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 440.0,
+      "coupon": "Variable",
+      "maturity": "2026-2031",
+      "seniority": "Senior Unsecured / Lease",
+      "governing_law": "English / Multi",
+      "observation": "EUR 231m bank loans/overdrafts + EUR 176m lease liabilities at 30-Jun-26 (Apr-26 EUR 279m 1.625% Eurobond repaid at maturity)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 244.0,
+    "2027": 45.0,
+    "2028": 830.0,
+    "2029": 30.0,
+    "2030_plus": 1860.0,
+    "total_outstanding_usd_m": 3009.0,
+    "source": "Mondi H1 2026 Note 9: EUR 2,793m total borrowings at 30-Jun-26 (Apr-26 bond repaid; next Eurobond maturity Apr-28 EUR 750m)."
+  },
+  "covenant_analysis": {
+    "ig_covenants": {
+      "covenant_type": "Zero Financial Maintenance Covenants (Note 9)",
+      "covenant_threshold": "None (Covenant-free IG EMTN & RCF)",
+      "actual_current": "3.2x Net Debt / LTM EBITDA at Jun-26 (Moody's Baa1 Negative)",
+      "headroom": "Full EUR 1,000m undrawn syndicated RCF extended to May-2031",
+      "status": "Compliant (Moody's Neg Outlook Watch)"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "EUR 1,000m Syndicated Revolving Credit Facility (Extended May 2026 to May 2031)",
+    "total_committed_capacity_usd_m": 1080.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1080.0,
+    "drawn_margin": "EURIBOR + margin",
+    "maturity": "2031-05-31",
+    "rcf_financial_covenants": "Zero financial covenants; EUR 1,000m RCF 100% undrawn + EUR 157m cash = EUR 1,157m liquidity at 30-Jun-26.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "UK Companies Act / JSE & LSE Dual-Listed IG Packaging Group",
+    "thesis": "Cost-advantaged integrated packaging & paper leader (incl. South Africa forestry/kraft) with EUR 1.0bn undrawn May-31 RCF and zero Eurobond maturities until Apr-28, though 3.2x cyclical leverage puts Moody's Baa1 Negative outlook under watch."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-21",
+    "verdict": {
+      "stance": "Neutral / High-Quality Packaging Asset Base Tempered by 3.2x Cyclical Leverage & Moody's Baa1 Neg Watch",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Dual-listed (JSE/LSE) Mondi plc navigated paper trough pricing and Schumacher integration in H126 (EBITDA EUR 379m; Q326 EUR 196m), lifting net debt/EBITDA to 3.2x (EUR 2,632m net debt) vs 2.6x at YE25. Moody's holds Baa1 Negative (S&P BBB Stable), though major capex completion (FY26 capex cut to ~EUR 500m vs EUR 933m FY24), 6 plant closures, zero Eurobond maturities until Apr-28, and a covenant-free EUR 1.0bn RCF extended to May-31 anchor IG liquidity."
+    },
+    "positives": [
+      "EUR 1,157m total liquidity at 30-Jun-26 (EUR 157m cash + EUR 1,000m undrawn covenant-free RCF extended to May-2031) with zero Eurobond maturities until Apr-2028.",
+      "Capex inflecting sharply lower after expansion cycle: EUR 933m (FY24) -> EUR 690m (FY25) -> ~EUR 500m guided (FY26), supporting FCF recovery.",
+      "Vertically integrated, cost-advantaged containerboard/kraft mills across CEE and South Africa (~77% self-sufficient pulp/forestry)."
+    ],
+    "negatives": [
+      "Cyclical paper margin squeeze and EUR 609m Schumacher deal pushed Net Debt/EBITDA to 3.2x in H126 (Moody's Baa1 Negative outlook).",
+      "H126 pre-tax special items of EUR 320m (plant closures/impairments) and lower forestry fair value gains (-EUR 35m H126, nil Q326).",
+      "Rising CEE wood costs and volatile energy/South African diesel prices delay rapid deleveraging back below 2.5x."
+    ],
+    "background": {
+      "business_overview": "Global packaging and paper producer across Corrugated Packaging, Flexible Packaging, and Uncoated Fine Paper (incl. Richards Bay & Merebank SA).",
+      "asset_perimeter": "Mondi plc (LSE: MNDI / JSE: MNP) guaranteeing EUR 3bn EMTN programme via Mondi Finance plc / Europe GmbH.",
+      "ownership_governance": "Widely held FTSE/JSE dual-listed corporate with strict IG financial policy."
+    },
+    "recent_drivers": [
+      "Q3-26 Trading Update (15-Oct-26): Underlying EBITDA EUR 196m (vs EUR 167m Q2-26); sold/agreed sale of 2 solid-board plants and announced further paper price hikes.",
+      "H126 Results (30-Jul-26): Rev EUR 3,975m, Underlying EBITDA EUR 379m, Net Debt EUR 2,632m (3.2x), FY26 capex cut to ~EUR 500m, EUR 279m Apr-26 bond repaid.",
+      "May-26 Liquidity Extension: Extended EUR 1.0bn syndicated RCF maturity from Jun-28 to May-31 with zero financial covenants."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Full-Year Results & Leverage Trajectory",
+        "impact": "Tests whether Q4 price hikes and EUR 500m capex discipline start reducing 3.2x net leverage."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Moody's Baa1 Negative Outlook Review",
+        "impact": "Assesses FFO/debt recovery vs Baa1 downgrade trigger."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail the 2027 capex floor toward sustaining maintenance (~EUR 350-400m) and FCF breakeven at current paper prices.",
+        "focus_area": "Deleveraging & FCF",
+        "relevance": "Key determinant for defending Moody's Baa1 rating."
+      },
+      {
+        "question": "Quantify annualised EBITDA run-rate savings from the six converting plant closures and Schumacher integration.",
+        "focus_area": "Margin Recovery",
+        "relevance": "Offsets CEE wood and energy inflation."
+      },
+      {
+        "question": "Confirm dividend flexibility if net leverage stays above 2.5x into FY27.",
+        "focus_area": "Financial Policy",
+        "relevance": "Balances shareholder payouts vs IG rating preservation."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY2026 Capital Expenditure Envelope",
+      "management_target": "~EUR 500m (reduced from EUR 550m)",
+      "current_runrate": "H126 cash capex EUR 241m (FY25 EUR 690m, FY24 EUR 933m)",
+      "tracking_status": "On Track",
+      "variance_analysis": "Major expansion projects completed; capex discipline prioritized.",
+      "last_guided_source": "Mondi H1 2026 Announcement (30-Jul-26)",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-26",
+    "period": "FY 2026 Audited IFRS",
+    "source": "Mondi Financial Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "Detail the 2027 capex floor toward sustaining maintenance (~EUR 350-400m) and FCF breakeven at current paper prices.",
+      "focus_area": "Deleveraging & FCF",
+      "relevance": "Key determinant for defending Moody's Baa1 rating."
+    },
+    {
+      "question": "Quantify annualised EBITDA run-rate savings from the six converting plant closures and Schumacher integration.",
+      "focus_area": "Margin Recovery",
+      "relevance": "Offsets CEE wood and energy inflation."
+    },
+    {
+      "question": "Confirm dividend flexibility if net leverage stays above 2.5x into FY27.",
+      "focus_area": "Financial Policy",
+      "relevance": "Balances shareholder payouts vs IG rating preservation."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "mondi",
+      "sector": "Materials",
+      "topic": "Initiation — H126 & Q326 Filings (3.2x Net Leverage)",
+      "source": "Mondi H126 & Q326 Releases (mondigroup.com)",
+      "note": "H126 EBITDA EUR 379m (Q326 EUR 196m), Net Debt EUR 2,632m (3.2x), FY26 capex cut to ~EUR 500m; EUR 1bn RCF extended to May-31."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Initiation — FY24-H126 & Q326 Mondi Credit Profile",
+      "source": "Mondi H126 Interim FS & Q326 Trading Update",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated from primary IFRS filings: FY25 EBITDA EUR 1,001m / FCF +EUR 200m; H126 EBITDA EUR 379m / Net Debt EUR 2,632m (3.2x); Q326 EBITDA EUR 196m; Moody's Baa1 Neg / S&P BBB Stable."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.65,
+      "ebitda": 1049.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

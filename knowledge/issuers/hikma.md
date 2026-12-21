@@ -4,7 +4,7 @@ _Page created 17-Dec-26 from `database/issuers/hikma.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB Stable (S&P) / BBB Stable (Fitch).
 

@@ -4,7 +4,7 @@ _Page created 14-Dec-26 from `database/issuers/arab_bank.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch) / Ba1 Stable (Moody's).
 

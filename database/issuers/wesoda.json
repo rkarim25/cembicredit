@@ -16,7 +16,7 @@
     "model_file": "WE_Soda_Investments_Holding_plc_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-8124-b897-e7f40fe2a2fd",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/WE_Soda_Investments_Holding_plc_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from WE Soda FY24/FY25 Investor Disclosures, Genesis Alkali Proforma & 2026 Guidance; quotes await [BBG]"
@@ -55,19 +55,6 @@
       "source": "WE Soda Management Meeting, EM Investor Conference (15-Sep-26)",
       "net_leverage": 4.1,
       "observations": "H126 net leverage 3.9x Restricted Group / 4.1x Consolidated; Q2 EBITDA +15% QoQ; >$60m related-party cash recovered from Ciner Group."
-    },
-    {
-      "period": "2026E",
-      "is_audited": false,
-      "currency": "USD",
-      "source": "WE Soda FY26 Management Guidance Release, read 27-Nov-26",
-      "ebitda": 540.0,
-      "net_debt": 2250.0,
-      "net_leverage": 4.4,
-      "observations": {
-        "notes": "FY26 guidance: Consolidated Adj EBITDA ~$540m (Restricted Group ~$410m) on cyclical soda ash trough pricing; projected YE26 Net Leverage ~4.4x Consolidated (~4.2x Restricted Group); liquidity $400m-$700m+ with EBRD & bridge facilities."
-      },
-      "calculated_ebitda": 540.0
     },
     {
       "period": "2023A",
@@ -448,6 +435,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BB- / B+ (Fitch / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 500.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "BB- / B+ (Fitch / S&P)",
       "price": null,
       "ytm": null,

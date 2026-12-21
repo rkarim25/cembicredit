@@ -4,7 +4,7 @@ _Page created 15-Dec-26 from `database/issuers/ziraat_katilim.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- (Fitch, supported) / Moody's Rated.
 

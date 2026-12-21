@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "id": "bank_of_cyprus",
+    "name": "Bank of Cyprus Holdings plc",
+    "ticker": "BOCH",
+    "country": "Cyprus",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "BOCYPR 3.875% May 2031 (EUR 300m SP, XS3311171881)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bank_of_Cyprus_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_of_Cyprus_Credit_Model.xlsx",
+    "last_updated": "2026-12-21",
+    "model_type": "bank",
+    "financials_currency": "EUR",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "provenance": "Initiated 21-Dec-26 from Bank of Cyprus Holdings plc Audited AFR 2025, PwC-Reviewed H1 2026 Interim Report, and 9M 2026 Results Release (05-Nov-26, bankofcyprus.com); bond quotes await [BBG]",
+    "notion_id": "43d1d0ad-68c6-8177-95ca-f555e98e1172"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Bank of Cyprus Holdings plc Audited AFR 2025 (2024 comparative, EURm)",
+      "assets": 26484.0,
+      "loans": 10261.0,
+      "deposits": 20519.0,
+      "equity": 2830.0,
+      "nii": 822.0,
+      "revenue": 1094.0,
+      "net_profit": 508.0,
+      "cet1_pct": 19.2,
+      "car_pct": 24.0,
+      "npl_pct": 2.0,
+      "ldr_pct": 49.3,
+      "gross_debt": 1296.0,
+      "observations": {
+        "notes": "Audited FY24 EURm: Assets EUR 26,484m, Gross Loans EUR 10,261m (Net EUR 10,114m), Deposits EUR 20,519m (LDR 49%), NII EUR 822m, Total Income EUR 1,094m, NPAT EUR 508m (21.4% ROTE), CET1 19.2%, CAR 24.0%, NPE 2.0% (82% coverage), Debt+Sub EUR 1,296m + EUR 220m AT1."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Bank of Cyprus Holdings plc Audited AFR 2025 (EURm)",
+      "assets": 28568.0,
+      "loans": 10955.0,
+      "deposits": 22187.0,
+      "equity": 2950.0,
+      "nii": 731.0,
+      "revenue": 1040.0,
+      "net_profit": 481.0,
+      "cet1_pct": 21.0,
+      "car_pct": 25.9,
+      "npl_pct": 1.2,
+      "ldr_pct": 48.7,
+      "gross_debt": 1362.0,
+      "observations": {
+        "notes": "Audited FY25 EURm: Assets EUR 28,568m, Gross Loans EUR 10,955m (Net EUR 10,798m), Deposits EUR 22,187m (LDR 49%), NII EUR 731m, Total Income EUR 1,040m, NPAT EUR 481m (18.6% ROTE), CET1 21.0%, CAR 25.9%, NPE 1.2% (139% coverage), LCR 321%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Bank of Cyprus Holdings plc 9M 2026 Results Press Release (05-Nov-26, EURm)",
+      "assets": 29954.0,
+      "loans": 11724.0,
+      "deposits": 23475.0,
+      "equity": 2998.0,
+      "nii": 565.0,
+      "revenue": 785.0,
+      "net_profit": 383.0,
+      "cet1_pct": 20.6,
+      "car_pct": 25.2,
+      "npl_pct": 1.0,
+      "ldr_pct": 49.3,
+      "gross_debt": 1232.0,
+      "observations": {
+        "notes": "9M26 EURm: Assets EUR 29,954m, Gross Loans EUR 11,724m (+7% YTD; Net EUR 11,579m), Deposits EUR 23,475m (+6% YTD; 49% net LDR), NII EUR 565m (+3% YoY), NPAT EUR 383m (+9% YoY, 18.9% ROTE, 36% core C/I). CET1 20.6% (20.3% reg), CAR 25.2% (24.9% reg), NPE 1.0% (144% cov), MREL-RWA 33.7% (34.0% incl. Q3 RE), Debt+T2 EUR 1,232m + EUR 220m AT1."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "BOC PCL 3.875% Senior Preferred Notes due May 2031 (NC30)",
+      "instrument_type": "Senior Preferred Eurobond (MREL)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "3.875% Fixed-to-Reset",
+      "maturity": "2031-05-20",
+      "seniority": "Senior Preferred",
+      "governing_law": "English",
+      "isin": "XS3311171881",
+      "observation": "Issued May-26 at 99.822% (callable May-30) to replace redeemed EUR 300m 2.50% Jun-26 SP."
+    },
+    {
+      "tranche_name": "BOC PCL 5.000% Green Senior Preferred Notes due May 2029 (NC28)",
+      "instrument_type": "Green Senior Preferred Eurobond (MREL)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "5.000% Fixed-to-Reset",
+      "maturity": "2029-05-02",
+      "seniority": "Senior Preferred",
+      "governing_law": "English",
+      "isin": "XS2801451571"
+    },
+    {
+      "tranche_name": "BOC PCL 7.375% Senior Preferred Notes due Jul 2028 (NC27)",
+      "instrument_type": "Senior Preferred Eurobond (MREL)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 378.0,
+      "coupon": "7.375% Fixed-to-Reset",
+      "maturity": "2028-07-25",
+      "seniority": "Senior Preferred",
+      "governing_law": "English",
+      "isin": "XS2648493570"
+    },
+    {
+      "tranche_name": "BOCH 4.250% Tier 2 Capital Notes due Sep 2036 (NC31)",
+      "instrument_type": "Tier 2 Subordinated",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 324.0,
+      "coupon": "4.250% Fixed-to-Reset",
+      "maturity": "2036-09-18",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "English",
+      "isin": "XS3176731291",
+      "observation": "Issued Sep-25; Apr-21 EUR 82.4m 6.625% T2 was fully redeemed on 23-Apr-26."
+    },
+    {
+      "tranche_name": "BOCH 11.875% Perpetual AT1 Capital Securities (NC28)",
+      "instrument_type": "Additional Tier 1 (AT1)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 238.0,
+      "coupon": "11.875% Fixed-to-Reset",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "English",
+      "isin": "XS2638438510",
+      "observation": "EUR 220m in equity; first call window Jun-Dec 2028."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 378.0,
+    "2029": 324.0,
+    "2030_plus": 886.0,
+    "total_outstanding_usd_m": 1588.0,
+    "source": "Bank of Cyprus H1 2026 Note 23 & 9M26 BS (EUR 952m SP + EUR 280m T2 + EUR 220m AT1; Apr-26 T2 & Jun-26 SP redeemed)."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_cet1": {
+      "covenant_type": "ECB SREP Capital Requirement",
+      "covenant_threshold": "11.38% CET1 / 16.08% Total Capital (FY25 SREP)",
+      "actual_current": "20.6% CET1 / 25.2% Total Capital (30-Sep-26 incl. Q3 RE)",
+      "headroom": "+922 bps CET1 headroom over SREP even after 70% dividend payout accrual",
+      "status": "Compliant - Fortress Capital"
+    },
+    "mrel_buffer": {
+      "covenant_type": "SRB MREL-RWA & MREL-LRE",
+      "covenant_threshold": "24.03% RWA (30.05% incl. 6.02% CBR) / 5.91% LRE",
+      "actual_current": "33.7% RWA (34.0% incl. Q3 RE) / 12.4% LRE (30-Sep-26)",
+      "headroom": "+365 to +395 bps over final CBR-inclusive MREL hurdle",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Retail Deposit Base & ECB HQLA Surplus",
+    "total_committed_capacity_usd_m": 9700.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 9700.0,
+    "maturity": "Liquidity Buffer",
+    "rcf_financial_covenants": "LCR >300% (H126 305%, EUR 9.0bn surplus), 49% net LDR, EUR 23.5bn predominantly retail deposits (51% DGS-insured).",
+    "data_quality": "Filings-Full"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-21",
+    "verdict": {
+      "stance": "Overweight / Fortress-Liquid, De-Risked Cypriot Champion (20.6% CET1, 1.0% NPE, 49% LDR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Cyprus' largest bank holds EUR 23.48bn predominantly retail deposits (49% net LDR, >300% LCR) and slashed NPEs to 1.0% (144% coverage), generating EUR 383m 9M26 NPAT (18.9% ROTE) and 341 bps organic capital generation. With 20.6% CET1, 25.2% CAR, and 33.7% MREL (+365 bps over final hurdle), Moody's (A3 Pos) and S&P (BBB- Pos) hold positive outlooks alongside Fitch BBB."
+    },
+    "positives": [
+      "Exceptional funding & liquidity: 49% net LDR, EUR 23.5bn retail-heavy deposits, and >300% LCR (EUR 9.0bn surplus).",
+      "Legacy asset-quality cleanup complete: NPE ratio fell to 1.0% with 144% coverage and net CoR releases (-14 bps in 9M26).",
+      "Fortress capital & MREL: 20.6% CET1 (+922 bps over SREP), 25.2% CAR, and 34.0% MREL-RWA post-May-26 EUR 300m 3.875% SP issuance."
+    ],
+    "negatives": [
+      "Concentrated domestic Cyprus exposure (~EUR 30bn assets vs ~EUR 35bn Cypriot GDP), though sovereign rated A3/A-.",
+      "70% ordinary dividend payout policy caps rapid excess capital retention (interim EUR 0.24/sh paid Oct-26).",
+      "High 11.875% EUR 220m AT1 coupon remains non-callable until Jun-Dec 2028."
+    ],
+    "background": {
+      "business_overview": "Market-leading Cypriot banking & insurance group serving retail, SME, and corporate clients across Cyprus.",
+      "asset_perimeter": "EUR 29.95bn consolidated assets; Oct-26 completed bolt-on acquisition of EUR 130m performing loans & EUR 440m deposits from CDB.",
+      "ownership_governance": "LSE & ATHEX listed (`BOCH`); ECB SSM direct supervision."
+    },
+    "recent_drivers": [
+      "9M26 Results (05-Nov-26): NPAT EUR 383m (+9% YoY, 18.9% ROTE), NII +3% YoY to EUR 565m, NPE down to 1.0%, CET1 20.6%, CAR 25.2%.",
+      "Liability Management: Issued EUR 300m 3.875% May-31 SP in May-26 and redeemed EUR 82.4m 6.625% T2 (Apr-26) and EUR 300m 2.50% SP (Jun-26).",
+      "Oct-26 CDB Bolt-On: Acquired ~EUR 130m performing loans and ~EUR 440m deposits from Cyprus Development Bank near par."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-18",
+        "event": "FY2026 Full-Year Results & 2027 Distribution / Capital Update",
+        "impact": "Tests >350-400 bps full-year organic capital generation and CDB integration."
+      },
+      {
+        "date": "2027-07-25",
+        "event": "EUR 350m 7.375% Senior Preferred First Call Date (XS2648493570)",
+        "impact": "High-coupon reset/refi option offering substantial funding cost savings."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm call/refinancing plans for the expensive EUR 350m 7.375% SP callable on 25-Jul-2027.",
+        "focus_area": "MREL & Funding Cost",
+        "relevance": "Key near-term catalyst for NII and wholesale spread compression."
+      },
+      {
+        "question": "Detail NII sensitivity to 2026-2027 ECB rate moves given EUR 23.5bn deposit base and 49% LDR.",
+        "focus_area": "NIM & Earnings",
+        "relevance": "Tests sustainability of >18% ROTE."
+      },
+      {
+        "question": "Clarify capital deployment appetite between 70% distributions and further domestic bolt-ons after CDB.",
+        "focus_area": "Capital Policy",
+        "relevance": "Monitors CET1 trajectory vs S&P/Moody's positive outlooks."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "2026 Organic Capital Generation & NPE Target",
+      "management_target": "350-400 bps organic capital generation; NPE ~1.0%",
+      "current_runrate": "341 bps in 9M26; 1.0% NPE (144% coverage); 20.6% CET1",
+      "tracking_status": "Ahead of Target",
+      "variance_analysis": "On pace to exceed 350-400 bps full-year guidance.",
+      "last_guided_source": "Bank of Cyprus 9M26 Release (05-Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-18",
+    "period": "FY 2026 Preliminary Results",
+    "source": "Bank of Cyprus IR Financial Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "Confirm call/refinancing plans for the expensive EUR 350m 7.375% SP callable on 25-Jul-2027.",
+      "focus_area": "MREL & Funding Cost",
+      "relevance": "Key near-term catalyst for NII and wholesale spread compression."
+    },
+    {
+      "question": "Detail NII sensitivity to 2026-2027 ECB rate moves given EUR 23.5bn deposit base and 49% LDR.",
+      "focus_area": "NIM & Earnings",
+      "relevance": "Tests sustainability of >18% ROTE."
+    },
+    {
+      "question": "Clarify capital deployment appetite between 70% distributions and further domestic bolt-ons after CDB.",
+      "focus_area": "Capital Policy",
+      "relevance": "Monitors CET1 trajectory vs S&P/Moody's positive outlooks."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "bank_of_cyprus",
+      "sector": "Banks",
+      "topic": "Initiation — FY24-9M26 Bank of Cyprus Profile",
+      "source": "BoC AFR 2025, H126 Interim Report & 9M26 Release",
+      "note": "9M26 assets EUR 29.95bn, deposits EUR 23.48bn (49% LDR), CET1 20.6%, CAR 25.2%, NPE 1.0%, MREL-RWA 34.0%."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Initiation — Audited FY24-FY25 & 9M26 Bank of Cyprus Profile",
+      "source": "BoC AFR 2025, H126 Report & 9M26 Release",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated from primary audited/reviewed IFRS filings: 9M26 NPAT EUR 383m (+9% YoY), CET1 20.6%, CAR 25.2%, NPE 1.0%, MREL 34.0%; redeemed Apr-26 T2 & Jun-26 SP and issued EUR 300m 3.875% May-31 SP."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    }
+  ]
+}

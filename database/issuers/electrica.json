@@ -235,6 +235,11 @@
         "date": "2027-02-27",
         "event": "FY2026 Preliminary Results & Capex Guidance",
         "impact": "Tests full-year FCF & 2027 RAB growth budget."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "ANRE Distribution RAB Tariff Indexing & Working Capital Subsidy Settlement",
+        "impact": "Confirms further receivable collection and <1.5x net leverage."
       }
     ],
     "management_questions": [
@@ -266,7 +271,7 @@
   "historical_notes": [
     {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — Audited FY24-FY25 & KPMG-Reviewed 9M26 IFRS-EU Filings + EUR 500m Green Bond",
+      "title": "Coverage Initiation \u2014 Audited FY24-FY25 & KPMG-Reviewed 9M26 IFRS-EU Filings + EUR 500m Green Bond",
       "source": "Electrica IR / BVB Filings (FY25, H126, 9M26)",
       "status": "Current / Verified Intake",
       "summary": "Initiated full RON multi-currency credit model (2024A-9M26). EBITDA jumped 64% in FY25 to RON 2,383.3m (net leverage 1.67x) and held RON 1,688.0m in 9M26 with RON 863.8m positive FCF; RON 4,221.1m cash+deposits cut net debt to RON 3,135.9m."
@@ -277,6 +282,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BBB- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.08,
+      "ebitda": 1450.9,
+      "fcf": -550.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "BBB- Stable (Fitch)",
       "price": null,
       "ytm": null,

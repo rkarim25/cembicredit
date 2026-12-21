@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/sampa.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- SAMPA 9.50% Jul 2031 (€300m Senior Secured, NO0013757195): price 97.5, YTM 10.4%, spread 600bp (as of 2026-11-26).
-- Rating as recorded: B / B2 Implied (Unrated Publicly).
+- Rating as recorded: Unrated Publicly (Nordic HY / B-Implied).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 7600.0 | 1010.0 |  |  |  |  |
-| 2025A | 11500.0 |  |  |  |  |  |
+| 2023A | 319.15 | 59.0 | 30.46 | 149.05 | 2.53 |  |
+| 2024A | 389.66 | 78.0 | -96.76 | 245.88 | 3.15 |  |
+| 2025A | 429.72 | 92.0 | -68.14 | 309.93 | 3.37 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=sampa) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/sampa.json)

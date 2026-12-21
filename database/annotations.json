@@ -833,6 +833,13 @@
     "note": "9M26 NPAT OMR 209.18m (+9.2%), assets OMR 16.0bn, CAR 19.66% (FY25); $750m 4.846% Oct-30 XS3184474891."
   },
   {
+    "issuer_id": "bank_of_cyprus",
+    "sector": "Banks",
+    "topic": "Initiation — FY24-9M26 Bank of Cyprus Profile",
+    "source": "BoC AFR 2025, H126 Interim Report & 9M26 Release",
+    "note": "9M26 assets EUR 29.95bn, deposits EUR 23.48bn (49% LDR), CET1 20.6%, CAR 25.2%, NPE 1.0%, MREL-RWA 34.0%."
+  },
+  {
     "period": "9M26",
     "metric": "Turnaround & CAR Trajectory",
     "value": "CAR 15.3% (24A) -> 16.9% (25A) -> 18.9% (9M26); 9M26 NI +28.5% YoY",
@@ -1608,6 +1615,13 @@
   },
   {
     "issuer_id": "dtek",
+    "sector": "Utilities",
+    "topic": "Dec-26 Dnipropetrovsk & Odesa Grid Strikes",
+    "source": "TV5Monde / Sud.ua (18-20 Dec-26)",
+    "note": "Continuous mid-Dec drone/missile strikes forced emergency shutdown schedules across Dnipropetrovsk and Odesa."
+  },
+  {
+    "issuer_id": "dtek",
     "section": "Credit News Update",
     "date": "2026-12-19",
     "source": "DTEK Renewables / Group Energy Updates (18–19 Dec-26)",
@@ -1992,6 +2006,13 @@
   },
   {
     "issuer_id": "eskom",
+    "sector": "Utilities",
+    "topic": "18-Dec-26 67.90% EAF Peak & 8.83% Apr-27 Tariff",
+    "source": "Eskom / BusinessTech (18-Dec-26)",
+    "note": "EAF hit 6-yr high 67.90% (>7,300 MW surplus; >580 days zero load shedding); NERSA approved 8.83% Apr-27 direct hike."
+  },
+  {
+    "issuer_id": "eskom",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
@@ -2047,6 +2068,13 @@
     "topic": "9M26 Results (0.50x Net Lev, AED 26.7bn EBITDA)",
     "source": "e& ADX Filing (Nov-26)",
     "note": "9M26 rev AED 57.6bn, EBITDA AED 26.7bn (46.4%), NPAT AED 17.2bn, net debt AED 17.7bn (0.50x)."
+  },
+  {
+    "issuer_id": "eustream",
+    "sector": "Utilities",
+    "topic": "Initiation — FY24-FY26 Audited AR & Jun-27 Cash Cover",
+    "source": "eustream AR FY24-25 & FY25-26 (eustream.sk)",
+    "note": "FY26 rev EUR 219.9m, FCF +EUR 87.9m, Cash EUR 332.9m vs single EUR 500m Jun-27 bond (XS2190979489) -> Net Debt EUR 167.1m."
   },
   {
     "issuer_id": "eximbank_hungary",
@@ -2280,6 +2308,13 @@
     "date": "2026-12-18",
     "source": "GFH Q3-26 FS & RegCap",
     "note": "9M26 assets $12.23bn, net financing $2.75bn, attributable PAT $116.3m (+14.8% YoY), CET1 13.58%, CAR 14.33% (vs 16.62% YE25), LCR 127%, NSFR 144.1%, $500m 7.50% Nov-29 Sukuk XS2928674253."
+  },
+  {
+    "issuer_id": "ggu",
+    "sector": "Utilities",
+    "topic": "Initiation — FY24/FY25 Audited & 9M26 IFRS",
+    "source": "GGU Primary IFRS Filings (ggu.ge)",
+    "note": "FY25 EBITDA GEL 207.2m (69.5% margin), 2.71x net leverage; 9M26 EBITDA GEL 147.6m, $276m net 8.875% Jul-29 Green Bond (XS2868179396)."
   },
   {
     "issuer_id": "gib",
@@ -2643,6 +2678,13 @@
     "topic": "9M26 Growth & Asset Quality",
     "source": "I&M 9M26 NSE Filing",
     "note": "9M26 CAR ~22%, LDR 62.6%, gross NPL down to 7.6% (net NPL 2.3%)."
+  },
+  {
+    "issuer_id": "implats",
+    "sector": "Metals & Mining",
+    "topic": "18-Dec-26 $220m Mimosa Buyout & FY26 OCF/FCF",
+    "source": "Implats SENS / FY26 Audited Results (18-Dec-26)",
+    "note": "FY26 OCF ZAR 34.45bn, Tax ZAR 7.32bn, FCF ZAR 22.0bn; 18-Dec agreed $220m cash buyout of Sibanye's 50% Mimosa stake."
   },
   {
     "issuer_id": "implats",
@@ -3012,6 +3054,13 @@
     "topic": "Q326 Rebound ($260.6m Field EBITDA) & Jun-27 $600m Refi",
     "source": "NewMed / Fitch (2026)",
     "note": "Q326 field EBITDA $260.6m post-Q126 33-day shutdown; $600m Jun-27 (IL0011677825) & $550m Jun-30 (IL0011677908)."
+  },
+  {
+    "issuer_id": "lhv_group",
+    "sector": "Banks",
+    "topic": "Initiation — FY24-9M26 Estonian/UK Bank Profile",
+    "source": "AS LHV Group FY25 AR, Factbook & Q3-26 Report",
+    "note": "9M26 assets EUR 10.10bn, loans EUR 5.95bn, CAR 20.25%, CET1 15.28%, MREL-TREA 35.04%, Stage 3 NPL 1.21%, LCR 173.9%."
   },
   {
     "issuer_id": "limak_cem",
@@ -3453,6 +3502,13 @@
     "note": "Q326 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt down to $1.54bn (0.3x net leverage vs <1.0x target)."
   },
   {
+    "issuer_id": "mondi",
+    "sector": "Materials",
+    "topic": "Initiation — H126 & Q326 Filings (3.2x Net Leverage)",
+    "source": "Mondi H126 & Q326 Releases (mondigroup.com)",
+    "note": "H126 EBITDA EUR 379m (Q326 EUR 196m), Net Debt EUR 2,632m (3.2x), FY26 capex cut to ~EUR 500m; EUR 1bn RCF extended to May-31."
+  },
+  {
     "issuer_id": "mtn",
     "sector": "Technology",
     "topic": "FY25 & 9M26 Trading Update (0.2x Leverage)",
@@ -3523,6 +3579,13 @@
     "topic": "Nov-26 Moody's Baa2 Stable & USD 2028/2031 Curve",
     "source": "MVM IR / Moody's (Nov-26)",
     "note": "Moody's revised Baa2 to Stable (Nov-26); FY24 NPAT HUF 323.9bn; 7.50% Jun-28 (XS2634075399) & 6.50% Mar-31."
+  },
+  {
+    "issuer_id": "naftogaz",
+    "sector": "Energy",
+    "topic": "Dec-26 >400 YTD Attacks & Kharkiv/Sumy Suspensions",
+    "source": "Kyiv Independent / Ukrainska Pravda (18-20 Dec-26)",
+    "note": "Cumulative 2026 attacks surpassed 400 with mid-Dec strikes causing temporary gas production halts in Kharkiv/Sumy."
   },
   {
     "issuer_id": "naftogaz",
@@ -3859,6 +3922,13 @@
     "topic": "KM250 Gas Expansion",
     "source": "Pearl Petroleum 1H26 Update",
     "note": "Khor Mor KM250 expansion adds 250 MMscfd capacity; net debt $500m (0.98x LTM EBITDA $510m) vs KRG geopolitical/payment risk."
+  },
+  {
+    "issuer_id": "pegasus",
+    "sector": "Transportation",
+    "topic": "FY25 OCF (EUR 767m) & Capex (EUR 316m)",
+    "source": "Pegasus FY25 Audited CFS / Gedik / S&P",
+    "note": "FY25 OCF EUR 767m, Net Capex EUR 316m, pre-lease FCF +EUR 451m (S&P post-lease FOCF EUR 321m), Cash EUR 1,087.1m."
   },
   {
     "issuer_id": "pegasus",
@@ -4315,40 +4385,16 @@
   {
     "issuer_id": "sampa",
     "sector": "Consumer",
-    "topic": "ISO 500 FY24/FY25 & €300m 9.50% Jul-31 Bond (NO0013757195)",
-    "source": "ISO 500 / Cbonds / ABG (Jul-26)",
-    "note": "FY24 rev TRY 7.6bn, EBITDA TRY 1.01bn; FY25 >TRY 11.5bn; €300m 9.50% Jul-31 senior secured ISIN NO0013757195."
+    "topic": "9M26 NewsWeb Filing Upgrade (Filings-Full)",
+    "source": "Sampa Q3 2026 Report (Oslo Bors MessageID 686214)",
+    "note": "Upgraded from Excluded-Insufficient to Filings-Full: 9M26 rev EUR 330.1m (+24.8%), LTM EBITDA EUR 111.7m, Net Debt EUR 392.1m (3.51x), Capex EUR 74.8m, FCF -EUR 72.2m."
   },
   {
     "issuer_id": "sampa",
     "sector": "Consumer",
-    "topic": "Jun-26 EUR 300m Bond",
-    "source": "ABG Sundal Collier / Sampa (Jun-26)",
-    "note": "Issued inaugural oversubscribed EUR 300m 5-year senior secured bond via Sampa Finance and Investment B.V. in June 2026 for refinancing and new plant capex."
-  },
-  {
-    "issuer_id": "sampa",
-    "issuer_name": "Sampa Otomotiv",
-    "sector": "Consumer",
-    "topic": "Retail Footprint & Concession Moat",
-    "source": "Cognitive Credit / Broker Consensus",
-    "note": "Dominant retail, mall, or bottling concessions with high pricing power allow full pass-through of inflationary input cost increases."
-  },
-  {
-    "issuer_id": "sampa",
-    "issuer_name": "Sampa Otomotiv",
-    "sector": "Consumer",
-    "topic": "Working Capital & Free Cash Flow",
-    "source": "Financial Statements",
-    "note": "Disciplined inventory management and negative or tight working capital cycles ensure rapid cash conversion to debt reduction."
-  },
-  {
-    "issuer_id": "sampa",
-    "issuer_name": "Sampa Otomotiv",
-    "sector": "Consumer",
-    "topic": "Geographic Diversification",
-    "source": "Investor Presentations",
-    "note": "Multi-country presence mitigates single-market macroeconomic or political volatility."
+    "topic": "EUR 300m 9.50% Jul-31 Bond (NO0013757195)",
+    "source": "Sampa Q3 2026 Report / Oslo ABM",
+    "note": "Issued Jul-26 to term out high-coupon TRY ST debt; ST borrowings/leases cut from EUR 164.6m (YE25) to EUR 57.4m (Sep-26)."
   },
   {
     "issuer_id": "samruk_energy",
@@ -4431,6 +4477,13 @@
   {
     "issuer_id": "saudi_aramco",
     "sector": "Energy",
+    "topic": "FY25 Operating Cash Flow ($136.2bn / SAR 510.8bn)",
+    "source": "Saudi Aramco FY25 Results / Argaam",
+    "note": "FY25 OCF $136.2bn, Capex $52.2bn, FCF $85.4bn; 9M26 net income SAR 379bn (+36% YoY), Q326 OCF SAR 145.2bn."
+  },
+  {
+    "issuer_id": "saudi_aramco",
+    "sector": "Energy",
     "topic": "Late-Nov 26 DMTT Tax Filing (Limited Impact)",
     "source": "Saudi Aramco Tadawul Filing (Late-Nov 26)",
     "note": "Saudi Exchange filing noted limited financial impact from incoming domestic minimum top-up tax legislation."
@@ -4499,6 +4552,13 @@
     "topic": "Filings & Capital Adequacy",
     "source": "Sharjah Islamic Bank FY24/FY25 Annual Reports & 9M 2026 ADX Filings",
     "note": "Sharjah Islamic Bank crossed AED 99.7bn assets at 9M26 (+10.4% YTD) with 9% profit growth (AED 1.21bn) and NPF improvement to 3.2% (108% coverage). Crucially, CAR jumped +320 bps YTD from 16.17% to 19.37% following rights-issue capital reinforcement, materially easing S&P Negative-outlook RAC pressure while Sharjah GRE ties anchor sovereign support."
+  },
+  {
+    "issuer_id": "sibanye",
+    "sector": "Metals & Mining",
+    "topic": "18-Dec-26 $220m Mimosa Disposal & 21-Dec CB Call",
+    "source": "Sibanye-Stillwater SENS / Miningmx (18-Dec-26)",
+    "note": "Agreed $220m cash disposal of 50% Mimosa PGM stake to Implats + Beatrix 4 extension; 21-Dec cash redemption of remaining unconverted $500m 2028 CBs."
   },
   {
     "issuer_id": "sibanye",
@@ -4974,6 +5034,13 @@
   },
   {
     "issuer_id": "transnet",
+    "sector": "Transportation",
+    "topic": "18-Dec-26 Port Force Majeure Lifted",
+    "source": "Transnet / Moneyweb / eNCA (18-Dec-26)",
+    "note": "TPT lifted Dec-6 NAVIS cyberattack force majeure on 18-Dec-26, resuming full container terminal operations."
+  },
+  {
+    "issuer_id": "transnet",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
@@ -5044,6 +5111,13 @@
     "topic": "Q3 2026 Sub-1x Leverage",
     "source": "Türk Telekom Q3/9M 2026 Release",
     "note": "Q3 rev TRY 86.4bn (+11.9% YoY), Q3 EBITDA TRY 37.0bn (42.9% / 46% ex-IFRIC 12), Net Debt TRY 125.4bn (0.95x vs 1.00x Q2)."
+  },
+  {
+    "issuer_id": "tullow",
+    "sector": "Energy",
+    "topic": "11-Dec-26 Consent Solicitation Passed",
+    "source": "Tullow Oil RNS (11-Dec-26)",
+    "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments."
   },
   {
     "issuer_id": "tullow",
@@ -5370,6 +5444,13 @@
     "topic": "9M26 TRY 6.2tn Assets",
     "source": "VakıfBank 9M 2026 Filing",
     "note": "9M26 NI TRY 45.5bn (+8.5% YoY), total assets exceeded TRY 6.2tn (+24.8% YoY)."
+  },
+  {
+    "issuer_id": "vestel",
+    "sector": "Consumer",
+    "topic": "18-19 Dec-26 Fitch Upgrade to 'CCC' Post-DDE",
+    "source": "Fitch Ratings / Bloomberg HT (18-19 Dec-26)",
+    "note": "Fitch upgraded LT LC/FC IDRs from 'C' to 'CCC' after 14-Dec-26 consensual $500m Eurobond exchange closed."
   },
   {
     "period": "Dec-26 / 9M26",

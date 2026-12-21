@@ -256,6 +256,11 @@
         "date": "2027-02-26",
         "event": "FY2026 Preliminary Results & Dividend/Capital Update",
         "impact": "Tests pro-forma CAR >21.5% and FY26 ROE."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 Interim Results & Baltic SME Loan Growth Check",
+        "impact": "Tracks NIM stabilization and MREL buffer retention."
       }
     ],
     "management_questions": [
@@ -287,7 +292,7 @@
   "historical_notes": [
     {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — Base Prospectus (Oct-26) & 9M26 Eurozone Bank Financials",
+      "title": "Coverage Initiation \u2014 Base Prospectus (Oct-26) & 9M26 Eurozone Bank Financials",
       "source": "Citadele Base Prospectus Oct-2026 & 9M26 Financial Report",
       "status": "Current / Verified Intake",
       "summary": "Initiated multi-currency EUR bank model (FY24, FY25, H126, 9M26). 9M26 loans rose to EUR 4,119m, deposits EUR 4,452m (LDR 92.5%), NII EUR 138.6m, NPAT EUR 63.4m, CET1 17.3%, CAR 20.9%; added EUR 300m 3.875% Dec-29 SP, Sep-26 EUR 50m SP, Dec-26 Tier 2, and EUR 50m AT1."
@@ -298,6 +303,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
       "price": null,
       "ytm": null,

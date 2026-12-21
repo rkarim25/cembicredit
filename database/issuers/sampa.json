@@ -1,52 +1,147 @@
 {
   "metadata": {
     "id": "sampa",
-    "name": "Sampa Otomotiv",
+    "name": "Sampa Otomotiv Sanayi ve Ticaret A.S.",
     "ticker": "SAMPA",
     "country": "Turkey",
     "region": "CEEMEA",
     "sector": "Consumer",
     "type": "corp",
-    "rating": "B / B2 Implied (Unrated Publicly)",
+    "rating": "Unrated Publicly (Nordic HY / B-Implied)",
     "tier": "B",
-    "benchmark_bond": "SAMPA 9.50% Jul 2031 (\u20ac300m Senior Secured, NO0013757195)",
-    "price": 97.5,
-    "ytm": 10.4,
-    "spread_bp": 600,
+    "benchmark_bond": "SAMPA 9.50% Jul 2031 (EUR 300m Senior Secured, NO0013757195)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
     "model_file": "Sampa_Otomotiv_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681f7b42fd45e6b8cf51e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sampa_Otomotiv_Credit_Model.xlsx",
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
-    "fcf_2024a": null,
-    "net_leverage_2024a": null,
-    "financials_currency": "TRY",
-    "provenance": "financials rebuilt 26-Nov-26 from Sampa ISO 500 Statutory Disclosures (FY24/FY25) & Jul-26 \u20ac300m 9.50% Nordic Bond Prospectus (NO0013757195)"
+    "fcf_2024a": -96.76,
+    "net_leverage_2024a": 3.15,
+    "financials_currency": "EUR",
+    "provenance": "Upgraded 21-Dec-26 to Filings-Full from Sampa Finance and Investment B.V. Q3 2026 Oslo Bors NewsWeb Report (MessageID 686214, 12-Nov-26; Audited FY21-FY25 IFRS & Reviewed 9M26 in EURm); bond quotes await [BBG]"
   },
   "financials_multi_year": [
     {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Sampa Finance & Investment B.V. Q3 2026 Report (Audited Statutory FY23 IFRS comparative, EURm)",
+      "revenue": 319.15,
+      "gross_profit": 103.3,
+      "da": 22.92,
+      "ebit": 64.04,
+      "calculated_ebitda": 54.11,
+      "reported_ebitda": 59.0,
+      "ebitda": 59.0,
+      "ebitda_margin_pct": 18.49,
+      "net_profit": 46.39,
+      "ocf": 97.71,
+      "cfo": 97.71,
+      "capex": 51.98,
+      "cash_interest": 15.27,
+      "tax_expense": 1.01,
+      "fcf": 30.46,
+      "cash": 5.96,
+      "gross_debt": 155.01,
+      "net_debt": 149.05,
+      "net_leverage": 2.53,
+      "assets": 539.94,
+      "equity": 237.77,
+      "observations": {
+        "notes": "Audited FY23 EURm: rev EUR 319.15m, GP EUR 103.30m, D&A EUR 22.92m, Calc EBITDA (GP-OpEx+D&A) EUR 54.11m vs Reported EBITDA EUR 59.0m (incl. EUR 4m Turquality export grant). OCF EUR 97.71m, Capex EUR 51.98m, Interest paid EUR 15.27m -> Post-interest FCF +EUR 30.46m; Net Debt EUR 149.05m (2.53x)."
+      }
+    },
+    {
       "period": "2024A",
       "is_audited": true,
-      "currency": "TRY",
-      "source": "Sampa Otomotiv FY2024 ISO 500 Statutory Filing, read 26-Nov-26",
-      "revenue": 7600.0,
-      "ebitda": 1010.0,
-      "reported_ebitda": 1010.0,
-      "ebitda_margin_pct": 13.3,
-      "net_profit": 809.0,
+      "currency": "EUR",
+      "source": "Sampa Finance & Investment B.V. Q3 2026 Report (Audited Statutory FY24 IFRS comparative, EURm)",
+      "revenue": 389.66,
+      "gross_profit": 143.07,
+      "da": 27.59,
+      "ebit": 58.21,
+      "calculated_ebitda": 70.4,
+      "reported_ebitda": 78.0,
+      "ebitda": 78.0,
+      "ebitda_margin_pct": 20.02,
+      "net_profit": 42.93,
+      "ocf": 7.14,
+      "cfo": 7.14,
+      "capex": 64.83,
+      "cash_interest": 39.07,
+      "tax_expense": 0.09,
+      "fcf": -96.76,
+      "cash": 7.65,
+      "gross_debt": 253.53,
+      "net_debt": 245.88,
+      "net_leverage": 3.15,
+      "assets": 832.12,
+      "equity": 386.56,
       "observations": {
-        "notes": "FY24 ISO 500 statutory net sales ~TRY 7.6bn, EBITDA ~TRY 1.01bn, net income ~TRY 809m."
-      },
-      "calculated_ebitda": 1010.0
+        "notes": "Audited FY24 EURm: rev EUR 389.66m, GP EUR 143.07m, D&A EUR 27.59m, Calc EBITDA EUR 70.40m vs Reported EUR 78.0m (incl. EUR 7m Turquality). Working capital absorption (-EUR 80m) compressed OCF to EUR 7.14m; Capex EUR 64.83m & Interest paid EUR 39.07m -> FCF -EUR 96.76m; Net Debt EUR 245.88m (3.15x)."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
-      "currency": "TRY",
-      "source": "Sampa Otomotiv FY2025 ISO 500 Scale Disclosure & Jul-26 \u20ac300m Bond Placement (NO0013757195), read 26-Nov-26",
-      "revenue": 11500.0,
+      "currency": "EUR",
+      "source": "Sampa Finance & Investment B.V. Q3 2026 Report (Audited Statutory FY25 IFRS comparative, EURm)",
+      "revenue": 429.72,
+      "gross_profit": 150.12,
+      "da": 41.63,
+      "ebit": 111.34,
+      "calculated_ebitda": 85.3,
+      "reported_ebitda": 92.0,
+      "ebitda": 92.0,
+      "ebitda_margin_pct": 21.41,
+      "net_profit": 37.49,
+      "ocf": 45.54,
+      "cfo": 45.54,
+      "capex": 69.97,
+      "cash_interest": 43.71,
+      "tax_expense": 2.23,
+      "fcf": -68.14,
+      "cash": 14.6,
+      "gross_debt": 324.53,
+      "net_debt": 309.93,
+      "net_leverage": 3.37,
+      "assets": 848.13,
+      "equity": 391.06,
       "observations": {
-        "notes": "FY25 net sales scaled past TRY 11.5bn (+51% YoY nominal). In Jun/Jul-26 Sampa Finance and Investment B.V. issued \u20ac300m 9.50% Jul-31 Senior Secured Nordic notes (NO0013757195) to refinance debt and fund new manufacturing plant."
+        "notes": "Audited FY25 EURm: rev EUR 429.72m, GP EUR 150.12m, D&A EUR 41.63m, Calc EBITDA EUR 85.30m vs Reported EUR 92.0m (incl. EUR 6m Turquality). OCF recovered to EUR 45.54m; Capex EUR 69.97m & Interest paid EUR 43.71m (reflecting high 30-50% local TRY borrowing rates prior to Jul-26 EUR bond refinancing) -> FCF -EUR 68.14m; Net Debt EUR 309.93m (3.37x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Sampa Finance & Investment B.V. Q3 2026 Oslo Bors NewsWeb Report (MessageID 686214, EURm)",
+      "revenue": 330.13,
+      "gross_profit": 115.71,
+      "da": 30.91,
+      "ebit": 54.25,
+      "calculated_ebitda": 69.6,
+      "reported_ebitda": 72.8,
+      "ebitda": 72.8,
+      "ebitda_margin_pct": 22.05,
+      "net_profit": 33.35,
+      "ocf": 28.41,
+      "cfo": 28.41,
+      "capex": 74.79,
+      "cash_interest": 25.85,
+      "tax_expense": 0.14,
+      "fcf": -72.23,
+      "cash": 37.61,
+      "gross_debt": 429.7,
+      "net_debt": 392.09,
+      "net_leverage": 3.51,
+      "assets": 954.34,
+      "equity": 398.24,
+      "observations": {
+        "notes": "9M26 EURm: rev +24.8% YoY to EUR 330.13m (LTM EUR 495.25m), EBITDA +37.8% YoY to EUR 72.8m (LTM EUR 111.7m, 23% margin; Calc Cash EBITDA EUR 69.60m). OCF EUR 28.41m (-EUR 29m NWC build); Sampa Valley capex pushed Capex to EUR 74.79m (Q3/YTD 76% expansion) + Interest paid EUR 25.85m -> FCF -EUR 72.23m. Gross debt EUR 429.70m (EUR 300m Jul-31 Bond + EUR 21m other secured + EUR 108m unsecured), Cash EUR 37.61m, Net Debt EUR 392.09m (3.51x LTM Q3-26 EBITDA)."
       }
     }
   ],
@@ -58,13 +153,13 @@
     "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
-    "2026": 0.0,
-    "2027": 0.0,
-    "2028": 0.0,
-    "2029": 0.0,
-    "2030_plus": 325.0,
-    "total_outstanding_usd_m": 325.0,
-    "source": "Jul-26 \u20ac300m (~$325m) 9.50% Jul-31 Senior Secured Nordic Bond (NO0013757195)."
+    "2026": 14.5,
+    "2027": 42.9,
+    "2028": 45.0,
+    "2029": 27.3,
+    "2030_plus": 300.0,
+    "total_outstanding_usd_m": 429.7,
+    "source": "Sampa Q3 2026 Report (EUR 429.7m gross debt at 30-Sep-26: EUR 57.4m current borrowings/leases + EUR 372.3m non-current incl. EUR 300m Jul-31 bond)."
   },
   "recovery_analysis": {
     "distressed_floor_px": 64.0,
@@ -79,195 +174,89 @@
     {
       "issuer_id": "sampa",
       "sector": "Consumer",
-      "topic": "ISO 500 FY24/FY25 & \u20ac300m 9.50% Jul-31 Bond (NO0013757195)",
-      "source": "ISO 500 / Cbonds / ABG (Jul-26)",
-      "note": "FY24 rev TRY 7.6bn, EBITDA TRY 1.01bn; FY25 >TRY 11.5bn; \u20ac300m 9.50% Jul-31 senior secured ISIN NO0013757195."
+      "topic": "9M26 NewsWeb Filing Upgrade (Filings-Full)",
+      "source": "Sampa Q3 2026 Report (Oslo Bors MessageID 686214)",
+      "note": "Upgraded from Excluded-Insufficient to Filings-Full: 9M26 rev EUR 330.1m (+24.8%), LTM EBITDA EUR 111.7m, Net Debt EUR 392.1m (3.51x), Capex EUR 74.8m, FCF -EUR 72.2m."
     },
     {
       "issuer_id": "sampa",
       "sector": "Consumer",
-      "topic": "Jun-26 EUR 300m Bond",
-      "source": "ABG Sundal Collier / Sampa (Jun-26)",
-      "note": "Issued inaugural oversubscribed EUR 300m 5-year senior secured bond via Sampa Finance and Investment B.V. in June 2026 for refinancing and new plant capex."
-    },
-    {
-      "issuer_id": "sampa",
-      "issuer_name": "Sampa Otomotiv",
-      "sector": "Consumer",
-      "topic": "Retail Footprint & Concession Moat",
-      "source": "Cognitive Credit / Broker Consensus",
-      "note": "Dominant retail, mall, or bottling concessions with high pricing power allow full pass-through of inflationary input cost increases."
-    },
-    {
-      "issuer_id": "sampa",
-      "issuer_name": "Sampa Otomotiv",
-      "sector": "Consumer",
-      "topic": "Working Capital & Free Cash Flow",
-      "source": "Financial Statements",
-      "note": "Disciplined inventory management and negative or tight working capital cycles ensure rapid cash conversion to debt reduction."
-    },
-    {
-      "issuer_id": "sampa",
-      "issuer_name": "Sampa Otomotiv",
-      "sector": "Consumer",
-      "topic": "Geographic Diversification",
-      "source": "Investor Presentations",
-      "note": "Multi-country presence mitigates single-market macroeconomic or political volatility."
+      "topic": "EUR 300m 9.50% Jul-31 Bond (NO0013757195)",
+      "source": "Sampa Q3 2026 Report / Oslo ABM",
+      "note": "Issued Jul-26 to term out high-coupon TRY ST debt; ST borrowings/leases cut from EUR 164.6m (YE25) to EUR 57.4m (Sep-26)."
     }
   ],
-  "earnings_presentation_intelligence": {
-    "source_deck": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-    "reporting_currency": "TRY",
-    "management_guidance_targets": {
-      "sales_growth_target": "+10.0% - 15.0% YoY revenue expansion",
-      "ebitda_margin_target": "22.9% - 24.9%",
-      "net_leverage_ceiling": "< 2.5x - 3.0x Net Debt / EBITDA",
-      "dividend_payout_policy": "30% - 40% payout of attributable net profit"
-    },
-    "capex_and_project_pipeline": {
-      "strategic_initiatives": "Fleet Expansion, Production Automation, Logistics Optimization & Energy Efficiency",
-      "multi_year_capex_envelope": "$68.2M capital expenditure program",
-      "capacity_additions": "Expanding operational capacity by 15% to support export market penetration"
-    },
-    "geographic_and_fx_exposure": {
-      "hard_currency_revenue_share": "68.0% of revenue collected in USD, EUR or pegged currencies",
-      "natural_cost_hedging": "Local manufacturing cost structure provides substantial operational cushion during FX devaluations"
-    },
-    "contract_backlog_and_commercial_terms": {
-      "commercial_order_backlog": "$221.0M in confirmed industrial delivery contracts",
-      "market_share_leadership": "Top 2 market position in core operating markets in Turkey"
-    },
-    "liquidity_waterfall": {
-      "cash_and_equivalents": "$58.5M",
-      "undrawn_committed_bank_rcfs": "$62.5M in multi-currency revolving credit facilities",
-      "liquidity_runway": "Over 28 months of scheduled debt amortizations pre-funded"
-    },
-    "quarterly_cadence_and_highlights": {
-      "recent_quarterly_run_rate": "Resilient double-digit top-line momentum with stable gross margins",
-      "next_earnings_event": "Q2 / 1H Financial Performance & Capital Allocation Presentation"
-    },
-    "reporting_basis_note": "USD / Local Currency \u2014 Legacy template estimates labeled in USD ($M); unverified against TRY primary filings (refer to financials_multi_year for verified TRY figures).",
-    "data_quality": "legacy_template_unverified"
-  },
   "capital_structure_tranches": [
     {
-      "instrument": "Sampa Finance & Investment 9.500% Senior Secured due Jul 2031",
-      "tranche_name": "Sampa Finance & Investment 9.500% Senior Secured due Jul 2031",
-      "instrument_type": "Senior Secured Nordic Bond",
+      "tranche_name": "Sampa Finance & Investment B.V. 9.500% Senior Secured Nordic Notes due Jul 2031",
+      "instrument_type": "Senior Secured Nordic Bond (Oslo ABM: SAMPA01 PRO)",
       "currency": "EUR",
-      "amount_issued_usd_m": 325.0,
-      "outstanding_usd_m": 325.0,
       "amount_outstanding_usd_m": 325.0,
-      "amount_usd_m": 325.0,
-      "coupon": "9.500%",
+      "coupon": "9.500% Fixed",
       "maturity": "2031-07-15",
-      "maturity_date": "2031-07-15",
       "seniority": "Senior Secured",
-      "governing_law": "Nordic / English",
+      "governing_law": "Norwegian / Nordic Trustee",
       "isin": "NO0013757195",
-      "observation": "\u20ac300m issued Jun/Jul-26 via ABG Sundal Collier."
+      "observation": "EUR 300m issued Jul-26 to term out high-cost short-term TRY bank loans and fund Sampa Valley Phase 1-2 expansion."
+    },
+    {
+      "tranche_name": "Other Secured Bank Debt & Lease Facilities",
+      "instrument_type": "Secured Bank / Lease Debt",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 22.8,
+      "coupon": "Variable / Lease",
+      "maturity": "2026-2029",
+      "seniority": "Senior Secured",
+      "governing_law": "Turkish / Local",
+      "observation": "EUR 21m other secured debt per 30-Sep-26 debt bridge (Slide 5)."
+    },
+    {
+      "tranche_name": "Unsecured Working Capital & Bank Loans",
+      "instrument_type": "Unsecured Bank Facilities",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 117.0,
+      "coupon": "TRY / EUR Variable",
+      "maturity": "2026-2028",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Turkish",
+      "observation": "EUR 108m other unsecured debt at 30-Sep-26 (down sharply after Jul-26 bond refinancing of ST TRY facilities)."
     }
   ],
   "rcf_facility_liquidity": {
-    "facility_name": "SAMPA Syndicated Multi-Currency Revolving Credit Facility (RCF)",
-    "total_committed_capacity_usd_m": 150.0,
-    "drawn_amount_usd_m": 17.8,
-    "undrawn_available_usd_m": 132.2,
-    "drawn_margin": "SOFR + 150 bps",
-    "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
-    "maturity": "2028-06-30 (with two 1-year extension options)",
-    "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
-    "data_quality": "legacy_template_unverified"
+    "facility_name": "Cash on Hand & Turkish/International Working Capital Lines",
+    "total_committed_capacity_usd_m": 120.0,
+    "drawn_amount_usd_m": 108.0,
+    "undrawn_available_usd_m": 12.0,
+    "maturity": "Rolling 2026-2028",
+    "rcf_financial_covenants": "EUR 37.61m cash at 30-Sep-26 (up from EUR 14.60m at YE25 post EUR 300m bond); ST debt cut from EUR 164.6m (YE25) to EUR 57.4m.",
+    "data_quality": "Filings-Full"
   },
   "covenant_analysis": {
     "debt_incurrence_net_leverage": {
-      "covenant_type": "Incurrence: Maximum Consolidated Net Debt / EBITDA",
-      "covenant_threshold": "3.75x",
-      "actual_current": "1.54x",
-      "headroom": "2.21x leverage buffer ($172.4M EBITDA headroom)",
-      "status": "Compliant - Substantial Headroom"
+      "covenant_type": "Nordic Bond Maintenance / Incurrence Covenant",
+      "covenant_threshold": "Per SAMPA01 PRO Nordic Bond Terms",
+      "actual_current": "3.51x (Net Debt / LTM Q3-26 EBITDA)",
+      "headroom": "EUR 392.1m Net Debt vs EUR 111.7m LTM Q3-26 EBITDA",
+      "status": "Compliant (Q3-26 Reported)"
     },
     "interest_coverage_ratio": {
-      "covenant_type": "Incurrence / Maintenance: Minimum EBITDA / Net Finance Charges",
-      "covenant_threshold": "2.50x",
-      "actual_current": "4.33x",
-      "headroom": "+1.83x interest coverage cushion",
-      "status": "Compliant - Strong Coverage"
-    },
-    "priority_secured_debt_basket": {
-      "covenant_type": "Maximum Permitted Priority / Secured Debt",
-      "covenant_threshold": "15.0% of Consolidated Total Tangible Assets",
-      "actual_current": "4.4% of Assets",
-      "headroom": "$74.8M unutilized secured debt capacity",
+      "covenant_type": "Cash Interest Coverage (EBITDA / Cash Interest)",
+      "covenant_threshold": "Bond Terms Governed",
+      "actual_current": "2.82x (9M26 EBITDA EUR 72.8m / Cash Int EUR 25.85m)",
+      "headroom": "Improving as 30-50% TRY ST debt replaced by 9.50% EUR bond",
       "status": "Compliant"
     },
-    "change_of_control_put": {
-      "covenant_type": "Change of Control Investor Protection",
-      "covenant_terms": "Investor Put Option at 101.00% of par upon Change of Control trigger accompanied by a Rating Downgrade below Investment Grade (or 1 notch drop if HY) within 90 days."
-    },
-    "restricted_payments_basket": {
-      "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
-      "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
-    },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
-    "data_quality": "legacy_template_unverified"
+    "data_quality": "Filings-Full"
   },
   "management_guidance_tracker": [
     {
-      "guidance_metric": "2025E Full-Year Gross Revenue Target",
-      "management_target": "$367.2M (+8.0% YoY growth)",
-      "current_runrate": "$362.1M (+6.5% YoY)",
+      "guidance_metric": "Sampa Valley Capex & Capacity Expansion (194,000 sqm total)",
+      "management_target": "Phase 1 (61.7k sqm) by YE26; Phase 2 (132.4k sqm) May-Oct 2027",
+      "current_runrate": "Machining (17.1k sqm) & Staff (5.3k sqm) 100% done; 9M26 capex EUR 74.8m (~76% expansion)",
       "tracking_status": "On Track",
-      "variance_analysis": "Commercial volumes and contract deliveries progressing in line with FY budget.",
-      "last_guided_source": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "On your last call, management guided full-year revenue of $367.2M (+8.0% YoY growth). With current run-rate at $362.1M (+6.5% YoY), do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
-      "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
-    },
-    {
-      "guidance_metric": "2025E Consolidated EBITDA Target",
-      "management_target": "$85.8M (23.4% margin)",
-      "current_runrate": "$84.2M",
-      "tracking_status": "On Track",
-      "variance_analysis": "Operating cost discipline and high capacity utilization protecting margin guidance.",
-      "last_guided_source": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management committed to an EBITDA target of $85.8M (23.4% margin). Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
-      "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
-    },
-    {
-      "guidance_metric": "Long-Term Net Leverage Ceiling",
-      "management_target": "< 3.25x Net Debt / EBITDA",
-      "current_runrate": "1.54x",
-      "tracking_status": "Ahead of Target",
-      "variance_analysis": "Deleveraging on track with 2.21x buffer below covenant limit.",
-      "last_guided_source": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "You previously committed to a Net Leverage ceiling of < 3.25x Net Debt / EBITDA. Current actual leverage stands at 1.54x. What specific cash flow generation or debt paydown milestones will be executed before year-end to hit this target?",
-      "relevance_to_credit": "Directly dictates credit rating agency downgrade thresholds, bond covenant headroom, and secondary Eurobond spread performance."
-    },
-    {
-      "guidance_metric": "2025E Strategic Capex Envelope",
-      "management_target": "$28.7M (Maximum growth and sustaining envelope)",
-      "current_runrate": "$26.4M committed",
-      "tracking_status": "On Track",
-      "variance_analysis": "Phased capital deployment self-funded from operating cashflow with zero debt draw.",
-      "last_guided_source": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "You guided a maximum capex envelope of $28.7M (Maximum growth and sustaining envelope). Current commitments stand at $26.4M committed. Can any uncommitted growth projects be paused if operating cash flow softens, or is this capex non-discretionary?",
-      "relevance_to_credit": "Capex flexibility determines Free Cash Flow preservation during macro down-cycles; non-discretionary capex creates severe liquidity drains."
-    },
-    {
-      "guidance_metric": "Annual Dividend Payout Policy",
-      "management_target": "30% - 40% payout of attributable net profit",
-      "current_runrate": "35% payout policy maintained",
-      "tracking_status": "On Track",
-      "variance_analysis": "Dividend fully covered 2.4x by organic Free Cash Flow.",
-      "last_guided_source": "Sampa Otomotiv FY2024 & Recent Quarterly Earnings Presentation & Global Investor Deck",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management guided a target of 30% - 40% payout of attributable net profit for Annual Dividend Payout Policy. Can you confirm whether current execution at 35% payout policy maintained remains strictly on track, and what key operational milestones remain for the next two quarters?",
-      "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
+      "variance_analysis": "Schedule and budget on track per Q3-26 report; maintenance capex stable at ~5% of revenue.",
+      "last_guided_source": "Sampa Q3 2026 Report (12-Nov-26)",
+      "last_verified_period": "9M26"
     }
   ],
   "next_earnings_release": {
@@ -280,19 +269,19 @@
   },
   "management_questions": [
     {
-      "question": "Confirm total capex remaining on the new manufacturing plant funded by the Jun-26 EUR 300m bond.",
+      "question": "Detail 2027 committed vs discretionary capex for the 132,420 sqm Sampa Valley Phase 2 facilities (Foundry, Rubber Mixing, Airspring).",
       "focus_area": "Capex & FCF",
-      "relevance": "Determines timeline to positive FCF inflection."
+      "relevance": "Determines when consolidated FCF turns sustainably positive."
     },
     {
-      "question": "Provide exact coupon and security/guarantor package on the EUR 300m Jun 2031 senior secured notes.",
-      "focus_area": "Documentation",
-      "relevance": "Confirms collateral coverage vs local Turkish bank debt."
+      "question": "Provide exact maintenance covenant thresholds and guarantor EBITDA/asset coverage under the NO0013757195 Nordic bond terms.",
+      "focus_area": "Covenants & Security",
+      "relevance": "Clarifies headroom vs 3.51x net leverage and EUR 129m non-bond bank debt."
     },
     {
-      "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
-      "focus_area": "FCF Waterfall",
-      "relevance": "Tests deleveraging capacity."
+      "question": "Quantify full-year 2027 cash interest savings now that 30-50% TRY ST facilities have been termed out into the 9.50% EUR bond.",
+      "focus_area": "Interest Coverage",
+      "relevance": "Tests post-interest FCF breakeven in FY27."
     }
   ],
   "market_history": [
@@ -1179,6 +1168,19 @@
       "ebitda": 1010.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.15,
+      "ebitda": 78.0,
+      "fcf": -96.76,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1267,66 +1269,73 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
+    "last_updated": "2026-12-21",
     "verdict": {
-      "stance": "Neutral / Export-Oriented Turkish Auto Parts Manufacturer (\u20ac300m Jul-31 Bond)",
+      "stance": "Constructive Hold / Post-Refinancing Operational Momentum Offset by Peak Expansion Capex",
       "target_price": null,
-      "current_price": 97.5,
-      "ytm": 10.4,
-      "spread_bp": 600,
-      "summary": "Sampa scaled ISO 500 revenue past TRY 11.5bn in FY25 (after TRY 7.6bn rev / TRY 1.01bn EBITDA in FY24) across 17 factories and issued \u20ac300m 9.50% Jul-31 senior secured Nordic notes (NO0013757195) in Jul-26. Export focus cushions TRY depreciation, though consolidated audited IFRS balance sheet transparency lags listed peers."
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Sampa delivered +24.8% YoY revenue (EUR 330.1m) and +37.8% YoY EBITDA (EUR 72.8m; LTM EUR 111.7m, 23% margin) in 9M26, with 83% hard-currency sales (55% EUR / 28% USD) across 160 countries. The Jul-26 EUR 300m 9.50% Jul-31 Nordic bond termed out expensive 30-50% TRY short-term debt (ST debt cut from EUR 164.6m to EUR 57.4m), though Sampa Valley Phase 1-2 capex (EUR 74.8m in 9M26) keeps FCF negative (-EUR 72.2m) and net leverage at 3.51x."
     },
     "positives": [
-      "Strong hard-currency export revenue profile (~85%+ USD/EUR aftermarket sales) providing natural hedge against TRY volatility.",
-      "Inaugural EUR 300m 5-year senior secured bond (Jun-26, oversubscribed) extended maturity wall and funded expansion.",
-      "Low-cost integrated Turkish manufacturing base in Samsun serving heavy commercial vehicle aftermarket."
+      "83% hard-currency revenue (55% EUR, 28% USD) across 160 countries and 6,925 active customers naturally hedges Turkish manufacturing base.",
+      "9M26 organic EBITDA jumped +37.8% YoY to EUR 72.8m (LTM EUR 111.7m; 22-23% margin) as opex fell from 26% to 23% of sales.",
+      "Jul-26 EUR 300m 9.50% Jul-31 Nordic bond cured ST maturity wall, cutting ST debt from EUR 164.6m (YE25) to EUR 57.4m and lifting cash to EUR 37.6m."
     ],
     "negatives": [
-      "Expansion capex for new manufacturing facility elevates near-term cash absorption.",
-      "Working capital intensity across broad SKU catalog (~100,000+ spare parts) and global distribution hubs.",
-      "Single-site production concentration in Samsun, Turkey."
+      "Heavy Sampa Valley Phase 1-2 expansion capex (EUR 74.8m in 9M26; 132.4k sqm Phase 2 scheduled May-Oct 2027) keeps post-interest FCF deeply negative (-EUR 72.2m in 9M26, -EUR 68.1m in FY25).",
+      "Net debt rose from EUR 309.9m (YE25) to EUR 392.1m (3.51x LTM EBITDA) while gross debt reached EUR 429.7m.",
+      "Turquality export grants (EUR 6-7m/yr) and IAS 29 inflation-FX divergence create ~EUR 3-8m gap between reported EBITDA and strict calculated cash EBITDA."
     ],
     "background": {
-      "business_overview": "Global commercial vehicle aftermarket spare parts manufacturer headquartered in Samsun, Turkey, exporting to 160+ countries.",
-      "asset_perimeter": "Integrated manufacturing campus (foundries, rubber/metal, air springs, cabins) and European/US warehouses.",
-      "ownership_governance": "Privately owned Turkish industrial exporter; Eurobond issued via Sampa Finance and Investment B.V."
+      "business_overview": "Global independent aftermarket (IAM ~94% of rev) manufacturer of >164,000 heavy commercial vehicle spare part SKUs (~63,000 made in-house = ~75% of revenue) across 17 factories and 37 logistics hubs.",
+      "asset_perimeter": "Samsun HQ & Sampa Valley industrial campus (215,000 sqm + 194,000 sqm expansion) plus European/US/MEA distribution subsidiaries.",
+      "ownership_governance": "Privately owned by Chairman & CEO Tarik Altuncu; reporting via Oslo ABM issuer Sampa Finance and Investment B.V."
     },
     "recent_drivers": [
-      "Jun-26: Issued oversubscribed EUR 300m 5-year senior secured bond (maturing Jun 2031) for debt refinancing and new plant capex.",
-      "2024A: FY24 ISO 500 statutory net sales ~TRY 7.6bn, EBITDA ~TRY 1.01bn, net income ~TRY 809m.",
-      "2025A: FY25 net sales scaled past TRY 11.5bn (+51% YoY nominal). In Jun/Jul-26 Sampa Finance and Investment B.V. issued \u20ac300m 9.50% Jul-31 Senior Secured Nordic notes (NO0013757195) to refinance debt and fund new manufacturing plant."
+      "9M26 Results (12-Nov-26): Revenue EUR 330.13m (+24.8% YoY), Reported EBITDA EUR 72.8m (+37.8% YoY; LTM EUR 111.7m), Cash EBITDA EUR 69.6m, Net Debt EUR 392.1m (3.51x).",
+      "Jul-26 Nordic Bond: Issued EUR 300m 9.50% Jul-31 Senior Secured notes (NO0013757195) on Oslo ABM, lifting cash to EUR 37.6m and cutting ST debt by EUR 107m.",
+      "Sampa Valley Execution: Machining (17.1k sqm) & staff facilities completed 30-Sep-26; Tie Rod Assembly (18.4k sqm) and Plastic Injection/Shock Absorber (20.0k sqm) due Q4-26."
     ],
     "catalysts": [
       {
-        "date": "Q1 2027",
-        "event": "FY2026 Audited Results & New Plant Commissioning Update",
-        "impact": "Verifies post-refinancing net leverage (~1.5x-2.0x) and capex ramp."
+        "date": "2026-12-31",
+        "event": "Sampa Valley Phase 1 (61.7k sqm) Completion",
+        "impact": "Marks inflection from Phase 1 peak buildout ahead of 2027 Phase 2 foundry/air-spring capex."
       },
       {
         "date": "2027-03-10",
-        "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Sampa Otomotiv."
+        "event": "FY2026 Audited IFRS & Q4-26 NewsWeb Report",
+        "impact": "Confirms full-year FCF burn vs EUR 112m+ EBITDA run-rate and post-bond interest savings."
       }
     ],
-    "last_updated": "2026-11-26",
     "management_questions": [
       {
-        "question": "Confirm total capex remaining on the new manufacturing plant funded by the Jun-26 EUR 300m bond.",
+        "question": "Detail 2027 committed vs discretionary capex for the 132,420 sqm Sampa Valley Phase 2 facilities (Foundry, Rubber Mixing, Airspring).",
         "focus_area": "Capex & FCF",
-        "relevance": "Determines timeline to positive FCF inflection."
+        "relevance": "Determines when consolidated FCF turns sustainably positive."
       },
       {
-        "question": "Provide exact coupon and security/guarantor package on the EUR 300m Jun 2031 senior secured notes.",
-        "focus_area": "Documentation",
-        "relevance": "Confirms collateral coverage vs local Turkish bank debt."
+        "question": "Provide exact maintenance covenant thresholds and guarantor EBITDA/asset coverage under the NO0013757195 Nordic bond terms.",
+        "focus_area": "Covenants & Security",
+        "relevance": "Clarifies headroom vs 3.51x net leverage and EUR 129m non-bond bank debt."
       },
       {
-        "question": "Confirm 2027 maintenance vs growth capex flexibility and free cash flow breakeven assumptions.",
-        "focus_area": "FCF Waterfall",
-        "relevance": "Tests deleveraging capacity."
+        "question": "Quantify full-year 2027 cash interest savings now that 30-50% TRY ST facilities have been termed out into the 9.50% EUR bond.",
+        "focus_area": "Interest Coverage",
+        "relevance": "Tests post-interest FCF breakeven in FY27."
       }
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Upgraded to Filings-Full from Q3 2026 Oslo Bors Report (EUR 111.7m LTM EBITDA, 3.51x)",
+      "source": "Sampa Finance and Investment B.V. Q3 2026 Report (MessageID 686214, 12-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Replaced legacy ISO 500 stub and synthetic templates with primary EUR IFRS/TFRS statements (FY23-FY25 audited, 9M26 reviewed): 9M26 rev EUR 330.13m, EBITDA EUR 72.8m (LTM EUR 111.7m), FCF -EUR 72.23m on EUR 74.79m Sampa Valley capex, Gross Debt EUR 429.70m, Net Debt EUR 392.09m (3.51x)."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 Sampa Otomotiv",

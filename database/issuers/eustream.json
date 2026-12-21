@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "id": "eustream",
+    "name": "eustream, a.s.",
+    "ticker": "EUSTRE",
+    "country": "Slovakia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+    "tier": "Investment Grade",
+    "benchmark_bond": "EUSTRE 1.625% Jun 2027 (EUR 500m Senior Unsecured, XS2190979489)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Eustream_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eustream_Credit_Model.xlsx",
+    "last_updated": "2026-12-21",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "fcf_2024a": 303.34,
+    "net_leverage_2024a": 1.58,
+    "provenance": "Initiated 21-Dec-26 from Eustream Audited Annual Reports FY24, FY25, and FY26 (fiscal years ended 31 July 2024/2025/2026, eustream.sk); bond quotes await [BBG]",
+    "notion_id": "43d1d0ad-68c6-81e4-be6f-fd16e3d7b84d"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "eustream, a.s. Audited IFRS Annual Report FY2024-2025 (FY ended 31-Jul-24 comparative, EURm)",
+      "revenue": 379.69,
+      "ebit": 177.75,
+      "da": 138.36,
+      "calculated_ebitda": 316.11,
+      "reported_ebitda": 316.11,
+      "ebitda": 316.11,
+      "ebitda_margin_pct": 83.25,
+      "net_profit": 117.83,
+      "ocf": 307.6,
+      "cfo": 307.6,
+      "capex": 4.26,
+      "cash_interest": 26.19,
+      "tax_expense": 10.98,
+      "fcf": 303.34,
+      "cash": 533.99,
+      "gross_debt": 1033.47,
+      "net_debt": 499.48,
+      "net_leverage": 1.58,
+      "assets": 4712.7,
+      "equity": 2615.05,
+      "observations": {
+        "notes": "FY ended 31-Jul-24 audited IFRS (EURm): rev EUR 379.69m, EBIT EUR 177.75m, D&A EUR 138.36m, Calc EBITDA EUR 316.11m (83.3%), OCF EUR 307.60m (reported after EUR 26.19m interest & EUR 10.98m tax paid), Capex EUR 4.26m -> FCF EUR 303.34m. Cash EUR 533.99m vs Debt EUR 1,033.47m -> Net Debt EUR 499.48m (1.58x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "eustream, a.s. Audited IFRS Annual Report FY2024-2025 (FY ended 31-Jul-25, EURm)",
+      "revenue": 336.27,
+      "ebit": 137.33,
+      "da": 140.88,
+      "calculated_ebitda": 278.21,
+      "reported_ebitda": 278.21,
+      "ebitda": 278.21,
+      "ebitda_margin_pct": 82.73,
+      "net_profit": 47.73,
+      "ocf": 232.72,
+      "cfo": 232.72,
+      "capex": 2.81,
+      "cash_interest": 24.92,
+      "tax_expense": 75.41,
+      "fcf": 229.91,
+      "cash": 263.54,
+      "gross_debt": 522.59,
+      "net_debt": 259.05,
+      "net_leverage": 0.93,
+      "assets": 4268.3,
+      "equity": 2610.43,
+      "observations": {
+        "notes": "FY ended 31-Jul-25 audited IFRS (EURm): rev EUR 336.27m, EBIT EUR 137.33m, D&A EUR 140.88m, Calc EBITDA EUR 278.21m. Repaid EUR 492.7m Feb-25 bond from cash; OCF EUR 232.72m (net of EUR 24.92m interest & EUR 75.41m tax paid), Capex EUR 2.81m -> FCF EUR 229.91m. Net Debt halved to EUR 259.05m (0.93x)."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "eustream, a.s. Annual Report FY2025-2026 (FY ended 31-Jul-26, EURm)",
+      "revenue": 219.88,
+      "ebit": 36.66,
+      "da": null,
+      "calculated_ebitda": null,
+      "reported_ebitda": null,
+      "ebitda": null,
+      "ebitda_margin_pct": null,
+      "net_profit": 19.39,
+      "ocf": 89.86,
+      "cfo": 89.86,
+      "capex": 1.95,
+      "cash_interest": 8.67,
+      "tax_expense": 49.65,
+      "fcf": 87.91,
+      "cash": 332.93,
+      "gross_debt": 500.0,
+      "net_debt": 167.07,
+      "net_leverage": null,
+      "assets": 4195.33,
+      "equity": 2636.03,
+      "observations": {
+        "notes": "FY ended 31-Jul-26 (first full year post Jan-25 halt of Russian gas transit via Ukraine): rev EUR 219.88m, EBIT EUR 36.66m, NPAT EUR 19.39m. OCF EUR 89.86m (after EUR 8.67m interest & EUR 49.65m tax), minimal Capex EUR 1.95m -> FCF +EUR 87.91m. Repaid final EUR 23m EIB loan Sep-25, leaving solely EUR 500m 1.625% Jun-27 Eurobond against EUR 332.93m cash -> Net Debt EUR 167.07m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "eustream 1.625% Senior Unsecured Notes due June 2027",
+      "instrument_type": "Senior Unsecured Eurobond",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "1.625% Fixed",
+      "maturity": "2027-06-25",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS2190979489",
+      "observation": "Sole remaining debt instrument after Feb-25 EUR 500m bond and Sep-25 EUR 23m EIB loan repayments; 66.6% covered by EUR 332.9m cash on hand at 31-Jul-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 540.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 540.0,
+    "source": "eustream AR FY25-26: EUR 500m 1.625% bullet Eurobond due 25-Jun-2027 (XS2190979489)."
+  },
+  "covenant_analysis": {
+    "ig_documentation": {
+      "covenant_type": "Investment-Grade Negative Pledge & Cross-Default",
+      "covenant_threshold": "Standard IG EMTN Negative Pledge",
+      "actual_current": "EUR 167.1m Net Debt (66.6% cash-covered EUR 500m Jun-27 maturity)",
+      "headroom": "No financial maintenance covenants on XS2190979489",
+      "status": "Compliant (IG)"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash on Hand + SPP Infrastructure Cash Pool (SEVZ)",
+    "total_committed_capacity_usd_m": 360.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 360.0,
+    "maturity": "On-balance-sheet cash",
+    "rcf_financial_covenants": "EUR 332.93m cash at 31-Jul-26 + EUR 87.9m annual FCF easily self-funds or minimizes Jun-27 EUR 500m refinancing.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Slovak Republic Regulated Transmission TSO (51% State / 49% EPIF)",
+    "thesis": "Strategic Slovak gas TSO with EUR 332.9m cash against a single EUR 500m Jun-27 Eurobond (Net Debt EUR 167.1m), EUR 3.82bn regulated pipeline asset base, and minimal EUR 2m capex."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-21",
+    "verdict": {
+      "stance": "Overweight / Cash-Rich IG Utility (~67% Cash-Covered Jun-27 Maturity)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Following the Jan-25 cessation of Russian gas transit via Ukraine, Eustream's FY26 (ended 31-Jul-26) revenue reset to EUR 219.9m (vs EUR 336.3m FY25), yet ultra-low capex (EUR 1.95m) generated +EUR 87.9m positive FCF and lifted cash to EUR 332.9m. After repaying EUR 500m bonds (Feb-25) and the EUR 23m EIB loan (Sep-25), only the EUR 500m 1.625% Jun-27 Eurobond remains (Net Debt EUR 167.1m)."
+    },
+    "positives": [
+      "66.6% cash coverage of sole debt maturity: EUR 332.93m cash at 31-Jul-26 vs EUR 500m Jun-27 Eurobond (`XS2190979489`), leaving Net Debt at just EUR 167.1m.",
+      "Ultra-low sustaining capex (EUR 1.95m in FY26, EUR 2.81m in FY25) generates strong positive FCF (+EUR 87.9m in FY26) even after Ukraine transit halt.",
+      "51% indirect Slovak Republic ownership (via SPP) alongside 49% EP Infrastructure (`epif`) with EUR 2.64bn equity (63% equity/assets)."
+    ],
+    "negatives": [
+      "Revenue structurally stepped down -34.6% YoY in FY26 (EUR 336.3m -> EUR 219.9m) after zero Russian transit via Ukraine from Jan-25.",
+      "Heavy ~EUR 140m annual depreciation leaves FY26 EBIT thin at EUR 36.7m, raising sensitivity to RONI domestic tariff resets.",
+      "Single EUR 500m Jun-27 refinancing decision (`XS2190979489`) requires either partial cash paydown or higher-coupon refi."
+    ],
+    "background": {
+      "business_overview": "Monopoly Slovak high-pressure natural gas transmission system operator (TSO) interconnecting Ukraine, Czechia, Austria, Hungary, and Poland.",
+      "asset_perimeter": "EUR 3.82bn regulated pipeline network and compressor stations in Slovakia.",
+      "ownership_governance": "100% owned by SPP Infrastructure (51% Slovak Republic via SPP / 49% EP Infrastructure [EPIF])."
+    },
+    "recent_drivers": [
+      "FY26 Audited AR (ended 31-Jul-26): Revenue EUR 219.88m, EBIT EUR 36.66m, NPAT EUR 19.39m, OCF EUR 89.86m, Capex EUR 1.95m, FCF +EUR 87.91m.",
+      "Deleveraging Milestone: Repaid EUR 492.7m bond Feb-25 and EUR 23m EIB loan Sep-25, lifting cash to EUR 332.93m vs EUR 500m debt (Net Debt EUR 167.07m).",
+      "Post-Transit Business Mix: ~70-75% of revenue/EBITDA now anchored by regulated domestic Slovak capacity and reverse-flow interconnectors."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-06-25",
+        "event": "EUR 500m 1.625% Eurobond Maturity (XS2190979489)",
+        "impact": "Expected mix of EUR 333m+ cash sweep and small new bond/bank refi."
+      },
+      {
+        "date": "2027-10-31",
+        "event": "FY2027 Annual Report (Year Ended 31-Jul-27)",
+        "impact": "Confirms post-June-2027 debt-free or ultra-low-debt capital structure."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Confirm the funding split between existing EUR 333m+ cash, FY27 FCF, and new debt for the 25-Jun-2027 EUR 500m maturity.",
+        "focus_area": "Refinancing",
+        "relevance": "Confirms minimal refinancing risk."
+      },
+      {
+        "question": "Detail RONI regulated tariff adjustments and dividend policy to SPP Infrastructure post-2027.",
+        "focus_area": "Dividends & Regulation",
+        "relevance": "Determines cash retention ahead of maturity."
+      },
+      {
+        "question": "Assess reverse-flow Poland/Hungary/Ukraine booking volumes for winter 2026/27.",
+        "focus_area": "Revenue Floor",
+        "relevance": "Tests upside above EUR 220m FY26 revenue base."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Ukraine Transit Cash Flow & Net Debt Floor",
+      "management_target": "Self-fund capex and reduce net debt below EUR 200m ahead of Jun-27 bond",
+      "current_runrate": "FY26 FCF +EUR 87.9m; Cash EUR 332.9m vs EUR 500m Debt (Net Debt EUR 167.1m)",
+      "tracking_status": "Ahead of Target",
+      "variance_analysis": "Cash accumulation and EIB loan prepayment exceeded expectations.",
+      "last_guided_source": "eustream AR FY25-26",
+      "last_verified_period": "2026A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-10-31",
+    "period": "FY 2027 Audited (31-Jul-27)",
+    "source": "eustream Annual Report Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "Confirm the funding split between existing EUR 333m+ cash, FY27 FCF, and new debt for the 25-Jun-2027 EUR 500m maturity.",
+      "focus_area": "Refinancing",
+      "relevance": "Confirms minimal refinancing risk."
+    },
+    {
+      "question": "Detail RONI regulated tariff adjustments and dividend policy to SPP Infrastructure post-2027.",
+      "focus_area": "Dividends & Regulation",
+      "relevance": "Determines cash retention ahead of maturity."
+    },
+    {
+      "question": "Assess reverse-flow Poland/Hungary/Ukraine booking volumes for winter 2026/27.",
+      "focus_area": "Revenue Floor",
+      "relevance": "Tests upside above EUR 220m FY26 revenue base."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "eustream",
+      "sector": "Utilities",
+      "topic": "Initiation — FY24-FY26 Audited AR & Jun-27 Cash Cover",
+      "source": "eustream AR FY24-25 & FY25-26 (eustream.sk)",
+      "note": "FY26 rev EUR 219.9m, FCF +EUR 87.9m, Cash EUR 332.9m vs single EUR 500m Jun-27 bond (XS2190979489) -> Net Debt EUR 167.1m."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Initiation — Audited FY24-FY26 Eustream Credit Profile",
+      "source": "eustream Annual Reports FY24-25 & FY25-26",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated from audited IFRS statements (FY ended 31-Jul): FY26 rev EUR 219.9m, OCF EUR 89.9m, Capex EUR 2.0m, FCF +EUR 87.9m; cash EUR 332.9m covers 66.6% of EUR 500m Jun-27 Eurobond (Net Debt EUR 167.1m)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.58,
+      "ebitda": 316.11,
+      "fcf": 303.34,
+      "guidance_status": "Ahead of Target"
+    }
+  ]
+}

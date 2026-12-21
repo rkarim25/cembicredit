@@ -4,7 +4,7 @@ _Page created 15-Dec-26 from `database/issuers/cec_bank.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ Stable (Fitch, 2026 upgrade from BB).
 

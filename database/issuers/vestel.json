@@ -7,7 +7,7 @@
     "region": "Turkey",
     "sector": "Consumer",
     "type": "corp",
-    "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+    "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
     "tier": "Distressed",
     "benchmark_bond": "VESTEL 4.000% May 2035 ($447.57m) & 6.000% May 2032 ($40.1m) ex-XS2820954434",
     "price": null,
@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Vestel_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vestel_Credit_Model.xlsx",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "Initiated 20-Dec-26 from Vestel CMB IAS 29 Consolidated FS (FY24, FY25, 9M26), 3Q26 IR Presentation, 14-Dec-26 DDE settlement & early Dec-26 EUR 184m TOGG sale disclosures; bond quotes await [BBG]",
@@ -214,7 +214,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-21",
     "verdict": {
       "stance": "Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)",
       "target_price": null,
@@ -238,6 +238,7 @@
       "ownership": "Controlled by Zorlu Holding (~53%), whose broader group leverage drove dual liability-management exercises in Q4-26."
     },
     "recent_drivers": [
+      "18-19 Dec-26 Fitch Upgrade ('C' -> 'CCC'): Fitch upgraded Vestel LT LC/FC IDRs from 'C' to 'CCC' following 14-Dec-26 completion of its $500m Eurobond DDE into 4% 2035 ($447.57m) and 6% 2032 ($40.1m) notes.",
       "14-Dec-26: Settled DDE of $500m 9.75% 2029 notes into $447.57m 4% May-2035 (par, 1% amort from 2029) and $40.1m 6% May-2032 (45% haircut); both allow PIK through Nov-2028.",
       "Early Dec-26: Divested 23% stake in EV maker TOGG to TVF for EUR 184m cash to clear overdue bank debt.",
       "9M26 CMB FS: Revenue TL 74.4bn (-47% YoY), core EBITDA TL -1.94bn (3Q26 +3.6% margin inflection), net debt TL 127.9bn."
@@ -274,6 +275,13 @@
   },
   "annotations": [
     {
+      "issuer_id": "vestel",
+      "sector": "Consumer",
+      "topic": "18-19 Dec-26 Fitch Upgrade to 'CCC' Post-DDE",
+      "source": "Fitch Ratings / Bloomberg HT (18-19 Dec-26)",
+      "note": "Fitch upgraded LT LC/FC IDRs from 'C' to 'CCC' after 14-Dec-26 consensual $500m Eurobond exchange closed."
+    },
+    {
       "period": "Dec-26 / 9M26",
       "metric": "14-Dec-26 DDE Settlement & EUR 184m TOGG Sale",
       "value": "Exchanged 9.75% 2029s -> $447.57m 4% 2035 + $40.1m 6% 2032; TOGG sold for EUR 184m; 9M26 Net Debt TL 127.9bn",
@@ -282,8 +290,15 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-21",
+      "title": "Dec-26 Rating Action \u2014 Fitch Upgraded Vestel 'C' to 'CCC'",
+      "source": "Fitch Ratings / Bloomberg HT (18-19 Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Fitch upgraded Vestel Elektronik LT IDRs from 'C' to 'CCC' following 14-Dec-26 DDE completion."
+    },
+    {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — 14-Dec-26 DDE Settlement, EUR 184m TOGG Sale & FY24-9M26 CMB Filings",
+      "title": "Coverage Initiation \u2014 14-Dec-26 DDE Settlement, EUR 184m TOGG Sale & FY24-9M26 CMB Filings",
       "source": "Vestel CMB IAS 29 FS (FY24, FY25, 9M26) & Dec-26 Market Notices",
       "status": "Distressed Restructuring / Verified Intake",
       "summary": "Initiated full multi-currency TRY CMB model (FY24 rev TL 186.8bn / FCF TL -13.8bn; FY25 rev TL 138.2bn / FCF TL +1.5bn; 9M26 rev TL 74.4bn / FCF TL -33.2bn / net debt TL 127.9bn). Integrated 14-Dec-26 Eurobond DDE ($447.57m 4% May-2035 & $40.1m 6% May-2032 with PIK to Nov-2028) and early Dec-26 EUR 184m TOGG sale to TVF."
@@ -295,6 +310,19 @@
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
       "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 61.42,
+      "ebitda": 1254.5,
+      "fcf": -13774.6,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
       "price": null,
       "ytm": null,
       "spread_bp": null,

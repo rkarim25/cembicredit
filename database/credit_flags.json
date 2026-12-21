@@ -1,10 +1,10 @@
 {
-  "generated_at": "20-Dec-26",
+  "generated_at": "21-Dec-26",
   "summary": {
-    "improving": 174,
-    "deteriorating": 80,
-    "watch": 28,
-    "total_flagged": 282
+    "improving": 177,
+    "deteriorating": 81,
+    "watch": 30,
+    "total_flagged": 288
   },
   "issuers": {
     "zorlu": {
@@ -536,11 +536,11 @@
       "sector": "Consumer",
       "region": "Turkey",
       "country": "Turkey",
-      "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-814d-b71f-e463c28d6190",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -100,
@@ -552,10 +552,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+          "metric_value": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
-          "explanation": "Issuer carries distressed/default rating (CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Issuer carries distressed/default rating (CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "lev_elevated_stress",
@@ -590,7 +590,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-20)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)) due to fundamental or liquidity headwinds."
         }
       ]
@@ -606,7 +606,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81e7-a33f-c5b557f00631",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 85,
@@ -1232,7 +1232,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1244,7 +1244,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1720,6 +1720,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-27)",
           "explanation": "Endeavour Mining swung into a $263m net cash position by Q326 ($849m cash vs $586m gross debt) after generating $1.16bn FY25 FCF and $2.25bn 9M26 YTD Adjusted EBITDA (+38% YoY). First-quartile gold mines in Côte d'Ivoire, Senegal, and Burkina Faso deliver mass"
+        }
+      ]
+    },
+    "mondi": {
+      "id": "mondi",
+      "name": "Mondi plc",
+      "ticker": "MONDI",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -55,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 132.0,
+          "period": "H126",
+          "source": "Mondi H1 2026 Note 9: EUR 2,793m total borrowings at 30-Jun-26 (Apr-26 bond repaid; next Eurobond maturity Apr-28 EUR 750m).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 289.0m versus USD 157.0m cash at H126, leaving a USD 132.0m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.95,
+          "period": "2025A",
+          "source": "Mondi plc FY2025 Full Year Results & H1 2026 IAS 34 BS Comparative (EURm)",
+          "explanation": "Net leverage expanded by +0.95x from 1.65x (2024A) to 2.60x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "H126",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (Baa1 Negative (Moody's) / BBB Stable (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -2370,7 +2424,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81ac-97bb-f928e4a1e9c6",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 40,
@@ -2410,6 +2464,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-20)",
           "explanation": "AB Artea Bankas (formerly Siauliu Bankas) is Lithuania's largest domestic-capital bank with EUR 6.48bn 9M26 assets, 16.77% CET1, and 20.98% CAR, carrying a Positive Outlook from Moody's on its Baa1 Senior Preferred rating (EUR 300m 4.597% Jun-2030, XS302521310"
+        }
+      ]
+    },
+    "bank_of_cyprus": {
+      "id": "bank_of_cyprus",
+      "name": "Bank of Cyprus Holdings plc",
+      "ticker": "BOCH",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Cyprus",
+      "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 20.6,
+          "period": "9M26",
+          "source": "Bank of Cyprus Holdings plc 9M 2026 Results Press Release (05-Nov-26, EURm)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 20.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-21)",
+          "explanation": "Cyprus' largest bank holds EUR 23.48bn predominantly retail deposits (49% net LDR, >300% LCR) and slashed NPEs to 1.0% (144% coverage), generating EUR 383m 9M26 NPAT (18.9% ROTE) and 341 bps organic capital generation. With 20.6% CET1, 25.2% CAR, and 33.7% MRE"
         }
       ]
     },
@@ -2563,6 +2671,60 @@
         }
       ]
     },
+    "implats": {
+      "id": "implats",
+      "name": "Impala Platinum Holdings (Implats)",
+      "ticker": "IMP",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB / Ba2 (Implied, Net Cash)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81c8-9121-e3d81ebf059b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 22000.0,
+          "period": "2026A",
+          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
+          "explanation": "Generated ZAR 22,000.0m of positive free cash flow in 2026A (50% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.5,
+          "period": "2026A",
+          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
+          "explanation": "Conservative 2026A net leverage of -0.50x (net cash ZAR 22,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2026A",
+          "source": "Desk Credit View (2026-12-21)",
+          "explanation": "Implats staged a massive FY26 (Jun-26) rebound as PGM basket recovery and Royal Bafokeng integration lifted revenue 58% to ZAR 135.1bn and quadrupled EBITDA to ZAR 43.6bn, building ZAR 22.0bn in adjusted net cash against restrained ZAR 7.2bn capex."
+        }
+      ]
+    },
     "kuveyt_turk": {
       "id": "kuveyt_turk",
       "name": "Kuveyt Türk Katılım Bankası A.Ş.",
@@ -2628,7 +2790,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81eb-8587-d729c32d664f",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 40,
@@ -2996,7 +3158,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -3796,6 +3958,72 @@
           "period": "2025A",
           "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    "ggu": {
+      "id": "ggu",
+      "name": "Georgia Global Utilities JSC (GWP)",
+      "ticker": "GEOGLB",
+      "sector": "Utilities",
+      "region": "CIS / Caucasus",
+      "country": "Georgia",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.45,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "Net leverage improved by 0.45x from 3.16x (2024A) to 2.71x (2025A) in GEL reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 6.3,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "EBITDA margin expanded by +6.3pp from 63.2% (2024A) to 69.5% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (BB- Stable (Fitch) / BB- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (GEL M)",
+          "metric_value": -16.1,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "Reported 2025A free cash flow was -GEL 16.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -5004,7 +5232,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81d2-a6fa-c875c0aae649",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -5419,48 +5647,6 @@
         }
       ]
     },
-    "implats": {
-      "id": "implats",
-      "name": "Impala Platinum Holdings (Implats)",
-      "ticker": "IMP",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB / Ba2 (Implied, Net Cash)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81c8-9121-e3d81ebf059b",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": -0.5,
-          "period": "2026A",
-          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
-          "explanation": "Conservative 2026A net leverage of -0.50x (net cash ZAR 22,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "2026A",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "Implats staged a massive FY26 (Jun-26) rebound as PGM basket recovery and Royal Bafokeng integration lifted revenue 58% to ZAR 135.1bn and quadrupled EBITDA to ZAR 43.6bn, building ZAR 22.0bn in adjusted net cash against restrained ZAR 7.2bn capex."
-        }
-      ]
-    },
     "kazatomprom": {
       "id": "kazatomprom",
       "name": "NAC Kazatomprom JSC",
@@ -5826,7 +6012,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81a7-97ff-c1ac2d235744",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -5938,6 +6124,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "RAKBANK (AED 105bn+ assets, 52.8% Government of Ras Al Khaimah owned) delivered AED 2.5bn 9M26 PAT (+21.3% YoY) alongside an 18.4% CAR. Reopened Middle East FIG bond supply on 30-Jun-26 with a $600m 5Y senior bond, complementing its $600m Jul-29 senior (XS2765"
+        }
+      ]
+    },
+    "sampa": {
+      "id": "sampa",
+      "name": "Sampa Otomotiv Sanayi ve Ticaret A.S.",
+      "ticker": "SAMPA",
+      "sector": "Consumer",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "3df1d0ad68c681f7b42fd45e6b8cf51e",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -68.1,
+          "period": "2025A",
+          "source": "Sampa Finance & Investment B.V. Q3 2026 Report (Audited Statutory FY25 IFRS comparative, EURm)",
+          "explanation": "Reported 2025A free cash flow was -EUR 68.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -6535,6 +6751,60 @@
         }
       ]
     },
+    "lhv_group": {
+      "id": "lhv_group",
+      "name": "AS LHV Group",
+      "ticker": "LHVGRP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 20,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.28,
+          "period": "9M26",
+          "source": "AS LHV Group 2026 Q3 Interim Report (30-Sep-26, EURm)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.28% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -1.76,
+          "period": "9M26",
+          "source": "AS LHV Group 2026 Q3 Interim Report (30-Sep-26, EURm)",
+          "explanation": "CET1 ratio declined by -1.76pp from 17.04% (2025A) to 15.28% (9M26)."
+        }
+      ]
+    },
     "mashreq": {
       "id": "mashreq",
       "name": "Mashreqbank PSC",
@@ -6772,36 +7042,6 @@
           "period": "2025A",
           "source": "Limak Doğu Anadolu Çimento (LMKDC) FY2025 Audited KAP Statements & Fitch Affirmation, read 26-Nov-26",
           "explanation": "EBITDA margin contracted by -3.8pp from 39.1% (2024A) to 35.3% (2025A), pressuring earnings quality and coverage."
-        }
-      ]
-    },
-    "pegasus": {
-      "id": "pegasus",
-      "name": "Pegasus Airlines",
-      "ticker": "PGSUS",
-      "sector": "Aviation",
-      "region": "Turkey",
-      "country": "Turkey",
-      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
-      "spread_bp": 360,
-      "ytm": 7.65,
-      "price": 103.5,
-      "notion_id": "3e01d0ad-68c6-8107-8fe0-db205df2e609",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -15,
-      "flags": [
-        {
-          "code": "outlook_negative",
-          "category": "rating_outlook",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Agency Rating Outlook / Watch",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Negative Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-24)",
-          "explanation": "Agency rating (BB- Neg (Fitch) / B+ Neg (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -9913,6 +10153,48 @@
         }
       ]
     },
+    "eustream": {
+      "id": "eustream",
+      "name": "eustream, a.s.",
+      "ticker": "EUSTRE",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 207.1,
+          "period": "2026A",
+          "source": "eustream AR FY25-26: EUR 500m 1.625% bullet Eurobond due 25-Jun-2027 (XS2190979489).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 540.0m versus USD 332.9m cash at 2026A, leaving a USD 207.1m refinancing gap."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.65,
+          "period": "2025A",
+          "source": "eustream, a.s. Audited IFRS Annual Report FY2024-2025 (FY ended 31-Jul-25, EURm)",
+          "explanation": "Net leverage improved by 0.65x from 1.58x (2024A) to 0.93x (2025A) in EUR reporting, strengthening balance-sheet cushion."
+        }
+      ]
+    },
     "first_holdco": {
       "id": "first_holdco",
       "name": "First HoldCo Plc (FirstBank)",
@@ -10682,7 +10964,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -11024,7 +11306,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -11110,6 +11392,48 @@
           "period": "2025A",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ukrenergo closed its landmark Oct-2026 restructuring of $825m 2028 green bonds (97.49% bondholder participation) into DFC-insured Mavka Finance 2041 reconstruction notes ($494.75m at 7.30%) and unsecured 2031 notes ($395m at 8.50%), generating ~$135m in debt-s"
+        }
+      ]
+    },
+    "pegasus": {
+      "id": "pegasus",
+      "name": "Pegasus Airlines",
+      "ticker": "PGSUS",
+      "sector": "Aviation",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+      "spread_bp": 360,
+      "ytm": 7.65,
+      "price": 103.5,
+      "notion_id": "3e01d0ad-68c6-8107-8fe0-db205df2e609",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 451.0,
+          "period": "2025A",
+          "source": "Pegasus Airlines FY2025 Audited IFRS Consolidated Financial Statements, read 24-Nov-26",
+          "explanation": "Generated EUR 451.0m of positive free cash flow in 2025A (66% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (BB- Neg (Fitch) / B+ Neg (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -12022,11 +12346,11 @@
       "sector": "Consumer",
       "region": "Turkey",
       "country": "Turkey",
-      "rating": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-814d-b71f-e463c28d6190",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -100,
@@ -12038,10 +12362,10 @@
           "severity": "high",
           "title": "Default / Distressed Rating Territory",
           "metric_label": "Credit Rating",
-          "metric_value": "CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)",
+          "metric_value": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
-          "explanation": "Issuer carries distressed/default rating (CCC (Fitch post-14-Dec-26 DDE) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Issuer carries distressed/default rating (CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
           "code": "lev_elevated_stress",
@@ -12076,7 +12400,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-20)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Post-DDE Breathing Room Offset by Severe Bank Overhang (CCC Fitch)) due to fundamental or liquidity headwinds."
         }
       ]
@@ -12092,7 +12416,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81e7-a33f-c5b557f00631",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 85,
@@ -12718,7 +13042,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12730,7 +13054,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -13206,6 +13530,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-27)",
           "explanation": "Endeavour Mining swung into a $263m net cash position by Q326 ($849m cash vs $586m gross debt) after generating $1.16bn FY25 FCF and $2.25bn 9M26 YTD Adjusted EBITDA (+38% YoY). First-quartile gold mines in Côte d'Ivoire, Senegal, and Burkina Faso deliver mass"
+        }
+      ]
+    },
+    {
+      "id": "mondi",
+      "name": "Mondi plc",
+      "ticker": "MONDI",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -55,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 132.0,
+          "period": "H126",
+          "source": "Mondi H1 2026 Note 9: EUR 2,793m total borrowings at 30-Jun-26 (Apr-26 bond repaid; next Eurobond maturity Apr-28 EUR 750m).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 289.0m versus USD 157.0m cash at H126, leaving a USD 132.0m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.95,
+          "period": "2025A",
+          "source": "Mondi plc FY2025 Full Year Results & H1 2026 IAS 34 BS Comparative (EURm)",
+          "explanation": "Net leverage expanded by +0.95x from 1.65x (2024A) to 2.60x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "H126",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (Baa1 Negative (Moody's) / BBB Stable (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -13856,7 +14234,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81ac-97bb-f928e4a1e9c6",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 40,
@@ -13896,6 +14274,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-20)",
           "explanation": "AB Artea Bankas (formerly Siauliu Bankas) is Lithuania's largest domestic-capital bank with EUR 6.48bn 9M26 assets, 16.77% CET1, and 20.98% CAR, carrying a Positive Outlook from Moody's on its Baa1 Senior Preferred rating (EUR 300m 4.597% Jun-2030, XS302521310"
+        }
+      ]
+    },
+    {
+      "id": "bank_of_cyprus",
+      "name": "Bank of Cyprus Holdings plc",
+      "ticker": "BOCH",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Cyprus",
+      "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 20.6,
+          "period": "9M26",
+          "source": "Bank of Cyprus Holdings plc 9M 2026 Results Press Release (05-Nov-26, EURm)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 20.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-21)",
+          "explanation": "Cyprus' largest bank holds EUR 23.48bn predominantly retail deposits (49% net LDR, >300% LCR) and slashed NPEs to 1.0% (144% coverage), generating EUR 383m 9M26 NPAT (18.9% ROTE) and 341 bps organic capital generation. With 20.6% CET1, 25.2% CAR, and 33.7% MRE"
         }
       ]
     },
@@ -14050,6 +14482,60 @@
       ]
     },
     {
+      "id": "implats",
+      "name": "Impala Platinum Holdings (Implats)",
+      "ticker": "IMP",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB / Ba2 (Implied, Net Cash)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81c8-9121-e3d81ebf059b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 22000.0,
+          "period": "2026A",
+          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
+          "explanation": "Generated ZAR 22,000.0m of positive free cash flow in 2026A (50% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.5,
+          "period": "2026A",
+          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
+          "explanation": "Conservative 2026A net leverage of -0.50x (net cash ZAR 22,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2026A",
+          "source": "Desk Credit View (2026-12-21)",
+          "explanation": "Implats staged a massive FY26 (Jun-26) rebound as PGM basket recovery and Royal Bafokeng integration lifted revenue 58% to ZAR 135.1bn and quadrupled EBITDA to ZAR 43.6bn, building ZAR 22.0bn in adjusted net cash against restrained ZAR 7.2bn capex."
+        }
+      ]
+    },
+    {
       "id": "kuveyt_turk",
       "name": "Kuveyt Türk Katılım Bankası A.Ş.",
       "ticker": "KUVEYT",
@@ -14114,7 +14600,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81eb-8587-d729c32d664f",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 40,
@@ -14482,7 +14968,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-02)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -15282,6 +15768,72 @@
           "period": "2025A",
           "source": "Issuer Credit Rating (2026-12-07)",
           "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    {
+      "id": "ggu",
+      "name": "Georgia Global Utilities JSC (GWP)",
+      "ticker": "GEOGLB",
+      "sector": "Utilities",
+      "region": "CIS / Caucasus",
+      "country": "Georgia",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.45,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "Net leverage improved by 0.45x from 3.16x (2024A) to 2.71x (2025A) in GEL reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 6.3,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "EBITDA margin expanded by +6.3pp from 63.2% (2024A) to 69.5% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (BB- Stable (Fitch) / BB- Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (GEL M)",
+          "metric_value": -16.1,
+          "period": "2025A",
+          "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+          "explanation": "Reported 2025A free cash flow was -GEL 16.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -16490,7 +17042,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81d2-a6fa-c875c0aae649",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -16906,48 +17458,6 @@
       ]
     },
     {
-      "id": "implats",
-      "name": "Impala Platinum Holdings (Implats)",
-      "ticker": "IMP",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB / Ba2 (Implied, Net Cash)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81c8-9121-e3d81ebf059b",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": -0.5,
-          "period": "2026A",
-          "source": "Impala Platinum FY2026 Audited JSE Annual Report (ended 30-Jun-26), read 26-Nov-26",
-          "explanation": "Conservative 2026A net leverage of -0.50x (net cash ZAR 22,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "2026A",
-          "source": "Desk Credit View (2026-11-26)",
-          "explanation": "Implats staged a massive FY26 (Jun-26) rebound as PGM basket recovery and Royal Bafokeng integration lifted revenue 58% to ZAR 135.1bn and quadrupled EBITDA to ZAR 43.6bn, building ZAR 22.0bn in adjusted net cash against restrained ZAR 7.2bn capex."
-        }
-      ]
-    },
-    {
       "id": "kazatomprom",
       "name": "NAC Kazatomprom JSC",
       "ticker": "KAP",
@@ -17312,7 +17822,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "43c1d0ad-68c6-81a7-97ff-c1ac2d235744",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 25,
@@ -17424,6 +17934,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-30)",
           "explanation": "RAKBANK (AED 105bn+ assets, 52.8% Government of Ras Al Khaimah owned) delivered AED 2.5bn 9M26 PAT (+21.3% YoY) alongside an 18.4% CAR. Reopened Middle East FIG bond supply on 30-Jun-26 with a $600m 5Y senior bond, complementing its $600m Jul-29 senior (XS2765"
+        }
+      ]
+    },
+    {
+      "id": "sampa",
+      "name": "Sampa Otomotiv Sanayi ve Ticaret A.S.",
+      "ticker": "SAMPA",
+      "sector": "Consumer",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "3df1d0ad68c681f7b42fd45e6b8cf51e",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -68.1,
+          "period": "2025A",
+          "source": "Sampa Finance & Investment B.V. Q3 2026 Report (Audited Statutory FY25 IFRS comparative, EURm)",
+          "explanation": "Reported 2025A free cash flow was -EUR 68.1m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -18022,6 +18562,60 @@
       ]
     },
     {
+      "id": "lhv_group",
+      "name": "AS LHV Group",
+      "ticker": "LHVGRP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Estonia",
+      "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 20,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.28,
+          "period": "9M26",
+          "source": "AS LHV Group 2026 Q3 Interim Report (30-Sep-26, EURm)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 15.28% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -1.76,
+          "period": "9M26",
+          "source": "AS LHV Group 2026 Q3 Interim Report (30-Sep-26, EURm)",
+          "explanation": "CET1 ratio declined by -1.76pp from 17.04% (2025A) to 15.28% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "mashreq",
       "name": "Mashreqbank PSC",
       "ticker": "MASQ",
@@ -18258,36 +18852,6 @@
           "period": "2025A",
           "source": "Limak Doğu Anadolu Çimento (LMKDC) FY2025 Audited KAP Statements & Fitch Affirmation, read 26-Nov-26",
           "explanation": "EBITDA margin contracted by -3.8pp from 39.1% (2024A) to 35.3% (2025A), pressuring earnings quality and coverage."
-        }
-      ]
-    },
-    {
-      "id": "pegasus",
-      "name": "Pegasus Airlines",
-      "ticker": "PGSUS",
-      "sector": "Aviation",
-      "region": "Turkey",
-      "country": "Turkey",
-      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
-      "spread_bp": 360,
-      "ytm": 7.65,
-      "price": 103.5,
-      "notion_id": "3e01d0ad-68c6-8107-8fe0-db205df2e609",
-      "direction": "deteriorating",
-      "recommendation": "Underweight / Reduce",
-      "score": -15,
-      "flags": [
-        {
-          "code": "outlook_negative",
-          "category": "rating_outlook",
-          "direction": "deteriorating",
-          "severity": "medium",
-          "title": "Negative Agency Rating Outlook / Watch",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Negative Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-11-24)",
-          "explanation": "Agency rating (BB- Neg (Fitch) / B+ Neg (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },
@@ -21400,6 +21964,48 @@
       ]
     },
     {
+      "id": "eustream",
+      "name": "eustream, a.s.",
+      "ticker": "EUSTRE",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 207.1,
+          "period": "2026A",
+          "source": "eustream AR FY25-26: EUR 500m 1.625% bullet Eurobond due 25-Jun-2027 (XS2190979489).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 540.0m versus USD 332.9m cash at 2026A, leaving a USD 207.1m refinancing gap."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.65,
+          "period": "2025A",
+          "source": "eustream, a.s. Audited IFRS Annual Report FY2024-2025 (FY ended 31-Jul-25, EURm)",
+          "explanation": "Net leverage improved by 0.65x from 1.58x (2024A) to 0.93x (2025A) in EUR reporting, strengthening balance-sheet cushion."
+        }
+      ]
+    },
+    {
       "id": "first_holdco",
       "name": "First HoldCo Plc (FirstBank)",
       "ticker": "FBNH",
@@ -22168,7 +22774,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-17)",
+          "source": "Desk Credit View (2026-12-21)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -22510,7 +23116,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-21)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -22596,6 +23202,48 @@
           "period": "2025A",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "Ukrenergo closed its landmark Oct-2026 restructuring of $825m 2028 green bonds (97.49% bondholder participation) into DFC-insured Mavka Finance 2041 reconstruction notes ($494.75m at 7.30%) and unsecured 2031 notes ($395m at 8.50%), generating ~$135m in debt-s"
+        }
+      ]
+    },
+    {
+      "id": "pegasus",
+      "name": "Pegasus Airlines",
+      "ticker": "PGSUS",
+      "sector": "Aviation",
+      "region": "Turkey",
+      "country": "Turkey",
+      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+      "spread_bp": 360,
+      "ytm": 7.65,
+      "price": 103.5,
+      "notion_id": "3e01d0ad-68c6-8107-8fe0-db205df2e609",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 451.0,
+          "period": "2025A",
+          "source": "Pegasus Airlines FY2025 Audited IFRS Consolidated Financial Statements, read 24-Nov-26",
+          "explanation": "Generated EUR 451.0m of positive free cash flow in 2025A (66% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-21)",
+          "explanation": "Agency rating (BB- Neg (Fitch) / B+ Neg (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
     },

@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/pegasus.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- PGSUS 8.00% 2031 ($500m): price 103.5, YTM 7.65%, spread 360bp (as of 2026-11-24).
+- PGSUS 8.00% 2031 ($500m): price 103.5, YTM 7.65%, spread 360bp (as of 2026-12-21).
 - Rating as recorded: BB- Neg (Fitch) / B+ Neg (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 3410.0 | 684.0 |  | 2940.0 |  |  |
+| 2025A | 3410.0 | 684.0 | 451.0 | 2940.0 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=pegasus) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/pegasus.json)

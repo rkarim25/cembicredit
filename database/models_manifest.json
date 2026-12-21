@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T05:16:47Z",
-  "verified_count": 330,
-  "excluded_count": 6,
+  "generated_at": "2026-12-21T05:16:56Z",
+  "verified_count": 336,
+  "excluded_count": 5,
   "issuers": {
     "abb_az": {
       "verified": true,
@@ -730,6 +730,18 @@
       ],
       "audit_passed": true
     },
+    "bank_of_cyprus": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bank_of_Cyprus_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "bank_sharjah": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1168,11 +1180,10 @@
       "model_file": "Dangote_Fertiliser_Credit_Model.xlsx",
       "currency": "USD",
       "periods": [
-        "2025A",
-        "2026E"
+        "2025A"
       ],
       "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+      "reason": "Corporate filings insufficient for institutional model: sourced_periods=1<2, revenue=0<2, ebitda=0<1, debt_or_leverage=0<1"
     },
     "dangote_ref": {
       "verified": true,
@@ -1627,6 +1638,18 @@
       ],
       "audit_passed": true
     },
+    "eustream": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Eustream_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": true
+    },
     "eximbank_hungary": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1795,6 +1818,18 @@
       "provenance": "Filings-Full",
       "model_file": "GFH_Financial_Group_Credit_Model.xlsx",
       "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ggu": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Georgia_Global_Utilities_Credit_Model.xlsx",
+      "currency": "GEL",
       "periods": [
         "2024A",
         "2025A",
@@ -2365,6 +2400,18 @@
       ],
       "audit_passed": true
     },
+    "lhv_group": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "LHV_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "limak_cem": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2626,6 +2673,18 @@
         "2024A",
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "mondi": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Mondi_plc_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -3257,16 +3316,17 @@
       "audit_passed": true
     },
     "sampa": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "Sampa_Otomotiv_Credit_Model.xlsx",
-      "currency": "TRY",
+      "currency": "EUR",
       "periods": [
+        "2023A",
         "2024A",
-        "2025A"
+        "2025A",
+        "9M26"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: debt_or_leverage=0<1"
+      "audit_passed": true
     },
     "samruk_energy": {
       "verified": true,
@@ -3945,8 +4005,7 @@
         "2023A",
         "2024A",
         "2025A",
-        "H126",
-        "2026E"
+        "H126"
       ],
       "audit_passed": true
     },

@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "id": "ggu",
+    "name": "Georgia Global Utilities JSC (GWP)",
+    "ticker": "GEOGLB",
+    "country": "Georgia",
+    "region": "CIS / Caucasus",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+    "tier": "BB",
+    "benchmark_bond": "GEOGLB 8.875% Jul 2029 ($300m Green Eurobond, XS2868179396)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Georgia_Global_Utilities_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Georgia_Global_Utilities_Credit_Model.xlsx",
+    "last_updated": "2026-12-21",
+    "model_type": "corp",
+    "financials_currency": "GEL",
+    "fcf_2024a": -6.84,
+    "net_leverage_2024a": 3.16,
+    "provenance": "Initiated 21-Dec-26 from EY-Audited FY24/FY25 Consolidated FS, EY-Reviewed H126 FS, and 9M26 Interim Consolidated FS (ggu.ge); bond quotes await [BBG]",
+    "notion_id": "43d1d0ad-68c6-815e-88fb-d8ed0710c81b"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "GGU EY-Audited FY2025 Consolidated FS (Reclassified 2024 comparative, GEL m)",
+      "revenue": 289.35,
+      "ebit": 131.27,
+      "da": 51.61,
+      "calculated_ebitda": 182.88,
+      "reported_ebitda": 182.88,
+      "ebitda": 182.88,
+      "ebitda_margin_pct": 63.2,
+      "net_profit": 62.36,
+      "ocf": 190.68,
+      "cfo": 190.68,
+      "capex": 191.65,
+      "cash_interest": 5.87,
+      "tax_expense": 0.0,
+      "fcf": -6.84,
+      "cash": 219.41,
+      "gross_debt": 796.81,
+      "net_debt": 577.4,
+      "net_leverage": 3.16,
+      "assets": 1252.08,
+      "equity": 352.34,
+      "observations": {
+        "notes": "EY-audited FY24 (GEL m): rev GEL 289.35m, EBITDA GEL 182.88m (63.2%), OCF GEL 190.68m, Capex GEL 191.65m, Interest paid GEL 5.87m (Jul-24 bond issued mid-year), FCF -GEL 6.84m. Cash+bank deposits GEL 219.41m (50.03 cash + 169.38 deposits) vs Gross Debt GEL 796.81m -> Net Debt GEL 577.40m (3.16x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "GEL",
+      "source": "GGU EY-Audited FY2025 Consolidated FS (GEL m)",
+      "revenue": 298.24,
+      "ebit": 146.03,
+      "da": 61.13,
+      "calculated_ebitda": 207.17,
+      "reported_ebitda": 207.17,
+      "ebitda": 207.17,
+      "ebitda_margin_pct": 69.46,
+      "net_profit": 110.55,
+      "ocf": 214.74,
+      "cfo": 214.74,
+      "capex": 162.21,
+      "cash_interest": 68.68,
+      "tax_expense": 0.0,
+      "fcf": -16.15,
+      "cash": 204.99,
+      "gross_debt": 766.75,
+      "net_debt": 561.76,
+      "net_leverage": 2.71,
+      "assets": 1358.67,
+      "equity": 462.89,
+      "observations": {
+        "notes": "EY-audited FY25 (GEL m): rev GEL 298.24m, EBITDA +13.3% to GEL 207.17m (69.5% margin), NPAT GEL 110.55m (exempt from corporate income tax under Estonian-model retained earnings regime). OCF GEL 214.74m, Capex GEL 162.21m, Interest paid GEL 68.68m -> FCF -GEL 16.15m. Cash+deposits GEL 204.99m vs Gross Debt GEL 766.75m -> Net Debt GEL 561.76m (2.71x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "GEL",
+      "source": "GGU 9M 2026 Unaudited Interim Consolidated FS (30-Sep-26, GEL m)",
+      "revenue": 229.43,
+      "ebit": 102.68,
+      "da": 44.94,
+      "calculated_ebitda": 147.63,
+      "reported_ebitda": 147.63,
+      "ebitda": 147.63,
+      "ebitda_margin_pct": 64.35,
+      "net_profit": 77.75,
+      "ocf": 143.95,
+      "cfo": 143.95,
+      "capex": 132.36,
+      "cash_interest": 65.33,
+      "tax_expense": 0.0,
+      "fcf": -53.74,
+      "cash": 149.34,
+      "gross_debt": 726.23,
+      "net_debt": 576.89,
+      "net_leverage": null,
+      "assets": 1406.6,
+      "equity": 540.64,
+      "observations": {
+        "notes": "9M26 (GEL m): rev GEL 229.43m (+1.6% YoY), EBITDA GEL 147.63m (64.3%), NPAT GEL 77.75m, OCF GEL 143.95m, Capex GEL 132.36m, Interest paid GEL 65.33m -> FCF -GEL 53.74m. Cash+deposits GEL 149.34m vs Gross Debt GEL 726.23m (aided by GEL appreciation on $276m net USD bonds) -> Net Debt GEL 576.89m (~2.8x LTM)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Georgia Global Utilities 8.875% Green Senior Unsecured Notes due Jul 2029",
+      "instrument_type": "Green Senior Unsecured Eurobond (Euronext Dublin GEM)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 276.0,
+      "coupon": "8.875% Fixed",
+      "maturity": "2029-07-25",
+      "seniority": "Senior Unsecured (Gtd by GWP LLC)",
+      "governing_law": "English",
+      "isin": "XS2868179396",
+      "observation": "$300m issued Jul-24 at par (5NC2); $24m repurchased by GGU in 2024 leaving $276m net outstanding (carrying GEL 724.2m at 30-Sep-26)."
+    },
+    {
+      "tranche_name": "Georgian Financial Institution Term Loans",
+      "instrument_type": "Local Bank Loans",
+      "currency": "USD / EUR",
+      "amount_outstanding_usd_m": 0.8,
+      "coupon": "Variable",
+      "maturity": "2027-2029",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Georgian",
+      "observation": "Minimal GEL 2.0m local bank debt at 30-Sep-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.1,
+    "2027": 0.2,
+    "2028": 0.2,
+    "2029": 276.3,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 276.8,
+    "source": "GGU FY25 Audited FS Note 13 & 9M26 Interim FS ($276m net $300m 8.875% Jul-29 Green Eurobond + $0.8m local loans)."
+  },
+  "covenant_analysis": {
+    "guarantor_coverage": {
+      "covenant_type": "Semi-Annual Guarantor Coverage (GWP LLC)",
+      "covenant_threshold": "Minimum Consolidated Assets & EBITDA Guarantor Ratio per Note 13",
+      "actual_current": "Compliant (100% core water utility GWP guarantees Notes)",
+      "headroom": "Full compliance confirmed in FY25 Note 13",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash & Bank Term Deposits Liquidity Buffer",
+    "total_committed_capacity_usd_m": 55.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 55.0,
+    "maturity": "On-balance-sheet cash & deposits",
+    "rcf_financial_covenants": "GEL 149.34m (~$55m) cash & bank deposits at 30-Sep-26 covering >2.2x annual cash interest with zero debt maturities until Jul-29.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "Georgian Insolvency & GNERC Regulated Monopoly Utility Perimeter",
+    "thesis": "Monopoly water & wastewater operator for Tbilisi/Rustavi (GWP) owned by FCC Aqualia (80%) & Georgia Capital (20%), generating ~65-69% EBITDA margins with $276m net Jul-29 Green Eurobond at 2.7x-2.8x net leverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-21",
+    "verdict": {
+      "stance": "Overweight / High-Margin Monopoly Water Utility with Zero Near-Term Debt Wall & 2.7x Leverage",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "GGU (80% FCC Aqualia / 20% Georgia Capital) operates Tbilisi's monopoly water utility (GWP) plus hydro generation, delivering 64%-69% EBITDA margins (FY25 GEL 207.2m; 9M26 GEL 147.6m) and 2.71x YE25 net leverage. $276m net Jul-29 8.875% Green Eurobond faces zero maturities until 2029 and GEL 149.3m liquidity, with main credit watchpoints being GNERC RP4 (2027-2029) tariff reset and GEL/USD currency mismatch."
+    },
+    "positives": [
+      "Natural monopoly water & wastewater concession serving Tbilisi/Rustavi under supportive GNERC RAB tariff framework (~64-69% EBITDA margin).",
+      "Conservative net leverage (2.71x YE25) and zero corporate tax cash outflow under Georgia's distributed-profit tax system.",
+      "Clean debt stack: $276m net 8.875% Jul-29 Green Eurobond (`XS2868179396`) with zero maturities until 2029 and GEL 149.3m liquidity."
+    ],
+    "negatives": [
+      "Structural FX mismatch: ~87% revenue in GEL (water tariffs) vs 100% USD Eurobond debt.",
+      "Heavy regulated capex (GEL 162.2m FY25, GEL 132.4m 9M26) plus GEL 68.7m annual cash interest keep post-interest FCF slightly negative (-GEL 16.2m FY25).",
+      "2027-2029 GNERC regulatory period (RP4) tariff reset determines medium-term WACC and capex recovery."
+    ],
+    "background": {
+      "business_overview": "Regulated monopoly water supply and sanitation provider in Tbilisi, Mtskheta, and Rustavi (87% of rev) plus 149 MW hydro power plants (13% of rev).",
+      "asset_perimeter": "Georgia Global Utilities JSC (issuer) guaranteed by Georgian Water and Power LLC (GWP).",
+      "ownership_governance": "80% owned by Spain's FCC Aqualia (FCC Group) and 20% by LSE-listed Georgia Capital PLC."
+    },
+    "recent_drivers": [
+      "9M26 Interim FS: Revenue GEL 229.4m (+1.6% YoY), EBITDA GEL 147.6m (64.3% margin), OCF GEL 144.0m, Capex GEL 132.4m, Cash+Deposits GEL 149.3m.",
+      "FY25 Audited FS: EBITDA +13.3% to GEL 207.2m (69.5% margin), cutting net leverage from 3.16x (FY24) to 2.71x.",
+      "Jul-26 Call Date Passed: $300m 8.875% Jul-29 Green Bond (`XS2868179396`, $276m net post-$24m buyback) passed 2NC call window in Jul-26."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-01",
+        "event": "GNERC Regulatory Period 4 (2027-2029) Tariff Implementation",
+        "impact": "Sets allowed RAB return and Tbilisi water tariffs for 2027-2029."
+      },
+      {
+        "date": "2027-04-22",
+        "event": "FY2026 EY-Audited Consolidated FS Release",
+        "impact": "Verifies full-year 2026 EBITDA, capex moderation, and FCF convergence."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail the approved GNERC RP4 (2027-2029) tariff parameters, WACC allowance, and mandatory network capex envelope.",
+        "focus_area": "Regulation & FCF",
+        "relevance": "Drives 2027-2029 EBITDA and free cash flow inflection."
+      },
+      {
+        "question": "Confirm hedging policy and USD cash retention ratio against the $276m net USD Eurobond.",
+        "focus_area": "FX Mismatch",
+        "relevance": "Mitigates GEL depreciation risk."
+      },
+      {
+        "question": "Indicate any opportunistic bond buybacks or refinancing plans ahead of the Jul-2029 bullet maturity.",
+        "focus_area": "Capital Structure",
+        "relevance": "Assesses call/refinancing trajectory of 8.875% notes."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "GNERC RP3/RP4 Margin & Net Leverage Trajectory",
+      "management_target": "65%-70% EBITDA margin; Net Leverage <3.0x",
+      "current_runrate": "69.5% FY25 / 64.3% 9M26; 2.71x YE25 Net Leverage",
+      "tracking_status": "Ahead of Target",
+      "variance_analysis": "Strong cost control and 2024 tariff uplift lifted FY25 EBITDA +13.3%.",
+      "last_guided_source": "GGU FY25 Audited FS / Fitch / S&P",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-22",
+    "period": "FY 2026 Audited IFRS",
+    "source": "GGU Financial Results Release Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "Detail the approved GNERC RP4 (2027-2029) tariff parameters, WACC allowance, and mandatory network capex envelope.",
+      "focus_area": "Regulation & FCF",
+      "relevance": "Drives 2027-2029 EBITDA and free cash flow inflection."
+    },
+    {
+      "question": "Confirm hedging policy and USD cash retention ratio against the $276m net USD Eurobond.",
+      "focus_area": "FX Mismatch",
+      "relevance": "Mitigates GEL depreciation risk."
+    },
+    {
+      "question": "Indicate any opportunistic bond buybacks or refinancing plans ahead of the Jul-2029 bullet maturity.",
+      "focus_area": "Capital Structure",
+      "relevance": "Assesses call/refinancing trajectory of 8.875% notes."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ggu",
+      "sector": "Utilities",
+      "topic": "Initiation — FY24/FY25 Audited & 9M26 IFRS",
+      "source": "GGU Primary IFRS Filings (ggu.ge)",
+      "note": "FY25 EBITDA GEL 207.2m (69.5% margin), 2.71x net leverage; 9M26 EBITDA GEL 147.6m, $276m net 8.875% Jul-29 Green Bond (XS2868179396)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Initiation — Audited FY24-FY25 & 9M26 GGU Green Bond Profile",
+      "source": "GGU Primary Consolidated FS (ggu.ge)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated from EY-audited FY24/FY25 & 9M26 FS: FY25 rev GEL 298.2m, EBITDA GEL 207.2m, Net Debt GEL 561.8m (2.71x); 9M26 rev GEL 229.4m, EBITDA GEL 147.6m; $276m net 8.875% Jul-29 Green Eurobond."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.16,
+      "ebitda": 182.88,
+      "fcf": -6.84,
+      "guidance_status": "Ahead of Target"
+    }
+  ]
+}

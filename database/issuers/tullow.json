@@ -16,7 +16,7 @@
     "model_file": "Tullow_Oil_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681c2ad7ddb4ae404fb62",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tullow_Oil_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-21",
     "cognitive_credit_id": "tullowoil",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/tullowoil/description",
     "model_type": "corp",
@@ -475,6 +475,13 @@
     "thesis": "Tullow Oil reached a landmark $387m Ghana ICC tax arbitration settlement in Nov-26 ($112m upfront cash), trimming FY26 FCF guidance to $160m-$210m but removing the single largest legal overhang ahead of its 2027 refinancing. Structural recovery anchored by Ghana energy asset perimeter and TLWLN 10.250% 2028 (15.00% all-in) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "tullow",
+      "sector": "Energy",
+      "topic": "11-Dec-26 Consent Solicitation Passed",
+      "source": "Tullow Oil RNS (11-Dec-26)",
+      "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments."
+    },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
@@ -1644,6 +1651,19 @@
       "ebitda": 1008.1,
       "fcf": 141.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "CCC+ / Caa2 (Post-Restructuring)",
+      "price": 97.0,
+      "ytm": 16.5,
+      "spread_bp": 1180,
+      "net_leverage": 1.41,
+      "ebitda": 1008.1,
+      "fcf": 141.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1840,7 +1860,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-21",
     "verdict": {
       "stance": "Neutral / Cautious (Overweight Withdrawn)",
       "target_price": null,
@@ -1868,6 +1888,7 @@
       "ownership_governance": "Rated CCC+ / CCC+ / Caa2; disclosures sourced from financials reconciled to the Cognitive Credit workbook (USD)."
     },
     "recent_drivers": [
+      "11-Dec-26 Consent Solicitation Passed: Tullow received requisite bondholder consents on 11-Dec-26 for its corporate debt management amendments alongside >42 kboepd FY26 production beat.",
       "Late-Nov-26 Trading Update: Tullow guided FY26 production to exceed the upper end of 34-42 kboepd on strong Jubilee/TEN Ghana well performance alongside steady debt reduction post 2026 restructuring.",
       "26 Nov 2026 \u2014 Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
       "Late-Nov 26: Raised FY26 production guidance on strong Jubilee & TEN performance in Ghana, reinforcing $160m-$210m FY26 FCF guidance alongside the $387m Ghana ICC tax settlement.",

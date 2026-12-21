@@ -16,7 +16,7 @@
     "model_file": "Pegasus_Airlines_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8107-8fe0-db205df2e609",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Pegasus_Airlines_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "fcf_2024a": 23.0,
     "net_leverage_2024a": 2.1,
@@ -36,10 +36,14 @@
       "net_profit": 301.0,
       "net_debt": 2940.0,
       "observations": {
-        "notes": "FY25 revenue EUR 3.41bn, EBITDA EUR 684m, net profit EUR 301m, net debt ~EUR 2.94bn."
+        "notes": "FY25 EURm: Rev EUR 3,410m, EBITDA EUR 684m, OCF EUR 767m (EUR 861m pre-WC, -EUR 95m WC), Net Capex incl. PDPs EUR 316m -> FCF +EUR 451m (S&P post-lease FOCF EUR 321m), Cash EUR 1,087.1m."
       },
       "calculated_ebitda": 684.0,
-      "cash": 1087.1
+      "cash": 1087.1,
+      "ocf": 767.0,
+      "cfo": 767.0,
+      "capex": 316.0,
+      "fcf": 451.0
     },
     {
       "period": "H126",
@@ -96,6 +100,13 @@
     "thesis": "Sound LCC franchise hit by 2026 Middle East airspace closures and an ~85% spike in jet fuel costs. Q3 2026 revenue rose 19% YoY to EUR 1,314M and Q3 EBITDA was EUR 404M (margin compressed 520bp YoY to 30.7%), leaving 9M26 EBITDA down 30% YoY at EUR 486M and a EUR 40M 9M net loss. Liquidity (EUR 1,134M cash at 30-Jun-26) and 2031 maturity runway protect near-term solvency. Structural recovery anchored by Turkey aviation asset perimeter and PGSUS 8.00% 2031 ($500m) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "pegasus",
+      "sector": "Transportation",
+      "topic": "FY25 OCF (EUR 767m) & Capex (EUR 316m)",
+      "source": "Pegasus FY25 Audited CFS / Gedik / S&P",
+      "note": "FY25 OCF EUR 767m, Net Capex EUR 316m, pre-lease FCF +EUR 451m (S&P post-lease FOCF EUR 321m), Cash EUR 1,087.1m."
+    },
     {
       "issuer_id": "pegasus",
       "sector": "Aviation",
@@ -1230,6 +1241,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+      "price": 103.5,
+      "ytm": 7.65,
+      "spread_bp": 360,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
       "price": 103.5,
       "ytm": 7.65,

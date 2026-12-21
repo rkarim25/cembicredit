@@ -246,6 +246,11 @@
         "date": "2027-03-31",
         "event": "FY2026 Full-Year Results & Dividend Allocation",
         "impact": "Confirms full-year pure-play Baltic FCF and leverage discipline."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "2027 Annual Dividend / Group Capital Allocation Decision",
+        "impact": "Confirms post-Emperia/Stokrotka demerger leverage ceiling at <=2.0x."
       }
     ],
     "management_questions": [
@@ -277,7 +282,7 @@
   "historical_notes": [
     {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — Audited FY24-FY25 & H126 Baltic Pure-Play Financials + EUR 350m 2031 EMTN",
+      "title": "Coverage Initiation \u2014 Audited FY24-FY25 & H126 Baltic Pure-Play Financials + EUR 350m 2031 EMTN",
       "source": "Maxima Grupe FY25 Annual Report & H126 Interim FS",
       "status": "Current / Verified Intake",
       "summary": "Initiated multi-currency EUR credit model covering audited FY24-FY25 and H126 interims. Continuing Baltic revenue grew 4.0% in FY25 to EUR 4,069.7m (EBITDA EUR 375.0m, FCF EUR 313.5m) and +3.1% in H126 to EUR 2,026.4m (EBITDA EUR 169.9m, FCF EUR 57.2m); net leverage stands at 2.00x after May-26 EUR 350m 4.75% 2031 EMTN issuance."
@@ -288,6 +293,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "BB+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.29,
+      "ebitda": 335.4,
+      "fcf": 216.5,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "BB+ Stable (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Eskom_Holdings_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-812e-9b74-ebca484805d9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eskom_Holdings_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-21",
     "model_type": "corp",
     "fcf_2024a": -1991.7,
     "net_leverage_2024a": 6.8,
@@ -100,6 +100,13 @@
     "thesis": "Eskom delivered a second consecutive profitable year in FY26 (ended Mar-26): EBITDA jumped 10.9% to R108.6bn (30.6% margin), NPAT more than doubled to R30.3bn, and cash hit R124.9bn following R80bn Treasury debt relief (R38bn applied to Apr-26 ES26 maturity). Net leverage fell to 2.88x. Structural recovery anchored by South Africa utilities asset perimeter and ESKOM 6.35% 2028 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "eskom",
+      "sector": "Utilities",
+      "topic": "18-Dec-26 67.90% EAF Peak & 8.83% Apr-27 Tariff",
+      "source": "Eskom / BusinessTech (18-Dec-26)",
+      "note": "EAF hit 6-yr high 67.90% (>7,300 MW surplus; >580 days zero load shedding); NERSA approved 8.83% Apr-27 direct hike."
+    },
     {
       "issuer_id": "eskom",
       "section": "Recent News & Credit Catalysts",
@@ -1266,6 +1273,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
+      "price": 99.0,
+      "ytm": 8.5,
+      "spread_bp": 445,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1354,7 +1374,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-21",
     "verdict": {
       "stance": "Constructive / Consecutive Annual Profit & R125bn Cash Buffer (B+/B2/B)",
       "target_price": null,
@@ -1379,6 +1399,7 @@
       "ownership_governance": "100% state-owned SOC; explicit and implicit sovereign linkage."
     },
     "recent_drivers": [
+      "18-Dec-26 Operational Milestone: Energy Availability Factor hit a 6-year high of 67.90% (>7,300 MW surplus capacity, >580 consecutive days without load shedding), while NERSA approved an 8.83% direct tariff hike for Apr-2027.",
       "Dec-26 Generation Turnaround: FYTD Energy Availability Factor (EAF) hit a 6-year high of 67.87% with a ~7,879 MW generation surplus buffer above peak demand, sustaining zero load shedding.",
       "30-Nov-26 H1 FY27 Interim: EBITDA R68.8bn (35.4% margin), PAT R24.8bn (+5% YoY), Debt cut to R312.9bn (D/E 0.54x) via R38bn ES26 repayment & R80bn govt loan equity conversion; municipal arrears hit R128.3bn.",
       "FY26 (Mar-26 Audited): Revenue R354.7bn (+4.1%), EBITDA R108.6bn (+10.9%), NPAT R30.3bn, cash R124.9bn, net debt R313.3bn (2.88x).",

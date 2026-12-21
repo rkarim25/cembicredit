@@ -236,6 +236,11 @@
         "date": "2027-02-12",
         "event": "FY2026 Audited Results & $400m 6.75% T2 Call Messaging",
         "impact": "Signals call intention ahead of 2027 first call date."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 Results & European Non-Core Runoff Confirmation",
+        "impact": "Monitors QCB solvency (>200%) and MENA core combined ratio <95%."
       }
     ],
     "management_questions": [
@@ -267,7 +272,7 @@
   "historical_notes": [
     {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — Audited FY24-FY25 & 9M26 IFRS 17 Financials + $900m Perp T2 Stack",
+      "title": "Coverage Initiation \u2014 Audited FY24-FY25 & 9M26 IFRS 17 Financials + $900m Perp T2 Stack",
       "source": "QIC AR 2025, 9M26 FS & Q326 Investor Presentation",
       "status": "Current / Verified Intake",
       "summary": "Initiated multi-currency QAR insurer credit model matching PZU schema (2024A-9M26). FY25 net profit QAR 806.2m (210% QCB solvency) and 9M26 net profit QAR 562.5m on QAR 7,439.6m insurance revenue (209% H126 solvency), backed by QAR 4,209m cash and $500m 6.15% / $400m 6.75% Perpetual T2 notes."
@@ -278,6 +283,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A- Stable (S&P & AM Best)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.13,
+      "ebitda": 513.7,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "A- Stable (S&P & AM Best)",
       "price": null,
       "ytm": null,

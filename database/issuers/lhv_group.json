@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "id": "lhv_group",
+    "name": "AS LHV Group",
+    "ticker": "LHVGRP",
+    "country": "Estonia",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+    "tier": "Investment Grade",
+    "benchmark_bond": "LHVGRP 5.375% May 2028 (EUR 300m SP, XS2822574245)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "LHV_Group_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/LHV_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-21",
+    "model_type": "bank",
+    "financials_currency": "EUR",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "provenance": "Initiated 21-Dec-26 from AS LHV Group Audited FY25 AR & Factbook (LHV_Group_Factbook_2025-Q4-EN.xlsx) and Q3/9M 2026 Interim Report (lhv.ee); bond quotes await [BBG]",
+    "notion_id": "43d1d0ad-68c6-8172-967c-e2161763f590"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "AS LHV Group FY2025 Audited AR & Q4-25 Factbook (2024 comparative, EURm)",
+      "assets": 8736.3,
+      "loans": 4591.9,
+      "deposits": 6874.7,
+      "equity": 678.7,
+      "nii": 273.3,
+      "revenue": 338.3,
+      "net_profit": 149.7,
+      "cet1_pct": 16.88,
+      "car_pct": 20.41,
+      "npl_pct": 0.82,
+      "ldr_pct": 66.2,
+      "gross_debt": 1053.9,
+      "observations": {
+        "notes": "FY24 audited EURm: Assets EUR 8,736.3m, Gross Loans EUR 4,591.9m (Net EUR 4,552.1m), Deposits EUR 6,874.7m, NII EUR 273.3m, Total Net Income EUR 338.3m, NPAT EUR 149.7m, CET1 16.88%, CAR 20.41%, Stage 3 NPL 0.82%, Wholesale Debt EUR 1,053.9m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "AS LHV Group FY2025 Audited Annual Report & Q4-25 Factbook (EURm)",
+      "assets": 10233.0,
+      "loans": 5507.1,
+      "deposits": 8134.4,
+      "equity": 767.2,
+      "nii": 235.1,
+      "revenue": 304.8,
+      "net_profit": 115.8,
+      "cet1_pct": 17.04,
+      "car_pct": 22.39,
+      "npl_pct": 1.62,
+      "ldr_pct": 67.2,
+      "gross_debt": 1250.5,
+      "observations": {
+        "notes": "FY25 audited EURm: Assets +17.1% to EUR 10,233.0m, Gross Loans +19.9% to EUR 5,507.1m (Net EUR 5,465.4m), Deposits EUR 8,134.4m, NII EUR 235.1m, NPAT EUR 115.8m (16.0% ROE), CET1 17.04%, CAR 22.39%, MREL-TREA 34.73%, Stage 3 NPL 1.62%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "AS LHV Group 2026 Q3 Interim Report (30-Sep-26, EURm)",
+      "assets": 10100.9,
+      "loans": 5951.0,
+      "deposits": 7735.3,
+      "equity": 793.6,
+      "nii": 190.6,
+      "revenue": 232.8,
+      "net_profit": 81.9,
+      "cet1_pct": 15.28,
+      "car_pct": 20.25,
+      "npl_pct": 1.21,
+      "ldr_pct": 76.9,
+      "gross_debt": 1454.9,
+      "observations": {
+        "notes": "9M26 EURm: Assets EUR 10,100.9m, Net Loans EUR 5,951.0m (+14% YoY; Gross EUR 5,989.9m), Deposits EUR 7,735.3m (LDR 76.9%), NII EUR 190.6m (+8.8% YoY), Q3 NPAT EUR 37.5m (19.3% ROE; 9M26 NPAT EUR 81.9m). Reg CET1 15.28%, CAR 20.25% (excl. unapproved Q3 RE), MREL-TREA 35.04% (vs 30.59% CBR req), Stage 3 NPL improved to 1.21%, LCR 173.9%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "LHV Group Senior Unsecured EMTNs (incl. EUR 300m May-28 & EUR 100m Oct-27)",
+      "instrument_type": "Senior Unsecured MREL Notes (Euronext Dublin)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 729.0,
+      "coupon": "Fixed / Floating",
+      "maturity": "2027-2029",
+      "seniority": "HoldCo Senior Unsecured (MREL)",
+      "governing_law": "English / Estonian",
+      "isin": "XS2822574245 / XS2693753704 / XS3090105829",
+      "observation": "EUR 674.7m carrying value at 30-Sep-26 (incl. EUR 300m May-28 XS2822574245, EUR 100m Oct-27 XS2693753704, EUR 60m Jun-29 XS3090105829 + 2026 senior issuance)."
+    },
+    {
+      "tranche_name": "LHV Pank Mortgage Covered Bonds (Aaa Moody's)",
+      "instrument_type": "Covered Bonds",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 602.5,
+      "coupon": "Fixed / Euribor+",
+      "maturity": "2026-2028",
+      "seniority": "Secured Cover Pool",
+      "governing_law": "Estonian / EU",
+      "isin": "XS2721494453 / XS2921553793",
+      "observation": "EUR 557.9m carrying value at 30-Sep-26 across EUR 450m Nov-26 & EUR 250m Oct-28 issues."
+    },
+    {
+      "tranche_name": "LHV Group Tier 2 Subordinated Notes (2033-2035)",
+      "instrument_type": "Tier 2 Subordinated",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 145.8,
+      "coupon": "5.50% - 10.50%",
+      "maturity": "2033-2035",
+      "seniority": "Tier 2 Subordinated",
+      "governing_law": "Estonian / Nasdaq Baltic",
+      "isin": "XS3153067288 / EE3300003573 / EE3300004993",
+      "observation": "EUR 135m nominal across EUR 80m 5.5% Sep-35, EUR 35m 10.5% Sep-33, EUR 20m 6.0% Nov-34."
+    },
+    {
+      "tranche_name": "LHV Group Perpetual AT1 Capital Securities",
+      "instrument_type": "Additional Tier 1 (AT1)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 91.8,
+      "coupon": "8.00% - 10.50%",
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "governing_law": "Estonian",
+      "isin": "XS3042781024 / EE3300002856",
+      "observation": "EUR 85m nominal across EUR 50m 9.5%, EUR 20m 10.5%, and 2026 EUR 15m 8.0% AT1 issues."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 130.0,
+    "2028": 600.0,
+    "2029": 70.0,
+    "2030_plus": 620.0,
+    "total_outstanding_usd_m": 1570.0,
+    "source": "AS LHV Group Q3 2026 Note 12 & 19 + AR25 ISIN schedule (EUR 1,454.9m total wholesale & subordinated debt)."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_cet1": {
+      "covenant_type": "ECB SREP & Internal Capital Targets",
+      "covenant_threshold": "Internal CET1 >=15.3%, CAR >=20.0%",
+      "actual_current": "CET1 15.28%, Tier 1 17.23%, CAR 20.25% (30-Sep-26 excl. Q3 RE)",
+      "headroom": "EUR 902.3m own funds; Q3 profit EUR 37.5m pending ECB approval",
+      "status": "Compliant"
+    },
+    "mrel_buffer": {
+      "covenant_type": "SRB MREL-TREA & MREL-LRE",
+      "covenant_threshold": "24.59% TREA (30.59% incl. CBR) / 5.91% LRE",
+      "actual_current": "35.04% TREA / 14.98% LRE (30-Sep-26)",
+      "headroom": "+445 bps above CBR-inclusive MREL-TREA threshold",
+      "status": "Compliant - Substantial Buffer"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Basel LCR Liquidity Buffer & Covered Bond Capacity",
+    "total_committed_capacity_usd_m": 4400.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 4400.0,
+    "maturity": "Central Bank Cash & HQLA Portfolio",
+    "rcf_financial_covenants": "LCR 173.9% at 30-Sep-26 (297.0% ex-financial intermediary deposits); 40% of balance sheet in cash & bond buffers.",
+    "data_quality": "Filings-Full"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-21",
+    "verdict": {
+      "stance": "Overweight / High-Growth Baltic Franchise with Moody's Positive Outlook & +445 bps MREL Buffer",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Estonia's third-largest bank (EUR 10.1bn assets, 21% corporate / 15% home-loan market share) delivered a record EUR 37.5m Q3-26 net profit (19.3% ROE) on +24% YoY NII and EUR 8.9m provision reversals, trimming Stage 3 NPLs from 1.62% (YE25) to 1.21%. Moody's Baa2 Positive (HoldCo) / A3 Positive (Pank) reflects 20.25% CAR, 35.04% MREL-TREA (+445 bps above CBR requirement), and 173.9% LCR, balanced by UK LHV Bank Ltd expansion and fintech intermediary deposit volatility."
+    },
+    "positives": [
+      "Strong MREL & liquidity cushions: MREL-TREA 35.04% (+445 bps above 30.59% CBR hurdle), LCR 173.9% (297% ex-FI deposits), 40% assets in cash/bonds.",
+      "Record Q3-26 earnings rebound: EUR 37.5m NPAT (19.3% ROE), NII +24% YoY to EUR 68.8m, Stage 3 NPL improved to 1.21%.",
+      "Moody's Positive outlook on Baa2 HoldCo senior / A3 Pank deposit ratings with 20.25% total CAR."
+    ],
+    "negatives": [
+      "UK subsidiary (LHV Bank Ltd, GBP 882m net loans) running below FY26 plan on higher Stage 3 SME impairments (GBP 2.35m YTD) requiring GBP 10m CET1 injection in Sep-26.",
+      "Financial intermediary/payment deposits (~EUR 1.52bn) introduce higher short-term funding volatility, though 100%-backed by central bank cash.",
+      "Regulatory CET1 dipped to 15.28% (vs 15.3% internal floor) pending ECB inclusion of Q3 profits."
+    ],
+    "background": {
+      "business_overview": "Estonian universal banking group comprising AS LHV Pank (core Baltic bank), LHV Bank Ltd (UK banking services & SME lending), Varahaldus (EUR 1.82bn pension AUM), and Kindlustus.",
+      "asset_perimeter": "EUR 10.10bn consolidated balance sheet (EUR 5.95bn net loans, EUR 7.74bn deposits).",
+      "ownership_governance": "Nasdaq Baltic-listed (35.4% founders/management led by Rain Lohmus & Andres Viisemann); ECB SSM direct supervision."
+    },
+    "recent_drivers": [
+      "Q3/9M26 Interim Report: Q3 NPAT EUR 37.5m (+52% QoQ), 9M26 NPAT EUR 81.9m, Loans EUR 5,951m (+14% YoY), Stage 3 NPL cut to 1.21%.",
+      "MREL & Capital Execution: Issued EUR 15m 8.0% AT1 in 2026 and increased senior debt securities to EUR 674.7m, lifting MREL-TREA to 35.04%.",
+      "UK Subsidiary Watch: LHV Bank Ltd 9M26 PBT GBP 4.68m (-35% vs plan) on SME impairments, prompting GBP 10m Sep-26 CET1 raise."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-10",
+        "event": "FY2026 Audited Results & ECB Q3-Q4 Profit Capital Recognition",
+        "impact": "Restores CET1 well above 16% once 2026 earnings clear ECB COREP approval."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Moody's Baa2 Positive Review for Upgrade to Baa1",
+        "impact": "Could tighten HoldCo senior preferred curve (`XS2822574245` May-28)."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail UK LHV Bank Ltd SME NPL trends and whether additional parent CET1 injections are budgeted for FY27.",
+        "focus_area": "Asset Quality & UK Risk",
+        "relevance": "Tests containment of UK credit losses."
+      },
+      {
+        "question": "Confirm 2027 senior preferred & covered bond funding plan following Nov-26 EUR 450m covered bond maturity.",
+        "focus_area": "Funding & MREL",
+        "relevance": "Shapes EUR HoldCo senior supply."
+      },
+      {
+        "question": "Clarify ECB CET1 buffer expectations and 2027 dividend payout guidance vs 15.3% internal CET1 target.",
+        "focus_area": "Capital Buffer",
+        "relevance": "Protects Tier 2/AT1 coupon headroom."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Internal CET1 >=15.3%, CAR >=20.0% & MREL-TREA >30.59%",
+      "management_target": "CET1 >=15.3%, CAR >=20.0%, MREL-TREA >30.59%",
+      "current_runrate": "CET1 15.28% (pre-Q3 RE), CAR 20.25%, MREL-TREA 35.04%",
+      "tracking_status": "On Track",
+      "variance_analysis": "Q3 record profit EUR 37.5m lifts CET1 back above target upon ECB recognition.",
+      "last_guided_source": "AS LHV Group Q3 2026 Interim Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-10",
+    "period": "FY 2026 Unaudited / Annual Results",
+    "source": "LHV Group Nasdaq Baltic Calendar"
+  },
+  "management_questions": [
+    {
+      "question": "Detail UK LHV Bank Ltd SME NPL trends and whether additional parent CET1 injections are budgeted for FY27.",
+      "focus_area": "Asset Quality & UK Risk",
+      "relevance": "Tests containment of UK credit losses."
+    },
+    {
+      "question": "Confirm 2027 senior preferred & covered bond funding plan following Nov-26 EUR 450m covered bond maturity.",
+      "focus_area": "Funding & MREL",
+      "relevance": "Shapes EUR HoldCo senior supply."
+    },
+    {
+      "question": "Clarify ECB CET1 buffer expectations and 2027 dividend payout guidance vs 15.3% internal CET1 target.",
+      "focus_area": "Capital Buffer",
+      "relevance": "Protects Tier 2/AT1 coupon headroom."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "lhv_group",
+      "sector": "Banks",
+      "topic": "Initiation — FY24-9M26 Estonian/UK Bank Profile",
+      "source": "AS LHV Group FY25 AR, Factbook & Q3-26 Report",
+      "note": "9M26 assets EUR 10.10bn, loans EUR 5.95bn, CAR 20.25%, CET1 15.28%, MREL-TREA 35.04%, Stage 3 NPL 1.21%, LCR 173.9%."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-21",
+      "title": "Initiation — FY24-9M26 AS LHV Group Profile",
+      "source": "LHV Group AR25, Factbook & Q3-26 Interim Report",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated from primary audited/reviewed IFRS filings: 9M26 assets EUR 10.10bn, deposits EUR 7.74bn, Q3 NPAT EUR 37.5m (19.3% ROE), CAR 20.25%, MREL-TREA 35.04%, Moody's Baa2 Positive."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

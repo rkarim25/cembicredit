@@ -212,6 +212,11 @@
         "date": "2027-02-27",
         "event": "FY2026 Earnings & Post-IT Platform Cost Normalization",
         "impact": "Potential trigger for Moody's upgrade to A3 senior."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Moody's Review of Baa1 Positive Senior Rating & Core-IT Migration Completion",
+        "impact": "Upgrade to A3 senior or normalized opex restores ROE >12%."
       }
     ],
     "management_questions": [
@@ -243,7 +248,7 @@
   "historical_notes": [
     {
       "date": "2026-12-20",
-      "title": "Coverage Initiation — FY24-FY25 Audited & 9M26 Consolidated Bank Filings + EUR 300m 2030 SP",
+      "title": "Coverage Initiation \u2014 FY24-FY25 Audited & 9M26 Consolidated Bank Filings + EUR 300m 2030 SP",
       "source": "Artea Bankas FY25 (`2025_q4_en_con.pdf`) & 9M26 (`2026_q3_en_00.pdf`)",
       "status": "Current / Verified Intake",
       "summary": "Initiated multi-currency EUR bank model (2024A-9M26). Assets grew to EUR 6,482m, loans EUR 4,024.3m, deposits EUR 4,352.2m (LDR 92.5%), NII EUR 113.7m, NPAT EUR 27.9m (IT platform spend), CET1 16.77%, CAR 20.98%, NPL 2.70%; benchmark EUR 300m 4.597% Jun-2030 SP (XS3025213102)."
@@ -254,6 +259,19 @@
       "date": "2026-12-20",
       "period_name": "2026-12-20",
       "timestamp": "2026-12-20T05:17:03.161859",
+      "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-21",
+      "period_name": "2026-12-21",
+      "timestamp": "2026-12-21T05:18:17.028441",
       "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
       "price": null,
       "ytm": null,

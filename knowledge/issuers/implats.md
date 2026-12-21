@@ -4,14 +4,14 @@ _Page created 26-Nov-26 from `database/issuers/implats.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB / Ba2 (Implied, Net Cash).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2025A | 85500.0 |  |  |  |  |  |
-| 2026A | 135100.0 | 43600.0 |  | -22000.0 | -0.5 |  |
+| 2026A | 135100.0 | 43600.0 | 22000.0 | -22000.0 | -0.5 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=implats) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/implats.json)

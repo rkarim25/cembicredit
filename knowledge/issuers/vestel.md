@@ -4,9 +4,9 @@ _Page created 20-Dec-26 from `database/issuers/vestel.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 20-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- Rating as recorded: CCC (Fitch post-14-Dec-26 DDE) / B- (S&P).
+- Rating as recorded: CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
