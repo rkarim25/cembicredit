@@ -14,7 +14,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Gross reserves | 9.72 USD bn | Jul-26 | IMF International Liquidity |
 | Reserves, 12m change | 11.9 % | derived | gross reserves incl. gold, 2025-07 to 2026-07 (IMF Internati |
 | Import cover | 5 months | Jun-26 | Bank of Ghana via press (end-Sep-26 cover 4.5 or 5.2, unreco |
-| Current account, last 4Q | 10.06 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
+| Current account, last 4Q | 11.14 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
 | Current account | 10.1 % GDP | 2026E | IMF WEO |
 | REER z-score (10y) | 2.01 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | 1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |

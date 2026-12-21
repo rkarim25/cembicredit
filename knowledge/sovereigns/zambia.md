@@ -12,7 +12,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 10.75 % | Sep-26 | Bank of Zambia MPC statement (cut of 250 bps) |
 | Real policy rate | 4.65 % | derived |  |
 | Gross reserves | 5.8 USD bn | Sep-26 | Bank of Zambia |
-| Reserves, 12m change | 25.6 % | derived | gross reserves incl. gold, 2024-03 to 2025-03 (IMF Internati |
+| Reserves, 12m change | 32.2 % | derived | gross reserves incl. gold, 2025-01 to 2026-01 (IMF Internati |
 | Import cover | 4.2 months | Sep-26 | Bank of Zambia (stated as 'over 4.2 months') |
 | Current account, last 4Q | -0.9 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | 0.9 % GDP | 2026E | IMF WEO |

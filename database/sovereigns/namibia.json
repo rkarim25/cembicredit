@@ -3,10 +3,10 @@
   "country": "Namibia",
   "indicators": {
     "gross_reserves_usd_bn": {
-      "value": 3.252,
-      "period": "2026-01",
+      "value": 3.396,
+      "period": "2026-11",
       "source": "IMF International Liquidity",
-      "asof": "08-Oct-26",
+      "asof": "21-Dec-26",
       "definition": "Gross official reserves incl. gold at national valuation, end-month (auto-filled; a run's sourced point replaces it unless older)"
     },
     "import_cover_months": {
@@ -62,21 +62,21 @@
       "value": 4.4106,
       "period": "2026-07",
       "source": "IMF CPI database",
-      "asof": "07-Dec-26",
+      "asof": "21-Dec-26",
       "definition": "IMF CPI database, all items, y/y % change, monthly (auto-filled; a run's sourced point replaces it unless older)"
     },
     "current_account_4q_usd_bn": {
       "value": -1.86,
       "period": "2025-Q2 to 2026-Q1",
       "source": "IMF BOP",
-      "asof": "30-Nov-26",
+      "asof": "21-Dec-26",
       "definition": "Current account balance, sum of the last four reported quarters, USD bn (auto-filled)"
     },
     "reserves_net_of_drains_usd_bn": {
       "value": 2.151,
       "period": "2025-07",
       "source": "IMF reserve template",
-      "asof": "30-Nov-26",
+      "asof": "21-Dec-26",
       "definition": "Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)"
     }
   },
@@ -110,8 +110,8 @@
       "2005": 0.312
     },
     "fdi_net_pct_gdp": {
-      "2025": 9.596,
-      "2024": 14.184,
+      "2025": 9.428,
+      "2024": 14.647,
       "2023": 18.323,
       "2022": 8.402,
       "2021": 6.775,
@@ -156,8 +156,9 @@
       "2005": 40.409
     },
     "import_cover_months": {
-      "2024": 3.958,
-      "2023": 3.728,
+      "2025": 3.315,
+      "2024": 3.926,
+      "2023": 3.727,
       "2022": 4.05,
       "2021": 4.526,
       "2020": 5.04,
@@ -410,6 +411,7 @@
       "2031": 6917.871
     },
     "remittances_pct_gdp": {
+      "2025": 0.863,
       "2024": 0.707,
       "2023": 0.67,
       "2022": 0.566,
@@ -459,20 +461,20 @@
     "fdi_net_pct_gdp": "World Bank WDI (API)",
     "exports_pct_gdp": "World Bank WDI (API)",
     "import_cover_months": "World Bank WDI (API)",
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "remittances_pct_gdp": "World Bank WDI (API)",
     "gov_revenue_pct_gdp_wb": "World Bank WDI (API)"
   },
   "derived": {
-    "reserves_12m_pct": -6.3,
-    "reserves_12m_pct_note": "gross reserves incl. gold, 2025-01 to 2026-01 (IMF International Liquidity)",
+    "reserves_12m_pct": 18.5,
+    "reserves_12m_pct_note": "gross reserves incl. gold, 2025-11 to 2026-11 (IMF International Liquidity)",
     "ctot_12m_pct": 1.1,
     "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
   },
@@ -896,7 +898,17 @@
       "2025-10": 2.81,
       "2025-11": 2.866,
       "2025-12": 3.105,
-      "2026-01": 3.252
+      "2026-01": 3.283,
+      "2026-02": 3.249,
+      "2026-03": 3.016,
+      "2026-04": 3.472,
+      "2026-05": 3.397,
+      "2026-06": 3.404,
+      "2026-07": 3.487,
+      "2026-08": 3.556,
+      "2026-09": 3.566,
+      "2026-10": 3.525,
+      "2026-11": 3.396
     },
     "ctot_net_export_gdp_idx": {
       "2015-01": 105.3145,
@@ -1172,7 +1184,17 @@
       "2025-10": 2.81,
       "2025-11": 2.866,
       "2025-12": 3.105,
-      "2026-01": 3.252
+      "2026-01": 3.283,
+      "2026-02": 3.249,
+      "2026-03": 3.016,
+      "2026-04": 3.472,
+      "2026-05": 3.397,
+      "2026-06": 3.404,
+      "2026-07": 3.487,
+      "2026-08": 3.556,
+      "2026-09": 3.566,
+      "2026-10": 3.525,
+      "2026-11": 3.396
     },
     "official_reserve_assets_usd_bn": {
       "2020-01": 2.09,

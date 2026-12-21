@@ -15,13 +15,14 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Reserves, 12m change | -5.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 2.51 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 6.8 months | Q2-26 | BNA (reserves reported at $14.9B; definition not reconciled  |
-| Current account, last 4Q | 2.8 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
+| Current account, last 4Q | 3.39 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
 | Current account | 2.2 % GDP | 2026E | IMF/BNA |
 | Terms of trade, 12m change | 4.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 49.2 % GDP | 2025 | MINFIN/IMF |
 | Fiscal balance | -2.4 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 3.6 % | 2026E | IMF |
 | Nominal GDP | 152.35 USD bn | 2026E | IMF WEO |
+| Bank NPL ratio | 12.54 % | 2025-Q3 | IMF FSI |
 | Bank capital ratio | 24.14 % | 2025-Q3 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.

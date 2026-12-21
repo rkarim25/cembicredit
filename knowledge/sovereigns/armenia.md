@@ -12,8 +12,8 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 6.75 % | Sep-26 | Central Bank of Armenia, refinancing rate decision |
 | Real policy rate | 2.45 % | derived |  |
 | Gross reserves | 6.5 USD bn | Sep-26 | Central Bank of Armenia |
-| Reserves, 12m change | 58.9 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Reserves net of 1y drains | 3.83 USD bn | 2026-09 | IMF reserve template |
+| Reserves, 12m change | 53 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
+| Reserves net of 1y drains | 4.38 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 5 months | Sep-26 | Central Bank of Armenia (reported as more than 5 months) |
 | Current account, last 4Q | -2.74 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -9.8 % GDP | Q2-26 | Armstat, Balance of Payments Q2 2026 |
@@ -24,6 +24,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Real GDP growth | 5.25 % | 2026E | IMF |
 | Nominal GDP | 31.87 USD bn | 2026E | IMF WEO |
 | Bank NPL ratio | 1.16 % | 2025-Q3 | IMF FSI |
+| Bank capital ratio | 20.5 % | 2025-Q3 | IMF FSI |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

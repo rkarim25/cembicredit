@@ -12,8 +12,8 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 16 % | Sep-26 | NBU, rate decision 18-Sep-26 |
 | Real policy rate | 6 % | derived |  |
 | Gross reserves | 47.1 USD bn | 01-Oct-26 | NBU reserves release |
-| Reserves, 12m change | -0.9 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Reserves net of 1y drains | 38.9 USD bn | 2026-10 | IMF reserve template |
+| Reserves, 12m change | 3 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
+| Reserves net of 1y drains | 46.61 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 5.6 months | Sep-26 | NBU reserves release |
 | Current account, last 4Q | -24.81 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -18.9 % GDP | 2026E | IMF WEO |

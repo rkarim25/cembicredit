@@ -12,7 +12,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Gross reserves | 80.6 USD bn | Jul-26 | Central Bank of Iraq, Monthly Statistical Bulletin |
 | Reserves, 12m change | -13.5 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
 | Import cover | 9.6 months | Jul-26 | Central Bank of Iraq / IMF |
-| Current account, last 4Q | 4.76 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
+| Current account, last 4Q | -1.02 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -5.3 % GDP | 2026E | IMF WEO |
 | Terms of trade, 12m change | 4.2 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 53.9 % GDP | 2025 | IMF / Ministry of Finance |

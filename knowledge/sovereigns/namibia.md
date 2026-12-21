@@ -9,8 +9,8 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 4.41 % | 2026-07 | IMF CPI database |
-| Gross reserves | 3.25 USD bn | 2026-01 | IMF International Liquidity |
-| Reserves, 12m change | -6.3 % | derived | gross reserves incl. gold, 2025-01 to 2026-01 (IMF Internati |
+| Gross reserves | 3.4 USD bn | 2026-11 | IMF International Liquidity |
+| Reserves, 12m change | 18.5 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 2.15 USD bn | 2025-07 | IMF reserve template |
 | Import cover | 3.96 months | 2024 | World Bank WDI |
 | Current account, last 4Q | -1.86 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |

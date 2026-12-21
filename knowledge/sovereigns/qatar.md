@@ -14,7 +14,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Gross reserves | 61.1 USD bn | Aug-26 | IMF International Liquidity |
 | Reserves, 12m change | 11.4 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Import cover | 7.45 months | 2025 | World Bank WDI |
-| Current account, last 4Q | 28.52 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
+| Current account, last 4Q | 19.76 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 11 % GDP | 2026E | IMF WEO (repo data) |
 | Terms of trade, 12m change | 15.9 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 43.3 % GDP | 2026E | IMF WEO (repo data) |

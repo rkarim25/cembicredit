@@ -12,10 +12,10 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 20 % | 17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold) | Central Bank of Egypt MPC (17-Dec-26) |
 | Real policy rate | 7.2 % | derived |  |
 | Gross reserves | 54.43 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | 16.2 % | derived | gross reserves incl. gold, 2025-08 to 2026-08 (IMF Internati |
+| Reserves, 12m change | 14.8 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 17.22 USD bn | 2026-05 | IMF reserve template |
 | Import cover | 7.5 months | Sep-26 (reported as over 7.5 months) | Central Bank of Egypt (07-Oct-26) |
-| Current account, last 4Q | -16.76 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
+| Current account, last 4Q | -22.46 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -4.2 % GDP | 2026E | IMF WEO |
 | Terms of trade, 12m change | -0.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 81.8 % GDP | Jun-26 | Moody's via press (Daba Finance) |

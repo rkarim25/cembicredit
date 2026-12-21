@@ -117,7 +117,7 @@
       "value": -1.33,
       "period": "2025-Q1 to 2025-Q4",
       "source": "IMF BOP",
-      "asof": "30-Nov-26",
+      "asof": "21-Dec-26",
       "definition": "Current account balance, sum of the last four reported quarters, USD bn (auto-filled)"
     }
   },
@@ -166,6 +166,7 @@
   },
   "series_official": {
     "gross_reserves_usd_bn": {
+      "2025": 9.76,
       "2024": 9.344,
       "2023": 9.24,
       "2022": 8.094,
@@ -257,9 +258,9 @@
       "2005": 13.74
     },
     "fdi_net_pct_gdp": {
-      "2025": 1.984,
+      "2025": 1.992,
       "2024": 1.471,
-      "2023": 1.463,
+      "2023": 1.462,
       "2022": 1.432,
       "2021": 1.163,
       "2020": 1.466,
@@ -280,9 +281,9 @@
       "2005": 2.208
     },
     "exports_pct_gdp": {
-      "2025": 46.652,
-      "2024": 50.002,
-      "2023": 53.039,
+      "2025": 47.495,
+      "2024": 49.968,
+      "2023": 53.018,
       "2022": 51.326,
       "2021": 41.78,
       "2020": 37.992,
@@ -303,6 +304,7 @@
       "2005": 44.932
     },
     "import_cover_months": {
+      "2025": 4.342,
       "2024": 4.504,
       "2023": 4.595,
       "2022": 3.999,
@@ -325,10 +327,11 @@
       "2005": 3.309
     },
     "short_term_debt_pct_reserves": {
-      "2024": 170.491,
-      "2023": 168.888,
-      "2022": 169.553,
-      "2021": 152.495,
+      "2025": 177.213,
+      "2024": 186.074,
+      "2023": 171.13,
+      "2022": 174.073,
+      "2021": 140.002,
       "2020": 108.371,
       "2019": 144.327,
       "2018": 142.952,
@@ -671,9 +674,9 @@
       "2005": 3.135
     },
     "remittances_pct_gdp": {
-      "2025": 6.742,
-      "2024": 6.335,
-      "2023": 5.958,
+      "2025": 6.768,
+      "2024": 6.331,
+      "2023": 5.956,
       "2022": 6.247,
       "2021": 6.303,
       "2020": 5.367,
@@ -713,15 +716,15 @@
     "exports_pct_gdp": "World Bank WDI (API)",
     "import_cover_months": "World Bank WDI (API)",
     "short_term_debt_pct_reserves": "World Bank WDI (API)",
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "unemployment_pct": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 14-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "unemployment_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "ppg_external_debt_usd_bn": "World Bank WDI (API)",
     "ppg_debt_service_usd_bn": "World Bank WDI (API)",
     "short_term_external_debt_usd_bn": "World Bank WDI (API)",

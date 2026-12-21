@@ -12,7 +12,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 23 % | Sep-26 | CBN 307th MPC communiqué |
 | Real policy rate | 8.37 % | derived |  |
 | Gross reserves | 55.07 USD bn | 09-Oct-26 | CBN via Nairametrics corrigendum |
-| Reserves, 12m change | 27.2 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Reserves, 12m change | 24.6 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics |
 | Current account, last 4Q | 17.49 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 6.4 % GDP | 2026F | Fitch via Nairametrics |

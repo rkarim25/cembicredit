@@ -12,7 +12,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 16.75 % | Jul-26 | NBK base rate decision (ING; Interfax 24-Jul-26) |
 | Real policy rate | 7.51 % | derived |  |
 | Gross reserves | 70.57 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | 6.4 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves, 12m change | 0.4 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 64.66 USD bn | 2026-09 | IMF reserve template |
 | Import cover | 7.39 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -7.12 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |

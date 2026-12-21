@@ -13,7 +13,7 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Real policy rate | 3.06 % | derived |  |
 | Gross reserves | 28.5 USD bn | Sep-26 | Central Bank of Jordan |
 | Reserves, 12m change | 13.3 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Reserves net of 1y drains | 23.47 USD bn | 2026-09 | IMF reserve template |
+| Reserves net of 1y drains | 23.69 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 9.2 months | Sep-26 | Central Bank of Jordan (prospective goods and services impor |
 | Current account, last 4Q | -3.07 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
 | Current account | -6.2 % GDP | 2026E | IMF WEO |

@@ -12,8 +12,8 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 8.75 % | Aug-26 | BNR MPC statement as reported by Gemini in adjudicated docum |
 | Real policy rate | -6.95 % | derived |  |
 | Gross reserves | 2.2 USD bn | 2026 | Gemini in adjudicated document, unverified, no URL |
-| Reserves, 12m change | -16.4 % | derived | gross reserves incl. gold, 2025-01 to 2026-01 (IMF Internati |
-| Reserves net of 1y drains | 1.78 USD bn | 2026-10 | IMF reserve template |
+| Reserves, 12m change | -2.1 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
+| Reserves net of 1y drains | 1.71 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 4 months | 2026 | Gemini in adjudicated document, unverified, no URL |
 | Current account, last 4Q | -1.98 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -15 % GDP | 2026E | Reported near 15% of GDP deficit, Gemini in adjudicated docu |

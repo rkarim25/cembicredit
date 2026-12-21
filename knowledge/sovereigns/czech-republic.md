@@ -8,16 +8,16 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 2.51 % | 2026-09 | IMF CPI database |
+| CPI y/y | 2.41 % | 2026-11 | IMF CPI database |
 | Policy rate | 4 % | 17-Dec-26 (2W repo 4.00% unanimous hold; discount 3.00%, lombard 5.00%) | Czech National Bank MPC (17-Dec-26) |
-| Real policy rate | 1.49 % | derived |  |
-| Gross reserves | 179.13 USD bn | 2026-10 | IMF International Liquidity |
-| Reserves, 12m change | 4.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Reserves net of 1y drains | 170.73 USD bn | 2026-10 | IMF reserve template |
+| Real policy rate | 1.59 % | derived |  |
+| Gross reserves | 173.63 USD bn | 2026-11 | IMF International Liquidity |
+| Reserves, 12m change | 0.6 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
+| Reserves net of 1y drains | 166.6 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 7.64 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 0.21 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -1.5 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 1.06 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| REER z-score (10y) | 0.98 sd | derived | latest 2026-11 vs trailing 120-month mean (BIS real broad EE |
 | Terms of trade, 12m change | -0.8 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 46.4 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -2.3 % GDP | 2026E | IMF WEO |

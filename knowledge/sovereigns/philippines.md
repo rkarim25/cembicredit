@@ -9,15 +9,15 @@ _Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
 | CPI y/y | 7.16 % | 2026-09 | IMF CPI database |
-| Policy rate | 5.5 % | 2026-10 | BIS |
+| Policy rate | 5.5 % | 2026-11 | BIS |
 | Real policy rate | -1.66 % | derived |  |
-| Gross reserves | 99.49 USD bn | 2026-09 | IMF International Liquidity |
-| Reserves, 12m change | -8.8 % | derived | gross reserves incl. gold, 2025-09 to 2026-09 (IMF Internati |
+| Gross reserves | 97.95 USD bn | 2026-10 | IMF International Liquidity |
+| Reserves, 12m change | -11.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 87.08 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 7.31 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -22.11 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -4.4 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | -0.56 sd | derived | latest 2026-10 vs trailing 120-month mean (BIS real broad EE |
+| REER z-score (10y) | -0.59 sd | derived | latest 2026-11 vs trailing 120-month mean (BIS real broad EE |
 | Terms of trade, 12m change | -0.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 60.2 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.7 % GDP | 2026E | IMF WEO |
