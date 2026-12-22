@@ -291,7 +291,7 @@
     {
       "issuer_id": "mondi",
       "sector": "Materials",
-      "topic": "Initiation — H126 & Q326 Filings (3.2x Net Leverage)",
+      "topic": "Initiation \u2014 H126 & Q326 Filings (3.2x Net Leverage)",
       "source": "Mondi H126 & Q326 Releases (mondigroup.com)",
       "note": "H126 EBITDA EUR 379m (Q326 EUR 196m), Net Debt EUR 2,632m (3.2x), FY26 capex cut to ~EUR 500m; EUR 1bn RCF extended to May-31."
     }
@@ -299,7 +299,7 @@
   "historical_notes": [
     {
       "date": "2026-12-21",
-      "title": "Initiation — FY24-H126 & Q326 Mondi Credit Profile",
+      "title": "Initiation \u2014 FY24-H126 & Q326 Mondi Credit Profile",
       "source": "Mondi H126 Interim FS & Q326 Trading Update",
       "status": "Archived / Previous Note Run",
       "summary": "Initiated from primary IFRS filings: FY25 EBITDA EUR 1,001m / FCF +EUR 200m; H126 EBITDA EUR 379m / Net Debt EUR 2,632m (3.2x); Q326 EBITDA EUR 196m; Moody's Baa1 Neg / S&P BBB Stable."
@@ -310,6 +310,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.65,
+      "ebitda": 1049.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
       "price": null,
       "ytm": null,

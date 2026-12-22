@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "id": "zse_slovakia",
+    "name": "Západoslovenská energetika, a.s. (ZSE)",
+    "ticker": "ZSE",
+    "country": "Slovakia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "A Stable (S&P)",
+    "ytm": null,
+    "price": null,
+    "spread_bp": null,
+    "benchmark_bond": "ZSE 1.750% Mar 2028 (EUR 315m Senior Unsecured, XS1782806357)",
+    "bbg_ticker": "ZAPSLV Corp",
+    "model_file": "ZSE_Slovakia_Credit_Model.xlsx",
+    "currency": "EUR",
+    "amount_outstanding_usd_m": 1237.0,
+    "last_updated": "2026-12-22",
+    "financials_currency": "EUR",
+    "model_type": "corp",
+    "tier": "Investment Grade",
+    "fcf_2024a": 54.45,
+    "net_leverage_2024a": 1.58,
+    "provenance": "Initiated 22-Dec-26 from ZSE Group Audited IFRS Annual Reports 2024 & 2025 (skupinazse.sk); bond quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ZSE_Slovakia_Credit_Model.xlsx",
+    "notion_id": "43e1d0ad-68c6-8158-bd25-cb6fc9a65a16"
+  },
+  "fcf_accounting_rule": "Reported IFRS operating cash flow (EUR 367.30m FY25; EUR 268.14m FY24) is stated after cash interest paid (EUR 22.13m FY25; EUR 25.28m FY24) and income taxes paid (EUR 39.67m FY25; EUR 110.96m FY24). Strict Free Cash Flow equals OCF minus purchases of PP&E and intangibles (EUR 274.43m FY25 -> +EUR 92.87m; EUR 213.69m FY24 -> +EUR 54.45m; excludes EUR 37.05m/21.72m emission-quota purchases and EUR 49.56m/12.30m EU capex grants).",
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "currency": "EUR",
+      "source": "ZSE Group Audited IFRS Annual Report 2024 (FY2023 comparative, EURm)",
+      "revenue": 1857.7,
+      "ebit": 345.3,
+      "ebitda": 423.66,
+      "calculated_ebitda": 423.66,
+      "reported_ebitda": 423.66,
+      "net_profit": 253.1,
+      "assets": 3201.43,
+      "equity": 1285.62,
+      "is_audited": true
+    },
+    {
+      "period": "2024A",
+      "currency": "EUR",
+      "source": "ZSE Group Audited IFRS Annual Report 2025 (FY2024 restated continuing ops / BS, EURm)",
+      "revenue": 2246.32,
+      "ebit": 246.75,
+      "da": 151.12,
+      "ebitda": 397.86,
+      "calculated_ebitda": 397.86,
+      "reported_ebitda": 397.86,
+      "net_profit": 182.03,
+      "ocf": 268.14,
+      "capex": 213.69,
+      "cash_interest": 25.28,
+      "tax_expense": 110.96,
+      "fcf": 54.45,
+      "cash": 213.84,
+      "gross_debt": 843.62,
+      "net_debt": 629.78,
+      "net_leverage": 1.58,
+      "assets": 3196.06,
+      "equity": 1348.68,
+      "is_audited": true,
+      "cfo": 268.14
+    },
+    {
+      "period": "2025A",
+      "currency": "EUR",
+      "source": "ZSE Group Audited IFRS Annual Report 2025 (p.18, 202-205, EURm)",
+      "revenue": 2274.06,
+      "ebit": 290.06,
+      "da": 145.53,
+      "ebitda": 435.59,
+      "calculated_ebitda": 435.59,
+      "reported_ebitda": 435.59,
+      "net_profit": 212.45,
+      "ocf": 367.3,
+      "capex": 274.43,
+      "cash_interest": 22.13,
+      "tax_expense": 39.67,
+      "fcf": 92.87,
+      "cash": 288.84,
+      "gross_debt": 1145.05,
+      "net_debt": 856.21,
+      "net_leverage": 1.97,
+      "assets": 3409.56,
+      "equity": 1255.54,
+      "is_audited": true,
+      "cfo": 367.3
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "EUR 315m 1.750% Senior Unsecured Bonds due Mar 2028 (XS1782806357)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 345.0,
+      "maturity": "2028-03-02",
+      "seniority": "Senior Unsecured",
+      "coupon": "1.750%",
+      "rank": 1,
+      "note": "Euronext Dublin listed (EUR 318.9m carrying incl. accrued interest)."
+    },
+    {
+      "instrument": "EIB Grid Modernization Investment Loans (EUR 350.4m due Dec 2032)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 378.0,
+      "maturity": "2032-12-15",
+      "seniority": "Senior Unsecured",
+      "coupon": "2.521%-2.986%",
+      "rank": 2,
+      "note": "Multiple fixed-rate tranches amortising/maturing out to Dec 2032."
+    },
+    {
+      "instrument": "Commercial Bank Term Loans (Tatra EUR 120m / ČSOB EUR 100m / UniCredit EUR 140m)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 394.0,
+      "maturity": "2030-07-31",
+      "seniority": "Senior Unsecured",
+      "coupon": "EURIBOR + margin",
+      "rank": 3,
+      "note": "EUR 300m due Jun-Jul 2030 plus EUR 60m short-term UniCredit loan."
+    },
+    {
+      "instrument": "Bank Overdrafts & IFRS 16 Leases",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 120.0,
+      "maturity": "2026-2035",
+      "seniority": "Working Capital & Lease",
+      "coupon": "Variable / Imputed",
+      "rank": 4,
+      "note": "EUR 72.7m overdrafts plus EUR 35.8m IFRS 16 leases at 31-Dec-25."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 195.0,
+    "2027": 40.0,
+    "2028": 385.0,
+    "2029": 45.0,
+    "2030_plus": 572.0,
+    "total_outstanding_usd_m": 1237.0,
+    "source": "ZSE AR 2025 Note 16 & Note 17 (1 EUR = 1.08 USD ref; 2026 includes EUR 72.7m overdrafts + EUR 60m UniCredit ST loan + amortisation)."
+  },
+  "covenant_analysis": {
+    "s_and_p_threshold": {
+      "covenant_type": "Net Debt / EBITDA & FFO/Debt (S&P A-rating Guardrail)",
+      "covenant_threshold": "Bank covenants (undisclosed ratio levels) + S&P A FFO/Debt >30%",
+      "actual_current": "Net Debt / EBITDA 1.97x (EUR 856.2m / EUR 435.6m); OCF EUR 367.3m (~32% of gross debt) at 31-Dec-25",
+      "headroom": "Conservative utility leverage even after EUR 298m FY25 dividend",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Committed Undrawn Bank Credit & Overdraft Facilities + Cash",
+    "total_committed_capacity_usd_m": 633.0,
+    "drawn_amount_usd_m": 79.0,
+    "undrawn_available_usd_m": 554.0,
+    "maturity": "Revolving / Multi-Bank",
+    "rcf_financial_covenants": "AR 2025 Note 17 reports EUR 297.1m (~$321m) unused committed bank lines alongside EUR 288.8m ($312m) cash against EUR 315m Mar-28 bond.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.5,
+    "restructuring_framework": "Slovak Republic Regulated Electricity Distribution Utility (51% State / 49% E.ON SE)",
+    "thesis": "Monopoly Western/Eastern Slovakia regulated electricity DSO (ZSD + VSD) generating EUR 435.6m EBITDA at 1.97x net leverage, backed by 51% state / 49% E.ON ownership."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-22",
+    "verdict": {
+      "stance": "Marketweight / S&P 'A' Slovak Grid Monopoly Balancing Heavy Capex & State/E.ON Dividends",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "ZSE combines Western and Eastern Slovakia's monopoly regulated electricity DSOs (ZSD and VSD) alongside VSE/ZSE Energia supply, delivering EUR 2,274m revenue (+1.2% YoY), EUR 435.6m EBITDA (+9.5% YoY), and +EUR 92.9m strict FCF after EUR 274.4m grid capex in FY25. Net debt rose from EUR 629.8m (1.58x) to EUR 856.2m (1.97x) as EUR 298.4m dividends outstripped FCF, though EUR 288.8m cash and EUR 297.1m undrawn lines preserve ample liquidity."
+    },
+    "positives": [
+      "Strategic monopoly grid infrastructure: regulated electricity distribution (ZSD & VSD) contributes ~85% of EBITDA under RONI tariff supervision.",
+      "Supportive institutional shareholder structure: 51% Slovak Republic and 49% E.ON SE (`A`/`BBB+`), plus EUR 350.4m long-dated EIB funding out to Dec-32.",
+      "Ample liquidity headroom: EUR 288.8m unrestricted cash and EUR 297.1m undrawn credit lines cover near-term working capital and grid investment."
+    ],
+    "negatives": [
+      "Debt-funded dividend distributions: FY25 dividend of EUR 298.4m exceeded FY25 FCF (EUR 92.9m), lifting net leverage from 1.58x to 1.97x.",
+      "Elevated grid modernization capex (EUR 274.4m in FY25, up +28.4% YoY) limits organic deleveraging post-dividends.",
+      "Concentrated EUR 315m Eurobond wall (`XS1782806357`) due Mar-28 will reprice upward from its 1.750% legacy coupon."
+    ],
+    "background": {
+      "business_overview": "Integrated Slovak utility operating regulated electricity distribution (ZSD, VSD) and retail electricity/gas supply across western and eastern Slovakia.",
+      "asset_perimeter": "EUR 3.41bn consolidated assets; expanded via 2023 VSE/VSD acquisition uniting Western and Eastern Slovak electricity grids.",
+      "ownership_governance": "51% Slovak Republic (Ministry of Economy) and 49% E.ON SE (with management responsibility)."
+    },
+    "recent_drivers": [
+      "FY25 Audited AR: Revenue EUR 2,274.1m, EBITDA EUR 435.6m (+9.5% YoY as regulated grid earnings recovered vs 2024 price/cap distortion), NPAT EUR 212.5m.",
+      "Capex & EU Grants: Cash PP&E/intangible capex jumped 28.4% YoY to EUR 274.4m, partially offset by EUR 49.6m EU capex grants received.",
+      "2025 Term Debt Refi: Raised EUR 300m in 2030 bank term loans (Tatra/ČSOB/UniCredit) and extended liquidity buffer to EUR 585.9m (cash + undrawn)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited Annual Report Release",
+        "impact": "Monitors grid capex trajectory, RONI allowed returns, and dividend-to-FCF balance."
+      },
+      {
+        "date": "2028-03-02",
+        "event": "EUR 315m 1.750% Senior Bond Maturity (XS1782806357)",
+        "impact": "Primary bond refinancing milestone under S&P 'A' rating framework."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Clarify the dividend payout framework agreed between the Slovak state and E.ON given EUR 298.4m FY25 distributions lifted net leverage to 1.97x.",
+        "focus_area": "Shareholder Distributions",
+        "relevance": "Key determinant of whether Net Debt / EBITDA trends above 2.0x-2.3x."
+      },
+      {
+        "question": "Detail FY26-FY27 grid investment budget net of EU Modernization Fund grants.",
+        "focus_area": "Capex & Grants",
+        "relevance": "Establishes post-capex FCF before dividends."
+      },
+      {
+        "question": "Confirm timing and format for refinancing the EUR 315m Mar-28 Eurobond vs EUR 297.1m undrawn bank lines.",
+        "focus_area": "Liability Management",
+        "relevance": "Monitors transition from 1.750% coupon to prevailing EUR IG curve."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Grid Investment & S&P 'A' Rating Maintenance",
+      "management_target": "Deliver Western/Eastern grid upgrades while retaining S&P 'A' rating & <2.5x Net Debt/EBITDA",
+      "current_runrate": "FY25 EBITDA EUR 435.6m, Capex EUR 274.4m, Net Leverage 1.97x, Liquidity EUR 585.9m",
+      "tracking_status": "On Track",
+      "variance_analysis": "Leverage rose +0.39x YoY on EUR 298m dividend, staying inside S&P 'A' headroom.",
+      "last_guided_source": "ZSE Annual Report 2025",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-30",
+    "period": "FY 2026 Audited Annual Report",
+    "source": "ZSE IR Annual Reporting Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "Clarify the dividend payout framework agreed between the Slovak state and E.ON given EUR 298.4m FY25 distributions lifted net leverage to 1.97x.",
+      "focus_area": "Shareholder Distributions",
+      "relevance": "Key determinant of whether Net Debt / EBITDA trends above 2.0x-2.3x."
+    },
+    {
+      "question": "Detail FY26-FY27 grid investment budget net of EU Modernization Fund grants.",
+      "focus_area": "Capex & Grants",
+      "relevance": "Establishes post-capex FCF before dividends."
+    },
+    {
+      "question": "Confirm timing and format for refinancing the EUR 315m Mar-28 Eurobond vs EUR 297.1m undrawn bank lines.",
+      "focus_area": "Liability Management",
+      "relevance": "Monitors transition from 1.750% coupon to prevailing EUR IG curve."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "zse_slovakia",
+      "sector": "Utilities",
+      "topic": "Initiation — FY23-FY25 Audited ZSE Annual Reports",
+      "source": "ZSE Group AR 2024 & AR 2025 (elektrina.sk / skupinaZSE)",
+      "note": "FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; Net Debt EUR 856.2m (1.97x) with EUR 288.8m cash + EUR 297.1m undrawn."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Initiation — Audited FY23-FY25 ZSE Slovakia Credit Profile",
+      "source": "ZSE Group Audited Annual Reports 2024 & 2025",
+      "status": "Current Living View",
+      "summary": "Initiated from audited IFRS statements: FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; net debt EUR 856.2m (1.97x) post EUR 298.4m dividend."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.58,
+      "ebitda": 397.86,
+      "fcf": 54.45,
+      "guidance_status": "On Track"
+    }
+  ]
+}

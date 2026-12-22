@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 21-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 22-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -44,6 +44,7 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Active security operations continue against Fano militias in Amhara and OLA in Oromia, impacting regional revenue and agriculture (UN OCHA, Oct-26). [08-Oct-26]
 ## 6. IMF and official sector
 - 48-month USD 3.4bn Extended Credit Facility (ECF) approved 29-Jul-24; fifth review completed 15-Jul-26 with cumulative disbursements of ~$2.65bn (IMF, 15-Jul-26). [08-Oct-26]
+- Reached IMF staff-level agreement (21-Dec-26 post Dec 2–15 mission) on the sixth ECF review (SDR 154.11m / ~$205m) and a new 18-month Resilience and Sustainability Facility (SDR 451.05m / ~$599m, 150% of quota; ~$804m combined), pending late Jan-27 Executive Board approval (IMF, 21-Dec-26). [22-Dec-26]
 ## 7. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 ## 8. Restructuring and recovery (if relevant)
@@ -96,3 +97,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 20-Dec-26 (CEMBI credit & macro desk update)
 - [Ratings] Post-exchange sovereign normalization confirmed after the 98.46% $1.0bn exchange: Moody's 'Caa1' (Positive outlook) and S&P 'CCC+' (Stable), with the new $880m 6.15% Jul-2029 amortising notes clearing Ethiopia's 3-year default (MoFED / Moody's / S&P, Dec-26).
+
+### 22-Dec-26 (CEMBI credit & macro desk update)
+- [IMF] IMF mission and Ethiopian authorities reached staff-level agreement (21-Dec-26 following Dec 2–15 talks) on the 6th ECF review (SDR 154.11m / ~$205m, taking cumulative ECF disbursements toward ~$2.85bn) alongside a new 18-month RSF arrangement of SDR 451.05m (~$599m, 150% of quota; ~$804m combined package), tentatively scheduled for IMF Executive Board approval in late Jan-27 (IMF / Capital Ethiopia / StockMarket.et, 21-Dec-26).

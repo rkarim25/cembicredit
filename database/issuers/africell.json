@@ -1423,6 +1423,19 @@
       "ebitda": 79.5,
       "fcf": -33.9,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "B- Positive (Fitch, Oct-26) / B3",
+      "price": 103.24,
+      "ytm": 9.26,
+      "spread_bp": 452,
+      "net_leverage": 6.08,
+      "ebitda": 79.5,
+      "fcf": -33.9,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [

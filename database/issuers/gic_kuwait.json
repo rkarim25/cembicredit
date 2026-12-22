@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "id": "gic_kuwait",
+    "name": "Gulf Investment Corporation G.S.C. (GIC)",
+    "ticker": "GIC",
+    "country": "Kuwait",
+    "region": "GCC",
+    "sector": "Financials",
+    "type": "bank",
+    "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+    "ytm": null,
+    "price": null,
+    "spread_bp": null,
+    "benchmark_bond": "GIC $2.5bn EMTN Programme (MYR 155m / $38m 5.30% due 2027)",
+    "bbg_ticker": "GICORP Corp",
+    "model_file": "Gulf_Investment_Corporation_Credit_Model.xlsx",
+    "currency": "USD",
+    "amount_outstanding_usd_m": 38.0,
+    "last_updated": "2026-12-22",
+    "financials_currency": "USD",
+    "model_type": "bank",
+    "tier": "Investment Grade",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "provenance": "Initiated 22-Dec-26 from Gulf Investment Corporation G.S.C. Audited IFRS Annual Reports 2024 & 2025 (gic.com.kw); bond quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gulf_Investment_Corporation_Credit_Model.xlsx",
+    "notion_id": "43e1d0ad-68c6-8149-9d95-e73d56f5f478"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "currency": "USD",
+      "source": "Gulf Investment Corporation G.S.C. Audited Annual Report 2025 (5-Year Financial Summary p.6, USD m)",
+      "revenue": 277.0,
+      "net_profit": 203.0,
+      "assets": 3690.0,
+      "deposits": 792.0,
+      "equity": 2802.0,
+      "car_pct": 33.4,
+      "cet1_pct": 33.4,
+      "is_audited": true
+    },
+    {
+      "period": "2024A",
+      "currency": "USD",
+      "source": "Gulf Investment Corporation G.S.C. Audited Annual Report 2025 (p.57-58, 71-75, 91, USD m)",
+      "revenue": 321.0,
+      "nii": -9.0,
+      "net_profit": 239.0,
+      "gross_debt": 444.0,
+      "assets": 3446.0,
+      "loans": 102.0,
+      "deposits": 409.0,
+      "equity": 2885.0,
+      "car_pct": 33.0,
+      "cet1_pct": 33.0,
+      "lcr_pct": 124.0,
+      "is_audited": true
+    },
+    {
+      "period": "2025A",
+      "currency": "USD",
+      "source": "Gulf Investment Corporation G.S.C. Audited Annual Report 2025 (p.57-58, 71-75, 91, USD m)",
+      "revenue": 313.0,
+      "nii": 0.0,
+      "net_profit": 230.0,
+      "gross_debt": 482.0,
+      "assets": 3504.0,
+      "loans": 197.0,
+      "deposits": 444.0,
+      "equity": 2875.0,
+      "car_pct": 32.5,
+      "cet1_pct": 32.5,
+      "lcr_pct": 166.0,
+      "is_audited": true
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Term Finance / MYR 155m 5.30% Fixed Notes due 2027 ($2.5bn EMTN)",
+      "currency": "MYR",
+      "amount_outstanding_usd_m": 38.0,
+      "maturity": "2027-06-30",
+      "seniority": "Senior Unsecured",
+      "coupon": "5.300% (hedged USD SOFR-linked)",
+      "rank": 1,
+      "note": "Sole capital-markets bond outstanding (USD 38m eq at 31-Dec-25 vs USD 444m FI deposits)."
+    },
+    {
+      "instrument": "Deposits from Banks & Financial Institutions",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 444.0,
+      "maturity": "Short-Term",
+      "seniority": "Senior Unsecured Wholesale Deposit",
+      "coupon": "Market MM",
+      "rank": 2,
+      "note": "USD 444m at 31-Dec-25; GIC maintains 166% LCR and USD 2.88bn total equity."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 38.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 38.0,
+    "source": "GIC Annual Report 2025 Note 13 / Liabilities (USD 38m MYR EMTN due 2027; FI deposits USD 444m short-term money market)."
+  },
+  "covenant_analysis": {
+    "cbk_basel_capital": {
+      "covenant_type": "Central Bank of Kuwait Basel III CAR / CET1 & LCR",
+      "covenant_threshold": ">= 13.0% CAR / >= 100% LCR",
+      "actual_current": "32.5% CAR / 32.5% CET1 / 166% LCR (31-Dec-25)",
+      "headroom": "1,950 bps CAR headroom; equity represents 82.0% of total assets",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$2.5bn EMTN Capacity & Liquid Treasury Portfolio",
+    "total_committed_capacity_usd_m": 2500.0,
+    "drawn_amount_usd_m": 38.0,
+    "undrawn_available_usd_m": 2462.0,
+    "maturity": "Revolving EMTN + Liquid Investments",
+    "rcf_financial_covenants": "166% LCR and USD 1.98bn liquid placements/debt securities against just USD 482m total borrowings & FI deposits (31-Dec-25).",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 100.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 1.0,
+    "restructuring_framework": "Supranational-Owned GCC Sovereign Wealth / Merchant DFI (6 GCC States Equal Equity)",
+    "thesis": "Ultra-low-leverage (82% equity-to-assets, 32.5% CET1) supranational DFI equally owned by Kuwait, Saudi Arabia, UAE, Qatar, Oman, and Bahrain with USD 2.88bn equity vs USD 482m total debt/deposits."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-22",
+    "verdict": {
+      "stance": "Overweight / 82%-Equity Supranational GCC DFI (32.5% CET1, Fitch Pos Outlook)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Owned equally (16.7% each) by all six GCC sovereigns, Gulf Investment Corporation operates an exceptionally unlevered balance sheet (USD 2,875m equity vs USD 3,504m assets = 82.0% equity capitalization; 32.5% CET1/CAR). Principal industrial/infrastructure associates and liquid treasury investments generated USD 313m net operating income and USD 230m net profit in FY25 with just USD 482m in total debt and wholesale deposits."
+    },
+    "positives": [
+      "Sovereign consortium ownership: equally owned (16.67% each) by the six GCC member states (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain), underpinning Moody's A2 / Fitch BBB+ Positive ratings.",
+      "Exceptional capitalization & minimal debt: USD 2.88bn shareholders' equity funds 82% of USD 3.50bn assets (32.5% CET1/CAR) with only USD 38m EMTN bonds and USD 444m FI deposits.",
+      "Consistent earnings: FY25 net profit of USD 230m (8.0% RoAE) followed USD 239m in FY24, led by USD 191m income from strategic GCC power, aluminium, and industrial associates."
+    ],
+    "negatives": [
+      "Direct-equity earnings concentration: ~61% of FY25 net operating income comes from unlisted/strategic GCC industrial & utility associates (subject to cyclical metals/petchem spreads).",
+      "Limited bond liquidity: only USD 38m MYR EMTN notes outstanding under the $2.5bn programme until fresh USD issuance occurs.",
+      "High dividend payout: distributed USD 210m dividend to GCC shareholder governments in FY25 (~91% of NPAT), keeping retained equity flat around USD 2.88bn."
+    ],
+    "background": {
+      "business_overview": "Pan-GCC development and principal investment bank established in 1983 under a six-state treaty to develop strategic industrial, power/water, financial, and infrastructure assets across the Gulf.",
+      "asset_perimeter": "USD 3.50bn balance sheet split between USD 1.15bn strategic equity associates, USD 1.38bn debt securities, USD 0.34bn managed funds/equities, and USD 0.20bn bank placements.",
+      "ownership_governance": "100% jointly and equally owned by the Governments of Bahrain, Kuwait, Oman, Qatar, Saudi Arabia, and the UAE; supervised by the Central Bank of Kuwait."
+    },
+    "recent_drivers": [
+      "FY25 Audited AR: Net Operating Income USD 313m (-2.5% YoY), Net Profit USD 230m (-3.8% YoY), Total Equity USD 2,875m, CET1/CAR 32.5%, LCR 166% (+42 pts YoY).",
+      "Debt Compression: Term finance remains minimal at USD 38m (MYR 5.30% 2027 notes) while FI deposits rose modestly from USD 409m to USD 444m.",
+      "Rating Momentum: Fitch holds a Positive Outlook on GIC's BBB+ IDR alongside Moody's A2 Stable."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-15",
+        "event": "FY2026 Audited Annual Report Release",
+        "impact": "Tracks dividend payout to GCC states and GCC associate dividend distributions."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "MYR 155m ($38m) 5.30% EMTN Maturity / Potential New EMTN Issuance",
+        "impact": "Monitors whether GIC taps USD markets to fund new GCC infrastructure equity pipelines."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline 2027 funding plans under the $2.5bn EMTN programme ahead of the $38m MYR maturity.",
+        "focus_area": "Wholesale Issuance",
+        "relevance": "Determines potential new CEMBI/EMBI USD supply."
+      },
+      {
+        "question": "Detail cash dividend flow and outlook across core industrial/utility associates (e.g. Alba/power/steel JVs).",
+        "focus_area": "Associate Cash Conversion",
+        "relevance": "Assesses cash coverage of annual sovereign shareholder dividends."
+      },
+      {
+        "question": "Clarify capital deployment appetite relative to maintaining 30%+ CET1/CAR.",
+        "focus_area": "Capital Buffer",
+        "relevance": "Tracks drivers toward a Fitch A- upgrade."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Supranational Capital & Liquidity Preservation",
+      "management_target": "Sustain CET1/CAR >25% and LCR >100% while funding GCC strategic pipeline",
+      "current_runrate": "FY25 NPAT USD 230m; CET1/CAR 32.5%; LCR 166%; Equity/Assets 82.0%",
+      "tracking_status": "Ahead of Target",
+      "variance_analysis": "LCR jumped from 124% to 166% while CET1 stayed >32% post USD 210m dividend.",
+      "last_guided_source": "GIC Annual Report 2025",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-15",
+    "period": "FY 2026 Audited Annual Report",
+    "source": "GIC IR Annual Report Cadence (gic.com.kw)"
+  },
+  "management_questions": [
+    {
+      "question": "Outline 2027 funding plans under the $2.5bn EMTN programme ahead of the $38m MYR maturity.",
+      "focus_area": "Wholesale Issuance",
+      "relevance": "Determines potential new CEMBI/EMBI USD supply."
+    },
+    {
+      "question": "Detail cash dividend flow and outlook across core industrial/utility associates (e.g. Alba/power/steel JVs).",
+      "focus_area": "Associate Cash Conversion",
+      "relevance": "Assesses cash coverage of annual sovereign shareholder dividends."
+    },
+    {
+      "question": "Clarify capital deployment appetite relative to maintaining 30%+ CET1/CAR.",
+      "focus_area": "Capital Buffer",
+      "relevance": "Tracks drivers toward a Fitch A- upgrade."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "gic_kuwait",
+      "sector": "Financials",
+      "topic": "Initiation — Audited FY23-FY25 GIC Annual Report",
+      "source": "Gulf Investment Corporation AR 2025 (gic.com.kw)",
+      "note": "FY25 net op income $313m, NPAT $230m, assets $3,504m, equity $2,875m (82% equity/assets), CET1/CAR 32.5%, LCR 166%, term debt $38m."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Initiation — Audited FY23-FY25 Gulf Investment Corporation Profile",
+      "source": "GIC Audited Annual Report 2025",
+      "status": "Current Living View",
+      "summary": "Initiated from audited IFRS statements: FY25 net op income $313m, NPAT $230m, assets $3,504m, equity $2,875m, CET1/CAR 32.5%, LCR 166%, gross debt/deposits $482m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    }
+  ]
+}

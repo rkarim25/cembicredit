@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "id": "tamar_petroleum",
+    "name": "Tamar Petroleum Ltd.",
+    "ticker": "TMRP",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "A1.il Stable (Midroog)",
+    "ytm": null,
+    "price": null,
+    "spread_bp": null,
+    "benchmark_bond": "TMRP 4.69% Senior Secured Series A due Aug 2028 (IL0011413320)",
+    "bbg_ticker": "TMRPIT Corp",
+    "model_file": "Tamar_Petroleum_Credit_Model.xlsx",
+    "currency": "USD",
+    "amount_outstanding_usd_m": 729.0,
+    "last_updated": "2026-12-22",
+    "financials_currency": "USD",
+    "model_type": "corp",
+    "tier": "Investment Grade",
+    "fcf_2024a": 53.36,
+    "net_leverage_2024a": 2.93,
+    "provenance": "Initiated 22-Dec-26 from Tamar Petroleum Ltd. Audited FY2025 & Reviewed H1/Q2 2026 IFRS Statements (tamarpetroleum.co.il); bond quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tamar_Petroleum_Credit_Model.xlsx",
+    "notion_id": "43e1d0ad-68c6-8190-bfd4-c5e3994a2616"
+  },
+  "fcf_accounting_rule": "Reported IFRS operating cash flow (USD 151.11m FY25; USD 40.91m H126) is stated after income taxes and oil/gas profits levy paid (USD 56.48m FY25; USD 57.84m H126), whereas cash interest paid is classified in financing cash flows (USD 33.35m FY25; USD 20.37m H126). Strict Free Cash Flow equals OCF minus cash Capex minus cash Interest paid (FY25: 151.11 - 22.95 - 33.35 = +USD 94.81m; H126: 40.91 - 13.83 - 20.37 = +USD 6.71m due to seasonal H1 tax/levy settlement).",
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "currency": "USD",
+      "source": "Tamar Petroleum Ltd. Audited IFRS Financial Statements 2025 (2023 comparative, USD m)",
+      "revenue": 234.02,
+      "ebit": 153.7,
+      "da": 38.54,
+      "ebitda": 192.24,
+      "calculated_ebitda": 192.24,
+      "reported_ebitda": 192.24,
+      "net_profit": 49.51,
+      "ocf": 89.7,
+      "capex": 40.23,
+      "cash_interest": 38.63,
+      "tax_expense": 88.11,
+      "fcf": 10.84,
+      "cash": 32.17,
+      "is_audited": true,
+      "cfo": 89.7,
+      "notes": "IFRS CFO (89.7m) is after cash taxes & Sheshinski levy (88.11m) but before cash interest paid in CFF (38.63m); Strict FCF = CFO - Capex - Cash Interest = 10.84m."
+    },
+    {
+      "period": "2024A",
+      "currency": "USD",
+      "source": "Tamar Petroleum Ltd. Audited IFRS Financial Statements 2025 (2024 comparative, USD m)",
+      "revenue": 263.38,
+      "ebit": 169.73,
+      "da": 41.94,
+      "ebitda": 211.67,
+      "calculated_ebitda": 211.67,
+      "reported_ebitda": 211.67,
+      "net_profit": 58.56,
+      "ocf": 156.18,
+      "capex": 66.54,
+      "cash_interest": 36.28,
+      "tax_expense": 43.26,
+      "fcf": 53.36,
+      "cash": 78.52,
+      "gross_debt": 699.0,
+      "net_debt": 620.48,
+      "net_leverage": 2.93,
+      "assets": 1224.24,
+      "equity": 427.78,
+      "is_audited": true,
+      "cfo": 156.18,
+      "notes": "IFRS CFO (156.18m) is after cash taxes & Sheshinski levy (43.26m) but before cash interest paid in CFF (36.28m); Strict FCF = CFO - Capex - Cash Interest = 53.36m."
+    },
+    {
+      "period": "2025A",
+      "currency": "USD",
+      "source": "Tamar Petroleum Ltd. Audited IFRS Financial Statements 2025 (USD m)",
+      "revenue": 252.92,
+      "ebit": 157.81,
+      "da": 44.91,
+      "ebitda": 202.72,
+      "calculated_ebitda": 202.72,
+      "reported_ebitda": 202.72,
+      "net_profit": 49.74,
+      "ocf": 151.11,
+      "capex": 22.95,
+      "cash_interest": 33.35,
+      "tax_expense": 56.48,
+      "fcf": 94.81,
+      "cash": 69.28,
+      "gross_debt": 642.85,
+      "net_debt": 573.57,
+      "net_leverage": 2.83,
+      "assets": 1201.07,
+      "equity": 447.99,
+      "is_audited": true,
+      "cfo": 151.11,
+      "notes": "IFRS CFO (151.11m) is after cash taxes & Sheshinski levy (56.48m) but before cash interest paid in CFF (33.35m); Strict FCF = CFO - Capex - Cash Interest = 94.81m."
+    },
+    {
+      "period": "H126",
+      "currency": "USD",
+      "source": "Tamar Petroleum Ltd. Reviewed H1/Q2 2026 Interim Condensed IFRS Financial Statements (30-Jun-26, USD m)",
+      "revenue": 139.68,
+      "ebit": 90.97,
+      "da": 23.58,
+      "ebitda": 114.55,
+      "calculated_ebitda": 114.55,
+      "reported_ebitda": 114.55,
+      "net_profit": 19.18,
+      "ocf": 40.91,
+      "capex": 13.83,
+      "cash_interest": 20.37,
+      "tax_expense": 57.84,
+      "fcf": 6.71,
+      "cash": 73.33,
+      "gross_debt": 729.1,
+      "net_debt": 655.77,
+      "net_leverage": 2.86,
+      "assets": 1187.5,
+      "equity": 367.26,
+      "is_audited": false,
+      "cfo": 40.91,
+      "notes": "IFRS CFO (40.91m) is after cash taxes & Sheshinski levy (57.84m) but before cash interest paid in CFF (20.37m); Strict FCF = CFO - Capex - Cash Interest = 6.71m."
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Senior Secured Term Bank Facility due Jul 2033 (USD 400m Drawn Jun-26)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 399.5,
+      "maturity": "2033-07-31",
+      "seniority": "First-Lien Senior Secured (Pari Passu on 16.75% Tamar Lease)",
+      "coupon": "Term SOFR + margin (~6.5% / ~5.65% swaps)",
+      "rank": 1,
+      "note": "Drawn Jun-26 to early-redeem Series B bonds; amortises semi-annually 2026-2033."
+    },
+    {
+      "instrument": "Series A Senior Secured Bonds 4.69% due Aug 2028 (IL0011413320)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 329.6,
+      "maturity": "2028-08-30",
+      "seniority": "First-Lien Senior Secured",
+      "coupon": "4.690% Fixed",
+      "rank": 2,
+      "note": "Amortising principal USD 38.3m current + USD 291.4m NC carrying at 30-Jun-26; Series B redeemed early May/Jun-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 22.0,
+    "2027": 55.0,
+    "2028": 295.0,
+    "2029": 70.0,
+    "2030_plus": 287.0,
+    "total_outstanding_usd_m": 729.0,
+    "source": "Tamar Petroleum H1 2026 Interim FS Note 4-5 (30-Jun-26: $329.6m Series A amortising + $399.5m 2033 syndicated loan)."
+  },
+  "covenant_analysis": {
+    "dscr_and_reserve_tail": {
+      "covenant_type": "Senior Secured Project DSCR & Distribution Lock-Up",
+      "covenant_threshold": "Min DSCR >= 1.15x (Lock-up ~1.25x-1.30x) / Reserve Life Covenant",
+      "actual_current": "Net Debt / annualized H126 EBITDA 2.86x ($655.8m / $229.1m ann.); pre-levy EBITDA margin 82.0%",
+      "headroom": "Comfortable project DSCR; note ~44-50% effective tax+oil/gas levy post-recovery",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Project Debt Service Reserve & Cash / ST Deposits",
+    "total_committed_capacity_usd_m": 120.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 120.0,
+    "maturity": "Project Reserve Accounts",
+    "rcf_financial_covenants": "USD 73.3m unrestricted cash & ST deposits at 30-Jun-26 alongside USD 46.8m dedicated NC debt-service reserve deposits ($120.1m total liquid reserves).",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Israeli Project-Finance Ring-Fenced Gas Concession (16.75% Tamar Lease)",
+    "thesis": "Pure-play 16.75% working interest in Israel's flagship producing offshore Tamar gas field (~80% pre-levy EBITDA margins, long-term domestic IEC/industrial & Egypt export take-or-pay GSA contracts, ~$2.0bn+ 2P NPV10)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-22",
+    "verdict": {
+      "stance": "Marketweight / Ring-Fenced Offshore Gas Cash Generator Post-Series B Refinancing",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Tamar Petroleum holds an unencumbered 16.75% working interest in Israel's flagship Tamar offshore gas field, delivering USD 139.7m net revenue (+12.7% YoY) and USD 114.6m pre-levy EBITDA (82.0% margin) in H126 as the third pipeline expansion boosted production capacity. Following the Jun-26 USD 400m syndicated bank loan that redeemed Series B early and pushed debt out to 2033, net leverage stands at ~2.86x (excl. $46.8m restricted DSR)."
+    },
+    "positives": [
+      "Tier-1 offshore gas asset: 16.75% stake in Chevron-operated Tamar reservoir underpinned by domestic utility/industrial take-or-pay GSAs and Egypt export volumes.",
+      "80%+ pre-levy EBITDA margins & low ongoing capex (USD 13.8m in H126 vs USD 114.6m EBITDA) post-third-pipeline expansion.",
+      "Extended debt maturity profile: USD 400m 2033 syndicated loan retired the $277m Series B bonds early in Jun-26, smoothing debt service."
+    ],
+    "negatives": [
+      "Sheshinski oil & gas profits levy: USD 56.4m in FY25 and USD 57.8m in H126 paid in taxes/levies consumes >45% of pre-levy cash generation.",
+      "Single-asset concentration & Middle East conflict risk: revenue depends entirely on offshore Tamar field uptime and regional export pipeline stability.",
+      "Distributable cash outflow: paid USD 100m shareholder dividends in H126 alongside Series B refinancing, nudging net debt up from $573.6m to $655.8m."
+    ],
+    "background": {
+      "business_overview": "Special-purpose single-asset Israeli E&P vehicle owning 16.75% of the offshore Tamar and Dalit natural gas leases operated by Chevron.",
+      "asset_perimeter": "16.75% working interest in Tamar reservoir plus condensate sales; USD 1.19bn total assets.",
+      "ownership_governance": "TASE-listed public vehicle (`TMRP`) ring-fenced under Israeli project-finance trust indenture."
+    },
+    "recent_drivers": [
+      "H126 Financial Performance: Net revenue rose +12.7% YoY to USD 139.68m, pre-levy EBITDA USD 114.55m; one-off ~$10m Series B early redemption expense trimmed NPAT to USD 19.18m.",
+      "Capital Structure Reset (Jun-26): Raised USD 400m 7-year syndicated bank loan (due 2033) to early-redeem Series B bonds and fund $100m dividend.",
+      "Tamar Expansion: Third subsea gathering line expansion completed, raising total Tamar capacity to ~1.6 bcf/d."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Financial Statements & Updated NSAI 2P Reserve Report",
+        "impact": "Verifies full-year post-expansion volumes, levy cash taxes, and NPV10 reserve cover."
+      },
+      {
+        "date": "2028-08-30",
+        "event": "Series A Senior Secured Bonds Final Maturity (USD 329.6m amortising)",
+        "impact": "Key maturity milestone ahead of final 2033 bank loan tail."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide updated 2026-2027 gas off-take split between domestic Israeli IPPs and Egypt/Jordan exports and realization pricing.",
+        "focus_area": "Revenue & Export Mix",
+        "relevance": "Confirms volume growth following Tamar optimization expansion."
+      },
+      {
+        "question": "Detail expected annual Sheshinski petroleum profits levy cash outflows over 2027-2029.",
+        "focus_area": "Tax & Levy Drag",
+        "relevance": "Critical to post-levy DSCR and deleveraging velocity."
+      },
+      {
+        "question": "Clarify minimum cash retention / dividend lock-up tests under the new USD 400m bank facility vs Series A indenture.",
+        "focus_area": "Dividend Lock-Up",
+        "relevance": "Tests further leveraging risk following the $100m H126 dividend."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Expansion Production & Series B Refinancing",
+      "management_target": "Ramp expanded Tamar capacity while refinancing Series B into long-dated bank debt",
+      "current_runrate": "H126 net rev $139.7m (+13% YoY), EBITDA $114.6m; Series B retired Jun-26 via $400m 2033 loan",
+      "tracking_status": "On Track",
+      "variance_analysis": "Completed Series B liability management; H126 FCF compressed by seasonal levy payment.",
+      "last_guided_source": "Tamar Petroleum H1 2026 FS",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Audited Annual Report",
+    "source": "Tamar Petroleum TASE / IR Filing Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "Provide updated 2026-2027 gas off-take split between domestic Israeli IPPs and Egypt/Jordan exports and realization pricing.",
+      "focus_area": "Revenue & Export Mix",
+      "relevance": "Confirms volume growth following Tamar optimization expansion."
+    },
+    {
+      "question": "Detail expected annual Sheshinski petroleum profits levy cash outflows over 2027-2029.",
+      "focus_area": "Tax & Levy Drag",
+      "relevance": "Critical to post-levy DSCR and deleveraging velocity."
+    },
+    {
+      "question": "Clarify minimum cash retention / dividend lock-up tests under the new USD 400m bank facility vs Series A indenture.",
+      "focus_area": "Dividend Lock-Up",
+      "relevance": "Tests further leveraging risk following the $100m H126 dividend."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "tamar_petroleum",
+      "sector": "Oil & Gas",
+      "topic": "Initiation — Audited FY23-FY25 & Reviewed H126 IFRS Statements",
+      "source": "Tamar Petroleum FY25 & Q2/H1 2026 TASE Filings (tamarpetroleum.co.il)",
+      "note": "H126 net rev $139.68m (+13% YoY), pre-levy EBITDA $114.55m, OCF $40.91m, Capex $13.83m, Cash Int $20.37m, FCF $6.71m; Gross Debt $729.10m (Net Debt $655.77m / 2.86x)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Initiation — Audited FY23-FY25 & Reviewed H126 Tamar Petroleum Profile",
+      "source": "Tamar Petroleum Audited FY2025 & H1 2026 IFRS Statements",
+      "status": "Current Living View",
+      "summary": "Initiated from audited IFRS statements: FY25 net rev $252.9m, EBITDA $202.7m, FCF $94.8m; H126 rev $139.7m, EBITDA $114.6m, Gross Debt $729.1m post-$400m 2033 loan refi."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A1.il Stable (Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.93,
+      "ebitda": 211.67,
+      "fcf": 53.36,
+      "guidance_status": "On Track"
+    }
+  ]
+}

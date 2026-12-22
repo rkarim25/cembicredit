@@ -16,7 +16,7 @@
     "model_file": "Tabreed_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-814d-8f4d-da92a9c023b9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tabreed_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-22",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "AED",
     "provenance": "Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings, read 2026-11-29; quotes await [BBG]"
@@ -49,7 +49,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
-      "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
+      "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
       "revenue": 2456.0,
       "calculated_ebitda": 1268.0,
       "reported_ebitda": 1268.0,
@@ -59,21 +59,23 @@
       "capex": 192.6,
       "fcf": 809.4,
       "cash": 655.0,
-      "gross_debt": 6730.0,
-      "net_debt": 5830.0,
-      "net_leverage": 4.6,
+      "gross_debt": 6501.0,
+      "net_debt": 5846.0,
+      "net_leverage": 4.61,
       "interest_coverage": 3.8,
       "observations": "FY25 rev AED 2,456m; EBITDA AED 1,268m (51.6% margin); Organic Capex AED 192.6m (PPE 45.8m + CWIP 140.7m + Intangibles 6.1m) -> Organic FCF AED 809.4m (CFO 1,002.0m - 192.6m). Post-M&A FCF per Tabreed MD&A Glossary was -AED 328.2m after AED 1,190.0m PAL Cooling JV investment and +AED 52.4m associate disposal/JV-associate dividends; net debt/EBITDA 4.6x.",
       "cash_interest": 236.2,
       "tax_expense": 62.7,
-      "change_in_working_capital": -208.0
+      "change_in_working_capital": -208.0,
+      "assets": 14581.0,
+      "equity": 6672.2
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "AED",
-      "source": "Tabreed 9M 2026 Unaudited Interim Statement of Cash Flows (p.6/PDF p.8)",
-      "revenue": 1910.0,
+      "source": "Tabreed Q3/9M 2026 Unaudited Interim FS (p.4-8) & MDA (p.9-11, AED m)",
+      "revenue": 1914.2,
       "calculated_ebitda": 955.0,
       "reported_ebitda": 955.0,
       "ebitda": 955.0,
@@ -87,7 +89,14 @@
       "tax_expense": 56.9,
       "change_in_working_capital": -17.9,
       "fcf": 687.5,
-      "cash": 530.4
+      "cash": 530.4,
+      "ebit": 579.2,
+      "da": 269.1,
+      "net_profit": 348.6,
+      "ocf": 882.2,
+      "gross_debt": 6331.0,
+      "assets": 14619.0,
+      "equity": 6772.7
     }
   ],
   "capital_structure_tranches": [
@@ -152,7 +161,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-22",
     "verdict": {
       "stance": "Overweight IG Infrastructure / 50%+ Margin Mubadala & ENGIE-Backed Utility (BBB/Baa3)",
       "target_price": null,
@@ -259,6 +268,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "22-Dec-26 Financial Depth Update \u2014 9M26 OCF, EBIT/D&A & Balance Sheet",
+      "source": "Tabreed Q3/9M 2026 Interim FS & MDA (DFM)",
+      "status": "Current Living View",
+      "summary": "Added full 9M26 EBIT (AED 579.2m), D&A (AED 269.1m), NPAT (AED 348.6m), OCF (AED 882.2m), Gross Debt (AED 6,331m), Assets (AED 14,619m), and Equity (AED 6,772.7m) alongside FY25 balance-sheet debt reconciliation."
+    },
     {
       "date": "2026-11-29",
       "title": "Initial Filings Build (Tabreed FY24/FY25 Annual Reports & 9M 2026 DFM Filings)",
@@ -466,6 +482,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.67,
+      "ebitda": 1252.0,
+      "fcf": 970.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
       "price": null,
       "ytm": null,

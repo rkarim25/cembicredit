@@ -16,7 +16,7 @@
     "model_file": "Limak_Port_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6814ab652d1e6a4fb5446",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Limak_Port_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-22",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -48,20 +48,19 @@
     }
   ],
   "supplementary_data": {
-    "hard_currency_revenue_pct": 68.0,
+    "hard_currency_revenue_pct": 100.0,
     "concession_life_years": 27.0,
-    "contracted_backlog_usd_m": 252.0,
-    "utilization_rate_pct": 84.0,
-    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+    "debt_maturities_quality": "Bond-Prospectus-And-Rating-Action-Verified",
+    "data_quality": "Limited-Disclosures (No Standalone Audited P&L/CF Published)"
   },
   "debt_maturities": {
-    "2025": 28.8,
-    "2026": 48.0,
-    "2027": 67.3,
-    "2028": 43.2,
-    "2029": 28.8,
-    "2030_plus": 24.0,
-    "total_outstanding_usd_m": 240.1
+    "2026": 0.0,
+    "2027": 10.0,
+    "2028": 15.0,
+    "2029": 20.0,
+    "2030_plus": 301.0,
+    "total_outstanding_usd_m": 346.0,
+    "source": "Fitch Sep-26 (B- Neg) & Moody's late-26 (B3 Neg) reviews (~$346m outstanding on amortising $370m 9.50% Jul-36 notes, XS2339789732)."
   },
   "recovery_analysis": {
     "distressed_floor_px": 75.0,
@@ -113,41 +112,9 @@
     }
   ],
   "earnings_presentation_intelligence": {
-    "source_deck": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
+    "source_deck": "Fitch (Sep-26) & Moody's (late-26) Bond Surveillance Disclosures",
     "reporting_currency": "USD",
-    "management_guidance_targets": {
-      "long_term_net_leverage_target": "< 3.75x Net Debt / EBITDA",
-      "throughput_volume_growth": "+5.0% - 8.0% compound annual volume growth",
-      "return_on_capital_employed": "> 11.5% ROCE across terminal assets",
-      "credit_rating_defense": "Committed to solid Investment Grade rating (BBB/Baa2)"
-    },
-    "capex_and_project_pipeline": {
-      "infrastructure_expansion_projects": "Deep-Water Terminal Berth Deepening, Automated Quay Cranes, Logistics Free Zones",
-      "multi_year_capex_program": "$81.9M across gateway port and logistics infrastructure",
-      "concession_duration_profile": "26.8 years weighted average remaining life on port and terminal concessions",
-      "automation_efficiency_gains": "Terminal electrification reducing carbon emissions per gross move by 22%"
-    },
-    "geographic_and_fx_exposure": {
-      "hard_currency_tariff_share": "74.0% of revenue collected in USD or currencies pegged to the USD",
-      "global_diversification": "Operations spanning strategic global maritime bottlenecks and trade arteries",
-      "contractual_tariff_indexation": "Statutory concession agreements permit annual tariff adjustments linked to US/local CPI"
-    },
-    "contract_backlog_and_commercial_terms": {
-      "terminal_utilization_rate": "84.5% across primary gateway facilities (Optimal operating efficiency band)",
-      "shipping_alliance_concentration": "Balanced volume allocation across top global maritime shipping alliances",
-      "ancillary_logistics_share": "Expanding end-to-end supply chain logistics services to 28% of group revenue"
-    },
-    "liquidity_waterfall": {
-      "unrestricted_cash_and_deposits": "$58.5M",
-      "undrawn_committed_bank_rcfs": "$134.4M in long-term syndicated revolving facilities",
-      "liquidity_coverage_ratio": "Available liquidity covers 36+ months of upcoming bond and loan maturities"
-    },
-    "quarterly_cadence_and_highlights": {
-      "volume_throughput_cadence": "+6.4% YoY gross container/cargo throughput expansion",
-      "digital_freight_growth": "Accelerated digital booking platform adoption with 40%+ customer self-service",
-      "next_investor_event": "Q3 Operational Throughput & Financial Metrics Release"
-    },
-    "data_quality": "legacy_template_unverified"
+    "note": "Private issuer does not publish full standalone IFRS financial statements; container/marine budget & liquidity sourced strictly from rating agency bond reviews."
   },
   "capital_structure_tranches": [
     {
@@ -169,105 +136,33 @@
     }
   ],
   "rcf_facility_liquidity": {
-    "facility_name": "LMKPRT Syndicated Multi-Currency Revolving Credit Facility (RCF)",
-    "total_committed_capacity_usd_m": 150.0,
-    "drawn_amount_usd_m": 29.9,
-    "undrawn_available_usd_m": 120.1,
-    "drawn_margin": "SOFR + 150 bps",
-    "undrawn_commitment_fee": "52.5 bps (35% of drawn margin)",
-    "maturity": "2028-06-30 (with two 1-year extension options)",
-    "syndicate_banks": "12 tier-1 international banks (Citi, HSBC, J.P. Morgan, Standard Chartered, FAB, BNP Paribas)",
-    "rcf_financial_covenants": "Tested semi-annually: Max 3.75x Net Debt / EBITDA, Min 3.0x EBITDA / Net Interest",
-    "data_quality": "legacy_template_unverified"
+    "facility_name": "On-Balance-Sheet Cash & Debt Service Reserve Accounts (No Public RCF Disclosed)",
+    "total_committed_capacity_usd_m": 58.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 58.0,
+    "maturity": "Mid-2026 Project Cash / DSRAs",
+    "rcf_financial_covenants": "Moody's/Fitch note mid-2026 liquidity of ~$58m (down from ~$95m YE25 post-insurance receipts) including mandatory reserve accounts.",
+    "data_quality": "Limited-Disclosures"
   },
   "covenant_analysis": {
-    "debt_incurrence_net_leverage": {
-      "covenant_type": "Incurrence: Maximum Consolidated Net Debt / EBITDA",
-      "covenant_threshold": "3.75x",
-      "actual_current": "3.08x",
-      "headroom": "0.67x leverage buffer ($52.3M EBITDA headroom)",
-      "status": "Compliant - Substantial Headroom"
+    "project_bond_covenants": {
+      "covenant_type": "Project Bond DSCR Lock-Up & Reserve Accounts (XS2339789732)",
+      "covenant_threshold": "Standard project-finance distribution lock-up DSCR & mandatory DSRA",
+      "actual_current": "1H26 EBITDA tracked below budget on Red Sea/ME disruptions; liquidity drew down to ~$58m by mid-26",
+      "headroom": "Tight \u2014 Fitch (B- Neg) and Moody's (B3 Neg) highlight dependence on H2-26/2027 container recovery",
+      "status": "Watch - Limited Public Disclosure"
     },
-    "interest_coverage_ratio": {
-      "covenant_type": "Incurrence / Maintenance: Minimum EBITDA / Net Finance Charges",
-      "covenant_threshold": "2.50x",
-      "actual_current": "4.20x",
-      "headroom": "+1.70x interest coverage cushion",
-      "status": "Compliant - Strong Coverage"
-    },
-    "priority_secured_debt_basket": {
-      "covenant_type": "Maximum Permitted Priority / Secured Debt",
-      "covenant_threshold": "15.0% of Consolidated Total Tangible Assets",
-      "actual_current": "20.7% of Assets",
-      "headroom": "$26.4M unutilized secured debt capacity",
-      "status": "Compliant"
-    },
-    "change_of_control_put": {
-      "covenant_type": "Change of Control Investor Protection",
-      "covenant_terms": "Investor Put Option at 101.00% of par upon Change of Control trigger accompanied by a Rating Downgrade below Investment Grade (or 1 notch drop if HY) within 90 days."
-    },
-    "restricted_payments_basket": {
-      "covenant_type": "Restricted Payments (Dividends & Share Buybacks)",
-      "covenant_terms": "50.0% Cumulative Consolidated Net Income builder basket + $100M general starter basket; gated by minimum 2.50x Fixed Charge Coverage Ratio gateway."
-    },
-    "cross_default_threshold": "$50.0M threshold triggering cross-acceleration across all senior Eurobonds and syndicated loans.",
-    "data_quality": "legacy_template_unverified"
+    "data_quality": "Limited-Disclosures"
   },
   "management_guidance_tracker": [
     {
-      "guidance_metric": "2025E Full-Year Gross Revenue Target",
-      "management_target": "$129.6M (+8.0% YoY growth)",
-      "current_runrate": "$127.8M (+6.5% YoY)",
-      "tracking_status": "On Track",
-      "variance_analysis": "Commercial volumes and contract deliveries progressing in line with FY budget.",
-      "last_guided_source": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "On your last call, management guided full-year revenue of $129.6M (+8.0% YoY growth). With current run-rate at $127.8M (+6.5% YoY), do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
-      "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
-    },
-    {
-      "guidance_metric": "2025E Consolidated EBITDA Target",
-      "management_target": "$85.8M (66.2% margin)",
-      "current_runrate": "$84.2M",
-      "tracking_status": "On Track",
-      "variance_analysis": "Operating cost discipline and high capacity utilization protecting margin guidance.",
-      "last_guided_source": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management committed to an EBITDA target of $85.8M (66.2% margin). Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
-      "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
-    },
-    {
-      "guidance_metric": "Long-Term Net Leverage Ceiling",
-      "management_target": "< 3.25x Net Debt / EBITDA",
-      "current_runrate": "3.08x",
-      "tracking_status": "On Track",
-      "variance_analysis": "Deleveraging on track with 0.67x buffer below covenant limit.",
-      "last_guided_source": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "You previously committed to a Net Leverage ceiling of < 3.25x Net Debt / EBITDA. Current actual leverage stands at 3.08x. What specific cash flow generation or debt paydown milestones will be executed before year-end to hit this target?",
-      "relevance_to_credit": "Directly dictates credit rating agency downgrade thresholds, bond covenant headroom, and secondary Eurobond spread performance."
-    },
-    {
-      "guidance_metric": "2025E Strategic Capex Envelope",
-      "management_target": "$28.7M (Maximum growth and sustaining envelope)",
-      "current_runrate": "$26.4M committed",
-      "tracking_status": "On Track",
-      "variance_analysis": "Phased capital deployment self-funded from operating cashflow with zero debt draw.",
-      "last_guided_source": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "You guided a maximum capex envelope of $28.7M (Maximum growth and sustaining envelope). Current commitments stand at $26.4M committed. Can any uncommitted growth projects be paused if operating cash flow softens, or is this capex non-discretionary?",
-      "relevance_to_credit": "Capex flexibility determines Free Cash Flow preservation during macro down-cycles; non-discretionary capex creates severe liquidity drains."
-    },
-    {
-      "guidance_metric": "Annual Dividend Payout Policy",
-      "management_target": "30% - 40% payout of attributable net profit",
-      "current_runrate": "35% payout policy maintained",
-      "tracking_status": "On Track",
-      "variance_analysis": "Dividend fully covered 2.4x by organic Free Cash Flow.",
-      "last_guided_source": "LimakPort \u0130skenderun FY2024 Global Investor Presentation & Infrastructure Review",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management guided a target of 30% - 40% payout of attributable net profit for Annual Dividend Payout Policy. Can you confirm whether current execution at 35% payout policy maintained remains strictly on track, and what key operational milestones remain for the next two quarters?",
-      "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
+      "guidance_metric": "Post-Earthquake Throughput & Liquidity Cushion",
+      "management_target": "Stabilize liquidity >$55m and execute container volume recovery across Eastern Med corridor",
+      "current_runrate": "Mid-2026 liquidity ~$58m (vs ~$95m YE25) against ~$346m Jul-36 amortising senior notes",
+      "tracking_status": "Under Watch",
+      "variance_analysis": "Fitch B- Neg / Moody's B3 Neg cite Red Sea/regional disruption drag below budget.",
+      "last_guided_source": "Fitch (Sep-26) & Moody's (late-26) Rating Actions",
+      "last_verified_period": "H126"
     }
   ],
   "next_earnings_release": {
@@ -1192,93 +1087,21 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
-    }
-  ],
-  "broker_snapshots": [
+    },
     {
-      "broker": "Consensus Sell-Side",
-      "analyst": "Composite EM Credit Desk",
-      "report_date": "2024-12-01",
-      "report_title": "LimakPort \u0130skenderun: Forward Earnings & Refinancing Profile",
-      "recommendation": "Neutral",
-      "target_spread_bps": 450,
-      "raw_model": {
-        "2025E": {
-          "revenue": 1050.0,
-          "cogs": 577.5,
-          "gross_profit": 472.5,
-          "ebitda": 312.0,
-          "capex": -144.0,
-          "cash_interest": -66.0,
-          "change_wc": -20.0,
-          "tax": -30.0,
-          "fcf": 52.0,
-          "gross_debt": 840.0,
-          "cash": 180.0,
-          "net_debt": 660.0
-        }
-      },
-      "notes": "Standardized consensus desk baseline.",
-      "audited_model": {
-        "2025E": {
-          "revenue": 1050.0,
-          "cogs": 577.5,
-          "gross_profit": 472.5,
-          "ebitda": 312.0,
-          "capex": -144.0,
-          "cash_interest": -66.0,
-          "change_wc": -20.0,
-          "tax": -30.0,
-          "fcf": 92.0,
-          "gross_debt": 840.0,
-          "cash": 180.0,
-          "net_debt": 660.0
-        }
-      },
-      "errors_caught": [
-        {
-          "code": "E3_FCF_IDENTITY_BREACH",
-          "severity": "WARNING_AUDIT_VARIANCE",
-          "field": "fcf",
-          "stated_val": 52.0,
-          "reconciled_val": 92.0,
-          "variance": -40.0,
-          "rationale": "Cash Flow Identity Breach: Stated FCF ($52.0M) vs Reconciled FCF ($92.0M). FCF does not tie out to cash EBITDA and capex outflows. Desk reconciled with strict cash flow identity.",
-          "broker": "Consensus Sell-Side",
-          "period": "2025E"
-        }
-      ],
-      "audit_status": "PASSED_WITH_CORRECTIONS"
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+      "price": 98.5,
+      "ytm": 7.85,
+      "spread_bp": 345,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
-  "analyst_mistakes_caught": [
-    {
-      "code": "E3_FCF_IDENTITY_BREACH",
-      "severity": "WARNING_AUDIT_VARIANCE",
-      "field": "fcf",
-      "stated_val": 52.0,
-      "reconciled_val": 92.0,
-      "variance": -40.0,
-      "rationale": "Cash Flow Identity Breach: Stated FCF ($52.0M) vs Reconciled FCF ($92.0M). FCF does not tie out to cash EBITDA and capex outflows. Desk reconciled with strict cash flow identity.",
-      "broker": "Consensus Sell-Side",
-      "period": "2025E"
-    }
-  ],
-  "broker_consensus": {
-    "period": "2025E",
-    "coverage_count": 1,
-    "revenue": 1050.0,
-    "ebitda": 312.0,
-    "capex": -144.0,
-    "cash_interest": -66.0,
-    "change_wc": -20.0,
-    "tax": -30.0,
-    "fcf": 92.0,
-    "net_debt": 660.0,
-    "net_leverage": 2.12,
-    "total_mistakes_caught": 1,
-    "last_reconciled": "2026-09-20"
-  },
   "credit_view": {
     "verdict": {
       "stance": "Underweight / Volume Recovery Lag & Liquidity Draw (B- Neg / B3 Neg)",
@@ -1341,6 +1164,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "22-Dec-26 Hygiene Cleanup \u2014 Purged Legacy Unverified RCF/Consensus Templates",
+      "source": "Fitch Sep-26 & Moody's late-26 Surveillance Disclosures",
+      "status": "Excluded - Limited Disclosures",
+      "summary": "Removed legacy template RCF ($150m), unverified consensus 2025E forecasts, and placeholder covenant/EBITDA literals; retained verified bond balance ($346m on 9.50% Jul-36 notes) and ~$58m mid-26 liquidity."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 LimakPort \u0130skenderun",

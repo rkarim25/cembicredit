@@ -270,7 +270,7 @@
     {
       "issuer_id": "lhv_group",
       "sector": "Banks",
-      "topic": "Initiation — FY24-9M26 Estonian/UK Bank Profile",
+      "topic": "Initiation \u2014 FY24-9M26 Estonian/UK Bank Profile",
       "source": "AS LHV Group FY25 AR, Factbook & Q3-26 Report",
       "note": "9M26 assets EUR 10.10bn, loans EUR 5.95bn, CAR 20.25%, CET1 15.28%, MREL-TREA 35.04%, Stage 3 NPL 1.21%, LCR 173.9%."
     }
@@ -278,7 +278,7 @@
   "historical_notes": [
     {
       "date": "2026-12-21",
-      "title": "Initiation — FY24-9M26 AS LHV Group Profile",
+      "title": "Initiation \u2014 FY24-9M26 AS LHV Group Profile",
       "source": "LHV Group AR25, Factbook & Q3-26 Interim Report",
       "status": "Archived / Previous Note Run",
       "summary": "Initiated from primary audited/reviewed IFRS filings: 9M26 assets EUR 10.10bn, deposits EUR 7.74bn, Q3 NPAT EUR 37.5m (19.3% ROE), CAR 20.25%, MREL-TREA 35.04%, Moody's Baa2 Positive."
@@ -289,6 +289,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
       "price": null,
       "ytm": null,

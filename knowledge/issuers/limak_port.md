@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/limak_port.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- LIMPRT 9.50% Jul 2036 ($370m, XS2339789732): price 98.5, YTM 7.85%, spread 345bp (as of 2026-12-13).
+- LIMPRT 9.50% Jul 2036 ($370m, XS2339789732): price 98.5, YTM 7.85%, spread 345bp (as of 2026-12-22).
 - Rating as recorded: B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

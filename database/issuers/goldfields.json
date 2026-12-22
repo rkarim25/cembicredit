@@ -16,7 +16,7 @@
     "model_file": "Gold_Fields_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gold_Fields_Credit_Model.xlsx",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-22",
     "cognitive_credit_id": "goldfields",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/goldfields/description",
     "model_type": "corp",
@@ -30,7 +30,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Gold Fields FY2025 Audited Consolidated Financial Statements (JSE / NYSE), read 25-Nov-26",
+      "source": "Gold Fields Ltd FY2025 Audited SEC Form 20-F (p.72-73, USD m)",
       "revenue": 8751.3,
       "ebitda": 5637.4,
       "reported_ebitda": 5637.4,
@@ -40,7 +40,18 @@
       "observations": {
         "notes": "FY25 rev $8,751.3m, adj EBITDA $5,637.4m, net debt $1,442m ($959m ex-leases)."
       },
-      "calculated_ebitda": 5637.4
+      "calculated_ebitda": 5637.4,
+      "net_profit": 3645.4,
+      "ocf": 4534.1,
+      "capex": 1398.5,
+      "cash_interest": 159.9,
+      "tax_expense": 789.7,
+      "fcf": 3135.6,
+      "cash": 1779.2,
+      "gross_debt": 3221.2,
+      "assets": 15225.2,
+      "equity": 8672.4,
+      "cfo": 4534.1
     },
     {
       "period": "Q326",
@@ -55,9 +66,9 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "Gold Fields Ltd FY2024 Form 20-F XBRL (SEC EDGAR, CIK 0001172724), read 06-Dec-26; Gold Fields Ltd FY2024 Audited Annual Financial Report & Form 20-F (JSE / NYSE)",
+      "source": "Gold Fields Ltd FY2025 SEC Form 20-F (p.72-73, 2024A comparative USD m)",
       "net_profit": 1290.5,
-      "cfo": 1607.0,
+      "cfo": 1986.2,
       "capex": 1183.4,
       "cash_interest": 130.4,
       "tax_expense": 525.5,
@@ -68,7 +79,11 @@
       "ebitda": 2847.4,
       "reported_ebitda": 2847.4,
       "calculated_ebitda": 2847.4,
-      "fcf": 423.6
+      "fcf": 802.8,
+      "ocf": 1986.2,
+      "assets": 10142.9,
+      "equity": 5366.9,
+      "notes": "IFRS Net cash from operations before dividends $1,986.2m (post-interest $130.4m, royalties $136.1m, tax paid $525.5m) minus PP&E capex $1,183.4m = $802.8m Strict FCF (note: Cash-flows from operating activities line after $379.2m dividends paid was $1,607.0m)."
     }
   ],
   "supplementary_data": {
@@ -1262,6 +1277,19 @@
       "ebitda": 2847.4,
       "fcf": 423.6,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": 2847.4,
+      "fcf": 802.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1392,6 +1420,7 @@
       "ownership_governance": "JSE & NYSE listed (GFI)."
     },
     "recent_drivers": [
+      "FY2025 Form 20-F Full Audited CF & BS Reconciled: Revenue $8,751.3m, NPAT $3,645.4m, Net Cash from Operations $4,534.1m, PP&E Capex $1,398.5m -> Strict FCF +$3,135.6m; Cash $1,779.2m vs Gross Debt incl. Leases $3,221.2m (Net Debt $1,442.0m, 0.26x).",
       "FY2024 Form 20-F reconciled: Revenue $5,201.6m, Borrowings $2,495.6m, Cash $860.2m, Net Debt $1,635.4m, CFO $1,607.0m, Capex $1,183.4m.",
       "Q326 (Nov-26): 605 koz output, AISC $1,965/oz, net debt $981m (0.13x leverage) post-$854m buybacks.",
       "Q3 2026 Update: Net debt $981m ($410m ex-leases) at 30-Sep-26; Net Debt/Adj EBITDA 0.13x after interim dividends & buybacks.",
@@ -1409,7 +1438,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Gold Fields Ltd."
       }
     ],
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-22",
     "management_questions": [
       {
         "question": "Detail 2027 capital allocation balance between M&A, buybacks, and preserving <0.5x net leverage.",
@@ -1431,6 +1460,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-22",
+      "title": "22-Dec-26 Form 20-F CF & BS Depth — FY25 Strict FCF +$3,135.6m",
+      "source": "Gold Fields FY2025 SEC Form 20-F (p.72-73)",
+      "status": "Current Living View",
+      "summary": "Reconciled full audited FY25 & FY24 cash flow and balance sheet from Form 20-F: FY25 Net Cash from Operations $4,534.1m, Capex $1,398.5m, Interest Paid $159.9m, Tax Paid $789.7m -> FCF $3,135.6m; Gross Debt incl. Leases $3,221.2m vs Cash $1,779.2m."
+    },
+    {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (Q326)",
       "source": "Gold Fields Q3 2026 Operational & Debt Update (Nov-26)",
@@ -1444,5 +1480,6 @@
       "status": "Q3/9M 2026 Credit Update",
       "summary": "3Q26 net debt $981m ($410m ex-leases), Net Debt/Adj EBITDA 0.13x despite dividends and share buybacks."
     }
-  ]
+  ],
+  "fcf_accounting_rule": "Gold Fields IFRS Net Cash from Operations ($4,534.1m FY25; $1,986.2m FY24) is stated after cash interest ($159.9m/$130.4m), royalties ($222.5m/$136.1m), and taxation paid ($789.7m/$525.5m). Strict Free Cash Flow equals Net Cash from Operations minus PP&E Capex ($1,398.5m FY25 -> +$3,135.6m; $1,183.4m FY24 -> +$802.8m)."
 }

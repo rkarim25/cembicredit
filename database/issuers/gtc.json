@@ -316,6 +316,19 @@
       "ebitda": 108.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 14.22,
+      "ebitda": 108.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ]
 }

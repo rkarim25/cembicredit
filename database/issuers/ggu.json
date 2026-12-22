@@ -271,7 +271,7 @@
     {
       "issuer_id": "ggu",
       "sector": "Utilities",
-      "topic": "Initiation — FY24/FY25 Audited & 9M26 IFRS",
+      "topic": "Initiation \u2014 FY24/FY25 Audited & 9M26 IFRS",
       "source": "GGU Primary IFRS Filings (ggu.ge)",
       "note": "FY25 EBITDA GEL 207.2m (69.5% margin), 2.71x net leverage; 9M26 EBITDA GEL 147.6m, $276m net 8.875% Jul-29 Green Bond (XS2868179396)."
     }
@@ -279,7 +279,7 @@
   "historical_notes": [
     {
       "date": "2026-12-21",
-      "title": "Initiation — Audited FY24-FY25 & 9M26 GGU Green Bond Profile",
+      "title": "Initiation \u2014 Audited FY24-FY25 & 9M26 GGU Green Bond Profile",
       "source": "GGU Primary Consolidated FS (ggu.ge)",
       "status": "Archived / Previous Note Run",
       "summary": "Initiated from EY-audited FY24/FY25 & 9M26 FS: FY25 rev GEL 298.2m, EBITDA GEL 207.2m, Net Debt GEL 561.8m (2.71x); 9M26 rev GEL 229.4m, EBITDA GEL 147.6m; $276m net 8.875% Jul-29 Green Eurobond."
@@ -290,6 +290,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.16,
+      "ebitda": 182.88,
+      "fcf": -6.84,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
       "price": null,
       "ytm": null,

@@ -4,7 +4,7 @@ _Page created 13-Dec-26 from `database/issuers/fibabanka.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B- / CCC+ AT1 (Fitch).
 

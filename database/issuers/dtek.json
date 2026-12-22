@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1305,6 +1305,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1417,6 +1430,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "20-21 Dec-26 Odesa Repairs vs Nationwide Grid Constraints: DTEK restored power to ~75,000 households in Odesa's Kyivskyi district (replacing 4.5 km cable after major grid failure), while strict Ukrenergo hourly outage schedules persist nationwide ahead of peak winter load.",
       "18-20 Dec-26 Grid & Power Strikes: Ongoing strikes in Dnipropetrovsk and Odesa triggered emergency power outages and repair rotations ahead of mid-winter peak demand.",
       "18\u201319 Dec 26 Poltava 650MW Wind Financing & Grid Resilience: Confirmed readiness for the 650MW Poltava wind project seeking ~70% DFI/syndicated debt financing alongside rapid emergency grid repairs following mid-Dec thermal/substation strikes.",
       "14\u201315 Dec-26 Grid Bombardment: Heavy missile and drone strikes hit DTEK energy infrastructure in Dnipropetrovsk region, damaging equipment and disrupting Dnipro power supply.",
@@ -1439,7 +1453,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
       }
     ],
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-22",
     "management_questions": [
       {
         "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
@@ -1460,6 +1474,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Dec-26 Update \u2014 Odesa 75k-Household Grid Restoration Amid Winter Outage Schedules",
+      "source": "DTEK / Ukrenergo Operational Updates (20-21 Dec-26)",
+      "status": "Current Living View",
+      "summary": "Completed emergency cable repairs restoring ~75,000 Odesa households on 20-Dec-26, though cumulative strike damage keeps regional Ukrenergo stabilization schedules active and tests winter thermal maintenance capex."
+    },
     {
       "date": "2026-12-20",
       "title": "Dec-26 Thermal/Grid Strikes Offset by 650MW Poltava Wind & Solar Expansion",

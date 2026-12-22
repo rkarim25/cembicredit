@@ -260,7 +260,7 @@
     {
       "issuer_id": "eustream",
       "sector": "Utilities",
-      "topic": "Initiation — FY24-FY26 Audited AR & Jun-27 Cash Cover",
+      "topic": "Initiation \u2014 FY24-FY26 Audited AR & Jun-27 Cash Cover",
       "source": "eustream AR FY24-25 & FY25-26 (eustream.sk)",
       "note": "FY26 rev EUR 219.9m, FCF +EUR 87.9m, Cash EUR 332.9m vs single EUR 500m Jun-27 bond (XS2190979489) -> Net Debt EUR 167.1m."
     }
@@ -268,7 +268,7 @@
   "historical_notes": [
     {
       "date": "2026-12-21",
-      "title": "Initiation — Audited FY24-FY26 Eustream Credit Profile",
+      "title": "Initiation \u2014 Audited FY24-FY26 Eustream Credit Profile",
       "source": "eustream Annual Reports FY24-25 & FY25-26",
       "status": "Archived / Previous Note Run",
       "summary": "Initiated from audited IFRS statements (FY ended 31-Jul): FY26 rev EUR 219.9m, OCF EUR 89.9m, Capex EUR 2.0m, FCF +EUR 87.9m; cash EUR 332.9m covers 66.6% of EUR 500m Jun-27 Eurobond (Net Debt EUR 167.1m)."
@@ -279,6 +279,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.58,
+      "ebitda": 316.11,
+      "fcf": 303.34,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "Baa2 (Moody's) / BBB- (Fitch)",
       "price": null,
       "ytm": null,

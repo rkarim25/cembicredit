@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "id": "teb_turkey",
+    "name": "Türk Ekonomi Bankası A.Ş. (TEB)",
+    "ticker": "TEBNK",
+    "country": "Turkey",
+    "region": "CEEMEA",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BB- Positive (Fitch) / VR bb-",
+    "ytm": null,
+    "price": null,
+    "spread_bp": null,
+    "benchmark_bond": "TEBNK 9.375% Jan 2034 NC29 (USD Tier 2 / AT1 Perp NC30)",
+    "bbg_ticker": "TEBNK Corp",
+    "model_file": "Turk_Ekonomi_Bankasi_Credit_Model.xlsx",
+    "currency": "TRY",
+    "amount_outstanding_usd_m": 920.0,
+    "last_updated": "2026-12-22",
+    "financials_currency": "TRY",
+    "model_type": "bank",
+    "tier": "High Yield",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "provenance": "Initiated 22-Dec-26 from Türk Ekonomi Bankası Audited BRSA FY2024/FY2025 & PwC-Reviewed 9M2026 Consolidated FS (teb.com.tr); bond quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Turk_Ekonomi_Bankasi_Credit_Model.xlsx",
+    "notion_id": "43e1d0ad-68c6-8127-883a-e7885e3ada82"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "currency": "TRY",
+      "source": "TEB Audited BRSA Consolidated Financial Statements FY2025 (2024 comparative, TRY m) & FY24 Note I.6k",
+      "revenue": 41102.0,
+      "nii": 30794.8,
+      "net_profit": 12538.0,
+      "gross_debt": 136146.0,
+      "assets": 635783.9,
+      "loans": 337755.4,
+      "deposits": 405483.6,
+      "equity": 47766.5,
+      "npl_pct": 1.27,
+      "car_pct": 18.91,
+      "tier1_pct": 13.65,
+      "cet1_pct": 11.13,
+      "ldr_pct": 83.3,
+      "is_audited": true
+    },
+    {
+      "period": "2025A",
+      "currency": "TRY",
+      "source": "TEB Audited BRSA Consolidated Financial Statements FY2025 (TRY m) & 9M26 Note IX Key Ratios",
+      "revenue": 67332.0,
+      "nii": 46682.1,
+      "net_profit": 16388.3,
+      "gross_debt": 163127.8,
+      "assets": 797636.8,
+      "loans": 458580.0,
+      "deposits": 509387.1,
+      "equity": 64184.5,
+      "npl_pct": 2.48,
+      "car_pct": 18.87,
+      "tier1_pct": 13.78,
+      "cet1_pct": 11.43,
+      "ldr_pct": 90.03,
+      "is_audited": true
+    },
+    {
+      "period": "9M26",
+      "currency": "TRY",
+      "source": "TEB PwC-Reviewed BRSA Consolidated Financial Statements 9M2026 (30-Sep-26, TRY m)",
+      "revenue": 65182.0,
+      "nii": 51619.0,
+      "net_profit": 16118.0,
+      "gross_debt": 188137.0,
+      "assets": 921874.0,
+      "loans": 568082.0,
+      "deposits": 576884.0,
+      "equity": 80609.0,
+      "npl_pct": 3.08,
+      "car_pct": 17.33,
+      "tier1_pct": 12.79,
+      "cet1_pct": 10.75,
+      "ldr_pct": 98.47,
+      "is_audited": false
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "TEBNK 9.375% Tier 2 Subordinated Notes due Jan 2034 NC29 (XS2744911830)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 450.0,
+      "maturity": "2034-01-17",
+      "seniority": "Subordinated Tier 2",
+      "coupon": "9.375% Fixed",
+      "rank": 1,
+      "note": "TRY 19,299.6m carrying at 30-Sep-26; callable Jan 2029."
+    },
+    {
+      "instrument": "TEBNK EUR Subordinated Tier 2 Notes due May 2034 NC29 (XS2796472384)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 130.0,
+      "maturity": "2034-05-08",
+      "seniority": "Subordinated Tier 2",
+      "coupon": "6M EURIBOR + 370 bps",
+      "rank": 2,
+      "note": "TRY 5,479.6m carrying at 30-Sep-26; callable May 2029."
+    },
+    {
+      "instrument": "TEBNK 9.375% Perpetual NC30 Additional Tier 1 Notes (XS2888538431)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 340.0,
+      "maturity": "Perpetual",
+      "seniority": "Additional Tier 1",
+      "coupon": "9.375% Fixed (NC30)",
+      "rank": 3,
+      "note": "TRY 14,474.7m carrying at 30-Sep-26; BNP Paribas / JV institutional sponsorship."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 580.0,
+    "2030_plus": 340.0,
+    "total_outstanding_usd_m": 920.0,
+    "source": "TEB 9M26 BRSA Note p.40 subordinated Eurobonds ($450m T2 NC29 + $130m eq EUR T2 NC29 + $340m AT1 NC30); excludes senior syndications & local bills."
+  },
+  "covenant_analysis": {
+    "brsa_capital_ratios": {
+      "covenant_type": "BRSA Minimum CAR (12% target) & CET1",
+      "covenant_threshold": ">= 12.0% BRSA CAR / 8.0% Basel min",
+      "actual_current": "17.33% CAR / 12.79% Tier 1 / 10.75% CET1 (30-Sep-26 consolidated)",
+      "headroom": "+533 bps consolidated CAR headroom over BRSA 12% target (incl. BRSA forbearance)",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Customer Deposits & BNP Paribas Wholesale Funding Access",
+    "total_committed_capacity_usd_m": 13500.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 13500.0,
+    "maturity": "Deposit Base (TRY 576.9bn)",
+    "rcf_financial_covenants": "9M26 deposits TRY 576.88bn (+13.2% YTD) with 98.5% LDR and BNP Paribas 50% joint-venture liquidity & FX swap support.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 95.0,
+    "implied_stress_ev_multiple": 1.0,
+    "restructuring_framework": "Turkish BRSA Tier-2 / AT1 Subordinated Bank Regime (50% BNP Paribas JV)",
+    "thesis": "BNP Paribas-backed mid-sized Turkish bank with 17.33% CAR, 9M26 NII +64.9% YoY to TRY 51.6bn, and conservative 3.08% NPL ratio (72.4% Stage-3 coverage)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-22",
+    "verdict": {
+      "stance": "Overweight / BNP Paribas-Backed Tier-2 & AT1 Pick-Up with Rapid NII Expansion",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Türk Ekonomi Bankası (TEB), 50/50 JV between BNP Paribas and Çolakoğlu Group, posted TRY 65.18bn gross operating profit (+37.4% YoY) and TRY 16.12bn net profit (+49.8% YoY) in 9M26 as NII surged +64.9% YoY on moderating TL deposit costs. Consolidated CAR of 17.33% (10.75% CET1) and 98.5% LDR absorb rising retail/SME delinquencies (NPL ratio 3.08% vs 2.48% Dec-25, 72.4% covered)."
+    },
+    "positives": [
+      "Strong institutional parentage: 50% strategic ownership and joint operational/risk governance by BNP Paribas alongside Turkish industrial Çolakoğlu Group.",
+      "Margin recovery: 9M26 NII jumped +64.9% YoY to TRY 51.62bn, lifting 9M26 net profit +49.8% YoY to TRY 16.12bn (nearly matching full-year 2025 TRY 16.39bn).",
+      "Solid total capital buffer: 17.33% CAR and 12.79% Tier-1 supported by USD/EUR Tier 2 and AT1 Eurobonds with zero call dates before Jan-29."
+    ],
+    "negatives": [
+      "Asset-quality normalization: NPL ratio climbed from 1.27% (Dec-24) to 2.48% (Dec-25) and 3.08% (Sep-26), raising 9M26 ECL charges to TRY 8.13bn (+24.3% YoY).",
+      "CET1 density tightening: consolidated CET1 slipped 68 bps YTD to 10.75% at Sep-26 on 24% YTD loan growth (TRY 458.6bn -> TRY 568.1bn), keeping total capital reliant on AT1/T2.",
+      "Deposit funding tighter than tier-1 peers: consolidated LDR rose from 90.0% (Dec-25) to 98.5% (Sep-26) as loans outpaced TRY 576.9bn deposits."
+    ],
+    "background": {
+      "business_overview": "Mid-sized universal Turkish commercial, SME, and retail bank ranking among Turkey's top-10 private banks, operating consumer finance and factoring arms.",
+      "asset_perimeter": "TRY 921.87bn (~$22bn) consolidated BRSA assets with TRY 568.08bn net loans/factoring and TRY 576.88bn customer deposits.",
+      "ownership_governance": "50% BNP Paribas Fortis Yatırımlar Holding / 50% Çolakoğlu Group joint venture with BNP Paribas management oversight."
+    },
+    "recent_drivers": [
+      "9M26 BRSA Reviewed FS: NII +64.9% YoY to TRY 51.62bn, Net Fees +27.3% YoY to TRY 15.68bn, NPAT +49.8% YoY to TRY 16.12bn.",
+      "Asset Growth vs Capital: Loans reached TRY 568.08bn (+23.9% YTD) and deposits TRY 576.88bn (+13.2% YTD), trimming CAR 154 bps YTD to 17.33%.",
+      "Asset Quality: Stage-3 NPL ratio rose to 3.08% (up 60 bps YTD from 2.48% Dec-25) with specific provision coverage at 72.37%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "FY2026 Audited BRSA Consolidated Financial Statements",
+        "impact": "Confirms full-year ROE, CET1 retention without dividend leakage, and NPL plateau."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "TCMB Disinflation Cycle & Banking NIM Repricing",
+        "impact": "Tests pace of TL spread expansion with TCMB holding policy rate at 36.0%."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Detail Stage-3 inflows driving the NPL ratio from 1.27% (Dec-24) to 3.08% (Sep-26) across credit cards, SMEs, and corporates.",
+        "focus_area": "Asset Quality",
+        "relevance": "Determines whether peak CoR occurs in H2-26 or persists into H1-27."
+      },
+      {
+        "question": "Explain plans to stabilize consolidated CET1 above 11% given 24% YTD loan growth dropped CET1 to 10.75%.",
+        "focus_area": "Capital Management",
+        "relevance": "Assesses AT1/T2 coupon distance to MDA triggers."
+      },
+      {
+        "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and Çolakoğlu Group.",
+        "focus_area": "Shareholder Alignment",
+        "relevance": "Confirms ongoing internal capital accumulation (TRY 62.1bn reserves)."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Earnings Recovery & Capital Preservation",
+      "management_target": "Sustain CAR well above 15% BRSA comfort level while normalizing NII",
+      "current_runrate": "9M26 NPAT TRY 16.12bn (+50% YoY); CAR 17.33%, CET1 10.75%, NPL 3.08%",
+      "tracking_status": "On Track",
+      "variance_analysis": "NII surge (+65% YoY) supports capital generation despite loan growth consuming CET1.",
+      "last_guided_source": "TEB 9M26 Consolidated BRSA FS",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-28",
+    "period": "FY 2026 Audited BRSA Financials",
+    "source": "TEB IR Financial Calendar (KAP)"
+  },
+  "management_questions": [
+    {
+      "question": "Detail Stage-3 inflows driving the NPL ratio from 1.27% (Dec-24) to 3.08% (Sep-26) across credit cards, SMEs, and corporates.",
+      "focus_area": "Asset Quality",
+      "relevance": "Determines whether peak CoR occurs in H2-26 or persists into H1-27."
+    },
+    {
+      "question": "Explain plans to stabilize consolidated CET1 above 11% given 24% YTD loan growth dropped CET1 to 10.75%.",
+      "focus_area": "Capital Management",
+      "relevance": "Assesses AT1/T2 coupon distance to MDA triggers."
+    },
+    {
+      "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and Çolakoğlu Group.",
+      "focus_area": "Shareholder Alignment",
+      "relevance": "Confirms ongoing internal capital accumulation (TRY 62.1bn reserves)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "teb_turkey",
+      "sector": "Banks",
+      "topic": "Initiation — Audited FY24-FY25 & Reviewed 9M26 BRSA Consolidated FS",
+      "source": "TEB Consolidated BRSA Statements (teb.com.tr)",
+      "note": "9M26 assets TRY 921.9bn, loans TRY 568.1bn, deposits TRY 576.9bn, NII TRY 51.6bn (+65% YoY), NPAT TRY 16.1bn (+50% YoY), CAR 17.33%, CET1 10.75%, NPL 3.08%."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Initiation — Audited FY24-FY25 & Reviewed 9M26 TEB Credit Profile",
+      "source": "TEB Consolidated BRSA Financial Statements FY24, FY25 & 9M26",
+      "status": "Current Living View",
+      "summary": "Initiated from PwC/Deloitte BRSA statements: 9M26 NII TRY 51.62bn (+65% YoY), NPAT TRY 16.12bn (+50% YoY), assets TRY 921.87bn, CAR 17.33%, CET1 10.75%, NPL 3.08%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "BB- Positive (Fitch) / VR bb-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

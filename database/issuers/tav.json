@@ -480,6 +480,19 @@
       "ebitda": 489.4,
       "fcf": 154.4,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.52,
+      "ebitda": 489.4,
+      "fcf": 154.4,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

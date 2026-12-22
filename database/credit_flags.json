@@ -1,10 +1,10 @@
 {
-  "generated_at": "21-Dec-26",
+  "generated_at": "22-Dec-26",
   "summary": {
-    "improving": 177,
+    "improving": 180,
     "deteriorating": 81,
-    "watch": 30,
-    "total_flagged": 288
+    "watch": 31,
+    "total_flagged": 292
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,7 +380,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-20)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1232,7 +1232,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1244,7 +1244,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-21)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -2300,7 +2300,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Ooredoo generated QAR 5.71bn FCF (+11.2% YoY) in 9M26 on QAR 18.96bn revenue (+4.3% YoY) and 44.7% EBITDA margin (QAR 8.48bn), building on FY25's 0.4x net leverage (QAR 4.11bn net debt). Sovereign linkage and disciplined capex underpin A2/A/A ratings."
         }
       ]
@@ -2614,6 +2614,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
+        }
+      ]
+    },
+    "gic_kuwait": {
+      "id": "gic_kuwait",
+      "name": "Gulf Investment Corporation G.S.C. (GIC)",
+      "ticker": "GIC",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8149-9d95-e73d56f5f478",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 32.5,
+          "period": "2025A",
+          "source": "Gulf Investment Corporation G.S.C. Audited Annual Report 2025 (p.57-58, 71-75, 91, USD m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 32.50% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "2025A",
+          "source": "Issuer Credit Rating (2026-12-22)",
+          "explanation": "Agency rating (A2 Stable (Moody's) / BBB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "Owned equally (16.7% each) by all six GCC sovereigns, Gulf Investment Corporation operates an exceptionally unlevered balance sheet (USD 2,875m equity vs USD 3,504m assets = 82.0% equity capitalization; 32.5% CET1/CAR). Principal industrial/infrastructure asso"
         }
       ]
     },
@@ -3091,6 +3145,60 @@
         }
       ]
     },
+    "spp_distribucia": {
+      "id": "spp_distribucia",
+      "name": "SPP – distribúcia, a.s.",
+      "ticker": "SPPDIS",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "A (Fitch) / Baa1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8198-81c7-fb186420d5e2",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 269.9,
+          "period": "2026A",
+          "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+          "explanation": "Generated EUR 269.9m of positive free cash flow in 2026A (72% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.32,
+          "period": "2026A",
+          "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+          "explanation": "Conservative 2026A net leverage of 0.32x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2026A",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "SPP – distribúcia operates ~98% of Slovakia's gas distribution network under RONI RAB regulation (EUR 4.19bn net PP&E) and delivered EUR 496.6m revenue, EUR 373.8m EBITDA (75.3% margin), and EUR 269.9m strict FCF in FY26 ended 31-Jul-26. With EUR 468.0m cash a"
+        }
+      ]
+    },
     "sqb_uzb": {
       "id": "sqb_uzb",
       "name": "SQB (Uzpromstroybank)",
@@ -3266,7 +3374,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -3781,6 +3889,48 @@
         }
       ]
     },
+    "goldfields": {
+      "id": "goldfields",
+      "name": "Gold Fields Ltd",
+      "ticker": "GFI",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BBB- / Baa3",
+      "spread_bp": 200,
+      "ytm": 6.05,
+      "price": 100.2,
+      "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 3135.6,
+          "period": "2025A",
+          "source": "Gold Fields Ltd FY2025 Audited SEC Form 20-F (p.72-73, USD m)",
+          "explanation": "Generated USD 3,135.6m of positive free cash flow in 2025A (56% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.26,
+          "period": "2025A",
+          "source": "Gold Fields Ltd FY2025 Audited SEC Form 20-F (p.72-73, USD m)",
+          "explanation": "Conservative 2025A net leverage of 0.26x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
     "sabic": {
       "id": "sabic",
       "name": "SABIC",
@@ -4238,7 +4388,7 @@
           "metric_label": "Net Leverage (x)",
           "metric_value": 0.0,
           "period": "2025A",
-          "source": "Tüpraş FY2025 Audited Consolidated Financial Statements (KAP / IR), read 24-Nov-26",
+          "source": "Tüpraş FY2025 Audited Consolidated FS (31-Dec-25 IAS 29 TRY m, 9M26 Report p.10)",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash TRY 57,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
         },
         {
@@ -4250,7 +4400,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Tüpraş delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex."
         }
       ]
@@ -4292,7 +4442,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "MOL Group cut net debt to $1,367m and net leverage to 0.30x at Q326 (well inside its <1.0x ceiling) as surging refining margins and >95 mboepd production absorbed dividends and working capital builds."
         }
       ]
@@ -6301,6 +6451,48 @@
         }
       ]
     },
+    "teb_turkey": {
+      "id": "teb_turkey",
+      "name": "Türk Ekonomi Bankası A.Ş. (TEB)",
+      "ticker": "TEBNK",
+      "sector": "Banks",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Positive (Fitch) / VR bb-",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8127-883a-e7885e3ada82",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-22)",
+          "explanation": "Agency rating (BB- Positive (Fitch) / VR bb-) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "Türk Ekonomi Bankası (TEB), 50/50 JV between BNP Paribas and Çolakoğlu Group, posted TRY 65.18bn gross operating profit (+37.4% YoY) and TRY 16.12bn net profit (+49.8% YoY) in 9M26 as NII surged +64.9% YoY on moderating TL deposit costs. Consolidated CAR of 17"
+        }
+      ]
+    },
     "teva": {
       "id": "teva",
       "name": "Teva Pharmaceutical Industries",
@@ -7216,36 +7408,6 @@
           "period": "2025A",
           "source": "Türk Eximbank FY2025 Audited BRSA Statements / HMB 2025 Report (statutory non-deposit-taking dev bank under Law No. 5411), read 12-Dec-26",
           "explanation": "Strong 2025A cet1 ratio (%) of 22.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        }
-      ]
-    },
-    "goldfields": {
-      "id": "goldfields",
-      "name": "Gold Fields Ltd",
-      "ticker": "GFI",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BBB- / Baa3",
-      "spread_bp": 200,
-      "ytm": 6.05,
-      "price": 100.2,
-      "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.26,
-          "period": "2025A",
-          "source": "Gold Fields FY2025 Audited Consolidated Financial Statements (JSE / NYSE), read 25-Nov-26",
-          "explanation": "Conservative 2025A net leverage of 0.26x provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -8952,10 +9114,10 @@
           "severity": "medium",
           "title": "Elevated Net Leverage Burden",
           "metric_label": "Net Leverage (x)",
-          "metric_value": 4.6,
+          "metric_value": 4.61,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
-          "explanation": "Reported 2025A net leverage stands at 4.60x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
+          "explanation": "Reported 2025A net leverage stands at 4.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
         },
         {
           "code": "lev_releveraging_yoy",
@@ -8964,10 +9126,10 @@
           "severity": "medium",
           "title": "Balance-Sheet Releveraging Pressure",
           "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": 0.93,
+          "metric_value": 0.94,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
-          "explanation": "Net leverage expanded by +0.93x from 3.67x (2024A) to 4.60x (2025A), eroding debt-service headroom."
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
+          "explanation": "Net leverage expanded by +0.94x from 3.67x (2024A) to 4.61x (2025A), eroding debt-service headroom."
         },
         {
           "code": "fcf_strong_generation",
@@ -8978,7 +9140,7 @@
           "metric_label": "FCF (AED M)",
           "metric_value": 809.4,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
           "explanation": "Generated AED 809.4m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
@@ -10514,7 +10676,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep"
         }
       ]
@@ -10964,7 +11126,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-21)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -10996,6 +11158,48 @@
           "period": "9M26",
           "source": "Sohar International 9M 2026 MSX Filing (Oct-26)",
           "explanation": "CET1 ratio declined by -1.40pp from 13.50% (2025A) to 12.10% (9M26)."
+        }
+      ]
+    },
+    "tamar_petroleum": {
+      "id": "tamar_petroleum",
+      "name": "Tamar Petroleum Ltd.",
+      "ticker": "TMRP",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A1.il Stable (Midroog)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8190-bfd4-c5e3994a2616",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 3.7,
+          "period": "H126",
+          "source": "Tamar Petroleum H1 2026 Interim FS Note 4-5 (30-Jun-26: $329.6m Series A amortising + $399.5m 2033 syndicated loan).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 77.0m versus USD 73.3m cash at H126, leaving a USD 3.7m refinancing gap."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 94.8,
+          "period": "2025A",
+          "source": "Tamar Petroleum Ltd. Audited IFRS Financial Statements 2025 (USD m)",
+          "explanation": "Generated USD 94.8m of positive free cash flow in 2025A (47% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -11306,7 +11510,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -11932,7 +12136,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -11968,7 +12172,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -12154,7 +12358,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12190,7 +12394,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-20)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -13042,7 +13246,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13054,7 +13258,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-21)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -14110,7 +14314,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-26)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Ooredoo generated QAR 5.71bn FCF (+11.2% YoY) in 9M26 on QAR 18.96bn revenue (+4.3% YoY) and 44.7% EBITDA margin (QAR 8.48bn), building on FY25's 0.4x net leverage (QAR 4.11bn net debt). Sovereign linkage and disciplined capex underpin A2/A/A ratings."
         }
       ]
@@ -14424,6 +14628,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
+        }
+      ]
+    },
+    {
+      "id": "gic_kuwait",
+      "name": "Gulf Investment Corporation G.S.C. (GIC)",
+      "ticker": "GIC",
+      "sector": "Financials",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8149-9d95-e73d56f5f478",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 32.5,
+          "period": "2025A",
+          "source": "Gulf Investment Corporation G.S.C. Audited Annual Report 2025 (p.57-58, 71-75, 91, USD m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 32.50% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "2025A",
+          "source": "Issuer Credit Rating (2026-12-22)",
+          "explanation": "Agency rating (A2 Stable (Moody's) / BBB+ Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "Owned equally (16.7% each) by all six GCC sovereigns, Gulf Investment Corporation operates an exceptionally unlevered balance sheet (USD 2,875m equity vs USD 3,504m assets = 82.0% equity capitalization; 32.5% CET1/CAR). Principal industrial/infrastructure asso"
         }
       ]
     },
@@ -14902,6 +15160,60 @@
       ]
     },
     {
+      "id": "spp_distribucia",
+      "name": "SPP – distribúcia, a.s.",
+      "ticker": "SPPDIS",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "A (Fitch) / Baa1 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8198-81c7-fb186420d5e2",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": 269.9,
+          "period": "2026A",
+          "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+          "explanation": "Generated EUR 269.9m of positive free cash flow in 2026A (72% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.32,
+          "period": "2026A",
+          "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+          "explanation": "Conservative 2026A net leverage of 0.32x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2026A",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "SPP – distribúcia operates ~98% of Slovakia's gas distribution network under RONI RAB regulation (EUR 4.19bn net PP&E) and delivered EUR 496.6m revenue, EUR 373.8m EBITDA (75.3% margin), and EUR 269.9m strict FCF in FY26 ended 31-Jul-26. With EUR 468.0m cash a"
+        }
+      ]
+    },
+    {
       "id": "sqb_uzb",
       "name": "SQB (Uzpromstroybank)",
       "ticker": "SQBUZB",
@@ -15076,7 +15388,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-13)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -15592,6 +15904,48 @@
       ]
     },
     {
+      "id": "goldfields",
+      "name": "Gold Fields Ltd",
+      "ticker": "GFI",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BBB- / Baa3",
+      "spread_bp": 200,
+      "ytm": 6.05,
+      "price": 100.2,
+      "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 30,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 3135.6,
+          "period": "2025A",
+          "source": "Gold Fields Ltd FY2025 Audited SEC Form 20-F (p.72-73, USD m)",
+          "explanation": "Generated USD 3,135.6m of positive free cash flow in 2025A (56% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.26,
+          "period": "2025A",
+          "source": "Gold Fields Ltd FY2025 Audited SEC Form 20-F (p.72-73, USD m)",
+          "explanation": "Conservative 2025A net leverage of 0.26x provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
+    },
+    {
       "id": "sabic",
       "name": "SABIC",
       "ticker": "SABIC",
@@ -16048,7 +16402,7 @@
           "metric_label": "Net Leverage (x)",
           "metric_value": 0.0,
           "period": "2025A",
-          "source": "Tüpraş FY2025 Audited Consolidated Financial Statements (KAP / IR), read 24-Nov-26",
+          "source": "Tüpraş FY2025 Audited Consolidated FS (31-Dec-25 IAS 29 TRY m, 9M26 Report p.10)",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash TRY 57,000.0m) provides exceptional financial flexibility and insulation against higher funding costs."
         },
         {
@@ -16060,7 +16414,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Tüpraş delivered blowout 9M26 results: revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 net refining margin $36.3/bbl (9M avg $23.0/bbl), and net cash ballooned to TRY 165.4bn (vs TRY 57.0bn YE25), leaving net leverage negative ahead of $532m YTD transition capex."
         }
       ]
@@ -16102,7 +16456,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-12)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "MOL Group cut net debt to $1,367m and net leverage to 0.30x at Q326 (well inside its <1.0x ceiling) as surging refining margins and >95 mboepd production absorbed dividends and working capital builds."
         }
       ]
@@ -18112,6 +18466,48 @@
       ]
     },
     {
+      "id": "teb_turkey",
+      "name": "Türk Ekonomi Bankası A.Ş. (TEB)",
+      "ticker": "TEBNK",
+      "sector": "Banks",
+      "region": "CEEMEA",
+      "country": "Turkey",
+      "rating": "BB- Positive (Fitch) / VR bb-",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8127-883a-e7885e3ada82",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-22)",
+          "explanation": "Agency rating (BB- Positive (Fitch) / VR bb-) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-22)",
+          "explanation": "Türk Ekonomi Bankası (TEB), 50/50 JV between BNP Paribas and Çolakoğlu Group, posted TRY 65.18bn gross operating profit (+37.4% YoY) and TRY 16.12bn net profit (+49.8% YoY) in 9M26 as NII surged +64.9% YoY on moderating TL deposit costs. Consolidated CAR of 17"
+        }
+      ]
+    },
+    {
       "id": "teva",
       "name": "Teva Pharmaceutical Industries",
       "ticker": "TEVA",
@@ -19026,36 +19422,6 @@
           "period": "2025A",
           "source": "Türk Eximbank FY2025 Audited BRSA Statements / HMB 2025 Report (statutory non-deposit-taking dev bank under Law No. 5411), read 12-Dec-26",
           "explanation": "Strong 2025A cet1 ratio (%) of 22.30% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        }
-      ]
-    },
-    {
-      "id": "goldfields",
-      "name": "Gold Fields Ltd",
-      "ticker": "GFI",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BBB- / Baa3",
-      "spread_bp": 200,
-      "ytm": 6.05,
-      "price": 100.2,
-      "notion_id": "3e01d0ad-68c6-8108-a0bc-e03884d172de",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 15,
-      "flags": [
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.26,
-          "period": "2025A",
-          "source": "Gold Fields FY2025 Audited Consolidated Financial Statements (JSE / NYSE), read 25-Nov-26",
-          "explanation": "Conservative 2025A net leverage of 0.26x provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -20762,10 +21128,10 @@
           "severity": "medium",
           "title": "Elevated Net Leverage Burden",
           "metric_label": "Net Leverage (x)",
-          "metric_value": 4.6,
+          "metric_value": 4.61,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
-          "explanation": "Reported 2025A net leverage stands at 4.60x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
+          "explanation": "Reported 2025A net leverage stands at 4.61x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
         },
         {
           "code": "lev_releveraging_yoy",
@@ -20774,10 +21140,10 @@
           "severity": "medium",
           "title": "Balance-Sheet Releveraging Pressure",
           "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": 0.93,
+          "metric_value": 0.94,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
-          "explanation": "Net leverage expanded by +0.93x from 3.67x (2024A) to 4.60x (2025A), eroding debt-service headroom."
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
+          "explanation": "Net leverage expanded by +0.94x from 3.67x (2024A) to 4.61x (2025A), eroding debt-service headroom."
         },
         {
           "code": "fcf_strong_generation",
@@ -20788,7 +21154,7 @@
           "metric_label": "FCF (AED M)",
           "metric_value": 809.4,
           "period": "2025A",
-          "source": "Tabreed FY2025 Audited Consolidated Statement of Cash Flows (p.13)",
+          "source": "Tabreed FY2025 Audited FS & 9M 2026 MDA (p.9-10, AED m)",
           "explanation": "Generated AED 809.4m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
@@ -22324,7 +22690,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-06)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Investment-grade Kazakh fintech/e-commerce giant (Fitch BBB- / Moody's Baa3) generated KZT 1.24tn operating cash flow and KZT 791.8bn net income on KZT 3.31tn revenue in 9M26, even while absorbing Türkiye (Hepsiburada/Hepsi Bank) integration investments. Deep"
         }
       ]
@@ -22774,7 +23140,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "Q326",
-          "source": "Desk Credit View (2026-12-21)",
+          "source": "Desk Credit View (2026-12-22)",
           "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
@@ -22806,6 +23172,48 @@
           "period": "9M26",
           "source": "Sohar International 9M 2026 MSX Filing (Oct-26)",
           "explanation": "CET1 ratio declined by -1.40pp from 13.50% (2025A) to 12.10% (9M26)."
+        }
+      ]
+    },
+    {
+      "id": "tamar_petroleum",
+      "name": "Tamar Petroleum Ltd.",
+      "ticker": "TMRP",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A1.il Stable (Midroog)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "43e1d0ad-68c6-8190-bfd4-c5e3994a2616",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 3.7,
+          "period": "H126",
+          "source": "Tamar Petroleum H1 2026 Interim FS Note 4-5 (30-Jun-26: $329.6m Series A amortising + $399.5m 2033 syndicated loan).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 77.0m versus USD 73.3m cash at H126, leaving a USD 3.7m refinancing gap."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 94.8,
+          "period": "2025A",
+          "source": "Tamar Petroleum Ltd. Audited IFRS Financial Statements 2025 (USD m)",
+          "explanation": "Generated USD 94.8m of positive free cash flow in 2025A (47% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -23116,7 +23524,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-22)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]

@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "id": "spp_distribucia",
+    "name": "SPP – distribúcia, a.s.",
+    "ticker": "SPPDIS",
+    "country": "Slovakia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "A (Fitch) / Baa1 (Moody's)",
+    "ytm": null,
+    "price": null,
+    "spread_bp": null,
+    "benchmark_bond": "SPPDIS 1.000% Jun 2031 (EUR 500m Senior Unsecured, XS2348408514)",
+    "bbg_ticker": "SPPDIS Corp",
+    "model_file": "SPP_Distribucia_Credit_Model.xlsx",
+    "currency": "EUR",
+    "amount_outstanding_usd_m": 633.0,
+    "last_updated": "2026-12-22",
+    "financials_currency": "EUR",
+    "model_type": "corp",
+    "tier": "Investment Grade",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "provenance": "Initiated 22-Dec-26 from SPP – distribúcia Audited IFRS Annual Reports FY2025 & FY2026 (YE 31-Jul-25 & 31-Jul-26, spp-distribucia.sk); bond quotes await [BBG]",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SPP_Distribucia_Credit_Model.xlsx",
+    "notion_id": "43e1d0ad-68c6-8198-81c7-fb186420d5e2"
+  },
+  "fcf_accounting_rule": "Reported IFRS operating cash flow (EUR 302.85m in FY26 ended 31-Jul-26; EUR 290.25m in FY25) is stated after cash interest paid (EUR 6.50m FY26; EUR 7.70m FY25) and income taxes paid (EUR 77.11m FY26; EUR 76.82m FY25). Strict Free Cash Flow equals OCF minus cash PP&E/intangible Capex (EUR 32.99m FY26 -> +EUR 269.87m; EUR 32.00m FY25 -> +EUR 258.25m).",
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "currency": "EUR",
+      "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2025 (FY ended 31-Jul-25, EURm)",
+      "revenue": 490.6,
+      "ebit": 183.32,
+      "da": 186.73,
+      "ebitda": 370.05,
+      "calculated_ebitda": 370.05,
+      "reported_ebitda": 370.05,
+      "net_profit": 104.91,
+      "ocf": 290.25,
+      "capex": 32.0,
+      "cash_interest": 7.7,
+      "tax_expense": 76.82,
+      "fcf": 258.25,
+      "cash": 344.94,
+      "gross_debt": 588.74,
+      "net_debt": 243.8,
+      "net_leverage": 0.66,
+      "assets": 4773.11,
+      "equity": 3188.97,
+      "is_audited": true,
+      "cfo": 290.25
+    },
+    {
+      "period": "2026A",
+      "currency": "EUR",
+      "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+      "revenue": 496.61,
+      "ebit": 186.46,
+      "da": 187.36,
+      "ebitda": 373.81,
+      "calculated_ebitda": 373.81,
+      "reported_ebitda": 373.81,
+      "net_profit": 140.53,
+      "ocf": 302.85,
+      "capex": 32.99,
+      "cash_interest": 6.5,
+      "tax_expense": 77.11,
+      "fcf": 269.87,
+      "cash": 468.03,
+      "gross_debt": 586.16,
+      "net_debt": 118.13,
+      "net_leverage": 0.32,
+      "assets": 4721.9,
+      "equity": 3158.75,
+      "is_audited": true,
+      "cfo": 302.85
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "EUR 500m 1.000% Senior Unsecured Eurobond due Jun 2031 (XS2348408514)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 540.0,
+      "maturity": "2031-06-09",
+      "seniority": "Senior Unsecured",
+      "coupon": "1.000%",
+      "rank": 1,
+      "note": "Euronext Dublin listed; EUR 499.01m carrying value at 31-Jul-26."
+    },
+    {
+      "instrument": "EUR 60m Senior Unsecured Bank Loan due Sep 2029",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 65.0,
+      "maturity": "2029-09-23",
+      "seniority": "Senior Unsecured",
+      "coupon": "3M EURIBOR + 0.15% (2.487% avg Jul-26)",
+      "rank": 2,
+      "note": "Step-up to +0.22% if Moody's <= Baa2 or Fitch <= BBB; Net Debt/EBITDA covenant <= 2.65x."
+    },
+    {
+      "instrument": "IFRS 16 Lease Liabilities",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 29.0,
+      "maturity": "Various",
+      "seniority": "Lease",
+      "coupon": "Imputed",
+      "rank": 3,
+      "note": "EUR 27.15m lease liabilities (EUR 24.47m NC + EUR 2.68m current) per Note 13b at 31-Jul-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 3.0,
+    "2028": 3.0,
+    "2029": 68.0,
+    "2030_plus": 559.0,
+    "total_outstanding_usd_m": 633.0,
+    "source": "SPP – distribúcia, a.s. Audited AR FY2026 Note 13b & Note 15 (1 EUR = 1.08 USD ref; EUR 500m Jun-31 bond + EUR 60m Sep-29 loan + EUR 27.15m leases)."
+  },
+  "covenant_analysis": {
+    "net_leverage_covenant": {
+      "covenant_type": "Net Debt / EBITDA (EUR 60m Bank Facility)",
+      "covenant_threshold": "<= 2.65x (plus rating step-up below Baa2 / BBB)",
+      "actual_current": "0.32x (FY26 ended 31-Jul-26; down from 0.66x FY25)",
+      "headroom": "2.33x headroom (EUR 118.13m net debt vs EUR 373.81m EBITDA)",
+      "status": "Compliant"
+    },
+    "data_quality": "Filings-Full"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "On-Balance-Sheet Cash & Undrawn Facilities (None Required)",
+    "total_committed_capacity_usd_m": 505.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 505.0,
+    "maturity": "Cash + Deposits (31-Jul-26)",
+    "rcf_financial_covenants": "AR FY26 Note 15 confirms no unused credit lines maintained; EUR 468.03m (~$505m) cash covers 80% of total EUR 586.16m gross debt and faces zero debt maturities until Sep-29.",
+    "data_quality": "Filings-Full"
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 100.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Slovak Republic Monopoly Gas Distribution Utility (51% State / 49% EPIF via SPP Infrastructure)",
+    "thesis": "Monopoly Slovak gas DSO (98% market share, EUR 4.19bn net PP&E) with EUR 468.0m cash vs EUR 586.2m gross debt (0.32x net leverage), EUR 269.9m annual FCF, and no bond maturity before Jun-31."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-22",
+    "verdict": {
+      "stance": "Overweight / Near-Zero-Net-Debt Monopoly Slovak Gas DSO (0.32x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "SPP – distribúcia operates ~98% of Slovakia's gas distribution network under RONI RAB regulation (EUR 4.19bn net PP&E) and delivered EUR 496.6m revenue, EUR 373.8m EBITDA (75.3% margin), and EUR 269.9m strict FCF in FY26 ended 31-Jul-26. With EUR 468.0m cash against EUR 586.2m gross debt (0.32x net leverage) and zero bond maturities until Jun-31, balance-sheet capacity comfortably absorbs EUR 170m FY26 dividends."
+    },
+    "positives": [
+      "Regulated domestic monopoly: distributes ~98% of Slovakia's natural gas across >33,500 km of network without direct Ukraine transit-volume exposure (unlike sister TSO eustream).",
+      "Cash accumulation and low leverage: cash rose EUR 123.1m in FY26 to EUR 468.03m vs EUR 586.16m total debt (Net Debt EUR 118.13m, 0.32x EBITDA).",
+      "High cash conversion: 75.3% EBITDA margin and low EUR 32.99m cash capex generated EUR 269.87m FCF after tax and interest, funding 1.6x FY26 dividends (EUR 170m)."
+    ],
+    "negatives": [
+      "Structural shareholder payout appetite: parent SPP Infrastructure relies on DSO dividends (EUR 170m paid in FY26 vs EUR 105m in FY25), capping permanent net cash retention.",
+      "Energy-transition and tariff-reset sensitivity: RONI regulatory period reviews and Slovak industrial/heating demand trends govern long-run RAB returns.",
+      "Concentrated EUR 500m Jun-31 bullet bond (`XS2348408514`) will eventually face a higher-coupon refinancing environment than the 1.000% locked-in coupon."
+    ],
+    "background": {
+      "business_overview": "Monopoly Slovak natural gas distribution system operator (DSO) owning and operating high-, medium-, and low-pressure distribution pipelines nationwide.",
+      "asset_perimeter": "EUR 4.72bn total assets (EUR 4.19bn PP&E) serving residential, commercial, and industrial connections across Slovakia.",
+      "ownership_governance": "100% owned by SPP Infrastructure, a.s. (51% Slovak Republic via SPP / 49% EP Infrastructure a.s. [EPIF] with management control)."
+    },
+    "recent_drivers": [
+      "FY26 Audited AR (ended 31-Jul-26): Revenue EUR 496.61m (+1.2% YoY), EBITDA EUR 373.81m, NPAT EUR 140.53m (+34.0% YoY on lower tax rate & FX/interest).",
+      "Deleveraging Despite Higher Dividend: Paid EUR 170m dividend in FY26 yet still cut net debt more than in half from EUR 243.80m (0.66x) to EUR 118.13m (0.32x).",
+      "Bank Loan Extension: EUR 60m floating loan matures Sep-29 at 2.487% effective rate, leaving only leases amortising prior to 2029."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-10-31",
+        "event": "FY2027 Audited Annual Report (Year Ended 31-Jul-27)",
+        "impact": "Tracks cash retention vs dividend distributions to SPP Infrastructure and RONI tariff updates."
+      },
+      {
+        "date": "2029-09-23",
+        "event": "EUR 60m Senior Bank Facility Maturity",
+        "impact": "First material funded debt maturity prior to the EUR 500m Jun-31 Eurobond."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline the FY27-FY28 dividend payout policy to SPP Infrastructure vs cash build for debt management.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Determines whether net leverage stays below 0.5x given EUR 270m annual FCF."
+      },
+      {
+        "question": "Detail RONI tariff parameters (allowed WACC, RAB indexation) for the current regulatory cycle.",
+        "focus_area": "Regulatory Visibility",
+        "relevance": "Drives stability of the EUR 370m+ annual EBITDA base."
+      },
+      {
+        "question": "Clarify biomethane/hydrogen readiness capex plans relative to the EUR 33-56m annual capex run-rate.",
+        "focus_area": "Capex Trajectory",
+        "relevance": "Assesses long-term network decarbonization spending."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Regulated Distribution Earnings & Leverage Comfort",
+      "management_target": "Maintain Net Debt / EBITDA well below 2.65x covenant and A/Baa1 ratings",
+      "current_runrate": "FY26 EBITDA EUR 373.81m; Net Debt EUR 118.13m (0.32x)",
+      "tracking_status": "Ahead of Target",
+      "variance_analysis": "Strong domestic FCF lifted cash to EUR 468.0m despite EUR 170m dividend payout.",
+      "last_guided_source": "SPP – distribúcia AR FY2026",
+      "last_verified_period": "2026A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-10-31",
+    "period": "FY 2027 Audited (31-Jul-27)",
+    "source": "SPP – distribúcia Annual Report Cadence"
+  },
+  "management_questions": [
+    {
+      "question": "Outline the FY27-FY28 dividend payout policy to SPP Infrastructure vs cash build for debt management.",
+      "focus_area": "Capital Allocation",
+      "relevance": "Determines whether net leverage stays below 0.5x given EUR 270m annual FCF."
+    },
+    {
+      "question": "Detail RONI tariff parameters (allowed WACC, RAB indexation) for the current regulatory cycle.",
+      "focus_area": "Regulatory Visibility",
+      "relevance": "Drives stability of the EUR 370m+ annual EBITDA base."
+    },
+    {
+      "question": "Clarify biomethane/hydrogen readiness capex plans relative to the EUR 33-56m annual capex run-rate.",
+      "focus_area": "Capex Trajectory",
+      "relevance": "Assesses long-term network decarbonization spending."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "spp_distribucia",
+      "sector": "Utilities",
+      "topic": "Initiation — FY25-FY26 Audited AR (Jul Year-End)",
+      "source": "SPP – distribúcia AR FY2025 & FY2026 (spp-distribucia.sk)",
+      "note": "FY26 rev EUR 496.61m, EBITDA EUR 373.81m, OCF EUR 302.85m, Capex EUR 32.99m, FCF EUR 269.87m; Cash EUR 468.03m vs Debt EUR 586.16m -> 0.32x net leverage."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "Initiation — Audited FY25-FY26 SPP – distribúcia Credit Profile",
+      "source": "SPP – distribúcia Audited Annual Reports FY25 & FY26",
+      "status": "Current Living View",
+      "summary": "Initiated from audited IFRS statements (FY ended 31-Jul): FY26 rev EUR 496.61m, EBITDA EUR 373.81m (75.3% margin), OCF EUR 302.85m, Capex EUR 32.99m, FCF +EUR 269.87m; cash EUR 468.03m covers 80% of EUR 586.16m debt (0.32x net leverage)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A (Fitch) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    }
+  ]
+}

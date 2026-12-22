@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/mol.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 21-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- MOL 4.875% 2028: price 98.0, YTM 5.5%, spread 145bp (as of 2026-12-12).
+- MOL 4.875% 2028: price 98.0, YTM 5.5%, spread 145bp (as of 2026-12-22).
 - Rating as recorded: BBB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

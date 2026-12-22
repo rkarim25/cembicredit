@@ -16,7 +16,7 @@
     "model_file": "MOL_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8168-8d54-e9b5f3d2a820",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MOL_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-22",
     "model_type": "corp",
     "fcf_2024a": -22.2,
     "net_leverage_2024a": 1.1,
@@ -44,16 +44,19 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "MOL Group Q3 & 9M 2026 Financial Results (IR, Nov-26), read 25-Nov-26",
+      "source": "MOL Group Q3 & 9M 2026 Financial Results Presentation (Slides 8, 11-12, USD m)",
       "net_debt": 1367.0,
       "net_leverage": 0.3,
       "observations": {
-        "notes": "9M26 Clean CCS EBITDA $3,680m (Q326 $1,760m, Q3 revenue $9,525m), pre-WC OCF >$3.7bn, net debt $1,367m (0.3x)."
+        "notes": "9M26 USD CF: OCF before WC $3,712m, NWC build -$963m -> OCF $2,748m (tax paid $356m); organic capex $982m (excl $246m inorganic); Simplified FCF $2,701m (slide 12); Net Debt $1,367m (0.30x)."
       },
       "ebitda": 3680.0,
       "calculated_ebitda": 3680.0,
       "reported_ebitda": 3680.0,
-      "cfo": 3700.0
+      "cfo": 2748.0,
+      "ocf": 2748.0,
+      "capex": 982.0,
+      "tax_expense": 356.0
     },
     {
       "period": "2024A",
@@ -1260,6 +1263,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": 0.74,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1390,6 +1406,7 @@
       "ownership_governance": "Budapest Stock Exchange listed (MOL); Hungarian state/foundation stakes (~30%)."
     },
     "recent_drivers": [
+      "9M26 USD Cash Flow Added (Slides 8 & 11-12): OCF $2,748m (after $963m WC build & $356m cash taxes), Organic Capex $982m, Clean CCS EBITDA $3,680m, Net Debt $1,367m (0.30x).",
       "12-Dec-26 Filing Refresh: FY24 ($23,230m) & FY25 ($26,480m) consolidated revenue, $1,650m organic capex, and 9M26 Clean CCS EBITDA $3,680m integrated from MOL IR filings.",
       "Q326 (Nov-26): Net debt cut to $1,367m (0.30x leverage, down from 0.49x H126); upstream >95 mboepd.",
       "Q3/9M 2026 Results: Q3 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt cut to $1.54bn (0.3x net leverage).",
@@ -1407,7 +1424,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for MOL Group."
       }
     ],
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-22",
     "management_questions": [
       {
         "question": "Update on non-Russian crude intake share at Danube/Slovnaft and 2027 special tax burden.",
@@ -1428,6 +1445,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-22",
+      "title": "22-Dec-26 Cash Flow Depth Enrichment — 9M26 USD OCF, Capex & Tax",
+      "source": "MOL Group Q3 & 9M 2026 Results Presentation (Slides 8, 11-12)",
+      "status": "Current Living View",
+      "summary": "Enriched 9M26 USD financials with OCF ($2,748m after -$963m WC build), Organic Capex ($982m), and Cash Income Taxes ($356m) while holding Net Debt at $1,367m (0.30x)."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: Clean CCS EBITDA $3.68bn & Net Debt Cut to $1.54bn (0.3x)",

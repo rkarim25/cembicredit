@@ -73,13 +73,13 @@
     "eurobonds_outstanding_usd_bn": {
       "value": 0.88,
       "period": "18-Dec-26 ($880m 6.15% amortising notes due 15-Jul-29 after 98.46% exchange settlement)",
-      "source": "Ethiopia MoF / Fitch / S&P / Moody's (16\u201318 Dec-26)",
+      "source": "Ethiopia MoF / Fitch / S&P / Moody's (16–18 Dec-26)",
       "asof": "18-Dec-26"
     },
     "next_eurobond_maturity": {
       "value": "15-Jul-29",
       "note": "15-Jul-29, USD 880m new 6.15% amortising notes settled 18-Dec-26 (98.46% bondholder vote; $880 per $1,000 + missed-coupon cash + new-money warrants).",
-      "source": "Ethiopia MoF (14\u201318 Dec-26)",
+      "source": "Ethiopia MoF (14–18 Dec-26)",
       "asof": "18-Dec-26"
     },
     "current_account_4q_usd_bn": {
@@ -660,7 +660,7 @@
     "ctot_12m_pct": -0.9,
     "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
   },
-  "asof": "18-Dec-26",
+  "asof": "21-Dec-26",
   "series_monthly": {
     "fx_per_usd": {
       "2015-01": 20.139585,
@@ -2147,13 +2147,13 @@
     "asof": "15-Jul-26"
   },
   "imf": {
-    "programme": "Extended Credit Facility (48 months)",
-    "size_usd_bn": 3.4,
+    "programme": "Extended Credit Facility (48m, $3.4bn) + Proposed 18m Resilience & Sustainability Facility ($599m)",
+    "size_usd_bn": 4.0,
     "approved": "29-Jul-24",
-    "next_review": null,
-    "risk_of_debt_distress": "in debt distress",
-    "source": "IMF, fifth review press release, 15-Jul-26 (cumulative disbursements about USD 2.65bn)",
-    "asof": "15-Jul-26"
+    "next_review": "Late Jan-27 Executive Board (6th ECF $205m + RSF $599m SLA reached 21-Dec-26)",
+    "risk_of_debt_distress": "Restructuring settling (18-Dec-26 $880m Eurobond exchange closed); exiting RD/SD to CCC+/Caa1",
+    "source": "IMF Press Release / Staff-Level Agreement (21-Dec-26: SDR 154.11m 6th ECF + SDR 451.05m 18m RSF) & 18-Dec-26 MoFED Eurobond Settlement",
+    "asof": "21-Dec-26"
   },
   "politics": {
     "next_election": null,

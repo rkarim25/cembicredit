@@ -2324,6 +2324,13 @@
     "note": "97.2% Saudi PIF owned; Fitch A- (VR bbb-) / Moody's A2; H126 CAR 17.7%, NPL 1.7%; XS2821801201 5.75% Jun-29."
   },
   {
+    "issuer_id": "gic_kuwait",
+    "sector": "Financials",
+    "topic": "Initiation — Audited FY23-FY25 GIC Annual Report",
+    "source": "Gulf Investment Corporation AR 2025 (gic.com.kw)",
+    "note": "FY25 net op income $313m, NPAT $230m, assets $3,504m, equity $2,875m (82% equity/assets), CET1/CAR 32.5%, LCR 166%, term debt $38m."
+  },
+  {
     "issuer_id": "globalworth",
     "sector": "Real Estate",
     "topic": "Feb-26 Note Redemption & H126 Earnings",
@@ -4767,6 +4774,13 @@
     "note": "Jan-26 priced debut $750m 10% 2031 PP bond + $1.75bn Afreximbank facility; 9M26 external debt expanded on Kaminho cash calls & fuel imports."
   },
   {
+    "issuer_id": "spp_distribucia",
+    "sector": "Utilities",
+    "topic": "Initiation — FY25-FY26 Audited AR (Jul Year-End)",
+    "source": "SPP – distribúcia AR FY2025 & FY2026 (spp-distribucia.sk)",
+    "note": "FY26 rev EUR 496.61m, EBITDA EUR 373.81m, OCF EUR 302.85m, Capex EUR 32.99m, FCF EUR 269.87m; Cash EUR 468.03m vs Debt EUR 586.16m -> 0.32x net leverage."
+  },
+  {
     "issuer_id": "sqb_uzb",
     "sector": "Banks",
     "topic": "FY24-25 Growth & Mid-26 S&P Stage 3 Watch",
@@ -4871,6 +4885,13 @@
     "note": "Aa2 / AA+ Neg / AA-; H126 assets $14.0bn, CAR 27.91%, PAT $125.4m; Oct-26 $1bn junior sub program rated A+ / A-."
   },
   {
+    "issuer_id": "tamar_petroleum",
+    "sector": "Oil & Gas",
+    "topic": "Initiation — Audited FY23-FY25 & Reviewed H126 IFRS Statements",
+    "source": "Tamar Petroleum FY25 & Q2/H1 2026 TASE Filings (tamarpetroleum.co.il)",
+    "note": "H126 net rev $139.68m (+13% YoY), pre-levy EBITDA $114.55m, OCF $40.91m, Capex $13.83m, Cash Int $20.37m, FCF $6.71m; Gross Debt $729.10m (Net Debt $655.77m / 2.86x)."
+  },
+  {
     "issuer_id": "taqa",
     "sector": "Utilities",
     "topic": "FY25 & H126 ADX Filings Upgrade",
@@ -4941,6 +4962,13 @@
     "topic": "$10bn+ Assets, 35% CAR & XS2356571559 Jun-28",
     "source": "TDB Group FY24/FY25 Audited Annual Reports & Fitch 'BB' Rating Filing, read 28-Nov-26",
     "note": "Assets ~$10bn+, CAR ~35% (floor 30%), NPL ~3.7%; Fitch BB / Moody's Ba1; benchmark XS2356571559 $650m 4.125% Jun-28."
+  },
+  {
+    "issuer_id": "teb_turkey",
+    "sector": "Banks",
+    "topic": "Initiation — Audited FY24-FY25 & Reviewed 9M26 BRSA Consolidated FS",
+    "source": "TEB Consolidated BRSA Statements (teb.com.tr)",
+    "note": "9M26 assets TRY 921.9bn, loans TRY 568.1bn, deposits TRY 576.9bn, NII TRY 51.6bn (+65% YoY), NPAT TRY 16.1bn (+50% YoY), CAR 17.33%, CET1 10.75%, NPL 3.08%."
   },
   {
     "issuer_id": "telecom_egypt",
@@ -5610,5 +5638,12 @@
     "topic": "Sovereign Balancing & Guarantees",
     "source": "Ministry of Finance Disclosures",
     "note": "Strategic national utility champions benefit from government balancing accounts or explicit fuel supply guarantees, mitigating commodity price volatility."
+  },
+  {
+    "issuer_id": "zse_slovakia",
+    "sector": "Utilities",
+    "topic": "Initiation — FY23-FY25 Audited ZSE Annual Reports",
+    "source": "ZSE Group AR 2024 & AR 2025 (elektrina.sk / skupinaZSE)",
+    "note": "FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; Net Debt EUR 856.2m (1.97x) with EUR 288.8m cash + EUR 297.1m undrawn."
   }
 ]

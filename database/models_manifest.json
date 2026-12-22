@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T07:43:57Z",
-  "verified_count": 336,
+  "generated_at": "2026-12-22T05:29:00Z",
+  "verified_count": 341,
   "excluded_count": 5,
   "issuers": {
     "abb_az": {
@@ -1848,6 +1848,18 @@
       ],
       "audit_passed": true
     },
+    "gic_kuwait": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Gulf_Investment_Corporation_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "globalworth": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3547,6 +3559,17 @@
       ],
       "audit_passed": true
     },
+    "spp_distribucia": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "SPP_Distribucia_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": true
+    },
     "sqb_uzb": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3600,6 +3623,19 @@
       "model_file": "TAEF_APICORP_Credit_Model.xlsx",
       "currency": "USD",
       "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "tamar_petroleum": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Tamar_Petroleum_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2023A",
         "2024A",
         "2025A",
         "H126"
@@ -3674,6 +3710,18 @@
         "2023A",
         "2024A",
         "2025A"
+      ],
+      "audit_passed": true
+    },
+    "teb_turkey": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Turk_Ekonomi_Bankasi_Credit_Model.xlsx",
+      "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -4080,6 +4128,18 @@
         "2025A",
         "H126",
         "LTM_2Q26"
+      ],
+      "audit_passed": true
+    },
+    "zse_slovakia": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ZSE_Slovakia_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A"
       ],
       "audit_passed": true
     }

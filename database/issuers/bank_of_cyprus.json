@@ -280,7 +280,7 @@
     {
       "issuer_id": "bank_of_cyprus",
       "sector": "Banks",
-      "topic": "Initiation — FY24-9M26 Bank of Cyprus Profile",
+      "topic": "Initiation \u2014 FY24-9M26 Bank of Cyprus Profile",
       "source": "BoC AFR 2025, H126 Interim Report & 9M26 Release",
       "note": "9M26 assets EUR 29.95bn, deposits EUR 23.48bn (49% LDR), CET1 20.6%, CAR 25.2%, NPE 1.0%, MREL-RWA 34.0%."
     }
@@ -288,7 +288,7 @@
   "historical_notes": [
     {
       "date": "2026-12-21",
-      "title": "Initiation — Audited FY24-FY25 & 9M26 Bank of Cyprus Profile",
+      "title": "Initiation \u2014 Audited FY24-FY25 & 9M26 Bank of Cyprus Profile",
       "source": "BoC AFR 2025, H126 Report & 9M26 Release",
       "status": "Archived / Previous Note Run",
       "summary": "Initiated from primary audited/reviewed IFRS filings: 9M26 NPAT EUR 383m (+9% YoY), CET1 20.6%, CAR 25.2%, NPE 1.0%, MREL 34.0%; redeemed Apr-26 T2 & Jun-26 SP and issued EUR 300m 3.875% May-31 SP."
@@ -299,6 +299,19 @@
       "date": "2026-12-21",
       "period_name": "2026-12-21",
       "timestamp": "2026-12-21T05:18:17.028441",
+      "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-22",
+      "period_name": "2026-12-22",
+      "timestamp": "2026-12-22T05:20:11.260918",
       "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,
