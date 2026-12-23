@@ -27,15 +27,6 @@
     "path": "reports/oil-and-em-credit-exporters-versus-importers.md"
   },
   {
-    "topic": "Frontier sovereign restructurings: Common Framework pipeline and precedents",
-    "slug": "frontier-sovereign-restructurings-common-framework-pipeline-",
-    "updated": "29-Oct-26",
-    "status": "Draft",
-    "open_items": 10,
-    "run": "2026-10-29_0241_frontier-sovereign-restructurings-common-framework-pipeline-",
-    "path": "reports/frontier-sovereign-restructurings-common-framework-pipeline-.md"
-  },
-  {
     "topic": "Gulf support and anchors for EM sovereigns",
     "slug": "gulf-support-and-anchors-for-em-sovereigns",
     "updated": "29-Oct-26",
@@ -52,6 +43,15 @@
     "open_items": 7,
     "run": "2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning",
     "path": "reports/em-sovereign-issuance-index-flows-and-positioning.md"
+  },
+  {
+    "topic": "Frontier sovereign restructurings: Common Framework pipeline and precedents",
+    "slug": "frontier-sovereign-restructurings-common-framework-pipeline-",
+    "updated": "23-Dec-26",
+    "status": "Draft",
+    "open_items": 9,
+    "run": "2026-12-23_1200_frontier-sovereign-restructurings-common-framework-pipeline-",
+    "path": "reports/frontier-sovereign-restructurings-common-framework-pipeline-.md"
   },
   {
     "topic": "Ukraine sovereign credit",
