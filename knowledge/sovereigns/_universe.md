@@ -1,6 +1,6 @@
 # HY CEEMEA sovereign universe
 
-_Status table regenerated 05-Nov-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
+_Status table regenerated 23-Dec-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
 
 | Sovereign | Page | Latest report | Updated | Open items | Ratings (as filed) |
 |---|---|---|---|---|---|
@@ -16,9 +16,9 @@ _Status table regenerated 05-Nov-26 by the pipeline from knowledge pages and rep
 | Colombia | `knowledge/sovereigns/colombia.md` | none yet |  |  |  |
 | Cote d'Ivoire | `knowledge/sovereigns/cote-d-ivoire.md` | `reports/cote-d-ivoire-sovereign-credit.md` | 08-Oct-26 | 10 | Ratings: S&P BB/Stable (14-Nov-25), Fitch BB/Stable (12-Jun-26, upgraded 12-Dec-25), Moody's Ba2/Stable (Mar-26) (Rating Agencies, Jun-26) |
 | Czech Republic | `knowledge/sovereigns/czech-republic.md` | none yet |  |  |  |
-| Egypt | `knowledge/sovereigns/egypt.md` | `reports/egypt-sovereign-credit.md` | 02-Nov-26 | 10 | | Government debt | 81.8 % GDP | Jun-26 | Moody's via Daba Finance | |
+| Egypt | `knowledge/sovereigns/egypt.md` | `reports/egypt-sovereign-credit.md` | 02-Nov-26 | 10 | | Government debt | 81.8 % GDP | Jun-26 | Moody's via press (Daba Finance) | |
 | EM issuance, index flows and positioning | `knowledge/sovereigns/em-issuance-index-flows-and-positioning.md` | none yet |  |  |  |
-| Ethiopia | `knowledge/sovereigns/ethiopia.md` | `reports/ethiopia-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch RD (Fitch, 24-Oct-25); S&P SD (S&P, 20-Dec-23); Moody's Caa3 Stable (Moody's, 14-Feb-26). |
+| Ethiopia | `knowledge/sovereigns/ethiopia.md` | `reports/ethiopia-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch RD (24-Oct-25; assigned expected 'B-(EXP)' to new $880m Jul-29 bond on 11-Dec-26 pending exchange settlement); S&P SD (S&P, 2 |
 | Gabon | `knowledge/sovereigns/gabon.md` | `reports/gabon-sovereign-credit.md` | 08-Oct-26 | 6 | | Government debt | 70 % GDP | latest (approximate) | Fitch Ratings Sovereign Rating Action on Gabon | |
 | Georgia | `knowledge/sovereigns/georgia.md` | `reports/georgia-sovereign-credit.md` | 08-Oct-26 | 7 |  |
 | Ghana | `knowledge/sovereigns/ghana.md` | `reports/ghana-sovereign-credit.md` | 03-Nov-26 | 14 | Ratings: Fitch B/Positive (22-May-26), S&P B-/Stable (18-Sep-26), Moody's Caa1/Positive (16-Apr-26) (Fitch, S&P, Moody's, 2026) |
@@ -39,9 +39,9 @@ _Status table regenerated 05-Nov-26 by the pipeline from knowledge pages and rep
 | Morocco | `knowledge/sovereigns/morocco.md` | `reports/morocco-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Mar-26); Moody's Ba1 (Positive, 06-Mar-26); Fitch BB+ (Stable, 17-Sep-26) (Rating Agencies, Sep-26). |
 | Mozambique | `knowledge/sovereigns/mozambique.md` | `reports/mozambique-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch LTFC CC (24-Jul-26); S&P LTFC CCC / LC SD (25-Sep-26); Moody's LTFC Caa3 Stable (18-Oct-24). |
 | Namibia | `knowledge/sovereigns/namibia.md` | `reports/namibia-sovereign-credit.md` | 08-Oct-26 | 8 |  |
-| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 04-Nov-26 | 14 | | Import cover | 6.3 months | end-2026F (months of current external payments, Fitch definition) | Fitch via Nairametrics | |
+| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 04-Nov-26 | 14 | | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics | |
 | North Macedonia | `knowledge/sovereigns/north-macedonia.md` | `reports/north-macedonia-sovereign-credit.md` | 08-Oct-26 | 9 |  |
-| Oman | `knowledge/sovereigns/oman.md` | `reports/oman-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Stable, 08-Dec-25) (Rating Agencies, D |
+| Oman | `knowledge/sovereigns/oman.md` | `reports/oman-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Positive, 04-Dec-26 — revised from Sta |
 | Pakistan | `knowledge/sovereigns/pakistan.md` | `reports/pakistan-sovereign-credit.md` | 08-Oct-26 | 10 |  |
 | Peru | `knowledge/sovereigns/peru.md` | none yet |  |  |  |
 | Philippines | `knowledge/sovereigns/philippines.md` | none yet |  |  |  |
@@ -56,9 +56,9 @@ _Status table regenerated 05-Nov-26 by the pipeline from knowledge pages and rep
 | Tajikistan | `knowledge/sovereigns/tajikistan.md` | `reports/tajikistan-sovereign-credit.md` | 08-Oct-26 | 8 |  |
 | Thailand | `knowledge/sovereigns/thailand.md` | none yet |  |  |  |
 | Tunisia | `knowledge/sovereigns/tunisia.md` | `reports/tunisia-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch B- (Stable) [08-Sep-26]; Moody's Caa1 (Stable) [16-Jul-26]. (Fitch / Moody's, 08-Sep-26) |
-| Turkey | `knowledge/sovereigns/turkey.md` | `reports/turkey-sovereign-credit.md` | 05-Nov-26 | 12 | | Real GDP growth | 2.8 % | 2026F | Fitch projection via Hürriyet Daily News | |
+| Turkey | `knowledge/sovereigns/turkey.md` | `reports/turkey-sovereign-credit.md` | 05-Nov-26 | 12 | | Real GDP growth | 2.6 % | 2026F (Fitch Dec-26 outlook) | Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) | |
 | UAE credit | `knowledge/sovereigns/uae-credit.md` | none yet |  |  |  |
 | UAE | `knowledge/sovereigns/uae.md` | `reports/uae-sovereign-credit.md` | 09-Oct-26 | 7 |  |
-| Ukraine | `knowledge/sovereigns/ukraine.md` | `reports/ukraine-sovereign-credit.md` | 28-Oct-26 | 12 | Ratings: S&P CCC+/Stable (22-Jan-26), Fitch CCC (22-Dec-25), Moody's Ca/Caa3 (Rating Agencies, Jan-26) |
+| Ukraine | `knowledge/sovereigns/ukraine.md` | `reports/ukraine-sovereign-credit.md` | 23-Dec-26 | 10 | Ratings: S&P CCC+/Stable (22-Jan-26), Fitch CCC (22-Dec-25), Moody's Ca/Caa3 (Rating Agencies, Jan-26) |
 | Uzbekistan | `knowledge/sovereigns/uzbekistan.md` | `reports/uzbekistan-sovereign-credit.md` | 08-Oct-26 | 9 | S&P rating BB (Stable) affirmed 22-May-26; Fitch rating BB (Positive) outlook upgraded 03-Jun-26; Moody's rating Ba2 (Stable) upgraded 25-Ju |
 | Zambia | `knowledge/sovereigns/zambia.md` | `reports/zambia-sovereign-credit.md` | 08-Oct-26 | 4 | Ratings: Fitch LTFC IDR B- Stable (28-Nov-25); S&P LTFC CCC+ Stable (08-Jun-26); Moody's LTFC Caa2 Positive (14-Apr-25). |

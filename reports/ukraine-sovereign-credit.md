@@ -1,131 +1,157 @@
 ---
 topic: Ukraine sovereign credit
 slug: ukraine-sovereign-credit
-updated: 28-Oct-26
-run: 2026-10-28_2041_ukraine-sovereign-credit
+updated: 23-Dec-26
+run: 2026-12-23_0800_ukraine-sovereign-credit
 status: Draft
-open_items: 12
+open_items: 10
 ---
 
 # Ukraine sovereign credit
 
-_Updated 28-Oct-26 · run 2026-10-28_2041_ukraine-sovereign-credit_
+_Updated 23-Dec-26 · run 2026-12-23_0800_ukraine-sovereign-credit_
 
 ## Open items
-1. [BBG: UKRAINE Step Up A 2034 and Step Up B 2035 / price, YAS yield and Z-spread] Where do the Step Up benchmarks trade, and do prices discount a Dec-26 review slip or a peace outcome?
-2. [BBG: UKRAINE GDP-linked bonds (Series C 2032) / price] Where does the warrant-exchange paper trade?
+1. [BBG: UKRAINE Step Up A 2034 and Step Up B 2035 / price, YAS yield and Z-spread, history from 09-Nov-26] Where do the benchmarks trade after the sell-off and the 22-Dec-26 IMF decision?
+2. [BBG: UKRAINE Series C 2032 / price and YAS yield] Where does the warrant-exchange bond trade against the Step Ups?
 3. [BBG: UKRAINE CDS USD SR 5Y / PX_LAST] Is a 5Y sovereign CDS spread quoted?
-4. [BBG: NBU key rate / decision 29-Oct-26] What did the NBU decide, and what is the guidance on the rate path after Sep-26 CPI of 10.0%?
-5. [REZA] Moody's current rating and outlook (aggregator says Ca/stable; a UNIAN report of an upgrade to positive outlook is undated) and the Fitch outlook: what do the agency pages show, and is any review scheduled before year-end?
-6. [REZA] Bloomberg or FT reporting on the EU 2027 funding route (€90bn support loan disbursement schedule, reparations loan): what did it say on amount and timing? Please paste it.
-7. [REZA] What do you know of the Nov-26 IMF mission agenda, the 2027 budget passage, and the structural benchmarks at risk (tax, customs)?
-8. [REZA] What exit yield and recovery are you underwriting for Step Up A versus Step Up B?
-9. [MANAGEMENT] Will the Paris Club and other official bilateral creditors extend the debt-service suspension beyond 31-Mar-27? Please also confirm the date against current creditor documentation.
-10. [MANAGEMENT] What is the point estimate of 2026 state and general government debt to GDP, and how does the 2027 draft budget deficit of 15% of GDP reconcile with the IMF WEO 2026E -18.4%?
-11. [MANAGEMENT] What are the exact Step Up coupon step dates, the GDP clause trigger and payout cap, and the ISINs and outstanding amounts?
-12. [MANAGEMENT] Which sources make up the unconfirmed US$32.6bn of 2027 external financing, and what is the 2027–28 gross financing need once Step Up coupons rise?
+4. [REZA] What second-haircut size, date and exit yield are you underwriting for Step Up A against Step Up B?
+5. [REZA] What are our current Ukraine position and benchmark weight?
+6. [REZA] If you have the IMF 22-Dec-26 release or staff report: is the reported US$32bn 2027 uncovered gap before or after the US$50.8bn of assurances, and what does it say on private creditors?
+7. [REZA] What do the Bloomberg rating pages show for Moody's level and outlook, and for the date of Fitch's last affirmation?
+8. [MANAGEMENT] Does the finance ministry expect a further Eurobond treatment before the war ends, and would coupons as well as principal be in scope?
+9. [MANAGEMENT] Which 2027 donor commitments are signed, and which depend on legislation or the January 2027 EU decision?
+10. [MANAGEMENT] What are the Step Up coupon step dates, the GDP clause trigger and cap, and the ISINs and amounts outstanding?
 
 ## View
-- Neutral to cautious on the restructured Step Up bonds. The credit rests on official-sector money rather than market access. With no market level there is no relative-value call.
-- Near-term liquidity is adequate but eroding. Gross reserves were US$47.1bn on 01-Oct-26, down from US$51.3bn in Jun-26. Net of one-year drains they were US$37.0bn in Sep-26, about 78% of gross. Import cover was 5.6 months (NBU, IMF, High).
-- The 2027 financing gap is the central variable. The need is US$52.6bn, of which about US$32.6bn is unconfirmed. The EU is expected to provide about US$17.5bn (Interfax, 16-Oct-26, Medium).
-- Inflation has re-accelerated: CPI was 10.0% y/y in Sep-26, from 8.1% in Aug-26. The key rate is 16.0% and the NBU meets on 29-Oct-26 (Ukrstat, IMF CPI database, NBU, High).
-- The IMF anchor holds. The 4-year EFF of US$8.1bn has had its first review. The Nov-26 mission and the combined 2nd and 3rd reviews in Dec-26 are the gating items (Medium).
-- Fiscal pressure is rising. The IMF WEO 2026E balance is -18.4% of GDP, and the 2027 draft budget deficit is 15% of GDP against 12.4% in 2026 (Medium).
-- Biggest risk: a slip in IMF or EU disbursement forcing NBU financing, which would feed inflation and reserve losses. A ceasefire would move prices but would not remove the financing need.
-- Confidence: Medium overall. High on reserves, CPI and rates. Medium on the financing gap, the IMF timetable and bond terms. Low on Moody's, the warrant exchange, peace timing and market levels.
+- Cautious on the restructured Eurobonds: no addition until Bloomberg levels are in. There is no relative-value call without them.
+- Near-term payment risk is judged low. The IMF completed two reviews on 22-Dec-26, reserves were US$56.4bn on 01-Dec-26, and official creditors' standstill runs to end-Feb-30.
+- The medium-term risk has risen. The IMF cut growth, raised the 2027 debt path to 127.2% of GDP and states debt is unsustainable without further restructuring.
+- Biggest risk: a second Eurobond treatment. The government has committed to one if the outlook is worse than the 2024 restructuring assumed, at the latest by the penultimate IMF review.
+- That treatment is not the 2027 base case. The deterioration since July makes it more likely, in our judgement.
+- 2027 budget support is largely assured. The wider war financing gap is not, pending an EU decision in January 2027.
+- Confidence: Medium. High on reserves, rates and the restructuring commitment. Medium on December IMF figures and funding. Low on market pricing, Moody's and settlement timing.
 
 ## What changed
-- Sep-26 CPI of 10.0% y/y replaces Aug-26 at 8.1%. It is corroborated by the repo IMF CPI series (9.998%). The inflation and monetary-risk assessment is raised.
-- Reserves net of one-year drains updated to US$37.0bn for Sep-26, from US$38.6bn for Aug-26. Gross reserves fell US$4.2bn from Jun-26.
-- Added the 2027 draft budget (deficit UAH 1.67trn, 15% of GDP, against 12.4% in 2026) and the Finance Minister's warning of possible cash shortfalls before end-2026, both Medium.
-- Added the €90bn EU Ukraine Support Loan, agreed Dec-25 and covering 2026–27 (press, Medium-to-Low), and a Low-confidence peace timeline.
-- Moody's remains unresolved: an undated report of a positive-outlook upgrade now conflicts with the aggregator's Ca/stable. It is carried as an open item.
-- Open items consolidated. The NBU 29-Oct-26 decision and the budget-deficit reconciliation are new.
-- Unchanged: the Interfax financing figures, the IMF programme facts, the Step Up terms and the Paris Club date (still to be reconfirmed).
+- The IMF completed the combined second and third reviews on 22-Dec-26 (about US$1.6bn). This removes the main near-term risk in the 28-Oct-26 version.
+- December IMF projections are materially weaker than July: GDP now contracts in 2026 and 2027, and the 2026–29 financing figure rose to US$165.5bn from US$140.3bn.
+- Restructuring risk moves to the centre of the view. The July IMF report was read directly for the government's commitment to a further treatment.
+- The 31-Mar-27 Paris Club expiry is superseded. A memorandum signed on 16-Apr-26 suspends official debt service to end-Feb-30.
+- The 2027 budget passed on 10-Dec-26. The NBU raised the rate to 16.5%, and the governor was dismissed on 22-Dec-26.
+- Gross reserves rose to US$56.4bn on 01-Dec-26 from US$47.1bn on 01-Oct-26. CPI rose to 12.0% in November.
+- Eurobonds fell about 14% in the month to 09-Dec-26.
+- Closed: the NBU October decision, the IMF mission and review timetable, budget passage and the Paris Club extension.
 
 ## Analysis
 
-### Financing and IMF
-- The IMF approved a new 4-year EFF of US$8.1bn in Feb-26. The first review was completed on 20-Jul-26 with about US$690m (SDR 503M) disbursed, bringing the total to US$2.2bn (IMF, 20-Jul-26, High; kmu.gov.ua, Jul-26; BOFIT Weekly 29/2026, Medium).
-- A mission is expected in Nov-26. The combined 2nd and 3rd reviews are targeted for Dec-26, conditional on reform resumption and financing assurances (Interfax, 16-Oct-26, https://en.interfax.com.ua/news/economic/1221410.html, Medium).
-- The 2027 external financing need is US$52.6bn. About US$32.6bn is unconfirmed, the EU is expected to provide about US$17.5bn, and the 2026–29 gap is about US$136.5bn (Interfax, 16-Oct-26, https://en.interfax.com.ua/news/economic/1213066.html, Medium). Intellinews cites a residual gap of about US$63bn for 2026–27 (Medium-to-Low). The two figures cover different periods and are not reconciled.
-- The €90bn EU Ukraine Support Loan was agreed in Dec-25 and covers 2026–27. Reparations-loan status and the "€37bn available through end-2026" figure rest on press only (Low-to-Medium). EU primary documents were not read.
+### IMF programme
+- The Board completed the second and third reviews on 22-Dec-26, releasing SDR 1.207bn (about US$1.6bn). Total disbursements are about US$3.9bn of US$8.1bn ([Interfax, 23-Dec-26](https://en.interfax.com.ua/news/economic/1256732.html); [Arab News/Reuters, 23-Dec-26](https://www.arabnews.com/world/imf-warns-on-ukraine-debt-despite-16-billion-funding-as-war-drags-on-3017477), High).
+- All end-September quantitative criteria were met, with four of six structural benchmarks completed (Interfax, 23-Dec-26, Medium).
+- The IMF reports firm financing commitments for the next 12 months (Reuters via [Devdiscourse, 23-Dec-26](https://devdiscourse.com/article/international/4024758-imf-warns-ukraines-debt-remains-unsustainable-as-war-delays-recovery), Medium).
+- The July schedule puts the fourth review (SDR 643.8m) at 01-Jun-27, on end-March 2027 criteria ([IMF CR 26/188, 06-Jul-26](https://www.imf.org/-/media/files/publications/cr/2026/english/1ukrea2026002.pdf), High). The December review may have changed it.
+
+### Macro and debt baseline
+| IMF December projection | 2026 | 2027 | 2028 |
+|---|---:|---:|---:|
+| Real GDP growth | -0.8% | -1.0% | 4.3% |
+| Public debt, % of GDP | 114.2 | 127.2 | 131.7 |
+
+- Source: Arab News/Reuters and Interfax, 23-Dec-26 (Medium). CPI is projected at 12% at end-2026 and 8.5% at end-2027.
+- The July report had pre-restructuring debt peaking at 111.8% of GDP in 2026 (IMF CR 26/188, High). The two debt definitions are not reconciled.
+- The 2026–29 financing figure is US$165.5bn, against US$140.3bn in July, and US$174.2bn in the downside (Arab News/Reuters, 23-Dec-26, Medium).
+- Outlets differ on whether US$165.5bn is the partner package or the gap.
+- Risks are "firmly tilted to the downside". The baseline delays recovery to 2028 and assumes Black Sea corridor closures through June 2027 (same sources, Medium).
+
+### Second restructuring risk
+- The July IMF report sets targets of 68% debt to GDP by 2035 and average gross financing needs of 7% of GDP in 2030–35, post-restructuring and excluding ERA loans (IMF CR 26/188, High).
+- It says a second restructuring of the 2024–25 commercial debt "may be undertaken once the exceptionally high uncertainty is resolved" (High).
+- The government's memorandum is firmer. A further treatment "would be required" if the scenario at the penultimate review, or earlier if uncertainty abates, is worse than the restructuring assumed (High).
+- It would run alongside restructuring of official bilateral claims, "at the latest by the penultimate review". On the July schedule that review falls in mid-2029 (High on the text, Medium on the date).
+- In December the IMF says additional creditor contributions are needed to meet the 2035 target (Reuters, 23-Dec-26, Medium).
+- A senior IMF official reportedly told investors that new international issuance would breach the Fund's sustainability rules ([Reuters via Euronext, 11-Dec-26](https://live.euronext.com/en/financial-news/ukraine-cannot-issue-new-debt-without-risking-imf-sustainability-rules-sources-say), Medium).
+- ICU expects no early initiative and continued payment (search summary of [UBN, 09-Dec-26](https://ubn.news/ukraines-eurobonds-fall-14-in-a-month-on-restructuring-fears/), Low).
+
+### 2027 funding
+- The budget passed on 10-Dec-26: spending UAH 7.22trn, domestic revenue UAH 5.6trn, defence and security UAH 4.86trn. The deficit is 14.9% of GDP and external need US$52.6bn ([Ukrainska Pravda, 10-Dec-26](https://www.pravda.com.ua/eng/news/2026/12/10/8067102/), Medium).
+- Ukraine reported US$50.8bn of 2027 assurances excluding IMF funds (Arab News/Reuters, 23-Dec-26, Medium).
+- Interfax also reports uncovered gaps of US$32bn in 2027, US$17bn in 2028 and US$2bn in 2029, to be met by donors. The 2027 figure is hard to square with the assurances and is carried as an open item.
+- The prime minister says Canada, Japan and the EU cover 2027 external budget needs ([Interfax, 21-Dec-26](https://en.interfax.com.ua/news/economic/1255897.html), Medium).
+- The EU paid nearly €10bn on 22-Dec-26 (Arab News/Reuters, 23-Dec-26, Medium).
+- A Council decision of 25-Nov-26 makes up to €45bn available for 2027 under the €90bn loan ([EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ%3AL_202602623), search summary only, Medium).
+- A proposed additional €45bn, against a Commission gap estimate of about €70bn, was not agreed in December ([h.ua, 10-Dec-26](https://en.h.ua/index.php/2026/12/10/eu-delays-ukraine-funding-decision-until-january-2027), Medium).
+- Leaders are due to return to it on 21-Jan-27 ([Euromaidan Press, 22-Dec-26](https://euromaidanpress.com/2026/12/22/13-questions-about-the-hole-in-ukraines-war-budget-and-why-europes-money-may-not-fill-it/), Medium).
 
 ### External position
-- Gross reserves were US$47.1bn on 01-Oct-26 and US$48.7bn at end-Aug-26. Import cover was 5.6 months (NBU, 06-Oct-26, High).
-- Monthly gross reserves: US$45.7bn (May-26), US$51.3bn (Jun-26), US$51.2bn (Jul-26), US$48.7bn (Aug-26), US$47.1bn (Sep-26). Reserves net of drains: US$41.0bn (Jul-26), US$38.6bn (Aug-26), US$37.0bn (Sep-26). Predetermined drains were US$10.2bn (IMF reserve template, High).
-- The decline since Jun-26 is consistent with FX intervention or debt service. The cause is not established. USD/UAH was stable at 44.66 in Sep-26, against 43.76 in Apr-26 (BIS, High).
-- The current account was -US$24.8bn over 2025-Q3 to 2026-Q2. In 2026-Q2 it was -US$1.7bn, with goods -US$15.5bn and secondary income +US$16.4bn (IMF BOP, High). FDI liabilities were about US$0.3bn a quarter, so grants and official flows fund the deficit.
-- The IMF WEO 2026E current account is -18.9% of GDP. The REER z-score is -0.5 (IMF, High).
+- Gross reserves were US$56.4bn on 01-Dec-26, up US$7.3bn in November. NBU net international reserves were US$42.4bn and import cover 4.9 months ([Open4Business citing NBU, 07-Dec-26](https://open4business.com.ua/en/ukraines-international-reserves-rose-by-7-3-bln-in-november-to-56-4-bln/), High).
+- IMF template reserves net of one-year drains were US$46.6bn for November (repo data record, Medium). This definition differs from NBU net reserves.
+- The NBU's October forecast has year-end gross reserves of US$62.8bn in 2026, US$62.1bn in 2027 and US$57bn in 2028, each below the previous forecast (same source, Medium).
+- The current account was -US$24.8bn over 2025-Q3 to 2026-Q2 (IMF BOP, High). Official flows fund the deficit.
 
-### Fiscal and debt
-- State debt was 98.4% of GDP at end-2025 (MinFin, Medium). The 2026 projection range of 105%–122.6% is not used because its sources are unclear.
-- The IMF WEO 2026E fiscal balance is -18.4% of GDP, nominal GDP is US$225.3bn and real growth is 2.0% (IMF WEO, Medium).
-- The 2027 draft budget deficit is UAH 1.67trn, or 15% of GDP, against 12.4% in 2026. The Finance Minister warned of possible cash shortfalls before end-2026 (Kyiv Post/UNN monthly highlights, Oct-26, https://unn.ua/en/news/september-2026-in-ukraine-monthly-highlights-and-what-to-expect-in-october, Medium). The definition differs from the WEO figure and is not reconciled.
-- Interest-to-revenue, the debt-stabilising primary balance and gross financing needs cannot be computed from the available sources. A sovereign model from official sources is still to be built.
+### Monetary policy and banks
+- CPI was 12.0% and core 10.5% y/y in November. The NBU held at 16.5% on 17-Dec-26, a derived trailing real rate of 4.5% ([Kyiv Post, 17-Dec-26](https://www.kyivpost.com/post/93294), High).
+- The Rada dismissed Governor Pyshnyy on 22-Dec-26 with 294 votes, after a resignation. First Deputy Oliinyk is acting head ([Interfax, 22-Dec-26](https://en.interfax.com.ua/news/economic/1256273.html), High).
+- A nomination is reportedly planned for January 2027 ([Kyiv Post](https://www.kyivpost.com/post/93022), Medium).
+- 2026-Q2 bank capital adequacy was 17.63% and NPLs 12.45% (IMF FSI, High).
 
-### Monetary and banks
-- The NBU raised the key rate by 50bp to 16.0% on 18-Sep-26 (NBU, High). Sep-26 CPI was 10.0% y/y and 2.1% m/m, with core at 8.8% y/y (Ukrstat via ukranews, https://ukranews.com/en/amp/news/1180578-inflation-stood-at-2-1-in-september-what-saw-biggest-price-increase, and Forbes.ua, Oct-26, Medium; headline corroborated by the IMF CPI series, High).
-- Trailing real policy rate is about 6.0% (16.0% less 10.0%, derived). The dashboard's 7.9% uses Aug-26 CPI and is stale.
-- The NBU decision on 29-Oct-26 falls after the research date.
-- 2026-Q2 bank capital adequacy was 17.63%, NPLs 12.45%, provision cover 74.6% and ROE 22.5% (IMF FSI, High).
+### Market and ratings
+- Eurobonds lost an average of 14% in the month to 09-Dec-26 on restructuring fears ([IntelliNews, 09-Dec-26](https://www.intellinews.com/ukraines-eurobonds-fall-14-in-a-month-on-restructuring-fears/), Medium). No price after the IMF decision was found.
+- Fitch affirmed CCC in late October 2026, with no outlook at this level ([Global Straits, 26-Oct-26](https://globalstraits.com/fitch-affirms-ukraines-ccc-sovereign-rating-amid-prolonged-russia-ukraine-war-expected-to-extend-through-2027/), Medium).
+- S&P is CCC+/Stable since 22-Jan-26 ([S&P](https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/sourceId/101665396), Medium). Moody's is Ca/Stable per an aggregator ([FXEmpire](https://www.fxempire.com/credit-ratings/ukraine), Low).
+- No November or December 2026 rating action was found.
+- Step Up A pays 4.50% in 2026 and 6.00% from late 2027. Step Up B pays nothing until mid-2027, then 3.00% from late 2027. Both reach 7.75% in 2034 (White & Case, Sep-24, Medium).
 
-### Bonds and calendar
-- The Sep-24 exchange covered US$20.5bn at a 37% nominal haircut and issued Step Up A (2029, 2034, 2035, 2036) and Step Up B (2030, 2035, 2036) bonds (White & Case / MinFin, Sep-24, Medium).
-- Step Up A pays 1.75% (2024–25), 4.50% (2026), 6.00% (late 2027) and 7.75% (2034). Step Up B pays 0.00% to mid-2027, 3.00% (late 2027) and 7.75% (2034), with a GDP outperformance clause (White & Case, Sep-24, Medium). Exact step dates and clause terms are unverified.
-- Near-term cash cost is low next to the official envelope, but coupons step up from late 2027, so the cost is not zero beyond Mar-27.
-- A press snippet says GDP warrants were exchanged on 24-Dec (probably 2025), creating Series C 2032 of US$3.497bn and Series B 2030/2034 of US$16.9m each, with 99.06% support (intellinews, undated, Low).
-- Calendar: 29-Oct-26 NBU rate decision, Nov-26 IMF mission, Dec-26 combined 2nd and 3rd reviews (target), 31-Mar-27 Paris Club suspension expiry (Medium, to be reconfirmed).
+### Politics and war
+- Holiday truces are agreed for 31-Dec-26 to 02-Jan-27 and 06-Jan-27 to 08-Jan-27. Zelenskyy also cites a window from 24-Dec-26 ([Al Jazeera, 11-Dec-26](https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire); [CBS News](https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/), Medium).
+- Rubio said the sides are not ready for a final agreement ([Kyiv Post](https://www.kyivpost.com/post/93483), Medium). The truces are not a basis for pricing a settlement.
 
-### Ratings and politics
-- S&P CCC+/Stable, upgraded from SD on 22-Jan-26. Fitch CCC, upgraded from RD on 22-Dec-25 (Medium; the agency pages were not read). The Fitch outlook is unconfirmed.
-- Moody's Ca/stable per the fxempire.com aggregator (28-Oct-26, Low). A UNIAN report of a move to a positive outlook is undated and unverified (Low).
-- Zelenskyy said the realistic window for a settlement is late 2026 to summer 2027 (Yeni Safak, Oct-26, Low). No energy-strike truce was agreed in Sep-26 (UNN, Oct-26, Low). Intellinews reported Eurobonds up about 1.5% in early Sep-26 on US-led peace efforts, with the date unverified (Low).
+### Quasi-sovereigns
+- Ukrenergo's US$825m bonds were restructured, with US$395m of 8.5% notes due 2031 issued ([Ukrenergo](https://ua.energy/general-news/ukrenergo-completes-restructuring-of-its-eurobonds/), search summary only, Medium).
+- Ukrzaliznytsia missed coupons in January 2026. Bondholders rejected its opening offer of a 20% principal cut and extension to 2033 ([Kyiv Post](https://www.kyivpost.com/post/73914), Medium). No later progress was found.
 
-### Quasi-sovereign: Ukrzaliznytsia
-- The repo file shows 2024A calculated EBITDA of US$380M, net leverage of 3.86x and about US$70M of donor grants in reported EBITDA (cembicredit database, 19-Sep-26, Medium). The 64c price and 19.25% yield in the file are not Bloomberg levels and are internally inconsistent (Low). The model needs rebuilding from the issuer's filings.
+### Gaps
+- Not read: the IMF December release and staff report, the finance ministry's pages (access refused) and agency releases.
+- A sovereign model from official sources still needs refreshing. Interest to revenue and the debt-stabilising primary balance are not computed.
 
 ## Where the models disagreed
-1. Only one position was supplied. No material disagreement between models.
-2. The judge did not adopt the position's statement that both Step Up coupon changes come after Mar-27. Step Up A pays 4.50% in 2026, which is before that date. The judge corrected "net reserves about 70% of gross" to about 78% (US$37.0bn of US$47.1bn). The position's view that Sep-26 core CPI of 8.8% conflicts with the brief's Aug-26 core of 8.1% is a month-to-month difference, not a conflict. The Moody's outlook stays open under the rule that tier 3-4 sources in conflict are not resolved by picking one.
+Only one position was supplied, so there was no disagreement between models. The judge departed from it or added to it as follows.
+1. **Restructuring commitment.** The position relied on the "may be undertaken" wording. The government memorandum in the same report says a further treatment "would be required" under a worse scenario. The primary text decided it.
+2. **2027 funding.** The position treated budget support as largely assured. That is retained, but the reported US$32bn uncovered gap, which the position omitted, stays open.
+3. **Ceasefire windows.** The position listed three windows without distinction. Reporting shows Russian agreement to the two later ones; the 24-Dec-26 window rests on Zelenskyy's account.
+4. **Positioning.** The position said underweight to neutral. The view is stated as cautious with no addition, because our weight and market levels are unknown.
 
 ## Management questions
-1. Which sources cover the unconfirmed US$32.6bn of 2027 external financing, and when does the EU decide on disbursement?
-2. Will official bilateral creditors extend the debt-service suspension beyond 31-Mar-27?
-3. What is the 2026 point estimate of state and general government debt to GDP, and how do the 2027 draft deficit and the IMF definition reconcile?
-4. What are the 2027–28 gross financing needs, including the Step Up coupon increases?
-5. Which structural benchmarks are at risk ahead of the Nov-26 IMF mission and the Dec-26 reviews?
-6. What explains the US$4.2bn fall in gross reserves since Jun-26: intervention, debt service, or delayed inflows?
-7. What are the Step Up coupon step dates and the GDP clause trigger and cap?
+1. Under what conditions, and when, would you open talks on a further Eurobond treatment, and are coupons in scope?
+2. How much of the 2027 external need is signed, and what depends on Rada legislation or the EU decision?
+3. What fills the gap if the additional €45bn is delayed past the first quarter of 2027: domestic borrowing or NBU financing?
+4. What are the 2027–30 Eurobond debt service and gross financing needs, including coupon step-ups?
+5. Who is the candidate for NBU governor, and is any change to the monetary financing prohibition under discussion?
 
 ## Knowledge base updates
-- [Monetary] CPI 10.0% y/y and 2.1% m/m in Sep-26, core 8.8% y/y, against 8.1% headline in Aug-26 (Ukrstat via ukranews and Forbes.ua, Oct-26; IMF CPI database 9.998%)
-- [Calendar] 29-Oct-26 NBU key rate decision; key rate 16.0% since 18-Sep-26 (NBU)
-- [External] Gross reserves US$47.1bn at 01-Oct-26, from US$51.3bn in Jun-26; reserves net of predetermined and contingent one-year drains US$36.955bn in Sep-26 (NBU, 06-Oct-26; IMF reserve template)
-- [Fiscal] 2027 draft budget deficit UAH 1.67trn, 15% of GDP, against 12.4% in 2026; Finance Minister warned of possible cash shortfalls before end-2026 (Kyiv Post/UNN, Oct-26)
-- [Fiscal] 2027 external financing need US$52.6bn, of which about US$32.6bn unconfirmed; EU expected to provide about US$17.5bn; 2026–29 gap about US$136.5bn (Interfax, 16-Oct-26)
-- [Fiscal] EU Ukraine Support Loan of €90bn agreed Dec-25, covering 2026–27; disbursement schedule not verified (press, Oct-26)
-- [IMF] 4-year EFF of US$8.1bn approved Feb-26; first review completed 20-Jul-26 with SDR 503M (about US$690m) disbursed, total US$2.2bn (IMF, 20-Jul-26; kmu.gov.ua, Jul-26)
-- [IMF] Combined 2nd and 3rd reviews targeted for Dec-26, conditional on reform resumption and financing assurances (Interfax, 16-Oct-26)
-- [Snapshot] S&P CCC+/Stable (upgraded from SD, 22-Jan-26); Fitch CCC (upgraded from RD, 22-Dec-25); Moody's Ca/stable per aggregator, unconfirmed (fxempire.com, 28-Oct-26)
-- [Restructuring] GDP warrants reported exchanged on 24-Dec (year unconfirmed, probably 2025): Series C 2032 US$3.497bn, Series B 2030/2034 US$16.9m each, 99.06% support (intellinews, undated)
-- [Calendar] Nov-26 IMF mission expected; Dec-26 combined 2nd and 3rd EFF reviews targeted (Interfax, 16-Oct-26)
-- [Calendar] 31-Mar-27 Paris Club official bilateral debt service suspension expires (Paris Club, Mar-23; to be reconfirmed)
+- [IMF] 22-Dec-26: Board completed combined second and third EFF reviews; SDR 1.207bn (about US$1.6bn) released, about US$3.9bn of US$8.1bn disbursed (Interfax, Arab News/Reuters, 23-Dec-26)
+- [IMF] December projections: real GDP -0.8% (2026), -1.0% (2027), 4.3% (2028); CPI 12% end-2026, 8.5% end-2027 (Arab News/Reuters, 23-Dec-26)
+- [Fiscal] IMF December: public debt 114.2% of GDP (2026), 127.2% (2027), 131.7% (2028); 2026–29 financing figure US$165.5bn, US$140.3bn in July (Arab News/Reuters, 23-Dec-26)
+- [Fiscal] 2027 budget passed 10-Dec-26: spending UAH 7.22trn, domestic revenue UAH 5.6trn, defence UAH 4.86trn, deficit 14.9% of GDP, external need US$52.6bn (Ukrainska Pravda, 10-Dec-26)
+- [Fiscal] State and state-guaranteed debt about US$205bn at end-Oct-26 (finance ministry via Reuters/Euronext, 11-Dec-26)
+- [Restructuring] IMF DSA targets: debt 68% of GDP by 2035 and average gross financing needs 7% of GDP in 2030–35, post-restructuring, excluding ERA (IMF CR 26/188, 06-Jul-26)
+- [Restructuring] Government committed to a further treatment of external commercial claims if the outlook is worse than the restructuring assumed, at the latest by the penultimate EFF review (IMF CR 26/188 memorandum, 06-Jul-26)
+- [Restructuring] Group of Creditors memorandum of 16-Apr-26 suspends official debt service to end-Feb-30, superseding the 31-Mar-27 date; deferred amounts repayable 2035–39 (search summary of government statements, 23-Dec-26)
+- [External] Gross reserves US$56.4bn and NBU net international reserves US$42.4bn at 01-Dec-26; import cover 4.9 months (NBU via Open4Business, 07-Dec-26)
+- [Monetary] CPI 12.0% y/y and core 10.5% in Nov-26; key rate 16.5%, held 17-Dec-26 (Kyiv Post, 17-Dec-26)
+- [Politics] NBU Governor Pyshnyy dismissed 22-Dec-26; First Deputy Oliinyk acting (Interfax, 22-Dec-26)
+- [Snapshot] Fitch affirmed CCC in late Oct-26 (Global Straits, 26-Oct-26)
+- [Market] Eurobonds fell an average 14% in the month to 09-Dec-26 (IntelliNews, 09-Dec-26)
+- [Calendar] 31-Dec-26 holiday truce to 02-Jan-27, second window 06-Jan-27 to 08-Jan-27 (Al Jazeera, CBS News, Dec-26)
+- [Calendar] 21-Jan-27 EU leaders due to revisit 2027 Ukraine financing (Euromaidan Press, 22-Dec-26)
+- [Calendar] 01-Jun-27 fourth EFF review availability date on the July schedule (IMF CR 26/188, 06-Jul-26)
 
 ## Sources
-- Interfax-Ukraine, 16-Oct-26: https://en.interfax.com.ua/news/economic/1221410.html and https://en.interfax.com.ua/news/economic/1213066.html (tier 3, via position)
-- kmu.gov.ua, IMF first review, Jul-26: https://www.kmu.gov.ua/en/news/mvf-zatverdyv-pershyi-perehliad-novoi-prohramy-eff-ukraina-otrymaie-blyzko-690-mln-dolariv (tier 3, via position); BOFIT Weekly 29/2026 (tier 3)
-- IMF, first review completion, 20-Jul-26 (tier 1, from the knowledge base)
-- Kyiv Post/UNN monthly highlights, Oct-26: https://unn.ua/en/news/september-2026-in-ukraine-monthly-highlights-and-what-to-expect-in-october (tier 3)
-- ukranews, Sep-26 CPI, Oct-26: https://ukranews.com/en/amp/news/1180578-inflation-stood-at-2-1-in-september-what-saw-biggest-price-increase, and Forbes.ua, Oct-26 (tier 3, relaying Ukrstat)
-- fxempire.com/credit-ratings/ukraine, accessed 28-Oct-26 (aggregator, tier 4); UNIAN Moody's outlook report, undated (tier 4)
-- Intellinews, IMF tranche and Eurobond items, undated or Oct-26 (tier 3-4)
-- Yeni Safak, Oct-26, peace window (tier 4)
-- Repo data record database/sovereigns/ukraine.json: IMF BOP, reserve template, FSI, WEO, CPI database, International Liquidity, BIS, World Bank (as of 19-Oct-26, tier 2)
-- Repo knowledge page knowledge/sovereigns/ukraine.md and facts log (tier 2)
-- NBU reserves release 06-Oct-26 and rate decision 18-Sep-26 (tier 1, not rechecked)
-- White & Case / MinFin, Sep-24 exchange terms (tier 2)
-- Paris Club, Mar-23 suspension (tier 1, not rechecked)
-- Repo database/issuers/ukr_rail.json, 19-Sep-26 (tier 2)
-- No fresh searches were run in the judging step. Web research is as reported in the position. Searched without a result in the position: agency primary pages, Eurobond prices, ukrstat.gov.ua, the IMF staff report.
+- IMF Country Report 26/188, 06-Jul-26, restructuring passages and purchase schedule read (tier 2)
+- Arab News/Reuters, 23-Dec-26; Interfax-Ukraine, 21-Dec-26, 22-Dec-26 and 23-Dec-26; Devdiscourse/Reuters, 23-Dec-26 (tier 3)
+- Reuters via Euronext, 11-Dec-26; Ukrainska Pravda, 10-Dec-26; Kyiv Post, Dec-26; Open4Business citing NBU, 07-Dec-26 (tier 3)
+- IntelliNews, 09-Dec-26, first paragraph only (tier 3); UBN/ICU, 09-Dec-26, search summary only (tier 4)
+- EUR-Lex, Council decision of 25-Nov-26, search summary only (tier 2); h.ua, 10-Dec-26, and Euromaidan Press, 22-Dec-26 (tier 4)
+- Government and creditor statements on the 16-Apr-26 standstill, search summaries including the [German finance ministry](https://www.bundesfinanzministerium.de/Content/EN/Standardartikel/Topics/Europe/War-in-Ukraine/debt-service-suspension-for-ukraine.html) (tier 2)
+- Global Straits, 26-Oct-26 (tier 4); S&P, 22-Jan-26 (tier 2); FXEmpire, accessed 23-Dec-26 (tier 4)
+- Al Jazeera, 11-Dec-26, CBS News and Kyiv Post, Dec-26 (tier 3); Ukrenergo release, search summary only (tier 2)
+- White & Case, Sep-24 exchange terms (tier 2)
+- Repo data record `database/sovereigns/ukraine.json`: IMF BOP, reserve template and FSI (tier 2)

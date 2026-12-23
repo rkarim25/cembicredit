@@ -31897,7 +31897,7 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "18-Dec-26",
+  "asof": "21-Dec-26",
   "fx_regime": "float",
   "commodity": "Artisanal gold purchases by the NBE (above USD 2.5bn annualised) support reserves; imported fuel and fertiliser prices drive inflation and the balance of payments; agriculture is the main output sector",
   "ratings": {
@@ -31918,13 +31918,13 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "Extended Credit Facility (48 months)",
-   "size_usd_bn": 3.4,
+   "programme": "Extended Credit Facility (48m, $3.4bn) + Proposed 18m Resilience & Sustainability Facility ($599m)",
+   "size_usd_bn": 4.0,
    "approved": "29-Jul-24",
-   "next_review": null,
-   "risk_of_debt_distress": "in debt distress",
-   "source": "IMF, fifth review press release, 15-Jul-26 (cumulative disbursements about USD 2.65bn)",
-   "asof": "15-Jul-26"
+   "next_review": "Late Jan-27 Executive Board (6th ECF $205m + RSF $599m SLA reached 21-Dec-26)",
+   "risk_of_debt_distress": "Restructuring settling (18-Dec-26 $880m Eurobond exchange closed); exiting RD/SD to CCC+/Caa1",
+   "source": "IMF Press Release / Staff-Level Agreement (21-Dec-26: SDR 154.11m 6th ECF + SDR 451.05m 18m RSF) & 18-Dec-26 MoFED Eurobond Settlement",
+   "asof": "21-Dec-26"
   },
   "politics": {
    "next_election": null,
@@ -130309,7 +130309,7 @@ window.SOVEREIGNS = [
   "region": "CEEMEA",
   "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "28-Oct-26",
+  "asof": "23-Dec-26",
   "fx_regime": "managed float",
   "commodity": "Grain and agricultural exports (cross-border grain logistics); imports of energy, power equipment and defence materiel; grain prices and energy prices matter",
   "ratings": {
@@ -130321,63 +130321,63 @@ window.SOVEREIGNS = [
    "fitch": {
     "rating": "CCC",
     "outlook": null,
-    "date": "22-Dec-25"
+    "date": "Oct-26"
    },
    "moodys": {
     "rating": "Ca",
-    "outlook": null,
+    "outlook": "Stable",
     "date": null
    }
   },
   "imf": {
-   "programme": "4-year EFF",
+   "programme": "EFF",
    "size_usd_bn": 8.1,
-   "approved": "Feb-26",
-   "next_review": "Combined 2nd and 3rd reviews targeted Dec-26; mission Nov-26",
-   "risk_of_debt_distress": null,
-   "source": "IMF, 20-Jul-26 (first review); Interfax-Ukraine, 16-Oct-26",
-   "asof": "16-Oct-26"
+   "approved": null,
+   "next_review": "Fourth review, 01-Jun-27 availability date on the July schedule; may have changed at the December review",
+   "risk_of_debt_distress": "IMF: debt unsustainable without further restructuring",
+   "source": "Interfax and Arab News/Reuters, 23-Dec-26; IMF CR 26/188, 06-Jul-26",
+   "asof": "23-Dec-26"
   },
   "politics": {
    "next_election": null,
-   "note": "Zelenskyy cited late 2026 to summer 2027 as the realistic window for a settlement (Low confidence)",
-   "source": "Yeni Safak, Oct-26",
-   "asof": "28-Oct-26"
+   "note": "NBU Governor Pyshnyy dismissed 22-Dec-26, First Deputy Oliinyk acting; holiday truces agreed for 31-Dec-26 to 02-Jan-27 and 06-Jan-27 to 08-Jan-27, final agreement not ready",
+   "source": "Interfax, 22-Dec-26; Al Jazeera, 11-Dec-26; CBS News and Kyiv Post, Dec-26",
+   "asof": "22-Dec-26"
   },
   "ind": {
-   "cpi_latest_yoy_pct": 10.0,
-   "policy_rate_pct": 16.0,
-   "gross_reserves_usd_bn": 47.1,
-   "import_cover_months": 5.6,
-   "gov_debt_pct_gdp": 98.4,
+   "cpi_latest_yoy_pct": 12.0,
+   "policy_rate_pct": 16.5,
+   "gross_reserves_usd_bn": 56.4,
+   "import_cover_months": 4.9,
+   "gov_debt_pct_gdp": 114.2,
    "fdi_net_pct_gdp": 0.758,
-   "real_gdp_growth_pct": 2.0,
+   "real_gdp_growth_pct": -0.8,
    "current_account_pct_gdp": -18.9,
-   "fiscal_balance_pct_gdp": -18.4,
+   "fiscal_balance_pct_gdp": -14.9,
    "nominal_gdp_usd_bn": 225.3,
    "current_account_4q_usd_bn": -24.81,
    "reserves_net_of_drains_usd_bn": 46.607,
-   "net_reserves_usd_bn": 36.955,
-   "ex_ante_real_rate_pct": 6.0,
+   "net_reserves_usd_bn": 42.4,
+   "ex_ante_real_rate_pct": 4.5,
    "reer_z_10y": -0.14,
    "reer_latest": 87.2262,
    "reserves_12m_pct": 3.0,
    "ctot_12m_pct": -1.1
   },
   "src": {
-   "cpi_latest_yoy_pct": "Ukrstat via ukranews and Forbes.ua; IMF CPI database (9.998%) 30-Sep-26",
-   "policy_rate_pct": "NBU, rate decision 18-Sep-26 18-Sep-26",
-   "gross_reserves_usd_bn": "NBU reserves release 06-Oct-26 | gross, NBU headline reserves (gold inclusion not stated)",
-   "import_cover_months": "NBU reserves release 06-Oct-26",
-   "gov_debt_pct_gdp": "Ministry of Finance of Ukraine 31-Dec-25 | state debt, end-year",
+   "cpi_latest_yoy_pct": "Kyiv Post 17-Dec-26",
+   "policy_rate_pct": "NBU decision via Kyiv Post 17-Dec-26",
+   "gross_reserves_usd_bn": "NBU via Open4Business, 07-Dec-26 01-Dec-26 | NBU gross international reserves",
+   "import_cover_months": "NBU via Open4Business, 07-Dec-26 01-Dec-26",
+   "gov_debt_pct_gdp": "IMF via Arab News/Reuters and Interfax 23-Dec-26 | IMF public debt, December projection; not reconciled with the July pre-restructuring debt series",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "real_gdp_growth_pct": "IMF WEO 19-Oct-26",
+   "real_gdp_growth_pct": "IMF December projection via Arab News/Reuters and Interfax 23-Dec-26",
    "current_account_pct_gdp": "IMF WEO 19-Oct-26",
-   "fiscal_balance_pct_gdp": "IMF WEO 19-Oct-26",
+   "fiscal_balance_pct_gdp": "2027 state budget via Ukrainska Pravda 10-Dec-26",
    "nominal_gdp_usd_bn": "IMF WEO 19-Oct-26",
    "current_account_4q_usd_bn": "IMF BOP 21-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 21-Dec-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
-   "net_reserves_usd_bn": "IMF International Reserves template 19-Oct-26 | gross reserves net of predetermined and contingent one-year drains (IMF reserve template)",
+   "net_reserves_usd_bn": "NBU via Open4Business, 07-Dec-26 01-Dec-26 | NBU net international reserves; differs from IMF template reserves net of one-year drains",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-10 vs trailing 120-month mean (IMF CPI-based REER))",
    "reer_latest": "derived from the inputs above ()",
@@ -130385,7 +130385,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 6.0,
+   "ex_ante_real_rate_pct": 4.5,
    "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
    "reer_z_10y": -0.14,
    "reer_z_10y_note": "latest 2026-10 vs trailing 120-month mean (IMF CPI-based REER)",
@@ -130397,19 +130397,27 @@ window.SOVEREIGNS = [
   },
   "series": {
    "gov_debt_pct_gdp": {
-    "2025": 98.4
+    "2025": 98.4,
+    "2026E": 114.2,
+    "2027F": 127.2,
+    "2028F": 131.7
    },
    "gross_reserves_usd_bn": {
-    "2026E": 47.1
+    "2026E": 62.8,
+    "2027F": 62.1,
+    "2028F": 57.0
    },
    "real_gdp_growth_pct": {
-    "2026E": 2.0
+    "2026E": -0.8,
+    "2027F": -1.0,
+    "2028F": 4.3
    },
    "current_account_pct_gdp": {
     "2026E": -18.9
    },
    "fiscal_balance_pct_gdp": {
-    "2026E": -18.4
+    "2026E": -18.4,
+    "2027F": -14.9
    },
    "nominal_gdp_usd_bn": {
     "2026E": 225.3
@@ -133210,19 +133218,19 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "Sep-26",
-   "gross_reserves_usd_bn": "01-Oct-26",
-   "import_cover_months": "Sep-26",
-   "gov_debt_pct_gdp": "2025",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Dec-26",
+   "gross_reserves_usd_bn": "01-Dec-26",
+   "import_cover_months": "01-Dec-26",
+   "gov_debt_pct_gdp": "2026E",
    "fdi_net_pct_gdp": "2025",
    "real_gdp_growth_pct": "2026E",
    "current_account_pct_gdp": "2026E",
-   "fiscal_balance_pct_gdp": "2026E",
+   "fiscal_balance_pct_gdp": "2027 budget",
    "nominal_gdp_usd_bn": "2026E",
    "current_account_4q_usd_bn": "2025-Q3 to 2026-Q2",
    "reserves_net_of_drains_usd_bn": "2026-11",
-   "net_reserves_usd_bn": "Sep-26",
+   "net_reserves_usd_bn": "01-Dec-26",
    "ex_ante_real_rate_pct": "derived",
    "reer_z_10y": "derived",
    "reer_latest": "derived",
@@ -133230,8 +133238,8 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived"
   },
   "report": {
-   "open_items": "12",
-   "updated": "28-Oct-26",
+   "open_items": "10",
+   "updated": "23-Dec-26",
    "status": "Draft"
   }
  },
