@@ -31864,10 +31864,10 @@ window.SOVEREIGNS = [
  {
   "slug": "em-issuance-index-flows-and-positioning",
   "country": "EM sovereign issuance, index flows and positioning",
-  "region": "Emerging markets (cross-market topic, no single sovereign)",
+  "region": "EM",
   "group": "Other",
   "ceemea": false,
-  "asof": "29-Oct-26",
+  "asof": "23-Dec-26",
   "fx_regime": null,
   "commodity": "Cross-market: Brent above $116 after attacks on Saudi export routes drives the Gulf war premium and the HY/frontier underperformance",
   "ratings": {},
