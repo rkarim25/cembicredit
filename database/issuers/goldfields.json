@@ -1290,6 +1290,19 @@
       "ebitda": 2847.4,
       "fcf": 802.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB- / Baa3",
+      "price": 100.2,
+      "ytm": 6.05,
+      "spread_bp": 200,
+      "net_leverage": null,
+      "ebitda": 2847.4,
+      "fcf": 802.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1461,7 +1474,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "22-Dec-26 Form 20-F CF & BS Depth — FY25 Strict FCF +$3,135.6m",
+      "title": "22-Dec-26 Form 20-F CF & BS Depth \u2014 FY25 Strict FCF +$3,135.6m",
       "source": "Gold Fields FY2025 SEC Form 20-F (p.72-73)",
       "status": "Current Living View",
       "summary": "Reconciled full audited FY25 & FY24 cash flow and balance sheet from Form 20-F: FY25 Net Cash from Operations $4,534.1m, Capex $1,398.5m, Interest Paid $159.9m, Tax Paid $789.7m -> FCF $3,135.6m; Gross Debt incl. Leases $3,221.2m vs Cash $1,779.2m."

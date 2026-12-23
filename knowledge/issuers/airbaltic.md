@@ -4,7 +4,7 @@ _Page created 17-Dec-26 from `database/issuers/airbaltic.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26).
 

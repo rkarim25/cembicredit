@@ -229,7 +229,7 @@
     {
       "issuer_id": "gic_kuwait",
       "sector": "Financials",
-      "topic": "Initiation — Audited FY23-FY25 GIC Annual Report",
+      "topic": "Initiation \u2014 Audited FY23-FY25 GIC Annual Report",
       "source": "Gulf Investment Corporation AR 2025 (gic.com.kw)",
       "note": "FY25 net op income $313m, NPAT $230m, assets $3,504m, equity $2,875m (82% equity/assets), CET1/CAR 32.5%, LCR 166%, term debt $38m."
     }
@@ -237,7 +237,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "Initiation — Audited FY23-FY25 Gulf Investment Corporation Profile",
+      "title": "Initiation \u2014 Audited FY23-FY25 Gulf Investment Corporation Profile",
       "source": "GIC Audited Annual Report 2025",
       "status": "Current Living View",
       "summary": "Initiated from audited IFRS statements: FY25 net op income $313m, NPAT $230m, assets $3,504m, equity $2,875m, CET1/CAR 32.5%, LCR 166%, gross debt/deposits $482m."
@@ -248,6 +248,19 @@
       "date": "2026-12-22",
       "period_name": "2026-12-22",
       "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
       "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
       "price": null,
       "ytm": null,

@@ -508,6 +508,19 @@
       "ebitda": 4509.3,
       "fcf": -296.3,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "AA- (Fitch) / A1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.6,
+      "ebitda": 4509.3,
+      "fcf": -296.3,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {

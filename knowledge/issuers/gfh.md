@@ -4,7 +4,7 @@ _Page created 18-Dec-26 from `database/issuers/gfh.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable / Senior Sukuk B RR4 (Fitch).
 

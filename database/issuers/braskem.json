@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -1945,10 +1945,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -1974,6 +1987,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "22-Dec-26 Cama\u00e7ari DCPD Product Launch & S\u00e3o Paulo 30-Day Adhesion Window: Launched enhanced dicyclopentadiene (DCPD) specialty resin grade in Cama\u00e7ari alongside S\u00e3o Paulo 2nd Bankruptcy Court's 30-day window to formalize creditor adhesions and file its definitive extrajudicial restructuring plan (lawsuit stay maintained through Jun-27).",
       "18-Dec-26 S\u00e3o Paulo Extrajudicial Restructuring Order: 2nd Bankruptcy Court granted 30-day window for creditors to formalize adhesions and file definitive plan while extending restructuring stay until 20-Jun-27; separately launched 20 ktpa Bahia specialty DCPD line.",
       "Mid-Dec 2026 S\u00e3o Paulo Stay Extension: Bankruptcy court granted a 180-day stay extension and 30-day window to finalize the $10.9bn restructuring plan; launched new Cama\u00e7ari specialty DCPD product on 17-Dec.",
       "Mid-Dec-26 SDNY Ch.15 & Brazil RJ Docket Watch: Contested Braskem America Finance 2041 recognition hearings (Case 26-11522) and S\u00e3o Paulo 20-business-day court extension on $4.9bn rescue package.",
@@ -2053,6 +2067,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "22-Dec-26 Specialty DCPD Launch & Extrajudicial Restructuring Timeline",
+      "source": "BusinessWire / S\u00e3o Paulo Court Filing / Braskem (Dec-26)",
+      "status": "Active",
+      "summary": "22-Dec-26 Cama\u00e7ari DCPD Product Launch & S\u00e3o Paulo 30-Day Adhesion Window: Launched enhanced dicyclopentadiene (DCPD) specialty resin grade in Cama\u00e7ari alongside S\u00e3o Paulo 2nd Bankruptcy Court's 30-day window to formalize creditor adhesions and file its definitive extrajudicial restructuring plan (lawsuit stay maintained through Jun-27)."
+    },
     {
       "date": "2026-12-20",
       "title": "S\u00e3o Paulo Court Stay Extended to Jun-27 & 30-Day Window on $4.9bn Extrajudicial Plan",

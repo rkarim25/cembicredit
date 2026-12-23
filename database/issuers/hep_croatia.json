@@ -1,0 +1,256 @@
+{
+  "metadata": {
+    "id": "hep_croatia",
+    "name": "Hrvatska elektroprivreda d.d. (HEP Group)",
+    "ticker": "HEP",
+    "country": "Croatia",
+    "region": "CEE",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB Stable (S&P)",
+    "tier": "IG",
+    "benchmark_bond": "HEP EUR 400m 7Y Unsecured Club Loan (Refinanced EUR 600m State-Gtd RCF Dec-25); prior 5.875% USD Eurobond repaid Oct-22",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "HEP_Group_Credit_Model.xlsx",
+    "notion_id": "43f1d0ad-68c6-81ed-90c8-f9c6f30c75bc",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/HEP_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-23",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "Built 23-Dec-26 from HEP Group Audited Consolidated IFRS FS FY24-FY25 (PKF/Moore, EUR m); quotes await [BBG].",
+    "fcf_2024a": 725.3,
+    "net_leverage_2024a": 1.4,
+    "fcf_2025a": 146.1,
+    "net_leverage_2025a": 1.61
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "HEP Group Audited Consolidated IFRS Financial Statements FY2025 (2024 Comparative, EUR m)",
+      "revenue": 3167.8,
+      "ebit": 372.8,
+      "da": 331.7,
+      "ebitda": 704.5,
+      "calculated_ebitda": 704.5,
+      "reported_ebitda": 704.5,
+      "ebitda_margin_pct": 22.2,
+      "net_profit": 254.7,
+      "ocf": 1284.7,
+      "cfo": 1284.7,
+      "capex": 559.4,
+      "cash_interest": 82.2,
+      "tax_expense": 29.9,
+      "fcf": 725.3,
+      "cash": 483.3,
+      "gross_debt": 1473.0,
+      "net_debt": 989.7,
+      "net_leverage": 1.4,
+      "assets": 7105.4,
+      "equity": 3093.5,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY24: Rev EUR 3,167.8m, EBIT EUR 372.8m + D&A EUR 331.7m = Calc EBITDA EUR 704.5m; OCF EUR 1,284.7m (net of EUR 82.2m interest & EUR 29.9m tax paid) - Capex EUR 559.4m = FCF EUR 725.3m; Gross Debt EUR 1,473.0m (loans EUR 1,468.8m + leases EUR 4.2m), Cash EUR 483.3m, Net Debt EUR 989.7m (1.40x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "HEP Group Audited Consolidated IFRS Financial Statements FY2025 (PKF/Moore, EUR m)",
+      "revenue": 2995.9,
+      "ebit": 174.7,
+      "da": 350.4,
+      "ebitda": 525.2,
+      "calculated_ebitda": 525.2,
+      "reported_ebitda": 525.2,
+      "ebitda_margin_pct": 17.5,
+      "net_profit": 122.2,
+      "ocf": 856.4,
+      "cfo": 856.4,
+      "capex": 710.3,
+      "cash_interest": 46.0,
+      "tax_expense": 56.2,
+      "fcf": 146.1,
+      "cash": 472.0,
+      "gross_debt": 1315.5,
+      "net_debt": 843.5,
+      "net_leverage": 1.61,
+      "assets": 7334.7,
+      "equity": 3183.9,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY25: Rev EUR 2,995.9m, EBIT EUR 174.7m + D&A EUR 350.4m = Calc EBITDA EUR 525.2m; OCF EUR 856.4m (net of EUR 46.0m interest & EUR 56.2m tax paid) - Capex EUR 710.3m = FCF EUR 146.1m; Gross Debt cut to EUR 1,315.5m (EUR 1,311.4m loans + EUR 4.1m leases), Cash EUR 472.0m, Net Debt EUR 843.5m (1.61x)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Senior Unsecured Syndicated, Club & IFI/EBRD/EIB Bank Facilities",
+      "tranche_name": "EUR 400m 7Y Unsecured Club Loan (Dec-25) + EIB/EBRD/Bilateral Loans",
+      "instrument_type": "Senior Unsecured Bank Debt",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1416.0,
+      "amount_outstanding_usd_m": 1416.0,
+      "coupon": "EURIBOR + Margin / Fixed",
+      "maturity": "2032-12-31",
+      "maturity_date": "2032-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Croatian / English Law",
+      "observation": "YE25 EUR 1,311.4m bank loans (~$1,416m at 1.08 EUR/USD), incl. Dec-25 EUR 400m 7Y club loan that refinanced the EUR 600m state-guaranteed RCF; plus EUR 4.1m lease liabilities."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 430.3,
+    "2027": 501.3,
+    "2028": 114.2,
+    "2029": 88.0,
+    "2030_plus": 282.4,
+    "total_outstanding_usd_m": 1416.2,
+    "source": "HEP FY2025 Audited FS Note 29 (EUR m: 2026 EUR 398.4m, 2027 EUR 464.2m, 2028 EUR 105.7m, 2029 EUR 81.5m, 2030+ EUR 261.5m converted at 1.08 EUR/USD)."
+  },
+  "covenant_analysis": {
+    "summary": "S&P BBB Stable rating anchored by 100% Republic of Croatia ownership (A-/A3), conservative 1.61x net leverage (EUR 843.5m / EUR 525.2m FY25 EBITDA), and transition away from state-guaranteed emergency liquidity.",
+    "covenants": [
+      {
+        "covenant": "Net Debt / EBITDA (Bank Facilities)",
+        "limit": "<= 3.50x typical IG utility maintenance",
+        "actual": "1.61x at FY25 (EUR 843.5m / EUR 525.2m EBITDA)",
+        "headroom": "Substantial (>1.8x turns cushion)"
+      },
+      {
+        "covenant": "Refinancing & Liquidity Profile",
+        "limit": "Cover EUR 398.4m 2026 & EUR 464.2m 2027 maturities",
+        "actual": "EUR 472.0m unrestricted cash + EUR 856.4m FY25 OCF",
+        "headroom": "1.18x cash-to-1Y maturity coverage before OCF"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash Reserves (EUR 472.0m) + Undrawn Commercial Bank Lines",
+    "total_committed_capacity_usd_m": 510.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 510.0,
+    "cash_and_equivalents_usd_m": 509.8,
+    "total_liquidity_usd_m": 509.8,
+    "maturity_date": "2032-12-31",
+    "notes": "YE25 unrestricted cash EUR 472.0m ($509.8m at 1.08) vs EUR 398.4m 2026 debt due; Dec-25 EUR 400m 7Y club loan replaced legacy EUR 600m state-guaranteed RCF."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Croatian Insolvency / State-Owned Strategic Utility Framework",
+    "thesis": "Monopoly Croatian electricity transmission/distribution (HOPS/HEP ODS), hydro/thermal/nuclear (50% Krško NPP) generation, and EUR 7.33bn asset base against only EUR 843.5m net debt (1.61x) imply full senior unsecured recovery even in stress."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-23",
+    "verdict": {
+      "stance": "Marketweight / Low-Leverage State Utility Champion (S&P BBB Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "HEP Group (100% Republic of Croatia owned, BBB Stable) combines strategic electricity grid/generation monopoly assets (EUR 7.33bn total assets) with conservative 1.61x net leverage (net debt cut EUR 146m YoY to EUR 843.5m). While FY25 EBITDA normalized to EUR 525.2m (17.5% margin) from EUR 704.5m on drier hydro and capex ramped +27% to EUR 710.3m, OCF of EUR 856.4m still generated positive EUR 146.1m FCF."
+    },
+    "positives": [
+      "100% Republic of Croatia sovereign ownership (Eurozone member, A-/A3) operating core national electricity distribution, hydro (~2.1 GW), and 50% of Krško nuclear plant.",
+      "Low leverage & positive FCF despite heavy capex: FY25 net debt reduced from EUR 989.7m to EUR 843.5m (1.61x EBITDA) with EUR 146.1m FCF after EUR 710.3m capex.",
+      "Ample liquidity (EUR 472.0m cash covering 2026 debt maturities of EUR 398.4m) and improved market access via Dec-25 EUR 400m 7Y club loan."
+    ],
+    "negatives": [
+      "Government-regulated household/SME electricity tariff caps previously squeezed margins and make OCF reliant on timely state compensation and working capital swings.",
+      "Earnings sensitivity to Balkan hydrological precipitation (FY25 EBITDA down -25.5% YoY to EUR 525.2m) and rising grid/generation capex (EUR 710.3m in FY25).",
+      "Concentrated 2026–2027 bank maturity wall (EUR 398.4m in 2026 + EUR 464.2m in 2027 = 66% of Note 29 borrowings) requires ongoing bank/Eurobond refinancing."
+    ],
+    "background": {
+      "business_overview": "Croatia's incumbent vertically integrated national electricity, district heating, and gas utility group spanning power generation (hydro, thermal, 50% Krško NPP), DSO distribution (HEP ODS), supply, and TSO (HOPS).",
+      "asset_perimeter": "EUR 7.33bn total assets and EUR 3.18bn equity at YE25 across regulated grids and low-cost hydro/nuclear generation.",
+      "ownership_governance": "100% owned by the Republic of Croatia; EUR Eurobond issuer historically (repaid 5.875% USD bond Oct-22) and active IFI/syndicated borrower."
+    },
+    "recent_drivers": [
+      "FY25 Audited Consolidated FS (PKF/Moore): Rev EUR 2,995.9m (-5.4% YoY), EBITDA EUR 525.2m (-25.5% YoY), NPAT EUR 122.2m; OCF EUR 856.4m covered EUR 710.3m capex for EUR 146.1m FCF.",
+      "Debt De-risking & Dec-25 Club Loan: Total borrowings fell from EUR 1,473.0m to EUR 1,315.5m; refinanced EUR 600m state-guaranteed emergency RCF with unguaranteed EUR 400m 7Y club facility.",
+      "2026–2027 Refinancing Visibility: Cash of EUR 472.0m fully covers EUR 398.4m 2026 maturities ahead of EUR 464.2m 2027 maturity peak."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY 2026 Audited Consolidated Financial Statements",
+        "impact": "Verifies 2026 hydro recovery, tariff liberalization, and grid capex trajectory."
+      },
+      {
+        "date": "2027-12-31",
+        "event": "2026–2027 Bank Debt Maturity Execution (EUR 862.6m Combined)",
+        "impact": "Potential return to EUR Eurobond market or IFI green loan term-out."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide H1/FY26 EBITDA run-rate following phased rollback of Croatian emergency household tariff caps and 2026 hydro inflows.",
+        "focus_area": "Tariff & Hydro Recovery",
+        "relevance": "Assesses normalization toward EUR 650m+ EBITDA."
+      },
+      {
+        "question": "Detail refinancing plan for EUR 398.4m 2026 and EUR 464.2m 2027 bank maturities and appetite for a public EUR Green Eurobond.",
+        "focus_area": "Capital Markets Access",
+        "relevance": "Determines potential new CEE IG utility bond supply."
+      },
+      {
+        "question": "Confirm 2026-2028 grid/renewable capex budget after FY25 capex rose to EUR 710.3m.",
+        "focus_area": "Capex & FCF",
+        "relevance": "Monitors whether FCF stays positive above EUR 700m investment pace."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Crisis Deleveraging & Un-guaranteed Funding Transition",
+      "management_target": "Maintain Net Debt/EBITDA <2.0x and transition out of state-guaranteed debt",
+      "current_runrate": "FY25 Net Debt/EBITDA 1.61x (EUR 843.5m), FCF EUR 146.1m, EUR 400m unguaranteed club loan signed",
+      "tracking_status": "On Track",
+      "variance_analysis": "Solid balance sheet repair despite EUR 710.3m capex and softer FY25 hydro volumes.",
+      "last_guided_source": "HEP FY2025 Audited Consolidated FS",
+      "last_verified_period": "2025A"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-04-30",
+    "period": "FY 2026 Audited Consolidated Statements",
+    "source": "HEP Group Annual Reporting Cadence"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "Initiation — HEP Group (Hrvatska elektroprivreda d.d.)",
+      "source": "HEP Group Audited FY24-FY25 Consolidated IFRS FS (EUR m)",
+      "status": "Active",
+      "summary": "Initiated EUR corp model: FY25 rev EUR 2,995.9m, EBITDA EUR 525.2m, OCF EUR 856.4m, capex EUR 710.3m, FCF EUR 146.1m, net debt EUR 843.5m (1.61x)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "hep_croatia",
+      "section": "Financials & Debt",
+      "date": "2026-12-23",
+      "source": "HEP Audited FY25 IFRS FS",
+      "note": "FY25 rev EUR 2,995.9m, EBITDA EUR 525.2m, FCF EUR 146.1m (capex EUR 710.3m), Gross Debt EUR 1,315.5m, Cash EUR 472.0m, Net Leverage 1.61x."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.4,
+      "ebitda": 704.5,
+      "fcf": 725.3,
+      "guidance_status": "On Track"
+    }
+  ]
+}

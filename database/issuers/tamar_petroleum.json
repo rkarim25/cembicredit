@@ -282,7 +282,7 @@
     {
       "issuer_id": "tamar_petroleum",
       "sector": "Oil & Gas",
-      "topic": "Initiation — Audited FY23-FY25 & Reviewed H126 IFRS Statements",
+      "topic": "Initiation \u2014 Audited FY23-FY25 & Reviewed H126 IFRS Statements",
       "source": "Tamar Petroleum FY25 & Q2/H1 2026 TASE Filings (tamarpetroleum.co.il)",
       "note": "H126 net rev $139.68m (+13% YoY), pre-levy EBITDA $114.55m, OCF $40.91m, Capex $13.83m, Cash Int $20.37m, FCF $6.71m; Gross Debt $729.10m (Net Debt $655.77m / 2.86x)."
     }
@@ -290,7 +290,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "Initiation — Audited FY23-FY25 & Reviewed H126 Tamar Petroleum Profile",
+      "title": "Initiation \u2014 Audited FY23-FY25 & Reviewed H126 Tamar Petroleum Profile",
       "source": "Tamar Petroleum Audited FY2025 & H1 2026 IFRS Statements",
       "status": "Current Living View",
       "summary": "Initiated from audited IFRS statements: FY25 net rev $252.9m, EBITDA $202.7m, FCF $94.8m; H126 rev $139.7m, EBITDA $114.6m, Gross Debt $729.1m post-$400m 2033 loan refi."
@@ -301,6 +301,19 @@
       "date": "2026-12-22",
       "period_name": "2026-12-22",
       "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A1.il Stable (Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.93,
+      "ebitda": 211.67,
+      "fcf": 53.36,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
       "rating": "A1.il Stable (Midroog)",
       "price": null,
       "ytm": null,

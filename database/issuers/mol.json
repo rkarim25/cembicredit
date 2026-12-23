@@ -1276,6 +1276,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": 0.74,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1447,7 +1460,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "22-Dec-26 Cash Flow Depth Enrichment — 9M26 USD OCF, Capex & Tax",
+      "title": "22-Dec-26 Cash Flow Depth Enrichment \u2014 9M26 USD OCF, Capex & Tax",
       "source": "MOL Group Q3 & 9M 2026 Results Presentation (Slides 8, 11-12)",
       "status": "Current Living View",
       "summary": "Enriched 9M26 USD financials with OCF ($2,748m after -$963m WC build), Organic Capex ($982m), and Cash Income Taxes ($356m) while holding Net Debt at $1,367m (0.30x)."

@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "id": "raiffeisen_ro",
+    "name": "Raiffeisen Bank S.A. (Romania)",
+    "ticker": "RBRO",
+    "country": "Romania",
+    "region": "CEE",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+    "tier": "IG",
+    "benchmark_bond": "RBRO 4.136% Jan 2032/31c Green MREL SNP (EUR 500m, XS3277939420)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Raiffeisen_Bank_Romania_Credit_Model.xlsx",
+    "notion_id": "43f1d0ad-68c6-810d-b5c2-d276d7a4b80b",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Raiffeisen_Bank_Romania_Credit_Model.xlsx",
+    "last_updated": "2026-12-23",
+    "model_type": "bank",
+    "financials_currency": "RON",
+    "provenance": "Built 23-Dec-26 from Raiffeisen Bank Romania Audited FY24-FY25 Consolidated IFRS FS & Unaudited H1 2026 Consolidated IFRS FS (RON m); quotes await [BBG].",
+    "net_leverage_2025a": null,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "Raiffeisen Bank S.A. Audited FY2025 Consolidated IFRS FS (Comparatives, RON m)",
+      "assets": 82878.0,
+      "loans": 48972.3,
+      "deposits": 65106.2,
+      "nii": 3050.0,
+      "revenue": 4100.7,
+      "net_profit": 1686.0,
+      "equity": 8450.0,
+      "car_pct": 22.34,
+      "cet1_pct": 18.42,
+      "npl_pct": 2.48,
+      "ldr_pct": 75.2,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY24: Assets RON 82,878.0m, net loans RON 48,972.3m, deposits RON 65,106.2m, NII RON 3,050.0m, Operating Income RON 4,100.7m, NPAT RON 1,686.0m; CET1 18.42%, CAR 22.34%, Stage 3 NPL 2.48% (RON 1,242.7m / RON 50,197.1m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "RON",
+      "source": "Raiffeisen Bank S.A. Audited FY2025 Consolidated IFRS FS (RON m)",
+      "assets": 89145.9,
+      "loans": 50137.1,
+      "deposits": 69097.8,
+      "nii": 3186.5,
+      "revenue": 4588.0,
+      "net_profit": 1753.9,
+      "equity": 9367.7,
+      "car_pct": 23.66,
+      "cet1_pct": 19.81,
+      "npl_pct": 2.47,
+      "ldr_pct": 72.6,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY25: Assets RON 89,145.9m (+7.6% YoY), loans RON 50,137.1m, deposits RON 69,097.8m, NII RON 3,186.5m, Operating Income RON 4,588.0m, NPAT RON 1,753.9m; CET1 19.81% / Total CAR 23.66% pre-profit (20.74% / 24.61% post-profit), Stage 3 NPL 2.47%, MREL >39% vs 32.79% req."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "RON",
+      "source": "Raiffeisen Bank S.A. Unaudited Consolidated Interim IFRS FS 30-Jun-26 (RON m)",
+      "assets": 92567.0,
+      "loans": 53871.6,
+      "deposits": 69826.3,
+      "nii": 1589.1,
+      "revenue": 2290.1,
+      "net_profit": 847.3,
+      "equity": 9294.1,
+      "car_pct": 23.03,
+      "cet1_pct": 19.48,
+      "npl_pct": 2.46,
+      "ldr_pct": 77.2,
+      "observations": {
+        "notes": "H126 Consolidated IFRS: Assets RON 92,567.0m, net loans RON 53,871.6m (+7.4% H/H), deposits RON 69,826.3m, NII RON 1,589.1m, Operating Income RON 2,290.1m, NPAT RON 847.3m; CET1 19.48%, CAR 23.03%, Stage 3 NPL 2.46% (RON 1,356.1m / RON 55,119.5m), MREL >41% vs 32.04% NBR requirement."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "RBRO 4.136% Jan 2032/31c Green MREL Senior Non-Preferred (XS3277939420)",
+      "tranche_name": "EUR 500m Green Eurobond SNP Issued Jan-26",
+      "instrument_type": "Senior Non-Preferred (MREL)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 540.0,
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "4.136% Fixed-to-FRN",
+      "maturity": "2032-01-29",
+      "maturity_date": "2032-01-29",
+      "seniority": "Senior Non-Preferred",
+      "governing_law": "English / Romanian BRRD",
+      "observation": "Issued Jan-26 (EUR 500m), callable Jan-31, establishing RBRO's benchmark EUR green SNP curve."
+    },
+    {
+      "instrument": "RBRO 4.626% Jan 2033/32c Green/Sustainability SNP (Issued Aug-26)",
+      "tranche_name": "EUR 600m Long-6NC5 Eurobond SNP Issued Aug-26",
+      "instrument_type": "Senior Non-Preferred (MREL)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 648.0,
+      "amount_outstanding_usd_m": 648.0,
+      "coupon": "4.626% Fixed-to-FRN",
+      "maturity": "2033-01-20",
+      "maturity_date": "2033-01-20",
+      "seniority": "Senior Non-Preferred",
+      "governing_law": "English / Romanian BRRD",
+      "observation": "Post-H126 August 2026 EUR 600m benchmark SNP issuance expanding MREL buffer further above NBR requirement."
+    },
+    {
+      "instrument": "RBRO 7.00% Oct 2027/26c SNP (XS2700245561, EUR 300m) + Local RON MREL Bonds",
+      "tranche_name": "EUR 300m SNP + Local RON SNP/SP Stack (XS3250523845, XS2349343256, XS2511879160, XS2556373046, XS2539944012)",
+      "instrument_type": "Senior Non-Preferred / Preferred",
+      "currency": "EUR / RON",
+      "amount_issued_usd_m": 990.0,
+      "amount_outstanding_usd_m": 990.0,
+      "coupon": "7.000% EUR / 7.575% RON",
+      "maturity": "2030-12-31",
+      "maturity_date": "2030-12-31",
+      "seniority": "Senior Non-Preferred / Preferred",
+      "governing_law": "English / Romanian Law",
+      "observation": "Includes EUR 300m 7.00% SNP plus RON 637.2m 7.575% Dec-30c, RON 1,207.5m Jun-28, RON 517m, RON 491m SNPs & RON 331m SP (XS2489289053 called Jun-26; XS2339508587 matured May-26)."
+    },
+    {
+      "instrument": "Parent Subordinated Tier 2 Loan (EUR 97m Dec-34/29c) & AT1 Capital Notes (EUR 125m)",
+      "tranche_name": "Raiffeisen Bank International Tier 2 & AT1 Capital Stack",
+      "instrument_type": "Subordinated Tier 2 / AT1",
+      "currency": "EUR",
+      "amount_issued_usd_m": 240.0,
+      "amount_outstanding_usd_m": 240.0,
+      "coupon": "EUR Subordinated / Perpetual AT1",
+      "maturity": "2034-12-31",
+      "maturity_date": "2034-12-31",
+      "seniority": "Subordinated Tier 2 / AT1",
+      "governing_law": "Austrian / Romanian Law",
+      "observation": "Provides 355bps of Tier 2 cushion above 19.48% CET1 (23.03% Total CAR at H126)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 120.0,
+    "2027": 420.0,
+    "2028": 400.0,
+    "2029": 250.0,
+    "2030_plus": 1228.0,
+    "total_outstanding_usd_m": 2418.0,
+    "source": "RBRO H1 2026 Consolidated IFRS FS Note 20/35 (4.65 RON/USD) plus post-H1 Aug-26 EUR 600m 2033 SNP Eurobond."
+  },
+  "covenant_analysis": {
+    "summary": "Regulated by National Bank of Romania (NBR) under EU CRR/CRD V. H126 CET1 of 19.48%, Total CAR of 23.03%, and MREL >41% vs 32.04% requirement give RBRO one of the widest regulatory buffers in CEE.",
+    "covenants": [
+      {
+        "covenant": "Total Capital Ratio (CAR) & CET1",
+        "limit": "NBR SREP + Combined Buffer (~14.5% CAR / ~10.5% CET1)",
+        "actual": "CAR 23.03% / CET1 19.48% (H126)",
+        "headroom": "+850bps CAR buffer above regulatory floor"
+      },
+      {
+        "covenant": "MREL Requirement (TREA)",
+        "limit": "32.04% NBR MREL Target",
+        "actual": ">41.0% at 30-Jun-26 (before Aug-26 EUR 600m SNP)",
+        "headroom": ">900bps MREL surplus"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Retail & Corporate Deposit Franchise (RON 69.83bn) + Excess RON/EUR Liquid Assets (77.2% LDR)",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 4200.0,
+    "total_liquidity_usd_m": 4200.0,
+    "maturity_date": "2033-01-20",
+    "notes": "Self-funded Romanian top-5 universal bank (99.9% owned by Raiffeisen Bank International) with 77.2% LDR and proactive EUR/RON MREL access."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-23",
+    "verdict": {
+      "stance": "Overweight / High-Buffer Active EUR MREL Issuer (Baa2 SNP)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Raiffeisen Bank Romania combines a conservative 77.2% loan-to-deposit ratio and clean 2.46% Stage 3 NPL ratio with 19.48% CET1, 23.03% Total CAR, and an MREL ratio exceeding 41% (>900bps above its 32.04% NBR threshold) even before its EUR 600m Aug-26 SNP deal. Unlike domestic peers reliant on parent internal MREL, RBRO maintains an active, liquid EUR & RON Eurobond SNP curve."
+    },
+    "positives": [
+      "Exceptional capitalization and MREL headroom: 19.48% CET1, 23.03% CAR, and >41% MREL vs 32.04% requirement at H126 (+Aug-26 EUR 600m SNP issue).",
+      "Conservative funding and benign credit losses: 77.2% LDR on RON 69.83bn customer deposits and flat 2.46%–2.48% Stage 3 NPL ratio from 2024 to H126.",
+      "Liquid public EUR Senior Non-Preferred benchmark curve (Jan-32 & Jan-33 Green SNPs) backed by Raiffeisen Bank International ownership (99.9%)."
+    ],
+    "negatives": [
+      "Romania's bank turnover tax and macroeconomic fiscal adjustment compress post-tax net margin.",
+      "FX mismatch monitoring needed between EUR MREL wholesale funding and predominantly RON retail/corporate asset base.",
+      "Rapid H126 loan expansion (+7.4% H/H to RON 53.87bn) amid slowing domestic GDP growth warrants SME Stage 2 vigilance."
+    ],
+    "background": {
+      "business_overview": "Top-5 Romanian universal bank serving 2.3m+ retail, SME, and corporate clients under Multiple Point of Entry (MPE) resolution.",
+      "asset_perimeter": "RON 92.57bn total assets, RON 53.87bn net customer loans, RON 69.83bn customer deposits, 77.2% LDR (30-Jun-26).",
+      "ownership_governance": "99.9%-owned by Vienna-based Raiffeisen Bank International AG with an active public EUR/RON Eurobond SNP curve."
+    },
+    "recent_drivers": [
+      "Aug-26 Benchmark Issue: Priced EUR 600m 4.626% Jan 2033/32c SNP Eurobond following the Jan-26 EUR 500m 4.136% Jan 2032/31c Green SNP.",
+      "H126 Consolidated IFRS FS (30-Jun-26): Assets RON 92,567.0m, net loans RON 53,871.6m (+7.4% vs YE25), deposits RON 69,826.3m, NII RON 1,589.1m, NPAT RON 847.3m; CET1 19.48%, CAR 23.03%, NPL 2.46%, MREL >41%.",
+      "Liability Management (May/Jun-26): Redeemed XS2339508587 at May-26 maturity and exercised call on XS2489289053 in Jun-26."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-25",
+        "event": "FY 2026 Consolidated Results & MREL/RWA Update",
+        "impact": "Incorporates H2 2026 profit retention and confirms full-year Romanian SME/retail cost of risk."
+      },
+      {
+        "date": "2027-10-12",
+        "event": "XS2700245561 EUR 300m 7.00% SNP Maturity",
+        "impact": "Likely prefunded by 2026 EUR 1.1bn dual SNP issuance; positive technical rollover."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify 2027 EUR vs RON MREL issuance needs after front-loading EUR 1.1bn of SNP supply in Jan/Aug 2026.",
+        "focus_area": "MREL Supply Technicals",
+        "relevance": "Determines secondary tightening potential on RBRO Jan-32 and Jan-33 SNPs."
+      },
+      {
+        "question": "Provide turnover tax P&L drag in FY26–27 and outlook for NIM stabilization as NBR cuts rates.",
+        "focus_area": "Earnings & NIM",
+        "relevance": "Key driver of organic capital generation."
+      },
+      {
+        "question": "Break down corporate vs retail Stage 2/Stage 3 inflows after +7.4% H126 loan expansion.",
+        "focus_area": "Asset Quality",
+        "relevance": "Tracks normalization from 2.46% NPL floor."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital, Liquidity & MREL Buffer Management",
+      "management_target": "MREL >32.04% NBR threshold, CET1 >16%, controlled NPL <3.0%",
+      "current_runrate": "H126 MREL >41%, CET1 19.48%, CAR 23.03%, NPL 2.46%, LDR 77.2%",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Dual EUR 1.1bn 2026 SNP deals and sub-2.5% NPL maintain sector-leading CEE credit buffers.",
+      "last_guided_source": "RBRO H1 2026 Consolidated IFRS FS",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-25",
+    "period": "FY 2026 Consolidated Results",
+    "source": "Raiffeisen Bank Romania / RBI Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "Initiation — Raiffeisen Bank S.A. (Romania)",
+      "source": "RBRO Audited FY24/FY25 Consolidated IFRS FS & Unaudited H126 IFRS FS (RON m)",
+      "status": "Active",
+      "summary": "Initiated RON bank model: H126 assets RON 92.57bn, loans RON 53.87bn, deposits RON 69.83bn, NPAT RON 847.3m, CET1 19.48%, CAR 23.03%, NPL 2.46%, MREL >41%; EUR 500m Jan-32 & EUR 600m Jan-33 SNPs."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "raiffeisen_ro",
+      "section": "Financials & Capital",
+      "date": "2026-12-23",
+      "source": "RBRO FY25 & H126 IFRS FS",
+      "note": "H126 assets RON 92.57bn, loans RON 53.87bn, deposits RON 69.83bn, NII RON 1,589.1m, NPAT RON 847.3m, CET1 19.48%, CAR 23.03%, NPL 2.46%, MREL >41%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

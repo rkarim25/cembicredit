@@ -4,7 +4,7 @@ _Page created 25-Nov-26 from `database/issuers/petra_diamonds.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B- Stable (S&P Dec-26 post-restructuring, up from SD).
 

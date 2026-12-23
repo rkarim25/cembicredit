@@ -4,7 +4,7 @@ _Page created 19-Dec-26 from `database/issuers/united_group.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 22-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B2 Stable (Moody's) / B Stable (S&P).
 

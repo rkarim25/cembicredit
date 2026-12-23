@@ -454,6 +454,19 @@
       "ebitda": 3600.0,
       "fcf": 900.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BB+ Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 3600.0,
+      "fcf": 900.0,
+      "guidance_status": "On Track"
     }
   ],
   "supplementary_data": {

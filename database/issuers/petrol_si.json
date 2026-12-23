@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "id": "petrol_si",
+    "name": "Petrol d.d., Ljubljana",
+    "ticker": "PETG",
+    "country": "Slovenia",
+    "region": "CEE",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "BBB- Stable/Positive (S&P)",
+    "tier": "IG",
+    "benchmark_bond": "PET4 EUR 11m FRN due Feb 2027 (SI0032103705) & EUR 430m Bank Debt Pool",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Petrol_Group_Credit_Model.xlsx",
+    "notion_id": "43f1d0ad-68c6-8147-a68f-e1d21225c5a4",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petrol_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-23",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "Built 23-Dec-26 from Petrol Group Audited FY2025 Annual Report & Unaudited 9M 2026 Report (EUR m); quotes await [BBG].",
+    "fcf_2024a": 136.3,
+    "net_leverage_2024a": 1.39,
+    "fcf_2025a": 108.0,
+    "net_leverage_2025a": 1.26
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Petrol Group Audited FY2025 Annual Report (2024 Comparative IFRS FS, EUR m)",
+      "revenue": 6111.7,
+      "ebit": 208.2,
+      "da": 99.9,
+      "ebitda": 308.0,
+      "calculated_ebitda": 308.0,
+      "reported_ebitda": 308.0,
+      "ebitda_margin_pct": 5.0,
+      "net_profit": 145.9,
+      "ocf": 202.6,
+      "cfo": 202.6,
+      "capex": 66.3,
+      "cash_interest": 27.0,
+      "tax_expense": 53.3,
+      "fcf": 136.3,
+      "cash": 76.9,
+      "gross_debt": 505.4,
+      "net_debt": 428.5,
+      "net_leverage": 1.39,
+      "assets": 2447.1,
+      "equity": 976.5,
+      "observations": {
+        "notes": "Audited IFRS FY24: Rev EUR 6,111.7m, EBIT EUR 208.2m + D&A EUR 99.9m = Calc EBITDA EUR 308.0m; OCF EUR 202.6m (net of EUR 27.0m cash interest & EUR 53.3m tax paid) - Capex EUR 66.3m = FCF EUR 136.3m; Gross Debt EUR 505.4m, Cash EUR 76.9m, Net Debt EUR 428.5m (1.39x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Petrol Group Audited FY2025 Annual Report & 9M 2026 Report (EUR m)",
+      "revenue": 6139.8,
+      "ebit": 224.4,
+      "da": 100.5,
+      "ebitda": 326.6,
+      "calculated_ebitda": 324.9,
+      "reported_ebitda": 326.6,
+      "ebitda_margin_pct": 5.3,
+      "net_profit": 174.2,
+      "ocf": 214.4,
+      "cfo": 214.4,
+      "capex": 106.4,
+      "cash_interest": 21.1,
+      "tax_expense": 53.4,
+      "fcf": 108.0,
+      "cash": 57.1,
+      "gross_debt": 469.1,
+      "net_debt": 412.0,
+      "net_leverage": 1.26,
+      "assets": 2418.4,
+      "equity": 1044.4,
+      "observations": {
+        "notes": "Audited IFRS FY25: Rev EUR 6,139.8m, EBIT EUR 224.4m + D&A EUR 100.5m = Calc EBITDA EUR 324.9m (Reported KPI EBITDA EUR 326.6m incl. net impairment reversals); OCF EUR 214.4m - Capex EUR 106.4m = FCF EUR 108.0m; Gross Debt EUR 469.1m, Cash EUR 57.1m, Net Debt EUR 412.0m (1.26x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Petrol Group Unaudited 9M 2026 Report (30-Sep-26, EUR m)",
+      "revenue": 5331.1,
+      "ebit": 144.4,
+      "da": 77.6,
+      "ebitda": 224.7,
+      "calculated_ebitda": 222.0,
+      "reported_ebitda": 224.7,
+      "ebitda_margin_pct": 4.2,
+      "net_profit": 106.4,
+      "ocf": 87.4,
+      "cfo": 87.4,
+      "capex": 89.0,
+      "cash_interest": 12.3,
+      "tax_expense": 35.4,
+      "fcf": -1.6,
+      "cash": 63.9,
+      "gross_debt": 586.1,
+      "net_debt": 522.2,
+      "net_leverage": 1.7,
+      "assets": 2567.5,
+      "equity": 1079.1,
+      "observations": {
+        "notes": "Unaudited 9M26: Rev EUR 5,331.1m, EBIT EUR 144.4m + D&A EUR 77.6m = Calc EBITDA EUR 222.0m (Reported EBITDA EUR 224.7m incl. +EUR 2.6m net impairment); OCF EUR 87.4m - Capex EUR 89.0m = FCF -EUR 1.6m amid WC build; Gross Debt EUR 586.1m, Net Debt EUR 522.2m (1.70x reported LTM ND/EBITDA)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Syndicated & Bilateral Senior Unsecured Bank Debt + Lease Liabilities",
+      "tranche_name": "Syndicated Sustainability-Linked & Commercial Bank Loans + Leases",
+      "instrument_type": "Senior Unsecured Bank Debt / Leases",
+      "currency": "EUR",
+      "amount_issued_usd_m": 621.0,
+      "amount_outstanding_usd_m": 621.0,
+      "coupon": "EURIBOR + Margin / Fixed",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Slovenian Law",
+      "observation": "Comprises bank borrowings and lease liabilities totaling EUR 575m+ out of EUR 586.1m 9M26 gross debt (~$633m total debt at 1.08 EUR/USD)."
+    },
+    {
+      "instrument": "PET4 Senior Unsecured Floating Rate Domestic Bonds due Feb 2027 (SI0032103705)",
+      "tranche_name": "LJSE-Listed Domestic Bond Series PET4 (EUR 11m Remaining)",
+      "instrument_type": "Senior Unsecured Bond",
+      "currency": "EUR",
+      "amount_issued_usd_m": 12.0,
+      "amount_outstanding_usd_m": 12.0,
+      "coupon": "6M EURIBOR + Margin",
+      "maturity": "2027-02-28",
+      "maturity_date": "2027-02-28",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Slovenian Law",
+      "observation": "Small domestic LJSE listed bond maturing Feb-27 after prior EUR 200m Eurobond was retired and shifted to bank lines."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 85.0,
+    "2027": 135.0,
+    "2028": 110.0,
+    "2029": 95.0,
+    "2030_plus": 208.0,
+    "total_outstanding_usd_m": 633.0,
+    "source": "Petrol Group AR 2025 Debt Note & 9M 2026 Balance Sheet (EUR 586.1m gross debt converted at 1.08 EUR/USD)."
+  },
+  "covenant_analysis": {
+    "summary": "S&P BBB- rating supported by Petrol's strategic target to hold Net Debt / EBITDA below 2.0x (1.70x reported at 30-Sep-26 vs 1.26x at YE25).",
+    "covenants": [
+      {
+        "covenant": "Net Debt / EBITDA (Syndicated Facilities / IG Target)",
+        "limit": "<= 3.00x bank covenant / <2.0x management IG guard",
+        "actual": "1.70x reported LTM at 30-Sep-26",
+        "headroom": "1.30x cushion to bank covenant"
+      },
+      {
+        "covenant": "Cash & Committed Credit Line Buffer",
+        "limit": "Maintain seasonal fuel working capital liquidity",
+        "actual": "EUR 63.9m cash + undrawn committed RCF/bilateral lines",
+        "headroom": "Adequate; seasonal Q3 working capital build reversing Q4"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash (EUR 63.9m) + Undrawn Committed Short/Medium-Term Bank Lines",
+    "total_committed_capacity_usd_m": 250.0,
+    "drawn_amount_usd_m": 85.0,
+    "undrawn_available_usd_m": 165.0,
+    "cash_and_equivalents_usd_m": 69.0,
+    "total_liquidity_usd_m": 234.0,
+    "maturity_date": "2031-12-31",
+    "notes": "9M26 cash EUR 63.9m ($69.0m at 1.08) alongside syndicated/bilateral bank facilities; seasonal working capital lift pushed 9M26 net debt to EUR 522.2m (1.70x)."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Slovenian ZFPPIPP Insolvency Regime (State-Backed Energy Infrastructure)",
+    "thesis": "Slovenia and Southeast Europe's premier fuel retail (590+ service stations), energy trading, and renewables group (EUR 1.08bn book equity, EUR 2.57bn assets) faces minimal impairment against only EUR 522m net debt (1.70x LTM EBITDA), with ~31% direct/indirect Slovenian state shareholding."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-23",
+    "verdict": {
+      "stance": "Marketweight / Disciplined Low-Leverage CEE Downstream IG Credit (S&P BBB-)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Petrol d.d. is Slovenia's flagship fuel retailer and CEE energy supplier (EUR 6.14bn FY25 revenue, S&P BBB-) with ~31% Slovenian sovereign ownership and sub-2.0x leverage discipline. Although 9M26 EBITDA softened to EUR 224.7m and seasonal inventory/WC build pushed net debt from EUR 412.0m (1.26x) to EUR 522.2m (1.70x), cash flows historically normalize sharply in Q4 alongside stable BBB- rating buffers."
+    },
+    "positives": [
+      "Dominant market share in Slovenian (~60%) and strong Croatian retail fuel distribution (~590 service stations) plus energy solutions/electricity diversification.",
+      "Consistent IG financial discipline: net leverage held inside 1.26x–1.70x (FY24 1.39x, FY25 1.26x, 9M26 1.70x) with >EUR 100m annual FCF in FY24–FY25.",
+      "~31% Republic of Slovenia / SDH / KAD ownership anchoring institutional bank funding access and S&P BBB- rating."
+    ],
+    "negatives": [
+      "Slovenian retail fuel margin regulation caps gross profit per liter on motor fuels and creates periodic disputes/margin compression (9M26 EBITDA down to EUR 224.7m vs EUR 252m plan pace).",
+      "Working capital volatility from crude/refined product price swings turned 9M26 FCF slightly negative (-EUR 1.6m vs +EUR 108.0m in FY25).",
+      "Thin legacy public bond liquidity (only EUR 11m PET4 Feb-27 FRN) until management potentially taps EUR Eurobond market for 2027–2030 transition capex."
+    ],
+    "background": {
+      "business_overview": "Slovenia's largest downstream energy, fuel retail, and utility solutions group operating 590+ service stations across Slovenia, Croatia, and SEE alongside electricity/gas trading.",
+      "asset_perimeter": "EUR 2.57bn total assets and EUR 1.08bn equity across downstream stations, storage depots, and renewable/heating infrastructure (30-Sep-26).",
+      "ownership_governance": "Ljubljana Stock Exchange listed (LJSE: PETG), ~31%-owned directly/indirectly by the Republic of Slovenia (SDH/KAD)."
+    },
+    "recent_drivers": [
+      "Unaudited 9M26 Report (30-Sep-26): Rev EUR 5,331.1m, EBITDA EUR 224.7m (calc EUR 222.0m), NPAT EUR 106.4m, OCF EUR 87.4m, capex EUR 89.0m (FCF -EUR 1.6m), Net Debt EUR 522.2m (1.70x LTM EBITDA).",
+      "FY25 Audited Annual Report: Record FY25 EBITDA EUR 326.6m (calc EUR 324.9m), NPAT EUR 174.2m (+19.4% YoY), FCF EUR 108.0m, cutting net debt to EUR 412.0m (1.26x).",
+      "2027 Financial Calendar Published: Full-year FY26 results scheduled 2027-03-19 alongside S&P BBB- Positive/Stable review."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "PET4 Domestic Bond Final Maturity (SI0032103705)",
+        "impact": "Retired cleanly out of liquidity; removes sole listed bond ahead of potential new EUR issuance."
+      },
+      {
+        "date": "2027-03-19",
+        "event": "FY 2026 Audited Annual Results (Published Financial Calendar)",
+        "impact": "Shows Q4 working capital release, full-year capex spend, and 2027 regulated fuel margin assumptions."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify the FY26–2027 Slovenian fuel price regulation EBITDA impact and compensation claims status.",
+        "focus_area": "Regulatory Risk",
+        "relevance": "Primary swing factor in Petrol's 4.2%–5.3% EBITDA margin."
+      },
+      {
+        "question": "Explain the 9M26 jump in net debt to EUR 522.2m (1.70x) and Q4 working capital reversal expectations.",
+        "focus_area": "Working Capital & FCF",
+        "relevance": "Tests full-year FCF recovery vs EUR 108m in FY25."
+      },
+      {
+        "question": "Discuss plans for tapping public EUR senior unsecured Eurobonds after retiring PET4 in Feb-27.",
+        "focus_area": "Funding Mix",
+        "relevance": "Determines CEE IG corporate bond pipeline."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Leverage Ceiling & Margin Defense",
+      "management_target": "Net Debt/EBITDA <2.0x; advance strategic energy transition capex",
+      "current_runrate": "9M26 Net Debt/EBITDA 1.70x (EUR 522.2m), EBITDA EUR 224.7m, capex EUR 89.0m",
+      "tracking_status": "On Track",
+      "variance_analysis": "Margin compression from Slovenian fuel regulation keeps EBITDA soft, though leverage holds inside 2.0x BBB- threshold.",
+      "last_guided_source": "Petrol 9M 2026 Report & 2027 Financial Calendar",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-19",
+    "period": "FY 2026 Annual Report",
+    "source": "Petrol Group Official 2027 Financial Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "Initiation — Petrol d.d., Ljubljana",
+      "source": "Petrol Audited FY25 AR & Unaudited 9M26 Report (EUR m)",
+      "status": "Active",
+      "summary": "Initiated EUR corp model: 9M26 rev EUR 5,331.1m, EBITDA EUR 224.7m, FCF -EUR 1.6m, Net Debt EUR 522.2m (1.70x); FY25 EBITDA EUR 326.6m, FCF EUR 108.0m (1.26x)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "petrol_si",
+      "section": "Financials & Leverage",
+      "date": "2026-12-23",
+      "source": "Petrol FY25 AR & 9M26 Report",
+      "note": "9M26 rev EUR 5.33bn, EBITDA EUR 224.7m, capex EUR 89.0m, FCF -EUR 1.6m, Net Debt EUR 522.2m (1.70x); FY25 FCF EUR 108.0m (1.26x)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB- Stable/Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.39,
+      "ebitda": 308.0,
+      "fcf": 136.3,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "spp_distribucia",
-    "name": "SPP – distribúcia, a.s.",
+    "name": "SPP \u2013 distrib\u00facia, a.s.",
     "ticker": "SPPDIS",
     "country": "Slovakia",
     "region": "CEE",
@@ -22,7 +22,7 @@
     "tier": "Investment Grade",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
-    "provenance": "Initiated 22-Dec-26 from SPP – distribúcia Audited IFRS Annual Reports FY2025 & FY2026 (YE 31-Jul-25 & 31-Jul-26, spp-distribucia.sk); bond quotes await [BBG]",
+    "provenance": "Initiated 22-Dec-26 from SPP \u2013 distrib\u00facia Audited IFRS Annual Reports FY2025 & FY2026 (YE 31-Jul-25 & 31-Jul-26, spp-distribucia.sk); bond quotes await [BBG]",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SPP_Distribucia_Credit_Model.xlsx",
     "notion_id": "43e1d0ad-68c6-8198-81c7-fb186420d5e2"
   },
@@ -31,7 +31,7 @@
     {
       "period": "2025A",
       "currency": "EUR",
-      "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2025 (FY ended 31-Jul-25, EURm)",
+      "source": "SPP \u2013 distrib\u00facia, a.s. Audited IFRS Annual Report FY2025 (FY ended 31-Jul-25, EURm)",
       "revenue": 490.6,
       "ebit": 183.32,
       "da": 186.73,
@@ -56,7 +56,7 @@
     {
       "period": "2026A",
       "currency": "EUR",
-      "source": "SPP – distribúcia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
+      "source": "SPP \u2013 distrib\u00facia, a.s. Audited IFRS Annual Report FY2026 (FY ended 31-Jul-26, EURm)",
       "revenue": 496.61,
       "ebit": 186.46,
       "da": 187.36,
@@ -118,7 +118,7 @@
     "2029": 68.0,
     "2030_plus": 559.0,
     "total_outstanding_usd_m": 633.0,
-    "source": "SPP – distribúcia, a.s. Audited AR FY2026 Note 13b & Note 15 (1 EUR = 1.08 USD ref; EUR 500m Jun-31 bond + EUR 60m Sep-29 loan + EUR 27.15m leases)."
+    "source": "SPP \u2013 distrib\u00facia, a.s. Audited AR FY2026 Note 13b & Note 15 (1 EUR = 1.08 USD ref; EUR 500m Jun-31 bond + EUR 60m Sep-29 loan + EUR 27.15m leases)."
   },
   "covenant_analysis": {
     "net_leverage_covenant": {
@@ -154,7 +154,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "SPP – distribúcia operates ~98% of Slovakia's gas distribution network under RONI RAB regulation (EUR 4.19bn net PP&E) and delivered EUR 496.6m revenue, EUR 373.8m EBITDA (75.3% margin), and EUR 269.9m strict FCF in FY26 ended 31-Jul-26. With EUR 468.0m cash against EUR 586.2m gross debt (0.32x net leverage) and zero bond maturities until Jun-31, balance-sheet capacity comfortably absorbs EUR 170m FY26 dividends."
+      "summary": "SPP \u2013 distrib\u00facia operates ~98% of Slovakia's gas distribution network under RONI RAB regulation (EUR 4.19bn net PP&E) and delivered EUR 496.6m revenue, EUR 373.8m EBITDA (75.3% margin), and EUR 269.9m strict FCF in FY26 ended 31-Jul-26. With EUR 468.0m cash against EUR 586.2m gross debt (0.32x net leverage) and zero bond maturities until Jun-31, balance-sheet capacity comfortably absorbs EUR 170m FY26 dividends."
     },
     "positives": [
       "Regulated domestic monopoly: distributes ~98% of Slovakia's natural gas across >33,500 km of network without direct Ukraine transit-volume exposure (unlike sister TSO eustream).",
@@ -213,14 +213,14 @@
       "current_runrate": "FY26 EBITDA EUR 373.81m; Net Debt EUR 118.13m (0.32x)",
       "tracking_status": "Ahead of Target",
       "variance_analysis": "Strong domestic FCF lifted cash to EUR 468.0m despite EUR 170m dividend payout.",
-      "last_guided_source": "SPP – distribúcia AR FY2026",
+      "last_guided_source": "SPP \u2013 distrib\u00facia AR FY2026",
       "last_verified_period": "2026A"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-10-31",
     "period": "FY 2027 Audited (31-Jul-27)",
-    "source": "SPP – distribúcia Annual Report Cadence"
+    "source": "SPP \u2013 distrib\u00facia Annual Report Cadence"
   },
   "management_questions": [
     {
@@ -243,16 +243,16 @@
     {
       "issuer_id": "spp_distribucia",
       "sector": "Utilities",
-      "topic": "Initiation — FY25-FY26 Audited AR (Jul Year-End)",
-      "source": "SPP – distribúcia AR FY2025 & FY2026 (spp-distribucia.sk)",
+      "topic": "Initiation \u2014 FY25-FY26 Audited AR (Jul Year-End)",
+      "source": "SPP \u2013 distrib\u00facia AR FY2025 & FY2026 (spp-distribucia.sk)",
       "note": "FY26 rev EUR 496.61m, EBITDA EUR 373.81m, OCF EUR 302.85m, Capex EUR 32.99m, FCF EUR 269.87m; Cash EUR 468.03m vs Debt EUR 586.16m -> 0.32x net leverage."
     }
   ],
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "Initiation — Audited FY25-FY26 SPP – distribúcia Credit Profile",
-      "source": "SPP – distribúcia Audited Annual Reports FY25 & FY26",
+      "title": "Initiation \u2014 Audited FY25-FY26 SPP \u2013 distrib\u00facia Credit Profile",
+      "source": "SPP \u2013 distrib\u00facia Audited Annual Reports FY25 & FY26",
       "status": "Current Living View",
       "summary": "Initiated from audited IFRS statements (FY ended 31-Jul): FY26 rev EUR 496.61m, EBITDA EUR 373.81m (75.3% margin), OCF EUR 302.85m, Capex EUR 32.99m, FCF +EUR 269.87m; cash EUR 468.03m covers 80% of EUR 586.16m debt (0.32x net leverage)."
     }
@@ -262,6 +262,19 @@
       "date": "2026-12-22",
       "period_name": "2026-12-22",
       "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A (Fitch) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
       "rating": "A (Fitch) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

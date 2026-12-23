@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1318,6 +1318,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1430,6 +1443,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "22-Dec-26 Frontline Production Site Aerial Strike: On Energy Workers' Day (22-Dec-26), a Russian aerial bomb struck a DTEK production facility in a frontline region, injuring 3 employees and damaging operational vehicles and buildings, underscoring persistent physical grid/asset attrition.",
       "20-21 Dec-26 Odesa Repairs vs Nationwide Grid Constraints: DTEK restored power to ~75,000 households in Odesa's Kyivskyi district (replacing 4.5 km cable after major grid failure), while strict Ukrenergo hourly outage schedules persist nationwide ahead of peak winter load.",
       "18-20 Dec-26 Grid & Power Strikes: Ongoing strikes in Dnipropetrovsk and Odesa triggered emergency power outages and repair rotations ahead of mid-winter peak demand.",
       "18\u201319 Dec 26 Poltava 650MW Wind Financing & Grid Resilience: Confirmed readiness for the 650MW Poltava wind project seeking ~70% DFI/syndicated debt financing alongside rapid emergency grid repairs following mid-Dec thermal/substation strikes.",
@@ -1453,7 +1467,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "management_questions": [
       {
         "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
@@ -1474,6 +1488,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "22-Dec-26 Frontline Attack on DTEK Production Facility",
+      "source": "Ukrainska Pravda / Censor.net / DTEK Group (22-Dec-26)",
+      "status": "Active",
+      "summary": "22-Dec-26 Frontline Production Site Aerial Strike: On Energy Workers' Day (22-Dec-26), a Russian aerial bomb struck a DTEK production facility in a frontline region, injuring 3 employees and damaging operational vehicles and buildings, underscoring persistent physical grid/asset attrition."
+    },
     {
       "date": "2026-12-22",
       "title": "Dec-26 Update \u2014 Odesa 75k-Household Grid Restoration Amid Winter Outage Schedules",

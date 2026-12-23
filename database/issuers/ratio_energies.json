@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "id": "ratio_energies",
+    "name": "Ratio Energies – Limited Partnership",
+    "ticker": "RATI",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+    "tier": "HY",
+    "benchmark_bond": "Ratio Financing Series D 5.70% Senior Secured Bonds due Oct 2029 ($77.2m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ratio_Energies_Credit_Model.xlsx",
+    "notion_id": "43f1d0ad-68c6-8164-9677-cd0c0a23fa40",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ratio_Energies_Credit_Model.xlsx",
+    "last_updated": "2026-12-23",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 23-Dec-26 from Ratio Energies Audited FY24-FY25 IFRS FS & Reviewed Q3/9M 2026 IFRS FS (USD m); quotes await [BBG].",
+    "fcf_2024a": 109.5,
+    "net_leverage_2024a": 1.68,
+    "fcf_2025a": 92.1,
+    "net_leverage_2025a": 1.98
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ratio Energies Audited FY2025 Consolidated IFRS FS (2024 Comparative, USD m)",
+      "revenue": 310.9,
+      "ebit": 219.4,
+      "da": 28.4,
+      "ebitda": 247.8,
+      "calculated_ebitda": 247.8,
+      "reported_ebitda": 247.8,
+      "ebitda_margin_pct": 79.7,
+      "net_profit": 139.4,
+      "ocf": 159.2,
+      "cfo": 159.2,
+      "capex": 49.7,
+      "cash_interest": 51.8,
+      "tax_expense": 33.5,
+      "fcf": 109.5,
+      "cash": 111.4,
+      "gross_debt": 527.9,
+      "net_debt": 416.5,
+      "net_leverage": 1.68,
+      "assets": 1186.0,
+      "equity": 503.2,
+      "observations": {
+        "notes": "Audited IFRS FY24: Net rev USD 310.9m (gross USD 375.9m less USD 65.0m royalties), EBIT USD 219.4m + D&A USD 28.4m = Calc EBITDA USD 247.8m (79.7%); OCF USD 159.2m (after USD 51.8m interest & USD 33.5m tax paid in CFO) - Capex USD 49.7m = FCF USD 109.5m; Gross Debt USD 527.9m, Net Debt USD 416.5m (1.68x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ratio Energies Audited FY2025 Consolidated IFRS FS (USD m)",
+      "revenue": 276.7,
+      "ebit": 187.9,
+      "da": 29.5,
+      "ebitda": 217.4,
+      "calculated_ebitda": 217.4,
+      "reported_ebitda": 217.4,
+      "ebitda_margin_pct": 78.6,
+      "net_profit": 125.3,
+      "ocf": 180.5,
+      "cfo": 180.5,
+      "capex": 88.4,
+      "cash_interest": 39.8,
+      "tax_expense": 19.2,
+      "fcf": 92.1,
+      "cash": 88.5,
+      "gross_debt": 520.1,
+      "net_debt": 431.6,
+      "net_leverage": 1.98,
+      "assets": 1194.2,
+      "equity": 499.3,
+      "observations": {
+        "notes": "Audited IFRS FY25: Net rev USD 276.7m (gross USD 335.0m less USD 58.3m royalties), EBIT USD 187.9m + D&A USD 29.5m = Calc EBITDA USD 217.4m (78.6%); OCF USD 180.5m (after USD 39.8m interest & USD 19.2m tax paid) - Capex USD 88.4m = FCF USD 92.1m; Gross Debt USD 520.1m, Net Debt USD 431.6m (1.98x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Ratio Energies Reviewed Q3/9M 2026 Consolidated IFRS FS (30-Sep-26, USD m)",
+      "revenue": 228.3,
+      "ebit": 158.1,
+      "da": 26.5,
+      "ebitda": 184.6,
+      "calculated_ebitda": 184.6,
+      "reported_ebitda": 184.6,
+      "ebitda_margin_pct": 80.9,
+      "net_profit": 114.9,
+      "ocf": 110.8,
+      "cfo": 110.8,
+      "capex": 62.7,
+      "cash_interest": 25.0,
+      "tax_expense": 33.0,
+      "fcf": 48.1,
+      "cash": 53.2,
+      "gross_debt": 521.3,
+      "net_debt": 468.1,
+      "net_leverage": 1.9,
+      "assets": 1221.0,
+      "equity": 534.7,
+      "observations": {
+        "notes": "Reviewed 9M26 IFRS FS: Net rev USD 228.3m (gross USD 277.7m less USD 49.4m royalties), EBIT USD 158.1m + D&A USD 26.5m = Calc EBITDA USD 184.6m (80.9%); OCF USD 110.8m (after USD 25.0m interest & USD 33.0m tax paid) - Capex USD 62.7m = FCF USD 48.1m; Gross Debt USD 521.3m ($444.1m bank + $77.2m Series D), Net Debt USD 468.1m (1.90x annualized)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Senior Secured Leviathan Project Bank Facility ($444.1m Drawn at Sep-26)",
+      "tranche_name": "Syndicated Non-Recourse / Ring-Fenced Project Loan Facility",
+      "instrument_type": "Senior Secured Bank Loan",
+      "currency": "USD",
+      "amount_issued_usd_m": 444.1,
+      "amount_outstanding_usd_m": 444.1,
+      "coupon": "SOFR + Project Margin",
+      "maturity": "2031-12-31",
+      "maturity_date": "2031-12-31",
+      "seniority": "First-Lien Senior Secured",
+      "governing_law": "Israeli Project Finance",
+      "observation": "Secured on Ratio's 15% Leviathan offshore gas working interest alongside $650m total consortium/facility flexibility for Phase 1B expansion."
+    },
+    {
+      "instrument": "Ratio Financing Series D 5.70% Senior Secured Bonds due Oct 2029",
+      "tranche_name": "TASE Series D 5.70% USD-Linked Bonds",
+      "instrument_type": "Senior Secured Bond",
+      "currency": "USD",
+      "amount_issued_usd_m": 77.2,
+      "amount_outstanding_usd_m": 77.2,
+      "coupon": "5.700% Fixed",
+      "maturity": "2029-10-31",
+      "maturity_date": "2029-10-31",
+      "seniority": "Senior Secured (Pari Passu with Bank Facility)",
+      "governing_law": "Israeli Trust Deed",
+      "observation": "Amortising principal USD 77.2m carrying at 30-Sep-26 with final maturity October 2029; total group gross debt USD 521.3m."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 30.0,
+    "2027": 85.0,
+    "2028": 110.0,
+    "2029": 120.0,
+    "2030_plus": 176.3,
+    "total_outstanding_usd_m": 521.3,
+    "source": "Ratio Energies Q3 2026 Reviewed FS Balance Sheet & Debt Note ($444.1m project bank loans + $77.2m Series D bonds)."
+  },
+  "covenant_analysis": {
+    "summary": "Ring-fenced 15% working interest in Israel's flagship Leviathan field (Chevron 39.66%, NewMed 45.34%, Ratio 15.0%) supporting sub-2.0x net leverage (1.90x at 30-Sep-26) and 80.9% pre-levy EBITDA margins.",
+    "covenants": [
+      {
+        "covenant": "Project Coverage & Net Leverage Ratio",
+        "limit": "Distribution lock-up & DSCR / Reserve Tail tests",
+        "actual": "1.90x Net Debt / annualized 9M26 EBITDA ($468.1m / $246.1m)",
+        "headroom": "Comfortable reserve life & take-or-pay GSA backing"
+      },
+      {
+        "covenant": "Leviathan Phase 1B Expansion Capex",
+        "limit": "Bank facility capex & completion budgets",
+        "actual": "9M26 capex $62.7m fully funded inside $110.8m OCF (+$48.1m FCF)",
+        "headroom": "Self-funded from operating cash flows + $53.2m cash"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash & ST Deposits ($53.2m) + Undrawn Project Bank Tranches",
+    "total_committed_capacity_usd_m": 150.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 150.0,
+    "cash_and_equivalents_usd_m": 53.2,
+    "total_liquidity_usd_m": 203.2,
+    "maturity_date": "2031-12-31",
+    "notes": "9M26 cash $53.2m plus project facility headroom for third subsea line & Leviathan Phase 1B expansion; generated $48.1m FCF even after $62.7m capex & $33.0m tax."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Israeli Project-Finance Ring-Fenced Gas Concession (15% Leviathan Lease)",
+    "thesis": "Irreplaceable 15% working interest in Eastern Mediterranean's largest deepwater gas reservoir (Leviathan ~22 TCF gross 2P+2C, Chevron-operated, 80.9% EBITDA margin, $1.22bn book assets) against only $468.1m net debt (1.90x) implies 100% senior secured recovery."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-23",
+    "verdict": {
+      "stance": "Overweight / Lower-Leverage Pure-Play Leviathan Peer (1.90x vs Leviathan/Tamar)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ratio Energies gives clean 15% exposure to the Chevron-operated Leviathan offshore gas field at lower net leverage (1.90x annualized in 9M26, $468.1m net debt) than both the Leviathan Bond vehicle and Tamar Petroleum (2.86x). In 9M26, net revenue hit $228.3m with 80.9% EBITDA margins ($184.6m) and $48.1m positive FCF even during Phase 1B/third-pipeline expansion capex ($62.7m)."
+    },
+    "positives": [
+      "Tier-1 15% equity interest in Leviathan (Eastern Med's premier long-life gas field operated by Chevron) backed by long-term domestic and Egypt/Jordan take-or-pay GSAs.",
+      "Lower balance sheet leverage (1.90x annualized 9M26, 1.98x FY25, 1.68x FY24) vs pure-play Israeli gas bond peers, with 80.9% EBITDA margins.",
+      "Consistent post-capex, post-interest, post-tax positive FCF ($109.5m FY24, $92.1m FY25, $48.1m 9M26) funding ongoing field expansion organically."
+    ],
+    "negatives": [
+      "Single-asset concentration in Leviathan offshore platform and Levant geopolitical/export pipeline disruption risks.",
+      "Sheshinski oil & gas profits levy progressively escalates effective cash taxes as historical field capex recovers.",
+      "Upcoming Leviathan Phase 1B expansion capex cycle & distributions keep net debt flat near ~$470m instead of rapid gross debt paydown."
+    ],
+    "background": {
+      "business_overview": "TASE-listed Israeli limited partnership (`RATI`) holding a direct 15.0% working interest in the Leviathan offshore natural gas and condensate lease alongside NewMed Energy (45.34%) and operator Chevron (39.66%).",
+      "asset_perimeter": "15% share of Leviathan producing wells, offshore platform, third gathering pipeline, and export GSAs to Israel, Egypt, and Jordan ($1.22bn total assets at Sep-26).",
+      "ownership_governance": "Publicly traded on Tel Aviv Stock Exchange; project debt sits across senior secured bank loans ($444.1m) and amortising Series D bonds ($77.2m)."
+    },
+    "recent_drivers": [
+      "Q3/9M26 Reviewed IFRS FS (30-Sep-26): Net rev $228.3m, EBITDA $184.6m (80.9% margin), NPAT $114.9m, OCF $110.8m, capex $62.7m, FCF $48.1m, Net Debt $468.1m (1.90x ann.).",
+      "FY25 Audited FS & Expansion Spend: Capex rose from $49.7m (FY24) to $88.4m (FY25) for third subsea pipeline commissioning while still generating $92.1m FCF.",
+      "Egypt Export & Phase 1B Momentum: Expanded Leviathan pipeline capacity supports higher 2026–2027 sales volumes alongside 15% peer comparison with NewMed & Tamar."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-30",
+        "event": "FY 2026 Audited Financial Statements & Updated Leviathan 2P Reserve Report",
+        "impact": "Quantifies full-year post-third-pipeline gas volumes and Phase 1B FID capex schedule."
+      },
+      {
+        "date": "2029-10-31",
+        "event": "Series D 5.70% Senior Secured Bonds Final Maturity",
+        "impact": "Small $77.2m bond tranche readily covered by <1 year of standalone FCF."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Update Ratio's 15% share of Leviathan Phase 1B capex over 2027–2029 and funding mix between FCF and new project debt.",
+        "focus_area": "Capex & Leverage",
+        "relevance": "Tests whether net leverage stays <2.0x during Phase 1B construction."
+      },
+      {
+        "question": "Outline 2027 Sheshinski petroleum profits levy cash outflows as Leviathan crosses higher tier thresholds.",
+        "focus_area": "Tax & Levy Cash Drag",
+        "relevance": "Drives post-levy FCF available for debt service vs partner distributions."
+      },
+      {
+        "question": "Confirm Egypt Blue Ocean Energy GSA export amendment status and domestic IPP pricing floors.",
+        "focus_area": "Offtake & Volume",
+        "relevance": "Determines post-expansion utilization and revenue visibility."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Leviathan Capacity Expansion & FCF Generation",
+      "management_target": "Deliver third subsea pipeline expansion while keeping leverage <2.5x",
+      "current_runrate": "9M26 EBITDA $184.6m (80.9% margin), FCF $48.1m, Net Debt/EBITDA 1.90x",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Strong Q3 recovery and resilient domestic/export volumes funded $62.7m capex with $48.1m surplus FCF.",
+      "last_guided_source": "Ratio Energies Q3 2026 Presentation & Reviewed FS",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-30",
+    "period": "FY 2026 Audited Financial Statements",
+    "source": "Ratio Energies TASE Reporting Cadence"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "Initiation — Ratio Energies – Limited Partnership",
+      "source": "Ratio Energies Audited FY24/FY25 FS & Reviewed Q3/9M26 IFRS FS (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD corp model: 9M26 net rev $228.3m, EBITDA $184.6m (80.9%), FCF $48.1m, Net Debt $468.1m (1.90x ann.); FY25 EBITDA $217.4m, FCF $92.1m."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ratio_energies",
+      "section": "Financials & Capital",
+      "date": "2026-12-23",
+      "source": "Ratio Energies FY25 & Q3/9M26 IFRS FS",
+      "note": "9M26 net rev $228.3m, EBITDA $184.6m, OCF $110.8m, capex $62.7m, FCF $48.1m, Gross Debt $521.3m, Net Debt $468.1m (1.90x ann.)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.68,
+      "ebitda": 247.8,
+      "fcf": 109.5,
+      "guidance_status": "On Track"
+    }
+  ]
+}

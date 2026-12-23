@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Air_Global_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-81e5-9e01-f9353fde4a7f",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-23",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
     "financials_currency": "USD",
@@ -34,12 +34,14 @@
       "ebitda_margin_pct": 34.8,
       "cash": 119.5,
       "observations": {
-        "notes": "FY25 core product net revenue ~$400.0m, consolidated adjusted EBITDA $139.3m (34.8% margin per Form 6-K Ex-99.2; core EBITDA ~$158m less -$19m new growth), year-end cash $119.5m."
+        "notes": "FY25 audited comparative BS from Form 6-K Ex-99.1 (12-Nov-26): rev ~$400.0m, Adj. EBITDA $139.3m, Cash $119.5m, Borrowings $387.5m + leases $13.3m = Gross Debt $400.8m, Net Debt $281.3m (2.02x), Assets $723.2m, Equity $209.4m."
       },
       "calculated_ebitda": 139.3,
-      "gross_debt": 410.5,
-      "net_debt": 291.0,
-      "net_leverage": 2.09
+      "gross_debt": 400.8,
+      "net_debt": 281.3,
+      "net_leverage": 2.02,
+      "assets": 723.2,
+      "equity": 209.4
     },
     {
       "period": "9M26",
@@ -55,11 +57,16 @@
       "gross_debt": 403.7,
       "net_debt": 364.8,
       "observations": {
-        "notes": "9M26 rev $306.7m (+6.0% YoY; Q3 $99.8m +11.1% YoY), Adj EBITDA $102.7m (+2.3% YoY), GAAP net loss -$74.2m on SPAC transaction/SBC one-offs. Issued $425m 7.875% 2031 senior unsecured notes on 01-Oct-26; YE26E net leverage guided ~2.5x."
+        "notes": "9M26 Form 6-K Ex-99.1: Rev $306.7m (+6.0% YoY), GP $170.0m, EBIT -$45.7m + D&A $17.3m = Unadjusted Calc EBITDA -$28.4m (reflecting $95.9m BCA/IPO transaction costs; Company Adj. EBITDA $102.7m), Tax $4.3m, Assets $728.9m, Equity $197.6m; P&L finance costs $21.6m. Issued $425m 7.875% Oct-31 notes; FY26 capex guided $11-14m ahead of Q1'27 Romania plant."
       },
-      "calculated_ebitda": 102.7,
+      "calculated_ebitda": -28.4,
       "tax_expense": 4.3,
-      "net_leverage": 2.58
+      "net_leverage": 2.58,
+      "gross_profit": 170.0,
+      "ebit": -45.7,
+      "da": 17.3,
+      "assets": 728.9,
+      "equity": 197.6
     }
   ],
   "segment_performance": {
@@ -345,6 +352,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BB- Stable (S&P, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
@@ -490,6 +510,7 @@
       "ownership_governance": "Publicly listed on US Nasdaq (AIIR) via 2026 SPAC merger (~$1.75bn valuation); S&P BB- Stable."
     },
     "recent_drivers": [
+      "23-Dec-26 SEC Form 6-K Full Financial Deepening: Reconciled 9M26 IFRS GP $170.0m, EBIT -$45.7m, D&A $17.3m (Calc EBITDA -$28.4m vs $102.7m Adj. EBITDA ex-$95.9m BCA/IPO charges), Assets $728.9m, Equity $197.6m, FY25 Debt $400.8m, and FY26 capex guidance $11-14m.",
       "Oct/Nov-26: Issued $425m 7.875% 2031 notes; S&P assigned BB- Stable; 9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, YE26 net leverage guided ~2.5x.",
       "01-Oct-26: Closed $425m 7.875% senior unsecured notes due 2031, fully repaying term loan & RCF.",
       "Q3 2026: LTM Adj. EBITDA $141.6m, gross debt $403.7m, cash $38.9m, net debt $364.8m (2.6x); completed Nasdaq listing (AIIR)."
@@ -506,7 +527,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)."
       }
     ],
-    "last_updated": "2026-11-26",
+    "last_updated": "2026-12-23",
     "management_questions": [
       {
         "question": "Quantify working capital release expected in Q4 2026 / Q1 2027 following Strait of Hormuz supply-chain rerouting.",
@@ -535,6 +556,13 @@
     "source": "AIR Global 9M26 filing: $425m 7.875% Oct-31 senior unsecured notes issued 01-Oct-26."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "Form 6-K Deepening \u2014 9M26 & FY25 Full Statement Breakdown",
+      "source": "AIR Global PLC SEC Form 6-K Ex-99.1/99.2 (12-Nov-26)",
+      "status": "Active",
+      "summary": "Populated 9M26 GP $170.0m, EBIT -$45.7m, D&A $17.3m, Assets $728.9m, Equity $197.6m and FY25 BS ($723.2m assets, $400.8m borrowings+leases)."
+    },
     {
       "date": "2026-11-26",
       "title": "26-Nov-26 Filings Rebuild \u2014 AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)",

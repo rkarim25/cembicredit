@@ -16,7 +16,7 @@
     "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sibanye_Stillwater_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-23",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Sibanye-Stillwater FY24/FY25 Audited & Q3 2026 Releases (Nov-26); quotes await [BBG]",
@@ -228,6 +228,13 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "sibanye",
+      "sector": "Materials",
+      "topic": "SEC 20-F FY24 ZAR Cash Flow Audit Trail",
+      "source": "SEC EDGAR Form 20-F XBRL (CIK0001786909)",
+      "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call."
+    },
     {
       "issuer_id": "sibanye",
       "sector": "Metals & Mining",
@@ -545,6 +552,19 @@
       "ebitda": 1950.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "recovery_analysis": {
@@ -652,6 +672,22 @@
     "data_quality": "legacy_template_unverified"
   },
   "supplementary_data": {
-    "debt_maturities_quality": "legacy_unverified_needs_prospectus"
+    "debt_maturities_quality": "legacy_unverified_needs_prospectus",
+    "alt_currency_financials": [
+      {
+        "period": "2024A_XBRL_ZAR",
+        "is_audited": true,
+        "currency": "ZAR",
+        "source": "Sibanye Stillwater SEC Form 20-F XBRL CompanyFacts (CIK0001786909, ZAR m)",
+        "cfo": 10113.0,
+        "capex": 21569.0,
+        "cash_interest": 2101.0,
+        "tax_expense": 1452.0,
+        "da": 8810.0,
+        "cash": 16049.0,
+        "gross_debt": 41687.0,
+        "observations": "Audited FY24 ZAR SEC XBRL lines preserved in ZAR to avoid USD conversion mismatch in primary table: CFO ZAR 10,113m, Capex ZAR 21,569m, Interest paid ZAR 2,101m, Tax paid ZAR 1,452m, D&A ZAR 8,810m, Cash ZAR 16,049m, Borrowings ZAR 41,687m."
+      }
+    ]
   }
 }

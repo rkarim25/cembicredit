@@ -2570,6 +2570,13 @@
     "note": "9M26 Adj EBITDA $392.2m (+13% YoY), FY26 guidance ~$535m, Q3 net debt $1,818.4m (3.4x vs 4.49x FY24)."
   },
   {
+    "issuer_id": "hep_croatia",
+    "section": "Financials & Debt",
+    "date": "2026-12-23",
+    "source": "HEP Audited FY25 IFRS FS",
+    "note": "FY25 rev EUR 2,995.9m, EBITDA EUR 525.2m, FCF EUR 146.1m (capex EUR 710.3m), Gross Debt EUR 1,315.5m, Cash EUR 472.0m, Net Leverage 1.61x."
+  },
+  {
     "issuer_id": "hidro",
     "sector": "Utilities",
     "topic": "FY24/FY25 Audited & 9M26 BVB Results (+34% NPAT)",
@@ -4031,6 +4038,13 @@
     "note": "Jun-26 net debt $322m, Finsch in business rescue, S&P SD (Jul-26) on Jan-27 interest deferral, LSE suspended Nov-26 on audit delay."
   },
   {
+    "issuer_id": "petrol_si",
+    "section": "Financials & Leverage",
+    "date": "2026-12-23",
+    "source": "Petrol FY25 AR & 9M26 Report",
+    "note": "9M26 rev EUR 5.33bn, EBITDA EUR 224.7m, capex EUR 89.0m, FCF -EUR 1.6m, Net Debt EUR 522.2m (1.70x); FY25 FCF EUR 108.0m (1.26x)."
+  },
+  {
     "issuer_id": "pge",
     "sector": "Utilities",
     "topic": "FY24/FY25 Audited & 9M26 WSE Results (+PLN 7.04bn NPAT)",
@@ -4213,6 +4227,13 @@
     "note": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/interest-rate volatility and wholesale borrowing reliance."
   },
   {
+    "issuer_id": "raiffeisen_ro",
+    "section": "Financials & Capital",
+    "date": "2026-12-23",
+    "source": "RBRO FY25 & H126 IFRS FS",
+    "note": "H126 assets RON 92.57bn, loans RON 53.87bn, deposits RON 69.83bn, NII RON 1,589.1m, NPAT RON 847.3m, CET1 19.48%, CAR 23.03%, NPL 2.46%, MREL >41%."
+  },
+  {
     "issuer_id": "rajhi",
     "sector": "Banks",
     "topic": "9M26 Results: 23.6% CAR & +16.7% Financing Income",
@@ -4255,6 +4276,13 @@
     "topic": "Full Capital Stack & Jun-26 Issuance",
     "source": "RAKBANK 9M26 & EMTN",
     "note": "Issued $600m 5Y senior on Jun 30, 2026; maintains 18.4% CAR and 14.2% CET1."
+  },
+  {
+    "issuer_id": "ratio_energies",
+    "section": "Financials & Capital",
+    "date": "2026-12-23",
+    "source": "Ratio Energies FY25 & Q3/9M26 IFRS FS",
+    "note": "9M26 net rev $228.3m, EBITDA $184.6m, OCF $110.8m, capex $62.7m, FCF $48.1m, Gross Debt $521.3m, Net Debt $468.1m (1.90x ann.)."
   },
   {
     "issuer_id": "redefine",
@@ -4562,6 +4590,13 @@
   },
   {
     "issuer_id": "sibanye",
+    "sector": "Materials",
+    "topic": "SEC 20-F FY24 ZAR Cash Flow Audit Trail",
+    "source": "SEC EDGAR Form 20-F XBRL (CIK0001786909)",
+    "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call."
+  },
+  {
+    "issuer_id": "sibanye",
     "sector": "Metals & Mining",
     "topic": "18-Dec-26 $220m Mimosa Disposal & 21-Dec CB Call",
     "source": "Sibanye-Stillwater SENS / Miningmx (18-Dec-26)",
@@ -4638,6 +4673,13 @@
     "topic": "Q326 Margin Trough (5.2%)",
     "source": "Şişecam Q3/9M 2026 Release",
     "note": "Q326 EBITDA plunged 61.2% YoY to TRY 3,466m (5.2% margin); 9M26 EBITDA TRY 13,032m (-38.3% YoY, 6.7% margin) on soda ash & European glass weakness."
+  },
+  {
+    "issuer_id": "slsp_slovakia",
+    "section": "Financials & Capital",
+    "date": "2026-12-23",
+    "source": "SLSP FY25 AR / H126 FS / 9M26 Release",
+    "note": "9M26 assets EUR 28.86bn, loans EUR 21.03bn, deposits EUR 20.64bn, operating income EUR 753.0m, NPAT EUR 299.3m, CAR 21.33%, C/I 37.63%."
   },
   {
     "issuer_id": "snb",

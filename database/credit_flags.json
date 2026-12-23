@@ -1,10 +1,10 @@
 {
-  "generated_at": "22-Dec-26",
+  "generated_at": "23-Dec-26",
   "summary": {
-    "improving": 180,
-    "deteriorating": 81,
-    "watch": 31,
-    "total_flagged": 292
+    "improving": 182,
+    "deteriorating": 82,
+    "watch": 33,
+    "total_flagged": 297
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -236,7 +236,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,7 +380,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1232,7 +1232,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1244,7 +1244,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -2722,6 +2722,48 @@
           "period": "FY26",
           "source": "Desk Credit View (2026-12-06)",
           "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
+        }
+      ]
+    },
+    "hep_croatia": {
+      "id": "hep_croatia",
+      "name": "Hrvatska elektroprivreda d.d. (HEP Group)",
+      "ticker": "HEP",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Croatia",
+      "rating": "BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 459.6,
+          "period": "2025A",
+          "source": "HEP FY2025 Audited FS Note 29 (EUR m: 2026 EUR 398.4m, 2027 EUR 464.2m, 2028 EUR 105.7m, 2029 EUR 81.5m, 2030+ EUR 261.5m converted at 1.08 EUR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 931.6m versus USD 472.0m cash at 2025A, leaving a USD 459.6m refinancing gap."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -4.7,
+          "period": "2025A",
+          "source": "HEP Group Audited Consolidated IFRS Financial Statements FY2025 (PKF/Moore, EUR m)",
+          "explanation": "EBITDA margin contracted by -4.7pp from 22.2% (2024A) to 17.5% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },
@@ -6235,6 +6277,48 @@
         }
       ]
     },
+    "raiffeisen_ro": {
+      "id": "raiffeisen_ro",
+      "name": "Raiffeisen Bank S.A. (Romania)",
+      "ticker": "RBRO",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 19.48,
+          "period": "H126",
+          "source": "Raiffeisen Bank S.A. Unaudited Consolidated Interim IFRS FS 30-Jun-26 (RON m)",
+          "explanation": "Strong H126 cet1 ratio (%) of 19.48% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-23)",
+          "explanation": "Raiffeisen Bank Romania combines a conservative 77.2% loan-to-deposit ratio and clean 2.46% Stage 3 NPL ratio with 19.48% CET1, 23.03% Total CAR, and an MREL ratio exceeding 41% (>900bps above its 32.04% NBR threshold) even before its EUR 600m Aug-26 SNP deal."
+        }
+      ]
+    },
     "rakbank": {
       "id": "rakbank",
       "name": "National Bank of Ras Al-Khaimah PSC (RAKBANK)",
@@ -6406,6 +6490,48 @@
           "period": "2025A",
           "source": "Silk Road Group $400m 7.5% 2030 Bond Offering & Fitch BB- Review",
           "explanation": "Net leverage expanded by +1.19x from 1.11x (2024A) to 2.30x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    "slsp_slovakia": {
+      "id": "slsp_slovakia",
+      "name": "Slovenská sporiteľňa, a.s.",
+      "ticker": "SLSP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.51,
+          "period": "H126",
+          "source": "Slovenská sporiteľňa Interim Consolidated IFRS Financial Statements 30-Jun-26 (EUR m)",
+          "explanation": "Strong H126 cet1 ratio (%) of 15.51% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-23)",
+          "explanation": "Slovenská sporiteľňa (Slovakia's #1 bank with EUR 28.86bn assets, A2 Moody's) delivered strong 9M26 momentum: operating income EUR 753.0m, net profit EUR 299.3m, 17.06% ROE, and an exceptional 37.63% cost-to-income ratio. Total CAR climbed to 21.33% while FY25"
         }
       ]
     },
@@ -10981,6 +11107,90 @@
         }
       ]
     },
+    "petrol_si": {
+      "id": "petrol_si",
+      "name": "Petrol d.d., Ljubljana",
+      "ticker": "PETG",
+      "sector": "Energy",
+      "region": "CEE",
+      "country": "Slovenia",
+      "rating": "BBB- Stable/Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 156.1,
+          "period": "9M26",
+          "source": "Petrol Group AR 2025 Debt Note & 9M 2026 Balance Sheet (EUR 586.1m gross debt converted at 1.08 EUR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 220.0m versus USD 63.9m cash at 9M26, leaving a USD 156.1m refinancing gap."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-23)",
+          "explanation": "Agency rating (BBB- Stable/Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    "ratio_energies": {
+      "id": "ratio_energies",
+      "name": "Ratio Energies – Limited Partnership",
+      "ticker": "RATI",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 61.8,
+          "period": "9M26",
+          "source": "Ratio Energies Q3 2026 Reviewed FS Balance Sheet & Debt Note ($444.1m project bank loans + $77.2m Series D bonds).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 115.0m versus USD 53.2m cash at 9M26, leaving a USD 61.8m refinancing gap."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 92.1,
+          "period": "2025A",
+          "source": "Ratio Energies Audited FY2025 Consolidated IFRS FS (USD m)",
+          "explanation": "Generated USD 92.1m of positive free cash flow in 2025A (42% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
     "ronesans": {
       "id": "ronesans",
       "name": "Rönesans Holding A.Ş.",
@@ -11510,7 +11720,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -12136,7 +12346,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12172,7 +12382,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -12214,7 +12424,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-19)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12250,7 +12460,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -12358,7 +12568,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12394,7 +12604,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -13246,7 +13456,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13258,7 +13468,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-22)",
+          "source": "Desk Credit View (2026-12-23)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -14736,6 +14946,48 @@
           "period": "FY26",
           "source": "Desk Credit View (2026-12-06)",
           "explanation": "Harmony Gold delivered record FY26 (ended Jun-26) revenue of R99.2bn ($5.88bn, +34% YoY), Adj FCF of R17.1bn ($1.01bn, +54% YoY), and near-zero 0.02x net leverage ($526.1m cash, $52m net debt). Its Sep-26 $500m 2031 convertible bond pre-funds Eva Copper and CS"
+        }
+      ]
+    },
+    {
+      "id": "hep_croatia",
+      "name": "Hrvatska elektroprivreda d.d. (HEP Group)",
+      "ticker": "HEP",
+      "sector": "Utilities",
+      "region": "CEE",
+      "country": "Croatia",
+      "rating": "BBB Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 459.6,
+          "period": "2025A",
+          "source": "HEP FY2025 Audited FS Note 29 (EUR m: 2026 EUR 398.4m, 2027 EUR 464.2m, 2028 EUR 105.7m, 2029 EUR 81.5m, 2030+ EUR 261.5m converted at 1.08 EUR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 931.6m versus USD 472.0m cash at 2025A, leaving a USD 459.6m refinancing gap."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -4.7,
+          "period": "2025A",
+          "source": "HEP Group Audited Consolidated IFRS Financial Statements FY2025 (PKF/Moore, EUR m)",
+          "explanation": "EBITDA margin contracted by -4.7pp from 22.2% (2024A) to 17.5% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },
@@ -18250,6 +18502,48 @@
       ]
     },
     {
+      "id": "raiffeisen_ro",
+      "name": "Raiffeisen Bank S.A. (Romania)",
+      "ticker": "RBRO",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Romania",
+      "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 19.48,
+          "period": "H126",
+          "source": "Raiffeisen Bank S.A. Unaudited Consolidated Interim IFRS FS 30-Jun-26 (RON m)",
+          "explanation": "Strong H126 cet1 ratio (%) of 19.48% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-23)",
+          "explanation": "Raiffeisen Bank Romania combines a conservative 77.2% loan-to-deposit ratio and clean 2.46% Stage 3 NPL ratio with 19.48% CET1, 23.03% Total CAR, and an MREL ratio exceeding 41% (>900bps above its 32.04% NBR threshold) even before its EUR 600m Aug-26 SNP deal."
+        }
+      ]
+    },
+    {
       "id": "rakbank",
       "name": "National Bank of Ras Al-Khaimah PSC (RAKBANK)",
       "ticker": "RAKBANK",
@@ -18420,6 +18714,48 @@
           "period": "2025A",
           "source": "Silk Road Group $400m 7.5% 2030 Bond Offering & Fitch BB- Review",
           "explanation": "Net leverage expanded by +1.19x from 1.11x (2024A) to 2.30x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    {
+      "id": "slsp_slovakia",
+      "name": "Slovenská sporiteľňa, a.s.",
+      "ticker": "SLSP",
+      "sector": "Banks",
+      "region": "CEE",
+      "country": "Slovakia",
+      "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.51,
+          "period": "H126",
+          "source": "Slovenská sporiteľňa Interim Consolidated IFRS Financial Statements 30-Jun-26 (EUR m)",
+          "explanation": "Strong H126 cet1 ratio (%) of 15.51% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-23)",
+          "explanation": "Slovenská sporiteľňa (Slovakia's #1 bank with EUR 28.86bn assets, A2 Moody's) delivered strong 9M26 momentum: operating income EUR 753.0m, net profit EUR 299.3m, 17.06% ROE, and an exceptional 37.63% cost-to-income ratio. Total CAR climbed to 21.33% while FY25"
         }
       ]
     },
@@ -22996,6 +23332,90 @@
       ]
     },
     {
+      "id": "petrol_si",
+      "name": "Petrol d.d., Ljubljana",
+      "ticker": "PETG",
+      "sector": "Energy",
+      "region": "CEE",
+      "country": "Slovenia",
+      "rating": "BBB- Stable/Positive (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 156.1,
+          "period": "9M26",
+          "source": "Petrol Group AR 2025 Debt Note & 9M 2026 Balance Sheet (EUR 586.1m gross debt converted at 1.08 EUR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 220.0m versus USD 63.9m cash at 9M26, leaving a USD 156.1m refinancing gap."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-23)",
+          "explanation": "Agency rating (BBB- Stable/Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    {
+      "id": "ratio_energies",
+      "name": "Ratio Energies – Limited Partnership",
+      "ticker": "RATI",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 61.8,
+          "period": "9M26",
+          "source": "Ratio Energies Q3 2026 Reviewed FS Balance Sheet & Debt Note ($444.1m project bank loans + $77.2m Series D bonds).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 115.0m versus USD 53.2m cash at 9M26, leaving a USD 61.8m refinancing gap."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 92.1,
+          "period": "2025A",
+          "source": "Ratio Energies Audited FY2025 Consolidated IFRS FS (USD m)",
+          "explanation": "Generated USD 92.1m of positive free cash flow in 2025A (42% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
       "id": "ronesans",
       "name": "Rönesans Holding A.Ş.",
       "ticker": "RONES",
@@ -23524,7 +23944,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-23)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]

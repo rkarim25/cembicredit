@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "teb_turkey",
-    "name": "Türk Ekonomi Bankası A.Ş. (TEB)",
+    "name": "T\u00fcrk Ekonomi Bankas\u0131 A.\u015e. (TEB)",
     "ticker": "TEBNK",
     "country": "Turkey",
     "region": "CEEMEA",
@@ -22,7 +22,7 @@
     "tier": "High Yield",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
-    "provenance": "Initiated 22-Dec-26 from Türk Ekonomi Bankası Audited BRSA FY2024/FY2025 & PwC-Reviewed 9M2026 Consolidated FS (teb.com.tr); bond quotes await [BBG]",
+    "provenance": "Initiated 22-Dec-26 from T\u00fcrk Ekonomi Bankas\u0131 Audited BRSA FY2024/FY2025 & PwC-Reviewed 9M2026 Consolidated FS (teb.com.tr); bond quotes await [BBG]",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Turk_Ekonomi_Bankasi_Credit_Model.xlsx",
     "notion_id": "43e1d0ad-68c6-8127-883a-e7885e3ada82"
   },
@@ -160,10 +160,10 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Türk Ekonomi Bankası (TEB), 50/50 JV between BNP Paribas and Çolakoğlu Group, posted TRY 65.18bn gross operating profit (+37.4% YoY) and TRY 16.12bn net profit (+49.8% YoY) in 9M26 as NII surged +64.9% YoY on moderating TL deposit costs. Consolidated CAR of 17.33% (10.75% CET1) and 98.5% LDR absorb rising retail/SME delinquencies (NPL ratio 3.08% vs 2.48% Dec-25, 72.4% covered)."
+      "summary": "T\u00fcrk Ekonomi Bankas\u0131 (TEB), 50/50 JV between BNP Paribas and \u00c7olako\u011flu Group, posted TRY 65.18bn gross operating profit (+37.4% YoY) and TRY 16.12bn net profit (+49.8% YoY) in 9M26 as NII surged +64.9% YoY on moderating TL deposit costs. Consolidated CAR of 17.33% (10.75% CET1) and 98.5% LDR absorb rising retail/SME delinquencies (NPL ratio 3.08% vs 2.48% Dec-25, 72.4% covered)."
     },
     "positives": [
-      "Strong institutional parentage: 50% strategic ownership and joint operational/risk governance by BNP Paribas alongside Turkish industrial Çolakoğlu Group.",
+      "Strong institutional parentage: 50% strategic ownership and joint operational/risk governance by BNP Paribas alongside Turkish industrial \u00c7olako\u011flu Group.",
       "Margin recovery: 9M26 NII jumped +64.9% YoY to TRY 51.62bn, lifting 9M26 net profit +49.8% YoY to TRY 16.12bn (nearly matching full-year 2025 TRY 16.39bn).",
       "Solid total capital buffer: 17.33% CAR and 12.79% Tier-1 supported by USD/EUR Tier 2 and AT1 Eurobonds with zero call dates before Jan-29."
     ],
@@ -175,7 +175,7 @@
     "background": {
       "business_overview": "Mid-sized universal Turkish commercial, SME, and retail bank ranking among Turkey's top-10 private banks, operating consumer finance and factoring arms.",
       "asset_perimeter": "TRY 921.87bn (~$22bn) consolidated BRSA assets with TRY 568.08bn net loans/factoring and TRY 576.88bn customer deposits.",
-      "ownership_governance": "50% BNP Paribas Fortis Yatırımlar Holding / 50% Çolakoğlu Group joint venture with BNP Paribas management oversight."
+      "ownership_governance": "50% BNP Paribas Fortis Yat\u0131r\u0131mlar Holding / 50% \u00c7olako\u011flu Group joint venture with BNP Paribas management oversight."
     },
     "recent_drivers": [
       "9M26 BRSA Reviewed FS: NII +64.9% YoY to TRY 51.62bn, Net Fees +27.3% YoY to TRY 15.68bn, NPAT +49.8% YoY to TRY 16.12bn.",
@@ -206,7 +206,7 @@
         "relevance": "Assesses AT1/T2 coupon distance to MDA triggers."
       },
       {
-        "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and Çolakoğlu Group.",
+        "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and \u00c7olako\u011flu Group.",
         "focus_area": "Shareholder Alignment",
         "relevance": "Confirms ongoing internal capital accumulation (TRY 62.1bn reserves)."
       }
@@ -240,7 +240,7 @@
       "relevance": "Assesses AT1/T2 coupon distance to MDA triggers."
     },
     {
-      "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and Çolakoğlu Group.",
+      "question": "Confirm 2026-2027 dividend retention agreement between BNP Paribas and \u00c7olako\u011flu Group.",
       "focus_area": "Shareholder Alignment",
       "relevance": "Confirms ongoing internal capital accumulation (TRY 62.1bn reserves)."
     }
@@ -249,7 +249,7 @@
     {
       "issuer_id": "teb_turkey",
       "sector": "Banks",
-      "topic": "Initiation — Audited FY24-FY25 & Reviewed 9M26 BRSA Consolidated FS",
+      "topic": "Initiation \u2014 Audited FY24-FY25 & Reviewed 9M26 BRSA Consolidated FS",
       "source": "TEB Consolidated BRSA Statements (teb.com.tr)",
       "note": "9M26 assets TRY 921.9bn, loans TRY 568.1bn, deposits TRY 576.9bn, NII TRY 51.6bn (+65% YoY), NPAT TRY 16.1bn (+50% YoY), CAR 17.33%, CET1 10.75%, NPL 3.08%."
     }
@@ -257,7 +257,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "Initiation — Audited FY24-FY25 & Reviewed 9M26 TEB Credit Profile",
+      "title": "Initiation \u2014 Audited FY24-FY25 & Reviewed 9M26 TEB Credit Profile",
       "source": "TEB Consolidated BRSA Financial Statements FY24, FY25 & 9M26",
       "status": "Current Living View",
       "summary": "Initiated from PwC/Deloitte BRSA statements: 9M26 NII TRY 51.62bn (+65% YoY), NPAT TRY 16.12bn (+50% YoY), assets TRY 921.87bn, CAR 17.33%, CET1 10.75%, NPL 3.08%."
@@ -268,6 +268,19 @@
       "date": "2026-12-22",
       "period_name": "2026-12-22",
       "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "BB- Positive (Fitch) / VR bb-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
       "rating": "BB- Positive (Fitch) / VR bb-",
       "price": null,
       "ytm": null,

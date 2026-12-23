@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T05:29:00Z",
-  "verified_count": 341,
+  "generated_at": "2026-12-23T05:16:46Z",
+  "verified_count": 346,
   "excluded_count": 5,
   "issuers": {
     "abb_az": {
@@ -2019,6 +2019,17 @@
       ],
       "audit_passed": true
     },
+    "hep_croatia": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "HEP_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "hidro": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2991,7 +3002,8 @@
       "currency": "OMR",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -3076,6 +3088,18 @@
         "2025A",
         "2026A",
         "Q1_FY27"
+      ],
+      "audit_passed": true
+    },
+    "petrol_si": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Petrol_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -3222,6 +3246,18 @@
       ],
       "audit_passed": true
     },
+    "raiffeisen_ro": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Raiffeisen_Bank_Romania_Credit_Model.xlsx",
+      "currency": "RON",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "rajhi": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3238,6 +3274,18 @@
       "provenance": "Filings-Full",
       "model_file": "RAKBANK_Credit_Model.xlsx",
       "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "ratio_energies": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ratio_Energies_Credit_Model.xlsx",
+      "currency": "USD",
       "periods": [
         "2024A",
         "2025A",
@@ -3499,6 +3547,19 @@
       "currency": "TRY",
       "periods": [
         "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "slsp_slovakia": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Slovenska_Sporitelna_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
         "9M26"
       ],
       "audit_passed": true

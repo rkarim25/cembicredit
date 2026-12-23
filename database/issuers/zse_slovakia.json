@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "zse_slovakia",
-    "name": "Západoslovenská energetika, a.s. (ZSE)",
+    "name": "Z\u00e1padoslovensk\u00e1 energetika, a.s. (ZSE)",
     "ticker": "ZSE",
     "country": "Slovakia",
     "region": "CEE",
@@ -115,7 +115,7 @@
       "note": "Multiple fixed-rate tranches amortising/maturing out to Dec 2032."
     },
     {
-      "instrument": "Commercial Bank Term Loans (Tatra EUR 120m / ČSOB EUR 100m / UniCredit EUR 140m)",
+      "instrument": "Commercial Bank Term Loans (Tatra EUR 120m / \u010cSOB EUR 100m / UniCredit EUR 140m)",
       "currency": "EUR",
       "amount_outstanding_usd_m": 394.0,
       "maturity": "2030-07-31",
@@ -198,7 +198,7 @@
     "recent_drivers": [
       "FY25 Audited AR: Revenue EUR 2,274.1m, EBITDA EUR 435.6m (+9.5% YoY as regulated grid earnings recovered vs 2024 price/cap distortion), NPAT EUR 212.5m.",
       "Capex & EU Grants: Cash PP&E/intangible capex jumped 28.4% YoY to EUR 274.4m, partially offset by EUR 49.6m EU capex grants received.",
-      "2025 Term Debt Refi: Raised EUR 300m in 2030 bank term loans (Tatra/ČSOB/UniCredit) and extended liquidity buffer to EUR 585.9m (cash + undrawn)."
+      "2025 Term Debt Refi: Raised EUR 300m in 2030 bank term loans (Tatra/\u010cSOB/UniCredit) and extended liquidity buffer to EUR 585.9m (cash + undrawn)."
     ],
     "catalysts": [
       {
@@ -267,7 +267,7 @@
     {
       "issuer_id": "zse_slovakia",
       "sector": "Utilities",
-      "topic": "Initiation — FY23-FY25 Audited ZSE Annual Reports",
+      "topic": "Initiation \u2014 FY23-FY25 Audited ZSE Annual Reports",
       "source": "ZSE Group AR 2024 & AR 2025 (elektrina.sk / skupinaZSE)",
       "note": "FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; Net Debt EUR 856.2m (1.97x) with EUR 288.8m cash + EUR 297.1m undrawn."
     }
@@ -275,7 +275,7 @@
   "historical_notes": [
     {
       "date": "2026-12-22",
-      "title": "Initiation — Audited FY23-FY25 ZSE Slovakia Credit Profile",
+      "title": "Initiation \u2014 Audited FY23-FY25 ZSE Slovakia Credit Profile",
       "source": "ZSE Group Audited Annual Reports 2024 & 2025",
       "status": "Current Living View",
       "summary": "Initiated from audited IFRS statements: FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; net debt EUR 856.2m (1.97x) post EUR 298.4m dividend."
@@ -286,6 +286,19 @@
       "date": "2026-12-22",
       "period_name": "2026-12-22",
       "timestamp": "2026-12-22T05:20:11.260918",
+      "rating": "A Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.58,
+      "ebitda": 397.86,
+      "fcf": 54.45,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
       "rating": "A Stable (S&P)",
       "price": null,
       "ytm": null,

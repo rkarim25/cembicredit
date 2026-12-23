@@ -16,12 +16,12 @@
     "model_file": "OQ_SAOC_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-810f-bf67-c7d031a7ae6b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OQ_SAOC_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-23",
     "model_type": "corp",
     "fcf_2024a": -149.6,
     "net_leverage_2024a": 1.8,
     "financials_currency": "OMR",
-    "provenance": "financials rebuilt 25-Nov-26 from OQ S.A.O.C. FY2025 Audited Financial Results & S&P/Fitch BBB- Affirmations"
+    "provenance": "Updated 23-Dec-26 with OQ Group H126 ($26.6bn rev, $4,183m Adj. EBITDA) & OQEP 9M26 (OMR 321.5m EBITDA); FY24-FY25 Audited OMR FS; quotes await [BBG]"
   },
   "financials_multi_year": [
     {
@@ -50,6 +50,20 @@
       },
       "calculated_ebitda": 1348.0,
       "gross_debt": 2550.0
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "OQ Group Official H1 2026 Financial Release ($26.6bn rev, $4,183m Adj. EBITDA converted at fixed 0.385 OMR/USD)",
+      "revenue": 10241.0,
+      "ebitda": 1610.5,
+      "calculated_ebitda": 1610.5,
+      "reported_ebitda": 1610.5,
+      "ebitda_margin_pct": 15.7,
+      "observations": {
+        "notes": "H1 2026 OQ Group reported USD 26.6bn consolidated revenue (~OMR 10.24bn) and USD 4,183m Adjusted EBITDA (~OMR 1.61bn at 0.385 OMR/USD peg). Subsidiary OQEP separately reported 9M26 rev OMR 1.02bn, EBITDA OMR 321.5m ($836m, +12.2% YoY), Adj. CFO OMR 495.2m."
+      }
     }
   ],
   "supplementary_data": {
@@ -1272,6 +1286,19 @@
       "ebitda": 1100.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-23",
+      "period_name": "2026-12-23",
+      "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB- Stable (S&P / Fitch)",
+      "price": 99.5,
+      "ytm": 5.9,
+      "spread_bp": 185,
+      "net_leverage": null,
+      "ebitda": 1100.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1402,6 +1429,7 @@
       "ownership_governance": "100% state-owned via Oman Investment Authority (OIA)."
     },
     "recent_drivers": [
+      "H126 OQ Group & 9M26 OQEP Results: Consolidated H126 Adjusted EBITDA surged to USD 4,183m (~OMR 1.61bn) on USD 26.6bn revenue; listed E&P subsidiary OQEP posted 9M26 EBITDA OMR 321.5m ($836m, +12.2% YoY) and Adj. CFO OMR 495.2m.",
       "04-Dec-26 Sovereign Catalyst: Fitch affirmed Oman at 'BBB-' and revised Outlook to Positive (rising-star trajectory supporting Omani sovereign/GRE spreads).",
       "04-Dec-26 Sovereign Catalyst: Fitch revised Oman sovereign outlook to Positive from Stable (affirmed 'BBB-'), citing 0.8% GDP surplus & debt falling to 29.9% of GDP.",
       "FY25 Audited: EBITDA +23% to OMR 1,348m ($3.5bn) on $41.5bn rev; BBB- Stable at S&P & Fitch.",
@@ -1420,7 +1448,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for OQ SAOC."
       }
     ],
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-23",
     "management_questions": [
       {
         "question": "Confirm Duqm Refinery (OQ8) standalone cash generation and any parent support/guarantee obligations in 2026.",
@@ -1440,6 +1468,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-23",
+      "title": "OQ Group H126 & OQEP 9M26 Operational Update",
+      "source": "OQ Group H126 IR Disclosure & OQEP 9M26 Results",
+      "status": "Active",
+      "summary": "Added H126 consolidated OQ Group row ($26.6bn rev, $4,183m Adj. EBITDA -> OMR 10,241m / OMR 1,610.5m) alongside OQEP 9M26 EBITDA OMR 321.5m (+12.2% YoY)."
+    },
     {
       "date": "2026-12-06",
       "title": "Oman Fitch Outlook Revised to Positive (04-Dec-26)",
