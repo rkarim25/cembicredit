@@ -20,6 +20,7 @@ _USD m unless the record says otherwise; audited years only._
 - Benchmark bond: Emirates Sukuk / Aircraft Lease & Aviation Debt.
 - Model: `models/Emirates_Group_Credit_Model.xlsx`; Cognitive Credit: not covered or not downloaded.
 - Record last updated: 2026-11-28.
+- Colombia foreign-currency ratings: S&P BB- stable (08-Apr-26), Fitch BB stable (16-Dec-25), Moody's Baa3 stable (26-Jun-25) (SEC prospectus of the Republic of Colombia, 2026) [24-Dec-26]
 
 ## 1. Business and jurisdiction
 ## 2. Financials and liquidity
@@ -28,6 +29,11 @@ _USD m unless the record says otherwise; audited years only._
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 ## 6. Catalysts and events
+- 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26) [24-Dec-26]
+- 26-Jan-27 Brazil Copom meeting begins, decision 27-Jan-27 (Focus coverage, 21-Dec-26) [24-Dec-26]
+- 26-Jan-27 Chile BCCh meeting concludes, begins 25-Jan-27 (BCCh, 15-Dec-26) [24-Dec-26]
+- 29-Jan-27 BanRep rate decision (BanRep, Dec-26) [24-Dec-26]
+- 03-Feb-27 RBI MPC begins, runs to 05-Feb-27 (RBI coverage, 04-Dec-26) [24-Dec-26]
 ## 7. Questions for management
 - Confirm total gross lease + financial debt at 31-Mar-26 and H1 FY27 dividend distributions to ICD.
 - Detail Boeing 777X delivery delays and 2027-2029 fleet capex commitments.
@@ -38,3 +44,28 @@ _(levels from Reza via [BBG]; never from memory)_
 
 ## Dated facts log
 - Added The Emirates Group: FY25-26 EBITDA $11.2bn, PAT $5.7bn, record $16.2bn cash reserves. (The Emirates Group FY2025-26 Annual Report (ended 31-Mar-26, Filing), read 28-Nov-26, 2026-11-28)
+
+### 24-Dec-26 (run 2026-12-24_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank)
+- [Monetary] US FOMC raised the fed funds target range 25bp to 4.00–4.25% by 12–0 on 09-Dec-26 (Federal Reserve statement, 09-Dec-26)
+- [Monetary] Turkey: CBRT held the one-week repo rate at 36% on 10-Dec-26 (overnight lending 39%, borrowing 34.5%); one-week repo auctions suspended since late Nov-26 (Turkish Minute, 10-Dec-26)
+- [Monetary] Turkey: CPI 30.08% y/y in Nov-26; market participants' 12M-ahead CPI expectation 24.11% (TurkStat and CBRT via Turkish Minute, 10-Dec-26, and Hürriyet Daily News, 23-Dec-26)
+- [External] Turkey: week to 11-Dec-26, gross reserves USD144.30bn, net international reserves USD35.19bn, net reserves ex-swaps USD3.10bn (CBRT data via Türkiye Today, 17-Dec-26)
+- [Monetary] Brazil: Selic held at 13.75% on 09-Dec-26; Focus 12M-ahead IPCA 5.52%, 2027 IPCA 5.38%, end-2027 Selic 12.75% (BCB Focus via O Povo and Poder360, 21-Dec-26)
+- [Monetary] Colombia: BanRep raised 25bp to 12.50% on 18-Dec-26; December survey end-2027 inflation 5.3% (BanRep, Dec-26)
+- [Snapshot] Colombia foreign-currency ratings: S&P BB- stable (08-Apr-26), Fitch BB stable (16-Dec-25), Moody's Baa3 stable (26-Jun-25) (SEC prospectus of the Republic of Colombia, 2026)
+- [Monetary] Egypt: CBE held the deposit rate at 20% and lending rate at 21% on 17-Dec-26; urban CPI 14.3% y/y in Nov-26 (Economy Middle East, 17-Dec-26)
+- [Monetary] Indonesia: BI raised the BI-Rate 25bp to 6.25% in December 2026 (Bank Indonesia, 16-Dec-26)
+- [Monetary] South Africa: repo held at 7.25% on 19-Nov-26 (4–3); CPI 5.4% y/y in Nov-26; BER professional 2027 inflation expectation 4.3% (EWN, 19-Nov-26 and 15-Dec-26; News24, 16-Dec-26)
+- [Monetary] Mexico: Banxico held 6.25% on 17-Dec-26 (4–1); CPI 4.68% y/y and core 3.77% in 1H Dec-26 (Banxico, 17-Dec-26; INEGI via Radio Fórmula, 23-Dec-26)
+- [Monetary] Hungary: MNB held 5.50% on 15-Dec-26 and raised its 2027 inflation forecast to 3.6% from 3.1% (OTP Research, Dec-26)
+- [Monetary] Czechia: CNB held the two-week repo rate at 4.00% unanimously on 17-Dec-26 (CNB statement, 17-Dec-26)
+- [Monetary] Chile: BCCh raised 25bp to 4.75% on 15-Dec-26, one vote for 50bp (BCCh, 15-Dec-26)
+- [Monetary] Poland: NBP held 3.75% in Dec-26; November projection puts CPI at 4.2% in 2027 (NBP, 06-Nov-26; Newsquawk, Dec-26)
+- [Monetary] India: RBI raised the repo rate 50bp to 6.00% on 04-Dec-26 (RBI, 04-Dec-26)
+- [Monetary] Philippines: BSP raised 25bp to 5.75% on 17-Dec-26; 2027 inflation forecast 5.2% (Interaksyon, 17-Dec-26)
+- [Monetary] Thailand: BoT held 1.00% on 23-Dec-26; 2027 headline inflation forecast 1.3% (Investing.com, 23-Dec-26)
+- [Calendar] 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26)
+- [Calendar] 26-Jan-27 Brazil Copom meeting begins, decision 27-Jan-27 (Focus coverage, 21-Dec-26)
+- [Calendar] 26-Jan-27 Chile BCCh meeting concludes, begins 25-Jan-27 (BCCh, 15-Dec-26)
+- [Calendar] 29-Jan-27 BanRep rate decision (BanRep, Dec-26)
+- [Calendar] 03-Feb-27 RBI MPC begins, runs to 05-Feb-27 (RBI coverage, 04-Dec-26)
