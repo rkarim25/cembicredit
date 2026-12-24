@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T05:16:46Z",
-  "verified_count": 346,
-  "excluded_count": 5,
+  "generated_at": "2026-12-24T05:17:19Z",
+  "verified_count": 352,
+  "excluded_count": 4,
   "issuers": {
     "abb_az": {
       "verified": true,
@@ -987,6 +987,19 @@
       ],
       "audit_passed": true
     },
+    "canpack": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "CANPACK_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "cbd": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1385,6 +1398,18 @@
       ],
       "audit_passed": true
     },
+    "eig_pearl": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "EIG_Pearl_Holdings_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "elbit_systems": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1765,6 +1790,18 @@
       ],
       "audit_passed": true
     },
+    "galaxy_pipeline": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Galaxy_Pipeline_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326"
+      ],
+      "audit_passed": true
+    },
     "garanti": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1903,16 +1940,16 @@
       "audit_passed": true
     },
     "greensaif": {
-      "verified": false,
-      "provenance": "Excluded-Insufficient",
+      "verified": true,
+      "provenance": "Filings-Full",
       "model_file": "GreenSaif_Pipelines_Credit_Model.xlsx",
       "currency": "USD",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126"
       ],
-      "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
+      "audit_passed": true
     },
     "growthpoint": {
       "verified": true,
@@ -2935,6 +2972,19 @@
       ],
       "audit_passed": true
     },
+    "oab": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Oman_Arab_Bank_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "ocp": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3064,6 +3114,17 @@
         "2024A",
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "pepco": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Pepco_Group_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2025A",
+        "FY26"
       ],
       "audit_passed": true
     },

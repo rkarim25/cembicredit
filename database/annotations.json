@@ -1123,6 +1123,13 @@
     "note": "9M26 assets KWD 9.4bn, deposits KWD 5.5bn (+6%), loans KWD 5.1bn (+8%), NPAT KWD 22m (Turkey IAS 29 drag), CoR 50bp. $500m 2.75% T2 Dec-31 (XS2265369491) & $500m 5.7492% Perp AT1 (XS2019231823)."
   },
   {
+    "issuer_id": "canpack",
+    "section": "Financials & Catalysts",
+    "date": "2026-12-24",
+    "source": "CANPACK Q3-26 Release (24-Nov-26) & Bond Profile",
+    "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch."
+  },
+  {
     "sector": "Banks",
     "topic": "AT1 Refinancing & Capital",
     "source": "CBD 9M26 DFM Filing",
@@ -1728,6 +1735,13 @@
     "note": "EUR 313m Enefit OU loans centralized to parent in Aug-26; EUR 300m 4.60% May-31 green bond (XS3338741567) issued May-26."
   },
   {
+    "issuer_id": "eig_pearl",
+    "section": "Financials & DSCR",
+    "date": "2026-12-24",
+    "source": "EIG Pearl H1-26 FS & Q2-26 Compliance Cert",
+    "note": "H126 AOPC dividends $373.1m, LTM DSCR 1.24x ($683.8m/$550.8m), amortised debt $11,038.4m, cash $156.4m; A1 Moody's / A+ Fitch."
+  },
+  {
     "issuer_id": "elbit_systems",
     "sector": "Industrials",
     "topic": "9M26 $636m FCF & $33bn Backlog",
@@ -2206,6 +2220,13 @@
     "note": "Assets +49% to KZT 6.1trn, ROE 32.9%, CAR 21.4% after retaining 100% FY25 profit + KZT 46.1bn capital raise; $400m 7.75% 2030 & $400m 9.75% AT1."
   },
   {
+    "issuer_id": "galaxy_pipeline",
+    "section": "Financials & DSCR",
+    "date": "2026-12-24",
+    "source": "Galaxy FY25 Audited FS & Q3-26 Update",
+    "note": "FY25 AssetCo dividends $818.8m, debt $6,337.0m, cash $208.0m; Q3-26 12M DSCR 1.45x, liabilities $5.96bn; Aa2 Moody's / AA Fitch."
+  },
+  {
     "issuer_id": "garanti",
     "sector": "Banks",
     "topic": "9M26 BRSA Sector-Best 27.5% ROAE",
@@ -2413,6 +2434,13 @@
     "topic": "Q326 0.13x Net Leverage",
     "source": "Gold Fields Q3 2026 Operational Update",
     "note": "Q326 net debt $981m ($410m ex-leases), Net Debt/Adj EBITDA 0.13x after interim dividends and buybacks."
+  },
+  {
+    "issuer_id": "greensaif",
+    "section": "Filings Upgrade & DSCR",
+    "date": "2026-12-24",
+    "source": "GreenSaif Audited FY25 FS & Q2-26 Cert",
+    "note": "Upgraded to Filings-Full: FY25 AGPC cash dist $828.6m, H126 $442.8m, LTM Q2-26 DSCR 1.24x, Debt $12,245.2m, Cash $120.4m."
   },
   {
     "issuer_id": "growthpoint",
@@ -3711,6 +3739,13 @@
     "note": "Nov-26 €350m 7.40% AT1 (XS3565258764); Moody's A2 (Mar-26), S&P BBB+ Pos (Jun-26); FY25 PAT €503.1m."
   },
   {
+    "issuer_id": "oab",
+    "section": "Financials & Capital",
+    "date": "2026-12-24",
+    "source": "OAB FY25 Audited FS & 9M26 Interim FS",
+    "note": "9M26 assets OMR 4,828.1m, loans OMR 3,874.5m, deposits OMR 3,933.6m, NPAT OMR 28.2m, CAR 18.66%, CET1 11.40%, NPL 5.37%; Jun-26 $400m 6.75% AT1 XS3303713310."
+  },
+  {
     "issuer_id": "ocp",
     "sector": "Materials",
     "topic": "Dec-26 Moody's Baa3 Confirmation / Fitch Exit",
@@ -3981,6 +4016,13 @@
     "topic": "Q3-26 20.2% TCR & Dual €500m Tier 2 Issues (XS3438593926)",
     "source": "Bank Pekao WSE / Bondblox (2026)",
     "note": "FY25 NPAT PLN 7.02bn, assets PLN 337.9bn; Q3-26 TCR 20.2%; €500m Tier 2 XS3238272572 & XS3438593926."
+  },
+  {
+    "issuer_id": "pepco",
+    "section": "Financials & Leverage",
+    "date": "2026-12-24",
+    "source": "Pepco FY26 Preliminary Results (09-Dec-26)",
+    "note": "FY26 rev EUR 4,558.1m, IFRS 16 EBITDA EUR 973m (pre-IFRS 16 EUR 649m), levered FCF EUR 368m, pre-IFRS 16 net debt EUR 434m (0.7x), Ba2 Moody's / BB Fitch."
   },
   {
     "issuer_id": "petkim",
@@ -4629,6 +4671,13 @@
     "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
     "source": "Sibanye-Stillwater / OrePulse (Nov-26)",
     "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m)."
+  },
+  {
+    "issuer_id": "sibanye",
+    "section": "Capital Structure",
+    "date": "2026-12-24",
+    "source": "Sibanye SENS (23-Dec-26)",
+    "note": "100% ($500m) 2028 CB converted into 398.9m shares on 21-Dec-26 redemption; gross debt cut -$500m with zero cash outflow."
   },
   {
     "sector": "TMT",

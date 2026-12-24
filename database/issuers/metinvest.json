@@ -16,7 +16,7 @@
     "model_file": "Metinvest_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "cognitive_credit_id": "metinvest",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
     "model_type": "corp",
@@ -1408,6 +1408,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1583,6 +1596,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-24",
+      "title": "22\u201323 Dec-26 Trade Policy Update \u2014 CEO Warning on EU CBAM & Quotas",
+      "source": "GMK Center / EU Perspectives / bne IntelliNews (22\u201323 Dec-26)",
+      "status": "Active",
+      "summary": "CEO Yuriy Ryzhenkov warned EU tariff quotas and CBAM pose existential risks to Ukrainian steel exports into Europe alongside wartime grid disruptions."
+    },
+    {
       "date": "2026-12-23",
       "title": "22-Dec-26 CEO Warning on EU Trade Barriers & Power Outages",
       "source": "EU Perspectives / Metinvest Management Commentary (22-Dec-26)",
@@ -1651,7 +1671,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "verdict": {
       "stance": "Stressed Hold / 2027 Extension Watch",
       "target_price": null,
@@ -1676,16 +1696,10 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
+      "Dec 22\u201323 CEO EU Trade & CBAM Warning: CEO Yuriy Ryzhenkov warned EU import quotas and CBAM carbon border charges threaten the survival of Ukrainian steel exports amid wartime power outages.",
+      "FY26 Revenue Contraction & Liberty Galati Watch: Management flagged depressed FY26 revenue run-rate (~$3.5bn) and ongoing power deficit constraints.",
       "22-Dec-26 EU Trade Quotas & Wartime Power Bottlenecks: CEO Yuriy Ryzhenkov highlighted that EU trade restrictions, import quotas, and persistent wartime electricity outages have driven steeper operational and revenue headwinds (~50% contraction vs pre-war) than direct physical plant damage.",
-      "18\u201319 Dec 26 Wartime Revenue Compression & Workforce Retention: Management highlighted ~50% wartime revenue contraction vs pre-war baseline and elevated Kryvyi Rih iron-ore pellet workforce retention costs ahead of H226 European steel/pellet pricing tests.",
-      "12-Dec-26 CEO Ryzhenkov update: FY26 revenue guided down to ~$3.5bn amid power shortages, strikes & port closures; EU import quotas risk 60% output cut; team inspecting Romania's idled Liberty Gala\u021bi mill ahead of binding tender.",
-      "Dec-26 Wartime Operations & 2027/2029 Bond Focus: Sustained Ukraine export corridors and high tax contributions while market focus stays on Oct-27 and Oct-29 Eurobond maturities post Apr-26 $428m redemption.",
-      "2026 Rating & Maturity Update: S&P upgraded to 'CCC+' (from CCC-) and Fitch affirmed 'CCC-' (off RWN) after full $427.6m Apr-26 bond redemption; focus turns to ~$322m Oct-27 and $500m Oct-29 Eurobonds.",
-      "Nov 2026 \u2014 17-Nov-26 Coupon Paid; Oct-27 & Oct-29 Next Maturity Milestones: Wartime cash generation & working capital discipline preserved post-Apr-26 redemption.",
-      "17-Nov-26: Paid scheduled coupon on 2029 Eurobonds on time, maintaining spotless wartime debt-service record after Apr-26 $428m redemption.",
-      "Apr 2026: Full cash redemption of $428m 2026 notes; S&P upgraded to CCC+.",
-      "Aug-Sep 2026: Multiple strikes idled Zaporizhstal JV and hit Kametstal; force majeure declared; 9M26 tax payments down 6% YoY.",
-      "Oct-Nov 2026: Barclays Oct-26 note models H2-26E EBITDA ex-JVs $98m (FY26E $398m) and expects 2-3yr extension on 2027s at 9-10%."
+      "18\u201319 Dec 26 Wartime Revenue Compression & Workforce Retention: Management highlighted ~50% wartime revenue contraction vs pre-war baseline and elevated Kryvyi Rih iron-ore pellet workforce retention costs ahead of H226 European steel/pellet pricing tests."
     ],
     "catalysts": [
       {

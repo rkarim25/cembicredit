@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "id": "canpack",
+    "name": "CANPACK Group, Inc. (CANPACK S.A.)",
+    "ticker": "CANPCK",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Industrials",
+    "type": "corp",
+    "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+    "tier": "HY",
+    "benchmark_bond": "CANPCK 3.875% Nov 2029 ($800m, USU1390CAA46) & 6.000% May 2031 ($500m, USU1380MAA46) & 4.875% Jan 2032 (€500m, XS3352591906)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "CANPACK_Credit_Model.xlsx",
+    "notion_id": "4401d0ad-68c6-8137-8054-d6d600ddad56",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CANPACK_Credit_Model.xlsx",
+    "last_updated": "2026-12-24",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 24-Dec-26 from CANPACK FY25, Q2-26 & Q3-26 IR Results Releases, Bond Profile & Fitch/S&P April 2026 Rating Reports (US GAAP, USD m); quotes await [BBG].",
+    "fcf_2025a": 252.0,
+    "net_leverage_2025a": 3.0
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "CANPACK FY2025 Results Release (31-Mar-26, continuing ops excl. Russia) & S&P Rating Report (USD m), read 24-Dec-26",
+      "revenue": 3700.0,
+      "ebitda": 514.0,
+      "reported_ebitda": 514.0,
+      "calculated_ebitda": 514.0,
+      "ebitda_margin_pct": 13.9,
+      "capex": 153.0,
+      "fcf": -26.0,
+      "net_leverage": 2.3,
+      "observations": {
+        "notes": "US GAAP continuing ops (excl. Russia): Net Sales ~$3,700m (+13% YoY), Adj. EBITDA $514m (vs $590m incl. Russia per S&P), Capex $153m, FCF -$26m (due to -$394m WC outflow from reduced factoring). S&P YE24 adjusted net leverage 2.3x."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "CANPACK FY2025 Results Release (31-Mar-26) & S&P/Fitch Apr-26 Rating Reports (USD m), read 24-Dec-26",
+      "revenue": 4040.0,
+      "ebitda": 482.0,
+      "reported_ebitda": 482.0,
+      "calculated_ebitda": 482.0,
+      "ebitda_margin_pct": 11.9,
+      "capex": 247.0,
+      "fcf": 252.0,
+      "gross_debt": 1500.0,
+      "net_leverage": 3.0,
+      "observations": {
+        "notes": "FY25 continuing ops (post-31-Dec-25 Russia deconsolidation & $355m US GAAP loss): Net Sales ~$4,040m (+9% YoY), Adj. EBITDA $482m (-6.2% YoY on labor/conversion/India logistics), Capex $247m, FCF +$252m (+$10m WC release). S&P YE25 debt ~$1.5bn (~3.0x leverage)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "CANPACK Q2 2026 Results Release (27-Aug-26, USD m), read 24-Dec-26",
+      "ebitda": 280.0,
+      "reported_ebitda": 280.0,
+      "calculated_ebitda": 280.0,
+      "capex": 190.0,
+      "fcf": -180.0,
+      "observations": {
+        "notes": "H126: Beverage can volume +8% YoY, Net Sales +20% YoY, Adj. EBITDA $280m (+12.4% vs $249m H125), Capex $190m (+77.6% vs $107m H125), FCF -$180m (vs +$7m H125) on greenfield capex & working capital."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "CANPACK Q3 2026 Results Release (24-Nov-26, USD m), read 24-Dec-26",
+      "ebitda": 404.0,
+      "reported_ebitda": 404.0,
+      "calculated_ebitda": 404.0,
+      "capex": 285.0,
+      "fcf": -210.0,
+      "observations": {
+        "notes": "9M26: Beverage can volume +8% YoY (+7% Q3), Net Sales +20% YoY, Adj. EBITDA $404m (+4.9% vs $385m 9M25; Q3 $124m vs $136m), Capex $285m (+85% vs $154m), FCF -$210m (vs +$48m 9M25). Sold Russian shares 10-Sep-26 for $122m gross proceeds; 15-Nov-26 Vyshgorod Ukraine can plant hit by drone strike & halted for damage assessment."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "CANPACK 3.875% Senior Unsecured Notes due Nov 2029 ($800m, USU1390CAA46)",
+      "tranche_name": "3.875% Nov 2029 USD Senior Notes ($800m)",
+      "instrument_type": "Senior Unsecured Notes (144A/Reg S)",
+      "currency": "USD",
+      "amount_issued_usd_m": 800.0,
+      "amount_outstanding_usd_m": 800.0,
+      "coupon": "3.875%",
+      "maturity": "2029-11-15",
+      "maturity_date": "2029-11-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "NY Law",
+      "isin": "USU1390CAA46",
+      "observation": "Reg S USU1390CAA46 / 144A US13806CAA09; rated BB (Fitch RR4 / S&P)."
+    },
+    {
+      "instrument": "CANPACK Group 6.000% Senior Unsecured Notes due May 2031 ($500m, USU1380MAA46)",
+      "tranche_name": "6.000% May 2031 USD Senior Notes ($500m)",
+      "instrument_type": "Senior Unsecured Notes (144A/Reg S)",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "6.000%",
+      "maturity": "2031-05-15",
+      "maturity_date": "2031-05-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "NY Law",
+      "isin": "USU1380MAA46",
+      "observation": "Issued Apr/Jun-26 (144A US13804MAA09 / Reg S USU1380MAA46) alongside EUR 500m 2032s to refinance EUR 600m 2.375% 2027 notes."
+    },
+    {
+      "instrument": "CANPACK S.A. 4.875% Senior Unsecured Notes due Jan 2032 (EUR 500m, XS3352591906)",
+      "tranche_name": "4.875% Jan 2032 EUR Senior Notes (EUR 500m)",
+      "instrument_type": "Senior Unsecured Notes (144A/Reg S)",
+      "currency": "EUR",
+      "amount_issued_usd_m": 540.0,
+      "amount_outstanding_usd_m": 540.0,
+      "coupon": "4.875%",
+      "maturity": "2032-01-15",
+      "maturity_date": "2032-01-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "NY Law",
+      "isin": "XS3352591906",
+      "observation": "EUR 500m (~$540m at 1.08 EUR/USD; Reg S XS3352591906 / 144A XS3352592201); completed 2027 debt maturity take-out."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 800.0,
+    "2030_plus": 1040.0,
+    "total_outstanding_usd_m": 1840.0,
+    "source": "CANPACK Official Bond Profile (Nov-29 $800m, May-31 $500m, Jan-32 EUR 500m/$540m post Apr/Jun-26 refinancing of EUR 600m 2027s and $175m 2026 TL)."
+  },
+  "covenant_analysis": {
+    "summary": "Incurrence-style HY Senior Notes (BB S&P Stable / BB Fitch Negative). Fitch projects gross leverage peaking ~4.0x–4.3x in 2026 on $459m greenfield capex before deleveraging in 2027–2028.",
+    "covenants": [
+      {
+        "covenant": "Rating Agency Leverage & FCF Trajectory",
+        "limit": "Fitch Negative Outlook threshold ~4.0x–4.3x peak leverage",
+        "actual": "YE25 ~3.0x; 9M26 FCF -$210m on $285m capex",
+        "headroom": "No bond maturities until Nov-2029 post 2026 refinancing"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Revolving / ABL Credit Facilities & $122m Sep-26 Russia Disposal Proceeds",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 122.0,
+    "total_liquidity_usd_m": 122.0,
+    "maturity_date": "2029-11-15",
+    "notes": "Apr/Jun-26 $500m 2031 & EUR 500m 2032 issuance termed out EUR 600m 2027 maturity wall; $122m gross Russia sale proceeds received Sep-26."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 65.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "US / Luxembourg / Polish Corporate Insolvency",
+    "thesis": "Fitch assigns RR4 (average recovery) across BB senior unsecured notes ($1.84bn stack) backed by 15-country aluminum can manufacturing assets (Poland core, US, Brazil, Colombia, India) generating $500m+ normalized EBITDA once 2026–2027 greenfield capex tapers."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-24",
+    "verdict": {
+      "stance": "Neutral / Carry on 2029–2032 Notes vs Peak 2026 Greenfield Capex & Fitch Negative Outlook",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "CANPACK (BB Stable S&P / BB Negative Fitch) successfully termed out its 2027 maturity wall in Q2-26 ($500m 6.00% 2031s + EUR 500m 4.875% 2032s) and recovered $122m gross from its Russia exit in Sep-26. However, heavy greenfield capex ($285m in 9M26; $459m full-year budget) pushed 9M26 FCF to -$210m, lifting leverage toward ~4.0x, compounded by a Nov-15 drone strike halting its Vyshgorod Ukraine can plant."
+    },
+    "positives": [
+      "Clean 3-year maturity runway: Apr/Jun-26 refinancing eliminated EUR 600m 2027 notes, leaving zero bond maturities before Nov-2029.",
+      "Resilient global aluminum can demand (+8% 9M26 volumes, +20% 9M26 Net Sales, 9M26 Adj. EBITDA $404m +5% YoY) with LME pass-through contracts.",
+      "Received $122m gross cash proceeds on 10-Sep-26 from completed Russian divestment after Dec-25 seizure."
+    ],
+    "negatives": [
+      "Heavy negative FCF (-$210m in 9M26 vs +$48m 9M25) from $285m capex ($459m FY26 greenfield budget) & working capital absorbs liquidity and pushed Fitch to Negative Outlook.",
+      "Higher coupon reset (refinancing 2.375% 2027s into 4.875%–6.000% 2031/2032s) increases annual interest burden.",
+      "15-Nov-26 Russian drone strike damaged Vyshgorod, Ukraine aluminum can plant (halted pending assessment) alongside Middle East/India glass supply chain friction."
+    ],
+    "background": {
+      "business_overview": "Leading global aluminum beverage can, glass bottle, and metal closure manufacturer founded in Poland (~8,500 employees across 15 countries in Europe, US, LatAm, India, Middle East).",
+      "asset_perimeter": "Operating plants across Poland (Krakow/Brzesko), Europe, US, Brazil, Colombia, India, and UAE/Middle East; Russia exited Sep-26; Ukraine plant offline post-Nov-26 strike.",
+      "ownership_governance": "100%-owned by Giorgi Global Holdings, Inc. (private US family holding); US GAAP reporting in USD."
+    },
+    "recent_drivers": [
+      "9M26 Results (24-Nov-26): Volumes +8% YoY, Net Sales +20% YoY, Adj. EBITDA $404m (+5% YoY; Q3 $124m -9% YoY on freight/contract assets), Capex $285m (+85%), FCF -$210m.",
+      "Ukraine Drone Strike (15-Nov-26) & Russia Exit (10-Sep-26): Vyshgorod Ukraine can facility struck and offline for assessment; Russian exit closed for $122m gross proceeds.",
+      "2026 Bond Refinancing & Fitch Negative Outlook: Issued $500m 6.00% May-31 & EUR 500m 4.875% Jan-32 notes to retire 2027s; Fitch BB Negative on peak ~4.0x–4.3x leverage."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY 2026 Full-Year Results & Vyshgorod Ukraine Plant Update",
+        "impact": "Quantifies Q4-26 FCF burn, YE26 net leverage vs 4.0x Fitch threshold, and Ukraine insurance/repair outlook."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "2027 Capex Inflection (Greenfield Capex Taper toward ~$101m)",
+        "impact": "Crucial for reversing negative FCF and stabilizing Fitch Negative Outlook."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Quantify EBITDA contribution and expected downtime/insurance recovery for the damaged Vyshgorod Ukraine can plant.",
+        "focus_area": "Operational Continuity",
+        "relevance": "Assesses 2027 European EBITDA drag."
+      },
+      {
+        "question": "Confirm YE26 net debt, cash balance (post-$122m Russia proceeds), and 2027 total capex step-down.",
+        "focus_area": "FCF & Leverage Inflection",
+        "relevance": "Determines whether Fitch Negative Outlook stabilizes or downgrades to BB-."
+      },
+      {
+        "question": "Detail factoring facility utilization swings driving 9M26 working capital outflows (-$210m FCF).",
+        "focus_area": "Working Capital",
+        "relevance": "Clarifies underlying vs factoring-driven cash conversion."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Volume Growth & Greenfield Expansion Delivery",
+      "management_target": "Sustain global can volume growth & taper capex post-2026 to restore positive FCF by 2028",
+      "current_runrate": "9M26 volumes +8% YoY, Adj. EBITDA $404m (+5%), Capex $285m, FCF -$210m",
+      "tracking_status": "Mixed",
+      "variance_analysis": "Strong volume/top-line growth (+20% sales) offset by heavy capex, India/Colombia freight costs, and Nov-26 Ukraine strike.",
+      "last_guided_source": "CANPACK Q3 2026 Results Release (24-Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Consolidated Results",
+    "source": "CANPACK Group Annual Reporting Schedule"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Initiation — CANPACK Group, Inc. / CANPACK S.A. (CANPCK)",
+      "source": "CANPACK FY25/Q2-26/Q3-26 IR Releases & Fitch/S&P 2026 Reports (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD corp model: FY25 Net Sales $4.04bn, Adj. EBITDA $482m, FCF +$252m; 9M26 Adj. EBITDA $404m (+5%), Capex $285m, FCF -$210m; $122m Russia exit Sep-26; Nov-26 Ukraine strike; $1.84bn 2029–2032 bonds."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "canpack",
+      "section": "Financials & Catalysts",
+      "date": "2026-12-24",
+      "source": "CANPACK Q3-26 Release (24-Nov-26) & Bond Profile",
+      "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.3,
+      "ebitda": 514.0,
+      "fcf": -26.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

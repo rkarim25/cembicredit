@@ -1290,6 +1290,19 @@
       "ebitda": 9363.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "BB- Local",
+      "price": 97.5,
+      "ytm": 10.5,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": 9363.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [

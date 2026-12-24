@@ -16,7 +16,7 @@
     "model_file": "CEZ_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEZ_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-24",
     "cognitive_credit_id": "cez",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/cez/description",
     "model_type": "corp",
@@ -48,7 +48,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "CZK",
-      "source": "\u010cEZ Group 9M 2026 Unaudited Financial Results (Nov-26), read 25-Nov-26",
+      "source": "CEZ Group 9M 2026 Financial Report (CZK m), deepened 24-Dec-26",
       "revenue": 238500.0,
       "ebitda": 86100.0,
       "reported_ebitda": 86100.0,
@@ -57,9 +57,13 @@
       "net_debt": 236000.0,
       "net_leverage": 2.0,
       "observations": {
-        "notes": "9M26 rev CZK 238.5bn (-1% YoY), EBITDA CZK 86.1bn (-17% YoY on lower European power prices/nuclear output), NPAT rose 24% YoY to CZK 26.6bn on windfall tax expiry; net debt CZK 236.0bn (+14% YTD, 2.0x leverage)."
+        "notes": "9M26: Rev CZK 238.5bn, EBITDA CZK 86.1bn (-17% YoY), OCF CZK 91.2bn (+41% YoY post windfall tax expiry), Capex CZK 46.0bn (+19% YoY), FCF (OCF-Capex) CZK 45.2bn; H1/9M net debt CZK 199.9bn-236.0bn."
       },
-      "calculated_ebitda": 86100.0
+      "calculated_ebitda": 86100.0,
+      "ocf": 91200.0,
+      "cfo": 91200.0,
+      "capex": 46000.0,
+      "fcf": 45200.0
     }
   ],
   "supplementary_data": {
@@ -1287,6 +1291,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "A- / A3",
+      "price": 99.8,
+      "ytm": 4.95,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1441,6 +1458,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Peer Deepening \u2014 9M26 OCF (CZK 91.2bn) & Capex (CZK 46.0bn)",
+      "source": "CEZ Group 9M 2026 Results (CZK m)",
+      "status": "Active",
+      "summary": "Deepened 9M26 cash flows: OCF jumped +41% YoY to CZK 91.2bn post windfall tax expiry against CZK 46.0bn capex (+19% YoY), yielding CZK 45.2bn FCF."
+    },
     {
       "date": "2026-11-22",
       "title": "9M 2026 Results: EBITDA -17% to CZK 86.1bn & Leverage Up to 2.0x on Capex",

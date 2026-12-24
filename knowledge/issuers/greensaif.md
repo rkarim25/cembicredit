@@ -4,14 +4,14 @@ _Page created 07-Dec-26 from `database/issuers/greensaif.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Aa2 (Moody's) / A+ Stable (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 672.3 |  |  |  |  |  |
-| 2025A | 998.95 |  |  |  |  |  |
+| 2024A | 777.2 | 765.4 | 46.8 | 12033.1 | 15.72 |  |
+| 2025A | 828.6 | 824.0 | 66.8 | 12075.9 | 14.66 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=greensaif) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/greensaif.json)

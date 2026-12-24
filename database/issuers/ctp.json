@@ -16,7 +16,7 @@
     "model_file": "CTP_NV_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-812f-92cf-d1de337a6804",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CTP_NV_Credit_Model.xlsx",
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-24",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from CTP N.V. Audited FY2025 Results & Unaudited Q3/9M 2026 Financial Results PDFs (EUR m); quotes await [BBG]",
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "CTP N.V. FY-2025 Results Release (Comparative FY24 Consolidated FS, EUR m)",
+      "source": "CTP N.V. FY2025 Annual Report (KPMG Audited 2024 Comparative, EUR m), deepened 24-Dec-26",
       "revenue": 870.8,
       "ebitda": 560.0,
       "reported_ebitda": 560.0,
@@ -49,13 +49,14 @@
       "equity": 7351.2,
       "observations": {
         "notes": "FY24 Gross Rental Income EUR 664.1m, NRI EUR 646.8m, Total Rev EUR 870.8m; company-reported normalised Net Debt/EBITDA 9.1x, LTV 45.3%. CF operating profit before WC EUR 574.2m; capex includes EUR 793.1m dev + EUR 326.2m inv prop acq + EUR 33.4m PPE; interest paid EUR 207.0m (in OCF)."
-      }
+      },
+      "ocf": 340.0
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "CTP N.V. FY-2025 Results Release & Annual Report (EUR m)",
+      "source": "CTP N.V. FY2025 Annual Report (KPMG Audited Consolidated FS, EUR m), deepened 24-Dec-26",
       "revenue": 972.5,
       "ebitda": 651.0,
       "reported_ebitda": 651.0,
@@ -76,7 +77,8 @@
       "equity": 8462.2,
       "observations": {
         "notes": "FY25 Gross Rental Income EUR 759.8m (+14.4% YoY), NRI EUR 738.0m, Adj. EPRA Earnings EUR 405.0m; S&P Adj. EBITDA EUR 651.0m, CF op profit before WC EUR 638.5m; OCF EUR 382.7m (after EUR 242.2m interest paid) vs EUR 1,144.5m capex (EUR 965.5m dev + EUR 134.5m acq + EUR 44.5m PPE) -> -EUR 761.8m FCF before M&A; LTV 46.1%, ICR 2.5x."
-      }
+      },
+      "ocf": 382.7
     },
     {
       "period": "9M26",
@@ -308,6 +310,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-24",
+      "title": "Peer Deepening \u2014 KPMG-Audited FY24-FY25 OCF, Cash Interest & Tax",
+      "source": "CTP N.V. FY2025 Annual Report (EUR m)",
+      "status": "Active",
+      "summary": "Deepened FY24/FY25 audited cash flows & balance sheet: OCF EUR 340.0m / EUR 382.7m, cash interest paid EUR 207.0m / EUR 242.2m, tax paid EUR 44.9m / EUR 74.0m, assets EUR 19,967.9m, equity EUR 8,462.2m."
+    },
+    {
       "date": "2026-12-17",
       "title": "Initial Institutional Coverage \u2014 CTP N.V. (Baa2 / BBB)",
       "source": "CTP N.V. FY-2025 & Q3-2026 Financial Results PDFs",
@@ -407,6 +416,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.1,
+      "ebitda": 560.0,
+      "fcf": -1019.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
       "price": null,
       "ytm": null,

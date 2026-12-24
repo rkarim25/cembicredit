@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-24",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
@@ -101,7 +101,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-12-17",
+    "last_updated": "2026-12-24",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -126,14 +126,9 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "23-Dec-26 Tariff Adjustments & 31-Dec Par Call Countdown: Implemented Flexx TOP pricing adjustments for new subscribers (effective 23-Dec-26) to offset diesel/battery grid backup costs ahead of the 31-Dec-26 early par redemption of $273.66m Feb-27 notes via $350m US DFC financing.",
       "19-Dec-26 Par Call & 9M26 Operational Update: 12 days remaining until the 31-Dec-26 par redemption call step-down on the ~$300m 9.625% Feb-27 Eurobond; 9M26 revenue +13% YoY to UAH 22.88bn, OIBDA UAH 11.21bn (49.0%), NPAT +20% to UAH 3.03bn, capex UAH 5.51bn.",
-      "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing.",
-      "Implemented 01-Dec-26 fixed broadband ('Gigabit Net') tariff hike to cover autonomous backup-power diesel/battery costs and crossed 1m 5G testers in Kyiv ahead of 31-Dec par call on $273.66m Feb-27 notes via DFC.",
-      "Dec-26 Early Redemption Notice (31-Dec-26): Set early full redemption date of 31-Dec-26 at par plus accrued interest for remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) funded via up to $350m US DFC facility.",
-      "Dec-26 Refinancing Catalyst: Announced plan to deploy up to $350m US DFC financing to redeem the entire $271m 9.625% Feb-2027 Eurobond at par ahead of maturity.",
-      "H126: Cash hit $262m (~28% FX), net debt $294m (0.9x LTM EBITDA); Q226 EBITDA $87m.",
-      "Nov-26: Feb 11, 2027 ~$280m bond maturity window imminent; bondholder consent/NBU exemption watched closely.",
-      "H126: Q226 revenue $173m / EBITDA $87m (~50% margin); mid-2026 cash & ST investments hit decade-high $262m (~28% in FX) vs $294m net debt (0.9x LTM EBITDA); ~$280m-$300m Eurobond due Feb-27 faces NBU FX control watch."
+      "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing."
     ],
     "catalysts": [
       {
@@ -220,6 +215,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "23-Dec-26 Operating Update \u2014 Tariff Adjustments Ahead of 31-Dec Par Call",
+      "source": "Vodafone Ukraine / Minfin.com.ua (23-Dec-26)",
+      "status": "Active",
+      "summary": "Adjusted Flexx TOP baseline pricing effective 23-Dec-26 ahead of 31-Dec-26 early par call on $273.66m 9.625% Feb-27 Eurobond funded via DFC."
+    },
     {
       "date": "2026-12-20",
       "title": "Dec-26 Telecom Grid Resilience, Solar Backup Rollout & 31-Dec-26 Par Call Watch",
@@ -515,6 +517,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

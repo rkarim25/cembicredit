@@ -191,7 +191,7 @@
     },
     "positives": [
       "Exceptional capitalization and MREL headroom: 19.48% CET1, 23.03% CAR, and >41% MREL vs 32.04% requirement at H126 (+Aug-26 EUR 600m SNP issue).",
-      "Conservative funding and benign credit losses: 77.2% LDR on RON 69.83bn customer deposits and flat 2.46%–2.48% Stage 3 NPL ratio from 2024 to H126.",
+      "Conservative funding and benign credit losses: 77.2% LDR on RON 69.83bn customer deposits and flat 2.46%\u20132.48% Stage 3 NPL ratio from 2024 to H126.",
       "Liquid public EUR Senior Non-Preferred benchmark curve (Jan-32 & Jan-33 Green SNPs) backed by Raiffeisen Bank International ownership (99.9%)."
     ],
     "negatives": [
@@ -228,7 +228,7 @@
         "relevance": "Determines secondary tightening potential on RBRO Jan-32 and Jan-33 SNPs."
       },
       {
-        "question": "Provide turnover tax P&L drag in FY26–27 and outlook for NIM stabilization as NBR cuts rates.",
+        "question": "Provide turnover tax P&L drag in FY26\u201327 and outlook for NIM stabilization as NBR cuts rates.",
         "focus_area": "Earnings & NIM",
         "relevance": "Key driver of organic capital generation."
       },
@@ -258,7 +258,7 @@
   "historical_notes": [
     {
       "date": "2026-12-23",
-      "title": "Initiation — Raiffeisen Bank S.A. (Romania)",
+      "title": "Initiation \u2014 Raiffeisen Bank S.A. (Romania)",
       "source": "RBRO Audited FY24/FY25 Consolidated IFRS FS & Unaudited H126 IFRS FS (RON m)",
       "status": "Active",
       "summary": "Initiated RON bank model: H126 assets RON 92.57bn, loans RON 53.87bn, deposits RON 69.83bn, NPAT RON 847.3m, CET1 19.48%, CAR 23.03%, NPL 2.46%, MREL >41%; EUR 500m Jan-32 & EUR 600m Jan-33 SNPs."
@@ -278,6 +278,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "Baa2 Stable (Moody's SNP/Issuer)",
       "price": null,
       "ytm": null,

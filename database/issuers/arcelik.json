@@ -16,7 +16,7 @@
     "model_file": "Arcelik_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f3-80f8-f6591fa7be9e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arcelik_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-24",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "financials built 25-Nov-26 from Ar\u00e7elik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
@@ -58,14 +58,18 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "Ar\u00e7elik 9M 2026 KAP IAS 29 Financial Report (Nov-26)",
+      "source": "Arcelik 9M 2026 KAP/IFRS Results Release (TRY m), deepened 24-Dec-26",
       "revenue": 435300.0,
       "net_profit": -5770.0,
-      "observations": "9M26 net sales TRY 435.3bn; 9M26 Adj. EBITDA TRY 24,738m (-18.8% YoY, 5.7% margin); net loss TRY 5.77bn under TRY 36.3bn financial expenses.",
+      "observations": {
+        "notes": "9M26: Rev TRY 435.3bn, Adj. EBITDA TRY 24.74bn (5.3%-5.75% margin band), OCF -TRY 28.3bn outflow on working capital & financing costs; FY26 capex guidance cut to EUR 200m-225m."
+      },
       "calculated_ebitda": 24738.0,
       "reported_ebitda": 24738.0,
       "ebitda": 24738.0,
-      "ebitda_margin_pct": 5.7
+      "ebitda_margin_pct": 5.7,
+      "ocf": -28300.0,
+      "cfo": -28300.0
     }
   ],
   "capital_structure_tranches": [
@@ -500,6 +504,19 @@
       "ebitda": 26000.0,
       "fcf": -11400.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 26000.0,
+      "fcf": -11400.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "recovery_analysis": {
@@ -512,6 +529,13 @@
     "thesis": "S&P downgraded Ar\u00e7elik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Ko\u00e7 Holding parentage remains key backstop. Structural recovery anchored by Turkey industrials asset perimeter and ARCLK 8.50% Sep 2028 ($400M, XS2695038401) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Peer Deepening \u2014 9M26 OCF Burn (-TRY 28.3bn) & Capex Cut",
+      "source": "Arcelik 9M 2026 Financial Results (TRY m)",
+      "status": "Active",
+      "summary": "Deepened 9M26 OCF outflow of -TRY 28.3bn alongside FY26 capex guidance reduction to EUR 200m-225m ahead of Dec-26 bank covenant waiver test."
+    },
     {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: Dual Fitch (B / CCC+ Notes) & S&P (B / B- Notes) Downgrades",

@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 23-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 24-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -30,7 +30,7 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Outstanding Eurobonds (ISIN, coupon, maturity, size, governing law, CAC type): to be filled.
 - IMF: programme type, size, approval and review dates, or none: to be filled.
 - Ratings: Fitch RD (24-Oct-25; assigned expected 'B-(EXP)' to new $880m Jul-29 bond on 11-Dec-26 pending exchange settlement); S&P SD (S&P, 20-Dec-23); Moody's Caa3 on review for upgrade with (P)Caa1 assigned to new bond (01-Dec-26). [14-Dec-26]
-- Commercial Eurobonds: Defaulted USD 1.0bn 6.625% due 11-Dec-24 (XS1151974877) under English law (MoFED, 29-Jun-26). [08-Oct-26]
+- Commercial Eurobonds: Restructured on 18-Dec-26 (98.46% vote) from defaulted USD 1.0bn 6.625% due 11-Dec-24 (XS1151974877) into USD 897.54m final settled aggregate new 6.15% amortising notes due 15-Jul-29 ($880m base haircut equiv., MoFED 22–23 Dec-26). [24-Dec-26]
 - Restructuring terms: 12% haircut to USD 880m new 6.15% notes due 15-Jul-29; USD 99.4m PDI paid in full; New Money Warrant for up to USD 1.0bn bond or USD 90m cash (MoFED, 29-Jun-26). [08-Oct-26]
 
 ## 1. External position
@@ -100,3 +100,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 22-Dec-26 (CEMBI credit & macro desk update)
 - [IMF] IMF mission and Ethiopian authorities reached staff-level agreement (21-Dec-26 following Dec 2–15 talks) on the 6th ECF review (SDR 154.11m / ~$205m, taking cumulative ECF disbursements toward ~$2.85bn) alongside a new 18-month RSF arrangement of SDR 451.05m (~$599m, 150% of quota; ~$804m combined package), tentatively scheduled for IMF Executive Board approval in late Jan-27 (IMF / Capital Ethiopia / StockMarket.et, 21-Dec-26).
+
+### 24-Dec-26 (CEMBI credit & macro desk update)
+- [Restructuring] Ethiopia MoFED (22–23 Dec-26) confirmed final settled aggregate size of USD 897.54m on the new 6.15% amortising Eurobond due 15-Jul-29 following the 18-Dec-26 exchange settlement (98.46% / $984.58m participation against $880m base principal haircut equivalent; sovereign exited RD/SD).

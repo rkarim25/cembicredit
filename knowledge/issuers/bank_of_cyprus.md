@@ -4,7 +4,7 @@ _Page created 21-Dec-26 from `database/issuers/bank_of_cyprus.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch).
 

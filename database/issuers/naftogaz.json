@@ -16,7 +16,7 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials rebuilt 16-Dec-26 from Naftogaz FY2024-FY2025 Audited & Unaudited 9M 2026 Condensed Consolidated IFRS FS (UAH m); quotes await [BBG]",
@@ -130,7 +130,7 @@
     "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-24",
     "verdict": {
       "stance": "Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes",
       "target_price": null,
@@ -155,17 +155,10 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
+      "Swiss CHF 50m Winter Gas Guarantee Finalized (22\u201323 Dec-26): Switzerland's Federal Council finalized a multi-use CHF 50m guarantee via SERV supporting gas procurement from Swiss traders (Axpo Solutions AG), alongside INGO board liability cover.",
+      "Sustained December Facility Strikes: 8 attacks in 5 days (18\u201320 Dec) across Kharkiv/Sumy/Ukrnafta facilities (>400 attacks cumulative in 2026).",
       "22-Dec-26 Board Liability Cover & CHF 50m Swiss Winter Gas Guarantee: Finalized management/board liability insurance contract with INGO, while Switzerland extended an up to CHF 50m multi-use guarantee backing winter gas imports (facilitating Axpo Solutions / Naftogaz deliveries) following mid-Dec Kharkiv/Sumy production strikes.",
-      "19-20 Dec-26 Infrastructure Escalation: Naftogaz reported 8 Russian attacks in 5 days across Kharkiv and Sumy gas production assets (forcing localized facility shut-ins) plus 3 Ukrnafta stations damaged in Zaporizhzhia and a fatal drone strike on a Kramatorsk service vehicle (18-Dec).",
-      "18-20 Dec-26 Aerial Strikes (>400 YTD): Russian drone/missile attacks struck Kharkiv and Sumy gas facilities, pushing cumulative 2026 strikes on Naftogaz past 400 and causing temporary localized production suspensions.",
-      "18\u201319 Dec 26 Winter Infrastructure Strikes: Kharkiv and Sumy gas production and transmission facilities struck again (400+ cumulative attacks on energy/gas assets), heightening winter import working-capital needs ahead of the Jan-27 Eurobond coupon.",
-      "15\u201316 Dec-26 Infrastructure Strikes: Russian forces struck a Naftogaz production facility in Sumy Oblast triggering fire and halting site operations; cumulative 2026 strikes topped 400 (2x 2025).",
-      "9M 2026 Interim IFRS FS (30-Sep-26): Revenue surged +36.3% YoY to UAH 262.0bn, Calculated Cash EBITDA UAH 44.31bn (16.9% margin), OCF turned +UAH 37.74bn covering UAH 32.93bn capex, while cash stood at UAH 10.00bn against UAH 185.59bn bank/Eurobond debt.",
-      "Dec-26 Wartime Gas & Power Resilience: Continued decentralized energy procurement (200MW Ukrenergo tender) and domestic gas storage management into winter 2026/27.",
-      "Early Dec-26 Operational Update: Won Ukrenergo open tender to build 200 MW of decentralized generating capacity & demand-side management infrastructure.",
-      "Jul-26: Closed \u20ac1.2bn Kondor Finance Eurobond restructuring extending XS2027394233 to Jan-32 and XS2027393938 to Jan-33 at 8.95%.",
-      "2024A: FY24 rev UAH 256.36bn, NI UAH 37.9bn.",
-      "2025A: FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; restructured UAH 2.9bn domestic loans to 2026-2029."
+      "19-20 Dec-26 Infrastructure Escalation: Naftogaz reported 8 Russian attacks in 5 days across Kharkiv and Sumy gas production assets (forcing localized facility shut-ins) plus 3 Ukrnafta stations damaged in Zaporizhzhia and a fatal drone strike on a Kramatorsk service vehicle (18-Dec)."
     ],
     "catalysts": [
       {
@@ -563,6 +556,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -575,6 +581,13 @@
     "thesis": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "22\u201323 Dec-26 Liquidity Update \u2014 CHF 50m Swiss SERV Winter Gas Guarantee",
+      "source": "Swiss Federal Council / CEENERGYNEWS / LNG Industry (22\u201323 Dec-26)",
+      "status": "Active",
+      "summary": "Switzerland finalized up to CHF 50m multi-use SERV guarantee enabling Naftogaz winter gas purchases from Axpo Solutions AG amid >400 cumulative 2026 infrastructure attacks."
+    },
     {
       "date": "2026-12-23",
       "title": "22-Dec-26 Board Insurance & Swiss CHF 50m Winter Gas Guarantee",

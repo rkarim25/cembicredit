@@ -4,24 +4,24 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 23-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 24-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 10 % | Sep-26 | Ukrstat via ukranews and Forbes.ua; IMF CPI database (9.998% |
-| Policy rate | 16 % | Sep-26 | NBU, rate decision 18-Sep-26 |
-| Real policy rate | 6 % | derived |  |
-| Gross reserves | 47.1 USD bn | 01-Oct-26 | NBU reserves release |
+| CPI y/y | 12 % | Nov-26 | Kyiv Post |
+| Policy rate | 16.5 % | Dec-26 | NBU decision via Kyiv Post |
+| Real policy rate | 4.5 % | derived |  |
+| Gross reserves | 56.4 USD bn | 01-Dec-26 | NBU via Open4Business, 07-Dec-26 |
 | Reserves, 12m change | 3 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 46.61 USD bn | 2026-11 | IMF reserve template |
-| Import cover | 5.6 months | Sep-26 | NBU reserves release |
+| Import cover | 4.9 months | 01-Dec-26 | NBU via Open4Business, 07-Dec-26 |
 | Current account, last 4Q | -24.81 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -18.9 % GDP | 2026E | IMF WEO |
 | REER z-score (10y) | -0.14 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
-| Government debt | 98.4 % GDP | 2025 | Ministry of Finance of Ukraine |
-| Fiscal balance | -18.4 % GDP | 2026E | IMF WEO |
-| Real GDP growth | 2 % | 2026E | IMF WEO |
+| Government debt | 114.2 % GDP | 2026E | IMF via Arab News/Reuters and Interfax |
+| Fiscal balance | -14.9 % GDP | 2027 budget | 2027 state budget via Ukrainska Pravda |
+| Real GDP growth | -0.8 % | 2026E | IMF December projection via Arab News/Reuters and Interfax |
 | Nominal GDP | 225.3 USD bn | 2026E | IMF WEO |
 | Bank NPL ratio | 12.45 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 17.63 % | 2026-Q2 | IMF FSI |

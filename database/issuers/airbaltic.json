@@ -388,6 +388,19 @@
       "ebitda": 158.3,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ]
 }

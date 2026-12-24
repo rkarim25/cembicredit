@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "slsp_slovakia",
-    "name": "Slovenská sporiteľňa, a.s.",
+    "name": "Slovensk\u00e1 sporite\u013e\u0148a, a.s.",
     "ticker": "SLSP",
     "country": "Slovakia",
     "region": "CEE",
@@ -19,7 +19,7 @@
     "last_updated": "2026-12-23",
     "model_type": "bank",
     "financials_currency": "EUR",
-    "provenance": "Built 23-Dec-26 from Slovenská sporiteľňa Audited FY24-FY25 Annual Reports, Reviewed H1 2026 Interim FS & Unaudited 9M 2026 Results (EUR m); quotes await [BBG].",
+    "provenance": "Built 23-Dec-26 from Slovensk\u00e1 sporite\u013e\u0148a Audited FY24-FY25 Annual Reports, Reviewed H1 2026 Interim FS & Unaudited 9M 2026 Results (EUR m); quotes await [BBG].",
     "net_leverage_2025a": null,
     "fcf_2025a": null
   },
@@ -28,7 +28,7 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "Slovenská sporiteľňa FY2025 Audited Consolidated Annual Report (Comparatives, EUR m)",
+      "source": "Slovensk\u00e1 sporite\u013e\u0148a FY2025 Audited Consolidated Annual Report (Comparatives, EUR m)",
       "assets": 26379.4,
       "loans": 18921.7,
       "deposits": 18734.7,
@@ -49,7 +49,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "EUR",
-      "source": "Slovenská sporiteľňa FY2025 Audited Consolidated Annual Report (EUR m)",
+      "source": "Slovensk\u00e1 sporite\u013e\u0148a FY2025 Audited Consolidated Annual Report (EUR m)",
       "assets": 27996.0,
       "loans": 20201.7,
       "deposits": 19684.1,
@@ -70,7 +70,7 @@
       "period": "H126",
       "is_audited": false,
       "currency": "EUR",
-      "source": "Slovenská sporiteľňa Interim Consolidated IFRS Financial Statements 30-Jun-26 (EUR m)",
+      "source": "Slovensk\u00e1 sporite\u013e\u0148a Interim Consolidated IFRS Financial Statements 30-Jun-26 (EUR m)",
       "assets": 27572.2,
       "loans": 20660.4,
       "deposits": 19782.6,
@@ -89,7 +89,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "EUR",
-      "source": "Slovenská sporiteľňa 9M 2026 Financial Results & Infographic (30-Sep-26, EUR m)",
+      "source": "Slovensk\u00e1 sporite\u013e\u0148a 9M 2026 Financial Results & Infographic (30-Sep-26, EUR m)",
       "assets": 28863.2,
       "loans": 21025.6,
       "deposits": 20636.3,
@@ -161,7 +161,7 @@
     "source": "SLSP 9M 2026 Financial Statements (EUR 5,056.0m debt securities issued converted at 1.08 EUR/USD) & H1 2026 Note 13 Covered/SP maturity schedule."
   },
   "covenant_analysis": {
-    "summary": "Supervised under ECB Single Supervisory Mechanism (SSM) via Erste Group & Národná banka Slovenska (NBS). Total CAR reached 21.33% at 30-Sep-26 (CET1 15.51% at H126) vs ~14.5% SREP Total Capital / ~10.2% CET1 requirements.",
+    "summary": "Supervised under ECB Single Supervisory Mechanism (SSM) via Erste Group & N\u00e1rodn\u00e1 banka Slovenska (NBS). Total CAR reached 21.33% at 30-Sep-26 (CET1 15.51% at H126) vs ~14.5% SREP Total Capital / ~10.2% CET1 requirements.",
     "covenants": [
       {
         "covenant": "Total Capital Ratio (CAR) & CET1",
@@ -195,7 +195,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Slovenská sporiteľňa (Slovakia's #1 bank with EUR 28.86bn assets, A2 Moody's) delivered strong 9M26 momentum: operating income EUR 753.0m, net profit EUR 299.3m, 17.06% ROE, and an exceptional 37.63% cost-to-income ratio. Total CAR climbed to 21.33% while FY25 NPLs held at just 2.10%, offsetting sovereign Slovakia fiscal pressures and slightly above-100% LDR funded cleanly in covered bonds."
+      "summary": "Slovensk\u00e1 sporite\u013e\u0148a (Slovakia's #1 bank with EUR 28.86bn assets, A2 Moody's) delivered strong 9M26 momentum: operating income EUR 753.0m, net profit EUR 299.3m, 17.06% ROE, and an exceptional 37.63% cost-to-income ratio. Total CAR climbed to 21.33% while FY25 NPLs held at just 2.10%, offsetting sovereign Slovakia fiscal pressures and slightly above-100% LDR funded cleanly in covered bonds."
     },
     "positives": [
       "Undisputed Slovak #1 retail/SME market leader (~20%+ share, EUR 20.64bn deposits) 100%-owned by Erste Group Bank AG (A1/A+).",
@@ -266,7 +266,7 @@
   "historical_notes": [
     {
       "date": "2026-12-23",
-      "title": "Initiation — Slovenská sporiteľňa, a.s. (SLSP)",
+      "title": "Initiation \u2014 Slovensk\u00e1 sporite\u013e\u0148a, a.s. (SLSP)",
       "source": "SLSP Audited FY24/FY25 AR, Reviewed H126 FS & Unaudited 9M26 Results (EUR m)",
       "status": "Active",
       "summary": "Initiated EUR bank model from primary filings: 9M26 assets EUR 28.86bn, loans EUR 21.03bn, deposits EUR 20.64bn, NPAT EUR 299.3m, ROE 17.06%, C/I 37.63%, CAR 21.33%; FY25 NPL 2.10%."
@@ -286,6 +286,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
       "price": null,
       "ytm": null,

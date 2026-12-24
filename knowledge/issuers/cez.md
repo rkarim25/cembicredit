@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/cez.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 23-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- CEZ 4.875% 2028: price 99.8, YTM 4.95%, spread 90bp (as of 2026-12-17).
+- CEZ 4.875% 2028: price 99.8, YTM 4.95%, spread 90bp (as of 2026-12-24).
 - Rating as recorded: A- / A3.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

@@ -16,35 +16,95 @@
     "model_file": "GreenSaif_Pipelines_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-8164-b998-f4b493457775",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/GreenSaif_Pipelines_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-24",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "USD",
-    "provenance": "GreenSaif Pipelines Bidco FY24/FY25 LSE Financial Statements + Fitch A+ / Moody's Aa2, read 07-Dec-26; quotes await [BBG]"
+    "provenance": "Upgraded 24-Dec-26 from GreenSaif Pipelines Bidco Audited FY24-FY25 IFRS FS (Deloitte), H1-26 Primary IFRS & Q2-26 Compliance Cert (USD m); quotes await [BBG].",
+    "fcf_2024a": 46.8,
+    "net_leverage_2024a": 15.72,
+    "fcf_2025a": 66.8,
+    "net_leverage_2025a": 14.66
   },
   "financials_multi_year": [
     {
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "GreenSaif Pipelines Bidco S.\u00e0 r.l. FY2024 Audited Financial Statements (LSE), read 07-Dec-26",
-      "revenue": 672.3,
-      "gross_debt": 12153.05,
+      "source": "GreenSaif Pipelines Bidco Audited IFRS FS FY2025 (2024 Comparative, Deloitte, USD m), read 24-Dec-26",
+      "revenue": 777.2,
+      "ebit": 765.4,
+      "ebitda": 765.4,
+      "calculated_ebitda": 765.4,
+      "reported_ebitda": 765.4,
+      "net_profit": -68.1,
+      "ocf": 765.6,
+      "cfo": 765.6,
+      "capex": 0.0,
+      "cash_interest": 718.8,
+      "tax_expense": 0.0,
+      "fcf": 46.8,
+      "cash": 119.9,
+      "gross_debt": 12153.1,
+      "net_debt": 12033.1,
+      "net_leverage": 15.72,
+      "assets": 16029.2,
+      "equity": 3539.2,
       "observations": {
-        "notes": "SPV holding 49% of Aramco Gas Pipelines Co (AGPC). FY24 FVTPL gain $672.3m; cash distributions received from AGPC $777.2m; financial liabilities $12,153.05m ($11,257.98m non-current + $895.07m current); retained earnings $1,991m."
-      },
-      "cash_interest": 718.8
+        "notes": "SPV holding 49% of Aramco Gas Pipelines Co (AGPC). Audited FY24: Cash distributions received from AGPC $777.2m (IFRS FVTPL net FV gain $672.3m) less admin/legal $11.8m = $765.4m CFADS proxy; Interest paid $718.8m; Amortised debt $12,153.1m ($11,258.0m non-current + $895.1m current), Cash $119.9m."
+      }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "GreenSaif Pipelines Bidco S.\u00e0 r.l. FY2025 Audited Financial Statements (LSE), read 07-Dec-26",
-      "revenue": 998.95,
-      "gross_debt": 12241.79,
+      "source": "GreenSaif Pipelines Bidco Audited IFRS FS FY2025 (Deloitte, 19-Jun-26, USD m), read 24-Dec-26",
+      "revenue": 828.6,
+      "ebit": 824.0,
+      "ebitda": 824.0,
+      "calculated_ebitda": 824.0,
+      "reported_ebitda": 824.0,
+      "net_profit": 324.1,
+      "ocf": 824.3,
+      "cfo": 824.3,
+      "capex": 0.0,
+      "cash_interest": 757.5,
+      "tax_expense": 0.0,
+      "fcf": 66.8,
+      "cash": 164.5,
+      "gross_debt": 12240.3,
+      "net_debt": 12075.9,
+      "net_leverage": 14.66,
+      "assets": 15703.0,
+      "equity": 3268.5,
       "observations": {
-        "notes": "FY25 FVTPL net gain $998.95m; retained earnings $2,315.15m; pro forma financial liabilities ~$12,241.79m ($11,347.88m non-current + $893.91m current) ahead of Apr-26 refinancing."
-      },
-      "cash_interest": 757.5
+        "notes": "Audited FY25: AGPC cash distributions $828.6m (+6.6% YoY; IFRS FVTPL net FV gain $999.0m) less admin/legal $4.6m = $824.0m CFADS proxy; Interest paid $757.5m; Amortised debt $12,240.3m ($11,371.3m NC + $869.1m C), Cash $164.5m; Share premium distributions $594.8m."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "GreenSaif Primary IFRS Statements 30-Jun-26 & Q2-26 Compliance Certificate (14-Oct-26, USD m), read 24-Dec-26",
+      "revenue": 442.8,
+      "ebit": 440.7,
+      "ebitda": 440.7,
+      "calculated_ebitda": 440.7,
+      "reported_ebitda": 440.7,
+      "net_profit": -144.2,
+      "ocf": 440.7,
+      "cfo": 440.7,
+      "capex": 0.0,
+      "cash_interest": 359.1,
+      "tax_expense": 0.0,
+      "fcf": 81.6,
+      "cash": 120.4,
+      "gross_debt": 12245.2,
+      "net_debt": 12124.8,
+      "assets": 15446.1,
+      "equity": 2994.6,
+      "observations": {
+        "notes": "H126 Interim: AGPC distribution received $442.8m (IFRS FVTPL FV gain $233.6m, finance costs $363.9m -> NPAT -$144.2m); Interest paid $359.1m; Trustee Cert Q2-26 LTM CFADS $855.7m vs Debt Service $691.5m = 1.24x Historic DSCR (Compliant); Amortised debt $12,245.2m, Cash $120.4m."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -77,11 +137,15 @@
     "thesis": "Quasi-sovereign-linked pipeline financing SPV holding 49% of Aramco Gas Pipelines Co (AGPC). Cash flow waterfall is insulated by a 20-year Usage Lease and Transportation, Operation & Maintenance Agreement (TOMA) with Saudi Aramco featuring Minimum Volume Commitments (MVC) and fixed tariffs, supporting Fitch A+ / Moody's Aa2 ratings."
   },
   "covenant_analysis": {
-    "debt_incurrence_net_leverage": "Project finance DSCR lock-up & distribution test waterfall governed by $11.5bn GMTN / TOMA trust deed.",
-    "interest_coverage_ratio": "Minimum DSCR distribution lock-up covenants ensuring senior debt service ahead of equity payouts.",
-    "change_of_control_put": "BlackRock / Hassana / consortium ownership & Aramco concession protections.",
-    "cross_default_threshold": "Standard project finance GMTN event-of-default & cross-default triggers.",
-    "data_quality": "Filings-Backed (GreenSaif LSE Financial Statements + Fitch A+ / Moody's Aa2)"
+    "summary": "Project finance DSCR lock-up & distribution test waterfall governed by $11.5bn GMTN / TOMA trust deed. Q2-26 LTM Historic DSCR = 1.24x ($855.7m CFADS / $691.5m Debt Service, Compliant).",
+    "covenants": [
+      {
+        "covenant": "4-Quarter Historic DSCR",
+        "limit": "Distribution Lock-Up >1.05x\u20131.10x",
+        "actual": "1.24x at 30-Jun-26 (CFADS $855.7m / DS $691.5m)",
+        "headroom": "Compliant; backed by 20-year Saudi Aramco TOMA MVC"
+      }
+    ]
   },
   "rcf_facility_liquidity": {
     "facility_name": "GreenSaif Debt Service Reserve Account (DSRA) & TOMA Cash Waterfall",
@@ -100,7 +164,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-24",
     "verdict": {
       "stance": "Overweight / High-Grade Aramco Pipeline Spread Pick-Up",
       "target_price": null,
@@ -125,10 +189,9 @@
       "ownership_governance": "Consortium led by BlackRock Real Assets and Hassana (51% of AGPC retained by Saudi Aramco)."
     },
     "recent_drivers": [
-      "Apr-26 Refinancing & Fitch A+ Affirmation: Pro forma debt aligned at ~$12.2bn across $11.5bn GMTN bonds, $1.5bn sukuk, and bank debt.",
-      "FY25 LSE Accounts: FVTPL net gain $998.95m, retained earnings $2,315.15m.",
-      "Aramco 20Y TOMA Floor: Tariff-protected 20-year Transportation, Operation & Maintenance Agreement with Saudi Aramco insulates cash flows from oil price swings.",
-      "Credit Ratings: Rated Aa2 (Moody's) / A+ (Fitch) on $12.24bn pro-forma senior secured debt & sukuk structure."
+      "H126 Primary IFRS & Q2-26 Compliance Cert (14-Oct-26): AGPC distributions $442.8m, interest paid $359.1m, LTM CFADS $855.7m vs Debt Service $691.5m = 1.24x Historic DSCR; Cash $120.4m, Debt $12,245.2m.",
+      "FY25 Audited IFRS FS (Deloitte, 19-Jun-26): AGPC distributions rose +6.6% YoY to $828.6m ($777.2m FY24), interest paid $757.5m, net profit $324.1m, gross debt $12,240.3m.",
+      "2026 Management Going Concern Review: Confirmed zero operational/financial disruption from 2026 Middle East hostilities on Aramco gas pipeline tariff collections."
     ],
     "catalysts": [
       {
@@ -164,6 +227,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Filings-Full Upgrade \u2014 Audited FY24-FY25 & H1-26 Primary IFRS + Q2-26 DSCR Cert",
+      "source": "GreenSaif Audited FY25 IFRS FS & Q2-26 Compliance Cert (USD m)",
+      "status": "Active",
+      "summary": "Upgraded from Excluded to Filings-Full: AGPC cash distributions $777.2m (FY24), $828.6m (FY25), $442.8m (H126); Q2-26 LTM DSCR 1.24x ($855.7m/$691.5m); Debt $12,245.2m, Cash $120.4m."
+    },
     {
       "date": "2026-12-07",
       "title": "Initial CEMBI/EMBI Coverage (2026-12-07)",
@@ -341,11 +411,33 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.72,
+      "ebitda": 765.4,
+      "fcf": 46.8,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-15",
     "period": "FY 2026 Audited",
     "source": "GreenSaif LSE Annual FS Cycle"
-  }
+  },
+  "annotations": [
+    {
+      "issuer_id": "greensaif",
+      "section": "Filings Upgrade & DSCR",
+      "date": "2026-12-24",
+      "source": "GreenSaif Audited FY25 FS & Q2-26 Cert",
+      "note": "Upgraded to Filings-Full: FY25 AGPC cash dist $828.6m, H126 $442.8m, LTM Q2-26 DSCR 1.24x, Debt $12,245.2m, Cash $120.4m."
+    }
+  ]
 }

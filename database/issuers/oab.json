@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "id": "oab",
+    "name": "Oman Arab Bank SAOG",
+    "ticker": "OAB",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "OAB $400m 6.750% Perpetual AT1 (XS3303713310, Jun-26, 1st call Jun-31)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Oman_Arab_Bank_Credit_Model.xlsx",
+    "notion_id": "4401d0ad-68c6-8138-833b-ced4cf530097",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Oman_Arab_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-24",
+    "model_type": "bank",
+    "financials_currency": "OMR",
+    "provenance": "Built 24-Dec-26 from Oman Arab Bank Audited Consolidated FS FY24-FY25, 1H26 Investor Presentation & Unaudited 9M 2026 Interim FS (OMR m); quotes await [BBG].",
+    "net_leverage_2025a": null,
+    "fcf_2025a": null
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Oman Arab Bank Audited Consolidated Financial Statements FY2025 (2024 Comparative, OMR m), read 24-Dec-26",
+      "assets": 4291.4,
+      "loans": 3490.9,
+      "deposits": 3571.7,
+      "nii": 99.5,
+      "revenue": 126.5,
+      "net_profit": 30.4,
+      "equity": 565.8,
+      "car_pct": 16.77,
+      "cet1_pct": 10.53,
+      "npl_pct": 5.63,
+      "ldr_pct": 97.7,
+      "cost_to_income_pct": 57.1,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY24: Assets OMR 4,291.4m, net loans OMR 3,490.9m, deposits OMR 3,571.7m, NII+Islamic OMR 99.5m, Total Income OMR 126.5m, NPAT OMR 30.4m; NPL OMR 209.9m / gross OMR 3,725.7m (5.63%), CET1 10.53%, Tier 1 16.17%, Total CAR 16.77%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "Oman Arab Bank Audited Consolidated Financial Statements FY2025 (OMR m), read 24-Dec-26",
+      "assets": 4587.0,
+      "loans": 3720.0,
+      "deposits": 3774.5,
+      "nii": 112.6,
+      "revenue": 139.0,
+      "net_profit": 34.4,
+      "equity": 641.2,
+      "car_pct": 18.02,
+      "cet1_pct": 12.12,
+      "npl_pct": 5.46,
+      "ldr_pct": 98.6,
+      "cost_to_income_pct": 54.1,
+      "observations": {
+        "notes": "Audited Consolidated IFRS FY25: Assets OMR 4,587.0m, net loans OMR 3,720.0m, deposits OMR 3,774.5m, NII+Islamic OMR 112.6m, Total Income OMR 139.0m, NPAT OMR 34.4m (+12.9% YoY); OMR 50m rights issue lifted CET1 to 12.12% & CAR to 18.02%; Stage 3 NPL OMR 216.1m / gross OMR 3,957.6m (5.46%)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "Oman Arab Bank 1H 2026 Investor Presentation (OMR m), read 24-Dec-26",
+      "assets": 4709.0,
+      "loans": 3855.0,
+      "deposits": 3812.0,
+      "nii": 57.0,
+      "revenue": 71.7,
+      "net_profit": 17.7,
+      "equity": 702.0,
+      "car_pct": 18.8,
+      "cet1_pct": 11.5,
+      "ldr_pct": 101.1,
+      "cost_to_income_pct": 53.8,
+      "roe_pct": 7.81,
+      "observations": {
+        "notes": "1H26 Consolidated: Assets OMR 4,709m, net loans OMR 3,855m, deposits OMR 3,812m, NII+Islamic OMR 57.0m, Total Income OMR 71.7m, NPAT OMR 17.7m (+21% YoY), CET1 11.5%, Tier 1 18.4%, CAR 18.8%, LCR 155%, NSFR 111%."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "Oman Arab Bank Condensed Consolidated Interim Financial Statements 30-Sep-26 (OMR m), read 24-Dec-26",
+      "assets": 4828.1,
+      "loans": 3874.5,
+      "deposits": 3933.6,
+      "nii": 88.1,
+      "revenue": 110.4,
+      "net_profit": 28.2,
+      "equity": 709.6,
+      "car_pct": 18.66,
+      "cet1_pct": 11.4,
+      "npl_pct": 5.37,
+      "ldr_pct": 98.5,
+      "cost_to_income_pct": 52.4,
+      "observations": {
+        "notes": "9M26 Consolidated Unaudited FS: Assets OMR 4,828.1m (+5.9% YoY), net loans OMR 3,874.5m, deposits OMR 3,933.6m, NII+Islamic OMR 88.1m, Total Income OMR 110.4m (+6.2% YoY), NPAT OMR 28.17m (+20.7% YoY, incl. Alizz Islamic OMR 9.33m); CET1 11.40%, Tier 1 18.25%, CAR 18.66%, NPL 5.37% (OMR 220.0m / OMR 4,095.9m; total ACL coverage 100.6%), LCR & NSFR well above CBO floors."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "OAB $400m 6.750% Perpetual Additional Tier 1 Bonds (XS3303713310)",
+      "tranche_name": "USD 400m 6.75% Perp AT1 (Issued Jun-26, 1st Call Jun-31)",
+      "instrument_type": "Additional Tier 1 (Perpetual)",
+      "currency": "USD",
+      "amount_issued_usd_m": 400.0,
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "6.750%",
+      "maturity": "2099-12-31",
+      "maturity_date": "2099-12-31",
+      "seniority": "Additional Tier 1 (Deeply Subordinated)",
+      "governing_law": "English Law",
+      "isin": "XS3303713310",
+      "observation": "Issued 02-Jun-26 (OMR 154m eq., LSE ISM) replacing $250m 7.625% AT1 called 04-Jun-26; 1st call 02-Jun-31."
+    },
+    {
+      "instrument": "OAB OMR 50m 7.00% Perp AT1 (Oct-23) + Alizz OMR 30m 6.50% Mudaraba AT1 Sukuk (Dec-24)",
+      "tranche_name": "Local OMR AT1 Bonds & Alizz Islamic AT1 Sukuk (OMR 80m eq.)",
+      "instrument_type": "Additional Tier 1 (Perpetual)",
+      "currency": "OMR",
+      "amount_issued_usd_m": 208.0,
+      "amount_outstanding_usd_m": 208.0,
+      "coupon": "6.50%–7.00%",
+      "maturity": "2099-12-31",
+      "maturity_date": "2099-12-31",
+      "seniority": "Additional Tier 1",
+      "governing_law": "Omani Law",
+      "observation": "OMR 50m private AT1 (1st call Oct-28) + subsidiary Alizz Islamic Bank OMR 30m dual-currency AT1 Sukuk (1st call Dec-29); OMR 10m mandatory convertible AT1 converted Oct-26."
+    },
+    {
+      "instrument": "Long-Term Unsecured USD Bank Borrowings (Borrowed Funds)",
+      "tranche_name": "Unsecured Syndicated/Bilateral USD Borrowed Funds",
+      "instrument_type": "Senior Unsecured Bank Debt",
+      "currency": "USD",
+      "amount_issued_usd_m": 145.0,
+      "amount_outstanding_usd_m": 145.0,
+      "coupon": "Floating USD",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Omani Law",
+      "observation": "OMR 55.8m at 30-Sep-26 (~$145m at 0.385 OMR/USD), slightly down from OMR 57.75m at YE25."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 275.0,
+    "2029": 78.0,
+    "2030_plus": 400.0,
+    "total_outstanding_usd_m": 753.0,
+    "source": "OAB 9M26 Note 11 & Note 13 ($400m AT1 1st call Jun-31, OMR 50m AT1 1st call Oct-28, Alizz OMR 30m AT1 1st call Dec-29, USD bank borrowings ~$145m)."
+  },
+  "covenant_analysis": {
+    "summary": "Regulated by Central Bank of Oman (CBO) requiring minimum 13.5% Total CAR. At 30-Sep-26, OAB held 18.66% CAR (+516bps buffer) and 11.40% CET1, LCR 155% (1H26), NSFR 111%.",
+    "covenants": [
+      {
+        "covenant": "CBO Minimum Total Capital Adequacy Ratio (CAR)",
+        "limit": ">= 13.50%",
+        "actual": "18.66% at 30-Sep-26 (CET1 11.40%, Tier 1 18.25%)",
+        "headroom": "+516bps above CBO minimum; bolstered by Jun-26 $400m AT1 & 2025 OMR 50m rights issue"
+      },
+      {
+        "covenant": "Asset Quality & Liquidity (NPL / LCR)",
+        "limit": ">= 100% LCR / NSFR",
+        "actual": "Stage 3 NPL 5.37% (100.6% total ACL cover); LCR 155% (1H26), NSFR 111%",
+        "headroom": "Comfortable liquidity; LDR moderated to 98.5% at 30-Sep-26"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "OMR 3.93bn Customer Deposits (58% CASA) + OMR 374.1m Cash/CBO + OMR 520m+ Investment Securities",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 971.7,
+    "total_liquidity_usd_m": 971.7,
+    "maturity_date": "2031-06-02",
+    "notes": "9M26 cash & cash equivalents OMR 374.1m (~$972m at 0.385 OMR/USD) plus OMR 520m+ investment portfolio; LCR 155% and NSFR 111%."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-24",
+    "verdict": {
+      "stance": "Neutral / Carry on Jun-26 $400m 6.75% AT1 (Sovereign-Supported Omani IG Franchise)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Oman Arab Bank (Baa3 Moody's, 49% Arab Bank Group / 31.7% Ominvest) delivered +20.7% YoY 9M26 net profit growth to OMR 28.2m with C/I improving to 52.4% and Stage 3 NPLs edging down to 5.37%. While CET1 at 11.40% is narrower than GCC peers (making Tier 1 reliant on 685bps of AT1), June-26's $400m 6.75% AT1 refi lifted CAR to 18.66% alongside Oman's rising sovereign profile (Fitch BBB- Positive Dec-26)."
+    },
+    "positives": [
+      "Strategic Omani banking franchise (OMR 4.83bn assets, 100%-owned Alizz Islamic Bank contributing 33% of 9M26 PAT) backed by Arab Bank Plc (49%) and Ominvest (31.65%).",
+      "Strengthened capitalization & sovereign tailwind: Total CAR 18.66% (9M26) following 2025 OMR 50m rights issue and Jun-26 $400m 6.75% AT1; Oman sovereign BBB- Positive (Fitch Dec-26).",
+      "Improving profitability & efficiency: 9M26 NPAT +20.7% YoY to OMR 28.2m, C/I down from 57.1% (FY24) to 52.4% (9M26), LCR 155%, LDR below 100% (98.5%)."
+    ],
+    "negatives": [
+      "Relatively modest CET1 ratio (11.40% at 30-Sep-26) and heavy AT1 stack (OMR 244m / 36.7% of Total Regulatory Capital) leaves narrow buffer before MDA/coupon triggers.",
+      "Elevated Stage 3 NPL ratio at 5.37% (OMR 220.0m, though down from 5.63% in FY24; specific Stage 3 coverage 60.9%, total ACL coverage 100.6%).",
+      "Sub-10% ROE (7.81% in 1H26) limits organic CET1 accumulation relative to Oman's Bank Muscat or Sohar International."
+    ],
+    "background": {
+      "business_overview": "Oman's established commercial & Islamic banking group (69 branches) combining conventional corporate/retail banking with wholly-owned Alizz Islamic Bank (acquired Jul-20).",
+      "asset_perimeter": "OMR 4.83bn consolidated assets (OMR 3.87bn net loans, OMR 3.93bn deposits, OMR 709.6m total equity incl. OMR 244m AT1 at 30-Sep-26).",
+      "ownership_governance": "MSX-listed (OAB); Arab Bank Plc (Jordan, 49.0%), Ominvest (31.65%), Oman Sovereign/Pension funds; supervised by Central Bank of Oman."
+    },
+    "recent_drivers": [
+      "9M26 Interim FS (30-Sep-26): Assets OMR 4,828.1m (+5.9% YoY), loans OMR 3,874.5m, deposits OMR 3,933.6m (+6.1% YoY), total income OMR 110.4m, NPAT OMR 28.17m (+20.7% YoY), CAR 18.66%, CET1 11.40%, NPL 5.37%.",
+      "Jun-26 AT1 Refinancing & Oct-26 Conversion: Issued $400m 6.75% Perp AT1 (XS3303713310, 1st call Jun-31) on 02-Jun-26 to redeem $250m 7.625% AT1 on 04-Jun-26; OMR 10m AT1 mandatorily converted Oct-26.",
+      "Sovereign Positive Outlook (04-Dec-26): Fitch revised Oman sovereign BBB- outlook to Positive, tightening Omani bank credit spreads."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "FY 2026 Audited Consolidated Financial Statements",
+        "impact": "Verifies Oct-26 OMR 10m mandatory AT1 conversion into CET1 (>11.7% pro forma), full-year ROE, and Stage 3 write-off trends."
+      },
+      {
+        "date": "2027-06-02",
+        "event": "Semi-Annual $400m 6.75% AT1 Coupon & Oman Rating Review",
+        "impact": "Tests Omani sovereign IG upgrade trajectory toward BBB / Baa2."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide pro-forma CET1 post the 09-Oct-26 OMR 10m mandatory convertible AT1 equity conversion and medium-term target above 12.5%.",
+        "focus_area": "Capital Quality",
+        "relevance": "CET1 headroom drives AT1 coupon safety."
+      },
+      {
+        "question": "Detail Stage 3 workout pipeline after Q3-26 write-offs (OMR 30.0m) trimmed NPLs to 5.37% from 5.63%.",
+        "focus_area": "Asset Quality",
+        "relevance": "Monitors path of credit cost (<60bps) and specific coverage."
+      },
+      {
+        "question": "Outline senior USD EMTN or sukuk plans versus relying on syndicated USD bank lines (OMR 55.8m) and deposits.",
+        "focus_area": "Wholesale Funding",
+        "relevance": "Assesses potential new Omani bank senior bond supply."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy, Efficiency & Profit Recovery",
+      "management_target": "Maintain CAR >17%, drive C/I toward 50%, expand Alizz Islamic contribution",
+      "current_runrate": "9M26 CAR 18.66%, C/I 52.4%, NPAT OMR 28.2m (+20.7% YoY), Alizz PAT OMR 9.33m",
+      "tracking_status": "On Track",
+      "variance_analysis": "Jun-26 $400m AT1 refi and lower cost of risk pushed 9M26 profit growth above 20% YoY.",
+      "last_guided_source": "OAB 9M 2026 Interim FS & 1H26 Presentation",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-28",
+    "period": "FY 2026 Audited Consolidated Statements",
+    "source": "Oman Arab Bank MSX Annual Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Initiation — Oman Arab Bank SAOG (OAB)",
+      "source": "OAB Audited FY24-FY25 FS, 1H26 Pres & Unaudited 9M26 FS (OMR m)",
+      "status": "Active",
+      "summary": "Initiated OMR bank model: 9M26 assets OMR 4,828.1m, loans OMR 3,874.5m, deposits OMR 3,933.6m, NPAT OMR 28.2m (+20.7%), CAR 18.66%, CET1 11.40%, NPL 5.37%; Jun-26 $400m 6.75% AT1 XS3303713310."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "oab",
+      "section": "Financials & Capital",
+      "date": "2026-12-24",
+      "source": "OAB FY25 Audited FS & 9M26 Interim FS",
+      "note": "9M26 assets OMR 4,828.1m, loans OMR 3,874.5m, deposits OMR 3,933.6m, NPAT OMR 28.2m, CAR 18.66%, CET1 11.40%, NPL 5.37%; Jun-26 $400m 6.75% AT1 XS3303713310."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

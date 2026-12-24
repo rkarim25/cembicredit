@@ -71,16 +71,16 @@
       "asof": "15-Jul-26"
     },
     "eurobonds_outstanding_usd_bn": {
-      "value": 0.88,
-      "period": "18-Dec-26 ($880m 6.15% amortising notes due 15-Jul-29 after 98.46% exchange settlement)",
-      "source": "Ethiopia MoF / Fitch / S&P / Moody's (16–18 Dec-26)",
-      "asof": "18-Dec-26"
+      "value": 0.898,
+      "period": "18-Dec-26 ($897.54m final new 6.15% amortising notes due 15-Jul-29 post-98.46% exchange; $880m base haircut equiv.)",
+      "source": "Ethiopia MoFED / Capital Ethiopia / Fitch (18–23 Dec-26)",
+      "asof": "23-Dec-26"
     },
     "next_eurobond_maturity": {
       "value": "15-Jul-29",
-      "note": "15-Jul-29, USD 880m new 6.15% amortising notes settled 18-Dec-26 (98.46% bondholder vote; $880 per $1,000 + missed-coupon cash + new-money warrants).",
-      "source": "Ethiopia MoF (14–18 Dec-26)",
-      "asof": "18-Dec-26"
+      "note": "15-Jul-29, $897.54m final settled new 6.15% amortising notes (98.46% / $984.58m participation; settled 18-Dec-26 per MoFED 22–23 Dec announcement).",
+      "source": "Ethiopia MoFED (22–23 Dec-26)",
+      "asof": "23-Dec-26"
     },
     "current_account_4q_usd_bn": {
       "value": -3.79,

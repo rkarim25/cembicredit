@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "id": "galaxy_pipeline",
+    "name": "Galaxy Pipeline Assets BidCo Limited",
+    "ticker": "GALAXY",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "GALAXY 2.625% Mar 2036 ($1.55bn, XS2249741245) & 2.940% Sep 2040 ($1.88bn, XS2300197030)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Galaxy_Pipeline_Credit_Model.xlsx",
+    "notion_id": "4401d0ad-68c6-8196-a509-da57da1289d0",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Galaxy_Pipeline_Credit_Model.xlsx",
+    "last_updated": "2026-12-24",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 24-Dec-26 from Galaxy Pipeline Assets BidCo Audited FY24-FY25 Financial Statements, Audited Q4-25 Update & Q3-26 Quarterly Update (USD m); quotes await [BBG].",
+    "fcf_2025a": 637.9,
+    "net_leverage_2025a": 7.51
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Galaxy Pipeline Assets BidCo FY2025 Audited FS (2024 Comparative) & Q4-25 Audited Update (USD m), read 24-Dec-26",
+      "revenue": 816.7,
+      "ebit": 814.3,
+      "ebitda": 814.3,
+      "calculated_ebitda": 814.3,
+      "reported_ebitda": 814.3,
+      "net_profit": 303.0,
+      "ocf": 817.8,
+      "cfo": 817.8,
+      "capex": 0.0,
+      "cash_interest": 186.5,
+      "tax_expense": 0.0,
+      "fcf": 631.3,
+      "cash": 203.0,
+      "gross_debt": 6717.2,
+      "net_debt": 6514.2,
+      "net_leverage": 8.0,
+      "assets": 7757.8,
+      "equity": 994.2,
+      "observations": {
+        "notes": "SPV holding 47.7% of ADNOC Gas Pipeline Assets LLC (AssetCo). AssetCo distributions received $816.7m ($612.5m MVC + $204.2m Non-MVC; IFRS equity-method share of profit $490.0m) less SPV admin $2.4m = CFADS proxy $814.3m; SPV OCF $1.1m + AssetCo dividends $816.7m = $817.8m pre-interest CF; Interest paid $186.5m, Bond principal repaid $384.6m; Amortised debt $6,717.2m, Cash $203.0m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Galaxy Pipeline Assets BidCo FY2025 Audited FS (24-Jun-26) & Q4-25 Audited Update (USD m), read 24-Dec-26",
+      "revenue": 818.8,
+      "ebit": 816.4,
+      "ebitda": 816.4,
+      "calculated_ebitda": 816.4,
+      "reported_ebitda": 816.4,
+      "net_profit": 526.1,
+      "ocf": 819.0,
+      "cfo": 819.0,
+      "capex": 0.0,
+      "cash_interest": 178.5,
+      "tax_expense": 0.0,
+      "fcf": 640.5,
+      "cash": 208.0,
+      "gross_debt": 6337.0,
+      "net_debt": 6129.0,
+      "net_leverage": 7.51,
+      "assets": 7648.8,
+      "equity": 1268.0,
+      "observations": {
+        "notes": "Audited FY25: AssetCo distributions received $818.8m ($614.1m MVC + $204.8m Non-MVC; 2025 gas volumes +9% above BSF and +46% above MVC; IFRS equity-method share of profit $704.9m) less SPV admin $2.4m = $816.4m CFADS proxy; Interest paid $178.5m, Bond principal amortised $383.2m, Equity dividends $252.3m; Amortised debt $6,337.0m ($6,355m face across Series A-E), Cash $208.0m."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Galaxy Pipeline Assets BidCo Q3 2026 Quarterly Update (30-Sep-26, USD m), read 24-Dec-26",
+      "revenue": 192.9,
+      "assets": 7250.0,
+      "gross_debt": 5960.0,
+      "equity": 1300.0,
+      "observations": {
+        "notes": "Q3-26 Unaudited Update: Cash received from AssetCo $192.9m (reflecting Q2-26 volumes); Semi-annual bond service paid $264.7m (interest + amortisation, $127.7m from Pre-Funding Ledger); 12M Backward DSCR 1.45x (Compliant); Unaudited BS at 30-Sep-26: Assets $7.25bn, Liabilities $5.96bn, Equity $1.30bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Galaxy Series A 1.750% Senior Secured Amortising Notes due Sep 2027 (XS2249740601)",
+      "tranche_name": "Series A 1.750% Sep-27 ($351m YE25)",
+      "instrument_type": "Senior Secured Amortising Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 1100.0,
+      "amount_outstanding_usd_m": 351.0,
+      "coupon": "1.750%",
+      "maturity": "2027-09-30",
+      "maturity_date": "2027-09-30",
+      "seniority": "Senior Secured",
+      "governing_law": "English Law",
+      "isin": "XS2249740601",
+      "observation": "Amortising down rapidly ($351m face at 31-Dec-25 vs $1,100m initial)."
+    },
+    {
+      "instrument": "Galaxy Series D 2.160% Mar-34 ($1,224m) & Series B 2.625% Mar-36 ($1,550m)",
+      "tranche_name": "Series D Mar-34 (XS2300185613) & Series B Mar-36 (XS2249741245)",
+      "instrument_type": "Senior Secured Amortising Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 3300.0,
+      "amount_outstanding_usd_m": 2774.0,
+      "coupon": "2.160% / 2.625%",
+      "maturity": "2036-03-31",
+      "maturity_date": "2036-03-31",
+      "seniority": "Senior Secured",
+      "governing_law": "English Law",
+      "isin": "XS2249741245",
+      "observation": "Series D $1,224m outst. (144A US36321PAD24) + Series B $1,550m outst. (144A US36321PAB67)."
+    },
+    {
+      "instrument": "Galaxy Series E 2.940% Sep-40 ($1,880m) & Series C 3.250% Sep-40 ($1,350m)",
+      "tranche_name": "Series E (XS2300197030) & Series C (XS2249741674) Sep-40",
+      "instrument_type": "Senior Secured Amortising Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 3520.0,
+      "amount_outstanding_usd_m": 3230.0,
+      "coupon": "2.940% / 3.250%",
+      "maturity": "2040-09-30",
+      "maturity_date": "2040-09-30",
+      "seniority": "Senior Secured",
+      "governing_law": "English Law",
+      "isin": "XS2300197030",
+      "observation": "Long-dated amortising tranches; plus $287m Super-Senior DSRF renewed Oct-25 through Oct-30."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 380.8,
+    "2027": 400.0,
+    "2028": 400.0,
+    "2029": 400.0,
+    "2030_plus": 4774.2,
+    "total_outstanding_usd_m": 6355.0,
+    "source": "Galaxy Q4-25 Audited Update & FY25 FS Note 12 (current amortisation $380.8m in 2026; sculpted semi-annual amortisation across Series A-E totaling $6,355m face at 31-Dec-25)."
+  },
+  "covenant_analysis": {
+    "summary": "Project finance Bond Trust Deed with quarterly pre-funding ledger, $287m Super-Senior DSRF (renewed to Oct-30), and 12-month backward DSCR distribution lock-up. Q3-26 DSCR = 1.45x (Compliant).",
+    "covenants": [
+      {
+        "covenant": "12-Month Backward Looking DSCR",
+        "limit": "Distribution Lock-Up >1.05x–1.10x / Default >1.00x",
+        "actual": "1.45x at 30-Sep-26 (Q3-26 Update)",
+        "headroom": "46% actual gas volume cushion above MVC in FY25"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$287m Super-Senior Debt Service Reserve Facility (Oct-30) + $208.0m Cash",
+    "total_committed_capacity_usd_m": 287.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 287.0,
+    "cash_and_equivalents_usd_m": 208.0,
+    "total_liquidity_usd_m": 495.0,
+    "maturity_date": "2030-10-31",
+    "notes": "Super-Senior DSRF renewed & downsized to $287m on 31-Oct-25 with rolling 5-year commitment; cash $208.0m at YE25."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": null,
+    "restructuring_framework": "Jersey / English Law ADNOC Gas Pipeline Project Concession Waterfall",
+    "thesis": "Aa2/AA senior secured SPV holding 47.7% of ADNOC Gas Pipeline Assets LLC backed by 20-year ship-or-pay MVC tariff cash flows from ADNOC (Aa2/AA) with zero opex/capex exposure and continuous semi-annual bond amortisation ($383m/yr)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-24",
+    "verdict": {
+      "stance": "Overweight / High-Grade ADNOC Infrastructure Spread Pick-Up (Aa2/AA)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Galaxy Pipeline Assets BidCo (Aa2 Moody's / AA Fitch) offers rare AA-rated spread pick-up over direct Abu Dhabi sovereign/ADNOC debt, backed by 47.7% of ADNOC Gas Pipeline Assets and 20-year Minimum Volume Commitments. FY25 volumes ran 46% above MVC ($818.8m distributions, 1.45x Q3-26 DSCR), steadily amortising debt down from $6.72bn (YE24) to $6.34bn (YE25) and ~$5.96bn total liabilities at Sep-26."
+    },
+    "positives": [
+      "Aa2/AA quasi-sovereign credit underpinned by ADNOC take-or-pay MVC tariffs (FY25 MVC $614.1m alone covers ~$562m annual interest + principal amortisation).",
+      "Automatic deleveraging via sculpted semi-annual principal amortisation ($383.2m repaid in FY25; liabilities down to $5.96bn by Q3-26) and zero SPV capex.",
+      "Robust 1.45x backward DSCR (Q3-26), $287m Super-Senior DSRF renewed through Oct-30, and pre-funding ledger mechanics."
+    ],
+    "negatives": [
+      "No direct ADNOC guarantee; bondholders rely on quarterly AssetCo dividends and contractual TOMA/PUOA payments.",
+      "Long-duration 2034–2040 tranches carry high US Treasury sensitivity and regional Strait of Hormuz geopolitical beta.",
+      "Dividend recapitalisation / full excess cash sweep to consortium equity ($252.3m dividends paid in FY25) keeps DSCR around ~1.4x–1.45x rather than building excess cash."
+    ],
+    "background": {
+      "business_overview": "Jersey-incorporated financing SPV holding a 47.7% stake in ADNOC Gas Pipeline Assets LLC (AssetCo), owning 20-year usage rights over 38 ADNOC gas pipelines across the UAE.",
+      "asset_perimeter": "47.7% AssetCo stake ($7.44bn carrying value at YE25), $208m cash, $287m DSRF; zero operating employees or capex.",
+      "ownership_governance": "Owned by institutional infrastructure consortium (GIP, Brookfield, GIC, NH, Ontario Teachers', Snam) alongside ADNOC (52.3% AssetCo)."
+    },
+    "recent_drivers": [
+      "Q3-26 Quarterly Update (30-Sep-26): Received $192.9m AssetCo cash, paid $264.7m bond debt service, maintained 1.45x 12M DSCR; assets $7.25bn vs liabilities $5.96bn.",
+      "FY25 Audited FS & Q4-25 Update: AssetCo dividends $818.8m ($614.1m MVC + $204.8m Non-MVC), volumes +9% above BSF / +46% above MVC; debt amortised -$383.2m to $6,337.0m.",
+      "DSRF Renewal (Oct-25): Renewed and downsized Super-Senior DSRF to $287m through Oct-2030 matching amortised debt scale."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-31",
+        "event": "Q4 2026 Quarterly Cash Flow & DSCR Update",
+        "impact": "Confirms full-year 2026 ADNOC gas pipeline volumes and debt amortisation progress."
+      },
+      {
+        "date": "2027-09-30",
+        "event": "Series A 1.750% Bonds Final Maturity ($351m YE25)",
+        "impact": "Full scheduled retirement of Series A tranche without refinancing risk."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Assess whether any UAE regional energy infrastructure or Strait of Hormuz disruptions in 2026 affected domestic gas pipeline throughput or Non-MVC distributions.",
+        "focus_area": "Geopolitical & Volume Resilience",
+        "relevance": "Verifies Non-MVC buffer above MVC floor."
+      },
+      {
+        "question": "Confirm projected 2027 debt service profile as Series A reaches final maturity on 30-Sep-27.",
+        "focus_area": "Amortisation Schedule",
+        "relevance": "Tracks step-down in post-2027 debt service."
+      },
+      {
+        "question": "Clarify pre-funding ledger cash balance and DSRF utilization outlook through 2027.",
+        "focus_area": "Liquidity Buffers",
+        "relevance": "Monitors quarterly coupon & principal pre-funding cushion."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Sculpted Bond Amortisation & DSCR Compliance",
+      "management_target": "Full AssetCo MVC coverage of semi-annual debt service & DSCR >1.20x",
+      "current_runrate": "Q3-26 12M DSCR 1.45x; FY25 AssetCo dividends $818.8m vs $561.7m debt service",
+      "tracking_status": "On Track",
+      "variance_analysis": "Volumes tracking +46% above MVC floor; zero refinancing dependency.",
+      "last_guided_source": "Galaxy Q3 2026 Quarterly Update & FY25 Audited FS",
+      "last_verified_period": "Q326"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-01-31",
+    "period": "Q4 2026 Unaudited Quarterly Update",
+    "source": "Galaxy Pipeline Assets Quarterly Reporting Schedule"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Initiation — Galaxy Pipeline Assets BidCo Limited (GALAXY)",
+      "source": "Galaxy FY24-FY25 Audited FS & Q3-26 Quarterly Update (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD project-bond model: FY25 AssetCo dividends $818.8m, interest paid $178.5m, principal amortised $383.2m, amortised debt $6,337.0m (Q3-26 liabilities $5.96bn, DSCR 1.45x), Aa2/AA."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "galaxy_pipeline",
+      "section": "Financials & DSCR",
+      "date": "2026-12-24",
+      "source": "Galaxy FY25 Audited FS & Q3-26 Update",
+      "note": "FY25 AssetCo dividends $818.8m, debt $6,337.0m, cash $208.0m; Q3-26 12M DSCR 1.45x, liabilities $5.96bn; Aa2 Moody's / AA Fitch."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.0,
+      "ebitda": 814.3,
+      "fcf": 631.3,
+      "guidance_status": "On Track"
+    }
+  ]
+}

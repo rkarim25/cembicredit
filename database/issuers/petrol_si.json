@@ -199,13 +199,13 @@
     },
     "positives": [
       "Dominant market share in Slovenian (~60%) and strong Croatian retail fuel distribution (~590 service stations) plus energy solutions/electricity diversification.",
-      "Consistent IG financial discipline: net leverage held inside 1.26x–1.70x (FY24 1.39x, FY25 1.26x, 9M26 1.70x) with >EUR 100m annual FCF in FY24–FY25.",
+      "Consistent IG financial discipline: net leverage held inside 1.26x\u20131.70x (FY24 1.39x, FY25 1.26x, 9M26 1.70x) with >EUR 100m annual FCF in FY24\u2013FY25.",
       "~31% Republic of Slovenia / SDH / KAD ownership anchoring institutional bank funding access and S&P BBB- rating."
     ],
     "negatives": [
       "Slovenian retail fuel margin regulation caps gross profit per liter on motor fuels and creates periodic disputes/margin compression (9M26 EBITDA down to EUR 224.7m vs EUR 252m plan pace).",
       "Working capital volatility from crude/refined product price swings turned 9M26 FCF slightly negative (-EUR 1.6m vs +EUR 108.0m in FY25).",
-      "Thin legacy public bond liquidity (only EUR 11m PET4 Feb-27 FRN) until management potentially taps EUR Eurobond market for 2027–2030 transition capex."
+      "Thin legacy public bond liquidity (only EUR 11m PET4 Feb-27 FRN) until management potentially taps EUR Eurobond market for 2027\u20132030 transition capex."
     ],
     "background": {
       "business_overview": "Slovenia's largest downstream energy, fuel retail, and utility solutions group operating 590+ service stations across Slovenia, Croatia, and SEE alongside electricity/gas trading.",
@@ -231,9 +231,9 @@
     ],
     "management_questions": [
       {
-        "question": "Quantify the FY26–2027 Slovenian fuel price regulation EBITDA impact and compensation claims status.",
+        "question": "Quantify the FY26\u20132027 Slovenian fuel price regulation EBITDA impact and compensation claims status.",
         "focus_area": "Regulatory Risk",
-        "relevance": "Primary swing factor in Petrol's 4.2%–5.3% EBITDA margin."
+        "relevance": "Primary swing factor in Petrol's 4.2%\u20135.3% EBITDA margin."
       },
       {
         "question": "Explain the 9M26 jump in net debt to EUR 522.2m (1.70x) and Q4 working capital reversal expectations.",
@@ -266,7 +266,7 @@
   "historical_notes": [
     {
       "date": "2026-12-23",
-      "title": "Initiation — Petrol d.d., Ljubljana",
+      "title": "Initiation \u2014 Petrol d.d., Ljubljana",
       "source": "Petrol Audited FY25 AR & Unaudited 9M26 Report (EUR m)",
       "status": "Active",
       "summary": "Initiated EUR corp model: 9M26 rev EUR 5,331.1m, EBITDA EUR 224.7m, FCF -EUR 1.6m, Net Debt EUR 522.2m (1.70x); FY25 EBITDA EUR 326.6m, FCF EUR 108.0m (1.26x)."
@@ -286,6 +286,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "BBB- Stable/Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.39,
+      "ebitda": 308.0,
+      "fcf": 136.3,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "BBB- Stable/Positive (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Borouge_Group_International_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81fc-bf3c-d55234c028a1",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Borouge_Group_International_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-24",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Borouge Group International Q326 Filing & Fitch/S&P Nov-26 Rating Reports, read 28-Nov-26"
@@ -58,7 +58,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "Borouge plc / Borouge Group International (BGI) Q3 & 9M 2026 ADX Filings, read 12-Dec-26",
+      "source": "Borouge plc 9M 2026 ADX Release (USD m), deepened 24-Dec-26",
       "revenue": 4025.0,
       "ebitda": 1023.0,
       "calculated_ebitda": 1023.0,
@@ -67,8 +67,9 @@
       "fcf": 1200.0,
       "gross_debt": 17200.0,
       "observations": {
-        "notes": "9M26 Borouge plc standalone rev $4,025m & EBITDA $1,023m; merged Borouge Group International (post-Mar-26 Borealis/NOVA deal) carries ~$17.2bn gross debt (~3.9x agency YE26E) and ~$2.7bn pro-forma EBITDA."
-      }
+        "notes": "9M26 Borouge plc standalone rev $4,025m & EBITDA $1,023m; merged Borouge Group International (post-Mar-26 Borealis/NOVA deal) carries ~$17.2bn gross debt (~3.9x agency YE26E) and ~$2.7bn pro-forma EBITDA. | 9M26 Net Profit $455m; Q3-26 Adj. Op FCF $244m (88% cash conversion)."
+      },
+      "net_profit": 455.0
     }
   ],
   "capital_structure_tranches": [
@@ -209,6 +210,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Peer Deepening \u2014 9M26 ADX Net Profit & Q3 Cash Conversion",
+      "source": "Borouge plc 9M 2026 ADX Release (USD m)",
+      "status": "Active",
+      "summary": "Deepened 9M26 Net Profit $455m and Q3-26 Adj. Operating FCF $244m (88% conversion)."
+    },
     {
       "date": "2026-11-28",
       "title": "Initiation \u2014 Nov-26 Fitch A- GMTN Rating & 9M26 Proforma Results",
@@ -455,6 +463,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.23,
+      "ebitda": 2200.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

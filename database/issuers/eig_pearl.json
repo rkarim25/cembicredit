@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "id": "eig_pearl",
+    "name": "EIG Pearl Holdings S.à r.l.",
+    "ticker": "EIGPRL",
+    "country": "Saudi Arabia",
+    "region": "GCC",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+    "tier": "IG",
+    "benchmark_bond": "EIGPRL 3.545% Aug 2036 (XS2400630005) & 4.387% Nov 2046 (XS2400630187)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "EIG_Pearl_Holdings_Credit_Model.xlsx",
+    "notion_id": "4401d0ad-68c6-81a0-903a-dbb3fa7f62a3",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EIG_Pearl_Holdings_Credit_Model.xlsx",
+    "last_updated": "2026-12-24",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 24-Dec-26 from EIG Pearl Holdings Audited FY24-FY25 FS, H1-26 Unaudited FS & Trustee Compliance Certificates (USD m); quotes await [BBG].",
+    "fcf_2025a": 145.8,
+    "net_leverage_2025a": 16.63
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "EIG Pearl Holdings FY2024 Audited IFRS FS & Q4-24 Compliance Certificate (USD m), read 24-Dec-26",
+      "revenue": 691.7,
+      "ebit": 690.6,
+      "ebitda": 690.6,
+      "calculated_ebitda": 690.6,
+      "reported_ebitda": 690.6,
+      "net_profit": -391.5,
+      "ocf": 690.6,
+      "cfo": 690.6,
+      "capex": 0.0,
+      "cash_interest": 467.9,
+      "tax_expense": 0.0,
+      "fcf": 222.7,
+      "cash": 197.5,
+      "gross_debt": 11118.9,
+      "net_debt": 10921.4,
+      "net_leverage": 15.81,
+      "assets": 13057.2,
+      "equity": 1682.8,
+      "observations": {
+        "notes": "SPV holding 49% of Aramco Oil Pipelines Co (AOPC). FY24 Audited: Associate distributions $691.7m less admin $1.1m = $690.6m CFADS proxy (Trustee Cert CFADS $689.2m vs Debt Service $491.1m = 1.40x DSCR); Finance costs net $467.9m; FVTPL valuation change -$614.2m drove IFRS net loss -$391.5m; Amortised debt $11,118.9m, Cash $197.5m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "EIG Pearl Holdings H1-26 FS (2025 Comparative), FY25 Audited FS & FY25 Compliance Certificate (USD m), read 24-Dec-26",
+      "revenue": 656.4,
+      "ebit": 655.2,
+      "ebitda": 655.2,
+      "calculated_ebitda": 655.2,
+      "reported_ebitda": 655.2,
+      "net_profit": 340.9,
+      "ocf": 655.2,
+      "cfo": 655.2,
+      "capex": 0.0,
+      "cash_interest": 509.4,
+      "tax_expense": 0.0,
+      "fcf": 145.8,
+      "cash": 144.3,
+      "gross_debt": 11039.4,
+      "net_debt": 10895.1,
+      "net_leverage": 16.63,
+      "assets": 13332.0,
+      "equity": 2003.6,
+      "observations": {
+        "notes": "FY25 Audited: Associate dividend income $656.4m less admin $1.2m = $655.2m (Trustee Cert FY25 CFADS $654.6m vs Debt Service $531.8m = 1.23x DSCR); Finance costs $509.4m, FVTPL gain +$195.1m -> NPAT $340.9m; Amortised debt $11,039.4m, Cash $144.3m."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "EIG Pearl Holdings H1 2026 Unaudited FS & Q2-26 Compliance Certificate (USD m), read 24-Dec-26",
+      "revenue": 373.1,
+      "ebit": 371.7,
+      "ebitda": 371.7,
+      "calculated_ebitda": 371.7,
+      "reported_ebitda": 371.7,
+      "net_profit": -83.1,
+      "ocf": 371.7,
+      "cfo": 371.7,
+      "capex": 0.0,
+      "cash_interest": 253.1,
+      "tax_expense": 0.0,
+      "fcf": 118.6,
+      "cash": 156.4,
+      "gross_debt": 11038.4,
+      "net_debt": 10882.0,
+      "assets": 13148.1,
+      "equity": 1857.0,
+      "observations": {
+        "notes": "H126 Interim: Dividend income $373.1m less admin $1.4m = $371.7m; Finance costs $253.1m; FVTPL non-cash loss -$201.7m -> Net loss -$83.1m. Trustee Cert Q2-26 LTM CFADS $683.8m vs Debt Service $550.8m = 1.24x Historic DSCR. Amortised debt $11,038.4m, Cash $156.4m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "EIG Pearl 3.545% Senior Secured Amortising Notes due Aug 2036 (XS2400630005 / US28249NAA90)",
+      "tranche_name": "3.545% Senior Secured Notes due Aug 2036",
+      "instrument_type": "Senior Secured Amortising Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 1250.0,
+      "amount_outstanding_usd_m": 1250.0,
+      "coupon": "3.545%",
+      "maturity": "2036-08-31",
+      "maturity_date": "2036-08-31",
+      "seniority": "Senior Secured",
+      "governing_law": "English / NY / Luxembourg Law",
+      "isin": "XS2400630005",
+      "observation": "Reg S XS2400630005 / 144A US28249NAA90; pari passu with 2046 notes and secured bank facilities."
+    },
+    {
+      "instrument": "EIG Pearl 4.387% Senior Secured Amortising Notes due Nov 2046 (XS2400630187 / US28249NAB73)",
+      "tranche_name": "4.387% Senior Secured Notes due Nov 2046",
+      "instrument_type": "Senior Secured Amortising Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 1250.0,
+      "amount_outstanding_usd_m": 1250.0,
+      "coupon": "4.387%",
+      "maturity": "2046-11-30",
+      "maturity_date": "2046-11-30",
+      "seniority": "Senior Secured",
+      "governing_law": "English / NY / Luxembourg Law",
+      "isin": "XS2400630187",
+      "observation": "Long-dated amortising notes (Reg S XS2400630187 / 144A US28249NAB73); plus ~$8.54bn senior secured bank/refinancing facilities totaling $11.04bn amortised debt."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 150.0,
+    "2027": 200.0,
+    "2028": 250.0,
+    "2029": 300.0,
+    "2030_plus": 10138.4,
+    "total_outstanding_usd_m": 11038.4,
+    "source": "EIG Pearl H1-26 Unaudited FS ($11,038.4m non-current financial liabilities at amortised cost) & Compliance Cert ($550.8m LTM Debt Service)."
+  },
+  "covenant_analysis": {
+    "summary": "Project-finance Bond Trust Deed governed by Historic DSCR distribution lock-up tests. Q2-26 LTM Historic DSCR = 1.24x (CFADS $683.8m / Debt Service $550.8m), up from 1.23x at FY25.",
+    "covenants": [
+      {
+        "covenant": "4-Quarter Historic DSCR",
+        "limit": "Distribution Lock-Up ~1.05x–1.10x",
+        "actual": "1.24x at 30-Jun-26 (CFADS $683.8m / DS $550.8m); 1.23x at FY25",
+        "headroom": "Compliant; 25-year Aramco Oil Pipelines TOMA MVC protection"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Project DSRA & Unrestricted Cash ($156.4m at 30-Jun-26)",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 156.4,
+    "total_liquidity_usd_m": 156.4,
+    "maturity_date": "2046-11-30",
+    "notes": "Cash $156.4m at 30-Jun-26 plus $1.79bn derivative swap asset value hedging floating bank exposure."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": null,
+    "restructuring_framework": "Luxembourg Bidco / Saudi Aramco 25-Year Oil Pipeline TOMA Concession",
+    "thesis": "A1/A+ senior secured SPV holding 49% of Aramco Oil Pipelines Company (AOPC), backed by 25-year Saudi Aramco Minimum Volume Commitments and fixed crude tariff payments supporting 1.23x–1.24x DSCR."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-24",
+    "verdict": {
+      "stance": "Overweight / High-Grade Aramco Oil Pipeline Spread Pick-Up (A1/A+)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "EIG Pearl Holdings (A1 Moody's / A+ Fitch) holds 49% of Aramco Oil Pipelines Co (AOPC) under a 25-year TOMA concession with Saudi Aramco. H126 dividend inflows rose to $373.1m (lifting LTM Q2-26 CFADS to $683.8m and DSCR to 1.24x from 1.23x at FY25), offering wider spread than direct Saudi Aramco / GreenSaif curves albeit with tighter ~1.24x DSCR and 2036/2046 duration."
+    },
+    "positives": [
+      "25-year Aramco TOMA MVC floor insulates crude pipeline tariff cash flows from oil price volatility.",
+      "Improving H126 cash flow trajectory: AOPC dividends $373.1m in H126 (57% of full-year 2025), lifting LTM DSCR from 1.23x to 1.24x.",
+      "Strong interest rate hedging ($1.79bn derivative asset at 30-Jun-26) and zero SPV capex obligations."
+    ],
+    "negatives": [
+      "Tighter DSCR cushion (1.23x–1.24x vs Galaxy 1.45x) and high leverage (~16.6x Debt/CFADS) require consistent Aramco crude throughput and bank debt refinancing discipline.",
+      "Structurally subordinated to Aramco direct debt with zero direct Aramco debt guarantee.",
+      "Long-dated 2036 and 2046 maturities exhibit high US Treasury duration sensitivity."
+    ],
+    "background": {
+      "business_overview": "Luxembourg Bidco SPV holding 49% of Aramco Oil Pipelines Company (AOPC) under a 25-year Usage Lease and TOMA with Saudi Aramco (51% owner/operator).",
+      "asset_perimeter": "$13.15bn total assets ($10.97bn FVTPL AOPC equity + $1.79bn swaps + $156.4m cash) against $11.04bn amortised debt at 30-Jun-26.",
+      "ownership_governance": "EIG-led international investor consortium (Mubadala, Silk Road Fund, Hassana, Samsung); Luxembourg S.à r.l."
+    },
+    "recent_drivers": [
+      "H126 Interim FS & Q2-26 Compliance Cert: Dividend income $373.1m, finance costs $253.1m, cash $156.4m, amortised debt $11,038.4m; LTM CFADS $683.8m / DS $550.8m = 1.24x DSCR.",
+      "FY25 Audited FS & Compliance Cert: Dividend income $656.4m, finance costs $509.4m, NPAT $340.9m, DSCR 1.23x (down from 1.40x in FY24 on higher scheduled debt service).",
+      "OPEC+ Crude Output Recovery: H126 AOPC dividend pace ($373.1m) points to annualized ~$740m+ CFADS recovery."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-15",
+        "event": "Q3 2026 Unaudited Financial Statements & Compliance Certificate",
+        "impact": "Verifies continued DSCR expansion above 1.24x as Saudi crude output normalizes."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY 2026 Audited Financial Statements & Bank Tranche Refinancing Watch",
+        "impact": "Confirms full-year 2026 CFADS and bank facility amortization/refinancing plans."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline refinancing plan and pricing appetite for remaining bank debt alongside the 2036/2046 bond stack.",
+        "focus_area": "Refinancing & Rate Hedging",
+        "relevance": "Determines potential new EIG Pearl USD bond supply."
+      },
+      {
+        "question": "Explain H126 dividend surge ($373.1m vs $656.4m FY25) between MVC vs Non-MVC Saudi crude volume tiers.",
+        "focus_area": "Cash Flow Drivers",
+        "relevance": "Assesses sustainability of 1.24x+ DSCR."
+      },
+      {
+        "question": "Confirm derivative hedge maturity profile ($1.79bn positive MTM) against underlying floating bank facilities.",
+        "focus_area": "Interest Coverage",
+        "relevance": "Monitors protection against higher-for-longer SOFR."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Historic DSCR & TOMA Cash Distribution Coverage",
+      "management_target": "Maintain Historic DSCR comfortably above lock-up thresholds (>1.20x)",
+      "current_runrate": "Q2-26 LTM DSCR 1.24x (CFADS $683.8m / DS $550.8m)",
+      "tracking_status": "On Track",
+      "variance_analysis": "H126 AOPC dividend pace ($373.1m) improved DSCR from 1.23x at YE25.",
+      "last_guided_source": "EIG Pearl Q2-26 Compliance Certificate (28-Sep-26)",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-01-15",
+    "period": "Q3 2026 Unaudited Financial Statements",
+    "source": "EIG Pearl Holdings Quarterly Reporting Schedule"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-24",
+      "title": "Initiation — EIG Pearl Holdings S.à r.l. (EIGPRL)",
+      "source": "EIG Pearl Audited FY24-FY25 FS, H1-26 FS & Compliance Certs (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD project-bond model: FY25 dividends $656.4m (DSCR 1.23x), H126 dividends $373.1m (LTM DSCR 1.24x), amortised debt $11,038.4m, cash $156.4m, A1/A+."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "eig_pearl",
+      "section": "Financials & DSCR",
+      "date": "2026-12-24",
+      "source": "EIG Pearl H1-26 FS & Q2-26 Compliance Cert",
+      "note": "H126 AOPC dividends $373.1m, LTM DSCR 1.24x ($683.8m/$550.8m), amortised debt $11,038.4m, cash $156.4m; A1 Moody's / A+ Fitch."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.81,
+      "ebitda": 690.6,
+      "fcf": 222.7,
+      "guidance_status": "On Track"
+    }
+  ]
+}

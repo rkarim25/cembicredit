@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "ratio_energies",
-    "name": "Ratio Energies – Limited Partnership",
+    "name": "Ratio Energies \u2013 Limited Partnership",
     "ticker": "RATI",
     "country": "Israel",
     "region": "Middle East",
@@ -215,7 +215,7 @@
     "recent_drivers": [
       "Q3/9M26 Reviewed IFRS FS (30-Sep-26): Net rev $228.3m, EBITDA $184.6m (80.9% margin), NPAT $114.9m, OCF $110.8m, capex $62.7m, FCF $48.1m, Net Debt $468.1m (1.90x ann.).",
       "FY25 Audited FS & Expansion Spend: Capex rose from $49.7m (FY24) to $88.4m (FY25) for third subsea pipeline commissioning while still generating $92.1m FCF.",
-      "Egypt Export & Phase 1B Momentum: Expanded Leviathan pipeline capacity supports higher 2026–2027 sales volumes alongside 15% peer comparison with NewMed & Tamar."
+      "Egypt Export & Phase 1B Momentum: Expanded Leviathan pipeline capacity supports higher 2026\u20132027 sales volumes alongside 15% peer comparison with NewMed & Tamar."
     ],
     "catalysts": [
       {
@@ -231,7 +231,7 @@
     ],
     "management_questions": [
       {
-        "question": "Update Ratio's 15% share of Leviathan Phase 1B capex over 2027–2029 and funding mix between FCF and new project debt.",
+        "question": "Update Ratio's 15% share of Leviathan Phase 1B capex over 2027\u20132029 and funding mix between FCF and new project debt.",
         "focus_area": "Capex & Leverage",
         "relevance": "Tests whether net leverage stays <2.0x during Phase 1B construction."
       },
@@ -266,7 +266,7 @@
   "historical_notes": [
     {
       "date": "2026-12-23",
-      "title": "Initiation — Ratio Energies – Limited Partnership",
+      "title": "Initiation \u2014 Ratio Energies \u2013 Limited Partnership",
       "source": "Ratio Energies Audited FY24/FY25 FS & Reviewed Q3/9M26 IFRS FS (USD m)",
       "status": "Active",
       "summary": "Initiated USD corp model: 9M26 net rev $228.3m, EBITDA $184.6m (80.9%), FCF $48.1m, Net Debt $468.1m (1.90x ann.); FY25 EBITDA $217.4m, FCF $92.1m."
@@ -286,6 +286,19 @@
       "date": "2026-12-23",
       "period_name": "2026-12-23",
       "timestamp": "2026-12-23T05:17:19.259319",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.68,
+      "ebitda": 247.8,
+      "fcf": 109.5,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-24",
+      "period_name": "2026-12-24",
+      "timestamp": "2026-12-24T05:17:46.009287",
       "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
       "price": null,
       "ytm": null,
