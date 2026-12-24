@@ -29,6 +29,8 @@ _USD m unless the record says otherwise; audited years only._
 - Ratings recorded via Barclays, unverified: Moody's Caa3 Stable (Aug-26), S&P CCC+ Negative, Fitch CCC- (Barclays, Oct-26) [26-Oct-26]
 - Ratings via Barclays, unverified: Moody's Caa3 Stable (Aug-26), S&P CCC+ Negative, Fitch CCC- (Barclays, Oct-26) [30-Oct-26]
 - Ratings recorded via Barclays, unverified: Moody's Caa3 Stable (Aug-26), S&P CCC+ Negative, Fitch CCC- (Barclays, Oct-26) [03-Nov-26]
+- Ratings on the issuer's investor page: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26), Fitch CCC (Jun-26); the H1 26 presentation shows Fitch CCC-, affirmed and off Rating Watch Negative (Metinvest IR, read 24-Dec-26; H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- Shareholders: SCM Group 71.24%, Smart Holding 23.76% (Interfax-Ukraine, 06-Nov-26) [24-Dec-26]
 
 ## 1. Business and jurisdiction
 - Zaporizhstal halted from 11-Aug-26 after strikes on 11-Aug, 27-Aug and 12-Sep; force majeure to be declared on part of the contracts (Kurs.com.ua, Sep-26) [09-Oct-26]
@@ -42,6 +44,9 @@ _USD m unless the record says otherwise; audited years only._
 - Zaporizhstal struck on 11-Aug, 27-Aug, 12-Sep and 17-Sep-26 (17 missiles in total; 8 killed, 28 injured) and idle since 11-Aug-26 as of 17-Sep-26 (SteelOrbis, 17-Sep-26) [30-Oct-26]
 - Non-Ukrainian re-rolling assets produced 1.5mt in 2025 and c.$150mn EBITDA, about 23% of group EBITDA ex-JVs (Barclays, Oct-26) [30-Oct-26]
 - Zaporizhstal idle since 11-Aug-26 after four strikes (11-Aug, 27-Aug, 12-Sep, 17-Sep); force majeure to be declared on part of contracts (SteelOrbis, 17-Sep-26; Kurs.com.ua, Sep-26) [03-Nov-26]
+- Zaporizhstal had not resumed normal operations since Aug-26; 26 ballistic missiles fired at the plant from August to 09-Dec-26 (Metinvest, 09-Dec-26) [24-Dec-26]
+- Southern Iron Ore JV suspended operations after Black Sea shipping disruption (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- EU steel quotas for Ukraine cut by 59% against a 46% average cut (EU Perspectives, 22-Dec-26) [24-Dec-26]
 ## 2. Financials and liquidity
 - End-June 26: gross debt $1,057mn, cash $191mn, net debt $866mn, 1.2x LTM EBITDA ex-JVs (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
 - H1 26: revenue $3,657mn, EBITDA ex-JVs $300mn, net loss $202mn (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
@@ -59,6 +64,8 @@ _USD m unless the record says otherwise; audited years only._
 - H1 26: revenue $3,657mn, EBITDA ex-JVs $300mn, net loss $202mn, capex $89mn, interest paid $67mn (Metinvest H1 26, 14-Sep-26) [30-Oct-26]
 - FY25 EBITDA $765mn (down 24.2%) and net loss $191mn (Interfax-Ukraine, 23-Apr-26) [03-Nov-26]
 - H1 26 segment EBITDA: mining $119mn (down 30%), metallurgy $249mn (up 17%) (GMK Center, 14-Sep-26) [03-Nov-26]
+- H1 26 adjusted EBITDA, including share of JV EBITDA, was $311mn (H1 25 $339mn); net debt $866mn was 1.2x LTM on that basis (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- Cash and equivalents excluding held-for-sale operations: $376mn at 31-Dec-25, $191mn at 30-Jun-26 (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
 ## 3. Capital structure and documentation
 - 2027 notes: $332.354mn outstanding, due 01-Oct-27, coupon 7.650% paid 1-Mar and 1-Sep per the issuer page (Metinvest IR, 09-Oct-26) [09-Oct-26]
 - The 2029 notes are $500mn; coupon unconfirmed (H1 26 summary, 14-Sep-26) [09-Oct-26]
@@ -83,12 +90,19 @@ _USD m unless the record says otherwise; audited years only._
 - Remaining debt service after the April 2026 repayment: $351mn for 2027 and $550mn for 2029 (Interfax-Ukraine, 23-Apr-26) [03-Nov-26]
 - The 8.5% notes due 23-Apr-26 ($428mn) were repaid in full from internal cash (Interfax-Ukraine, 23-Apr-26) [03-Nov-26]
 - The 2027 coupon due 1-Mar-26 and the 2029 coupon at 7.75% (May 2026) were paid on schedule (Forbes.ua, 02-Mar-26 and 18-May-26) [03-Nov-26]
+- 2027 notes: $332.354mn outstanding, 7.650%, due 01-Oct-27, coupons 1-Mar and 1-Sep (Metinvest IR, read 24-Dec-26) [24-Dec-26]
+- Scheduled principal at 30-Jun-26, excluding trade finance and leases: $52mn 2H 26, $356mn 2027, $12mn 2028, $531mn 2029+ (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- Total debt at 30-Jun-26 of $1,057mn: bonds 80%, capex financing 6%, trade finance 6%, other 8% (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- Extension talks with an ad hoc group holding more than 50% of 2026 and 2027 notes and more than 35% of 2029 notes ended without agreement (Interfax-Ukraine, 03-Feb-26) [24-Dec-26]
+- Bondholder identification process begun in Nov-26 (Debtwire via ION Analytics, 09-Dec-26) [24-Dec-26]
+- The 2029 coupon due 17-Nov-26 was paid on time (Forbes.ua, 17-Nov-26) [24-Dec-26]
 ## 4. Ownership, governance, sovereign links
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 - Barclays levels: METINV 2027s c.87 cash / 23% yield; 2029s c.77 cash / 18% yield (Barclays, Oct-26) [16-Oct-26]
 - Barclays levels: 2027s c.87 cash / 23% yield; 2029s c.77 cash / 18% yield (Barclays, Oct-26) [21-Oct-26]
 - Barclays levels: 2027s c.87 cash / 23% yield; 2029s c.77 cash / 18% yield (Barclays, Oct-26) [30-Oct-26]
+- 2027 notes fell to 85c on the bondholder identification and recovered above 90c (IHS Markit via ION Analytics, 09-Dec-26) [24-Dec-26]
 ## 6. Catalysts and events
 - 01-Oct-27: $332mn 2027 notes mature (Metinvest IR, 09-Oct-26) [09-Oct-26]
 - 01-Oct-27: $332mn 7.65% notes mature (Metinvest IR, 09-Oct-26) [16-Oct-26]
@@ -101,11 +115,17 @@ _(levels from Reza via [BBG]; never from memory)_
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) [30-Oct-26]
 - 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, 09-Oct-26) [03-Nov-26]
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) [03-Nov-26]
+- 01-Mar-27: coupon on 2027 notes (Metinvest IR, read 24-Dec-26) [24-Dec-26]
+- 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 24-Dec-26) [24-Dec-26]
+- 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) [24-Dec-26]
 ## 7. Questions for management
 - Does the company utilize any supply chain financing, reverse factoring, or vendor financing programs with banks, and are these liabilities classified under trade payables or financial debt?
 - What is the current undrawn committed revolving credit facility (RCF) capacity, when does it expire, and what are the specific financial covenant thresholds (e.g. Net Debt/EBITDA, Interest Coverage) with current headroom?
 - Force majeure to be declared on part of contracts after the Zaporizhstal and Kamet stoppages (Forbes.ua, 15-Sep-26) [21-Oct-26]
 - Force majeure to be declared on part of contracts after the Zaporizhstal and Kamet stoppages (Forbes.ua, 15-Sep-26) [30-Oct-26]
+- The shareholder is providing funding to support the business; amount not disclosed (Metinvest, 17-Dec-26) [24-Dec-26]
+- CEO expects an operating loss in H2 26 and repairs restoring about 40% of capacity, as relayed from the FT (SteelOrbis, 08-Dec-26) [24-Dec-26]
+- United Coal sale in its final stage (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
 ## Data sources
 - Issuer filings and investor relations site; exchange (RNS, Oslo Bors NewsWeb, SEC EDGAR, Euronext Dublin, local exchange).
 - Cognitive Credit when covered; the parsed archive is `database/cognitive_credit_models/metinvest_cognitive_credit.json` if present.
@@ -195,4 +215,26 @@ _(levels from Reza via [BBG]; never from memory)_
 - [Business] Zaporizhstal idle since 11-Aug-26 after four strikes (11-Aug, 27-Aug, 12-Sep, 17-Sep); force majeure to be declared on part of contracts (SteelOrbis, 17-Sep-26; Kurs.com.ua, Sep-26)
 - [Snapshot] Ratings recorded via Barclays, unverified: Moody's Caa3 Stable (Aug-26), S&P CCC+ Negative, Fitch CCC- (Barclays, Oct-26)
 - [Calendar] 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, 09-Oct-26)
+- [Calendar] 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26)
+
+### 24-Dec-26 (run 2026-12-24_1200_metinvest)
+- [Snapshot] Ratings on the issuer's investor page: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26), Fitch CCC (Jun-26); the H1 26 presentation shows Fitch CCC-, affirmed and off Rating Watch Negative (Metinvest IR, read 24-Dec-26; H1 26 presentation, 14-Sep-26)
+- [Snapshot] Shareholders: SCM Group 71.24%, Smart Holding 23.76% (Interfax-Ukraine, 06-Nov-26)
+- [Capital] 2027 notes: $332.354mn outstanding, 7.650%, due 01-Oct-27, coupons 1-Mar and 1-Sep (Metinvest IR, read 24-Dec-26)
+- [Capital] Scheduled principal at 30-Jun-26, excluding trade finance and leases: $52mn 2H 26, $356mn 2027, $12mn 2028, $531mn 2029+ (Metinvest H1 26 presentation, 14-Sep-26)
+- [Capital] Total debt at 30-Jun-26 of $1,057mn: bonds 80%, capex financing 6%, trade finance 6%, other 8% (Metinvest H1 26 presentation, 14-Sep-26)
+- [Capital] Extension talks with an ad hoc group holding more than 50% of 2026 and 2027 notes and more than 35% of 2029 notes ended without agreement (Interfax-Ukraine, 03-Feb-26)
+- [Capital] Bondholder identification process begun in Nov-26 (Debtwire via ION Analytics, 09-Dec-26)
+- [Capital] The 2029 coupon due 17-Nov-26 was paid on time (Forbes.ua, 17-Nov-26)
+- [Financials] H1 26 adjusted EBITDA, including share of JV EBITDA, was $311mn (H1 25 $339mn); net debt $866mn was 1.2x LTM on that basis (Metinvest H1 26 presentation, 14-Sep-26)
+- [Financials] Cash and equivalents excluding held-for-sale operations: $376mn at 31-Dec-25, $191mn at 30-Jun-26 (Metinvest H1 26 presentation, 14-Sep-26)
+- [Business] Zaporizhstal had not resumed normal operations since Aug-26; 26 ballistic missiles fired at the plant from August to 09-Dec-26 (Metinvest, 09-Dec-26)
+- [Business] Southern Iron Ore JV suspended operations after Black Sea shipping disruption (Metinvest H1 26 presentation, 14-Sep-26)
+- [Business] EU steel quotas for Ukraine cut by 59% against a 46% average cut (EU Perspectives, 22-Dec-26)
+- [Management] The shareholder is providing funding to support the business; amount not disclosed (Metinvest, 17-Dec-26)
+- [Management] CEO expects an operating loss in H2 26 and repairs restoring about 40% of capacity, as relayed from the FT (SteelOrbis, 08-Dec-26)
+- [Management] United Coal sale in its final stage (Metinvest H1 26 presentation, 14-Sep-26)
+- [Market] 2027 notes fell to 85c on the bondholder identification and recovered above 90c (IHS Markit via ION Analytics, 09-Dec-26)
+- [Calendar] 01-Mar-27: coupon on 2027 notes (Metinvest IR, read 24-Dec-26)
+- [Calendar] 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 24-Dec-26)
 - [Calendar] 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26)
