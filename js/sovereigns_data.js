@@ -40908,19 +40908,19 @@ window.SOVEREIGNS = [
  {
   "slug": "gulf-support-and-anchors-for-em-s",
   "country": "Gulf support and anchors for EM sovereigns",
-  "region": "Multi-country (Gulf creditors; EM recipients Egypt, Pakistan, Bahrain)",
+  "region": "Multi-country (Gulf creditors; EM recipients include Egypt, Pakistan, Bahrain, Jordan)",
   "group": "Middle East and North Africa",
   "ceemea": true,
-  "asof": "29-Oct-26",
+  "asof": "24-Dec-26",
   "fx_regime": null,
-  "commodity": "Oil: the Brent level sets Gulf fiscal capacity to fund deposits and investments (no 2026 Brent level sourced)",
+  "commodity": "Oil: Brent sets Gulf fiscal capacity to fund support; NBK expects USD 90/bbl average in 2026 and USD 80/bbl in 2027",
   "ratings": {},
   "imf": {},
   "politics": {
    "next_election": null,
-   "note": "Thematic page. Foreign Policy (01-Jul-26) describes a Saudi-led grouping with Qatar, Turkey, Pakistan and Egypt, with the UAE outside it; Saudi-linked and UAE-linked recipients carry different political risks (inference).",
-   "source": "Foreign Policy, 01-Jul-26",
-   "asof": "01-Jul-26"
+   "note": "Thematic page. Saudi Arabia, Turkey and Pakistan signed a defence agreement in 2026; no financial terms were found (Carnegie, Aug-26).",
+   "source": "Adjudicated document citing Carnegie (Aug-26)",
+   "asof": "24-Dec-26"
   },
   "ind": {},
   "src": {},
