@@ -29295,22 +29295,22 @@ window.SOVEREIGNS = [
  {
   "slug": "egypt",
   "country": "Egypt",
-  "region": "MENA",
+  "region": "Middle East",
   "group": "Middle East and North Africa",
   "ceemea": true,
-  "asof": "02-Nov-26",
+  "asof": "25-Dec-26",
   "fx_regime": "float",
-  "commodity": "Net energy importer: fuel and gas about 30% of goods imports (S&P via press); Brent (about $112 on 30-Oct-26) and Suez Canal receipts are the prices that matter",
+  "commodity": "Fuel and gas about 30% of goods imports, so the oil price is the key external price (FY26/27 budget assumes USD75/bbl); Suez Canal receipts are a material FX source",
   "ratings": {
    "sp": {
     "rating": "B",
     "outlook": "Stable",
-    "date": null
+    "date": "09-Oct-26"
    },
    "fitch": {
     "rating": "B",
     "outlook": "Stable",
-    "date": null
+    "date": "08-Oct-26"
    },
    "moodys": {
     "rating": "B3",
@@ -29319,52 +29319,57 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "EFF (with RSF); 8th & final EFF + 3rd RSF review completed Dec-26 ($2.3bn unlocked)",
-   "size_usd_bn": null,
-   "approved": "Eighth EFF & Third RSF reviews completed Dec-26 (~$2.3bn tranche); cumulative EFF purchases ~$7.3bn+",
-   "next_review": "Program concluding (EFF expires 15-Dec-26; post-program monitoring ahead)",
+   "programme": "EFF with RSF: final reviews completed (decision reported 11-Dec-26), EFF expired 15-Dec-26, no successor",
+   "size_usd_bn": 8.0,
+   "approved": null,
+   "next_review": null,
    "risk_of_debt_distress": null,
-   "source": "IMF press release (31-Jul-26); The National (29-Oct-26)",
+   "source": "IMF release (Fintech Gate reprint, 12-Dec-26); size is the EFF only, per IMF, 31-Jul-26",
    "asof": "12-Dec-26"
   },
-  "politics": {},
+  "politics": {
+   "next_election": null,
+   "note": "President Sisi is reported to have said Egypt will not seek a new IMF loan; the IMF mission chief said reform should continue under a national programme",
+   "source": "Newzino, updated 14-Dec-26 (low confidence); Amwal Al Ghad, 15-Dec-26",
+   "asof": "15-Dec-26"
+  },
   "ind": {
-   "cpi_latest_yoy_pct": 12.8,
+   "cpi_latest_yoy_pct": 14.3,
    "policy_rate_pct": 20.0,
-   "net_reserves_usd_bn": 57.35,
+   "net_reserves_usd_bn": 57.57,
    "import_cover_months": 7.5,
    "primary_balance_pct_gdp": 4.9,
    "gov_debt_pct_gdp": 81.8,
-   "interest_pct_revenue": 59.0,
-   "next_eurobond_maturity": "01-Mar-29",
-   "gross_reserves_usd_bn": 54.427,
-   "fdi_net_pct_gdp": 4.231,
-   "real_gdp_growth_pct": 4.7,
-   "current_account_pct_gdp": -4.2,
+   "interest_pct_revenue": 68.0,
+   "next_eurobond_maturity": "31-Jan-27",
+   "gross_reserves_usd_bn": 54.58,
+   "fdi_net_pct_gdp": 4.23,
+   "real_gdp_growth_pct": 4.2,
+   "current_account_pct_gdp": -5.1,
    "fiscal_balance_pct_gdp": -12.1,
    "nominal_gdp_usd_bn": 429.6,
    "parallel_fx_premium_pct": 0.0,
    "current_account_4q_usd_bn": -22.46,
    "reserves_net_of_drains_usd_bn": 17.224,
-   "ex_ante_real_rate_pct": 7.2,
+   "ex_ante_real_rate_pct": 5.7,
    "reserves_12m_pct": 14.8,
    "ctot_12m_pct": -0.7
   },
   "src": {
-   "cpi_latest_yoy_pct": "CAPMAS via Arab Finance (press) Oct-26",
-   "policy_rate_pct": "Central Bank of Egypt MPC (17-Dec-26) 17-Dec-26",
-   "net_reserves_usd_bn": "Central Bank of Egypt (07-Oct-26) 07-Oct-26 | CBE-reported net international reserves; definition not stated and not reconciled with IMF gross $54.4B (Aug-26) or S&P $54.5B (Sep-26)",
-   "import_cover_months": "Central Bank of Egypt (07-Oct-26) 07-Oct-26",
-   "primary_balance_pct_gdp": "Moody's and S&P via press (MoF budgeted 4.0%) Oct-26",
-   "gov_debt_pct_gdp": "Moody's via press (Daba Finance) 16-Oct-26 | Public debt per Moody's; MoF/IIF budget-sector debt is 79.7% at Q2-26, definitions differ",
-   "interest_pct_revenue": "Moody's via press (Daba Finance) 16-Oct-26",
-   "next_eurobond_maturity": "LuxSE / MoF Eurobond listings Oct-26",
-   "gross_reserves_usd_bn": "IMF International Liquidity Aug-26 | gross incl. gold (reserves ex-gold $35.369B, gold $19.058B)",
+   "cpi_latest_yoy_pct": "Urban headline CPI, Daily News Egypt, 19-Dec-26 30-Nov-26",
+   "policy_rate_pct": "CBE MPC via Daily News Egypt, 19-Dec-26 17-Dec-26",
+   "net_reserves_usd_bn": "CBE via Ahram Online, Dec-26 30-Nov-26 | CBE headline net international reserves; reconciliation with IMF gross reserves is open",
+   "import_cover_months": "Central Bank of Egypt 07-Oct-26",
+   "primary_balance_pct_gdp": "Moody's via Daba Finance, 16-Oct-26 16-Oct-26",
+   "gov_debt_pct_gdp": "Moody's via Arab News, 18-Oct-26 30-Jun-26 | Government (public) debt as reported by Moody's",
+   "interest_pct_revenue": "S&P via EnterpriseAM, 11-Oct-26 (Moody's just under 67%, Fitch 63%) 11-Oct-26",
+   "next_eurobond_maturity": "africaneurobonds 25-Dec-26",
+   "gross_reserves_usd_bn": "IMF International Liquidity 31-Oct-26 | Gross incl. gold (USD37.74bn ex gold, USD16.84bn gold)",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26",
-   "real_gdp_growth_pct": "Fitch via Egypt Today (press) Oct-26",
-   "current_account_pct_gdp": "IMF WEO Oct-26",
-   "fiscal_balance_pct_gdp": "IMF WEO (overall deficit; S&P overall deficit 5.8%, perimeters unreconciled) Oct-26",
-   "nominal_gdp_usd_bn": "IMF WEO 15-Oct-26",
+   "real_gdp_growth_pct": "IMF WEO 08-Oct-26",
+   "current_account_pct_gdp": "IMF release on final reviews (Fintech Gate reprint) 12-Dec-26",
+   "fiscal_balance_pct_gdp": "IMF WEO, overall balance (S&P reports a 5.8% deficit; perimeter not reconciled) 08-Oct-26",
+   "nominal_gdp_usd_bn": "IMF WEO 08-Oct-26",
    "parallel_fx_premium_pct": "Press report cited in adjudicated document (Medium) Oct-26",
    "current_account_4q_usd_bn": "IMF BOP 21-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 21-Dec-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
@@ -29373,7 +29378,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 7.2,
+   "ex_ante_real_rate_pct": 5.7,
    "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
    "reserves_12m_pct": 14.8,
    "reserves_12m_pct_note": "gross reserves incl. gold, 2025-10 to 2026-10 (IMF International Liquidity)",
@@ -29385,22 +29390,23 @@ window.SOVEREIGNS = [
     "FY24/25": 3.5,
     "FY25/26E": 4.0,
     "2025": 3.5,
-    "2026E": 4.0,
+    "2026E": 4.9,
     "FY25/26": 4.9,
     "2026": 4.9
    },
    "gov_debt_pct_gdp": {
     "FY23/24": 96.4,
-    "2026E": 79.7,
+    "2026E": 81.8,
     "Q2-26": 79.7,
     "2023": 95.2,
     "2026": 81.8
    },
    "real_gdp_growth_pct": {
-    "2026E": 4.2
+    "2026E": 4.2,
+    "2027F": 4.7
    },
    "current_account_pct_gdp": {
-    "2026E": -4.2
+    "2026E": -5.1
    },
    "fiscal_balance_pct_gdp": {
     "2026E": -12.1
@@ -29409,7 +29415,10 @@ window.SOVEREIGNS = [
     "2026E": 429.6
    },
    "interest_pct_revenue": {
-    "2026": 59.0
+    "2026": 59.0,
+    "2026E": 68.0,
+    "2027F": 60.0,
+    "2028F": 53.0
    }
   },
   "hist": {
@@ -31834,18 +31843,18 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold)",
-   "net_reserves_usd_bn": "Sep-26",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Overnight deposit rate, held 17-Dec-26",
+   "net_reserves_usd_bn": "Nov-26",
    "import_cover_months": "Sep-26 (reported as over 7.5 months)",
    "primary_balance_pct_gdp": "FY25/26",
    "gov_debt_pct_gdp": "Jun-26",
-   "interest_pct_revenue": "FY25/26 (Moody's; S&P puts it at 67%)",
-   "next_eurobond_maturity": "Oct-26",
-   "gross_reserves_usd_bn": "Aug-26",
+   "interest_pct_revenue": "FY25/26",
+   "next_eurobond_maturity": "25-Dec-26",
+   "gross_reserves_usd_bn": "Oct-26",
    "fdi_net_pct_gdp": "2025",
-   "real_gdp_growth_pct": "FY26/27F",
-   "current_account_pct_gdp": "2026E",
+   "real_gdp_growth_pct": "2026E",
+   "current_account_pct_gdp": "FY25/26",
    "fiscal_balance_pct_gdp": "2026E",
    "nominal_gdp_usd_bn": "2026E",
    "parallel_fx_premium_pct": "Oct-26",
@@ -31857,7 +31866,7 @@ window.SOVEREIGNS = [
   },
   "report": {
    "open_items": "10",
-   "updated": "02-Nov-26",
+   "updated": "25-Dec-26",
    "status": "Draft"
   }
  },

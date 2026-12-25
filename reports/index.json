@@ -1,5 +1,14 @@
 [
   {
+    "topic": "Egypt sovereign credit",
+    "slug": "egypt-sovereign-credit",
+    "updated": "25-Dec-26",
+    "status": "Draft",
+    "open_items": 10,
+    "run": "2026-12-25_1000_egypt-sovereign-credit",
+    "path": "reports/egypt-sovereign-credit.md"
+  },
+  {
     "topic": "Oil and EM credit: exporters versus importers",
     "slug": "oil-and-em-credit-exporters-versus-importers",
     "updated": "25-Dec-26",
@@ -547,15 +556,6 @@
     "open_items": 10,
     "run": "2026-11-03_1200_metinvest-barclays-report-and-model",
     "path": "reports/metinvest-barclays-report-and-model.md"
-  },
-  {
-    "topic": "Egypt sovereign credit",
-    "slug": "egypt-sovereign-credit",
-    "updated": "02-Nov-26",
-    "status": "Draft",
-    "open_items": 10,
-    "run": "2026-11-02_1200_egypt-sovereign-credit",
-    "path": "reports/egypt-sovereign-credit.md"
   },
   {
     "topic": "Pearl Petroleum",
