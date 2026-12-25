@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "id": "fertiglobe",
+    "name": "Fertiglobe plc",
+    "ticker": "FERTIGLB",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+    "tier": "IG",
+    "benchmark_bond": "Fertiglobe $1.1B Term Loan (SOFR+90bps) & $300m Bilateral / ADX IG Corporate",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Fertiglobe_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-810e-bd64-fa81f20637c9",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Fertiglobe_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 25-Dec-26 from Fertiglobe FY25 Annual Report & Q3/9M 2026 Financial Information (ADX/IR, USD m); quotes await [BBG].",
+    "fcf_2025a": 540.0,
+    "net_leverage_2025a": 0.99
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Fertiglobe plc FY2025 Annual Report (2024 Audited Comparative, USD m), read 25-Dec-26",
+      "revenue": 2009.2,
+      "ebitda": 648.0,
+      "calculated_ebitda": 648.0,
+      "reported_ebitda": 648.0,
+      "ebitda_margin_pct": 32.3,
+      "net_profit": 213.6,
+      "ocf": 608.0,
+      "cfo": 608.0,
+      "fcf": 249.0,
+      "cash": 633.9,
+      "gross_debt": 1682.2,
+      "net_debt": 1048.3,
+      "net_leverage": 1.62,
+      "observations": {
+        "notes": "Audited FY24: Rev $2,009.2m, Adj. EBITDA $648m, Reported NPAT $213.6m (Adj. $174m), OCF $608m, FCF before growth capex $249m, Cash $633.9m, Gross Debt $1,682.2m, Net Debt $1,048.3m (1.62x)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+      "revenue": 2827.4,
+      "ebitda": 1020.0,
+      "calculated_ebitda": 1020.0,
+      "reported_ebitda": 1020.0,
+      "ebitda_margin_pct": 36.1,
+      "net_profit": 588.5,
+      "ocf": 734.0,
+      "cfo": 734.0,
+      "capex": 144.0,
+      "fcf": 540.0,
+      "cash": 735.1,
+      "gross_debt": 1740.6,
+      "net_debt": 1005.5,
+      "net_leverage": 0.99,
+      "assets": 4949.5,
+      "observations": {
+        "notes": "Audited FY25: Rev $2,827.4m (+41% YoY), Adj. EBITDA $1,020.0m (+57%), Reported NPAT $588.5m (Adj. $325.1m), OCF $734m, Maintenance Capex $144m (total investing outflow $268m), FCF pre-growth capex $540m. Cash $735.1m, Gross Debt $1,740.6m, Net Debt $1,005.5m (0.99x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Fertiglobe plc Q3/9M 2026 Financial Information (ADX Filing, ended 30-Sep-26, USD m), read 25-Dec-26",
+      "revenue": 2905.0,
+      "ebitda": 944.4,
+      "calculated_ebitda": 944.4,
+      "reported_ebitda": 944.4,
+      "ebitda_margin_pct": 32.5,
+      "net_profit": 341.0,
+      "ocf": 985.9,
+      "cfo": 985.9,
+      "fcf": 887.0,
+      "net_debt": 306.0,
+      "net_leverage": 0.2,
+      "assets": 5681.7,
+      "observations": {
+        "notes": "9M26 Unaudited: Rev $2,905m (+44% YoY), Adj. EBITDA $944.4m (+31%), Adj. Net Profit $341m (+56%), OCF $985.9m (+134% YoY), FCF before growth capex $887m ($332m in Q3-26). Consolidated Net Debt plummeted from $1,005.5m to $306.0m (0.2x LTM; proportionate net debt $1,167m / 1.2x incl. Sorfert $518m gas accrual)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Fertiglobe $1,100m Senior Unsecured Term Loan (Repriced Jun-25 at SOFR+90bps)",
+      "tranche_name": "Syndicated Term Loan Facility ($1,100m)",
+      "instrument_type": "Senior Unsecured Term Loan",
+      "currency": "USD",
+      "amount_issued_usd_m": 1100.0,
+      "amount_outstanding_usd_m": 1100.0,
+      "coupon": "SOFR + 0.90%",
+      "maturity": "2029-06-30",
+      "maturity_date": "2029-06-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Repriced Jun-25 post-ADNOC/XRG takeover & Fitch BBB upgrade, cutting margin to 90bps (~$10m annual interest savings)."
+    },
+    {
+      "instrument": "Fertiglobe $300m Refinanced Bilateral / Term Facility & Subsidiary Facilities",
+      "tranche_name": "Refinanced $300m Loan & Subsidiary Debt (EFC / EBIC / Sorfert)",
+      "instrument_type": "Senior Unsecured / Subsidiary Loans",
+      "currency": "USD",
+      "amount_issued_usd_m": 640.6,
+      "amount_outstanding_usd_m": 640.6,
+      "coupon": "SOFR + margin",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Senior Unsecured / OpCo",
+      "governing_law": "English / Local Law",
+      "observation": "Includes $300m Jun-25 refinanced facility plus Egyptian/Algerian JV project/working-capital lines ($1,740.6m YE25 total gross debt)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 120.0,
+    "2027": 180.0,
+    "2028": 340.6,
+    "2029": 1100.0,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 1740.6,
+    "source": "Fertiglobe FY25 AR & Jun-25 Term Loan Repricing Disclosures ($1.1bn term loan + $300m loan + OpCo debt)."
+  },
+  "covenant_analysis": {
+    "summary": "IG-rated bank facility covenants (net leverage <=3.5x); 9M26 consolidated net leverage fell to 0.2x ($306m) and proportionate net leverage to 1.2x ($1,167m), providing >2.3x turns of headroom.",
+    "covenants": [
+      {
+        "covenant": "Consolidated Net Debt / LTM Adj. EBITDA",
+        "limit": "<= 3.50x",
+        "actual": "0.2x consolidated / 1.2x proportionate at 30-Sep-26",
+        "headroom": "Huge headroom; IG balance sheet backed by ADNOC/XRG ownership"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Group Cash ($735m YE25, surging in 9M26) + ADNOC/XRG Liquidity Support",
+    "total_committed_capacity_usd_m": 600.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 600.0,
+    "cash_and_equivalents_usd_m": 735.1,
+    "total_liquidity_usd_m": 1335.1,
+    "maturity_date": "2029-06-30",
+    "notes": "9M26 OCF of $985.9m cut consolidated net debt by ~$700m to $306m, with $105m TA'ZIZ project cash return due Q4-26."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "ADGM / UAE / English Law IG Corporate",
+    "thesis": "ADNOC/XRG's exclusive seaborne nitrogen and clean ammonia platform generating $1.02bn FY25 EBITDA and $887m 9M26 FCF against just $306m consolidated net debt (0.2x), supporting full par recovery."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Overweight / High-Grade ADNOC-Backed Nitrogen & Ammonia Platform (0.2x Cons. Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Fertiglobe (BBB/BBB-/Baa3), majority-owned by ADNOC/XRG, posted surging 9M26 results with revenue up 44% YoY to $2.91bn, Adj. EBITDA up 31% to $944.4m, and OCF doubling to $985.9m ($887m FCF), slashing consolidated net debt from $1,005.5m to $306m (0.2x). Low-cost MENA/North Africa gas contracts and sovereign parentage underpin strong IG credit quality despite Sorfert gas-accrual working capital and nitrogen cyclicality."
+    },
+    "positives": [
+      "Sovereign-backed ADNOC/XRG flagship: Exclusive seaborne nitrogen and low-carbon ammonia platform for ADNOC/XRG, earning triple-agency IG ratings (BBB/BBB-/Baa3) and SOFR+90bps loan pricing.",
+      "Exceptional 9M26 cash conversion: 9M26 OCF surged +134% YoY to $985.9m ($887m FCF pre-growth capex), deleveraging consolidated net debt from $1.01bn to $306m (0.2x LTM).",
+      "First-quartile gas cost curve: Long-term competitive gas feedstock agreements in UAE (Fertil), Egypt (EFC/EBIC), and Algeria (Sorfert) preserve >32% EBITDA margins across urea/ammonia cycles."
+    ],
+    "negatives": [
+      "Proportionate vs. consolidated debt divergence: Proportionate net debt sits at $1,167m (1.2x) vs $306m consolidated due to Sorfert undistributed cash/dividends and $518m accrued Algerian gas costs.",
+      "Egypt & Algeria jurisdiction/FX exposure: Significant production assets sit in Egypt and Algeria (subject to gas curtailment risks, local dividend repatriation timing, and tax settlements).",
+      "Nitrogen commodity cyclicality & growth capex: Urea/ammonia prices are cyclical, and TA'ZIZ clean ammonia / Egypt green hydrogen capex will ramp over 2027–2028."
+    ],
+    "background": {
+      "business_overview": "World's largest seaborne exporter of urea and merchant ammonia (6.6 Mtpa sellable nitrogen capacity across 4 plants in UAE, Egypt, and Algeria).",
+      "asset_perimeter": "Fertil (Abu Dhabi), EFC & EBIC (Egypt), Sorfert (Algeria); USD 5.68bn total assets at 30-Sep-26.",
+      "ownership_governance": "ADX-listed (FERTIGLB); majority-owned (~86.2%) by ADNOC / XRG following buyout of OCI Global's 50% stake; sovereign GRE governance."
+    },
+    "recent_drivers": [
+      "9M26 Results (ADX, Nov-26): Revenue $2,905m (+44% YoY), Adj. EBITDA $944.4m (+31%), Adj. NPAT $341m (+56%), OCF $985.9m, FCF $887m, Consolidated Net Debt down to $306m (0.2x).",
+      "Q4-26 Cash Inflow Catalyst: TA'ZIZ 1 Mtpa low-carbon ammonia project financing scheduled to return $105m cash to Fertiglobe in Q4-26.",
+      "Jun-25 Liability Management: Repriced $1.1bn term loan down to SOFR+90bps and refinanced $300m loan, saving ~$10m/year in interest costs."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY 2026 Audited Annual Results & Dividend Declaration",
+        "impact": "Confirms full-year >$1.2bn EBITDA run-rate, Q4-26 $105m TA'ZIZ cash return, and Sorfert dividend/gas-accrual settlement."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Potential Debut USD Eurobond / Sukuk Issuance & TA'ZIZ Construction Milestones",
+        "impact": "Watches whether Fertiglobe terms out its $1.1bn 2029 bank loan into the IG Eurobond/Sukuk market under ADNOC/XRG."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide timing and cash impact for settling Sorfert's $518m accrued gas costs and repatriating undistributed Algerian subsidiary cash.",
+        "focus_area": "Cash Trap / Proportionate Debt",
+        "relevance": "Bridges the $861m gap between consolidated net debt ($306m) and proportionate net debt ($1,167m)."
+      },
+      {
+        "question": "Outline Egyptian natural gas feedstock reliability for EFC and EBIC entering 2027 summer peak demand.",
+        "focus_area": "Operational Continuity",
+        "relevance": "Summer gas curtailments in Egypt historically cap utilization."
+      },
+      {
+        "question": "Assess appetite for an inaugural USD IG Eurobond or Sukuk to diversify funding beyond the $1.1bn syndicated term loan.",
+        "focus_area": "DCM Supply",
+        "relevance": "Key potential addition to GCC CEMBI/EMBI IG supply."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Deleveraging & Cost Optimization Program",
+      "management_target": "Maintain IG profile (<2.0x net debt/EBITDA), execute $55m+ run-rate cost savings, & advance TA'ZIZ ammonia",
+      "current_runrate": "9M26 Adj. EBITDA $944.4m, FCF $887m, Consolidated Net Debt/EBITDA 0.2x (1.2x proportionate)",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Strong nitrogen pricing and ADNOC/XRG integration accelerated net debt reduction by ~$700m YTD in 9M26.",
+      "last_guided_source": "Fertiglobe Q3/9M 2026 Financial Release (Nov-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-15",
+    "period": "FY 2026 Full-Year Results",
+    "source": "Fertiglobe plc ADX Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — Fertiglobe plc (FERTIGLB)",
+      "source": "Fertiglobe FY25 AR & Q3/9M 2026 ADX Filings (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD IG corporate model: FY25 rev $2,827.4m, Adj. EBITDA $1,020m, OCF $734m, Net Debt $1,005.5m; 9M26 rev $2,905m (+44%), Adj. EBITDA $944.4m, OCF $985.9m, FCF $887m, Cons. Net Debt $306m (0.2x)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "fertiglobe",
+      "section": "Financials & Capital Structure",
+      "date": "2026-12-25",
+      "source": "Fertiglobe FY25 AR & 9M26 ADX Disclosures",
+      "note": "9M26 rev $2,905m (+44% YoY), Adj. EBITDA $944.4m, OCF $985.9m, FCF $887m, Cons. Net Debt $306m (0.2x) vs Proportionate Net Debt $1,167m (1.2x); Fitch BBB Stable."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.62,
+      "ebitda": 648.0,
+      "fcf": 249.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

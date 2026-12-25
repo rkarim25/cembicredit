@@ -1285,6 +1285,19 @@
       "ebitda": 3400.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "B- / B3 (Angola Sovereign Cap)",
+      "price": 97.2,
+      "ytm": 9.15,
+      "spread_bp": 475,
+      "net_leverage": null,
+      "ebitda": 3400.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {

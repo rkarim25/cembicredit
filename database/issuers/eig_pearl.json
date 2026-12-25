@@ -1,7 +1,7 @@
 {
   "metadata": {
     "id": "eig_pearl",
-    "name": "EIG Pearl Holdings S.à r.l.",
+    "name": "EIG Pearl Holdings S.\u00e0 r.l.",
     "ticker": "EIGPRL",
     "country": "Saudi Arabia",
     "region": "GCC",
@@ -151,7 +151,7 @@
     "covenants": [
       {
         "covenant": "4-Quarter Historic DSCR",
-        "limit": "Distribution Lock-Up ~1.05x–1.10x",
+        "limit": "Distribution Lock-Up ~1.05x\u20131.10x",
         "actual": "1.24x at 30-Jun-26 (CFADS $683.8m / DS $550.8m); 1.23x at FY25",
         "headroom": "Compliant; 25-year Aramco Oil Pipelines TOMA MVC protection"
       }
@@ -172,7 +172,7 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": null,
     "restructuring_framework": "Luxembourg Bidco / Saudi Aramco 25-Year Oil Pipeline TOMA Concession",
-    "thesis": "A1/A+ senior secured SPV holding 49% of Aramco Oil Pipelines Company (AOPC), backed by 25-year Saudi Aramco Minimum Volume Commitments and fixed crude tariff payments supporting 1.23x–1.24x DSCR."
+    "thesis": "A1/A+ senior secured SPV holding 49% of Aramco Oil Pipelines Company (AOPC), backed by 25-year Saudi Aramco Minimum Volume Commitments and fixed crude tariff payments supporting 1.23x\u20131.24x DSCR."
   },
   "credit_view": {
     "last_updated": "2026-12-24",
@@ -190,14 +190,14 @@
       "Strong interest rate hedging ($1.79bn derivative asset at 30-Jun-26) and zero SPV capex obligations."
     ],
     "negatives": [
-      "Tighter DSCR cushion (1.23x–1.24x vs Galaxy 1.45x) and high leverage (~16.6x Debt/CFADS) require consistent Aramco crude throughput and bank debt refinancing discipline.",
+      "Tighter DSCR cushion (1.23x\u20131.24x vs Galaxy 1.45x) and high leverage (~16.6x Debt/CFADS) require consistent Aramco crude throughput and bank debt refinancing discipline.",
       "Structurally subordinated to Aramco direct debt with zero direct Aramco debt guarantee.",
       "Long-dated 2036 and 2046 maturities exhibit high US Treasury duration sensitivity."
     ],
     "background": {
       "business_overview": "Luxembourg Bidco SPV holding 49% of Aramco Oil Pipelines Company (AOPC) under a 25-year Usage Lease and TOMA with Saudi Aramco (51% owner/operator).",
       "asset_perimeter": "$13.15bn total assets ($10.97bn FVTPL AOPC equity + $1.79bn swaps + $156.4m cash) against $11.04bn amortised debt at 30-Jun-26.",
-      "ownership_governance": "EIG-led international investor consortium (Mubadala, Silk Road Fund, Hassana, Samsung); Luxembourg S.à r.l."
+      "ownership_governance": "EIG-led international investor consortium (Mubadala, Silk Road Fund, Hassana, Samsung); Luxembourg S.\u00e0 r.l."
     },
     "recent_drivers": [
       "H126 Interim FS & Q2-26 Compliance Cert: Dividend income $373.1m, finance costs $253.1m, cash $156.4m, amortised debt $11,038.4m; LTM CFADS $683.8m / DS $550.8m = 1.24x DSCR.",
@@ -253,7 +253,7 @@
   "historical_notes": [
     {
       "date": "2026-12-24",
-      "title": "Initiation — EIG Pearl Holdings S.à r.l. (EIGPRL)",
+      "title": "Initiation \u2014 EIG Pearl Holdings S.\u00e0 r.l. (EIGPRL)",
       "source": "EIG Pearl Audited FY24-FY25 FS, H1-26 FS & Compliance Certs (USD m)",
       "status": "Active",
       "summary": "Initiated USD project-bond model: FY25 dividends $656.4m (DSCR 1.23x), H126 dividends $373.1m (LTM DSCR 1.24x), amortised debt $11,038.4m, cash $156.4m, A1/A+."
@@ -273,6 +273,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.81,
+      "ebitda": 690.6,
+      "fcf": 222.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
       "price": null,
       "ytm": null,

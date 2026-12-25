@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
     "tier": "HY",
-    "benchmark_bond": "CANPCK 3.875% Nov 2029 ($800m, USU1390CAA46) & 6.000% May 2031 ($500m, USU1380MAA46) & 4.875% Jan 2032 (€500m, XS3352591906)",
+    "benchmark_bond": "CANPCK 3.875% Nov 2029 ($800m, USU1390CAA46) & 6.000% May 2031 ($500m, USU1380MAA46) & 4.875% Jan 2032 (\u20ac500m, XS3352591906)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -145,11 +145,11 @@
     "source": "CANPACK Official Bond Profile (Nov-29 $800m, May-31 $500m, Jan-32 EUR 500m/$540m post Apr/Jun-26 refinancing of EUR 600m 2027s and $175m 2026 TL)."
   },
   "covenant_analysis": {
-    "summary": "Incurrence-style HY Senior Notes (BB S&P Stable / BB Fitch Negative). Fitch projects gross leverage peaking ~4.0x–4.3x in 2026 on $459m greenfield capex before deleveraging in 2027–2028.",
+    "summary": "Incurrence-style HY Senior Notes (BB S&P Stable / BB Fitch Negative). Fitch projects gross leverage peaking ~4.0x\u20134.3x in 2026 on $459m greenfield capex before deleveraging in 2027\u20132028.",
     "covenants": [
       {
         "covenant": "Rating Agency Leverage & FCF Trajectory",
-        "limit": "Fitch Negative Outlook threshold ~4.0x–4.3x peak leverage",
+        "limit": "Fitch Negative Outlook threshold ~4.0x\u20134.3x peak leverage",
         "actual": "YE25 ~3.0x; 9M26 FCF -$210m on $285m capex",
         "headroom": "No bond maturities until Nov-2029 post 2026 refinancing"
       }
@@ -170,12 +170,12 @@
     "recovery_base_pct": 100.0,
     "implied_stress_ev_multiple": 5.5,
     "restructuring_framework": "US / Luxembourg / Polish Corporate Insolvency",
-    "thesis": "Fitch assigns RR4 (average recovery) across BB senior unsecured notes ($1.84bn stack) backed by 15-country aluminum can manufacturing assets (Poland core, US, Brazil, Colombia, India) generating $500m+ normalized EBITDA once 2026–2027 greenfield capex tapers."
+    "thesis": "Fitch assigns RR4 (average recovery) across BB senior unsecured notes ($1.84bn stack) backed by 15-country aluminum can manufacturing assets (Poland core, US, Brazil, Colombia, India) generating $500m+ normalized EBITDA once 2026\u20132027 greenfield capex tapers."
   },
   "credit_view": {
     "last_updated": "2026-12-24",
     "verdict": {
-      "stance": "Neutral / Carry on 2029–2032 Notes vs Peak 2026 Greenfield Capex & Fitch Negative Outlook",
+      "stance": "Neutral / Carry on 2029\u20132032 Notes vs Peak 2026 Greenfield Capex & Fitch Negative Outlook",
       "target_price": null,
       "current_price": null,
       "ytm": null,
@@ -189,7 +189,7 @@
     ],
     "negatives": [
       "Heavy negative FCF (-$210m in 9M26 vs +$48m 9M25) from $285m capex ($459m FY26 greenfield budget) & working capital absorbs liquidity and pushed Fitch to Negative Outlook.",
-      "Higher coupon reset (refinancing 2.375% 2027s into 4.875%–6.000% 2031/2032s) increases annual interest burden.",
+      "Higher coupon reset (refinancing 2.375% 2027s into 4.875%\u20136.000% 2031/2032s) increases annual interest burden.",
       "15-Nov-26 Russian drone strike damaged Vyshgorod, Ukraine aluminum can plant (halted pending assessment) alongside Middle East/India glass supply chain friction."
     ],
     "background": {
@@ -200,7 +200,7 @@
     "recent_drivers": [
       "9M26 Results (24-Nov-26): Volumes +8% YoY, Net Sales +20% YoY, Adj. EBITDA $404m (+5% YoY; Q3 $124m -9% YoY on freight/contract assets), Capex $285m (+85%), FCF -$210m.",
       "Ukraine Drone Strike (15-Nov-26) & Russia Exit (10-Sep-26): Vyshgorod Ukraine can facility struck and offline for assessment; Russian exit closed for $122m gross proceeds.",
-      "2026 Bond Refinancing & Fitch Negative Outlook: Issued $500m 6.00% May-31 & EUR 500m 4.875% Jan-32 notes to retire 2027s; Fitch BB Negative on peak ~4.0x–4.3x leverage."
+      "2026 Bond Refinancing & Fitch Negative Outlook: Issued $500m 6.00% May-31 & EUR 500m 4.875% Jan-32 notes to retire 2027s; Fitch BB Negative on peak ~4.0x\u20134.3x leverage."
     ],
     "catalysts": [
       {
@@ -251,10 +251,10 @@
   "historical_notes": [
     {
       "date": "2026-12-24",
-      "title": "Initiation — CANPACK Group, Inc. / CANPACK S.A. (CANPCK)",
+      "title": "Initiation \u2014 CANPACK Group, Inc. / CANPACK S.A. (CANPCK)",
       "source": "CANPACK FY25/Q2-26/Q3-26 IR Releases & Fitch/S&P 2026 Reports (USD m)",
       "status": "Active",
-      "summary": "Initiated USD corp model: FY25 Net Sales $4.04bn, Adj. EBITDA $482m, FCF +$252m; 9M26 Adj. EBITDA $404m (+5%), Capex $285m, FCF -$210m; $122m Russia exit Sep-26; Nov-26 Ukraine strike; $1.84bn 2029–2032 bonds."
+      "summary": "Initiated USD corp model: FY25 Net Sales $4.04bn, Adj. EBITDA $482m, FCF +$252m; 9M26 Adj. EBITDA $404m (+5%), Capex $285m, FCF -$210m; $122m Russia exit Sep-26; Nov-26 Ukraine strike; $1.84bn 2029\u20132032 bonds."
     }
   ],
   "annotations": [
@@ -271,6 +271,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.3,
+      "ebitda": 514.0,
+      "fcf": -26.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
       "price": null,
       "ytm": null,

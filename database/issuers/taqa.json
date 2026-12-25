@@ -16,7 +16,7 @@
     "model_file": "TAQA_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8107-91c8-c494c0ae0794",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/TAQA_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-25",
     "model_type": "corp",
     "fcf_2024a": -1321.6,
     "net_leverage_2024a": 1.85,
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "AED",
-      "source": "TAQA FY2025 Audited Consolidated Financial Statements (ADX), read 24-Nov-26",
+      "source": "TAQA FY2025 Financial Statements (ADX / taqa.com, AED m), deepened 25-Dec-26",
       "revenue": 54800.0,
       "ebitda": 20700.0,
       "reported_ebitda": 20700.0,
@@ -38,7 +38,11 @@
       "observations": {
         "notes": "FY25 rev AED 54.8bn, EBITDA AED 20.7bn, FCF AED 6.6bn, gross debt AED 65.3bn."
       },
-      "calculated_ebitda": 20700.0
+      "calculated_ebitda": 20700.0,
+      "ocf": 19060.0,
+      "cfo": 19060.0,
+      "capex": 14500.0,
+      "cash_interest": 3020.0
     },
     {
       "period": "H126",
@@ -1281,6 +1285,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Aa3 / AA-",
+      "price": 98.5,
+      "ytm": 4.9,
+      "spread_bp": 85,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "Aa3 / AA-",
       "price": 98.5,
       "ytm": 4.9,

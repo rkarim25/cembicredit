@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/mtn.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- MTNSJ Eurobond Curve: price 99.4, YTM 6.9%, spread 285bp (as of 2026-12-02).
+- MTNSJ Eurobond Curve: price 99.4, YTM 6.9%, spread 285bp (as of 2026-12-25).
 - Rating as recorded: Ba2 (Moody's) / BB- Pos (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 177756.0 | 60095.0 |  |  | 0.7 |  |
-| 2025A | 218500.0 | 98500.0 |  | 21800.0 | 0.3 |  |
+| 2025A | 218500.0 | 98500.0 | 37612.0 | 21800.0 | 0.3 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=mtn) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/mtn.json)

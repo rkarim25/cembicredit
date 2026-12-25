@@ -16,7 +16,7 @@
     "model_file": "MOL_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8168-8d54-e9b5f3d2a820",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MOL_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-25",
     "model_type": "corp",
     "fcf_2024a": -22.2,
     "net_leverage_2024a": 1.1,
@@ -44,11 +44,11 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "MOL Group Q3 & 9M 2026 Financial Results Presentation (Slides 8, 11-12, USD m)",
+      "source": "MOL Group Q3 2026 Financial Report (pp.11, 30, 40, USD m), deepened 25-Dec-26",
       "net_debt": 1367.0,
       "net_leverage": 0.3,
       "observations": {
-        "notes": "9M26 USD CF: OCF before WC $3,712m, NWC build -$963m -> OCF $2,748m (tax paid $356m); organic capex $982m (excl $246m inorganic); Simplified FCF $2,701m (slide 12); Net Debt $1,367m (0.30x)."
+        "notes": "9M26 USD: OCF before WC $3,712m, OCF $2,748m (+26% YoY), Tax paid $356m, Organic Capex $982m, Interest paid ~$106.6m (HUF 33,881m at 317.7 HUF/USD), Simplified FCF (Clean CCS EBITDA - Organic Capex) $1,366m (+42% YoY)."
       },
       "ebitda": 3680.0,
       "calculated_ebitda": 3680.0,
@@ -56,7 +56,9 @@
       "cfo": 2748.0,
       "ocf": 2748.0,
       "capex": 982.0,
-      "tax_expense": 356.0
+      "tax_expense": 356.0,
+      "fcf": 1366.0,
+      "cash_interest": 106.6
     },
     {
       "period": "2024A",
@@ -1294,6 +1296,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": 0.74,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "BBB-",
       "price": 98.0,
       "ytm": 5.5,

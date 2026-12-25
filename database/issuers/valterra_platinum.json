@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "id": "valterra_platinum",
+    "name": "Valterra Platinum Ltd",
+    "ticker": "VAL",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+    "tier": "IG",
+    "benchmark_bond": "VAL001/002/003 ZAR 2.0B Senior Unsecured FRNs (2027/2029/2031) & ZAR 27.7B RCFs",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Valterra_Platinum_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-8195-a348-c5bb10af760c",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Valterra_Platinum_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "ZAR",
+    "provenance": "Built 25-Dec-26 from Valterra Platinum Audited FY25 & PwC-Reviewed H1 2026 Interim Results Booklet (ZAR m); quotes await [BBG].",
+    "fcf_2025a": 11534.0,
+    "net_leverage_2025a": -0.34
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Valterra Platinum 2026 Interim Results Booklet (Audited FY2025 Comparative, ZAR m), read 25-Dec-26",
+      "revenue": 116330.0,
+      "gross_profit": 28558.0,
+      "da": 8198.0,
+      "ebit": 22867.0,
+      "calculated_ebitda": 31065.0,
+      "reported_ebitda": 33369.0,
+      "ebitda": 33369.0,
+      "ebitda_margin_pct": 28.7,
+      "net_profit": 15813.0,
+      "ocf": 28853.0,
+      "cfo": 28853.0,
+      "capex": 17319.0,
+      "cash_interest": 1436.0,
+      "tax_expense": 2182.0,
+      "fcf": 11534.0,
+      "cash": 16602.0,
+      "gross_debt": 4702.0,
+      "net_debt": -11491.0,
+      "net_leverage": -0.34,
+      "assets": 170670.0,
+      "equity": 98943.0,
+      "observations": {
+        "notes": "Audited FY25 (post-Anglo American demerger): Net Rev R116,330m, GP R28,558m, D&A R8,198m, Adj. EBITDA R33,369m, NPAT R15,813m, OCF R28,853m (after R2,182m tax paid & R1,107m expensed interest paid; total cash interest R1,436m incl. R335m cap.), Capex R17,319m -> FCF R11,534m. Cash R16,602m vs R4,702m debt+leases (reported net cash R11,491m)."
+      }
+    },
+    {
+      "period": "H125",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Valterra Platinum H1 2026 Interim Results Booklet (PwC-Reviewed H1 2025 Comparative, ZAR m), read 25-Dec-26",
+      "revenue": 42337.0,
+      "gross_profit": 5121.0,
+      "da": 3968.0,
+      "ebit": 1514.0,
+      "calculated_ebitda": 5482.0,
+      "reported_ebitda": 6623.0,
+      "ebitda": 6623.0,
+      "ebitda_margin_pct": 15.6,
+      "net_profit": 790.0,
+      "ocf": 3058.0,
+      "cfo": 3058.0,
+      "capex": 7969.0,
+      "cash_interest": 814.0,
+      "tax_expense": 641.0,
+      "fcf": -4600.0,
+      "cash": 11849.0,
+      "gross_debt": 15232.0,
+      "net_debt": 4900.0,
+      "assets": 163102.0,
+      "equity": 85671.0,
+      "observations": {
+        "notes": "H125 (Amandelbult flood trough): Net Rev R42,337m, Adj. EBITDA R6,623m, OCF R3,058m, Capex R7,969m, FCF -R4.6bn, Net Debt R4.9bn (Gross Debt R14,359m + R873m leases vs Cash R11,849m)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Valterra Platinum H1 2026 Interim Results Booklet (PwC-Reviewed 30-Jun-26, ZAR m), read 25-Dec-26",
+      "revenue": 81811.0,
+      "gross_profit": 30903.0,
+      "da": 3805.0,
+      "ebit": 29825.0,
+      "calculated_ebitda": 33630.0,
+      "reported_ebitda": 33391.0,
+      "ebitda": 33391.0,
+      "ebitda_margin_pct": 40.8,
+      "net_profit": 21792.0,
+      "ocf": 32707.0,
+      "cfo": 32707.0,
+      "capex": 7587.0,
+      "cash_interest": 310.0,
+      "tax_expense": 4420.0,
+      "fcf": 25500.0,
+      "cash": 28146.0,
+      "gross_debt": 3323.0,
+      "net_debt": -23700.0,
+      "net_leverage": -0.39,
+      "assets": 186219.0,
+      "equity": 109001.0,
+      "observations": {
+        "notes": "PwC-reviewed H126: Net Rev R81,811m (+93% YoY on R45,993/oz PGM basket +66%), Adj. EBITDA R33,391m (+404% YoY, 41% margin), NPAT R21,792m, OCF R32,707m (after R4,420m tax paid & R267m expensed interest; total cash interest R310m), Capex R7,587m -> Company FCF R25,500m (OCF-Capex R25,120m). Cash R28,146m vs R2,000m bonds + R1,323m leases = R3,323m gross debt (reported net cash R23.7bn)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Valterra Senior Unsecured FRNs (VAL001 R378m May-27 / VAL002 R1,240m May-29 / VAL003 R382m May-31)",
+      "tranche_name": "JSE DMTN Senior Unsecured Floating Rate Notes (R2,000m)",
+      "instrument_type": "Senior Unsecured Domestic Notes",
+      "currency": "ZAR",
+      "amount_issued_usd_m": 111.1,
+      "amount_outstanding_usd_m": 111.1,
+      "coupon": "JIBAR + margin (7.95% avg rate)",
+      "maturity": "2031-05-18",
+      "maturity_date": "2031-05-18",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African Law",
+      "observation": "Issued May-26 under DMTN programme (R378m due May-27, R1,240m due May-29, R382m due May-31; $111.1m eq. at 18.0 ZAR/USD); JIBAR->ZARONIA transition by 31-Dec-26."
+    },
+    {
+      "instrument": "Valterra Committed Bank Credit Facilities (ZAR 27,695m Undrawn)",
+      "tranche_name": "Committed ZAR/USD Revolving Credit Facilities",
+      "instrument_type": "Revolving Credit Facilities",
+      "currency": "ZAR",
+      "amount_issued_usd_m": 1538.6,
+      "amount_outstanding_usd_m": 0.0,
+      "coupon": "JIBAR/ZARONIA or SOFR + margin",
+      "maturity": "2030-12-31",
+      "maturity_date": "2030-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African / English Law",
+      "observation": "R27,695m fully undrawn at 30-Jun-26 (R3.0bn <1Y, R8.2bn 1-2Y, R15.5bn 3-4Y, R1.0bn 18m notice) providing R54.8bn total liquidity with R28.1bn cash."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 38.6,
+    "2028": 11.1,
+    "2029": 99.4,
+    "2030_plus": 35.5,
+    "total_outstanding_usd_m": 184.6,
+    "source": "Valterra H1-26 Note 15 & Note 16 (R2,000m VAL001–VAL003 notes + R1,323m lease liabilities = R3,323m / $184.6m at 18.0 ZAR/USD)."
+  },
+  "covenant_analysis": {
+    "summary": "Committed ZAR 27.7bn bank facilities carry standard corporate net leverage and interest cover covenants; H1-26 actual is R23.7bn net cash and 107.7x EBITDA interest cover.",
+    "covenants": [
+      {
+        "covenant": "Interest Cover (Adj. EBITDA / Finance Cost)",
+        "limit": ">= 3.5x",
+        "actual": "107.7x in H1-26 (23.6x in FY25)",
+        "headroom": "Massive headroom; R23.7bn net cash vs R3.3bn gross debt+leases"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "ZAR 27,695m Undrawn Committed Bank Facilities + ZAR 28,146m Cash",
+    "total_committed_capacity_usd_m": 1538.6,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1538.6,
+    "cash_and_equivalents_usd_m": 1563.7,
+    "total_liquidity_usd_m": 3102.3,
+    "maturity_date": "2030-12-31",
+    "notes": "Company-reported total liquidity headroom of R54.8bn (~$3.04bn) at 30-Jun-26, comfortably covering R15bn interim dividends and capex."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 100.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "South African Companies Act",
+    "thesis": "World's premier tier-1 PGM producer (Mogalakwena open-pit flagship, AISC $996/3E oz) holding R28.1bn cash against R3.3bn debt+leases (R23.7bn net cash) and R109bn book equity, implying 100% par asset coverage even in severe PGM downturns."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Overweight / Fortress Tier-1 PGM Balance Sheet (R23.7bn Net Cash, AISC $996/oz)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Valterra Platinum (formerly Anglo American Platinum, demerged 2025) delivered a blockbuster H1-26: Adj. EBITDA surged 404% YoY to R33.4bn (equal to all of FY25) on a +66% Rand PGM basket rally, generating R25.5bn FCF and doubling net cash to R23.7bn against just R2.0bn of DMTN bonds. Low-cost Mogalakwena open-pit scale ($996/oz AISC) and R54.8bn liquidity provide top-decile SA corporate resilience."
+    },
+    "positives": [
+      "Tier-1 cost curve & asset quality: Flagship Mogalakwena open-pit mine drives group AISC of $996/3E oz (down 21% YoY), generating 50% mining EBITDA margin in H1-26.",
+      "Fortress net-cash balance sheet: H1-26 cash of R28.15bn vs R2.00bn DMTN bonds (R3.32bn incl. leases) = R23.7bn net cash; R54.8bn total liquidity.",
+      "Explosive FCF conversion: H1-26 OCF reached R32.71bn vs R7.59bn capex, yielding R25.50bn FCF (69.1% ROCE)."
+    ],
+    "negatives": [
+      "Generous dividend payout policy: Declared R15.0bn (R57/sh) H1-26 dividend (~60% of FCF) after R11.4bn FY25 final dividend, absorbing excess cash.",
+      "PGM basket price & Eskom/weather cyclicality: H1-25 Amandelbult floods and depressed PGM prices previously swung FCF to -R4.6bn and net debt to R4.9bn.",
+      "JIBAR to ZARONIA benchmark transition: R2.0bn DMTN FRNs and R27.7bn bank facilities must transition from JIBAR upon its 31-Dec-26 cessation."
+    ],
+    "background": {
+      "business_overview": "World's largest primary PGM producer by value (platinum, palladium, rhodium, ruthenium, chrome) operating Mogalakwena, Amandelbult, Mototolo, Unki (Zimbabwe), and Modikwa (JV) plus smelting/refining.",
+      "asset_perimeter": "R186.2bn total assets at 30-Jun-26 (R111.9bn PPE/CWIP, R32.4bn inventories, R28.1bn cash) and R109.0bn equity.",
+      "ownership_governance": "Primary JSE (VAL) & secondary LSE listing post-2025 demerger from Anglo American plc; PwC-audited."
+    },
+    "recent_drivers": [
+      "H1-26 Results (27-Jul-26): Net rev R81.81bn (+93% YoY), Adj. EBITDA R33.39bn (+404%), NPAT R21.79bn, OCF R32.71bn, FCF R25.50bn, Net Cash R23.70bn.",
+      "May-26 Debut DMTN Issuance: Issued R2.0bn senior unsecured FRNs (VAL001 R378m May-27, VAL002 R1,240m May-29, VAL003 R382m May-31) while paying down R4.05bn net bank facilities.",
+      "Amandelbult Recovery: Refined PGM output rose 25% YoY to 1.74Moz in H1-26 following Feb-25 flood recovery."
+    ],
+    "catalysts": [
+      {
+        "date": "2026-12-31",
+        "event": "SARB JIBAR Cessation & ZARONIA Transition",
+        "impact": "Formal rate fallback transition on R2.0bn VAL001–VAL003 FRNs and R27.7bn committed credit lines."
+      },
+      {
+        "date": "2027-02-23",
+        "event": "FY 2026 Audited Annual Results & Final Dividend",
+        "impact": "Confirms full-year PGM windfall FCF, 2027 capex guidance, and any inaugural USD Eurobond plans."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Clarify capital allocation ceiling between special/ordinary dividends (R15bn H1-26) and sustaining a permanent net cash buffer through PGM cycles.",
+        "focus_area": "Financial Policy",
+        "relevance": "Determines whether net cash stays >R15bn."
+      },
+      {
+        "question": "Confirm seamless fallback mechanics for VAL001–VAL003 FRNs upon JIBAR cessation on 31-Dec-26.",
+        "focus_area": "Debt Documentation",
+        "relevance": "Ensures zero basis mismatch across R2.0bn listed ZAR notes."
+      },
+      {
+        "question": "Detail appetite for debut USD Eurobond issuance versus maintaining R27.7bn domestic/syndicated RCF liquidity.",
+        "focus_area": "DCM Pipeline",
+        "relevance": "Gauges potential South African IG/BB+ CEMBI supply."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Production, AISC & Capital Discipline",
+      "management_target": "3.0–3.4Moz M&C production, keep AISC <$1,050/3E oz, maintain net cash / <1.0x leverage",
+      "current_runrate": "H1-26 AISC $996/3E oz (-21% YoY), Adj. EBITDA R33.39bn, FCF R25.50bn, Net Cash R23.70bn",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Basket rally (+85% USD / +66% ZAR) and Amandelbult recovery produced H1-26 EBITDA equal to full-year FY25.",
+      "last_guided_source": "Valterra Platinum H1 2026 Interim Results Booklet (27-Jul-26)",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-23",
+    "period": "FY 2026 Audited Annual Financial Statements",
+    "source": "Valterra Platinum JSE / LSE Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — Valterra Platinum Ltd (VAL)",
+      "source": "Valterra Audited FY25 & PwC-Reviewed H126 Booklet (ZAR m)",
+      "status": "Active",
+      "summary": "Initiated ZAR corp model: FY25 rev R116,330m, Adj. EBITDA R33,369m, FCF R11,534m, Net Cash R11,491m; H126 rev R81,811m, Adj. EBITDA R33,391m, OCF R32,707m, FCF R25,500m, Net Cash R23,700m."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "valterra_platinum",
+      "section": "Financials & Liquidity",
+      "date": "2026-12-25",
+      "source": "Valterra H1-26 Interim Booklet (27-Jul-26)",
+      "note": "H1-26 rev R81,811m (+93% YoY), Adj. EBITDA R33,391m (+404%), OCF R32,707m, FCF R25,500m, Net Cash R23,700m vs R2.0bn DMTN FRNs & R54.8bn total liquidity."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

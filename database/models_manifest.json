@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:15:12Z",
-  "verified_count": 352,
+  "generated_at": "2026-12-25T05:12:55Z",
+  "verified_count": 358,
   "excluded_count": 4,
   "issuers": {
     "abb_az": {
@@ -584,7 +584,8 @@
       "currency": "MAD",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -1304,6 +1305,18 @@
       ],
       "audit_passed": true
     },
+    "dno": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "DNO_ASA_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "doha_bank": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1697,6 +1710,30 @@
       ],
       "audit_passed": true
     },
+    "ferrexpo": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ferrexpo_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "fertiglobe": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Fertiglobe_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "fibabanka": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1729,7 +1766,9 @@
       "currency": "NGN",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -3020,6 +3059,18 @@
       ],
       "audit_passed": true
     },
+    "omniyat": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Omniyat_Holdings_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A"
+      ],
+      "audit_passed": true
+    },
     "omv_petrom": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3049,6 +3100,18 @@
       "verified": true,
       "provenance": "Filings-Full",
       "model_file": "OQ_SAOC_Credit_Model.xlsx",
+      "currency": "OMR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "oqgn": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "OQ_Gas_Networks_Credit_Model.xlsx",
       "currency": "OMR",
       "periods": [
         "2024A",
@@ -4113,6 +4176,18 @@
         "2024A",
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "valterra_platinum": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Valterra_Platinum_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2025A",
+        "H125",
+        "H126"
       ],
       "audit_passed": true
     },

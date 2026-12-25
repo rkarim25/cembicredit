@@ -132,7 +132,7 @@
       "currency": "OMR",
       "amount_issued_usd_m": 208.0,
       "amount_outstanding_usd_m": 208.0,
-      "coupon": "6.50%–7.00%",
+      "coupon": "6.50%\u20137.00%",
       "maturity": "2099-12-31",
       "maturity_date": "2099-12-31",
       "seniority": "Additional Tier 1",
@@ -269,7 +269,7 @@
   "historical_notes": [
     {
       "date": "2026-12-24",
-      "title": "Initiation — Oman Arab Bank SAOG (OAB)",
+      "title": "Initiation \u2014 Oman Arab Bank SAOG (OAB)",
       "source": "OAB Audited FY24-FY25 FS, 1H26 Pres & Unaudited 9M26 FS (OMR m)",
       "status": "Active",
       "summary": "Initiated OMR bank model: 9M26 assets OMR 4,828.1m, loans OMR 3,874.5m, deposits OMR 3,933.6m, NPAT OMR 28.2m (+20.7%), CAR 18.66%, CET1 11.40%, NPL 5.37%; Jun-26 $400m 6.75% AT1 XS3303713310."
@@ -289,6 +289,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
       "price": null,
       "ytm": null,

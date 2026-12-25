@@ -1,0 +1,324 @@
+{
+  "metadata": {
+    "id": "dno",
+    "name": "DNO ASA",
+    "ticker": "DNO",
+    "country": "Iraq",
+    "region": "GCC",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+    "tier": "HY",
+    "benchmark_bond": "DNO05 9.25% Jun 2029 ($400m, NO0013243766) & DNO06 8.50% Mar 2030 ($600m, NO0013511113)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "DNO_ASA_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-8115-b34f-ff2c14b30ae9",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DNO_ASA_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 25-Dec-26 from DNO ASA FY24/FY25 Interim Financial Statements, Q1-26 Report & Q3-26 Results Presentation (Oslo Bors NewsWeb, USD m); quotes await [BBG].",
+    "fcf_2025a": -36.6,
+    "net_leverage_2025a": 1.05
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "DNO ASA 2025 Interim Results Report (FY2024 Comparative, USD m), read 25-Dec-26",
+      "revenue": 666.8,
+      "gross_profit": 259.9,
+      "da": 184.1,
+      "ebit": 6.1,
+      "calculated_ebitda": 333.3,
+      "reported_ebitda": 333.3,
+      "ebitda": 333.3,
+      "ebitda_margin_pct": 50.0,
+      "net_profit": -27.1,
+      "ocf": 413.0,
+      "cfo": 413.0,
+      "capex": 287.0,
+      "cash_interest": 53.7,
+      "tax_expense": 0.8,
+      "fcf": 58.8,
+      "cash": 899.0,
+      "gross_debt": 790.5,
+      "net_debt": -99.0,
+      "net_leverage": -0.3,
+      "assets": 2966.1,
+      "equity": 1080.0,
+      "observations": {
+        "notes": "FY24: Rev $666.8m, GP $259.9m, EBITDA $333.3m (EBITDAX $422.2m), OCF $413.0m (after $53.7m interest & $0.8m tax), Capex $287.0m ($199.8m tang + $87.2m intang), Company FCF $58.8m. Cash $899.0m vs $790.5m carrying debt = $99.0m net cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+      "revenue": 1474.0,
+      "gross_profit": 598.7,
+      "da": 403.4,
+      "ebit": 512.8,
+      "calculated_ebitda": 843.6,
+      "reported_ebitda": 843.6,
+      "ebitda": 843.6,
+      "ebitda_margin_pct": 57.2,
+      "net_profit": -25.2,
+      "ocf": 589.8,
+      "cfo": 589.8,
+      "capex": 618.0,
+      "cash_interest": 105.8,
+      "tax_expense": 263.7,
+      "fcf": -36.6,
+      "cash": 453.7,
+      "gross_debt": 1328.5,
+      "net_debt": 885.9,
+      "net_leverage": 1.05,
+      "assets": 5998.3,
+      "equity": 1328.5,
+      "observations": {
+        "notes": "FY25 (Sval Energi consolidated from 1-Jun-25): Rev $1,474.0m (+121%), EBITDA $843.6m (EBITDAX $980.0m), EBIT $512.8m, Net Loss -$25.2m (after $422.6m Norwegian tax), OCF $589.8m (after $263.7m tax & $105.8m interest), Capex $618.0m ($487.7m tang + $130.3m intang), FCF -$36.6m. Cash $453.7m, Gross Debt $1,328.5m ($1.0bn bonds + $339.4m prepayment; excl. $400m equity-accounted 10.75% hybrid), Net Debt $885.9m (1.05x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "DNO ASA Q3 2026 Results Presentation & Release (29-Oct-26, Oslo Bors NewsWeb, USD m), read 25-Dec-26",
+      "revenue": 2411.3,
+      "ebit": 1363.7,
+      "ebitda": 1820.0,
+      "calculated_ebitda": 1820.0,
+      "reported_ebitda": 1820.0,
+      "ebitda_margin_pct": 75.5,
+      "net_profit": 234.7,
+      "ocf": 1682.0,
+      "cfo": 1682.0,
+      "fcf": 761.7,
+      "cash": 1007.6,
+      "gross_debt": 1239.5,
+      "net_debt": 231.9,
+      "equity": 1416.0,
+      "observations": {
+        "notes": "9M26 (Q1 $627.3m + Q2 $761.0m + Q3 $1,023.0m rev; Q1 $283.7m + Q2 $439.0m + Q3 $641.0m EBIT; Q1 $50.6m + Q2 $83.0m + Q3 $101.1m NPAT; Q1 $383m + Q2 $639m + Q3 $660m OCF): 9M26 FCF $761.7m ($326.5m in Q3-26 alone; Q3-26 EBITDA $798.4m). Cash surged to $1,007.6m, slashing Net Debt to $231.9m (from $885.9m at YE25) alongside final $5.214/sh Capricorn Energy bid."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "DNO ASA $400m 9.250% Senior Unsecured Bonds due Jun 2029 (DNO05)",
+      "tranche_name": "DNO05 9.250% Senior Unsecured Bonds (Jun-29)",
+      "instrument_type": "Senior Unsecured Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 400.0,
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "9.250%",
+      "maturity": "2029-06-04",
+      "maturity_date": "2029-06-04",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Norwegian Law",
+      "isin": "NO0013243766",
+      "observation": "Nordic Trustee bond; covenants min $40m liquidity and >=30% equity ratio or >=$600m equity."
+    },
+    {
+      "instrument": "DNO ASA $600m 8.500% Senior Unsecured Bonds due Mar 2030 (DNO06)",
+      "tranche_name": "DNO06 8.500% Senior Unsecured Bonds (Mar-30)",
+      "instrument_type": "Senior Unsecured Bonds",
+      "currency": "USD",
+      "amount_issued_usd_m": 600.0,
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "8.500%",
+      "maturity": "2030-03-27",
+      "maturity_date": "2030-03-27",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Norwegian Law",
+      "isin": "NO0013511113",
+      "observation": "Issued Mar-25 at par; redeemed $350m DNO04 7.875% 2026s early in Apr-25."
+    },
+    {
+      "instrument": "DNO ASA $400m 10.750% Subordinated Hybrid Bonds due 2085 (DNO07)",
+      "tranche_name": "DNO07 10.750% Subordinated Hybrid (1st Call Dec-30)",
+      "instrument_type": "Subordinated Hybrid Capital",
+      "currency": "USD",
+      "amount_issued_usd_m": 400.0,
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "10.750%",
+      "maturity": "2085-06-17",
+      "maturity_date": "2085-06-17",
+      "seniority": "Subordinated Hybrid (IFRS Equity)",
+      "governing_law": "Norwegian Law",
+      "isin": "NO0013582627",
+      "observation": "Issued Jun-25 to back Sval Energi M&A; 1st call 5.5Y, 500bps step-up at 6Y; 99.98% classified as IFRS equity ($393.5m net)."
+    },
+    {
+      "instrument": "North Sea Offtake Prepayment & RCF Facilities (Up to $910m Committed)",
+      "tranche_name": "ENGIE / ExxonMobil / Shell Offtake Prepayment Facilities",
+      "instrument_type": "Working Capital / Offtake Prepayment",
+      "currency": "USD",
+      "amount_issued_usd_m": 910.0,
+      "amount_outstanding_usd_m": 250.5,
+      "coupon": "SOFR / RFR + margin",
+      "maturity": "2027-12-31",
+      "maturity_date": "2027-12-31",
+      "seniority": "OpCo Offtake-Backed",
+      "governing_law": "English / Norwegian Law",
+      "observation": "$500m gas offtake facility (ENGIE) + $410m oil facilities (ExxonMobil/Shell); ~$339.4m drawn at YE25, ~$250m implied at Q3-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 250.5,
+    "2028": 0.0,
+    "2029": 400.0,
+    "2030_plus": 1000.0,
+    "total_outstanding_usd_m": 1650.5,
+    "source": "DNO FY25 Note 10/11 & Q3-26 Balance Sheet ($400m Jun-29 DNO05 + $600m Mar-30 DNO06 + $400m Hybrid + ~$250.5m prepayment)."
+  },
+  "covenant_analysis": {
+    "summary": "DNO05/DNO06 Nordic bond covenants require minimum $40m liquidity and either >=30% equity ratio or >=$600m total equity; Q3-26 cash is $1,007.6m and equity $1,416m.",
+    "covenants": [
+      {
+        "covenant": "Minimum Liquidity (DNO05 / DNO06 Bonds)",
+        "limit": ">= $40.0m",
+        "actual": "$1,007.6m cash at 30-Sep-26",
+        "headroom": "$967.6m cash headroom plus undrawn offtake lines"
+      },
+      {
+        "covenant": "Minimum Equity / Equity Ratio",
+        "limit": ">= 30% equity ratio OR >= $600m equity",
+        "actual": "$1,416.0m total equity at 30-Sep-26",
+        "headroom": "$816.0m headroom above $600m floor"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "North Sea Offtake Prepayment Lines ($910m Committed) + $1,007.6m Cash",
+    "total_committed_capacity_usd_m": 910.0,
+    "drawn_amount_usd_m": 250.5,
+    "undrawn_available_usd_m": 659.5,
+    "cash_and_equivalents_usd_m": 1007.6,
+    "total_liquidity_usd_m": 1667.1,
+    "maturity_date": "2027-12-31",
+    "notes": "Q3-26 cash hit $1,008m ($454m YE25) even before Q4 Kurdistan realized oil pricing rose to $45/bbl."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 3.5,
+    "restructuring_framework": "Norwegian Nordic Trustee Bond Law",
+    "thesis": "Post-Sval Energi M&A and Kurdistan Tawke restart, North Sea output (85.4 kboepd) plus Tawke cash sales ($45/bbl prepaid into international accounts) lowered net debt to $231.9m vs $1.0bn senior bonds ($400m equity-like hybrid sits junior)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Overweight / Rapid Deleveraging to $232m Net Debt (182 MMboe 2P & $1.01bn Cash)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "DNO ASA transformed its credit profile via the Jun-25 Sval Energi acquisition (lifting North Sea production to 85.4 kboepd) and mid-2026 Kurdistan Tawke restart (54.9 kboepd net, Q4 prices raised to $45/bbl prepaid). Q3-26 revenue hit an all-time high of $1,023m with $326.5m quarterly FCF ($761.7m 9M26 FCF), pushing cash to $1,007.6m and cutting net debt to $231.9m ahead of the Capricorn Energy M&A."
+    },
+    "positives": [
+      "Massive deleveraging momentum: 9M26 FCF of $761.7m slashed net debt from $885.9m (YE25) to $231.9m (Q3-26) with $1,007.6m cash vs $1.0bn senior bonds.",
+      "Diversified North Sea cash engine: Norwegian/UK North Sea contributed 85.4 kboepd in Q3-26 (targeting 100 kboepd by 2030 via 6 developments under execution), anchoring cash flow against Middle East disruption.",
+      "Kurdistan prepaid cash economics: Resumed Tawke output (73.2 kboepd gross) sold at $45/bbl (Oct-26, up ~50% YTD) with 100% advance payment into international bank accounts."
+    ],
+    "negatives": [
+      "M&A cash outlay & reinvestment: Final cash offer of $5.214/share for Capricorn Energy plc (announced Sep-26) and North Sea capex/tax instalments ($136m Q3-26 tax) will absorb part of the $1.01bn cash pile.",
+      "Kurdistan geopolitical & KRG arrears risk: Precautionary Tawke shutdown in Q1/Q2-26 after US-Israel-Iran strikes halted exports; $291.5m past-due 2022–23 KRG arrears remain unpaid.",
+      "Structural subordination to OpCo prepayments & Norwegian tax: Senior HoldCo bonds ($1.0bn) sit behind Norwegian 78% petroleum tax and up to $910m North Sea offtake prepayment lines."
+    ],
+    "background": {
+      "business_overview": "Oslo-listed international oil & gas producer operating the flagship Tawke license (75%, Kurdistan Iraq) and a scaled Norwegian/UK Continental Shelf portfolio post-Sval Energi acquisition.",
+      "asset_perimeter": "182 MMboe net 2P reserves + 236 MMboe 2C resources; Q3-26 net output 142.8 kboepd (85.4 North Sea, 54.9 Kurdistan, 2.5 Côte d'Ivoire — divested in Q3-26).",
+      "ownership_governance": "Oslo Børs listed (DNO); RAK Petroleum / Bijan Mossavar-Rahmani largest shareholder (~45%)."
+    },
+    "recent_drivers": [
+      "Q3-26 Record Results (29-Oct-26): Revenue $1,023m (+35% QoQ), EBITDA $798.4m, EBIT $641.1m, NPAT $101.1m, OCF $660m, FCF $326.5m (9M26 $761.7m), Cash $1,007.6m, Net Debt $231.9m.",
+      "Kurdistan Price Surge & Côte d'Ivoire Exit: Tawke local sales raised to $45/bbl in Oct-26 (paid in advance offshore); divested Côte d'Ivoire at 24% IRR.",
+      "Capricorn Energy Final Offer (28-Sep-26): Final cash offer of $5.214/share for UK-listed Capricorn Energy plc (Egypt/UK assets)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-05",
+        "event": "Q4 / FY 2026 Interim Results & Capricorn Energy Offer Closing Update",
+        "impact": "Verifies Q4 $45/bbl Kurdistan cash generation, year-end net cash/debt post-Capricorn M&A, and 2027 North Sea Bestla first oil."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "Bestla Field First Oil (Norwegian North Sea)",
+        "impact": "Adds new high-margin North Sea barrels toward 100 kboepd 2030 target."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide pro-forma net debt and liquidity bridge post-completion of the final $5.214/share Capricorn Energy cash acquisition.",
+        "focus_area": "M&A & Leverage",
+        "relevance": "Measures cash burn from Capricorn buyout against $1.01bn Q3-26 cash."
+      },
+      {
+        "question": "Detail terms for Iraq-Türkiye pipeline (ITP) export resumption vs. sustaining $45/bbl advance-paid local Kurdistan sales.",
+        "focus_area": "Kurdistan Monetisation",
+        "relevance": "Determines Kurdistan FCF stability and $291.5m KRG arrears recovery."
+      },
+      {
+        "question": "Confirm 2027 North Sea capex budget ($160m exploration) and minimum liquidity floor above the $40m bond covenant.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Assesses FCF coverage of NOK 0.375/sh quarterly dividends and $43m/yr hybrid coupon."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Production Guidance & Exploration Capex Discipline",
+      "management_target": "FY26 North Sea ~86 kboepd & Kurdistan ~50 kboepd gross; 2026 exploration spend cut $40m to $160m",
+      "current_runrate": "Q3-26 total net 142.8 kboepd (North Sea 85.4, Kurdistan 54.9), 9M26 FCF $761.7m, Net Debt $231.9m",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Q3 Kurdistan resumption at $38.5–$45/bbl and record North Sea volumes drove $326.5m Q3 FCF.",
+      "last_guided_source": "DNO ASA Q3 2026 Presentation (29-Oct-26)",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-05",
+    "period": "Q4 & Full-Year 2026 Interim Results",
+    "source": "DNO ASA Oslo Bors Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — DNO ASA (DNO)",
+      "source": "DNO FY24-FY25 Interim FS, Q1-26 & Q3-26 Results Presentation (Oslo Bors)",
+      "status": "Active",
+      "summary": "Initiated USD HY E&P model: FY25 rev $1,474m, EBITDA $843.6m, Net Debt $885.9m; Q3-26 rev $1,023m, EBITDA $798.4m, 9M26 FCF $761.7m, Net Debt slashed to $231.9m ($1,007.6m cash) vs $1.0bn 2029–30 senior bonds."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "dno",
+      "section": "Financials & Deleveraging",
+      "date": "2026-12-25",
+      "source": "DNO Q3-26 Results Presentation (29-Oct-26)",
+      "note": "Q3-26 rev $1,023m, EBITDA $798.4m, OCF $660m, 9M26 FCF $761.7m; Net Debt dropped to $231.9m ($1,007.6m cash) vs $400m 9.25% Jun-29 & $600m 8.50% Mar-30 senior bonds."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.3,
+      "ebitda": 333.3,
+      "fcf": 58.8,
+      "guidance_status": "On Track"
+    }
+  ]
+}

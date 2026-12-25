@@ -95,7 +95,7 @@
       "currency": "EUR",
       "amount_issued_usd_m": 583.2,
       "amount_outstanding_usd_m": 583.2,
-      "coupon": "EURIBOR + 1.35%–1.70%",
+      "coupon": "EURIBOR + 1.35%\u20131.70%",
       "maturity": "2030-11-30",
       "maturity_date": "2030-11-30",
       "seniority": "Senior Unsecured",
@@ -123,7 +123,7 @@
       "currency": "EUR",
       "amount_issued_usd_m": 432.0,
       "amount_outstanding_usd_m": 0.0,
-      "coupon": "EURIBOR + 1.35%–1.70%",
+      "coupon": "EURIBOR + 1.35%\u20131.70%",
       "maturity": "2030-11-30",
       "maturity_date": "2030-11-30",
       "seniority": "Senior Unsecured",
@@ -147,7 +147,7 @@
         "covenant": "Pre-IFRS 16 Net Leverage (Term Loans / FRN)",
         "limit": "<= 2.80x (Term Loans) / <= 3.50x (FRNs)",
         "actual": "0.7x at 30-Sep-26 (EUR 434m / EUR 649m pre-IFRS 16 EBITDA)",
-        "headroom": "2.1x turns below Term Loan ceiling; within 0.5x–1.5x management target"
+        "headroom": "2.1x turns below Term Loan ceiling; within 0.5x\u20131.5x management target"
       },
       {
         "covenant": "Pre-IFRS 16 Interest Cover",
@@ -165,7 +165,7 @@
     "cash_and_equivalents_usd_m": 253.8,
     "total_liquidity_usd_m": 685.8,
     "maturity_date": "2030-11-30",
-    "notes": "Zero debt maturities before Nov-2028; EUR 635m total liquidity (EUR 235m cash + EUR 400m undrawn RCF) supports EUR 400m FY27–FY29 buyback and 30% dividend payout."
+    "notes": "Zero debt maturities before Nov-2028; EUR 635m total liquidity (EUR 235m cash + EUR 400m undrawn RCF) supports EUR 400m FY27\u2013FY29 buyback and 30% dividend payout."
   },
   "recovery_analysis": {
     "recovery_floor_pct": 95.0,
@@ -182,7 +182,7 @@
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Pepco Group (Ba2/BB) completed a decisive simplification in FY26 (divesting Dealz Poland in Jul-26 after Poundland in Jun-25), lifting continuing gross margin +190bps to 50.8% and record IFRS 16 EBITDA +16% to EUR 973m (pre-IFRS 16 EUR 649m). While pre-IFRS 16 leverage is just 0.7x with EUR 368m levered FCF and zero maturities until Nov-28, management is returning 100% of excess FCF (EUR 603m in FY26; new EUR 400m FY27–FY29 buyback) targeting 0.5x–1.5x leverage."
+      "summary": "Pepco Group (Ba2/BB) completed a decisive simplification in FY26 (divesting Dealz Poland in Jul-26 after Poundland in Jun-25), lifting continuing gross margin +190bps to 50.8% and record IFRS 16 EBITDA +16% to EUR 973m (pre-IFRS 16 EUR 649m). While pre-IFRS 16 leverage is just 0.7x with EUR 368m levered FCF and zero maturities until Nov-28, management is returning 100% of excess FCF (EUR 603m in FY26; new EUR 400m FY27\u2013FY29 buyback) targeting 0.5x\u20131.5x leverage."
     },
     "positives": [
       "Pure-play CEE discount retail moat (4,268 stores, 50.8% gross margin, +6.0% LFL ex-FMCG, +9.5% Q4 FY26 LFL) with record EUR 973m IFRS 16 / EUR 649m pre-IFRS 16 EBITDA.",
@@ -190,8 +190,8 @@
       "Clean maturity wall post Nov-25 refinancing: effective interest cost cut from 6.3% to 4.6% (18.4x interest cover), EUR 635m liquidity, no debt due before Nov-2028."
     ],
     "negatives": [
-      "Aggressive shareholder distributions: EUR 603m returned in FY26 (taking cash down EUR 229m to EUR 235m and book equity to -EUR 99.1m) plus new EUR 400m FY27–FY29 buyback caps deleveraging.",
-      "Residual exposure to Poundland restructuring (£30m secured loan due 2030 & £30m overdraft) and Dealz vendor financing (up to £20m until Jan-28).",
+      "Aggressive shareholder distributions: EUR 603m returned in FY26 (taking cash down EUR 229m to EUR 235m and book equity to -EUR 99.1m) plus new EUR 400m FY27\u2013FY29 buyback caps deleveraging.",
+      "Residual exposure to Poundland restructuring (\u00a330m secured loan due 2030 & \u00a330m overdraft) and Dealz vendor financing (up to \u00a320m until Jan-28).",
       "Heavy lease footprint (EUR 1,728m IFRS 16 leases after +EUR 613m 10-year UEL extension) lifts IFRS 16 net leverage to 2.2x; PLN/USD/CNY import FX sensitivity."
     ],
     "background": {
@@ -202,7 +202,7 @@
     "recent_drivers": [
       "FY26 Results (09-Dec-26): Rev EUR 4,558.1m (+8.9%), Underlying EBITDA EUR 973m (+16%), pre-IFRS 16 EBITDA EUR 649m (+22.5%), Levered FCF EUR 368m (+19.5%), Net Debt pre-IFRS 16 EUR 434m (0.7x).",
       "Capital Structure Overhaul & Sep-26 Upsize: Redeemed EUR 375m 7.25% Jun-28 bond via PLN 600m Nov-30 FRN (4.4% EUR swapped) & EUR 540m Nov-28/Nov-30 Term Loans + EUR 400m RCF; Moody's upgraded to Ba2.",
-      "FY27 Guidance & Capital Returns: Guided FY27 rev >+9%, EBITDA >+10%, EPS >+20%; proposed EUR 114m dividend (30% payout) + launched EUR 400m FY27–FY29 buyback."
+      "FY27 Guidance & Capital Returns: Guided FY27 rev >+9%, EBITDA >+10%, EPS >+20%; proposed EUR 114m dividend (30% payout) + launched EUR 400m FY27\u2013FY29 buyback."
     ],
     "catalysts": [
       {
@@ -213,17 +213,17 @@
       {
         "date": "2027-03-09",
         "event": "Warsaw Capital Markets Day",
-        "impact": "Sets mid-term store rollout (600 Western Europe stores FY27–FY30), capex (EUR 160–180m/yr), and leverage corridor targets."
+        "impact": "Sets mid-term store rollout (600 Western Europe stores FY27\u2013FY30), capex (EUR 160\u2013180m/yr), and leverage corridor targets."
       }
     ],
     "management_questions": [
       {
-        "question": "Clarify minimum pre-IFRS 16 cash buffer and whether net leverage will remain <=1.0x as the EUR 400m FY27–FY29 buyback and EUR 114m dividend execute.",
+        "question": "Clarify minimum pre-IFRS 16 cash buffer and whether net leverage will remain <=1.0x as the EUR 400m FY27\u2013FY29 buyback and EUR 114m dividend execute.",
         "focus_area": "Financial Policy",
         "relevance": "Determines path to BB+/IG versus staying at Ba2/BB."
       },
       {
-        "question": "Quantify remaining cash exposure to Poundland (£30m loan + £30m overdraft) and Dealz (£20m vendor facility).",
+        "question": "Quantify remaining cash exposure to Poundland (\u00a330m loan + \u00a330m overdraft) and Dealz (\u00a320m vendor facility).",
         "focus_area": "Contingent Liabilities",
         "relevance": "Assesses tail risk from exited FMCG banners."
       },
@@ -236,8 +236,8 @@
   },
   "management_guidance_tracker": [
     {
-      "guidance_metric": "FY27 Growth & 0.5x–1.5x Pre-IFRS 16 Leverage Target",
-      "management_target": "FY27 Rev >+9%, Underlying EBITDA >+10%, Pre-IFRS 16 Net Debt/EBITDA 0.5x–1.5x",
+      "guidance_metric": "FY27 Growth & 0.5x\u20131.5x Pre-IFRS 16 Leverage Target",
+      "management_target": "FY27 Rev >+9%, Underlying EBITDA >+10%, Pre-IFRS 16 Net Debt/EBITDA 0.5x\u20131.5x",
       "current_runrate": "FY26 Rev +8.9%, EBITDA +16.0%, Pre-IFRS 16 Leverage 0.7x (EUR 434m), Levered FCF EUR 368m",
       "tracking_status": "Ahead",
       "variance_analysis": "Q4 FY26 LFL (+9.5% ex-FMCG) and +190bps gross margin expansion exceeded prior FY26 guidance.",
@@ -253,10 +253,10 @@
   "historical_notes": [
     {
       "date": "2026-12-24",
-      "title": "Initiation — Pepco Group N.V. (PCO)",
+      "title": "Initiation \u2014 Pepco Group N.V. (PCO)",
       "source": "Pepco Group FY26 Preliminary Results & 2026 Annual Report (EUR m)",
       "status": "Active",
-      "summary": "Initiated EUR corp model from FY25–FY26 primary results: FY26 rev EUR 4,558.1m, IFRS 16 EBITDA EUR 973m (pre-IFRS 16 EUR 649m), levered FCF EUR 368m, pre-IFRS 16 net debt EUR 434m (0.7x), Ba2/BB."
+      "summary": "Initiated EUR corp model from FY25\u2013FY26 primary results: FY26 rev EUR 4,558.1m, IFRS 16 EBITDA EUR 973m (pre-IFRS 16 EUR 649m), levered FCF EUR 368m, pre-IFRS 16 net debt EUR 434m (0.7x), Ba2/BB."
     }
   ],
   "annotations": [
@@ -273,6 +273,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
       "price": null,
       "ytm": null,

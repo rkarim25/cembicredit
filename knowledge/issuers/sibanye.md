@@ -4,13 +4,13 @@ _Page created 25-Nov-26 from `database/issuers/sibanye.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba3 (Moody's) / BB- (S&P).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 5970.0 | 1950.0 |  |  |  |  |
+| 2024A | 5970.0 | 1950.0 | -610.0 |  |  |  |
 | 2025A | 7300.0 | 2100.0 |  | 900.0 | 0.59 |  |
 _USD m unless the record says otherwise; audited years only._
 

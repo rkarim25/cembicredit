@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/sec.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- SECO 4.723% 2028: price 99.2, YTM 5.15%, spread 110bp (as of 2026-12-12).
+- SECO 4.723% 2028: price 99.2, YTM 5.15%, spread 110bp (as of 2026-12-25).
 - Rating as recorded: A1 / A.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 88666.0 | 37700.0 |  |  |  |  |
-| 2025A | 102200.0 | 41500.0 |  |  |  |  |
+| 2025A | 102200.0 | 41500.0 | -43080.0 |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=sec) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/sec.json)

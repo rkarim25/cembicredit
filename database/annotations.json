@@ -1576,6 +1576,13 @@
     "note": "9M26 NPAT NIS 3.04bn (13.4% adj ROE), assets ~NIS 483.5bn, NPL 0.64% (189% cov), CET1 10.32%, CAR 13.12%, LCR 121.6%. $800m 5.375% Jan 2028 senior notes (IL0011920878)."
   },
   {
+    "issuer_id": "dno",
+    "section": "Financials & Deleveraging",
+    "date": "2026-12-25",
+    "source": "DNO Q3-26 Results Presentation (29-Oct-26)",
+    "note": "Q3-26 rev $1,023m, EBITDA $798.4m, OCF $660m, 9M26 FCF $761.7m; Net Debt dropped to $231.9m ($1,007.6m cash) vs $400m 9.25% Jun-29 & $600m 8.50% Mar-30 senior bonds."
+  },
+  {
     "issuer_id": "doha_bank",
     "sector": "Banks",
     "topic": "Filings & Capital Adequacy",
@@ -2141,6 +2148,20 @@
     "topic": "9M26 CET1 14.0% & NPL 2.1%",
     "source": "FAB Q3/9M 2026 Release",
     "note": "9M26 NP AED 16.46bn (+3% YoY), Assets AED 1.47tn (+7% YTD), NPL improved to 2.1% (vs 2.6%), CET1 14.0%."
+  },
+  {
+    "issuer_id": "ferrexpo",
+    "section": "Financials & Ukraine Peer Read-Across",
+    "date": "2026-12-25",
+    "source": "Ferrexpo FY25 & H1-26 LSE Filings",
+    "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT."
+  },
+  {
+    "issuer_id": "fertiglobe",
+    "section": "Financials & Capital Structure",
+    "date": "2026-12-25",
+    "source": "Fertiglobe FY25 AR & 9M26 ADX Disclosures",
+    "note": "9M26 rev $2,905m (+44% YoY), Adj. EBITDA $944.4m, OCF $985.9m, FCF $887m, Cons. Net Debt $306m (0.2x) vs Proportionate Net Debt $1,167m (1.2x); Fitch BBB Stable."
   },
   {
     "period": "H126 / 9M26",
@@ -3811,6 +3832,13 @@
     "note": "FY25 rev OMR 3,413.1m, EBITDA OMR 1,155.4m, NPAT OMR 371m; H126 NPAT OMR 292.8m (+73.5%)."
   },
   {
+    "issuer_id": "omniyat",
+    "section": "Financials & Sukuk Structure",
+    "date": "2026-12-25",
+    "source": "Omniyat Audited CFS FY25 & LSE RNS 2676Y",
+    "note": "FY25 rev AED 4,056.5m, core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m vs debt AED 4,451.2m (+AED 2,920m land payables); H1-26 $1.403bn liquidity & $6.1bn backlog vs $1.5bn 2028–31 Sukuks."
+  },
+  {
     "issuer_id": "omv_petrom",
     "section": "9M26 Earnings & Capex",
     "date": "2026-12-18",
@@ -3898,6 +3926,13 @@
     "topic": "Commercial Reserve Life (1P/2P)",
     "source": "DeGolyer and MacNaughton / Ryder Scott",
     "note": "Proved plus probable commercial reserves provide a durable 12-18 year production life, underpinning long-dated senior paper."
+  },
+  {
+    "issuer_id": "oqgn",
+    "section": "Financials & Regulation",
+    "date": "2026-12-25",
+    "source": "OQGN Audited FY25 AR & H1-26 MSX",
+    "note": "Sole Omani gas grid monopoly (OMR 1,158m RAB): FY25 OCF OMR 137.9m, EBITDA OMR 82.4m, Net Debt OMR 357.7m (3.29x); H1-26 NPAT +6.7% to OMR 27.1m."
   },
   {
     "issuer_id": "orlen",
@@ -5563,6 +5598,13 @@
     "topic": "9M26 TRY 6.2tn Assets",
     "source": "VakıfBank 9M 2026 Filing",
     "note": "9M26 NI TRY 45.5bn (+8.5% YoY), total assets exceeded TRY 6.2tn (+24.8% YoY)."
+  },
+  {
+    "issuer_id": "valterra_platinum",
+    "section": "Financials & Liquidity",
+    "date": "2026-12-25",
+    "source": "Valterra H1-26 Interim Booklet (27-Jul-26)",
+    "note": "H1-26 rev R81,811m (+93% YoY), Adj. EBITDA R33,391m (+404%), OCF R32,707m, FCF R25,500m, Net Cash R23,700m vs R2.0bn DMTN FRNs & R54.8bn total liquidity."
   },
   {
     "issuer_id": "vestel",

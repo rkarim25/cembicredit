@@ -16,14 +16,14 @@
     "model_file": "MTN_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81b6-bef6-d0abf799e3d5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MTN_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-25",
     "cognitive_credit_id": "mtn",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/mtn/description",
     "model_type": "corp",
     "fcf_2024a": 481.2,
     "net_leverage_2024a": 0.7,
     "financials_currency": "ZAR",
-    "provenance": "financials rebuilt 24-Nov-26 from MTN Group FY2024/FY2025 audited & 9M 2026 filings"
+    "provenance": "Deepened 25-Dec-26 from MTN Group H1 2026 Reviewed Booklet (ZAR m) & 9M26 Trading Update"
   },
   "financials_multi_year": [
     {
@@ -46,36 +46,49 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "ZAR",
-      "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
+      "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
       "revenue": 218500.0,
       "ebitda": 98500.0,
       "reported_ebitda": 98500.0,
       "ebitda_margin_pct": 45.1,
-      "capex": 38500.0,
+      "capex": 40332.0,
       "cash": 49900.0,
       "net_debt": 21800.0,
       "net_leverage": 0.3,
       "observations": {
-        "notes": "FY25 service revenue R218.5bn (+22.9%), EBITDA R98.5bn (45.1% of service revenue), capex ex-leases R38.5bn, cash/investments R49.9bn, net debt R21.8bn (0.3x)."
+        "notes": "Audited FY25 IFRS (ZAR m): Service rev R218,500m (Total rev R226,707m), EBITDA R98,500m, D&A R39,024m, NPAT R27,401m, OCF R77,944m (after R18,302m interest paid & R12,120m tax paid), PPE+Intang Capex R40,332m (R30,907m PPE + R9,425m intang) -> FCF R37,612m (ex-R8,650m lease repayments R28,962m), Cash/inv R49,900m, Net Debt R21,800m (0.3x)."
       },
-      "calculated_ebitda": 98500.0
+      "calculated_ebitda": 98500.0,
+      "da": 39024.0,
+      "net_profit": 27401.0,
+      "ocf": 77944.0,
+      "cfo": 77944.0,
+      "cash_interest": 18302.0,
+      "tax_expense": 12120.0,
+      "fcf": 37612.0
     },
     {
       "period": "H126",
       "is_audited": false,
       "currency": "ZAR",
-      "source": "MTN Group Ltd H1 2026 Results Presentation (pp.25-26, ZAR m)",
+      "source": "MTN Group PwC-Reviewed H1 2026 Condensed IFRS FS (Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
       "revenue": 115300.0,
       "ebitda": 56000.0,
       "calculated_ebitda": 56000.0,
       "reported_ebitda": 56000.0,
-      "capex": 19539.0,
-      "observations": "H126 service revenue R115.3bn (+17.5% cc), EBITDA pre-once-offs ~R56.0bn (47.1% margin), capex ex-leases R19.7bn; Nigeria EBITDA R19,869m.",
+      "capex": 22501.0,
+      "observations": {
+        "notes": "PwC-reviewed H126 IFRS: Service rev R115,300m (Total rev R118,874m), EBITDA R56,000m, D&A R20,748m, NPAT R12,052m, OCF R39,077m (after R7,457m interest paid & R8,029m tax paid), Capex R22,501m (R19,734m PPE + R2,767m intang) -> FCF R16,576m (or R11,145m post-leases/pre-once-offs)."
+      },
       "ebitda_margin_pct": 48.6,
-      "cash_interest": 5923.0,
+      "cash_interest": 7457.0,
       "tax_expense": 8029.0,
       "change_in_working_capital": -4023.0,
-      "fcf": 11145.0
+      "fcf": 16576.0,
+      "da": 20748.0,
+      "net_profit": 12052.0,
+      "ocf": 39077.0,
+      "cfo": 39077.0
     },
     {
       "period": "9M26",
@@ -1320,6 +1333,19 @@
       "ebitda": 60095.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+      "price": 99.4,
+      "ytm": 6.9,
+      "spread_bp": 285,
+      "net_leverage": 0.7,
+      "ebitda": 60095.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1471,6 +1497,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "PwC-Reviewed H1-26 & Audited FY25 IFRS Cash Flow Deepening",
+      "source": "MTN H1-26 Booklet pp.41-47",
+      "status": "Active",
+      "summary": "Deepened FY25 & H126 with exact audited/reviewed OCF (R77,944m / R39,077m), Capex (R40,332m / R22,501m), Cash Interest (R18,302m / R7,457m), Tax Paid (R12,120m / R8,029m), D&A, and NPAT."
+    },
     {
       "id": "mtn-filings-20261124",
       "date": "2026-11-24",

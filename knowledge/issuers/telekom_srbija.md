@@ -4,7 +4,7 @@ _Page created 12-Dec-26 from `database/issuers/telekom_srbija.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB- Stable (S&P / Fitch) / B1 Stable (Moody's).
 

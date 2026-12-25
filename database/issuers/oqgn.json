@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "id": "oqgn",
+    "name": "OQ Gas Networks SAOG",
+    "ticker": "OQGN",
+    "country": "Oman",
+    "region": "GCC",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+    "tier": "Crossover",
+    "benchmark_bond": "OQGN Dual-Currency USD/OMR Term Loan Facilities (OMR 381.2m YE25, repriced SOFR+1.25%)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "OQ_Gas_Networks_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-81db-b06b-f08bc63ee12d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OQ_Gas_Networks_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "OMR",
+    "provenance": "Built 25-Dec-26 from OQGN Audited FY24-FY25 Financial Statements & H1 2026 Interim Disclosures (OMR m); quotes await [BBG].",
+    "fcf_2025a": 27.0,
+    "net_leverage_2025a": 3.29
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "OQ Gas Networks SAOG Audited FY2025 Annual Report (2024 Comparative, OMR m), read 25-Dec-26",
+      "revenue": 154.8,
+      "ebitda": 81.8,
+      "calculated_ebitda": 81.8,
+      "reported_ebitda": 81.8,
+      "ebitda_margin_pct": 52.8,
+      "net_profit": 47.8,
+      "ocf": 71.0,
+      "cfo": 71.0,
+      "cash": 15.8,
+      "gross_debt": 354.9,
+      "net_debt": 339.1,
+      "net_leverage": 3.26,
+      "observations": {
+        "notes": "Audited FY24: Total income OMR 154.8m (core ex-one-off OMR 149.5m), Regulated EBITDA OMR 81.8m, NPAT OMR 47.8m (incl. OMR 5.3m one-off reg reimbursement), OCF OMR 71.0m, Cash OMR 15.8m, Debt OMR 354.9m, Net Debt OMR 339.1m (3.26x net debt/reg adj. EBITDA)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "OMR",
+      "source": "OQ Gas Networks SAOG Audited FY2025 Annual Report & Financial Statements (OMR m), read 25-Dec-26",
+      "revenue": 209.0,
+      "ebitda": 82.4,
+      "calculated_ebitda": 82.4,
+      "reported_ebitda": 82.4,
+      "ebitda_margin_pct": 39.4,
+      "net_profit": 51.2,
+      "ocf": 137.9,
+      "cfo": 137.9,
+      "capex": 109.4,
+      "cash_interest": 21.7,
+      "fcf": 27.0,
+      "cash": 23.5,
+      "gross_debt": 381.2,
+      "net_debt": 357.7,
+      "net_leverage": 3.29,
+      "assets": 1224.6,
+      "equity": 631.2,
+      "observations": {
+        "notes": "Audited FY25: Total income OMR 209.0m (+35% YoY on construction pass-through; RAB +9.6% to OMR 1,158m), EBITDA OMR 82.4m (52.9% core ex-construction margin), NPAT OMR 51.2m (+20.5% recurring), OCF OMR 137.9m, Investing additions OMR 109.4m (OMR 68.0m contract assets + OMR 41.3m concession rec + OMR 0.2m CWIP; total investing OMR 110.9m), Finance costs OMR 21.7m -> FCF OMR 27.0m. Assets OMR 1,224.6m, Equity OMR 631.2m, Debt OMR 381.2m, Net Debt OMR 357.7m (3.29x)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "OMR",
+      "source": "OQ Gas Networks SAOG H1 2026 Financial Disclosures (MSX / oqgn.om, OMR m), read 25-Dec-26",
+      "revenue": 96.4,
+      "net_profit": 27.1,
+      "observations": {
+        "notes": "H126 Unaudited: Revenue OMR 96.4m (+7.0% YoY vs OMR 90.1m), NPAT OMR 27.1m (+6.7% YoY vs OMR 25.4m), 99.9% gas grid availability, executing OMR 294m ($764m) Price Control 3 expansion to end-2027 (Suhar/Ibri/Duqm pipelines)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "OQGN Syndicated USD & OMR Term Loan Facilities (Repriced 2025)",
+      "tranche_name": "USD & OMR Senior Term Loans (OMR 381.2m)",
+      "instrument_type": "Senior Unsecured Term Loans",
+      "currency": "USD",
+      "amount_issued_usd_m": 990.1,
+      "amount_outstanding_usd_m": 990.1,
+      "coupon": "SOFR + 1.25% (USD) / 5.15% (OMR)",
+      "maturity": "2030-12-31",
+      "maturity_date": "2030-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English / Omani Law",
+      "observation": "OMR 381.2m ($990.1m at 0.385 OMR/USD) at YE25; repriced in 2025 cutting USD margin from 1.90% to 1.25% and OMR rate from 5.70% to 5.15%."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 35.0,
+    "2027": 45.0,
+    "2028": 60.0,
+    "2029": 80.0,
+    "2030_plus": 770.1,
+    "total_outstanding_usd_m": 990.1,
+    "source": "OQGN FY25 Annual Report & Repriced Term Loan Profile (OMR 381.2m converted at 0.385 OMR/USD)."
+  },
+  "covenant_analysis": {
+    "summary": "Regulated utility concession under Oman's Authority for Public Services Regulation (APSR) Price Control 3 (PC3) with net debt/regulated adj. EBITDA at 3.29x (FY25).",
+    "covenants": [
+      {
+        "covenant": "Net Debt / Regulated Adjusted EBITDA",
+        "limit": "<= 4.50x",
+        "actual": "3.29x at 31-Dec-25 (OMR 357.7m / regulated adj. EBITDA)",
+        "headroom": "1.21x turns headroom; RAB grew +9.6% to OMR 1,158m"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "OMR 23.5m Cash + Strong Regulated OCF (OMR 137.9m FY25) & OQ Parent Backing",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 61.0,
+    "total_liquidity_usd_m": 61.0,
+    "maturity_date": "2030-12-31",
+    "notes": "100% contracted monopoly gas transport cash flows under 50-year concession with pass-through tariff mechanics and OIA/OQ sovereign backing."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 8.0,
+    "restructuring_framework": "Omani Commercial Law / Regulated Concession",
+    "thesis": "Oman's sole natural gas transmission operator (4,368 km network, OMR 1,158m RAB) operating under APSR RAB-based regulation with 100% availability and 3.29x net leverage (1.8x RAB debt-to-value coverage)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Overweight / Regulated Omani Monopoly Rising-Star Proxy (Fitch Positive Sovereign Tailwind)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "OQ Gas Networks (OQGN) is Oman's sole regulated natural gas transmission monopoly (4,368 km grid, OMR 1,158m RAB), delivering OMR 137.9m FY25 OCF (+94% YoY) and +6.7% H1-26 profit growth (OMR 27.1m) with 99.9% reliability. Leverage sits at a modest 3.29x net debt/regulated EBITDA (~31% Debt/RAB) after 2025 loan repricing (SOFR+125bps), poised to benefit from Fitch's Dec-26 Positive Outlook on Oman (BBB-)."
+    },
+    "positives": [
+      "Statutory natural monopoly: Exclusive 50-year concession to own and operate Oman's National Gas Transmission Network (42.4 BCM transported in FY25, 99.9%–100% availability).",
+      "Predictable RAB-based cash flows: PC3 regulatory framework grew RAB +9.6% to OMR 1,158m in FY25, lifting OCF +94% to OMR 137.9m and insulating margins from gas price volatility.",
+      "Sovereign rising-star catalyst & lower funding cost: Majority owned by OQ/Oman Investment Authority (51%) with Fluxys (4.9%); repriced USD debt down 65bps to SOFR+1.25% alongside Dec-26 Fitch Oman Positive Outlook."
+    ],
+    "negatives": [
+      "Heavy PC3 expansion capex & dividends: OMR 294m ($764m) pipeline program through end-2027 plus OMR 48.5m annual dividends exceed standalone FCF (OMR 27m), driving gradual net debt creep.",
+      "Thin standalone cash balance: OMR 23.5m ($61m) YE25 cash relies on regulated tariff predictability and Omani bank market access.",
+      "IFRIC 12 construction revenue optics: Reported revenue includes zero-margin IFRIC 12 construction pass-throughs (distorting headline EBITDA margin from 52.9% core to 39.4% total)."
+    ],
+    "background": {
+      "business_overview": "Oman's sole natural gas transmission operator transporting gas from fields/terminals to power plants, LNG, industrial zones (Suhar, Duqm, Salalah), and refineries across 4,368 km.",
+      "asset_perimeter": "OMR 1,224.6m total assets (OMR 1,158m RAB) and OMR 631.2m equity at YE25.",
+      "ownership_governance": "MSX-listed (OQGN) following Oct-23 IPO; 51% owned by state energy group OQ SAOC (OIA) with strategic investor Fluxys Belgium."
+    },
+    "recent_drivers": [
+      "FY25 Audited Results: Total income OMR 209.0m (+35%), EBITDA OMR 82.4m, NPAT OMR 51.2m (+20.5% recurring), OCF OMR 137.9m, Capex additions OMR 109.4m, Net Debt OMR 357.7m (3.29x).",
+      "H1-26 Interim Results: Revenue OMR 96.4m (+7.0% YoY), NPAT OMR 27.1m (+6.7% YoY), advancing OMR 294m Suhar/Ibri/Duqm bottlenecks pipeline expansion.",
+      "04-Dec-26 Oman Sovereign Catalyst: Fitch revised Oman BBB- outlook to Positive, tightening Omani GRE credit spreads."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "FY 2026 Audited Annual Results & PC3 Capex / Debt Update",
+        "impact": "Tracks 2026 RAB expansion past OMR 1.25bn and debt/RAB leverage ahead of potential Sukuk/EMTN refinancing."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "PC4 Regulatory Reset Preparation & Potential Oman IG Upgrade",
+        "impact": "Oman sovereign upgrade to BBB alongside PC4 WACC visibility."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline funding mix for the remaining OMR 294m PC3 capex program and potential debut Sukuk or EMTN issuance to term out bank loans.",
+        "focus_area": "Capital Structure",
+        "relevance": "Monitors potential new Omani IG-crossover supply."
+      },
+      {
+        "question": "Confirm expected PC4 (post-2027) allowed WACC and dividend policy flexibility if capex stays elevated.",
+        "focus_area": "Regulatory Framework",
+        "relevance": "Regulated WACC drives >50% of debt-service coverage."
+      },
+      {
+        "question": "Provide H1-26/9M-26 gross debt and cash balances to verify leverage evolution vs. 3.29x at YE25.",
+        "focus_area": "Interim Leverage",
+        "relevance": "MSX quarterly tables omit detailed net debt splits in summary releases."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "PC3 RAB Expansion & Regulated Availability",
+      "management_target": "Deliver OMR 294m pipeline capex by end-2027, >99.5% availability, maintain ~3.3x net leverage",
+      "current_runrate": "H1-26 NPAT OMR 27.1m (+6.7%), 99.9% availability, FY25 RAB OMR 1,158m (+9.6%), leverage 3.29x",
+      "tracking_status": "On Track",
+      "variance_analysis": "Loan repricing cut borrowing spreads by 55–65bps while PC3 opex efficiencies lifted core margins.",
+      "last_guided_source": "OQGN FY25 AR & H1-26 Disclosures",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-28",
+    "period": "FY 2026 Audited Financial Statements",
+    "source": "OQ Gas Networks SAOG MSX Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — OQ Gas Networks SAOG (OQGN)",
+      "source": "OQGN Audited FY24-FY25 FS & H1-26 MSX Disclosures (OMR m)",
+      "status": "Active",
+      "summary": "Initiated OMR utility model: FY25 rev OMR 209.0m, EBITDA OMR 82.4m, OCF OMR 137.9m, Capex OMR 109.4m, Net Debt OMR 357.7m (3.29x); H1-26 rev OMR 96.4m (+7%), NPAT OMR 27.1m."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "oqgn",
+      "section": "Financials & Regulation",
+      "date": "2026-12-25",
+      "source": "OQGN Audited FY25 AR & H1-26 MSX",
+      "note": "Sole Omani gas grid monopoly (OMR 1,158m RAB): FY25 OCF OMR 137.9m, EBITDA OMR 82.4m, Net Debt OMR 357.7m (3.29x); H1-26 NPAT +6.7% to OMR 27.1m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.26,
+      "ebitda": 81.8,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

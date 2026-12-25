@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Vestel_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vestel_Credit_Model.xlsx",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-25",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "Initiated 20-Dec-26 from Vestel CMB IAS 29 Consolidated FS (FY24, FY25, 9M26), 3Q26 IR Presentation, 14-Dec-26 DDE settlement & early Dec-26 EUR 184m TOGG sale disclosures; bond quotes await [BBG]",
@@ -290,6 +290,13 @@
   ],
   "historical_notes": [
     {
+      "date": "2026-12-25",
+      "title": "Post-DDE Fitch 'CCC' Upgrade Settlement Watch",
+      "source": "Vestel KAP / Fitch (Dec-26)",
+      "status": "Active",
+      "summary": "Post 14-Dec DDE into $447.57m 4% May-35 & $40.1m 6% May-32 PIK-toggle notes and Fitch C->CCC upgrade (18-Dec), monitoring working-capital stabilization from EUR 184m TOGG exit."
+    },
+    {
       "date": "2026-12-21",
       "title": "Dec-26 Rating Action \u2014 Fitch Upgraded Vestel 'C' to 'CCC'",
       "source": "Fitch Ratings / Bloomberg HT (18-19 Dec-26)",
@@ -361,6 +368,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 61.42,
+      "ebitda": 1254.5,
+      "fcf": -13774.6,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
       "price": null,
       "ytm": null,

@@ -16,10 +16,10 @@
     "model_file": "Attijariwafa_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81eb-a52b-e64a9d1f949a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Attijariwafa_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-25",
     "model_type": "bank",
     "financials_currency": "MAD",
-    "provenance": "financials built 26-Nov-26 from Attijariwafa Bank FY2024 Audited CSE Statements & S&P BB+ Upgrade; quotes await [BBG]",
+    "provenance": "Updated 25-Dec-26 from Attijariwafa Bank H1 2026 Results & AMMC Filing (30-Jun-26, MAD m); quotes await [BBG].",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -56,6 +56,21 @@
       },
       "loans": 292841.1,
       "deposits": 365270.4
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "MAD",
+      "source": "Attijariwafa Bank H1 2026 Consolidated Results & AMMC Filing (30-Jun-26, MAD m), read 25-Dec-26",
+      "assets": 825300.0,
+      "loans": 355800.0,
+      "revenue": 18400.0,
+      "net_profit": 7100.0,
+      "car_pct": 13.31,
+      "cost_to_income_pct": 36.8,
+      "observations": {
+        "notes": "H1-26 Consolidated: Total Assets MAD 825.3bn (+11.9% YoY), Customer Loans MAD 355.8bn (+3.7% YTD), Morocco Deposits MAD 382bn (+12% YoY), NBI MAD 18.4bn (+4.0%), Net Income MAD 7.1bn (Group share MAD 5.9bn), Cost of Risk down 11.2% to MAD 1.2bn (50bps vs 62bps), CIR 36.8%, Consolidated CAR 13.31% (vs 12.0% BAM floor)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -476,9 +491,29 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "H1 2026 Results \u2014 Assets MAD 825.3bn (+11.9% YoY) & 13.31% CAR",
+      "source": "Attijariwafa H1-26 / AMMC",
+      "status": "Active",
+      "summary": "H1-26 NBI +4.0% to MAD 18.4bn, Net Profit MAD 7.1bn, CIR 36.8%, Cost of Risk dropped to 50bps, and CAR improved to 13.31%."
+    },
     {
       "date": "2026-12-07",
       "title": "Filings Enrichment: FY24 & FY25 Customer Loans (MAD 292.8bn) & Deposits (MAD 365.3bn)",

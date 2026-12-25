@@ -16,7 +16,7 @@
     "model_file": "Saudi_Electricity_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8163-b1bb-dffb5ff226e3",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Saudi_Electricity_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-25",
     "model_type": "corp",
     "fcf_2024a": -3030.2,
     "net_leverage_2024a": 3.2,
@@ -28,7 +28,7 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "Saudi Electricity Company FY2025 Audited Statements (Tadawul), read 24-Nov-26",
+      "source": "Saudi Electricity Company FY2025 Financial Statements (Tadawul, SAR m), deepened 25-Dec-26",
       "revenue": 102200.0,
       "ebitda": 41500.0,
       "reported_ebitda": 41500.0,
@@ -37,7 +37,11 @@
         "notes": "FY25 operating revenue SAR 102.2bn (+15.3%), EBITDA SAR 41.5bn (+10.1%)."
       },
       "calculated_ebitda": 41500.0,
-      "gross_debt": 195350.0
+      "gross_debt": 195350.0,
+      "ocf": 45280.0,
+      "cfo": 45280.0,
+      "capex": 88360.0,
+      "fcf": -43080.0
     },
     {
       "period": "9M26",
@@ -1289,6 +1293,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "A1 / A",
+      "price": 99.2,
+      "ytm": 5.15,
+      "spread_bp": 110,
+      "net_leverage": null,
+      "ebitda": 37700.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "A1 / A",
       "price": 99.2,
       "ytm": 5.15,

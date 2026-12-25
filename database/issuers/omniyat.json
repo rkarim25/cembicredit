@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "id": "omniyat",
+    "name": "Omniyat Holdings Ltd",
+    "ticker": "OMNIYT",
+    "country": "UAE",
+    "region": "GCC",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+    "tier": "HY",
+    "benchmark_bond": "OMNIYT 8.375% May 2028 ($500m, XS3065329446) / 7.25% Mar 2029 ($400m, XS3171756714) / 7.25% Mar 2031 ($600m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Omniyat_Holdings_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-813f-afdf-f37c1462e80a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Omniyat_Holdings_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "AED",
+    "provenance": "Built 25-Dec-26 from Deloitte-audited Consolidated FS FY23-FY25 (AED m) & LSE RNS 2676Y (26-Mar-26) / 2056T (16-Feb-26); quotes await [BBG].",
+    "fcf_2025a": -570.6,
+    "net_leverage_2025a": -0.15
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2023 (Deloitte & Touche M.E., AED m), read 25-Dec-26",
+      "revenue": 1707.2,
+      "gross_profit": 792.9,
+      "da": 4.9,
+      "ebit": 556.4,
+      "calculated_ebitda": 561.2,
+      "reported_ebitda": 561.2,
+      "ebitda": 561.2,
+      "ebitda_margin_pct": 32.9,
+      "net_profit": 2636.8,
+      "ocf": 264.3,
+      "cfo": 264.3,
+      "capex": 713.6,
+      "cash_interest": 98.9,
+      "tax_expense": 0.0,
+      "fcf": -548.2,
+      "cash": 1561.8,
+      "assets": 10380.0,
+      "equity": 6164.4,
+      "observations": {
+        "notes": "Deloitte-audited FY23: Rev AED 1,707.2m, GP AED 792.9m, Core Operating EBITDA ex-FV gains/one-offs AED 561.2m (OCF before WC AED 559.6m; reported NPAT AED 2,636.8m incl. AED 2,219.9m inv prop FV gain). OCF AED 264.3m vs AED 713.6m investment property/PPE capex & AED 98.9m finance cost."
+      }
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (2024 Comparative, Deloitte & Touche M.E., AED m), read 25-Dec-26",
+      "revenue": 1623.0,
+      "gross_profit": 776.6,
+      "da": 7.5,
+      "ebit": 378.0,
+      "calculated_ebitda": 385.5,
+      "reported_ebitda": 385.5,
+      "ebitda": 385.5,
+      "ebitda_margin_pct": 23.8,
+      "net_profit": 974.8,
+      "ocf": -451.4,
+      "cfo": -451.4,
+      "capex": 49.3,
+      "cash_interest": 134.7,
+      "tax_expense": 0.0,
+      "fcf": -635.4,
+      "cash": 2637.6,
+      "gross_debt": 2376.7,
+      "net_debt": -260.9,
+      "net_leverage": -0.68,
+      "assets": 12815.9,
+      "equity": 7547.9,
+      "observations": {
+        "notes": "Deloitte-audited FY24: Rev AED 1,623.0m, GP AED 776.6m (47.8%), Core Operating EBITDA ex-FV gains AED 385.5m (OCF before WC AED 400.0m; reported NPAT AED 974.8m incl. AED 732.6m inv prop FV gain). OCF -AED 451.4m on -AED 864.8m developments-in-progress WC build; cash AED 2,637.6m (incl. AED 2,029.2m RERA escrow) vs AED 2,376.7m debt."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+      "revenue": 4056.5,
+      "gross_profit": 2090.6,
+      "da": 10.2,
+      "ebit": 1514.5,
+      "calculated_ebitda": 1524.6,
+      "reported_ebitda": 1524.6,
+      "ebitda": 1524.6,
+      "ebitda_margin_pct": 37.6,
+      "net_profit": 1165.5,
+      "ocf": -205.3,
+      "cfo": -205.3,
+      "capex": 95.0,
+      "cash_interest": 270.3,
+      "tax_expense": 68.8,
+      "fcf": -570.6,
+      "cash": 4679.3,
+      "gross_debt": 4451.2,
+      "net_debt": -228.1,
+      "net_leverage": -0.15,
+      "assets": 21283.4,
+      "equity": 9459.6,
+      "observations": {
+        "notes": "Deloitte-audited FY25: Rev AED 4,056.5m (+150% YoY), GP AED 2,090.6m (51.5%), Core Operating EBITDA ex-FV gains AED 1,524.6m (OCF before WC AED 1,533.6m), NPAT AED 1,165.5m. OCF -AED 205.3m (after AED 68.8m tax paid & -AED 3.05bn dev-in-progress/receivables build); Capex AED 95.0m; Finance costs paid AED 270.3m. Cash AED 4,679.3m (AED 2,422.3m escrow + AED 2,257.0m non-escrow) vs AED 4,451.2m debt (AED 3,255.2m Sukuk + AED 1,196.1m bank); separate land payable AED 2,920.0m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Omniyat Sukuk 1 Ltd $500m 8.375% Trust Certificates due May 2028",
+      "tranche_name": "Series 1 Senior Unsecured Sukuk (May-28)",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "8.375%",
+      "maturity": "2028-05-06",
+      "maturity_date": "2028-05-06",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "isin": "XS3065329446",
+      "observation": "Issued 06-May-25 under $2.0bn Trust Certificate Programme; LSE ISM & Nasdaq Dubai listed."
+    },
+    {
+      "instrument": "Omniyat Sukuk 1 Ltd $400m 7.250% Trust Certificates due Mar 2029",
+      "tranche_name": "Series 2 Senior Unsecured Sukuk (Mar-29)",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 400.0,
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "7.250%",
+      "maturity": "2029-03-16",
+      "maturity_date": "2029-03-16",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "isin": "XS3171756714",
+      "observation": "Issued 16-Sep-25 under $2.0bn Trust Certificate Programme."
+    },
+    {
+      "instrument": "Omniyat Sukuk 1 Ltd $600m 7.250% Trust Certificates due Mar 2031",
+      "tranche_name": "Series 3 Senior Unsecured Sukuk (Mar-31)",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_issued_usd_m": 600.0,
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "7.250%",
+      "maturity": "2031-03-15",
+      "maturity_date": "2031-03-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "isin": "XS3282968372",
+      "observation": "Issued Q1-26 under $2.0bn Trust Certificate Programme, lifting total Sukuk outstanding to $1,500m."
+    },
+    {
+      "instrument": "Secured Project Bank Facilities (AED 1,196m at YE25)",
+      "tranche_name": "UAE Bank Project Borrowings",
+      "instrument_type": "Secured Bank Term Loans",
+      "currency": "AED",
+      "amount_issued_usd_m": 325.7,
+      "amount_outstanding_usd_m": 325.7,
+      "coupon": "EIBOR + 2.50%–2.75%",
+      "maturity": "2028-12-31",
+      "maturity_date": "2028-12-31",
+      "seniority": "Project Secured",
+      "governing_law": "UAE Law",
+      "observation": "Halved from AED 2,374.6m (YE24) to AED 1,196.1m (YE25) using Sukuk proceeds; only $93m debt maturing in 2026–2027 per H1-26 update."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 45.0,
+    "2027": 48.0,
+    "2028": 732.7,
+    "2029": 400.0,
+    "2030_plus": 600.0,
+    "total_outstanding_usd_m": 1825.7,
+    "source": "Omniyat Audited FY25 Note 20/21 & H1-26 LSE Market Update ($1,500m Sukuk across 2028/2029/2031 + ~$326m bank debt; $93m total due 2026–2027)."
+  },
+  "covenant_analysis": {
+    "summary": "Sukuk Trust Certificates under $2.0bn programme contain standard negative pledge, cross-default, change-of-control put, and consolidated leverage/limitation-on-indebtedness incurrence tests; RERA escrow ring-fencing governs buyer advances.",
+    "covenants": [
+      {
+        "covenant": "Sukuk Programme Indebtedness & Negative Pledge",
+        "limit": "Permitted project/secured debt & negative pledge carve-outs",
+        "actual": "Total Debt AED 4,451.2m vs Cash AED 4,679.3m (net cash ex-land payables) & Equity AED 9,459.6m at YE25",
+        "headroom": "Ample; H1-26 unrestricted cash >$1.0bn ($1.403bn total liquidity incl. escrow) vs $93m 2026–27 maturities"
+      },
+      {
+        "covenant": "RERA Escrow & Project Funding Sufficiency",
+        "limit": "Escrow cash restricted to respective development milestones",
+        "actual": "AED 2,422.3m escrow cash + AED 212.4m escrow retention vs AED 2,038.5m customer advances at YE25",
+        "headroom": "USD 11.7bn launched portfolio fully funded to completion against USD 6.1bn revenue backlog (Mar-26 RNS)"
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Corporate Cash & RERA Escrow Liquidity (AED 4,679m YE25 / $1,403m H1-26)",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 1403.0,
+    "total_liquidity_usd_m": 1403.0,
+    "maturity_date": "2028-05-06",
+    "notes": "H1-26 total cash, escrow, deposits & liquid investments $1,403m (>$1.0bn unrestricted liquidity) vs $93m debt maturing across 2026–2027."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 80.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "DIFC / Cayman / UAE Insolvency & RERA Escrow Rules",
+    "thesis": "Ultra-luxury Dubai developer holding AED 11.27bn developments-in-progress, AED 4.68bn cash, and USD 6.1bn revenue backlog against $1.5bn senior unsecured Sukuks (subordinated to AED 1.2bn secured bank loans and AED 2.92bn land obligations, with AED 2.42bn RERA escrow restricted to project completion)."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Neutral / Carry on 2028–2031 Sukuk Curve (Strong Backlog Offset by Working Capital Burn & Land Payables)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Omniyat (Ba3/B+) scaled FY25 audited revenue +150% to AED 4,056.5m and core operating EBITDA ex-FV gains to AED 1,524.6m, entering 2026 with a USD 6.1bn backlog and >$1.0bn unrestricted cash after issuing $1.5bn of 2028–2031 Sukuks. While 2026–2027 maturities are minimal ($93m), negative OCF (-AED 205m in FY25), AED 2.92bn land payables, project-level secured debt, and ultra-luxury Dubai cycle concentration warrant close monitoring."
+    },
+    "positives": [
+      "Explosive earnings & backlog visibility: FY25 revenue +150% to AED 4.06bn, gross margin 51.5%, core EBITDA AED 1.52bn; H1-26 revenue backlog reached USD 6.1bn (~5.5x FY25 revenue).",
+      "Fortress near-term liquidity: H1-26 cash & liquid investments of $1,403m (>$1.0bn unrestricted) versus only $93m debt maturing in 2026–2027 post 2025–2026 Sukuk refinancings.",
+      "De-risked construction funding: USD 11.7bn launched portfolio fully funded to completion with RERA escrow protections and 50%+ pre-sales."
+    ],
+    "negatives": [
+      "Working-capital intensive cash burn: Audited OCF remained negative (-AED 451.4m in FY24, -AED 205.3m in FY25) as developments-in-progress jumped +AED 3.7bn to AED 11.27bn and receivables rose +AED 1.65bn.",
+      "Structural & effective subordination: Senior unsecured Sukuk holders sit behind AED 1,196m project-secured bank loans, AED 2,920m land obligations payable, and AED 2,422m project-restricted RERA escrow cash.",
+      "Minority equity leakage & luxury cyclicality: Non-controlling interests represent AED 6.25bn of AED 9.46bn total equity (70% of FY25 NPAT attributable to NCI); high-ticket Dubai ultra-luxury segment exposed to cyclical slowdowns."
+    ],
+    "background": {
+      "business_overview": "Dubai-headquartered ultra-luxury residential, hospitality, and commercial developer (The Opus, One at Palm Jumeirah, ORLA, Vela, Ava, Alba, Lumina) led by founder Mahdi Amjad.",
+      "asset_perimeter": "AED 21.28bn total assets at YE25 (AED 11.27bn developments in progress, AED 4.68bn cash, AED 2.37bn receivables, AED 1.25bn JV/associates, AED 0.90bn investment properties).",
+      "ownership_governance": "Cayman-incorporated Omniyat Holdings Ltd controlled by Mahdi Kadhim M Jawad Amjad; project JVs carry substantial minority interests (AED 6.25bn NCI); audited by Deloitte."
+    },
+    "recent_drivers": [
+      "FY25 Audited Results (11-Feb-26): Revenue AED 4,056.5m (+150%), GP AED 2,090.6m, Core EBITDA AED 1,524.6m, NPAT AED 1,165.5m; OCF -AED 205.3m; Cash AED 4,679.3m vs Borrowings+Sukuk AED 4,451.2m.",
+      "Sukuk Curve Expansion (May-25 to Q1-26): Issued $500m 8.375% May-28 (XS3065329446), $400m 7.25% Mar-29 (XS3171756714), and $600m 7.25% Mar-31 (XS3282968372), slashing bank debt from AED 2.37bn to AED 1.20bn.",
+      "H1-26 Update & LSE Disclosures (Mar/Mid-26): Total liquidity reached $1,403m (>$1.0bn unrestricted), H1-26 new sales $729m, revenue backlog $6.1bn, and 2026–2027 debt maturities just $93m."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "FY 2026 Audited Consolidated Financial Statements (LSE RNS / Nasdaq Dubai)",
+        "impact": "Tests OCF inflection from positive handover collections versus ongoing AED 2.92bn land obligation payments and working capital absorption."
+      },
+      {
+        "date": "2027-05-06",
+        "event": "Semi-Annual Coupon on $500m 8.375% May-28 Sukuk & H1-27 Backlog Conversion",
+        "impact": "Tracks Dubai ultra-luxury absorption pace and potential refinancing of 2028 maturity wall."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide a project-by-project cash collection waterfall showing when consolidated OCF turns sustainably positive after -AED 205m in FY25.",
+        "focus_area": "Cash Conversion",
+        "relevance": "Distinguishes accounting PoC revenue recognition from unrestricted HoldCo cash generation."
+      },
+      {
+        "question": "Detail the payment schedule and security ranking of the AED 2,920m land obligations payable (up from AED 726m at YE24).",
+        "focus_area": "Prior-Ranking Claims",
+        "relevance": "Land obligations + AED 1.20bn bank debt affect senior unsecured Sukuk recovery."
+      },
+      {
+        "question": "Break down unrestricted HoldCo cash versus project/NCI-locked cash across the AED 6.25bn non-controlling interest subsidiaries.",
+        "focus_area": "Cash Ring-Fencing",
+        "relevance": "Determines true liquidity available at Omniyat Holdings Ltd for Sukuk service."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Backlog Monetisation & Unrestricted Liquidity Buffer",
+      "management_target": "Deliver USD 6.1bn revenue backlog across fully funded USD 11.7bn launched portfolio while holding >$1.0bn unrestricted liquidity",
+      "current_runrate": "FY25 Rev AED 4.06bn (+150% YoY), H1-26 cash/investments $1,403m, only $93m 2026–27 debt due",
+      "tracking_status": "Ahead",
+      "variance_analysis": "Q1-26 $600m 2031 Sukuk and strong off-plan escrow collections pre-funded all near-term maturities.",
+      "last_guided_source": "Omniyat LSE RNS 2676Y (26-Mar-26) & H1-26 Update",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-02-28",
+    "period": "FY 2026 Audited Consolidated Financial Statements",
+    "source": "Omniyat Holdings Ltd LSE / Nasdaq Dubai Annual Reporting Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — Omniyat Holdings Ltd (OMNIYT)",
+      "source": "Deloitte Audited CFS FY23-FY25 (AED m) & LSE RNS 2056T/2676Y",
+      "status": "Active",
+      "summary": "Initiated AED corp model: FY25 audited rev AED 4,056.5m (+150%), core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m (AED 2,422.3m escrow), debt AED 4,451.2m + AED 2,920m land payables; $1.5bn 2028–2031 Sukuk stack."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "omniyat",
+      "section": "Financials & Sukuk Structure",
+      "date": "2026-12-25",
+      "source": "Omniyat Audited CFS FY25 & LSE RNS 2676Y",
+      "note": "FY25 rev AED 4,056.5m, core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m vs debt AED 4,451.2m (+AED 2,920m land payables); H1-26 $1.403bn liquidity & $6.1bn backlog vs $1.5bn 2028–31 Sukuks."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.68,
+      "ebitda": 385.5,
+      "fcf": -635.4,
+      "guidance_status": "On Track"
+    }
+  ]
+}

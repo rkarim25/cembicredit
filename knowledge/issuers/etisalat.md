@@ -4,13 +4,13 @@ _Page created 26-Nov-26 from `database/issuers/etisalat.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 72850.0 |  |  |  |  |  |
+| 2025A | 72850.0 |  | 17970.0 |  |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=etisalat) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/etisalat.json)

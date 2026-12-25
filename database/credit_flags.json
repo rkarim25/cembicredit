@@ -1,10 +1,10 @@
 {
-  "generated_at": "24-Dec-26",
+  "generated_at": "25-Dec-26",
   "summary": {
-    "improving": 181,
-    "deteriorating": 85,
-    "watch": 36,
-    "total_flagged": 302
+    "improving": 182,
+    "deteriorating": 90,
+    "watch": 38,
+    "total_flagged": 310
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-23)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-23)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -554,7 +554,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -760,6 +760,84 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-24)",
           "explanation": "World's 4th-largest gold producer (3.15Moz/yr) delivering exceptional cash conversion: H126 revenue jumped 49.9% YoY to $7.07bn with Adj EBITDA of $4.89bn (69.2% margin) and net leverage just 0.3x ($2.36bn net debt YE25 vs $6.95bn FY25 EBITDA). Fitch assesses"
+        }
+      ]
+    },
+    "mtn": {
+      "id": "mtn",
+      "name": "MTN Group",
+      "ticker": "MTNSJ",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+      "spread_bp": 285,
+      "ytm": 6.9,
+      "price": 99.4,
+      "notion_id": "3e01d0ad-68c6-81b6-bef6-d0abf799e3d5",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 75,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 37612.0,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Generated ZAR 37,612.0m of positive free cash flow in 2025A (38% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.4,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Net leverage improved by 0.40x from 0.70x (2024A) to 0.30x (2025A) in ZAR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.3,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of 0.30x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 11.3,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +11.3pp from 33.8% (2024A) to 45.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (Ba2 (Moody's) / BB- Pos (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -1303,72 +1381,6 @@
         }
       ]
     },
-    "mtn": {
-      "id": "mtn",
-      "name": "MTN Group",
-      "ticker": "MTNSJ",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
-      "spread_bp": 285,
-      "ytm": 6.9,
-      "price": 99.4,
-      "notion_id": "3e01d0ad-68c6-81b6-bef6-d0abf799e3d5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 60,
-      "flags": [
-        {
-          "code": "lev_deleveraging_yoy",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Meaningful Deleveraging Trajectory",
-          "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": -0.4,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "Net leverage improved by 0.40x from 0.70x (2024A) to 0.30x (2025A) in ZAR reporting, strengthening balance-sheet cushion."
-        },
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.3,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "Conservative 2025A net leverage of 0.30x provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "margin_expansion_yoy",
-          "category": "margins",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Operating Margin Expansion",
-          "metric_label": "EBITDA Margin YoY Change (pp)",
-          "metric_value": 11.3,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "EBITDA margin expanded by +11.3pp from 33.8% (2024A) to 45.1% (2025A), improving unit profitability and cash conversion."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-02)",
-          "explanation": "Agency rating (Ba2 (Moody's) / BB- Pos (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        }
-      ]
-    },
     "kmg": {
       "id": "kmg",
       "name": "KazMunayGas (KMG)",
@@ -1774,6 +1786,72 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-27)",
           "explanation": "Endeavour Mining swung into a $263m net cash position by Q326 ($849m cash vs $586m gross debt) after generating $1.16bn FY25 FCF and $2.25bn 9M26 YTD Adjusted EBITDA (+38% YoY). First-quartile gold mines in Côte d'Ivoire, Senegal, and Burkina Faso deliver mass"
+        }
+      ]
+    },
+    "fertiglobe": {
+      "id": "fertiglobe",
+      "name": "Fertiglobe plc",
+      "ticker": "FERTIGLB",
+      "sector": "Materials",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 540.0,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "Generated USD 540.0m of positive free cash flow in 2025A (53% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.63,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "Net leverage improved by 0.63x from 1.62x (2024A) to 0.99x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 3.8,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +3.8pp from 32.3% (2024A) to 36.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-25)",
+          "explanation": "Fertiglobe (BBB/BBB-/Baa3), majority-owned by ADNOC/XRG, posted surging 9M26 results with revenue up 44% YoY to $2.91bn, Adj. EBITDA up 31% to $944.4m, and OCF doubling to $985.9m ($887m FCF), slashing consolidated net debt from $1,005.5m to $306m (0.2x). Low-"
         }
       ]
     },
@@ -3337,6 +3415,60 @@
         }
       ]
     },
+    "valterra_platinum": {
+      "id": "valterra_platinum",
+      "name": "Valterra Platinum Ltd",
+      "ticker": "VAL",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 11534.0,
+          "period": "2025A",
+          "source": "Valterra Platinum 2026 Interim Results Booklet (Audited FY2025 Comparative, ZAR m), read 25-Dec-26",
+          "explanation": "Generated ZAR 11,534.0m of positive free cash flow in 2025A (35% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.34,
+          "period": "2025A",
+          "source": "Valterra Platinum 2026 Interim Results Booklet (Audited FY2025 Comparative, ZAR m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -0.34x (net cash ZAR 11,491.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-25)",
+          "explanation": "Valterra Platinum (formerly Anglo American Platinum, demerged 2025) delivered a blockbuster H1-26: Adj. EBITDA surged 404% YoY to R33.4bn (equal to all of FY25) on a +66% Rand PGM basket rally, generating R25.5bn FCF and doubling net cash to R23.7bn against ju"
+        }
+      ]
+    },
     "tullow": {
       "id": "tullow",
       "name": "Tullow Oil",
@@ -4050,10 +4182,10 @@
           "severity": "medium",
           "title": "Strong Free Cash Flow Conversion",
           "metric_label": "FCF (SAR M)",
-          "metric_value": 9210.0,
+          "metric_value": 7180.0,
           "period": "2025A",
-          "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
-          "explanation": "Generated SAR 9,210.0m of positive free cash flow in 2025A (52% of EBITDA), supporting organic deleveraging and bondholder carry."
+          "source": "SABIC FY2025 Audited Financial Statements (Tadawul / SABIC IR, SAR m), deepened 25-Dec-26",
+          "explanation": "Generated SAR 7,180.0m of positive free cash flow in 2025A (40% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
           "code": "lev_net_cash_fortress",
@@ -4064,7 +4196,7 @@
           "metric_label": "Net Leverage (x)",
           "metric_value": 0.0,
           "period": "2025A",
-          "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
+          "source": "SABIC FY2025 Audited Financial Statements (Tadawul / SABIC IR, SAR m), deepened 25-Dec-26",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash SAR 3,610.0m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
@@ -4162,48 +4294,6 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Agency rating (BB Positive (Fitch) / Ba3 (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        }
-      ]
-    },
-    "fidelity_ng": {
-      "id": "fidelity_ng",
-      "name": "Fidelity Bank Plc",
-      "ticker": "FIDELITY",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 30,
-      "flags": [
-        {
-          "code": "bank_capital_fortress",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Fortress Bank Capital Cushion",
-          "metric_label": "Total CAR (%)",
-          "metric_value": 30.94,
-          "period": "2025A",
-          "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements (Filing), read 28-Nov-26",
-          "explanation": "Strong 2025A total car (%) of 30.94% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-07)",
-          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -4582,6 +4672,36 @@
           "period": "H126",
           "source": "DP World H1-26 Interim Results Release ($8.2bn liquidity = $5.5bn cash & investments + $2.7bn undrawn RCF)",
           "explanation": "Verified undrawn committed credit facility headroom of USD 2,700.0m (DP World Committed Revolving Credit Facility (Undrawn)) reinforces near-term liquidity."
+        }
+      ]
+    },
+    "sec": {
+      "id": "sec",
+      "name": "Saudi Electricity Company (SEC)",
+      "ticker": "SECO",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A1 / A",
+      "spread_bp": 110,
+      "ytm": 5.15,
+      "price": 99.2,
+      "notion_id": "3e01d0ad-68c6-8163-b1bb-dffb5ff226e3",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": -43080.0,
+          "period": "2025A",
+          "source": "Saudi Electricity Company FY2025 Financial Statements (Tadawul, SAR m), deepened 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -SAR 43,080.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -5653,6 +5773,60 @@
         }
       ]
     },
+    "dno": {
+      "id": "dno",
+      "name": "DNO ASA",
+      "ticker": "DNO",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "Iraq",
+      "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.35,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "Net leverage expanded by +1.35x from -0.30x (2024A) to 1.05x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -36.6,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -USD 36.6m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 7.2,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +7.2pp from 50.0% (2024A) to 57.2% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
     "emirates_islamic": {
       "id": "emirates_islamic",
       "name": "Emirates Islamic Bank PJSC",
@@ -5692,6 +5866,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-14)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
+        }
+      ]
+    },
+    "ferrexpo": {
+      "id": "ferrexpo",
+      "name": "Ferrexpo plc",
+      "ticker": "FXPO",
+      "sector": "Materials",
+      "region": "CIS",
+      "country": "Ukraine",
+      "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -45.7,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -USD 45.7m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -3.9,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin contracted by -3.9pp from 7.4% (2024A) to 3.5% (2025A), pressuring earnings quality and coverage."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.72,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -1.72x (net cash USD 47.4m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -6058,6 +6286,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-13)",
           "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
+        }
+      ]
+    },
+    "oqgn": {
+      "id": "oqgn",
+      "name": "OQ Gas Networks SAOG",
+      "ticker": "OQGN",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 56.5,
+          "period": "2025A",
+          "source": "OQGN FY25 Annual Report & Repriced Term Loan Profile (OMR 381.2m converted at 0.385 OMR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 80.0m versus USD 23.5m cash at 2025A, leaving a USD 56.5m refinancing gap."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -13.4,
+          "period": "2025A",
+          "source": "OQ Gas Networks SAOG Audited FY2025 Annual Report & Financial Statements (OMR m), read 25-Dec-26",
+          "explanation": "EBITDA margin contracted by -13.4pp from 52.8% (2024A) to 39.4% (2025A), pressuring earnings quality and coverage."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "H126",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -6514,6 +6796,36 @@
           "period": "2025A",
           "source": "SASA FY25 Audited KAP IAS 29 Report",
           "explanation": "Reported 2025A net leverage stands at 16.20x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    "sibanye": {
+      "id": "sibanye",
+      "name": "Sibanye-Stillwater",
+      "ticker": "SSW",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -610.0,
+          "period": "2024A",
+          "source": "Sibanye-Stillwater Form 20-F SEC XBRL (CIK 0001786909, ZAR converted at 18.78 ZAR/USD) & FY24 Audited FS, deepened 25-Dec-26",
+          "explanation": "Reported 2024A free cash flow was -USD 610.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -7832,7 +8144,7 @@
           "metric_label": "FCF (AED M)",
           "metric_value": 6600.0,
           "period": "2025A",
-          "source": "TAQA FY2025 Audited Consolidated Financial Statements (ADX), read 24-Nov-26",
+          "source": "TAQA FY2025 Financial Statements (ADX / taqa.com, AED m), deepened 25-Dec-26",
           "explanation": "Generated AED 6,600.0m of positive free cash flow in 2025A (32% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
@@ -8190,10 +8502,10 @@
           "severity": "medium",
           "title": "Tight Total Capital Adequacy Ratio",
           "metric_label": "Total CAR (%)",
-          "metric_value": 13.13,
-          "period": "2025A",
-          "source": "Attijariwafa Bank FY25 Audited Consolidated Results (Casablanca / AMMC), read 27-Nov-26",
-          "explanation": "Reported 2025A Total CAR of 13.13% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+          "metric_value": 13.31,
+          "period": "H126",
+          "source": "Attijariwafa Bank H1 2026 Consolidated Results & AMMC Filing (30-Jun-26, MAD m), read 25-Dec-26",
+          "explanation": "Reported H126 Total CAR of 13.31% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
         }
       ]
     },
@@ -8608,6 +8920,36 @@
           "period": "2025A",
           "source": "e& PPF Telecom Group FY2025 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2025 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
           "explanation": "Net leverage expanded by +0.60x from 1.90x (2024A) to 2.50x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    "etisalat": {
+      "id": "etisalat",
+      "name": "e& (Emirates Telecommunications Group)",
+      "ticker": "ETISAL",
+      "sector": "Technology",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-819b-9ba3-ed7f090b7a17",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 17970.0,
+          "period": "2025A",
+          "source": "e& (Emirates Telecommunications Group) FY2025 Financial Statements (ADX, AED m), deepened 25-Dec-26",
+          "explanation": "Generated AED 17,970.0m of positive free cash flow in 2025A, supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -11275,6 +11617,72 @@
         }
       ]
     },
+    "omniyat": {
+      "id": "omniyat",
+      "name": "Omniyat Holdings Ltd",
+      "ticker": "OMNIYT",
+      "sector": "Real Estate",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (AED M)",
+          "metric_value": -570.6,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -AED 570.6m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.15,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -0.15x (net cash AED 228.1m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.53,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Net leverage expanded by +0.53x from -0.68x (2024A) to -0.15x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 13.8,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +13.8pp from 23.8% (2024A) to 37.6% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
     "omv_petrom": {
       "id": "omv_petrom",
       "name": "OMV Petrom S.A.",
@@ -11506,36 +11914,6 @@
           "period": "2026A",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "Shoprite Holdings (JSE: SHP) is Africa's largest food retailer, generating R274.8bn continuing revenue (+7.1% YoY) and R25.8bn EBITDA (+7.7% YoY) in FY26 (ended 28-Jun-26) despite food deflation. A 19.8% ROIC, 24.5% gross margin, and conservative ~20% debt/equ"
-        }
-      ]
-    },
-    "sibanye": {
-      "id": "sibanye",
-      "name": "Sibanye-Stillwater",
-      "ticker": "SSW",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba3 (Moody's) / BB- (S&P)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "Q326",
-          "source": "Desk Credit View (2026-12-24)",
-          "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
     },
@@ -11806,6 +12184,60 @@
           "period": "9M26",
           "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
           "explanation": "CET1 ratio declined by -5.00pp from 23.30% (2024A) to 18.30% (9M26)."
+        }
+      ]
+    },
+    "fidelity_ng": {
+      "id": "fidelity_ng",
+      "name": "Fidelity Bank Plc",
+      "ticker": "FIDELITY",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 9.6,
+          "period": "9M26",
+          "source": "Fidelity Bank plc Unaudited 9M 2026 NGX Financial Statements (30-Sep-26, NGN m), read 25-Dec-26",
+          "explanation": "Reported 9M26 NPL ratio of 9.60% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -4.4,
+          "period": "9M26",
+          "source": "Fidelity Bank plc Unaudited 9M 2026 NGX Financial Statements (30-Sep-26, NGN m), read 25-Dec-26",
+          "explanation": "NPL ratio improved by 4.40pp from 14.00% (H126) to 9.60% (9M26)."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -12628,7 +13060,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-23)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12772,7 +13204,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-20)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -12850,7 +13282,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-23)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13060,7 +13492,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-21)",
+          "source": "Issuer Credit Rating (2026-12-25)",
           "explanation": "Issuer carries distressed/default rating (CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13266,6 +13698,84 @@
           "period": "H126",
           "source": "Desk Credit View (2026-11-24)",
           "explanation": "World's 4th-largest gold producer (3.15Moz/yr) delivering exceptional cash conversion: H126 revenue jumped 49.9% YoY to $7.07bn with Adj EBITDA of $4.89bn (69.2% margin) and net leverage just 0.3x ($2.36bn net debt YE25 vs $6.95bn FY25 EBITDA). Fitch assesses"
+        }
+      ]
+    },
+    {
+      "id": "mtn",
+      "name": "MTN Group",
+      "ticker": "MTNSJ",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+      "spread_bp": 285,
+      "ytm": 6.9,
+      "price": 99.4,
+      "notion_id": "3e01d0ad-68c6-81b6-bef6-d0abf799e3d5",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 75,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 37612.0,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Generated ZAR 37,612.0m of positive free cash flow in 2025A (38% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.4,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Net leverage improved by 0.40x from 0.70x (2024A) to 0.30x (2025A) in ZAR reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.3,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of 0.30x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 11.3,
+          "period": "2025A",
+          "source": "MTN Group Audited FY2025 IFRS Statements (via H1-26 Booklet pp.41-47, ZAR m), deepened 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +11.3pp from 33.8% (2024A) to 45.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (Ba2 (Moody's) / BB- Pos (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -13810,72 +14320,6 @@
       ]
     },
     {
-      "id": "mtn",
-      "name": "MTN Group",
-      "ticker": "MTNSJ",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
-      "spread_bp": 285,
-      "ytm": 6.9,
-      "price": 99.4,
-      "notion_id": "3e01d0ad-68c6-81b6-bef6-d0abf799e3d5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 60,
-      "flags": [
-        {
-          "code": "lev_deleveraging_yoy",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Meaningful Deleveraging Trajectory",
-          "metric_label": "Net Leverage YoY Change (x)",
-          "metric_value": -0.4,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "Net leverage improved by 0.40x from 0.70x (2024A) to 0.30x (2025A) in ZAR reporting, strengthening balance-sheet cushion."
-        },
-        {
-          "code": "lev_net_cash_fortress",
-          "category": "leverage",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
-          "metric_label": "Net Leverage (x)",
-          "metric_value": 0.3,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "Conservative 2025A net leverage of 0.30x provides exceptional financial flexibility and insulation against higher funding costs."
-        },
-        {
-          "code": "margin_expansion_yoy",
-          "category": "margins",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Operating Margin Expansion",
-          "metric_label": "EBITDA Margin YoY Change (pp)",
-          "metric_value": 11.3,
-          "period": "2025A",
-          "source": "MTN Group FY2025 Audited IFRS Financial Statements, read 24-Nov-26",
-          "explanation": "EBITDA margin expanded by +11.3pp from 33.8% (2024A) to 45.1% (2025A), improving unit profitability and cash conversion."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-02)",
-          "explanation": "Agency rating (Ba2 (Moody's) / BB- Pos (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        }
-      ]
-    },
-    {
       "id": "kmg",
       "name": "KazMunayGas (KMG)",
       "ticker": "KZOK",
@@ -14280,6 +14724,72 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-27)",
           "explanation": "Endeavour Mining swung into a $263m net cash position by Q326 ($849m cash vs $586m gross debt) after generating $1.16bn FY25 FCF and $2.25bn 9M26 YTD Adjusted EBITDA (+38% YoY). First-quartile gold mines in Côte d'Ivoire, Senegal, and Burkina Faso deliver mass"
+        }
+      ]
+    },
+    {
+      "id": "fertiglobe",
+      "name": "Fertiglobe plc",
+      "ticker": "FERTIGLB",
+      "sector": "Materials",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 540.0,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "Generated USD 540.0m of positive free cash flow in 2025A (53% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -0.63,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "Net leverage improved by 0.63x from 1.62x (2024A) to 0.99x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 3.8,
+          "period": "2025A",
+          "source": "Fertiglobe plc FY2025 Annual Report & Financial Statements (USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +3.8pp from 32.3% (2024A) to 36.1% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-25)",
+          "explanation": "Fertiglobe (BBB/BBB-/Baa3), majority-owned by ADNOC/XRG, posted surging 9M26 results with revenue up 44% YoY to $2.91bn, Adj. EBITDA up 31% to $944.4m, and OCF doubling to $985.9m ($887m FCF), slashing consolidated net debt from $1,005.5m to $306m (0.2x). Low-"
         }
       ]
     },
@@ -15844,6 +16354,60 @@
       ]
     },
     {
+      "id": "valterra_platinum",
+      "name": "Valterra Platinum Ltd",
+      "ticker": "VAL",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 11534.0,
+          "period": "2025A",
+          "source": "Valterra Platinum 2026 Interim Results Booklet (Audited FY2025 Comparative, ZAR m), read 25-Dec-26",
+          "explanation": "Generated ZAR 11,534.0m of positive free cash flow in 2025A (35% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.34,
+          "period": "2025A",
+          "source": "Valterra Platinum 2026 Interim Results Booklet (Audited FY2025 Comparative, ZAR m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -0.34x (net cash ZAR 11,491.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-25)",
+          "explanation": "Valterra Platinum (formerly Anglo American Platinum, demerged 2025) delivered a blockbuster H1-26: Adj. EBITDA surged 404% YoY to R33.4bn (equal to all of FY25) on a +66% Rand PGM basket rally, generating R25.5bn FCF and doubling net cash to R23.7bn against ju"
+        }
+      ]
+    },
+    {
       "id": "tullow",
       "name": "Tullow Oil",
       "ticker": "TLW",
@@ -16556,10 +17120,10 @@
           "severity": "medium",
           "title": "Strong Free Cash Flow Conversion",
           "metric_label": "FCF (SAR M)",
-          "metric_value": 9210.0,
+          "metric_value": 7180.0,
           "period": "2025A",
-          "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
-          "explanation": "Generated SAR 9,210.0m of positive free cash flow in 2025A (52% of EBITDA), supporting organic deleveraging and bondholder carry."
+          "source": "SABIC FY2025 Audited Financial Statements (Tadawul / SABIC IR, SAR m), deepened 25-Dec-26",
+          "explanation": "Generated SAR 7,180.0m of positive free cash flow in 2025A (40% of EBITDA), supporting organic deleveraging and bondholder carry."
         },
         {
           "code": "lev_net_cash_fortress",
@@ -16570,7 +17134,7 @@
           "metric_label": "Net Leverage (x)",
           "metric_value": 0.0,
           "period": "2025A",
-          "source": "SABIC FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 24-Nov-26",
+          "source": "SABIC FY2025 Audited Financial Statements (Tadawul / SABIC IR, SAR m), deepened 25-Dec-26",
           "explanation": "Conservative 2025A net leverage of 0.00x (net cash SAR 3,610.0m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
@@ -16668,48 +17232,6 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-18)",
           "explanation": "Agency rating (BB Positive (Fitch) / Ba3 (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        }
-      ]
-    },
-    {
-      "id": "fidelity_ng",
-      "name": "Fidelity Bank Plc",
-      "ticker": "FIDELITY",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 30,
-      "flags": [
-        {
-          "code": "bank_capital_fortress",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Fortress Bank Capital Cushion",
-          "metric_label": "Total CAR (%)",
-          "metric_value": 30.94,
-          "period": "2025A",
-          "source": "Fidelity Bank Plc FY25 Audited NGX Financial Statements (Filing), read 28-Nov-26",
-          "explanation": "Strong 2025A total car (%) of 30.94% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-07)",
-          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -17088,6 +17610,36 @@
           "period": "H126",
           "source": "DP World H1-26 Interim Results Release ($8.2bn liquidity = $5.5bn cash & investments + $2.7bn undrawn RCF)",
           "explanation": "Verified undrawn committed credit facility headroom of USD 2,700.0m (DP World Committed Revolving Credit Facility (Undrawn)) reinforces near-term liquidity."
+        }
+      ]
+    },
+    {
+      "id": "sec",
+      "name": "Saudi Electricity Company (SEC)",
+      "ticker": "SECO",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Saudi Arabia",
+      "rating": "A1 / A",
+      "spread_bp": 110,
+      "ytm": 5.15,
+      "price": 99.2,
+      "notion_id": "3e01d0ad-68c6-8163-b1bb-dffb5ff226e3",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (SAR M)",
+          "metric_value": -43080.0,
+          "period": "2025A",
+          "source": "Saudi Electricity Company FY2025 Financial Statements (Tadawul, SAR m), deepened 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -SAR 43,080.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -18160,6 +18712,60 @@
       ]
     },
     {
+      "id": "dno",
+      "name": "DNO ASA",
+      "ticker": "DNO",
+      "sector": "Energy",
+      "region": "GCC",
+      "country": "Iraq",
+      "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.35,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "Net leverage expanded by +1.35x from -0.30x (2024A) to 1.05x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -36.6,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -USD 36.6m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 7.2,
+          "period": "2025A",
+          "source": "DNO ASA 2025 Interim Results Report & Annual Report (USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +7.2pp from 50.0% (2024A) to 57.2% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
+    {
       "id": "emirates_islamic",
       "name": "Emirates Islamic Bank PJSC",
       "ticker": "EIB",
@@ -18198,6 +18804,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-14)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
+        }
+      ]
+    },
+    {
+      "id": "ferrexpo",
+      "name": "Ferrexpo plc",
+      "ticker": "FXPO",
+      "sector": "Materials",
+      "region": "CIS",
+      "country": "Ukraine",
+      "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -45.7,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -USD 45.7m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -3.9,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "EBITDA margin contracted by -3.9pp from 7.4% (2024A) to 3.5% (2025A), pressuring earnings quality and coverage."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.72,
+          "period": "2025A",
+          "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -1.72x (net cash USD 47.4m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -18564,6 +19224,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-13)",
           "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
+        }
+      ]
+    },
+    {
+      "id": "oqgn",
+      "name": "OQ Gas Networks SAOG",
+      "ticker": "OQGN",
+      "sector": "Utilities",
+      "region": "GCC",
+      "country": "Oman",
+      "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 56.5,
+          "period": "2025A",
+          "source": "OQGN FY25 Annual Report & Repriced Term Loan Profile (OMR 381.2m converted at 0.385 OMR/USD).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 80.0m versus USD 23.5m cash at 2025A, leaving a USD 56.5m refinancing gap."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -13.4,
+          "period": "2025A",
+          "source": "OQ Gas Networks SAOG Audited FY2025 Annual Report & Financial Statements (OMR m), read 25-Dec-26",
+          "explanation": "EBITDA margin contracted by -13.4pp from 52.8% (2024A) to 39.4% (2025A), pressuring earnings quality and coverage."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "H126",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },
@@ -19020,6 +19734,36 @@
           "period": "2025A",
           "source": "SASA FY25 Audited KAP IAS 29 Report",
           "explanation": "Reported 2025A net leverage stands at 16.20x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
+      "id": "sibanye",
+      "name": "Sibanye-Stillwater",
+      "ticker": "SSW",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -25,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -610.0,
+          "period": "2024A",
+          "source": "Sibanye-Stillwater Form 20-F SEC XBRL (CIK 0001786909, ZAR converted at 18.78 ZAR/USD) & FY24 Audited FS, deepened 25-Dec-26",
+          "explanation": "Reported 2024A free cash flow was -USD 610.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -20338,7 +21082,7 @@
           "metric_label": "FCF (AED M)",
           "metric_value": 6600.0,
           "period": "2025A",
-          "source": "TAQA FY2025 Audited Consolidated Financial Statements (ADX), read 24-Nov-26",
+          "source": "TAQA FY2025 Financial Statements (ADX / taqa.com, AED m), deepened 25-Dec-26",
           "explanation": "Generated AED 6,600.0m of positive free cash flow in 2025A (32% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
@@ -20696,10 +21440,10 @@
           "severity": "medium",
           "title": "Tight Total Capital Adequacy Ratio",
           "metric_label": "Total CAR (%)",
-          "metric_value": 13.13,
-          "period": "2025A",
-          "source": "Attijariwafa Bank FY25 Audited Consolidated Results (Casablanca / AMMC), read 27-Nov-26",
-          "explanation": "Reported 2025A Total CAR of 13.13% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+          "metric_value": 13.31,
+          "period": "H126",
+          "source": "Attijariwafa Bank H1 2026 Consolidated Results & AMMC Filing (30-Jun-26, MAD m), read 25-Dec-26",
+          "explanation": "Reported H126 Total CAR of 13.31% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
         }
       ]
     },
@@ -21114,6 +21858,36 @@
           "period": "2025A",
           "source": "e& PPF Telecom Group FY2025 Audited Financial Statements (IR), read 12-Dec-26; e& PPF Telecom Group B.V. FY2025 Audited Consolidated Financial Statements (etisalatppftelecom.com) & Fitch Ratings",
           "explanation": "Net leverage expanded by +0.60x from 1.90x (2024A) to 2.50x (2025A), eroding debt-service headroom."
+        }
+      ]
+    },
+    {
+      "id": "etisalat",
+      "name": "e& (Emirates Telecommunications Group)",
+      "ticker": "ETISAL",
+      "sector": "Technology",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-819b-9ba3-ed7f090b7a17",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (AED M)",
+          "metric_value": 17970.0,
+          "period": "2025A",
+          "source": "e& (Emirates Telecommunications Group) FY2025 Financial Statements (ADX, AED m), deepened 25-Dec-26",
+          "explanation": "Generated AED 17,970.0m of positive free cash flow in 2025A, supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -23782,6 +24556,72 @@
       ]
     },
     {
+      "id": "omniyat",
+      "name": "Omniyat Holdings Ltd",
+      "ticker": "OMNIYT",
+      "sector": "Real Estate",
+      "region": "GCC",
+      "country": "UAE",
+      "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (AED M)",
+          "metric_value": -570.6,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Reported 2025A free cash flow was -AED 570.6m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.15,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Conservative 2025A net leverage of -0.15x (net cash AED 228.1m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.53,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "Net leverage expanded by +0.53x from -0.68x (2024A) to -0.15x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 13.8,
+          "period": "2025A",
+          "source": "Omniyat Holdings Ltd Audited Consolidated FS FY2025 (Deloitte & Touche M.E., 11-Feb-26, AED m), read 25-Dec-26",
+          "explanation": "EBITDA margin expanded by +13.8pp from 23.8% (2024A) to 37.6% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
+    {
       "id": "omv_petrom",
       "name": "OMV Petrom S.A.",
       "ticker": "SNP",
@@ -24012,36 +24852,6 @@
           "period": "2026A",
           "source": "Desk Credit View (2026-12-01)",
           "explanation": "Shoprite Holdings (JSE: SHP) is Africa's largest food retailer, generating R274.8bn continuing revenue (+7.1% YoY) and R25.8bn EBITDA (+7.7% YoY) in FY26 (ended 28-Jun-26) despite food deflation. A 19.8% ROIC, 24.5% gross margin, and conservative ~20% debt/equ"
-        }
-      ]
-    },
-    {
-      "id": "sibanye",
-      "name": "Sibanye-Stillwater",
-      "ticker": "SSW",
-      "sector": "Materials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba3 (Moody's) / BB- (S&P)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "Q326",
-          "source": "Desk Credit View (2026-12-24)",
-          "explanation": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross"
         }
       ]
     },
@@ -24312,6 +25122,60 @@
           "period": "9M26",
           "source": "BRD 9M 2026 Consolidated Interim IFRS FS & Q3 2026 Results Presentation (29-Oct-26, RON m)",
           "explanation": "CET1 ratio declined by -5.00pp from 23.30% (2024A) to 18.30% (9M26)."
+        }
+      ]
+    },
+    {
+      "id": "fidelity_ng",
+      "name": "Fidelity Bank Plc",
+      "ticker": "FIDELITY",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 9.6,
+          "period": "9M26",
+          "source": "Fidelity Bank plc Unaudited 9M 2026 NGX Financial Statements (30-Sep-26, NGN m), read 25-Dec-26",
+          "explanation": "Reported 9M26 NPL ratio of 9.60% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -4.4,
+          "period": "9M26",
+          "source": "Fidelity Bank plc Unaudited 9M 2026 NGX Financial Statements (30-Sep-26, NGN m), read 25-Dec-26",
+          "explanation": "NPL ratio improved by 4.40pp from 14.00% (H126) to 9.60% (9M26)."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-25)",
+          "explanation": "Agency rating (B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
     },

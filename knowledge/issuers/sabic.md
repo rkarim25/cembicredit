@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/sabic.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 24-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- SABIC 4.50% 2028: price 98.8, YTM 5.05%, spread 100bp (as of 2026-11-24).
+- SABIC 4.50% 2028: price 98.8, YTM 5.05%, spread 100bp (as of 2026-12-25).
 - Rating as recorded: A1 / A+.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 116530.0 | 17880.0 | 9210.0 | -3610.0 | 0.0 |  |
+| 2025A | 116530.0 | 17880.0 | 7180.0 | -3610.0 | 0.0 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=sabic) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/sabic.json)

@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-25",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -239,6 +239,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-25",
+      "title": "Post-Final SDNY \u20ac175m State-Gtd DIP Priming Order",
+      "source": "SDNY Case 26-12188 (Dec-26)",
+      "status": "Active",
+      "summary": "Unlocked \u20ac125m Tranche 2 (\u20ac300m drawn of \u20ac350m DIP) priming EUR 380m 2029 notes ahead of 13-Mar-27 exclusivity / 12-May-27 plan confirmation milestones."
+    },
+    {
       "date": "2026-12-23",
       "title": "17\u201322 Dec 26 SDNY Final DIP Order & Fitch Rating Withdrawal",
       "source": "US SDNY Court / Fitch Ratings / BNN News (Dec-26)",
@@ -393,6 +400,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

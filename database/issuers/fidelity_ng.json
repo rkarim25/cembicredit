@@ -16,10 +16,10 @@
     "model_file": "Fidelity_Bank_Nigeria_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ba-9057-c792691b6a4c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Fidelity_Bank_Nigeria_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-25",
     "model_type": "bank",
     "financials_currency": "NGN",
-    "provenance": "Fidelity Bank Plc FY25 Audited NGX Financial Statements & Oct-26 Eurobond Redemption Filing, read 28-Nov-26"
+    "provenance": "Updated 25-Dec-26 from Fidelity Bank plc Unaudited H1 2026 & 9M 2026 NGX Filings (NGN m); quotes await [BBG]."
   },
   "financials_multi_year": [
     {
@@ -52,6 +52,43 @@
       },
       "loans": 4280000.0,
       "deposits": 6890000.0
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "Fidelity Bank plc Unaudited H1 2026 NGX Financial Statements (30-Jun-26, NGN m), read 25-Dec-26",
+      "assets": 12000000.0,
+      "loans": 5300000.0,
+      "deposits": 8100000.0,
+      "revenue": 824600.0,
+      "net_profit": 123800.0,
+      "equity": 1400000.0,
+      "npl_pct": 14.0,
+      "ldr_pct": 65.4,
+      "cost_to_income_pct": 59.8,
+      "observations": {
+        "notes": "H1-26 NGX: Assets N12.0trn, deposits N8.1trn (+17.3% YTD), net loans N5.3trn, gross earnings N824.6bn, PBT N176.9bn, PAT N123.8bn, equity N1.4trn post-recap; NPL rose to 14.0% on CBN forbearance expiry reclassification."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "Fidelity Bank plc Unaudited 9M 2026 NGX Financial Statements (30-Sep-26, NGN m), read 25-Dec-26",
+      "assets": 12880000.0,
+      "loans": 4800000.0,
+      "deposits": 9030000.0,
+      "revenue": 1230000.0,
+      "net_profit": 185030.0,
+      "car_pct": 16.2,
+      "npl_pct": 9.6,
+      "ldr_pct": 53.2,
+      "cost_to_income_pct": 54.6,
+      "roe_pct": 24.4,
+      "observations": {
+        "notes": "9M-26 NGX: Assets N12.88trn (+23.1% YTD), deposits N9.03trn (+31.0%, 85.5% CASA), net loans N4.80trn, gross earnings N1.23trn, PBT N266.0bn, PAT N185.03bn, CAR 16.2% (vs 15% intl min), Group NPL improved to 9.6% (from 14.0% H126; standalone 9.85%), CIR 54.6%, ROE 24.4%."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -188,6 +225,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "9M 2026 NGX Results \u2014 NPL Normalisation to 9.6% & 16.2% CAR",
+      "source": "Fidelity Bank 9M26 NGX Release",
+      "status": "Active",
+      "summary": "Assets grew +23.1% YTD to N12.88trn, deposits +31% to N9.03trn, 9M26 PAT N185.0bn (24.4% ROE); Group NPL fell from 14.0% (H1-26 post-forbearance spike) to 9.6% with 16.2% CAR."
+    },
     {
       "date": "2026-12-07",
       "title": "Filings Enrichment: Fidelity Bank FY24/FY25 Loans, Deposits, PAT & 30.94% CAR",
@@ -467,6 +511,19 @@
       "date": "2026-12-24",
       "period_name": "2026-12-24",
       "timestamp": "2026-12-24T05:17:46.009287",
+      "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
       "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
       "price": null,
       "ytm": null,

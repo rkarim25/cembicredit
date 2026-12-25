@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "id": "ferrexpo",
+    "name": "Ferrexpo plc",
+    "ticker": "FXPO",
+    "country": "Ukraine",
+    "region": "CIS",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+    "tier": "HY",
+    "benchmark_bond": "Zero Financial Bond Debt ($9.0m IFRS 16 Leases at H1-26; Post-Sep-26 $100m Equity Raise)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ferrexpo_Credit_Model.xlsx",
+    "notion_id": "4411d0ad-68c6-81f8-8dc8-dfed1a1c9f9a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ferrexpo_Credit_Model.xlsx",
+    "last_updated": "2026-12-25",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Built 25-Dec-26 from Ferrexpo plc Audited FY24-FY25 Annual Results & MHA-Reviewed H1 2026 Interim Results PDFs + Q3-26 Production Report (USD m); quotes await [BBG].",
+    "fcf_2025a": -45.7,
+    "net_leverage_2025a": -1.72
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited 2024 Comparative, USD m), read 25-Dec-26",
+      "revenue": 933.3,
+      "gross_profit": 335.8,
+      "da": 60.3,
+      "ebit": 17.6,
+      "calculated_ebitda": 69.3,
+      "reported_ebitda": 69.3,
+      "ebitda": 69.3,
+      "ebitda_margin_pct": 7.4,
+      "net_profit": -50.0,
+      "ocf": 91.9,
+      "cfo": 91.9,
+      "capex": 101.7,
+      "cash_interest": 0.8,
+      "tax_expense": 23.3,
+      "fcf": -9.8,
+      "cash": 105.9,
+      "gross_debt": 5.1,
+      "net_debt": -100.8,
+      "net_leverage": -1.45,
+      "assets": 1187.0,
+      "equity": 923.7,
+      "observations": {
+        "notes": "Audited FY24: Rev $933.3m, GP $335.8m, Underlying EBITDA $69.3m (ex-$83.3m op FX gain & $71.9m impairment), OCF $91.9m (after $23.3m tax & $0.8m interest), Capex $101.7m -> FCF -$9.8m. Cash $105.9m vs $5.1m lease debt = $100.8m net cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ferrexpo plc Full Year 2025 Results PDF (Audited Consolidated FS, 03-Sep-26, USD m), read 25-Dec-26",
+      "revenue": 787.3,
+      "gross_profit": 283.1,
+      "da": 68.4,
+      "ebit": -210.3,
+      "calculated_ebitda": 27.6,
+      "reported_ebitda": 27.6,
+      "ebitda": 27.6,
+      "ebitda_margin_pct": 3.5,
+      "net_profit": -223.9,
+      "ocf": 3.4,
+      "cfo": 3.4,
+      "capex": 49.1,
+      "cash_interest": 0.3,
+      "tax_expense": 2.7,
+      "fcf": -45.7,
+      "cash": 58.4,
+      "gross_debt": 11.0,
+      "net_debt": -47.4,
+      "net_leverage": -1.72,
+      "assets": 933.0,
+      "equity": 703.4,
+      "observations": {
+        "notes": "Audited FY25: Rev $787.3m (-15.6%), GP $283.1m, Underlying EBITDA $27.6m (-60%, post-$160.9m impairment & $13.1m VAT allowance), Net Loss -$223.9m, OCF $3.4m (dragged by -$58.2m withheld Ukrainian VAT WC outflow), Capex $49.1m -> FCF -$45.7m. Cash $58.4m vs $11.0m leases = $47.4m net cash."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Ferrexpo plc 2026 Interim Results PDF (Reviewed 30-Jun-26, 24-Sep-26, USD m), read 25-Dec-26",
+      "revenue": 196.4,
+      "gross_profit": 63.9,
+      "da": 14.2,
+      "ebit": 16.4,
+      "calculated_ebitda": -4.0,
+      "reported_ebitda": -4.0,
+      "ebitda": -4.0,
+      "ebitda_margin_pct": -2.0,
+      "net_profit": -14.9,
+      "ocf": -24.0,
+      "cfo": -24.0,
+      "capex": 9.8,
+      "cash_interest": 0.0,
+      "tax_expense": 0.5,
+      "fcf": -33.8,
+      "cash": 30.4,
+      "gross_debt": 9.0,
+      "net_debt": -21.4,
+      "assets": 877.8,
+      "equity": 641.4,
+      "observations": {
+        "notes": "Reviewed H126: Rev $196.4m (-56.6% YoY on 1-line operation amid wartime power strikes & suspended VAT refunds), Underlying EBITDA -$4.0m (reported EBIT +$16.4m aided by +$37.9m op FX gain), OCF -$24.0m (withheld VAT receivables climbed to $82.7m), Capex $9.8m -> FCF -$33.8m. Cash $30.4m ($27.4m unrestricted + $2.9m Swiss bank recovered Aug-26) vs $9.0m leases; post-period completed $100m equity raise (Sep-26)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "IFRS 16 Lease Liabilities ($9.0m at 30-Jun-26)",
+      "tranche_name": "Equipment & Office Lease Liabilities",
+      "instrument_type": "Lease Liabilities",
+      "currency": "USD",
+      "amount_issued_usd_m": 9.0,
+      "amount_outstanding_usd_m": 9.0,
+      "coupon": "IFRS 16 Implied",
+      "maturity": "2029-12-31",
+      "maturity_date": "2029-12-31",
+      "seniority": "Lease Obligation",
+      "governing_law": "Ukrainian / Swiss / UK Law",
+      "observation": "Zero bank or bond debt at 30-Jun-26 and 31-Dec-25; only $2.7m current & $6.4m non-current leases."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 1.3,
+    "2027": 2.7,
+    "2028": 2.5,
+    "2029": 2.5,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 9.0,
+    "source": "Ferrexpo H1-26 Note 19 Lease Liabilities (zero financial loans/bonds outstanding)."
+  },
+  "covenant_analysis": {
+    "summary": "Debt-free (zero bank loans or Eurobonds; $9.0m leases only), leaving no financial maintenance debt covenants; liquidity governed by wartime going-concern material uncertainty and Sep-26 $100m equity raise.",
+    "covenants": [
+      {
+        "covenant": "Financial Debt & Lease Obligations",
+        "limit": "Zero financial debt",
+        "actual": "$30.4m cash ($130m pro-forma Sep-26 equity raise) vs $9.0m lease debt",
+        "headroom": "Net cash; however, $82.7m suspended Ukrainian VAT refunds and $108.5m legal/surety provisions weigh on liquidity."
+      }
+    ]
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Unrestricted Cash ($30.4m Jun-26 + $100m Sep-26 Equity Raise; Zero Bank RCF)",
+    "total_committed_capacity_usd_m": 0.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 0.0,
+    "cash_and_equivalents_usd_m": 130.4,
+    "total_liquidity_usd_m": 130.4,
+    "maturity_date": "2027-12-31",
+    "notes": "H1-26 cash fell to $30.4m ($2.9m frozen Swiss cash recovered Aug-26), prompting Sep-26 $100m equity raise to bridge suspended Ukrainian VAT refunds."
+  },
+  "recovery_analysis": {
+    "recovery_floor_pct": 100.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "UK Companies Act / Ukraine Martial Law Jurisdiction",
+    "thesis": "Useful Ukraine iron-ore benchmark peer to Metinvest with zero financial debt ($9.0m leases vs $30.4m Jun-26 cash + $100m Sep-26 equity raise), though operational cash flow is severely impaired by wartime power strikes and $82.7m withheld Ukrainian VAT refunds."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-25",
+    "verdict": {
+      "stance": "Neutral / Debt-Free Ukraine Iron Ore Peer to Metinvest (Liquidity Bridged by $100m Sep-26 Equity Raise)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ferrexpo (LSE: FXPO) carries zero bank or bond debt ($21.4m net cash at Jun-26), serving as an unlevered operational barometer for Ukrainian mining/export logistics alongside Metinvest. H1-26 revenue plunged 57% to $196.4m and Underlying EBITDA swung to -$4.0m amid Ukrainian grid strikes, single-line operations, and $82.7m in withheld VAT refunds, necessitating a $100m equity raise in Sep-26."
+    },
+    "positives": [
+      "Zero financial leverage: Carries zero bank loans or Eurobonds ($9.0m IFRS 16 leases only vs $30.4m H1-26 cash + $100m Sep-26 equity raise).",
+      "High-grade 65% Fe pellet & logistics franchise: Integrated Poltava/Yeristovo/Belanovo mines near Kremenchuk with own rail fleet and Danube/Black Sea export routes when power permits.",
+      "Aggressive capex & cost triage: Capex slashed from $101.7m (FY24) to $49.1m (FY25) and $9.8m (H1-26) to preserve cash."
+    ],
+    "negatives": [
+      "Going-concern material uncertainty & negative EBITDA: H1-26 swung to -$4.0m EBITDA and -$24.0m OCF (-$33.8m FCF) as Russian grid attacks and rail disruptions forced cutbacks to 1 pellet line.",
+      "Suspended Ukrainian VAT refunds ($82.7m): Authorities withheld VAT refunds ($58.2m WC drag in FY25, $20.9m in H1-26), trapping working capital.",
+      "Legal & shareholder overhangs: Ongoing Ukrainian court disputes over contested surety claims ($108.5m current provisions) and minority-shareholder/Zhevago asset-freeze litigation."
+    ],
+    "background": {
+      "business_overview": "Swiss-headquartered, LSE-listed producer and exporter of high-grade (65% Fe) iron ore pellets and concentrate from central Ukraine (Poltava region).",
+      "asset_perimeter": "$877.8m total assets at 30-Jun-26 ($516.0m PPE, $135.3m inventories, $82.7m non-current VAT receivables, $30.4m cash) and $641.4m equity.",
+      "ownership_governance": "LSE-listed (FXPO); Executive Chair Lucio Genovese; Kostyantin Zhevago (~49.3% beneficial stake subject to Ukrainian sanctions/litigation); audited by MHA."
+    },
+    "recent_drivers": [
+      "H1-26 Interim Results (24-Sep-26): Rev $196.4m (-57% YoY), Underlying EBITDA -$4.0m, OCF -$24.0m, Capex $9.8m, Net Cash $21.4m ($30.4m cash vs $9.0m leases); recovered $2.97m frozen Swiss bank cash in Aug-26.",
+      "Sep-26 $100m Equity Raise & Listing Resumption: Completed $100m equity financing post-H126 to shore up liquidity and resume normal LSE trading.",
+      "Q3/Q4-26 Ukraine Power Grid Pressures: Continued Russian energy infrastructure strikes (matching DTEK/Naftogaz/Metinvest Dec-26 updates) constrain pelletizing utilization."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-15",
+        "event": "Q4 / FY 2026 Production Report & Black Sea / Grid Utilization Update",
+        "impact": "Shows Q4 pellet production run-rate following Sep-26 $100m equity injection and winter power outages."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY 2026 Audited Annual Results & VAT Refund Resolution",
+        "impact": "Tests recovery of $82.7m withheld Ukrainian VAT receivables and going-concern assessment."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide current cash balance post-Sep-26 $100m equity raise and monthly cash burn rate under winter 2026/27 Ukrainian power restrictions.",
+        "focus_area": "Liquidity Runway",
+        "relevance": "Critical peer read-across for Ukrainian exporter working capital."
+      },
+      {
+        "question": "Update on unfreezing the $82.7m overdue Ukrainian VAT refunds and timing of any cash repayments.",
+        "focus_area": "Working Capital",
+        "relevance": "VAT withholding drove nearly all FY25–H126 OCF deterioration."
+      },
+      {
+        "question": "Assess Black Sea vs. Western European rail export freight costs relative to Metinvest iron ore logistics.",
+        "focus_area": "Competitive Benchmark",
+        "relevance": "Direct peer comparison for Metinvest 2027/2029 Eurobond holders."
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Liquidity Preservation & Single/Dual-Line Utilization",
+      "management_target": "Preserve net cash & bridge withheld VAT via $100m Sep-26 equity raise while keeping capex minimal",
+      "current_runrate": "H1-26 capex cut to $9.8m, Net Cash $21.4m (+$100m Sep-26 equity), H1-26 EBITDA -$4.0m",
+      "tracking_status": "Watch",
+      "variance_analysis": "Zero financial debt insulates solvency, but VAT withholding ($82.7m) and grid attacks keep operating cash negative.",
+      "last_guided_source": "Ferrexpo H1-26 Interim Results (24-Sep-26)",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "expected_date": "2027-01-15",
+    "period": "4Q 2026 Production Report",
+    "source": "Ferrexpo plc LSE Reporting Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-25",
+      "title": "Initiation — Ferrexpo plc (FXPO)",
+      "source": "Ferrexpo Audited FY25 & Reviewed H1-26 Results PDFs (USD m)",
+      "status": "Active",
+      "summary": "Initiated USD Ukraine mining peer model: FY25 rev $787.3m, EBITDA $27.6m, OCF $3.4m, Capex $49.1m, Net Cash $47.4m; H1-26 rev $196.4m, EBITDA -$4.0m, OCF -$24.0m, Net Cash $21.4m + Sep-26 $100m equity raise."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ferrexpo",
+      "section": "Financials & Ukraine Peer Read-Across",
+      "date": "2026-12-25",
+      "source": "Ferrexpo FY25 & H1-26 LSE Filings",
+      "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-25",
+      "period_name": "2026-12-25",
+      "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.45,
+      "ebitda": 69.3,
+      "fcf": -9.8,
+      "guidance_status": "On Track"
+    }
+  ]
+}
