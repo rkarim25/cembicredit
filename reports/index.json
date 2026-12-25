@@ -18,6 +18,15 @@
     "path": "reports/oil-and-em-credit-exporters-versus-importers.md"
   },
   {
+    "topic": "Pearl Petroleum",
+    "slug": "pearl-petroleum",
+    "updated": "25-Dec-26",
+    "status": "Draft",
+    "open_items": 9,
+    "run": "2026-12-25_1200_pearl-petroleum",
+    "path": "reports/pearl-petroleum.md"
+  },
+  {
     "topic": "Gulf support and anchors for EM sovereigns",
     "slug": "gulf-support-and-anchors-for-em-sovereigns",
     "updated": "24-Dec-26",
@@ -556,15 +565,6 @@
     "open_items": 10,
     "run": "2026-11-03_1200_metinvest-barclays-report-and-model",
     "path": "reports/metinvest-barclays-report-and-model.md"
-  },
-  {
-    "topic": "Pearl Petroleum",
-    "slug": "pearl-petroleum",
-    "updated": "02-Nov-26",
-    "status": "Draft",
-    "open_items": 11,
-    "run": "2026-11-02_0800_pearl-petroleum",
-    "path": "reports/pearl-petroleum.md"
   },
   {
     "topic": "Turkey",

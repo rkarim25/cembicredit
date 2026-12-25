@@ -1,143 +1,190 @@
 ---
 topic: Pearl Petroleum
 slug: pearl-petroleum
-updated: 02-Nov-26
-run: 2026-11-02_0800_pearl-petroleum
+updated: 25-Dec-26
+run: 2026-12-25_1200_pearl-petroleum
 status: Draft
-open_items: 11
+open_items: 9
 ---
 
 # Pearl Petroleum
 
-_Updated 02-Nov-26 · run 2026-11-02_0800_pearl-petroleum_
+_Updated 25-Dec-26 · run 2026-12-25_1200_pearl-petroleum_
 
 ## Open items
-1. [BBG: PEARL 13.00% 05/15/2028 NO0013387860 / bid-ask, YAS yield-to-worst, Z-spread, call schedule] Three conflicting levels exist: repo 103.5 / 11.45% / 625 bp (07-Oct-26), the 07-Oct capture 8.31% / 392 bp, and an undated aggregator page showing 8.70% YTM. Which is live?
-2. [REZA] Pearl 2Q26 and 3Q26 operational and corporate updates (Euronext Oslo): cash, debt, EBITDA, KRG receivables and dividends since the Q1-26 update. Neither this run nor the last could find them.
-3. [MANAGEMENT] Is the $95M "Pearl cash" at 30-Jun-26 (Dana Gas 2Q26) a 100% or a 35% figure? Pearl's own cash was $270.6M at 31-Mar-26. What are cash and the DSRA balance now?
-4. [MANAGEMENT] Dana Gas 1Q26 press showed a 100% KRI collection rate and $60M received. The repo log shows $68M in 1Q26, $100M in 2Q26 and 78% in 1H26. What was the collection rate on current billing, excluding arrears and advances, in 2Q26 and 3Q26?
-5. [MANAGEMENT] The Q1-26 EBITDA includes a $137.5M back-billing to the KRG (Nov-18 to Mar-24). What share is recoverable, and when is cash expected?
-6. [MANAGEMENT] What EBITDA and volume were lost in the shut-ins of 26-Nov-25, 28-Feb to 13-Apr-26 and 16-Jul to 27-Jul-26? Was force majeure declared under the notes or the DFC facility?
-7. [MANAGEMENT] Do the notes, DFC loan or intercreditor agreement allow acceleration, a cash sweep or a dividend lock-up after a shut-in of more than 30 days? What are the restricted-payments tests?
-8. [MANAGEMENT] What are the currency, payer, price and payment record of the Kirkuk gas agreement since 04-Aug-26? Is there a sovereign take-or-pay? Has the KRG started formal proceedings?
-9. [MANAGEMENT] What is the refinancing plan for the May-28 notes and the 08-Sep-28 floating facility? What came of the Apr-25 DNB/Pareto mandate?
-10. [BBG: BL370608 Corp / amt_outstanding, spread, reference rate, lender] Is the Sep-28 facility the $250M DFC loan, and what are its size and terms?
-11. [REZA] Any Bloomberg or FT items since 07-Aug-26 on Khor Mor outages, KRG retaliation, arrears or Pearl dividends?
+1. [BBG: PEARL 10.375% Nov-31 (NO0013773721, confirm ISIN) / bid-ask, yield-to-worst, Z-spread, call schedule, price change since 06-Nov-26]
+2. [BBG: PEARL 13.00% 05/15/2028 NO0013387860 / amount outstanding, redemption date and price]
+3. [REZA] Can you paste Pearl's 2Q26 and 3Q26 reports, its 09-Nov-26 operational update and the 2031 bond terms (covenants, restricted payments, DSRA, force majeure, change of control)?
+4. [MANAGEMENT] What are current gas, LPG and condensate rates, when is full capacity expected, what will repairs cost, and is insurance responding?
+5. [MANAGEMENT] Was force majeure declared after the 08-Nov-26 attack, and is any revenue payable under the gas sales agreements while it applies?
+6. [MANAGEMENT] What are 100% cash, DSRA, debt by facility and dividends at the latest date, and has any covenant waiver or dividend suspension been agreed?
+7. [MANAGEMENT] What has the KRG paid on current billing since 30-Sep-26, and has it accepted any of the $188.7M metering invoice?
+8. [MANAGEMENT] Who pays for Kirkuk gas, in what currency and how promptly, and do the 24-Nov-26 federal directives or the draft 2027 budget affect Pearl's contracts?
+9. [BBG: BL370608 Corp / obligor, lender, amount outstanding, margin, maturity]
 
 ## View
-- **Neutral on the 13.00% 2028 notes, with the cautious bias removed from the leverage side but not the operating side.** The repo's "Overweight / Secured Carry" rests on stale figures.
-- **Leverage is lower than the repo shows.** Pearl's Q1-26 update shows cash of $270.6M, debt of $574M and net debt of $303M. That is about 0.6x on the $510M LTM EBITDA (my arithmetic). The repo shows $500M net debt and 0.98x. $86.6M of the cash is in DSRA (Pearl Q1-26 update, 14-May-26, as relayed by one position, Medium).
-- **Q1-26 EBITDA of $265.6M is flattered by a one-off.** It includes $137.5M of KRG back-billing. Excluding it, EBITDA is about $128M a quarter, in line with 1Q25's $137.7M (Medium).
-- **Operations remain the weak point.** Khor Mor stopped three times in about eight months: 26-Nov-25, 28-Feb to 13-Apr-26 and 16-Jul to 27-Jul-26 (press, Medium-High).
-- **Collections are contested.** The 1H26 KRI collection rate was about 78% per Dana Gas H1-26, against a 100% rate in 1Q26 per press. Pearl says the KRG has been in arrears for over three years.
-- **Kirkuk sales** (100 MMscf/d since 04-Aug-26) add a federal payer but triggered a KRG breach claim. Terms and payment record are unverified.
-- **Biggest risk:** a long or repeated shut-in while arrears persist, under bond and DFC terms we have not seen. The 15-Nov-26 coupon ($22.75M) is small against Q1 cash. The May-28 bullet refinancing is the structural issue.
-- **Pricing is unresolved (item 1).** Do not add until it is.
-- **Confidence: Medium-Low.** No Pearl 2Q or 3Q data, no documentation and no live price. A web search this run found no Pearl or Dana Gas news after Aug-26.
+- **Neutral on the $500M 10.375% Nov-31 senior secured notes, which refinance the 13.00% May-28s. Do not add before full repair, the bond terms and a live price.**
+- **Leverage is moderate.** Estimated pro forma gross debt of about $855M is 1.7x annualised underlying Q1-26 EBITDA, a pre-outage run rate, against a 4.0x covenant on the facilities.
+- **Operations are the main weakness.** An 08-Nov-26 drone attack stopped Khor Mor for about a month, the fourth stoppage in about 13 months. It restarted on about 07-Dec at roughly half its prior output.
+- **Collections have weakened.** Dana Gas collected 73% of Kurdistan billing in 9M26.
+- **2027 is the liquidity test.** Coupon and bank amortisation total at least $163M before bank interest.
+- **Biggest risk:** another long shut-in before air defences arrive, while the KRG pays slowly and Baghdad contests control of the Region's oil and gas.
+- **Confidence: Medium-Low.** There are no Pearl accounts after 31-Mar-26, no 2031 bond documentation, no live price and no report on output after 08-Dec-26.
 
 ## What changed
-- Added Pearl's Q1-26 reviewed figures (cash $270.6M, debt $574M, net debt $303M, DSRA $86.6M, EBITDA $265.6M including a $137.5M one-off). They are tier 2 and come from the 14-May-26 Euronext Oslo update, which an earlier run could not parse. They are not independently re-read here.
-- Leverage moved from "about 1.0x on $95M cash, unverified" to "about 0.6x at 31-Mar-26, with the $95M basis unresolved". The view stays neutral, but the cautious bias now rests on operations and counterparties rather than leverage.
-- Added the one-off KRG back-billing, which was previously unknown, and the Chemchemal capex and dividend points.
-- Added a third price level (8.70% YTM, aggregator, undated). Item 1 stays open.
-- No news after 07-Aug-26 was found, and no rating action.
+- **Refinancing executed.** The $500M Nov-31 bond replaces the May-28 maturity as the reference instrument. The earlier items on the refinancing plan are closed.
+- **New outage.** The 08-Nov-26 attack and partial restart were not in the previous version.
+- **Q1-26 filing read directly.** It gives debt by facility, maturities, covenants and cash flow. The DFC facility matures 17-Jul-28 with $138.9M outstanding at 31-Mar-26, not $250M in Sep-28.
+- **$95M cash basis largely resolved.** Dana Gas's Pearl figures are consistent with its 35% share.
+- **Collections updated** from 78% (1H26) to 73% (9M26). Dana's Kurdistan receivables were $189M at 30-Sep-26.
+- **Stance unchanged at Neutral.** The case for caution now rests on the outage and on collections.
 
 ## Analysis
 
-### Financials and liquidity
-- **Q1-26 (quarter to 31-Mar-26):** revenue $307.9M and EBITDA $265.6M, including $137.5M of additional KRG gas billing for Nov-18 to Mar-24, stated net of prior provisions and on management's recovery estimate. Excluding it, revenue is described as comparable to 1Q25 (revenue $165.9M, EBITDA $137.7M). Production was 125.1k boed against 126.2k a year earlier (Pearl Q1-26 update, 14-May-26, Medium; the PDF was read by one position only).
-- **Balance sheet at 31-Mar-26:** cash $271M, of which $86.6M in DSRA; debt $574M; net debt $303M (same source, Medium).
-- **Basis of the $95M:** Dana Gas reports "Pearl cash" of $95M at 30-Jun-26. 35% of $270.6M is $94.7M, but that compares June with March, so it is a coincidence until confirmed (Low, inference). If $95M is Dana's share, the repo's net debt of $500M is overstated. If it is a 100% figure, cash fell by about $175M in a quarter, which would need dividends or capex to explain.
-- **Dividends:** Pearl paid $61M to Dana Gas in 1H26 (Dana Gas H1-26, 07-Aug-26, Medium). The repo cites $105M each to Dana Gas and Crescent, with no 2026 source.
-- **Tier 1 history (07-Oct-26 capture):** FY24 revenue $642M and EBITDA $521M. Q1-25 revenue $166M and EBITDA $138M (High). The repo's 2024A EBITDA of $415M and 2025A of $470M conflict with these and are treated as stale.
-- **Coupon burden:** about $45.5M a year ($22.75M semi-annual) (Medium).
-- **Chemchemal:** Dana Gas describes a $150M gross programme, revised from $160M, with the first well expected around the turn of the year (Dana Gas H1-26 call transcript, Aug-26, Medium). It competes with dividends and debt service for cash.
+### Refinancing
+- Pearl placed $500M of senior secured notes at 10.375%, due Nov-31. The deal was upsized from $400M and 1.7x subscribed (Dana Gas release via Iraq Business News, 05-Nov-26, High).
+- Proceeds are to refinance the $350M 13.00% notes, fund debt service reserves, develop Khor Mor and Chemchemal, and for general purposes (EnterpriseAM, 05-Nov-26, High).
+- The annual coupon is about $51.9M, against $45.5M on the old notes (EnterpriseAM, 05-Nov-26, High).
+- A 09-Nov-26 Euronext release is titled "Satisfaction of Conditions for Redemption" of the 13.00% notes. Only the title was visible, so the redemption date and price are unconfirmed (Euronext Oslo, 09-Nov-26, Medium).
 
-### Shut-ins and operations
-- **26-Nov-25:** rocket strike on a storage tank, cutting about 3,000 MW of Kurdistan power (Oman Observer, 27-Nov-25, Medium-High).
-- **28-Feb to 13-Apr-26:** precautionary suspension on the US/Israel–Iran conflict, about 45 days (Offshore Technology, Mar-26; MEES, 17-Apr-26; PUKmedia, 13-Apr-26, Medium-High).
-- **16-Jul to 27/28-Jul-26:** suspension, restored after assurances from Erbil and Baghdad (Peregraf, 27-Jul-26, Medium).
-- **KM250:** commissioned, taking capacity to 750 MMscf/d. Dana Gas said utilisation was constrained by regional disruption (Zawya, Aug-26, Medium).
-- **Force majeure:** the Q1-26 update refers to force majeure from 28-Feb-26. Whether it was declared under the notes or DFC facility is unconfirmed (Low).
+### Outage and operations
+| Stoppage | Cause | Source |
+|---|---|---|
+| From 26-Nov-25 | Drone or rocket strike on storage tank; force majeure declared | Pearl 1Q26 statements (High) |
+| 28-Feb to Apr-26 | Iran war; force majeure declared | Pearl 1Q26 statements (High) |
+| 16-Jul to 27-Jul-26 | Security threats | The National, 06-Nov-26 (Medium) |
+| 08-Nov to about 07-Dec-26 | Drone attack | Kurdistan24, 22-Nov-26; Kurdistan Watch, 08-Dec-26 (Medium) |
 
-### Kirkuk gas sales
-- Deliveries of 100 MMscf/d to the Taza plant began 04-Aug-26 under a one-year agreement with the federal Ministry of Electricity, additional to 655 MMscf/d to the KRG (Iraq Oil Report, Aug-26, Medium-High).
-- The KRG alleged breach on 06-Aug-26 and said sales need Erbil's approval. Pearl rejected this on 07-Aug-26, saying Erbil received the agreement in Jan-26 and the volumes use excess KM250 capacity (Rudaw; MEES, 07-Aug-26; Iraq Business News, 07-Aug-26; Peregraf, 07-Aug-26, Medium).
-- Dana Gas declined to disclose pricing. No settlement currency, payer record, take-or-pay terms or litigation was found (Data gap).
+- **Restart:** KM250 was due to supply 250 MMscf/d, against more than 500 MMscf/d before the attack. LPG was at 30% of the previous level (Kurdistan Watch, 08-Dec-26, Medium). Plant capacity is 750 MMscf/d (The National, 06-Nov-26, High).
+- **Full repair:** estimates conflict. One report has more than six weeks from 08-Dec, so late Jan-27 at the earliest (Kurdistan Watch, 08-Dec-26). The KRG electricity minister on 02-Dec put the last 40% of capacity at about three months. Dana Gas called that statement inaccurate (Rudaw, 03-Dec-26). Confidence Low.
+- **Air defence:** Iraq's military said on 23-Nov-26 that installation at Khor Mor and other sites is expected to start in 1Q27 (Rudaw, 03-Dec-26, Medium).
+
+### Financials (100% Pearl, quarter to 31-Mar-26)
+| $M | Q1-26 reported | Q1-26 excluding one-off | Q1-25 |
+|---|---:|---:|---:|
+| Revenue | 307.9 | 170.4 | 165.9 |
+| EBITDA | 265.6 | 128.1 | 137.7 |
+
+- **Source:** Pearl interim statements, 31-Mar-26 (High). EBITDA is my calculation: revenue less cost of sales and other expenses.
+- **One-off:** $137.5M of revenue for gas metering from Nov-18 to Mar-24. The repo's "excluding one-off" figures of $165.9M and $137.7M are in fact Q1-25.
+- **Cash flow:** operating cash flow of $121.3M, less capex of $49.8M and interest paid of $4.9M, leaves about $67M. Dividends paid were $127M, with a further $28M after quarter-end (same statements, High; FCF is my calculation).
+- **Balance sheet at 31-Mar-26:** cash $270.6M, including an $86.6M DSRA; carried debt $573.9M; net debt $303M. This is about 0.6x annualised underlying EBITDA (my calculation).
+- **Cash at 30-Sep-26:** Dana Gas reports $122M "held at Pearl" (Khaleej Times, 06-Nov-26). At a 35% share this implies about $350M at Pearl, before the new bond (inference, Medium).
+- **Basis of Dana's figures:** 35% of Pearl's end-25 trade receivables ($226.8M) is $79M, against Dana's $80M. 35% of the $137.5M one-off matches Dana's $48M (my calculation, Medium).
 
 ### Collections and counterparty
-- **Dana Gas H1-26 (07-Aug-26):** KRI collection rate 78%, collections of $104M, management calling recent receipts "encouraging" (Medium).
-- **Dana Gas 1Q26 press:** KRI receipts of $60M, a 100% collection rate and an $18M advance linked to direct condensate and LPG sales (Zawya, Medium).
-- **Repo log:** $68M in 1Q26 and $100M in 2Q26. These conflict with the $60M press figure. The bases (current billing, arrears, advances) may differ, but this is not verified, and neither is adopted (item 4).
-- **2025 rates of 94–100%** (FAB, 10-Nov-25, Medium) are above the 1H26 figure.
-- **Arrears:** Pearl says the KRG has been in material arrears for more than three years (Peregraf, 07-Aug-26, Medium). The receivable stock is undisclosed.
+- **9M26:** Dana collected $156M of about $213M billed in Kurdistan, or 73%, excluding the metering adjustment (Peregraf, 06-Nov-26, Medium). The collected figure matches AED572M (Khaleej Times, 06-Nov-26).
+- **Receivables:** Dana's share rose to $189M at 30-Sep-26 from $80M at end-25. This includes the $48M metering item (The National, 06-Nov-26, High). The National reports that auditor EY flagged uncertainty over its recovery.
+- **Metering claim:** Pearl invoiced $188.7M in Mar-26 and carries it at $160.5M as non-current. The KRG is still reviewing it. Pearl's management expects full recovery over time (1Q26 statements, High).
+- **Ageing:** $111.4M of Pearl's trade receivables were more than 120 days past due at 31-Mar-26. $59.0M was received from the KRG after quarter-end (1Q26 statements, High).
 
-### Debt, documentation and pricing
-- **Notes:** $350M 13.00% senior secured, due 15-May-28, ISIN NO0013387860, issued at 100 with a 3.5-year tenor, unrated (Zawya; bond data pages, Medium).
-- **Other debt:** a floating facility, BL370608 Corp, matures 08-Sep-28 (07-Oct-26 capture, High on maturity). The repo cites a $250M U.S. DFC facility. The link between the two is unconfirmed.
-- **Not accessed:** covenants, restricted payments, DSRA mechanics, call schedule, the 101% change-of-control put (per the repo) and intercreditor terms.
-- **Rating:** no public agency rating; Fitch withdrew in Apr-20. "B- (Implied) / CCC+" is internal (Medium).
-- **Pricing:** repo 103.5 / 11.45% / 625 bp (07-Oct-26); capture 8.31% / 392 bp; an aggregator page shows 8.70% YTM, undated (Low). None is verified.
+### Debt, maturities and covenants
+| Facility | Drawn or estimated, $M | Limit, $M | Repayment | Final maturity |
+|---|---:|---:|---|---|
+| Notes 10.375% | 500 | 500 | Assumed bullet | Nov-31 |
+| U.S. DFC | about 97 | 250 (original) | $55.6M a year | 17-Jul-28 |
+| Bank of Sharjah | 147.5 | 225 | 8 quarterly from 30-Jun-27 | 29-Mar-29 |
+| Commercial Bank International | at least 10 | 100 | From 22-Oct-27 | 22-Apr-31 |
 
-### Data gaps
-- No Pearl 2Q26 or 3Q26 update and no Dana Gas 3Q26 results found.
-- The Q1-26 figures were read by one position and not re-read by the judge.
-- No bond, DFC or intercreditor documentation.
-- Iraq sovereign rating and KRG fiscal position were not researched, so the sovereign-ceiling analysis is thin.
-- No Cognitive Credit model. A model must be built from the Oslo/Euronext filings, starting with the Q1-26 reviewed statements.
-- Searches this run for Oct-26 news and Q2 2026 filings returned nothing new.
+- **Basis:** bank terms and drawings are from the 1Q26 statements (High). DFC is $138.9M less three scheduled instalments, and Bank of Sharjah includes a $50M draw on 07-Apr-26 (my estimate, Medium).
+- **Pro forma gross debt:** about $855M, or about $922M with both bank lines fully drawn (my estimate, Medium).
+- **2027 debt service:** DFC $55.6M, Bank of Sharjah about $55M and coupon $51.9M, before bank interest and any Commercial Bank International principal (my estimate, Medium).
+- **Security:** the old notes and bank facilities shared pari-passu security over revenues, insurances, construction contracts, accounts and certain production assets. Commercial Bank International also has a sole pledge over its own debt service accounts (1Q26 statements, High). The 2031 notes' package was not seen.
+
+| Facility covenant (tested quarterly) | Threshold | Position at 31-Mar-26 |
+|---|---|---|
+| Debt/EBITDA | 4.0x maximum | about 1.1x on annualised underlying EBITDA (my calculation) |
+| Historical and prospective DSCR | 1.5x minimum | not disclosed |
+| Liquidity (excluding certain DSRA) | $70M minimum | $184M cash outside DSRA |
+| Book equity/assets | 40% minimum | about 81% |
+| Operating current ratio | 1.5x minimum | not disclosed |
+| Reserve tail | 20% minimum | not disclosed |
+
+- Pearl indicated no difficulty complying (1Q26 statements, High). This predates the Nov-26 outage and the new bond.
+- The statements do not show what happens to dividends or acceleration after a long shut-in.
+
+### Sovereign and political backdrop
+- **Iraq ratings:** Fitch B-, Stable, affirmed 09-Nov-26 (Investing.com, 09-Nov-26, High). Moody's Caa1, outlook Negative since 17-Apr-26 (The National, 18-Apr-26, Medium-High). S&P B-, Negative (EnterpriseAM, 17-Jun-26, Medium).
+- **Federal directives:** on 24-Nov-26 the Iraqi prime minister claimed federal control over Kurdistan's border crossings, oil exports and 12 disputed oilfields (Eurasia Review analysis, 22-Dec-26, Medium).
+- **Talks:** the 01-Dec round produced preliminary understandings (MEES, 04-Dec-26). A second round ended without agreement (tafs.uz, 13-Dec-26, Low).
+- **Draft 2027 budget:** it would require the KRG to hand surplus gas to the federal government, or have its value deducted, and to contract through the federal oil ministry. It is not approved (tafs.uz, 13-Dec-26, Low).
+
+### Kirkuk gas
+- 100 MMscf/d to the federal Ministry of Electricity began in Aug-26 under a one-year agreement. The KRG alleged breach and Pearl rejected the allegation (Iraq Oil Report, Aug-26; Peregraf, 07-Aug-26, Medium). No payment record was found.
+
+### Rating and price
+- No current agency rating for Pearl or the new notes was found. The repo's "B- (Implied)" is an internal label.
+- No live price was found. The last sourced level is 107.25 on the old 13.00% notes at 31-Mar-26 (1Q26 statements, High).
+
+### Repo record corrections and data gaps
+- The repo's $500M net debt appears to set 35% cash against 100% debt.
+- Its price of 103.5 and yield of 11.45% are inconsistent: a 10.375% five-year bond at 103.5 yields about 9.5% (my calculation). Do not use either.
+- Its $510M LTM EBITDA and $152.4M 2Q26 EBITDA were not verified.
+- No Pearl 2Q26 or 3Q26 accounts were obtained. The Pearl website could not be read, and no company statement on the November outage was found.
+- No IMF, Central Bank of Iraq or KRG fiscal release was researched.
+- There is no Cognitive Credit model. A model needs to be built from Pearl's FY24, FY25 and 2026 filings.
 
 ## Where the models disagreed
-1. **Leverage basis.** The earlier document sized leverage on the repo's $95M cash (about 1.0x). This run's position used Pearl's Q1-26 balance sheet (net debt $303M). Resolved in favour of the Q1-26 filing as the higher-tier, entity-level source, with the $95M basis left as item 3 (evidence hierarchy: tier 2 primary beats a relayed figure).
-2. **Stance.** The position leaned neutral to modestly constructive. Resolved as neutral because nothing sourced supports an upgrade given the outages, the collection conflict and the unseen documentation (rule 2).
-3. **Collections.** 100% in 1Q26 against 78% in 1H26. Both rest on Dana Gas results relayed by press, so no winner was picked (item 4).
-4. **Price.** The repo, the capture and the aggregator conflict, and nothing is above tier 3 on the live level, so it is open (item 1).
+Only one position (claude) was received, with no second model and no rebuttals, so there has been no cross-model challenge. The points below are where checking changed or qualified that position or the previous version.
+1. **$95M cash basis.** The previous version left it open; the position read it as a 35% share. Accepted at Medium confidence, because three Dana figures reconcile with Pearl's filing (tier 2).
+2. **Underlying Q1-26 EBITDA.** The repo gives $137.7M; the position gave $128.1M. The filing supports $128.1M (tier 2 primary).
+3. **Federal action.** The position said Baghdad ordered a takeover. Restated as a claim of federal control by directive, since the only source read is an analysis piece (tier 4).
+4. **Output before the attack.** "More than 500" and 750 MMscf/d appear in different sources. The second is treated as capacity, and the actual pre-attack rate stays unconfirmed.
 
 ## Management questions
-1. How much of the $137.5M KRG back-billing is recoverable, and when is cash expected?
-2. What EBITDA and volume were lost in the three stoppages since Nov-25, and what is current cash and DSRA after the 1H26 dividends?
-3. What was the KRG current-billing collection rate in 2Q26 and 3Q26, and what is the receivable balance?
-4. Was force majeure declared under the notes or DFC facility? Do they allow acceleration, a cash sweep or a dividend lock-up after a shut-in of more than 30 days?
-5. In what currency and through which channel is the Federal Ministry of Electricity paying for Kirkuk gas? Is there a sovereign take-or-pay, and has the KRG started proceedings?
-6. What is the refinancing plan for the May-28 notes and Sep-28 facility, and how will Chemchemal capex and dividends be sequenced against it?
-7. How are counter-drone defence costs allocated?
+1. What are current production rates by product, and what is the dated plan to restore full capacity?
+2. What did the November outage cost in revenue and repairs, and what do force majeure terms and insurance recover?
+3. What are current cash, DSRA and covenant headroom, and will dividends be held until repairs are complete?
+4. What is the KRG current-billing collection rate since September, and when is the $188.7M metering invoice expected to be paid?
+5. What protects the site until air defences are installed, and who pays for it?
+6. Do the federal directives or the draft 2027 budget change who can buy Khor Mor gas or how Pearl is paid?
+7. Who pays for Kirkuk gas, in what currency, and will the contract be renewed after its first year?
+8. How will Chemchemal spending, bank amortisation and dividends be sequenced in 2027?
 
 ## Knowledge base updates
-- [Financials] Q1-26 (quarter to 31-Mar-26): revenue $307.9M and EBITDA $265.6M, including $137.5M of KRG gas billing for Nov-18 to Mar-24 net of prior provisions (Pearl Q1-26 update, Euronext Oslo, 14-May-26)
-- [Financials] Q1-26 excluding the one-off: revenue comparable to 1Q25 (revenue $165.9M, EBITDA $137.7M); production 125.1k boed against 126.2k in Q1-25 (Pearl Q1-26 update, 14-May-26)
-- [Capital] At 31-Mar-26: cash $271M including $86.6M in DSRA; debt $574M; net debt $303M (Pearl Q1-26 update, 14-May-26)
-- [Financials] Cash at Pearl $95M at 30-Jun-26; basis (100% or 35%) unconfirmed (Dana Gas 2Q26 results, Aug-26)
-- [Financials] KRI collection rate 78% in 1H26, collections of $104M, Pearl dividend to Dana Gas $61M (Dana Gas H1-26 results, 07-Aug-26)
-- [Financials] Dana Gas 1Q26 press: KRI receipts of $60M, a 100% collection rate and an $18M advance linked to direct condensate and LPG sales (Zawya, 1Q26 results); conflicts with the repo log of $68M in 1Q26 and $100M in 2Q26
-- [Financials] FY24 revenue $642M and EBITDA $521M; Q1-25 revenue $166M and EBITDA $138M (07-Oct-26 capture, BBG)
-- [Capital] $350M 13.00% senior secured notes due 15-May-28, ISIN NO0013387860, issued at 100, unrated (Zawya; repo, 07-Oct-26)
-- [Capital] Floating facility BL370608 Corp matures 08-Sep-28, size unstated (07-Oct-26 capture, BBG)
-- [Capital] Chemchemal gross programme $150M, revised from $160M, first well expected around end-2026 or early 2027 (Dana Gas H1-26 call transcript, Aug-26)
-- [Snapshot] No public agency rating; Fitch withdrew in Apr-20 (07-Oct-26 capture)
-- [Business] Khor Mor hit by a rocket attack on a storage tank on 26-Nov-25, cutting about 3,000 MW of Kurdistan power (Oman Observer, 27-Nov-25)
-- [Business] Khor Mor suspended 28-Feb-26 on the US/Israel–Iran conflict, resumed 13-Apr-26 (Offshore Technology, Mar-26; MEES, 17-Apr-26; PUKmedia, 13-Apr-26)
-- [Business] Khor Mor suspended 16-Jul-26 and restored 27/28-Jul-26 (Peregraf, 27-Jul-26)
-- [Business] Supply of 100 MMscf/d to the Federal Ministry of Electricity (Taza plant, one-year agreement) began 04-Aug-26, additional to 655 MMscf/d to the KRG (Iraq Oil Report, Aug-26)
-- [Business] KRG alleged breach on 06-Aug-26; Pearl rejected it on 07-Aug-26 and said Erbil received the agreement in Jan-26 (Rudaw; Iraq Business News, 07-Aug-26; Peregraf, 07-Aug-26)
-- [Management] Pearl says the KRG has been in material arrears for more than three years (Peregraf, 07-Aug-26)
-- [Calendar] 15-Nov-26: semi-annual coupon of $22.75M on the 13.00% notes due 15-May-28 (repo, 07-Oct-26)
+- [Capital] $500M senior secured notes, 10.375% fixed, due Nov-31, upsized from $400M and 1.7x subscribed; proceeds to refinance the $350M 13.00% notes, fund debt service reserves and develop Khor Mor and Chemchemal (Dana Gas release via Iraq Business News; EnterpriseAM, 05-Nov-26)
+- [Capital] Release titled "Satisfaction of Conditions for Redemption of Bonds (ISIN NO0013387860)" published; redemption date not seen (Euronext Oslo, 09-Nov-26)
+- [Capital] DFC facility: $250M signed 07-Sep-21, $138.9M outstanding at 31-Mar-26, 18 equal quarterly instalments from 17-Apr-24, final 17-Jul-28 (Pearl 1Q26 statements, 12-May-26)
+- [Capital] Bank of Sharjah facility: $225M, $97.5M drawn at 31-Mar-26 plus $50M on 07-Apr-26, eight quarterly instalments from 30-Jun-27, final 29-Mar-29 (Pearl 1Q26 statements, 12-May-26)
+- [Capital] Commercial Bank International facility: $100M amortising, signed 22-Apr-26, $10M drawn 04-May-26, repayments from 22-Oct-27, final 22-Apr-31 (Pearl 1Q26 statements, 12-May-26)
+- [Capital] Facility covenants: debt/EBITDA max 4.0x; historical and prospective DSCR min 1.5x; liquidity excluding certain DSRA min $70M; operating current ratio min 1.5x; book equity/assets min 40%; reserve tail min 20% (Pearl 1Q26 statements, 12-May-26)
+- [Financials] Q1-26 excluding the $137.5M one-off: revenue $170.4M and EBITDA $128.1M, derived from the statements; Q1-25 was $165.9M and $137.7M (Pearl 1Q26 statements, 12-May-26)
+- [Financials] Q1-26 operating cash flow $121.3M, capex $49.8M, interest paid $4.9M, dividends paid $127M, plus $28M declared and paid after quarter-end (Pearl 1Q26 statements, 12-May-26)
+- [Financials] Metering claim for Nov-18 to Mar-24: invoiced $188.7M in Mar-26, carried at $160.5M non-current, under KRG review (Pearl 1Q26 statements, 12-May-26)
+- [Financials] Dana Gas 9M26: Kurdistan collections $156M of about $213M billed (73%); Kurdistan trade receivables $189M at 30-Sep-26 against $80M at end-25 (Peregraf, 06-Nov-26; The National, 06-Nov-26)
+- [Financials] Dana Gas reported $122M (AED447M) of cash held at Pearl at 30-Sep-26 (Khaleej Times, 06-Nov-26)
+- [Business] Drone attack on 08-Nov-26 stopped Khor Mor gas production (Kurdistan24, 22-Nov-26)
+- [Business] Khor Mor restart about 07/08-Dec-26 with KM250 due to supply 250 MMscf/d and LPG at 30% of the previous level; repairs described as temporary (Kurdistan Watch, 08-Dec-26)
+- [Business] Iraqi military expects air defence installation at Khor Mor and other sites to start in 1Q27 (Rudaw, 03-Dec-26)
+- [Market] 13.00% notes traded at 107.25% of par at 31-Mar-26 (Pearl 1Q26 statements, 12-May-26)
+- [Calendar] 30-Jun-27: first Bank of Sharjah instalment (Pearl 1Q26 statements, 12-May-26)
+- [Calendar] 22-Oct-27: first Commercial Bank International repayment (Pearl 1Q26 statements, 12-May-26)
+- [Calendar] 17-Jul-28: DFC facility final repayment (Pearl 1Q26 statements, 12-May-26)
 
 ## Sources
-- Reza capture [notes], "Pearl Petroleum — Detailed Credit Review", 07-Oct-26. Tier 1.
-- database/issuers/pearl.json and knowledge/issuers/pearl.md, 07-Oct-26. Tier 2 by rule; FY24 to FY25 history conflicts with the tier 1 capture and is treated as stale.
-- Pearl Operational & Corporate Update, Q1 2026, Euronext Oslo, 14-May-26: https://live.euronext.com/sites/default/files/company_press_releases/attachments_oslo/2026/05/14/673539_Pearl%20Operational%20&%20Corporate%20update_Q1%202026.pdf (tier 2, read by one position)
-- Dana Gas H1-26 results and call, 07-Aug-26: https://sharjah24.ae/en/Articles/2026/08/07/Dana-Gas-reports-47-increase-in-H1-2026-net-profit-to-AED393-Mn ; https://www.investing.com/news/transcripts/earnings-call-transcript-dana-gas-posts-stronger-h1-2026-revenue-profit-rises-93CH-4846126 (tier 2 via tier 3 relays)
-- Zawya, Dana Gas H1 and Q1 2026 profit: https://www.zawya.com/en/special-coverage/equities/dana-gas-reports-107mln-h1-profit-up-47-424829 ; https://www.zawya.com/en/capital-markets/equities/dana-gas-delivers-72-increase-in-q1-2026-profit-aoizggyt (tier 3)
-- Zawya, "UAE's Pearl Petroleum prices $350mln bonds": https://www.zawya.com/en/capital-markets/bonds/uaes-pearl-petroleum-prices-350mln-bonds-mmzfnjb5 (tier 3)
-- Aggregator bond page (TradingView/Euronext listing, YTM 8.70%, undated), found by search 02-Nov-26: https://in.tradingview.com/symbols/EURONEXT-PPCL01_PRO/analysis-overview (tier 4)
-- Oman Observer, 27-Nov-25: https://www.omanobserver.om/article/1180307/world/region/rocket-attack-shuts-down-iraqs-gas-field-bringing-power-cuts (tier 3)
-- Offshore Technology, Mar-26: https://www.offshore-technology.com/news/dana-gas-suspends-khor-mor-operations/ (tier 3)
-- MEES, 17-Apr-26: https://www.mees.com/2026/4/17/news-in-brief/kurdistans-khor-mor-gas-field-starts-back-up/5e0f0080-3a64-11f1-8164-6f899f1b3752 (tier 3)
-- PUKmedia, 13-Apr-26: https://pukmedia.com/EN/Details/81104 (tier 3)
-- Peregraf, 27-Jul-26 and 07-Aug-26: https://peregraf.com/en/news/12112 ; https://peregraf.com/en/news/12203 (tier 3)
-- Iraq Oil Report, Aug-26: https://www.iraqoilreport.com/news/khor-mor-sales-to-baghdad-test-control-over-kurdistans-gas-47915/ (tier 3)
-- MEES, 07-Aug-26: https://www.mees.com/2026/8/7/oil-gas/krg-slams-historic-khor-mor-kirkuk-gas-sales-deal/476c61a0-9258-11f1-97b5-b5979467bf4b (tier 3)
-- Rudaw: https://rudaw.net/english/categories/economic/1078717 (tier 3)
-- Iraq Business News, 07-Aug-26: https://www.iraq-businessnews.com/2026/08/07/krg-disputes-dana-gas-deal-will-take-all-appropriate-measures/ (tier 3)
-- FAB research on 2025 collection rates, 10-Nov-25 (tier 3, via previous document)
-- Searches on 02-Nov-26 for Pearl and Dana Gas news in Oct-26 and for a Pearl Q2 2026 update returned nothing new after Aug-26. No agency rating action found.
+**Tier 1**
+- Reza capture, "Pearl Petroleum — Detailed Credit Review", 07-Oct-26 (via the previous version)
+
+**Tier 2**
+- [Pearl interim condensed financial statements, 31-Mar-26](https://stamdata.com/news/api/pdf/40825bac-b22d-4726-95df-8564bb252b2f), approved 12-May-26
+- [Euronext Oslo company news archive](https://live.euronext.com/en/markets/oslo/equities/company-news-archive), release title dated 09-Nov-26, seen through search only
+- [Dana Gas release via Iraq Business News](https://www.iraq-businessnews.com/2026/11/05/successful-500m-bond-placement-by-pearl-petroleum/), 05-Nov-26
+- database/issuers/pearl.json and knowledge/issuers/pearl.md (used only where checked, or flagged above)
+
+**Tier 3**
+- [EnterpriseAM, bond pricing](https://enterpriseam.com/uae/2026/11/05/pearl-petroleum-upsizes-its-bond-to-usd-500-mn-at-cheaper-rate-than-it-paid-two-years-ago/), 05-Nov-26
+- [The National](https://www.thenationalnews.com/business/energy/2026/11/06/dana-gas-posts-50-rise-in-q3-profit-as-kurdistan-gas-output-surges/), 06-Nov-26
+- [Khaleej Times](https://www.khaleejtimes.com/business/dana-gas-net-profit-jumps-48-to-dh558-million-in-first-nine-months-of-2026), 06-Nov-26
+- [Peregraf, Dana Gas 9M26](https://peregraf.com/en/news/12899), 06-Nov-26
+- [Kurdistan24](https://www.kurdistan24.net/en/story/954792), 22-Nov-26
+- [Rudaw](https://www.rudaw.net/english/categories/kurdistan/1080433), 03-Dec-26
+- [MEES, Baghdad-Erbil talks](https://www.mees.com/2026/12/4/geopolitical-risk/us-backed-baghdad-erbil-talks-end-with-preliminary-understandings/3a5533e0-efe0-11f1-9c59-bd06781229cb), 04-Dec-26 (opening paragraphs only)
+- [Investing.com, Fitch on Iraq](https://www.investing.com/news/world-news/fitch-affirms-iraq-at-b-with-stable-outlook-as-reserves-offset-oil-shock-5012831), 09-Nov-26
+- [The National, Moody's outlook](https://thenationalnews.com/business/economy/2026/04/18/moodys-changes-bahrain-and-iraqs-outlook-to-negative-over-war-fallout/), 18-Apr-26 (search summary)
+- [EnterpriseAM, S&P on Iraq](https://enterpriseam.com/menaplus/2026/06/17/iraq-and-uae-hold-sovereign-credit-ratings/), 17-Jun-26 (search summary)
+- [Iraq Oil Report](https://www.iraqoilreport.com/news/khor-mor-sales-to-baghdad-test-control-over-kurdistans-gas-47915/), Aug-26, and [Peregraf](https://peregraf.com/en/news/12203), 07-Aug-26 (via the previous version)
+
+**Tier 4**
+- [Kurdistan Watch](https://kurdistanwatch.substack.com/p/khor-mor-resumes-production-at-half), 08-Dec-26
+- [Eurasia Review analysis](https://www.eurasiareview.com/22122026-baghdads-push-to-control-kurds-threatens-iraqs-stability-analysis/), 22-Dec-26
+- [tafs.uz](https://tafs.uz/en/2026/12/13/baghdad-and-erbil-talks-end-without-agreement-dispute-over-oil-and-borders-remains-unresolved), 13-Dec-26
