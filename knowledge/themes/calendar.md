@@ -45,10 +45,6 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 | tbc | NBR (Romania) | Autumn monetary policy meeting date not found in the sources checked (2025 pattern: 12-Nov); confirm on bnr.ro | [REZA] or next Romania run |
 
 ## From runs (date first; verify before relying on it)
-- 11-Dec-26: Ethiopia $1.0B Eurobond exchange offer cleared creditor voting with 98.46% approval ahead of 18-Dec-26 settlement into $880M 6.15% Jul-2029 amortizing bond (Capital Ethiopia / MoFED, Dec-26)
-- 11-Dec-26: Zorlu Enerji applied to Turkey's SPK via KAP for simplified merger absorbing 100%-owned Zorlu Yenilenebilir Enerji without capital change (KAP, 11-Dec-26)
-- 11-Dec-26: Sibanye-Stillwater $500m 4.25% 2028 convertible bond (XS2725834043) equity conversion deadline ahead of 21-Dec-26 cash redemption (Sibanye-Stillwater, Nov/Dec-26)
-- 11-Dec-26: Fitch scheduled review of South Africa (BusinessTech, Oct-26) (South Africa sovereign credit, run 2026-11-04_1000_south-africa-sovereign-credit)
 - 14-Dec-26: Vestel Elektronik (VESTEL) settled Distressed Debt Exchange on $500m 9.75% May-2029 Eurobond (XS2820954434) into $447.57m 4.00% May-2035 & $40.1m 6.00% May-2032 notes (PIK through Nov-2028) following EUR 184m TOGG sale (Vestel KAP / Fitch, Dec-26)
 - 15-Dec-26: Aragvi / Trans-Oil consent solicitation passed via RNS with 93.51% approval on 2029s and 99.19% on 2031s; PXF extended to 30-Jun-27 ahead of 18-Dec-26 first rolling 3M cash flow delivery (RNS / Aragvi, 15-Dec-26)
 - 15-Dec-26: Golar LNG executed Hilli FLNG S&LB $960m upsize amendment and commenced SESA subsea pipeline installation (Golar LNG RNS, 15-Dec-26)
@@ -89,6 +85,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 15-Jan-27: Petra Diamonds deferred senior debt interest payment date & delayed FY26 audited accounts deadline; $348m net debt / $7m cash watch (S&P SD / Petra release, Nov-26)
 - 15-Jan-27: Naftogaz / Kondor Finance restructured €695m Jan-32 (XS2027394233) & $584m Jan-33 (XS2027393938) 8.95% coupon date (Naftogaz restructuring docs, Jul-26)
 - 15-Jan-27: National Treasury release of FY2026/27 Budget Policy Statement (National Treasury, Oct-26) (Kenya sovereign credit, run 2026-10-08_1222_kenya-sovereign-credit)
+- 15-Jan-27 Fitch scheduled review date for Turkey (tafs.uz, 21-Dec-26) (Oil and EM credit: exporters versus importers, run 2026-12-25_0800_oil-and-em-credit-exporters-versus-importers)
 - 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26) (Nigeria sovereign credit, run 2026-11-04_0800_nigeria-sovereign-credit)
 - 17-Jan-27: Braskem (BRASKEM) 30-day São Paulo 2nd Bankruptcy Court window to formalize creditor adhesions & file definitive extrajudicial plan; stay extended through 20-Jun-27 (Braskem CVM / Court Filing, 18-Dec-26)
 - 21-Jan-27: Bahrain Mumtalakat Sukuk Holding $500m 4.100% Senior Sukuk final maturity (XS2103157991) (Cbonds / Fitch, Dec-26)
@@ -131,6 +128,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 13-Mar-27: airBaltic (AIRBAL) extended SDNY Ch.11 Case 26-12188 deadline for binding investment agreements under final EUR 175m DIP/priming order; plan approval deadline extended to 12-May-27 (SDNY Filing, 17–18 Dec-26)
 - 13-Mar-27: Senegal repayment of at least €333m on the 2028 euro bond (Reuters via Investing.com, 21-Dec-26) (EM sovereign issuance, index flows and positioning, run 2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning)
 - 13-Mar-27: Senegal payment of at least €333m on the 2028 euro bond (TimesLIVE/Reuters, 22-Dec-26) (Frontier sovereign restructurings: Common Framework pipeline and precedents, run 2026-12-23_1200_frontier-sovereign-restructurings-common-framework-pipeline-)
+- 13-Mar-27 at least EUR 333m due on Senegal's 2028 Eurobond (Reuters via TimesLIVE, 22-Dec-26) (Oil and EM credit: exporters versus importers, run 2026-12-25_0800_oil-and-em-credit-exporters-versus-importers)
 - 18-Mar-27: DP World FY 2026 Full-Year Financial Results (estimated, DP World IR, Nov-26)
 - 19-Mar-27: Petrol d.d. (PETG) FY 2026 Audited Annual Report following Feb-27 PET4 bond maturity (Petrol 2027 Financial Calendar)
 - 29-Mar-27: Boubyan Bank $500m 3.389% Senior Unsecured Sukuk maturity (XS2441071680) (Cbonds / Boubyan, Nov-26)
