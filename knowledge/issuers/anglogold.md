@@ -4,14 +4,14 @@ _Page created 25-Nov-26 from `database/issuers/anglogold.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa3 (Moody's) / BB+ (S&P/Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 5790.0 | 2747.0 |  | 567.0 | 0.21 |  |
-| 2025A | 9890.0 | 6290.0 |  | -879.0 | -0.14 |  |
+| 2024A | 5790.0 | 2747.0 | 752.0 | 567.0 | 0.21 |  |
+| 2025A | 9890.0 | 6290.0 | 3171.0 | -879.0 | -0.14 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=anglogold) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/anglogold.json)

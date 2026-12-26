@@ -1,0 +1,322 @@
+{
+  "metadata": {
+    "id": "eleving",
+    "name": "Eleving Group S.A.",
+    "ticker": "ELEV",
+    "country": "Latvia",
+    "region": "CEE",
+    "sector": "Diversified Financials",
+    "type": "corp",
+    "rating": "B Positive (Fitch)",
+    "tier": "B",
+    "benchmark_bond": "ELEVG 9.500% Oct 2030 (EUR 275m Senior Secured, XS3167361651)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Eleving_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eleving_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "Eleving Group FY2025 Annual Report (2024A/2025A) & 9M 2026 Unaudited Interim Report (Nasdaq Baltic / Luxembourg); Oct-26 EUR 200m 9.0% 2032 bond & Nov-26 13% 2028 call",
+    "latest_audited_period": "2025A",
+    "fcf_2024a": 10.1,
+    "net_leverage_2024a": 3.3,
+    "fcf_latest_audited": -64.2,
+    "net_leverage_latest_audited": 3.8,
+    "current_net_leverage": 3.6,
+    "ltm_revenue": 250.0,
+    "ltm_ebitda": 110.0,
+    "ltm_net_debt": 473.8,
+    "ltm_fcf": -67.2
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Eleving Group S.A. Audited FY2025 Annual Report (2024 comparative) & 9M26 Presentation, read 26-Dec-26",
+      "revenue": 216.6,
+      "da": 9.9,
+      "calculated_ebitda": 92.8,
+      "reported_ebitda": 89.8,
+      "ebitda": 92.8,
+      "ebitda_margin_pct": 42.8,
+      "net_profit": 28.8,
+      "cfo": 18.4,
+      "capex": 8.3,
+      "cash_interest": 37.5,
+      "tax_expense": 6.6,
+      "fcf": 10.1,
+      "cash": 34.5,
+      "gross_debt": 327.6,
+      "net_debt": 293.1,
+      "net_leverage": 3.3,
+      "interest_coverage": 2.4,
+      "ebitda_reconciliation_comment": "Statutory EBITDA EUR 92.8m vs Adjusted EBITDA EUR 89.8m (pre-FX/one-off adjustments).",
+      "observations": {
+        "notes": "FY24 audited: Rev EUR 216.6m, EBITDA EUR 92.8m (Adj EUR 89.8m), PAT EUR 28.8m, net debt EUR 293.1m (3.3x), ICR 2.4x. Note CFO reported after portfolio originations EUR 18.4m less capex EUR 8.3m = FCF EUR 10.1m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Eleving Group S.A. Audited FY2025 Consolidated Annual Report & 9M26 Report, read 26-Dec-26",
+      "revenue": 250.0,
+      "da": 10.4,
+      "calculated_ebitda": 110.0,
+      "reported_ebitda": 101.9,
+      "ebitda": 110.0,
+      "ebitda_margin_pct": 44.0,
+      "net_profit": 29.2,
+      "cfo": -52.0,
+      "capex": 12.2,
+      "cash_interest": 41.6,
+      "tax_expense": 16.1,
+      "fcf": -64.2,
+      "cash": 39.4,
+      "gross_debt": 430.4,
+      "net_debt": 391.0,
+      "net_leverage": 3.8,
+      "interest_coverage": 2.3,
+      "ebitda_reconciliation_comment": "Statutory EBITDA EUR 110.0m vs Company Adjusted EBITDA EUR 101.9m (reflects portfolio provisioning/FX normalization).",
+      "observations": {
+        "notes": "FY25 audited: Rev EUR 250.0m (+15.4% YoY), EBITDA EUR 110.0m (Adj EUR 101.9m), PAT EUR 29.2m; negative operating CF (-EUR 52.0m) reflects rapid net loan portfolio expansion funded by EUR 275m 9.5% Oct-30 bond."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Eleving Group S.A. Unaudited 9M 2026 Interim Report (Oct/Nov-26), read 26-Dec-26",
+      "revenue": 263.8,
+      "da": 9.1,
+      "calculated_ebitda": 108.2,
+      "reported_ebitda": 103.4,
+      "ebitda": 108.2,
+      "ebitda_margin_pct": 41.0,
+      "net_profit": 27.8,
+      "cfo": -56.7,
+      "capex": 10.5,
+      "cash_interest": 51.2,
+      "tax_expense": 14.0,
+      "fcf": -67.2,
+      "cash": 45.4,
+      "gross_debt": 519.2,
+      "net_debt": 473.8,
+      "net_leverage": 3.6,
+      "interest_coverage": 2.4,
+      "ebitda_reconciliation_comment": "9M26 Statutory EBITDA EUR 108.2m vs Company Adjusted EBITDA EUR 103.4m (LTM Adj EBITDA ~EUR 132m supporting 3.6x net leverage).",
+      "observations": {
+        "notes": "9M26: Rev EUR 263.8m already exceeded full-year FY25! EBITDA EUR 108.2m (Adj EUR 103.4m). Gross debt EUR 519.2m reflects pre-funding prior to Nov-26 full redemption of EUR 90m 13% 2028 Eurobond using Oct-26 EUR 200m 9.0% 2032 private placement."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "EUR 275m 9.500% Senior Secured Bonds due Oct-2030",
+      "instrument_type": "Senior Secured Eurobond",
+      "isin": "XS3167361651",
+      "currency": "EUR",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "amount_outstanding_eur_m": 275.0,
+      "coupon": "9.500% Fixed",
+      "maturity_date": "2030-10-24",
+      "seniority": "Senior Secured & Guaranteed",
+      "governing_law": "English / Luxembourg Law",
+      "observation": "Core liquid benchmark Eurobond; pari passu with subsidiary operating guarantees."
+    },
+    {
+      "tranche_name": "EUR 200m 9.000% Senior Secured & Guaranteed Bonds due Oct-2032",
+      "instrument_type": "Senior Secured Bond (Private Placement + EUR 25m Exchange)",
+      "isin": "XS3517354141",
+      "currency": "EUR",
+      "amount_issued_usd_m": 218.0,
+      "amount_outstanding_usd_m": 218.0,
+      "amount_outstanding_eur_m": 200.0,
+      "coupon": "9.000% Fixed",
+      "maturity_date": "2032-10-31",
+      "seniority": "Senior Secured & Guaranteed",
+      "governing_law": "English / Luxembourg Law",
+      "observation": "Issued Oct-2026; proceeds retired the remaining EUR 90m 13% 2028 bonds (DE000A3LL7M4) on 02-Nov-26 and Mintos/other debt, trimming weighted avg funding cost ~400bp on refinanced portion."
+    },
+    {
+      "tranche_name": "Local Currency Notes (Kenya, Botswana, Albania 14-16%)",
+      "instrument_type": "Local Unsecured / Secured Notes & Credit Facilities",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 70.0,
+      "amount_outstanding_eur_m": 64.0,
+      "coupon": "14.0% - 16.0% Local Currency",
+      "maturity_date": "2027-2029",
+      "seniority": "Subsidiary Debt",
+      "governing_law": "Local Jurisdictions",
+      "observation": "Natural FX hedge matching East/Southern African auto and consumer loan portfolios."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 25.0,
+    "2028": 25.0,
+    "2029": 20.0,
+    "2030_plus": 518.0,
+    "total_outstanding_usd_m": 588.0,
+    "source": "Eleving 9M26 Interim Report (p.12) pro forma 02-Nov-26 repayment of EUR 90m 13% 2028 bonds: Eurobonds EUR 475m due 2030 & 2032 + ~EUR 64m local notes."
+  },
+  "covenant_analysis": {
+    "interest_coverage_covenant": "ICR (Adj. EBITDA / Net Finance Charges) >= 1.25x (9M26 actual: 2.4x).",
+    "leverage_covenant": "Net Leverage (Net Debt / LTM Adj. EBITDA) <= 6.0x (9M26 actual: 3.6x).",
+    "capitalization_covenant": "Capitalization Ratio (Equity + Sub Debt / Net Loan Portfolio) >= 15.0% (9M26 strong cushion above 30%).",
+    "data_quality": "Filings-Backed (FY25 Annual Report & 9M26 Interim Report)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Eurobonds & Post-Oct-26 Excess Refinancing Cash Liquidity",
+    "total_committed_capacity_usd_m": 49.5,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 49.5,
+    "source": "Eleving 9M26 Balance Sheet: Cash EUR 45.4m ($49.5m) prior to Oct-26 net bond proceeds & Nov-26 EUR 90m 13% 2028 payoff."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Funding Cost Compression & 2028 Maturity Elimination",
+      "previous_target": "Replace EUR 90m 13% 2028 Eurobond (DE000A3LL7M4) & Mintos balances",
+      "management_target": "Priced EUR 200m 9.0% Oct-2032 senior secured bonds (XS3517354141) in Oct-26 and fully called the 13% 2028 notes on 02-Nov-26, pushing next major Eurobond maturity to Oct-2030.",
+      "tracking_status": "AHEAD",
+      "forecasting_impact": "Saves ~400bp coupon on called 2028s; supports Fitch 'B' Positive rating trajectory."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "eleving",
+      "issuer_name": "Eleving Group S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Oct/Nov-26 Liability Management: EUR 200m 9% 2032s Retire 13% 2028s",
+      "source": "Eleving 9M26 Interim Report (p.12)",
+      "note": "In Oct-26 Eleving issued EUR 200m 9.0% Oct-2032 senior secured bonds (XS3517354141), using proceeds to fully call EUR 90m 13% 2028 Eurobonds (DE000A3LL7M4) on 02-Nov-26 and pay down Mintos/euro facilities — eliminating Eurobond refinancing walls until Oct-2030."
+    },
+    {
+      "issuer_id": "eleving",
+      "issuer_name": "Eleving Group S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Strong Covenant Headroom (ICR 2.4x vs 1.25x min; Net Lev 3.6x vs 6.0x max)",
+      "source": "Eleving 9M26 Interim Report",
+      "note": "All three bond financial covenants maintain substantial cushions at 9M26: ICR 2.4x (min 1.25x), Net Debt/LTM Adj. EBITDA 3.6x (max 6.0x), and Capitalization >30% (min 15%)."
+    },
+    {
+      "issuer_id": "eleving",
+      "issuer_name": "Eleving Group S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Negative Headline CFO Reflects Sub-Prime Loan Book Originations",
+      "source": "Eleving FY25 AR & 9M26 Report",
+      "note": "9M26 CFO (-EUR 56.7m) reflects rapid working-capital deployment into vehicle financing & consumer loan originations rather than operating weakness (9M26 revenue EUR 263.8m already beat FY25 full-year EUR 250.0m, with Adj EBITDA EUR 103.4m)."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Constructive / Single-B High-Carry Refinancing Winner (B Positive Fitch)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Eleving Group is executing strongly after its IPO and Oct-26 liability management. 9M26 revenue of EUR 263.8m already surpassed full-year 2025 (EUR 250.0m), with Adj EBITDA at EUR 103.4m and pro-forma leverage manageable at 3.6x (vs 6.0x covenant ceiling). Issuance of EUR 200m 9.0% 2032 bonds in Oct-26 and full call of 13% 2028 bonds on 02-Nov-26 pushes major Eurobond maturities out to Oct-2030 while lowering marginal debt cost."
+    },
+    "positives": [
+      "Cleared 2028 Eurobond wall via Oct-26 EUR 200m 9.0% 2032 issuance and 02-Nov-26 call of EUR 90m 13% 2028s.",
+      "Rapid profitable scaling: 9M26 revenue EUR 263.8m surpassed full-year FY25 EUR 250.0m; Adj EBITDA margin >39%.",
+      "Wide bond covenant cushions: ICR 2.4x (min 1.25x), Net Leverage 3.6x (max 6.0x), Capitalization >= 30% (min 15%)."
+    ],
+    "negatives": [
+      "High-yield EM/frontier geographic footprint (East/Southern Africa, Balkans, Baltics, Moldova) carries FX & regulatory rate-cap risks.",
+      "Elevated cash interest burden (EUR 51.2m in 9M26; 9.0%-9.5% Eurobond coupons plus 14-16% African local notes).",
+      "Loan book growth consumes operating cash (-EUR 56.7m CFO in 9M26), keeping external debt market access critical."
+    ],
+    "background": {
+      "business_overview": "Riga-born multi-country mobility/vehicle financing and consumer lending fintech operating across 16 markets in Baltics, CEE, Balkans, Caucasus, and East/Southern Africa.",
+      "asset_perimeter": "Eleving Group S.A. (Luxembourg parent, Riga HQ; XETRA/Nasdaq Riga listed); secured by operating subsidiary guarantees and loan portfolios.",
+      "ownership_governance": "Publicly listed equity (market cap ~EUR 198m at 9M26) with founder-led management team and Fitch 'B' Positive rating."
+    },
+    "recent_drivers": [
+      "02-Nov-26 Debt Call: Fully redeemed EUR 90m 13% 2028 Eurobond (DE000A3LL7M4) following Oct-26 EUR 200m 9.0% Oct-2032 private placement (XS3517354141).",
+      "9M26 Results: Revenue EUR 263.8m, Statutory EBITDA EUR 108.2m (Adj EUR 103.4m), PAT EUR 27.8m, net debt EUR 473.8m (3.6x LTM Adj EBITDA), ICR 2.4x."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-25",
+        "event": "FY2026 Full-Year Results & Fitch Rating Review",
+        "impact": "Tests post-November refinancing interest savings and potential Fitch upgrade to B+ on <3.5x leverage."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide post-02-Nov-26 pro-forma gross debt, cash balance, and annualised interest run-rate following the 13% 2028 redemption.",
+        "focus_area": "Capital Structure & Interest",
+        "relevance": "Quantifies free cash interest relief heading into FY27.",
+        "conviction_trigger": "Gross debt ~EUR 530-550m with weighted coupon dropping toward 9.3%."
+      },
+      {
+        "question": "Disclose 9M26 Stage 3 / >90dpd NPL trends across Kenya, Uganda, Romania, and Moldova vehicle portfolios.",
+        "focus_area": "Credit Quality",
+        "relevance": "Assesses loss-provisioning stability behind the EUR 263.8m revenue ramp.",
+        "conviction_trigger": "Net credit losses stable inside historical ~8-10% corridor."
+      },
+      {
+        "question": "Clarify FY27 dividend payout ceiling under the EUR 275m 2030 & EUR 200m 2032 bond indentures.",
+        "focus_area": "Distribution Discipline",
+        "relevance": "IPO equity listing raises dividend expectations vs bondholder deleveraging.",
+        "conviction_trigger": "Capitalization sustained >30%."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-02-25",
+    "period": "FY 2026 Unaudited / Prelim",
+    "source": "Eleving IR / Nasdaq Baltic Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: Eleving Group S.A. (FY25 AR, 9M26 Report & Oct/Nov-26 Refi)",
+      "source": "Eleving Group FY25 AR & 9M26 Interim Report",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Eleving Group with FY24-9M26 financials (9M26 rev EUR 263.8m, EBITDA EUR 108.2m, net leverage 3.6x, ICR 2.4x), XS3167361651 / XS3517354141 bonds, and Nov-26 13% 2028 call."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "B Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.3,
+      "ebitda": 92.8,
+      "fcf": 10.1,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "Provide post-02-Nov-26 pro-forma gross debt, cash balance, and annualised interest run-rate following the 13% 2028 redemption.",
+      "focus_area": "Capital Structure & Interest",
+      "relevance": "Quantifies free cash interest relief heading into FY27.",
+      "conviction_trigger": "Gross debt ~EUR 530-550m with weighted coupon dropping toward 9.3%."
+    },
+    {
+      "question": "Disclose 9M26 Stage 3 / >90dpd NPL trends across Kenya, Uganda, Romania, and Moldova vehicle portfolios.",
+      "focus_area": "Credit Quality",
+      "relevance": "Assesses loss-provisioning stability behind the EUR 263.8m revenue ramp.",
+      "conviction_trigger": "Net credit losses stable inside historical ~8-10% corridor."
+    },
+    {
+      "question": "Clarify FY27 dividend payout ceiling under the EUR 275m 2030 & EUR 200m 2032 bond indentures.",
+      "focus_area": "Distribution Discipline",
+      "relevance": "IPO equity listing raises dividend expectations vs bondholder deleveraging.",
+      "conviction_trigger": "Capitalization sustained >30%."
+    }
+  ]
+}

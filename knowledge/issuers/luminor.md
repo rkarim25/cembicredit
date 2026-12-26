@@ -4,7 +4,7 @@ _Page created 16-Dec-26 from `database/issuers/luminor.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A3 Senior Unsecured / A2 Deposits (Moody's).
 

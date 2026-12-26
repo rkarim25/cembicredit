@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Air_Global_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-81e5-9e01-f9353fde4a7f",
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-26",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
     "financials_currency": "USD",
@@ -391,34 +391,61 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BB- Stable (S&P, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
     {
       "issuer_id": "air_global",
+      "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)",
+      "sector": "Consumer",
+      "topic": "01-Oct-26 $425m 7.875% 2031 Unsecured Notes & S&P BB- Stable",
+      "source": "AIR Global Form 6-K (Nov-26) & S&P",
+      "note": "Issued $425m 7.875% senior unsecured notes due Oct-2031 on 01-Oct-26 (S&P BB- Stable), fully retiring prior secured term loan & RCF; FY26 capex guided $11-14m ahead of Q1-27 Romania plant & ~15% ETR."
+    },
+    {
+      "issuer_id": "air_global",
       "sector": "Consumer",
       "topic": "Nasdaq Listing, $425m 2031 Notes & 9M26 Results",
       "source": "AIR Global 9M26 / S&P (Oct/Nov-26)",
-      "note": "9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, cash $38.9m; $425m 7.875% Oct-31 notes issued 01-Oct-26; S&P BB- Stable."
+      "note": "9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, cash $38.9m; $425m 7.875% Oct-31 notes issued 01-Oct-26; S&P BB- Stable.",
+      "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
     },
     {
       "issuer_id": "air_global",
       "sector": "Consumer",
       "topic": "Oct-26 Bond Refinancing & Q326",
       "source": "AIR Global / S&P (Oct-26)",
-      "note": "Closed $425m 7.875% 2031 senior unsecured notes on 01-Oct-26 (S&P BB- Stable), repaying term loan & RCF; Q326 LTM Adj. EBITDA $141.6m, net debt $364.8m (2.6x), Nasdaq ticker AIIR."
+      "note": "Closed $425m 7.875% 2031 senior unsecured notes on 01-Oct-26 (S&P BB- Stable), repaying term loan & RCF; Q326 LTM Adj. EBITDA $141.6m, net debt $364.8m (2.6x), Nasdaq ticker AIIR.",
+      "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
     },
     {
       "sector": "Consumer",
       "topic": "Shisha & Inhalation Rituals Cash Generation",
       "source": "Audited Annual Disclosures",
-      "note": "Air Global generates high operating margins (34.5% EBITDA margin) across Gulf and European shisha tobacco and inhalation device retail networks, funding consistent positive FCF ( in 2024A)."
+      "note": "Air Global generates high operating margins (34.5% EBITDA margin) across Gulf and European shisha tobacco and inhalation device retail networks, funding consistent positive FCF ( in 2024A).",
+      "issuer_id": "air_global",
+      "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
     },
     {
       "sector": "Consumer",
       "topic": "Deleveraging & Balance Sheet Headroom",
       "source": "Desk Credit Profile",
-      "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
+      "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x.",
+      "issuer_id": "air_global",
+      "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
     }
   ],
   "recovery_analysis": {
@@ -536,6 +563,7 @@
       "ownership_governance": "Publicly listed on US Nasdaq (AIIR) via 2026 SPAC merger (~$1.75bn valuation); S&P BB- Stable."
     },
     "recent_drivers": [
+      "26-Dec-26 Depth Enrichment: Confirmed $425m 7.875% Oct-31 unsecured takeout of TL/RCF, 2.58x LTM net leverage ($364.8m net debt), $11-14m FY26 capex & ~15% ETR guidance.",
       "23-Dec-26 SEC Form 6-K Full Financial Deepening: Reconciled 9M26 IFRS GP $170.0m, EBIT -$45.7m, D&A $17.3m (Calc EBITDA -$28.4m vs $102.7m Adj. EBITDA ex-$95.9m BCA/IPO charges), Assets $728.9m, Equity $197.6m, FY25 Debt $400.8m, and FY26 capex guidance $11-14m.",
       "Oct/Nov-26: Issued $425m 7.875% 2031 notes; S&P assigned BB- Stable; 9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, YE26 net leverage guided ~2.5x.",
       "01-Oct-26: Closed $425m 7.875% senior unsecured notes due 2031, fully repaying term loan & RCF.",
@@ -553,7 +581,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)."
       }
     ],
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-26",
     "management_questions": [
       {
         "question": "Quantify working capital release expected in Q4 2026 / Q1 2027 following Strait of Hormuz supply-chain rerouting.",

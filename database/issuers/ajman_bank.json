@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "id": "ajman_bank",
+    "name": "Ajman Bank PJSC",
+    "ticker": "AJB",
+    "country": "UAE",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "BBB+ Stable (Fitch)",
+    "tier": "BBB+",
+    "benchmark_bond": "AJMANB 5.125% Apr 2030 ($500m Senior Sukuk, XS3048482783)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ajman_Bank_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-8173-a113-c71c97ae5716",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ajman_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "Bank Credit Model (6-Tab Basel III)",
+    "financials_currency": "AED",
+    "provenance": "Deloitte-audited FY24/FY25 Consolidated IFRS FS & Reviewed Q3/9M 2026 Condensed Interim FS (ADX); US$ 1.00 = AED 3.6725",
+    "latest_audited_period": "2025A"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Ajman Bank PJSC Deloitte-audited FY2024 & FY2025 Consolidated IFRS FS (ADX), read 26-Dec-26",
+      "revenue": 736.2,
+      "net_interest_income": 407.4,
+      "operating_expenses": 369.7,
+      "ebit": 439.8,
+      "net_profit": 400.7,
+      "tax_expense": 39.1,
+      "cfo": 353.5,
+      "capex": 36.2,
+      "assets": 22854.3,
+      "loans": 12959.4,
+      "deposits": 18061.6,
+      "equity": 3111.8,
+      "cash": 2459.5,
+      "gross_debt": 0.0,
+      "rwa": 16351.9,
+      "car_pct": 19.1,
+      "tier1_pct": 17.96,
+      "cet1_pct": 17.96,
+      "npl_pct": 11.43,
+      "npl_coverage_pct": 53.65,
+      "ldr_pct": 71.75,
+      "observations": {
+        "notes": "FY24 audited: Net op income AED 736.2m (gross op income before depositors' share AED 1,501.2m), net financing income ex dep share AED 407.4m (1,172.4 - 764.9), PBT AED 439.8m, PAT AED 400.7m. Gross Islamic financing AED 13,805.7m (Stage 3 AED 1,577.5m, ECL AED 846.3m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Ajman Bank PJSC Deloitte-audited FY2025 Consolidated IFRS FS (ADX), read 26-Dec-26",
+      "revenue": 898.6,
+      "net_interest_income": 376.4,
+      "operating_expenses": 412.4,
+      "ebit": 548.4,
+      "net_profit": 500.0,
+      "tax_expense": 48.4,
+      "cfo": 1836.1,
+      "capex": 62.6,
+      "assets": 32863.5,
+      "loans": 17729.5,
+      "deposits": 23745.8,
+      "equity": 3472.3,
+      "cash": 4268.4,
+      "gross_debt": 1816.8,
+      "rwa": 24499.4,
+      "car_pct": 14.05,
+      "tier1_pct": 12.88,
+      "cet1_pct": 12.88,
+      "npl_pct": 8.28,
+      "npl_coverage_pct": 45.09,
+      "ldr_pct": 74.66,
+      "observations": {
+        "notes": "FY25 audited: Net op income AED 898.6m (gross AED 1,648.9m), PAT AED 500.0m (+24.8% YoY). Assets surged +43.8% YoY to AED 32.86bn; issued $500m 5.125% Apr-30 Senior Sukuk (AED 1,816.8m carrying). RWA growth to AED 24.50bn reduced CET1/CAR to 12.88%/14.05% prior to Jul-26 AT1 issuance."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "Ajman Bank PJSC Reviewed 9M 2026 Condensed Interim Consolidated FS (ADX), read 26-Dec-26",
+      "revenue": 671.3,
+      "net_profit": 326.1,
+      "assets": 35786.6,
+      "loans": 20091.3,
+      "deposits": 22317.0,
+      "equity": 4406.5,
+      "gross_debt": 2907.1,
+      "rwa": 27230.4,
+      "car_pct": 17.11,
+      "tier1_pct": 15.94,
+      "cet1_pct": 11.9,
+      "npl_pct": 5.86,
+      "ldr_pct": 90.03,
+      "observations": {
+        "notes": "9M26 reviewed: Net op income AED 671.3m (gross AED 1,347.9m), PAT AED 326.1m. Gross financing AED 20,713.9m with Stage 3 down to AED 1,214.1m (NPL 5.86%, down from 8.28% FY25 & 11.43% FY24). Jul-26 $300m 6.50% AT1 sukuk (AED 1,101.8m) restored Tier 1 to 15.94% and CAR to 17.11%."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "USD 500m 5.125% Senior Unsecured Sukuk due Apr-2030",
+      "instrument_type": "Senior Unsecured Sukuk (Wakala/Murabaha)",
+      "isin": "XS3048482783",
+      "currency": "USD",
+      "amount_issued_usd_m": 500.0,
+      "amount_outstanding_usd_m": 500.0,
+      "coupon": "5.125% Fixed",
+      "maturity_date": "2030-04-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English Law",
+      "observation": "Inaugural benchmark EMTN/Sukuk; carrying value AED 1,805.3m at 30-Sep-26 (AED 1,816.8m at FY25)."
+    },
+    {
+      "tranche_name": "USD 300m 6.500% Perpetual Non-Call AT1 Capital Sukuk (Jul-2026)",
+      "instrument_type": "Additional Tier 1 Sukuk (Deeply Subordinated)",
+      "currency": "USD",
+      "amount_issued_usd_m": 300.0,
+      "amount_outstanding_usd_m": 300.0,
+      "coupon": "6.500% Resettable",
+      "maturity_date": "Perpetual (NC5.5 / Jul-2031)",
+      "seniority": "Junior Subordinated (AT1)",
+      "governing_law": "English Law / CBUAE AT1",
+      "observation": "Issued Jul-2026 (AED 1,101.8m equity-accounted); lifted Tier 1 ratio from 12.88% (FY25) to 15.94% (9M26)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 800.0,
+    "total_outstanding_usd_m": 800.0,
+    "source": "Ajman Bank 9M26 Interim FS: $500m Senior Sukuk due Apr-2030 (XS3048482783) + $300m Perpetual AT1 (Jul-26); excludes customer/interbank Murabaha deposits."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "CBUAE D-SIB/minimum total CAR 13.0% (incl. CCB 2.5%), Tier 1 >= 8.5%, CET1 >= 7.0%; 9M26 actual CAR 17.11%, Tier 1 15.94%, CET1 11.90%.",
+    "liquidity_coverage_covenant": "CBUAE Eligible Liquid Assets Ratio (ELAR) >= 10% and Advances to Stable Resources Ratio (ASRR) <= 100%; 9M26 headline LDR ticked up to 90.03%.",
+    "data_quality": "Filings-Backed (Deloitte Audited FY24/FY25 + Reviewed 9M26 Interim FS)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Due to Banks / Interbank Wakala & Repurchase Lines + CBUAE Standing Facilities",
+    "total_committed_capacity_usd_m": null,
+    "drawn_amount_usd_m": null,
+    "undrawn_available_usd_m": null,
+    "source": "Ajman Bank 9M26 Condensed Interim FS: Cash & CBUAE balances and sukuk investment book provide primary liquidity buffer alongside 33.1% Emirate of Ajman shareholding."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capital Replenishment & RWA Growth",
+      "previous_target": "FY25 CET1/Tier 1 compressed to 12.88% (CAR 14.05%) on +43.8% asset growth",
+      "management_target": "Completed $300m 6.50% AT1 Sukuk in Jul-26 restoring CAR to 17.11% and Tier 1 to 15.94% while digesting AED 27.23bn RWA.",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Watch CET1 buffer (11.90% at 9M26 vs 12.88% FY25) as loan book growth pushes LDR to 90.03%."
+    },
+    {
+      "metric": "Asset Quality Clean-Up (Stage 3 NPLs)",
+      "previous_target": "FY24 Stage 3 AED 1,577.5m (11.43% NPL); FY25 AED 1,524.3m (8.28% NPL)",
+      "management_target": "9M26 Stage 3 balance declined to AED 1,214.1m (5.86% NPL) via recoveries and denominator growth.",
+      "tracking_status": "AHEAD",
+      "forecasting_impact": "Sustained reduction toward <5% NPL would tighten BBB+ spread vs Sharjah/RAKBANK peers."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ajman_bank",
+      "issuer_name": "Ajman Bank PJSC",
+      "sector": "Banks",
+      "topic": "33.1% Government of Ajman Sovereignty Anchor & Fitch BBB+ Support",
+      "source": "Ajman Bank FY25/9M26 FS & Fitch",
+      "note": "Government of Ajman holds 33.1% (~25.0% Dept of Finance + 8.1% Ajman Holdings), underwriting Fitch 'BBB+' IDR (Government Support Rating bbb+) despite rapid balance sheet expansion (+43.8% assets in FY25)."
+    },
+    {
+      "issuer_id": "ajman_bank",
+      "issuer_name": "Ajman Bank PJSC",
+      "sector": "Banks",
+      "topic": "Jul-26 $300m AT1 Issuance & CET1 Cushion Watch",
+      "source": "Ajman Bank 9M26 Condensed Interim FS",
+      "note": "Jul-26 $300m 6.50% AT1 sukuk (AED 1,101.8m) lifted CAR from 14.05% (FY25) to 17.11% (Tier 1 15.94%), but rapid financing growth (RWA AED 27.23bn) trimmed CET1 from 12.88% to 11.90%."
+    },
+    {
+      "issuer_id": "ajman_bank",
+      "issuer_name": "Ajman Bank PJSC",
+      "sector": "Banks",
+      "topic": "Stage 3 NPL Clean-Up vs Deposit Tightening",
+      "source": "Ajman Bank FY24/FY25/9M26 IFRS FS",
+      "note": "Stage 3 impaired financing fell steadily from AED 1,577.5m (11.43%) at FY24 to AED 1,524.3m (8.28%) at FY25 and AED 1,214.1m (5.86%) at 9M26, while LDR rose from 74.66% to 90.03% as 9M26 deposits dipped 6.0% YTD to AED 22.32bn."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Neutral / Carry-Attractive UAE GRE-Backed Islamic Bank (BBB+ Stable)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ajman Bank (33.1% owned by the Government of Ajman; Fitch BBB+ Stable) executed a substantial asset-quality clean-up (NPL down from 11.43% FY24 to 5.86% 9M26) alongside rapid financing growth (assets AED 35.79bn at 9M26). Its Jul-26 $300m AT1 sukuk rebuilt Total CAR to 17.11%, offsetting rapid RWA expansion, though rising LDR (90.03%) and thinner Stage 3 cash coverage (45.1% FY25) warrant deposit growth monitoring."
+    },
+    "positives": [
+      "33.1% Government of Ajman ownership underpins Fitch BBB+ IDR and institutional deposit stability.",
+      "Multi-year NPL clean-up cut Stage 3 ratio nearly in half from 11.43% (FY24) to 5.86% (9M26).",
+      "Jul-26 $300m 6.50% AT1 issuance replenished Tier 1 capital to 15.94% and Total CAR to 17.11%.",
+      "Solid profitability trajectory: FY25 net profit rose +24.8% YoY to AED 500.0m; 9M26 PAT reached AED 326.1m."
+    ],
+    "negatives": [
+      "Rapid financing expansion pushed headline LDR from 74.66% (FY25) to 90.03% (9M26) as customer deposits dipped to AED 22.32bn.",
+      "CET1 ratio thinned from 17.96% (FY24) to 11.90% (9M26) as RWA surged +66.5% over seven quarters to AED 27.23bn.",
+      "On-balance-sheet Stage 3 specific ECL coverage stood at a moderate 45.09% at FY25 (collateral-dependent UAE real estate workouts)."
+    ],
+    "background": {
+      "business_overview": "UAE Islamic commercial bank headquartered in Ajman operating Sharia-compliant corporate, retail, real estate, and treasury banking.",
+      "asset_perimeter": "Ajman Bank PJSC and subsidiaries (ADX: AJMANBANK); AED 35.79bn total assets as of 30-Sep-26.",
+      "ownership_governance": "Government of Ajman holds ~33.1% stake; listed on Abu Dhabi Securities Exchange (ADX)."
+    },
+    "recent_drivers": [
+      "9M26 Interim FS: Net profit AED 326.1m, assets AED 35,786.6m, Islamic financing AED 20,091.3m, deposits AED 22,317.0m, CAR 17.11%, Tier 1 15.94%, CET1 11.90%, NPL 5.86%.",
+      "Jul-26 Capital Action: Issued USD 300m 6.50% Perpetual AT1 Sukuk (AED 1,101.8m) to buffer rapid balance sheet expansion.",
+      "Apr-25 Benchmark Debt: Issued inaugural USD 500m 5.125% Apr-2030 Senior Sukuk (XS3048482783), diversifying wholesale funding."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY2026 Audited IFRS Results",
+        "impact": "Verifies Q4 deposit mobilization (LDR normalization <85%), Stage 3 collateral recovery pace, and full-year net financing margin."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What drove the AED 1.43bn YTD contraction in customer deposits to 9M26 (LDR 90.03%) and what deposit inflows are targeted in Q4-26/1Q27?",
+        "focus_area": "Funding & Liquidity",
+        "relevance": "Tests reliance on wholesale wakala vs sticky CASA deposits.",
+        "conviction_trigger": "LDR returning below 85% via UAE GRE/retail deposits."
+      },
+      {
+        "question": "Break down the AED 1,214.1m Stage 3 portfolio by legacy UAE real estate vs SME exposure and cash vs real-estate collateral coverage.",
+        "focus_area": "Asset Quality",
+        "relevance": "Headline Stage 3 ECL coverage (45.1% FY25) relies heavily on collateral valuations.",
+        "conviction_trigger": "Continued net Stage 3 shrinkage below AED 1.0bn (<5.0% NPL)."
+      },
+      {
+        "question": "What is management's internal CET1 management floor (11.90% at 9M26) before moderating RWA growth or retaining 100% of FY26 earnings?",
+        "focus_area": "Capital Management",
+        "relevance": "Protects senior sukuk & AT1 coupon buffers.",
+        "conviction_trigger": "CET1 stabilization >=12.0%."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-02-15",
+    "period": "FY 2026 Audited",
+    "source": "ADX Reporting Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: Ajman Bank PJSC (FY24/FY25 Audited & 9M26 Reviewed FS)",
+      "source": "Ajman Bank ADX Filings (Deloitte)",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Ajman Bank with full FY24, FY25, and 9M26 IFRS figures, XS3048482783 ($500m 5.125% Apr-30) & Jul-26 $300m AT1 sukuks, 5.86% NPL trajectory, and 17.11% CAR."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BBB+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "What drove the AED 1.43bn YTD contraction in customer deposits to 9M26 (LDR 90.03%) and what deposit inflows are targeted in Q4-26/1Q27?",
+      "focus_area": "Funding & Liquidity",
+      "relevance": "Tests reliance on wholesale wakala vs sticky CASA deposits.",
+      "conviction_trigger": "LDR returning below 85% via UAE GRE/retail deposits."
+    },
+    {
+      "question": "Break down the AED 1,214.1m Stage 3 portfolio by legacy UAE real estate vs SME exposure and cash vs real-estate collateral coverage.",
+      "focus_area": "Asset Quality",
+      "relevance": "Headline Stage 3 ECL coverage (45.1% FY25) relies heavily on collateral valuations.",
+      "conviction_trigger": "Continued net Stage 3 shrinkage below AED 1.0bn (<5.0% NPL)."
+    },
+    {
+      "question": "What is management's internal CET1 management floor (11.90% at 9M26) before moderating RWA growth or retaining 100% of FY26 earnings?",
+      "focus_area": "Capital Management",
+      "relevance": "Protects senior sukuk & AT1 coupon buffers.",
+      "conviction_trigger": "CET1 stabilization >=12.0%."
+    }
+  ]
+}

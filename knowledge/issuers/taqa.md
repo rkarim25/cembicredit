@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/taqa.json`. Dated, sourced facts 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - TAQA 4.375% 2029: price 98.5, YTM 4.9%, spread 85bp (as of 2026-12-25).
 - Rating as recorded: Aa3 / AA-.

@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "id": "genel",
+    "name": "Genel Energy plc",
+    "ticker": "GENL",
+    "country": "Iraq",
+    "region": "Middle East",
+    "sector": "Oil & Gas",
+    "type": "corp",
+    "rating": "Unrated",
+    "tier": "B",
+    "benchmark_bond": "GENEL 11.000% Apr 2030 ($200m Senior Unsecured Post-Capricorn Merger, NO0013512384)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Genel_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Genel_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Genel Energy plc FY2024/FY2025 Results, H1 2026 Results & Q3-26 Trading Update (LSE: GENL) + 14-Dec-26 Capricorn $436m Acquisition Close",
+    "latest_audited_period": "2025A",
+    "fcf_2024a": 19.6,
+    "net_leverage_2024a": 0.0,
+    "fcf_latest_audited": 4.1,
+    "net_leverage_latest_audited": -3.09,
+    "current_net_leverage": -3.09,
+    "ltm_revenue": 68.7,
+    "ltm_ebitda": 43.3,
+    "ltm_net_debt": -108.1,
+    "ltm_fcf": -25.4
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Genel Energy plc FY2024 & FY2025 Audited Results Releases (LSE: GENL), read 26-Dec-26",
+      "revenue": 74.7,
+      "ebit": -52.4,
+      "da": 52.2,
+      "calculated_ebitda": -0.2,
+      "reported_ebitda": 1.1,
+      "ebitda": 1.1,
+      "ebitda_margin_pct": 1.5,
+      "net_profit": -76.9,
+      "cfo": 66.9,
+      "capex": 24.8,
+      "cash_interest": 22.5,
+      "fcf": 19.6,
+      "cash": 195.6,
+      "gross_debt": 64.9,
+      "net_debt": -130.7,
+      "net_leverage": 0.0,
+      "ebitda_reconciliation_comment": "Operating loss -$52.4m (incl exploration/receivable write-offs) + D&A $52.2m = -$0.2m Calc EBITDA; Co EBITDAX $1.1m.",
+      "observations": {
+        "notes": "FY24 audited standalone pre-Capricorn: Iraq-Turkey Pipeline (ITP) shut forced discount domestic KRI Tawke sales at ~$35/bbl; rev $74.7m, EBITDAX $1.1m, CFO $66.9m supported by KRG receivable offsets, cash capex $24.8m, cash interest $22.5m, net cash $130.7m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Genel Energy plc FY2025 Audited Full-Year Results Release (LSE: GENL), read 26-Dec-26",
+      "revenue": 68.7,
+      "ebit": -10.3,
+      "da": 50.1,
+      "calculated_ebitda": 39.8,
+      "reported_ebitda": 43.3,
+      "ebitda": 43.3,
+      "ebitda_margin_pct": 63.0,
+      "net_profit": -8.9,
+      "cfo": 36.3,
+      "capex": 23.4,
+      "cash_interest": 8.8,
+      "tax_expense": 0.2,
+      "fcf": 4.1,
+      "cash": 224.4,
+      "gross_debt": 90.7,
+      "net_debt": -133.7,
+      "net_leverage": -3.09,
+      "ebitda_reconciliation_comment": "EBIT -$10.3m + D&A $50.1m = $39.8m Calc EBITDA vs $43.3m Co EBITDAX ($3.5m exploration expense add-back).",
+      "observations": {
+        "notes": "FY25 audited standalone: Domestic Tawke production held net cash up at $133.7m ($224.4m cash vs $90.7m nominal bond). Issued $100m Apr-2030 Nordic bond to term out 2025s."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Genel Energy plc H1 2026 Interim Results Release & Q3-26 Update (LSE: GENL), read 26-Dec-26",
+      "revenue": 13.4,
+      "ebit": -15.3,
+      "da": 10.1,
+      "calculated_ebitda": -5.2,
+      "reported_ebitda": -4.2,
+      "ebitda": -4.2,
+      "ebitda_margin_pct": -31.3,
+      "net_profit": -17.4,
+      "cfo": 0.3,
+      "capex": 20.2,
+      "cash_interest": 5.1,
+      "tax_expense": 0.1,
+      "fcf": -25.4,
+      "cash": 199.0,
+      "gross_debt": 90.9,
+      "net_debt": -108.1,
+      "ebitda_reconciliation_comment": "H126 post-ITP restart transition: Tawke PSC workovers/delayed export liftings cut H1 rev to $13.4m; cash fell $25.4m to $199.0m (net cash $108.1m) ahead of Dec-14 Capricorn $436m acquisition close.",
+      "observations": {
+        "notes": "H126 actual prior to Dec-14-26 transformational $436m acquisition of Capricorn Energy (Egypt Western Desert + Shell earnouts). Q3-26 net cash ~$103m (cash $194m vs debt $91m); Dec-14 close enlarged Apr-30 bond NO0013512384 to $200m + $125m MCB bridge."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "USD 200m 11.000% Senior Unsecured Callable Bonds due Apr-2030",
+      "instrument_type": "Senior Unsecured Nordic Bond",
+      "isin": "NO0013512384",
+      "currency": "USD",
+      "amount_issued_usd_m": 200.0,
+      "amount_outstanding_usd_m": 200.0,
+      "coupon": "11.000% Fixed",
+      "maturity_date": "2030-04-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Norwegian Law",
+      "observation": "Unified post-Capricorn bond structure as of 14-Dec-26 merger close: combines prior $100m GENEL Apr-30 bond (excl. held treasury) with $100m upsized tap under ISIN NO0013512384."
+    },
+    {
+      "tranche_name": "USD 125m Acquisition Bridge Facility (Mauritius Commercial Bank)",
+      "instrument_type": "Senior Bank Acquisition Bridge Loan",
+      "currency": "USD",
+      "amount_issued_usd_m": 125.0,
+      "amount_outstanding_usd_m": 125.0,
+      "coupon": "SOFR + Margin (Short-Term Bridge)",
+      "maturity_date": "2027-2028",
+      "seniority": "Senior Unsecured / Acquisition Bridge",
+      "governing_law": "English Law",
+      "observation": "Drawn in Dec-26 alongside cash and $100m bond tap to fund the $436m acquisition of Capricorn Energy plc (Egypt producing concessions + EGPC/Shell receivables)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 125.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 200.0,
+    "total_outstanding_usd_m": 325.0,
+    "source": "Genel Energy H126 FS + 14-Dec-26 Capricorn Completion RNS ($200m unified Apr-2030 bond NO0013512384 + $125m MCB acquisition bridge facility)."
+  },
+  "covenant_analysis": {
+    "liquidity_covenant": "Minimum unrestricted cash covenant under Nordic bond terms alongside leverage/distribution tests.",
+    "post_merger_transformation": "Dec-14-26 Capricorn Energy acquisition transforms Genel from single-basin KRI operator (Net Cash $108m at H126) into diversified KRI + Egypt producer (~$325m gross debt, targeting EGPC receivable collections & Shell contingent payments).",
+    "data_quality": "Filings-Backed (Audited FY24/FY25 + Reviewed H126 + 14-Dec-26 RNS)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Genel Unrestricted Cash Buffer (Pre-Dec-14 Close $194m at Q3-26)",
+    "total_committed_capacity_usd_m": 194.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 194.0,
+    "source": "Genel Q3-26 Trading Update ($194m gross cash at 30-Sep-26 before Dec-14 $436m Capricorn cash/debt closing)."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Diversification Beyond Kurdistan (Capricorn $436m M&A Close)",
+      "previous_target": "Redeploy ~$103m standalone net cash into cash-generative outside-KRI producing oil/gas assets",
+      "management_target": "Completed $436m acquisition of Capricorn Energy on 14-Dec-26 via cash, $125m MCB bridge, and unified $200m Apr-30 bond (NO0013512384).",
+      "tracking_status": "AHEAD",
+      "forecasting_impact": "Pro forma leverage switches from Net Cash (-3.1x) to Net Debt (~1.0-1.5x PF target once Egypt EGPC receipts consolidate)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "genel",
+      "issuer_name": "Genel Energy plc",
+      "sector": "Oil & Gas",
+      "topic": "14-Dec-26 Capricorn Energy $436m Merger Close & $200m Unified Bond",
+      "source": "Genel LSE RNS / Q3-26 Update (Dec-26)",
+      "note": "Closed $436m acquisition of Capricorn Energy plc on 14-Dec-26 using standalone cash ($194m at Q3-26), $125m MCB bridge loan, and an expanded $200m unified Apr-2030 Nordic bond (NO0013512384) adding Egypt Western Desert production and EGPC/Shell receivables."
+    },
+    {
+      "issuer_id": "genel",
+      "issuer_name": "Genel Energy plc",
+      "sector": "Oil & Gas",
+      "topic": "H126 Standalone Earnings Air-Pocket (Rev $13.4m, EBITDAX -$4.2m)",
+      "source": "Genel H1 2026 Interim Results",
+      "note": "H126 standalone cash flow dropped to $0.3m (FCF -$25.4m) due to ITP export restart transition & delayed crude lifting payments at Tawke; standalone cash nevertheless exited Q3-26 at $194m (~$103m net cash) prior to Capricorn close."
+    },
+    {
+      "issuer_id": "genel",
+      "issuer_name": "Genel Energy plc",
+      "sector": "Oil & Gas",
+      "topic": "Post-Merger Dual Jurisdictional Risk: KRI / ITP + Egypt EGPC Working Capital",
+      "source": "Genel FY25 / H126 Filings",
+      "note": "Bondholders trade pure KRI sovereign-payment arrears risk for a mix of KRI plus Egypt's EGPC receivable cycle (~$150m+ historical Egypt overdue dynamics at Capricorn), making EGPC collection velocity the #1 2027 credit driver to retire the $125m MCB bridge."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Event-Driven Hold / Pro-Forma KRI + Egypt E&P Integration Watch (Unrated)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Genel Energy executed a company-defining pivot on 14-Dec-26, closing the $436m acquisition of Capricorn Energy (Egypt Western Desert producing assets + Shell contingent receivables) using standalone cash ($194m at Q3-26), a $125m MCB bridge, and unifying its Nordic Apr-2030 11% bond (NO0013512384) to $200m. Credit story shifts from fortress net cash ($108m at H126) waiting out KRI pipeline friction to actively retiring the $125m bridge via Egypt EGPC & Tawke cash generation."
+    },
+    "positives": [
+      "Diversifies away from single-geography Kurdistan/ITP export dependency into Egypt Western Desert oil/gas production.",
+      "Unified $200m Apr-2030 senior bond (NO0013512384) improves secondary liquidity with zero bond maturity until Apr-2030.",
+      "Proven historical liquidity conservatism ($194m-$224m gross cash buffer maintained throughout 2023-2026 ITP shut-in)."
+    ],
+    "negatives": [
+      "Pro forma leverage swings from ~$103m net cash (Q3-26) to $325m gross debt ($200m bond + $125m MCB bridge) backed by drawn cash.",
+      "Exchange of KRI KRG payment delays for dual KRG + Egypt EGPC state-oil receivable collection risk.",
+      "H126 standalone operations were slightly EBITDAX negative (-$4.2m) prior to Q4/Egypt consolidation, demanding crisp execution on post-close FCF."
+    ],
+    "background": {
+      "business_overview": "London-listed E&P historically focused on Kurdistan Region of Iraq (25% Tawke PSC working interest) and Somaliland/Morocco exploration; now combined with Capricorn Energy's Egypt portfolio.",
+      "asset_perimeter": "Genel Energy plc (LSE: GENL) + Capricorn Energy plc (acquired 14-Dec-26) operating subsidiaries in Iraq and Egypt.",
+      "ownership_governance": "LSE-listed independent E&P with Turkish/institutional anchor shareholders (Bilgin, Prada/Focus, Schroders)."
+    },
+    "recent_drivers": [
+      "14-Dec-26 M&A Close: Completed $436m acquisition of Capricorn Energy; unified NO0013512384 11% Apr-2030 bond at $200m alongside $125m MCB bridge loan.",
+      "H126 & Q3-26 Standalone: H1 revenue $13.4m, EBITDAX -$4.2m, CFO $0.3m, capex $20.2m; Q3-26 standalone cash $194m / debt $91m (net cash $103m)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-18",
+        "event": "FY2026 Pro-Forma Combined Results & Egypt EGPC Receivables Update",
+        "impact": "First full financial disclosure of consolidated post-Capricorn cash, debt, Egypt FCF, and $125m MCB bridge paydown plan."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Disclose day-one pro-forma cash, net debt, Egypt EGPC overdue receivables balance, and scheduled paydown path for the $125m MCB acquisition bridge.",
+        "focus_area": "Pro-Forma Leverage & Bridge Paydown",
+        "relevance": "Establishes post-merger liquidity cushion and interest cover on the 11% Apr-30s.",
+        "conviction_trigger": "Pro forma unrestricted cash >= $100m with clear 12M path to <1.2x net leverage."
+      },
+      {
+        "question": "Provide Q4-26/early-27 ITP export pricing netback vs Tawke domestic sales (~$35/bbl) and Somaliland farm-out commitments.",
+        "focus_area": "KRI Realisations & Capex",
+        "relevance": "Tests standalone Tawke FCF contribution vs $40m+ capex needs.",
+        "conviction_trigger": "Sustained export netbacks >$50/bbl."
+      },
+      {
+        "question": "Confirm timing and probability of residual Senegal/Shell Woodside or Egypt Bapetco earnout receipts.",
+        "focus_area": "Contingent Liquidity",
+        "relevance": "Non-operating receipts could accelerate $125m bridge extinguishment.",
+        "conviction_trigger": "Cash receipt >$30m applied to bridge debt reduction."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-03-18",
+    "period": "FY 2026 Pro-Forma Full Year",
+    "source": "Genel Energy LSE Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: Genel Energy plc (FY24/FY25/H126 + 14-Dec-26 Capricorn Merger)",
+      "source": "Genel Results Releases & Dec-26 RNS",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Genel Energy with FY24/FY25/H126 standalone financials, Dec-14 $436m Capricorn completion structure ($200m NO0013512384 Apr-30 bond + $125m MCB bridge), and KRI+Egypt integration watchpoints."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 1.1,
+      "fcf": 19.6,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "Disclose day-one pro-forma cash, net debt, Egypt EGPC overdue receivables balance, and scheduled paydown path for the $125m MCB acquisition bridge.",
+      "focus_area": "Pro-Forma Leverage & Bridge Paydown",
+      "relevance": "Establishes post-merger liquidity cushion and interest cover on the 11% Apr-30s.",
+      "conviction_trigger": "Pro forma unrestricted cash >= $100m with clear 12M path to <1.2x net leverage."
+    },
+    {
+      "question": "Provide Q4-26/early-27 ITP export pricing netback vs Tawke domestic sales (~$35/bbl) and Somaliland farm-out commitments.",
+      "focus_area": "KRI Realisations & Capex",
+      "relevance": "Tests standalone Tawke FCF contribution vs $40m+ capex needs.",
+      "conviction_trigger": "Sustained export netbacks >$50/bbl."
+    },
+    {
+      "question": "Confirm timing and probability of residual Senegal/Shell Woodside or Egypt Bapetco earnout receipts.",
+      "focus_area": "Contingent Liquidity",
+      "relevance": "Non-operating receipts could accelerate $125m bridge extinguishment.",
+      "conviction_trigger": "Cash receipt >$30m applied to bridge debt reduction."
+    }
+  ]
+}

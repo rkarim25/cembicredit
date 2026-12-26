@@ -16,7 +16,7 @@
     "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sibanye_Stillwater_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Deepened 25-Dec-26 with SEC 20-F XBRL FY24 cash flows (CIK 0001786909) & 23-Dec-26 SENS confirming 100% ($500m) 2028 CB share conversion; quotes await [BBG].",
@@ -231,52 +231,75 @@
   "annotations": [
     {
       "issuer_id": "sibanye",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials",
+      "topic": "23-Dec-26 100% $500m 2028 Convertible Conversion (~399m Shares, -$500m Debt)",
+      "source": "Sibanye-Stillwater SENS (23-Dec-26)",
+      "note": "All $500m of 4.25% Nov-2028 convertible bonds (XS2725834043) elected conversion into 398,946,762 (~399m) ordinary shares ahead of call, slicing gross debt by $500m with $0 cash outflow."
+    },
+    {
+      "issuer_id": "sibanye",
       "sector": "Materials",
       "topic": "SEC 20-F FY24 ZAR Cash Flow Audit Trail",
       "source": "SEC EDGAR Form 20-F XBRL (CIK0001786909)",
-      "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call."
+      "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call.",
+      "issuer_name": "Sibanye-Stillwater"
     },
     {
       "issuer_id": "sibanye",
       "sector": "Metals & Mining",
       "topic": "18-Dec-26 $220m Mimosa Disposal & 21-Dec CB Call",
       "source": "Sibanye-Stillwater SENS / Miningmx (18-Dec-26)",
-      "note": "Agreed $220m cash disposal of 50% Mimosa PGM stake to Implats + Beatrix 4 extension; 21-Dec cash redemption of remaining unconverted $500m 2028 CBs."
+      "note": "Agreed $220m cash disposal of 50% Mimosa PGM stake to Implats + Beatrix 4 extension; 21-Dec cash redemption of remaining unconverted $500m 2028 CBs.",
+      "issuer_name": "Sibanye-Stillwater"
     },
     {
       "issuer_id": "sibanye",
       "section": "News & Catalysts",
       "date": "2026-12-17",
       "source": "Sibanye-Stillwater SENS / IR (16\u201317 Dec-26)",
-      "note": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted $500m 4.25% 2028 CBs (XS2725834043) alongside routine Kwezi shaft avoidance filings."
+      "note": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted $500m 4.25% 2028 CBs (XS2725834043) alongside routine Kwezi shaft avoidance filings.",
+      "topic": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials"
     },
     {
       "issuer_id": "sibanye",
       "section": "Recent News & Credit Catalysts",
       "date": "2026-12-14",
       "source": "Sibanye-Stillwater / EQS / Sharenet (Dec-26)",
-      "note": "Post-11-Dec-26 conversion deadline: $500m 4.25% 2028 convertible bond (XS2725834043) heads to 21-Dec-26 cash redemption for any unconverted balance, finalizing ~50% gross debt reduction toward $1.1bn."
+      "note": "Post-11-Dec-26 conversion deadline: $500m 4.25% 2028 convertible bond (XS2725834043) heads to 21-Dec-26 cash redemption for any unconverted balance, finalizing ~50% gross debt reduction toward $1.1bn.",
+      "topic": "Post-11-Dec-26 conversion deadline",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials"
     },
     {
       "issuer_id": "sibanye",
       "section": "Recent News & Credit Catalysts",
       "date": "2026-12-12",
       "source": "Dec-26 Verified Research / Filings",
-      "note": "11-Dec-26 Convert Deadline Passed: Final conversion deadline expired 11-Dec-26 on $500m 4.25% 2028 convertible bonds (up to ~398.9m shares); unconverted notes set for cash redemption on 21-Dec-26."
+      "note": "11-Dec-26 Convert Deadline Passed: Final conversion deadline expired 11-Dec-26 on $500m 4.25% 2028 convertible bonds (up to ~398.9m shares); unconverted notes set for cash redemption on 21-Dec-26.",
+      "topic": "11-Dec-26 Convert Deadline Passed",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials"
     },
     {
       "issuer_id": "sibanye",
       "sector": "Materials",
       "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
       "source": "Sibanye-Stillwater / OrePulse (Nov-26)",
-      "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m)."
+      "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m).",
+      "issuer_name": "Sibanye-Stillwater"
     },
     {
       "issuer_id": "sibanye",
       "section": "Capital Structure",
       "date": "2026-12-24",
       "source": "Sibanye SENS (23-Dec-26)",
-      "note": "100% ($500m) 2028 CB converted into 398.9m shares on 21-Dec-26 redemption; gross debt cut -$500m with zero cash outflow."
+      "note": "100% ($500m) 2028 CB converted into 398.9m shares on 21-Dec-26 redemption; gross debt cut -$500m with zero cash outflow.",
+      "topic": "100% ($500m) 2028 CB converted into 398",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials"
     }
   ],
   "next_earnings_release": {
@@ -591,6 +614,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": -610.0,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "Ba3 (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

@@ -4,7 +4,7 @@ _Page created 18-Dec-26 from `database/issuers/akropolis.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB+ Stable (S&P) / BB+ Stable (Fitch).
 

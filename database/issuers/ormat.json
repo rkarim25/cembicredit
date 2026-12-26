@@ -1,0 +1,319 @@
+{
+  "metadata": {
+    "id": "ormat",
+    "name": "Ormat Technologies, Inc.",
+    "ticker": "ORA",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "Unrated",
+    "tier": "BB",
+    "benchmark_bond": "ORA 1.50% Ser A ($825m) & 0.00% Ser B ($175m) Convertible Notes due Mar-2031",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ormat_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ormat_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "SEC EDGAR Form 10-K (FY24/FY25 XBRL CIK0001296445) & Form 10-Q Q3/9M 2026 (ora-20260930.htm, 05-Nov-26)",
+    "latest_audited_period": "2025A",
+    "fcf_2024a": -76.8,
+    "net_leverage_2024a": 5.18,
+    "fcf_latest_audited": -284.7,
+    "net_leverage_latest_audited": 5.32,
+    "current_net_leverage": 5.16,
+    "ltm_revenue": 1213.8,
+    "ltm_ebitda": 530.7,
+    "ltm_net_debt": 2738.1,
+    "ltm_fcf": -195.6
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ormat Technologies Inc. SEC Form 10-K FY2024 & FY2025 CompanyFacts XBRL (CIK 0001296445), read 26-Dec-26",
+      "revenue": 879.7,
+      "gross_profit": 272.6,
+      "ebit": 172.5,
+      "da": 262.9,
+      "calculated_ebitda": 435.4,
+      "reported_ebitda": 435.4,
+      "ebitda": 435.4,
+      "ebitda_margin_pct": 49.5,
+      "net_profit": 123.7,
+      "cfo": 410.9,
+      "capex": 487.7,
+      "cash_interest": 102.6,
+      "tax_expense": 26.2,
+      "fcf": -76.8,
+      "cash": 94.4,
+      "gross_debt": 2347.7,
+      "net_debt": 2253.3,
+      "net_leverage": 5.18,
+      "interest_coverage": 4.24,
+      "equity": 2550.9,
+      "observations": {
+        "notes": "SEC Form 10-K XBRL FY24: Rev $879.7m, GP $272.6m, EBIT $172.5m + D&A $262.9m = Calc EBITDA $435.4m; CFO $410.9m vs heavy geothermal/storage build capex $487.7m (FCF -$76.8m). Cash unrestricted $94.4m ($205.8m incl restricted cash); LT debt $2,344.7m + fin lease $2.9m = $2,347.7m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ormat Technologies Inc. SEC Form 10-K FY2025 & Form 10-Q comparative BS (CIK 0001296445), read 26-Dec-26",
+      "revenue": 989.5,
+      "gross_profit": 272.7,
+      "ebit": 169.2,
+      "da": 292.1,
+      "calculated_ebitda": 461.3,
+      "reported_ebitda": 461.3,
+      "ebitda": 461.3,
+      "ebitda_margin_pct": 46.6,
+      "net_profit": 123.9,
+      "cfo": 335.1,
+      "capex": 619.8,
+      "cash_interest": 111.7,
+      "tax_expense": 9.8,
+      "fcf": -284.7,
+      "cash": 147.4,
+      "gross_debt": 2601.3,
+      "net_debt": 2453.9,
+      "net_leverage": 5.32,
+      "interest_coverage": 4.13,
+      "observations": {
+        "notes": "SEC Form 10-K FY25: Rev $989.5m (+12.5% YoY), Calc EBITDA $461.3m, CFO $335.1m vs $619.8m capex (FCF -$284.7m funded by project debt & tax equity). Cash $147.4m ($280.9m incl restricted); Gross debt $2,601.3m ($80m RCF + $100m CP + $79.9m curr non-rec + $214.2m curr full-rec + $645.8m LT non-rec + $1,009.1m LT full-rec + $472.3m 2027 converts)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Ormat Technologies Inc. SEC Form 10-Q Q3/9M 2026 (ora-20260930.htm, filed 05-Nov-26), read 26-Dec-26",
+      "revenue": 937.8,
+      "gross_profit": 266.4,
+      "ebit": 159.7,
+      "da": 238.4,
+      "calculated_ebitda": 398.1,
+      "reported_ebitda": 398.1,
+      "ebitda": 398.1,
+      "ebitda_margin_pct": 42.5,
+      "net_profit": 103.1,
+      "cfo": 228.9,
+      "capex": 424.5,
+      "cash_interest": null,
+      "tax_expense": null,
+      "fcf": -195.6,
+      "cash": 348.0,
+      "gross_debt": 3086.1,
+      "net_debt": 2738.1,
+      "observations": {
+        "notes": "9M26 10-Q: Rev surged +31.4% YoY to $937.8m (Product $285.6m +86%, Storage $137.6m +162%, Electricity $514.5m), Calc EBITDA $398.1m, PAT $103.1m, CFO $228.9m, Capex $424.5m (FCF -$195.6m ex $51.9m tax monetization inflows). Unrestricted cash jumped to $348.0m ($512.1m incl restricted) post $1.0bn Mar-2031 convertibles ($310.9m 2027 convert prepaid; $361.0m residual due current)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "USD 825m 1.50% Series A & USD 175m 0.00% Series B Convertible Notes due Mar-2031",
+      "instrument_type": "Senior Unsecured Convertible Notes",
+      "currency": "USD",
+      "amount_issued_usd_m": 1000.0,
+      "amount_outstanding_usd_m": 807.4,
+      "coupon": "1.50% Ser A / 0.00% Ser B",
+      "maturity_date": "2031-03-15",
+      "seniority": "Full-Recourse Parent Senior Unsecured",
+      "governing_law": "NY Law",
+      "observation": "Issued during 9M26 ($976.1m net proceeds) to term out 2027 converts & fund storage/geothermal capex; carrying value $807.4m LT at 30-Sep-26 (excl. bifurcated equity/conversion accounting) plus $361.0m residual 2027 converts current."
+    },
+    {
+      "tranche_name": "Full-Recourse Senior Bank Loans, Institutional Notes (Migdal/Hapoalim/Mizrahi/Discount) & CP",
+      "instrument_type": "Full-Recourse Senior Debt & Commercial Paper",
+      "currency": "USD",
+      "amount_issued_usd_m": 1156.6,
+      "amount_outstanding_usd_m": 1156.6,
+      "coupon": "4.0% - 6.5% Fixed / Variable (88.3% LT Debt Fixed)",
+      "maturity_date": "2026-2035",
+      "seniority": "Full-Recourse Corporate Debt",
+      "governing_law": "Israeli / US Law",
+      "observation": "$100.0m commercial paper + $215.4m current full-recourse + $841.2m LT full-recourse at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Limited & Non-Recourse Project Finance Debt (OFC2, DAC1, Olkaria III, Ormat Geothermal 6.14% 2036)",
+      "instrument_type": "Ring-Fenced Project Senior Secured Notes & DFC/DOE Loans",
+      "currency": "USD",
+      "amount_issued_usd_m": 761.1,
+      "amount_outstanding_usd_m": 761.1,
+      "coupon": "4.5% - 6.14% Fixed (incl. Jun-26 $75m PGIM 6.14% due 2036)",
+      "maturity_date": "2027-2036",
+      "seniority": "Ring-Fenced Project Subsidiary Secured",
+      "governing_law": "US / Kenya Project Law",
+      "observation": "$92.9m current + $668.2m non-current limited/non-recourse carrying debt at 30-Sep-26; includes Jun-26 $75m 6.14% PGIM senior secured notes. Plus $361.0m residual 2027 converts maturing next 12M."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 68.1,
+    "2027": 538.0,
+    "2028": 373.8,
+    "2029": 353.4,
+    "2030_plus": 2316.0,
+    "total_outstanding_usd_m": 3649.3,
+    "source": "Ormat 9M26 10-Q Note (Contractual obligations incl. debt, leases & financing liabilities totaling $3,649.3m: Q4'26 $68.1m, 2027 $538.0m incl. $361m residual converts, 2028 $373.8m, 2029 $353.4m, 2030 $246.5m, 2031+ $2,069.5m)."
+  },
+  "covenant_analysis": {
+    "project_distribution_tests": "OFC2 Senior Secured Notes historical noncompliance cured in Q3-26; DAC 1 Senior Secured Notes failed dividend distribution test at 30-Sep-26 restricting $0.5m of subsidiary cash (no parent restriction).",
+    "interest_rate_protection": "88.3% of consolidated long-term debt fixed-rate at 30-Sep-26.",
+    "data_quality": "Filings-Backed (SEC Form 10-K FY24/FY25 + Form 10-Q 9M26)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Unrestricted Cash ($348.0m), Restricted Cash ($164.1m) & Bank Credit Lines",
+    "total_committed_capacity_usd_m": 512.1,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 348.0,
+    "source": "Ormat 9M26 10-Q Balance Sheet & Cash Flow ($348.0m unrestricted cash after $976.1m Mar-2031 convert proceeds & $310.9m 2027 convert prepayment)."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Balance Sheet Pre-Funding & Product/Storage Scale-Up",
+      "previous_target": "Fund $600m/yr geothermal & BESS capex without liquidity strain",
+      "management_target": "9M26 revenue +31.4% YoY to $937.8m (Energy Storage +162%, Product +86%); issued $1.0bn 1.50%/0.00% Mar-2031 converts pre-funding $348m unrestricted cash and cutting 2027 convert overhang by $310.9m.",
+      "tracking_status": "AHEAD",
+      "forecasting_impact": "Watch gross leverage (~5.2x net / ~5.8x gross) vs ITC/PTC tax equity monetization cash inflows ($51.9m in 9M26)."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ormat",
+      "issuer_name": "Ormat Technologies, Inc.",
+      "sector": "Utilities",
+      "topic": "$1.0bn Mar-2031 Low-Coupon Convertible Financing & Cash Cushion",
+      "source": "Ormat 9M26 Form 10-Q (05-Nov-26)",
+      "note": "In 9M26 Ormat raised $976.1m net from $825m 1.50% Series A & $175m 0.00% Series B Convertible Notes due Mar-2031, prepaid $310.9m of 2027 converts (leaving $361.0m due 2027), and lifted unrestricted cash from $147.4m to $348.0m ($512.1m incl restricted)."
+    },
+    {
+      "issuer_id": "ormat",
+      "issuer_name": "Ormat Technologies, Inc.",
+      "sector": "Utilities",
+      "topic": "Growth Capex & ITC Tax-Equity Cash Flow Mechanics",
+      "source": "Ormat 10-K & 9M26 10-Q",
+      "note": "Strict FCF (CFO less capex) is structurally negative (-$76.8m FY24, -$284.7m FY25, -$195.6m 9M26) because Ormat invests $425-$620m/yr into US geothermal/BESS assets that monetize Federal tax credits via Financing CFs (+$51.9m in 9M26; +$109.8m in 9M25) rather than CFO."
+    },
+    {
+      "issuer_id": "ormat",
+      "issuer_name": "Ormat Technologies, Inc.",
+      "sector": "Utilities",
+      "topic": "Israeli / US Dual Debt & Non-Recourse Ring-Fencing (88.3% Fixed)",
+      "source": "Ormat 9M26 Form 10-Q Note",
+      "note": "Of $3,086.1m total carrying debt at 30-Sep-26, $761.1m is ring-fenced non-recourse project debt (incl. Jun-26 $75m PGIM 6.14% 2036 notes; OFC2 covenant cured Q3-26, DAC1 lockup trivial at $0.5m), leaving ~$2.32bn full-recourse parent debt supported by long-term PPAs & Israel/US industrial backlog."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Neutral / High-Capex Geothermal & Storage Compounder (BB Equivalent, Unrated)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ormat Technologies (Israel-founded / NYSE: ORA, dual-listed in Tel Aviv with institutional Israeli bank/bond & US convert curves) is scaling rapidly: 9M26 revenue rose +31.4% YoY to $937.8m on surging Energy Storage (+162%) and Product EPC (+86%). Issuing $1.0bn of 0.00%/1.50% Mar-2031 convertibles lifted unrestricted cash to $348.0m and insulated funding against 88.3% fixed-rate debt, balancing elevated net leverage (~5.2x-5.3x) and -$195.6m 9M26 pre-tax-equity FCF."
+    },
+    "positives": [
+      "9M26 revenue +31.4% YoY to $937.8m ($398.1m 9M26 EBITDA), proving high-margin electricity (Olkaria/US PPAs) plus surging storage/EPC earnings.",
+      "Proactive $1.0bn 1.50%/0.00% Mar-2031 convertible bond issuance expanded unrestricted cash to $348.0m and locked in ultra-low cash coupons (88.3% LT debt fixed).",
+      "~$761m (25% of gross debt) sits in ring-fenced non-recourse project finance vehicles backed by long-dated utility PPAs."
+    ],
+    "negatives": [
+      "Structurally elevated net leverage (5.32x FY25; ~5.16x LTM 9M26) due to multi-year $485-620m annual growth capex cycle.",
+      "Negative post-capex FCF (-$284.7m FY25, -$195.6m 9M26) requires continuous project debt & tax-equity monetization flows.",
+      "$538.0m contractual debt/convert maturities in 2027 (incl. $361.0m remaining 2027 convertible notes) remain funded primarily from current $348m cash & liquidity lines."
+    ],
+    "background": {
+      "business_overview": "Vertically integrated global geothermal, recovered energy, and battery energy storage systems (BESS) operator & turbine manufacturer with manufacturing/engineering anchored in Yavne, Israel and US headquarters in Reno, NV.",
+      "asset_perimeter": "Ormat Technologies, Inc. (NYSE/TASE: ORA); operates ~1.5+ GW electricity & storage fleet across US, Kenya (Olkaria III), Indonesia, Honduras, Guatemala, Guadeloupe.",
+      "ownership_governance": "US-incorporated / Israel-anchored dual-listed utility; Orix Corp and institutional equity base."
+    },
+    "recent_drivers": [
+      "05-Nov-26 Form 10-Q (9M26): Revenue $937.8m (+31.4% YoY), GP $266.4m, EBIT $159.7m, Calc EBITDA $398.1m, CFO $228.9m, Capex $424.5m, unrestricted cash $348.0m, gross debt $3,086.1m.",
+      "Mar-2026 & Q3 Refinancing: Issued $825m 1.50% Ser A & $175m 0.00% Ser B Convertibles due Mar-2031; prepaid $310.9m 2027 converts; issued Jun-26 $75m 6.14% PGIM geothermal project notes due 2036."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Form 10-K & 2027 Capex / Storage EBITDA Guidance",
+        "impact": "Confirms full-year 2026 tax-equity proceeds, net leverage trajectory, and refinancing plan for remaining $361m 2027 convertibles."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline funding plan for the $361.0m remaining 2027 convertible notes (cash vs Israeli shekel/USD bank lines vs equity/cash net share settlement).",
+        "focus_area": "2027 Maturity Management",
+        "relevance": "Tests whether 2027 maturity consumes current $348m cash cushion.",
+        "conviction_trigger": "Full 2027 refinancing/settlement preserving >=$150m unrestricted cash."
+      },
+      {
+        "question": "Quantify full-year 2026 & 2027 expected tax-equity monetization proceeds (ITC/PTC) offsetting the ~$500-600m annual BESS/geothermal capex run-rate.",
+        "focus_area": "True Economic FCF",
+        "relevance": "Bridges -$200m+ statutory FCF toward cash-funded leverage stabilization.",
+        "conviction_trigger": "Tax equity + CFO covering >=75% of growth capex."
+      },
+      {
+        "question": "Provide Olkaria III (Kenya) PPA payment timeliness and Kenya Power DFC/DEG loan DSCR status.",
+        "focus_area": "EM Exposure",
+        "relevance": "Key EM operating asset backing ~$1B non-recourse/DFC commitments.",
+        "conviction_trigger": "Current Kenyan receivables with zero DFC covenant waivers needed."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-02-26",
+    "period": "FY 2026 Form 10-K",
+    "source": "SEC Filing Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: Ormat Technologies, Inc. (SEC 10-K FY24/FY25 & 10-Q 9M26)",
+      "source": "SEC EDGAR Form 10-K & Form 10-Q",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Ormat Technologies with full SEC XBRL FY24/FY25 & 9M26 10-Q financials, $1.0bn Mar-2031 convertibles, non-recourse project debt split, and tax-equity FCF waterfall."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.18,
+      "ebitda": 435.4,
+      "fcf": -76.8,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "Outline funding plan for the $361.0m remaining 2027 convertible notes (cash vs Israeli shekel/USD bank lines vs equity/cash net share settlement).",
+      "focus_area": "2027 Maturity Management",
+      "relevance": "Tests whether 2027 maturity consumes current $348m cash cushion.",
+      "conviction_trigger": "Full 2027 refinancing/settlement preserving >=$150m unrestricted cash."
+    },
+    {
+      "question": "Quantify full-year 2026 & 2027 expected tax-equity monetization proceeds (ITC/PTC) offsetting the ~$500-600m annual BESS/geothermal capex run-rate.",
+      "focus_area": "True Economic FCF",
+      "relevance": "Bridges -$200m+ statutory FCF toward cash-funded leverage stabilization.",
+      "conviction_trigger": "Tax equity + CFO covering >=75% of growth capex."
+    },
+    {
+      "question": "Provide Olkaria III (Kenya) PPA payment timeliness and Kenya Power DFC/DEG loan DSCR status.",
+      "focus_area": "EM Exposure",
+      "relevance": "Key EM operating asset backing ~$1B non-recourse/DFC commitments.",
+      "conviction_trigger": "Current Kenyan receivables with zero DFC covenant waivers needed."
+    }
+  ]
+}

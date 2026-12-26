@@ -4,24 +4,24 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 12.8 % | Sep-26 | CAPMAS via Arab Finance (press) |
-| Policy rate | 20 % | 17-Dec-26 (overnight deposit 20.00%, lending 21.00%, main op/discount 20.50% hold) | Central Bank of Egypt MPC (17-Dec-26) |
-| Real policy rate | 7.2 % | derived |  |
-| Gross reserves | 54.43 USD bn | Aug-26 | IMF International Liquidity |
+| CPI y/y | 14.3 % | Nov-26 | Urban headline CPI, Daily News Egypt, 19-Dec-26 |
+| Policy rate | 20 % | Overnight deposit rate, held 17-Dec-26 | CBE MPC via Daily News Egypt, 19-Dec-26 |
+| Real policy rate | 5.7 % | derived |  |
+| Gross reserves | 54.58 USD bn | Oct-26 | IMF International Liquidity |
 | Reserves, 12m change | 14.8 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 17.22 USD bn | 2026-05 | IMF reserve template |
-| Import cover | 7.5 months | Sep-26 (reported as over 7.5 months) | Central Bank of Egypt (07-Oct-26) |
+| Import cover | 7.5 months | Sep-26 (reported as over 7.5 months) | Central Bank of Egypt |
 | Current account, last 4Q | -22.46 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
-| Current account | -4.2 % GDP | 2026E | IMF WEO |
+| Current account | -5.1 % GDP | FY25/26 | IMF release on final reviews (Fintech Gate reprint) |
 | Terms of trade, 12m change | -0.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
-| Government debt | 81.8 % GDP | Jun-26 | Moody's via press (Daba Finance) |
-| Fiscal balance | -12.1 % GDP | 2026E | IMF WEO (overall deficit; S&P overall deficit 5.8%, perimete |
-| Primary balance | 4.9 % GDP | FY25/26 | Moody's and S&P via press (MoF budgeted 4.0%) |
-| Real GDP growth | 4.7 % | FY26/27F | Fitch via Egypt Today (press) |
+| Government debt | 81.8 % GDP | Jun-26 | Moody's via Arab News, 18-Oct-26 |
+| Fiscal balance | -12.1 % GDP | 2026E | IMF WEO, overall balance (S&P reports a 5.8% deficit; perime |
+| Primary balance | 4.9 % GDP | FY25/26 | Moody's via Daba Finance, 16-Oct-26 |
+| Real GDP growth | 4.2 % | 2026E | IMF WEO |
 | Nominal GDP | 429.6 USD bn | 2026E | IMF WEO |
 
 Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, predetermined_drains_usd_bn, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.

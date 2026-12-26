@@ -16,7 +16,7 @@
     "model_file": "Aldar_Properties_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aldar_Properties_Credit_Model.xlsx",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "fcf_2024a": -185.4,
     "net_leverage_2024a": 0.51,
@@ -101,10 +101,27 @@
   "annotations": [
     {
       "issuer_id": "aldar",
+      "issuer_name": "Aldar Properties",
+      "sector": "Real Estate",
+      "topic": "AED 71.6bn Revenue Backlog & AED 11.4bn 9M26 Cash Collections",
+      "source": "Aldar 9M26 ADX Release",
+      "note": "9M26 collections reached AED 11.4bn (Q3 AED 3.9bn), backing AED 71.6bn development backlog (UAE AED 59.3bn / 89% sold; Egypt SODIC AED 9.5bn; UK London Square AED 2.8bn) with 12.1% effective tax rate."
+    },
+    {
+      "issuer_id": "aldar",
+      "issuer_name": "Aldar Properties",
+      "sector": "Real Estate",
+      "topic": "Q1-Q2 2026 Capital Buffer: $2bn Hybrids & AED 5bn Sustainability RCF",
+      "source": "Aldar 9M26 ADX Release",
+      "note": "Issued $2.0bn hybrid capital in Q1-26 alongside an AED 5.0bn sustainability-linked RCF in Q2-26, expanding group liquidity to AED 38.2bn (AED 18.3bn free cash + AED 19.9bn undrawn facilities)."
+    },
+    {
+      "issuer_id": "aldar",
       "sector": "Real Estate",
       "topic": "9M26 Backlog AED 71.6bn & Liquidity AED 38.2bn",
       "source": "Aldar ADX (Nov-26)",
-      "note": "9M26 rev AED 26.2bn, NPAT AED 7.1bn (+19%), backlog AED 71.6bn, free cash AED 18.3bn + AED 19.9bn undrawn facilities."
+      "note": "9M26 rev AED 26.2bn, NPAT AED 7.1bn (+19%), backlog AED 71.6bn, free cash AED 18.3bn + AED 19.9bn undrawn facilities.",
+      "issuer_name": "Aldar Properties"
     },
     {
       "issuer_id": "aldar",
@@ -135,7 +152,8 @@
       "sector": "Real Estate",
       "topic": "9M26 AED 38.2bn Liquidity",
       "source": "Aldar Q3/9M 2026 Release",
-      "note": "9M26 rev AED 26.2bn (+11%), Group EBITDA AED 9.4bn (+20%), NPAT AED 7.1bn (+19%), Liquidity AED 38.2bn, Backlog AED 71.6bn."
+      "note": "9M26 rev AED 26.2bn (+11%), Group EBITDA AED 9.4bn (+20%), NPAT AED 7.1bn (+19%), Liquidity AED 38.2bn, Backlog AED 71.6bn.",
+      "issuer_name": "Aldar Properties"
     }
   ],
   "earnings_presentation_intelligence": {
@@ -1318,6 +1336,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BBB- / Baa2",
+      "price": 100.1,
+      "ytm": 5.25,
+      "spread_bp": 105,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1430,6 +1461,7 @@
       "ownership_governance": "Backed by Mubadala (~25%) & Alpha Dhabi; ADX-listed (ALDAR)."
     },
     "recent_drivers": [
+      "26-Dec-26 Depth Enrichment: Verified $2bn Q1 hybrids, AED 5bn Q2 sustainability RCF, AED 11.4bn 9M cash collections, 12.1% ETR, and AED 71.6bn multi-year backlog.",
       "9M26 (ADX): Rev AED 26.2bn (+11%), NPAT AED 7.1bn (+19%), development backlog AED 71.6bn, liquidity AED 38.2bn (AED 18.3bn cash).",
       "Q3/9M 2026 Results: 9M rev AED 26.2bn (+11% YoY), 9M EBITDA AED 9.4bn (+20% YoY), 9M NPAT AED 7.1bn (+19% YoY), Q3 NP AED 1.91bn (+25%), Liquidity AED 38.2bn, Backlog AED 71.6bn.",
       "9M26 revenue AED 26.2bn (+11% YoY, $7.1bn); Group EBITDA AED 9.4bn (+20% YoY, $2.56bn; 35.9% margin); NPAT AED 7.1bn (+19% YoY); Aldar Investment Adj. EBITDA AED 2.8bn (+21% YoY)."
@@ -1446,7 +1478,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Aldar Properties."
       }
     ],
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-26",
     "management_questions": [
       {
         "question": "Detail 2027 capex/land acquisition commitments vs AED 18.3bn free cash and recurring investment-property EBITDA target.",

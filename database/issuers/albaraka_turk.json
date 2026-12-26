@@ -7,7 +7,7 @@
     "region": "Turkey",
     "sector": "Banks",
     "type": "bank",
-    "rating": "B+ Stable (Fitch Jan-26) / BB (IIRA)",
+    "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
     "tier": "B",
     "benchmark_bond": "Albaraka Turk Participation Banking / Sukuk Curve",
     "price": null,
@@ -16,7 +16,7 @@
     "model_file": "Albaraka_Turk_Credit_Model.xlsx",
     "notion_id": "42e1d0ad-68c6-81f1-b39a-fd0e4009c584",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Albaraka_Turk_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-26",
     "model_type": "Bank Credit Model (6-Tab Basel III)",
     "financials_currency": "TRY",
     "provenance": "Albaraka Turk FY24/FY25 Audited & 9M 2026 BRSA KAP Filings + Fitch Jan-26, read 06-Dec-26; quotes await [BBG]"
@@ -108,7 +108,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Neutral / High-Beta Turkish Participation Bank",
       "target_price": null,
@@ -134,6 +134,7 @@
       "ownership_governance": "Albaraka Group B.S.C. (~45%) and Islamic Development Bank (~7.8%) are core strategic shareholders."
     },
     "recent_drivers": [
+      "24-Dec-26 Fitch Affirmation ('B+' Stable): Fitch affirmed LT IDR at B+ Stable (VR b, GSR b-), highlighting 17.6% 9M26 CAR post-Tier 2 call and +41% YTD deposit expansion to TRY 392bn.",
       "10-Dec-26 TCMB Hold at 36.0%: TCMB MPC held the 1-week repo policy rate unchanged at 36.0% (o/n lending 39.0%, borrowing 34.5%), balancing decelerating underlying inflation and softer domestic demand against geopolitical risks.",
       "9M26 Results: Assets TRY 589bn, deposits TRY 392bn (+41% YTD), PAT TRY 5.8bn, CAR 17.6%, NPL 2.2%.",
       "Jan-26 Rating Action: Fitch upgraded LT FC/LC IDRs to 'B+' Stable.",
@@ -173,6 +174,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "24-Dec-26: Fitch Affirms Albaraka Turk at 'B+' Stable (VR b / GSR b-)",
+      "source": "Fitch Ratings (24-Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Affirmed B+ Stable IDR on improved Turkish FX reserves, +41% deposit growth, and 17.6% CAR."
+    },
     {
       "date": "2026-12-06",
       "title": "Initial Coverage: 9M26 BRSA Financials & Fitch B+ Stable Upgrade",
@@ -389,11 +397,50 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-02-19",
     "period": "FY 2026 Audited",
     "source": "Albaraka T\u00fcrk KAP Cycle"
-  }
+  },
+  "annotations": [
+    {
+      "issuer_id": "albaraka_turk",
+      "issuer_name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+      "sector": "Banks",
+      "topic": "TCMB 36.0% Policy Hold & Turkish SME Credit Cost Trajectory",
+      "source": "TCMB / Albaraka KAP",
+      "note": "NPL ratio ticked up from 1.70% (FY25) to 2.20% (9M26) amid tight 36.0% TCMB policy rates, though Stage 3 exposure remains below Turkish peer averages."
+    },
+    {
+      "issuer_id": "albaraka_turk",
+      "issuer_name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+      "sector": "Banks",
+      "topic": "9M26 BRSA Balance Sheet & Deposit Growth (+41% YTD to TRY 392bn)",
+      "source": "Albaraka Turk KAP (Nov-26)",
+      "note": "9M26 assets reached TRY 589bn with funds collected surging +41% YTD to TRY 392bn; post-Nov-25 $250m Tier 2 sukuk redemption CAR held at 17.6%."
+    },
+    {
+      "issuer_id": "albaraka_turk",
+      "issuer_name": "Albaraka T\u00fcrk Kat\u0131l\u0131m Bankas\u0131 A.\u015e.",
+      "sector": "Banks",
+      "topic": "24-Dec-26 Fitch Affirms Long-Term IDR at 'B+' Stable (VR b, GSR b-)",
+      "source": "Fitch Ratings (24-Dec-26)",
+      "note": "Fitch affirmed Albaraka Turk's LT FC/LC IDRs at 'B+' with Stable Outlook (Viability Rating 'b', Government Support Rating 'b-'), citing resilient profit-share profitability, 17.6% CAR post-Nov-25 Tier 2 call, and Turkey macro normalization balancing 2.2% SME NPLs."
+    }
+  ]
 }

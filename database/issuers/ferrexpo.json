@@ -16,7 +16,7 @@
     "model_file": "Ferrexpo_Credit_Model.xlsx",
     "notion_id": "4411d0ad-68c6-81f8-8dc8-dfed1a1c9f9a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ferrexpo_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Built 25-Dec-26 from Ferrexpo plc Audited FY24-FY25 Annual Results & MHA-Reviewed H1 2026 Interim Results PDFs + Q3-26 Production Report (USD m); quotes await [BBG].",
@@ -168,7 +168,7 @@
     "thesis": "Useful Ukraine iron-ore benchmark peer to Metinvest with zero financial debt ($9.0m leases vs $30.4m Jun-26 cash + $100m Sep-26 equity raise), though operational cash flow is severely impaired by wartime power strikes and $82.7m withheld Ukrainian VAT refunds."
   },
   "credit_view": {
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Neutral / Debt-Free Ukraine Iron Ore Peer to Metinvest (Liquidity Bridged by $100m Sep-26 Equity Raise)",
       "target_price": null,
@@ -193,6 +193,7 @@
       "ownership_governance": "LSE-listed (FXPO); Executive Chair Lucio Genovese; Kostyantin Zhevago (~49.3% beneficial stake subject to Ukrainian sanctions/litigation); audited by MHA."
     },
     "recent_drivers": [
+      "01\u201325 Dec 26 Supreme Court FPM Ruling & UAH 676.5m Re-Audit: Ukrainian Supreme Court issued adverse ruling impacting FPM alongside a ~UAH 676.5m (~$16m) re-audit dispute; H126 ended debt-free ex-$9m leases before Sep-26 $100m equity raise.",
       "H1-26 Interim Results (24-Sep-26): Rev $196.4m (-57% YoY), Underlying EBITDA -$4.0m, OCF -$24.0m, Capex $9.8m, Net Cash $21.4m ($30.4m cash vs $9.0m leases); recovered $2.97m frozen Swiss bank cash in Aug-26.",
       "Sep-26 $100m Equity Raise & Listing Resumption: Completed $100m equity financing post-H126 to shore up liquidity and resume normal LSE trading.",
       "Q3/Q4-26 Ukraine Power Grid Pressures: Continued Russian energy infrastructure strikes (matching DTEK/Naftogaz/Metinvest Dec-26 updates) constrain pelletizing utilization."
@@ -218,7 +219,7 @@
       {
         "question": "Update on unfreezing the $82.7m overdue Ukrainian VAT refunds and timing of any cash repayments.",
         "focus_area": "Working Capital",
-        "relevance": "VAT withholding drove nearly all FY25–H126 OCF deterioration."
+        "relevance": "VAT withholding drove nearly all FY25\u2013H126 OCF deterioration."
       },
       {
         "question": "Assess Black Sea vs. Western European rail export freight costs relative to Metinvest iron ore logistics.",
@@ -245,8 +246,15 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-26",
+      "title": "Dec-26 Legal Update: Supreme Court FPM Ruling & UAH 676.5m Re-Audit",
+      "source": "LSE RNS / Court Updates (Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Supreme Court upheld adverse ruling involving FPM plus UAH 676.5m (~$16m) re-audit challenge; company stays net-cash funded post Sep-26 $100m equity raise."
+    },
+    {
       "date": "2026-12-25",
-      "title": "Initiation — Ferrexpo plc (FXPO)",
+      "title": "Initiation \u2014 Ferrexpo plc (FXPO)",
       "source": "Ferrexpo Audited FY25 & Reviewed H1-26 Results PDFs (USD m)",
       "status": "Active",
       "summary": "Initiated USD Ukraine mining peer model: FY25 rev $787.3m, EBITDA $27.6m, OCF $3.4m, Capex $49.1m, Net Cash $47.4m; H1-26 rev $196.4m, EBITDA -$4.0m, OCF -$24.0m, Net Cash $21.4m + Sep-26 $100m equity raise."
@@ -255,10 +263,37 @@
   "annotations": [
     {
       "issuer_id": "ferrexpo",
+      "issuer_name": "Ferrexpo plc",
+      "sector": "Materials",
+      "topic": "FPM Asset Freeze & Domestic Ukrainian Litigation Overhang",
+      "source": "Ferrexpo Filings (2026)",
+      "note": "Ukrainian judicial proceedings over 49.5% FPM share seizure and historic shareholder claims continue to weigh on corporate governance and domestic bank/supplier flexibility."
+    },
+    {
+      "issuer_id": "ferrexpo",
+      "issuer_name": "Ferrexpo plc",
+      "sector": "Materials",
+      "topic": "Sep-26 $100m Equity Raise & $2.97m Swiss Frozen Cash Recovery",
+      "source": "Ferrexpo H126 Interim Results (24-Sep-26)",
+      "note": "Zero funded financial debt (only $9.0m IFRS 16 leases vs $30.4m H126 cash prior to $100m Sep-26 equity issue); wartime Black Sea export & VAT refund blockage drove -$4.0m H126 EBITDA."
+    },
+    {
+      "issuer_id": "ferrexpo",
+      "issuer_name": "Ferrexpo plc",
+      "sector": "Materials",
+      "topic": "01\u201325 Dec 26: Ukraine Supreme Court FPM Ruling & UAH 676.5m Re-Audit Dispute",
+      "source": "Ferrexpo LSE RNS / Ukrainian Court Filings (Dec-26)",
+      "note": "Ukraine's Supreme Court upheld an adverse legal ruling affecting Ferrexpo Poltava Mining (FPM) alongside a ~UAH 676.5m (~$16m) tax/royalty re-audit assessment, adding judicial overhang despite the post-H126 $100m equity raise."
+    },
+    {
+      "issuer_id": "ferrexpo",
       "section": "Financials & Ukraine Peer Read-Across",
       "date": "2026-12-25",
       "source": "Ferrexpo FY25 & H1-26 LSE Filings",
-      "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT."
+      "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT.",
+      "topic": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30",
+      "issuer_name": "Ferrexpo plc",
+      "sector": "Materials"
     }
   ],
   "market_history": [
@@ -266,6 +301,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.45,
+      "ebitda": 69.3,
+      "fcf": -9.8,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
       "price": null,
       "ytm": null,

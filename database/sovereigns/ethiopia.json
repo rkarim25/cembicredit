@@ -660,7 +660,7 @@
     "ctot_12m_pct": -0.9,
     "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
   },
-  "asof": "21-Dec-26",
+  "asof": "26-Dec-26",
   "series_monthly": {
     "fx_per_usd": {
       "2015-01": 20.139585,
@@ -2157,9 +2157,9 @@
   },
   "politics": {
     "next_election": null,
-    "note": "Fano militias in Amhara and the OLA in Oromia disrupt transport, agriculture and local tax collection; federal authorities hold the main administrative hubs and arterial highways",
-    "source": "UN OCHA, Oct-26",
-    "asof": "Oct-26"
+    "note": "24–25 Dec 26 Sudan Border Flare-Up: RSF issued statement on Ethiopian border security amid heavy fighting in eastern Sudan's Gedaref state; Gallabat–Metemma border crossing closed, elevating regional spillover & cross-border trade/FX risks alongside post-21-Dec-26 IMF ECF/RSF staff agreement ($804m combined Jan-27 Board target).",
+    "source": "Sudan Tribune / Reuters / IMF (21-25 Dec 26)",
+    "asof": "25-Dec-26"
   },
   "run": "2026-10-08_1715_ethiopia-sovereign-credit",
   "series_quarterly": {

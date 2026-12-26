@@ -177,7 +177,7 @@
     "negatives": [
       "Proportionate vs. consolidated debt divergence: Proportionate net debt sits at $1,167m (1.2x) vs $306m consolidated due to Sorfert undistributed cash/dividends and $518m accrued Algerian gas costs.",
       "Egypt & Algeria jurisdiction/FX exposure: Significant production assets sit in Egypt and Algeria (subject to gas curtailment risks, local dividend repatriation timing, and tax settlements).",
-      "Nitrogen commodity cyclicality & growth capex: Urea/ammonia prices are cyclical, and TA'ZIZ clean ammonia / Egypt green hydrogen capex will ramp over 2027–2028."
+      "Nitrogen commodity cyclicality & growth capex: Urea/ammonia prices are cyclical, and TA'ZIZ clean ammonia / Egypt green hydrogen capex will ramp over 2027\u20132028."
     ],
     "background": {
       "business_overview": "World's largest seaborne exporter of urea and merchant ammonia (6.6 Mtpa sellable nitrogen capacity across 4 plants in UAE, Egypt, and Algeria).",
@@ -238,7 +238,7 @@
   "historical_notes": [
     {
       "date": "2026-12-25",
-      "title": "Initiation — Fertiglobe plc (FERTIGLB)",
+      "title": "Initiation \u2014 Fertiglobe plc (FERTIGLB)",
       "source": "Fertiglobe FY25 AR & Q3/9M 2026 ADX Filings (USD m)",
       "status": "Active",
       "summary": "Initiated USD IG corporate model: FY25 rev $2,827.4m, Adj. EBITDA $1,020m, OCF $734m, Net Debt $1,005.5m; 9M26 rev $2,905m (+44%), Adj. EBITDA $944.4m, OCF $985.9m, FCF $887m, Cons. Net Debt $306m (0.2x)."
@@ -258,6 +258,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.62,
+      "ebitda": 648.0,
+      "fcf": 249.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Tupras_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81f7-91db-f79841d25390",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tupras_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "fcf_2024a": -179.5,
     "net_leverage_2024a": 0.75,
@@ -53,7 +53,7 @@
       "net_debt": -165400.0,
       "net_leverage": 0.0,
       "observations": {
-        "notes": "9M26 IAS 29: rev TRY 1,174.1bn, GP TRY 182.7bn, EBIT TRY 144.1bn, EBITDA TRY 166.9bn (14.2% margin), parent NI TRY 121.3bn (total TRY 122.1bn), capex $531.5m, net cash TRY 165.4bn."
+        "notes": "9M26 IAS 29: rev TRY 1,174.1bn, GP TRY 182.7bn, EBIT TRY 144.1bn, EBITDA TRY 166.9bn (14.2% margin), parent NI TRY 121.3bn (total TRY 122.1bn), capex $531.5m, net cash TRY 165.4bn. | Implied financial liabilities ~TRY 90.1bn vs TRY 255.5bn cash -> Net Cash TRY 165.4bn; 9M26 capex $531.5m (FY26 guidance $700m); TRY 33bn 2026 cash dividend completed 02-Oct-26. | Implied financial liabilities ~TRY 90.1bn vs TRY 255.5bn cash -> Net Cash TRY 165.4bn; 9M26 capex $531.5m (FY26 guidance $700m); TRY 33bn 2026 cash dividend completed 02-Oct-26."
       },
       "gross_profit": 182666.0,
       "ebit": 144137.0,
@@ -64,7 +64,8 @@
       "assets": 972083.0,
       "equity": 530826.0,
       "cash": 255500.0,
-      "da": 22769.0
+      "da": 22769.0,
+      "gross_debt": 90100.0
     }
   ],
   "supplementary_data": {
@@ -97,17 +98,29 @@
   "annotations": [
     {
       "issuer_id": "tupras",
+      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)",
+      "sector": "Energy",
+      "topic": "TRY 33bn Oct-26 Dividend Completion & $700m Entek/Refinery Capex",
+      "source": "Tupras 9M26 Interim Report",
+      "note": "Completed TRY 33bn total 2026 cash dividend on 02-Oct-26 while lifting net cash to TRY 165.4bn (cash TRY 255.5bn). 9M26 capex reached $531.5m (FY26 guidance $700m) including Entek's 214 MW Niculesti Romania solar investment."
+    },
+    {
+      "issuer_id": "tupras",
       "section": "9M26 Balance Sheet & Guidance",
       "date": "2026-12-18",
       "source": "T\u00fcpra\u015f 9M26 KAP / IR",
-      "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m."
+      "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m.",
+      "topic": "9M26 cash surged to TRY 255",
+      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)",
+      "sector": "Energy"
     },
     {
       "issuer_id": "tupras",
       "sector": "Energy",
       "topic": "9M26 Blockbuster Margins & Net Cash",
       "source": "T\u00fcpra\u015f KAP / IR (Nov-26)",
-      "note": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25)."
+      "note": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25).",
+      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)"
     },
     {
       "issuer_id": "tupras",
@@ -138,7 +151,8 @@
       "sector": "Energy",
       "topic": "FY26 Guidance Hike ($20-22/bbl NRM)",
       "source": "T\u00fcpra\u015f Q3/9M 2026 Release",
-      "note": "Upgraded FY26 Net Refining Margin guidance to $20.0-$22.0/bbl (from $13.0-$15.0/bbl) after 9M NRM hit $23.0/bbl at 106% Q3 utilization; net cash intact."
+      "note": "Upgraded FY26 Net Refining Margin guidance to $20.0-$22.0/bbl (from $13.0-$15.0/bbl) after 9M NRM hit $23.0/bbl at 106% Q3 utilization; net cash intact.",
+      "issuer_name": "T\u00fcpra\u015f (Turkish Petroleum)"
     }
   ],
   "earnings_presentation_intelligence": {
@@ -1320,6 +1334,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BB / BB-",
+      "price": 99.5,
+      "ytm": 7.2,
+      "spread_bp": 315,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1450,6 +1477,7 @@
       "ownership_governance": "Controlled by Ko\u00e7 Holding & Entek/partner; BIST-listed (TUPRS)."
     },
     "recent_drivers": [
+      "26-Dec-26 Liquidity & Dividend Confirmation: Confirmed TRY 33bn 2026 dividend payout completed Oct-26, $531.5m 9M26 capex ($700m FY26 guide), and TRY 165.4bn net cash.",
       "9M26 Interim Report p.10 Reconciliation: FY26 net refining margin guidance raised to $20-22/bbl (from $13-15/bbl); 9M26 D&A TRY 22.8bn, total NPAT TRY 122.1bn, Equity TRY 530.8bn, Capex $531.5m.",
       "Nov 2026 \u2014 Q326 EBITDA TRY 88.73bn & Margin Guidance Raised to $13-15/bbl: Strong crack spreads anchor net-cash fortress balance sheet.",
       "9M26 (KAP): Revenue TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 refining margin $36.3/bbl, net cash TRY 165.4bn, capex $532m.",
@@ -1467,7 +1495,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for T\u00fcpra\u015f (Turkish Petroleum)."
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "management_questions": [
       {
         "question": "Confirm dividend distribution vs retained net cash buffer ahead of 2027 Eurobond maturity ($700m 2027s/curve).",

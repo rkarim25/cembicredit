@@ -4,7 +4,7 @@ _Page created 12-Dec-26 from `database/issuers/kernel.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: CCC- (Fitch).
 

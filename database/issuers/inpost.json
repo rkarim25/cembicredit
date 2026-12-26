@@ -16,7 +16,7 @@
     "model_file": "InPost_Credit_Model.xlsx",
     "notion_id": "4271d0ad-68c6-8102-a7c5-ccd43f70a036",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/InPost_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-26",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "PLN",
     "provenance": "InPost FY24/FY25 Annual Reports & H1 2026 Filings, read 2026-11-29; quotes await [BBG]"
@@ -65,7 +65,9 @@
       "capex": 864.0,
       "fcf": -300.0,
       "net_leverage": 2.5,
-      "observations": "Q126 rev PLN 3.9bn (+31% YoY), capex PLN 360m, FCF -PLN 410m; Q226 capex PLN 504m; network >68,000 APMs; net leverage 2.5x."
+      "observations": {
+        "notes": "Q126 rev PLN 3.9bn (+31% YoY), capex PLN 360m, FCF -PLN 410m; Q226 capex PLN 504m; network >68,000 APMs; net leverage 2.5x. | EUR bond deck H126 (0.235 PLN/EUR): Rev EUR 1,891m (+23% YoY), Adj EBITDA EUR 458m, LTM Q2-26 Rev EUR 3.8bn / Adj EBITDA EUR 1.0bn (26% margin)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -119,7 +121,7 @@
     "data_quality": "legacy_template_unverified"
   },
   "credit_view": {
-    "last_updated": "2026-11-29",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Overweight BB+ / Rising-Star CEE E-Commerce Logistics Leader (BB+/BB)",
       "target_price": null,
@@ -144,6 +146,7 @@
       "ownership_governance": "Rated BB+ Stable (Fitch) / BB (S&P); disclosures sourced from InPost FY24/FY25 Annual Reports & H1 2026 Filings, read 2026-11-29."
     },
     "recent_drivers": [
+      "26-Dec-26 Bond Deck Enrichment: Integrated Sep-26 investor presentation (EUR 3.8bn LTM rev, 16-Jun-26 Allegro LoI extension, 98% growth-capex flexibility).",
       "2026 \u2014 H126 Scaling: >68,000 APMs, 2.5x Net Leverage, Elevated Capex: Q126 rev +31% YoY while PLN 864m H1 capex and UK transformation weighed on short-term FCF.",
       "Sep 2025 \u2014 EUR 850m 4.00% Apr-31 Senior Notes Refinanced EUR 490m 2027 Notes: Extended debt maturity profile and simplified capital structure.",
       "H126: Q126 rev PLN 3.9bn (+31% YoY), capex PLN 360m, FCF -PLN 410m; Q226 capex PLN 504m; network >68,000 APMs; net leverage 2.5x."
@@ -219,10 +222,35 @@
   "annotations": [
     {
       "issuer_id": "inpost",
+      "issuer_name": "InPost S.A.",
+      "sector": "Industrials",
+      "topic": "Q2-26 LTM Geographic Mix & Structural Leverage (2.5x Net)",
+      "source": "InPost Sep-26 Bond Presentation (pp.4, 35)",
+      "note": "Across 68,925 APMs+PUDOs generating EUR 3.8bn LTM revenue, Poland contributed 46% revenue / higher EBITDA margin while UK/Ireland (26%) & Eurozone (28%) drive international volume scaling."
+    },
+    {
+      "issuer_id": "inpost",
+      "issuer_name": "InPost S.A.",
+      "sector": "Industrials",
+      "topic": "98% Expansion Capex Discretionary Flexibility & 15-Year APM Useful Life",
+      "source": "InPost Sep-26 Bond Presentation (pp.27-28)",
+      "note": "Maintenance capex runs <0.5% of revenue; ~98% of capex (PLN 864m in H126) is discretionary APM locker deployment across UK/Eurozone with APM depreciable life extended to 15 years."
+    },
+    {
+      "issuer_id": "inpost",
+      "issuer_name": "InPost S.A.",
+      "sector": "Industrials",
+      "topic": "16-Jun-26 Allegro Non-Binding LoI Renewal Framework (Pre-Nov-27 Expiry)",
+      "source": "InPost Sep-26 Bond Presentation (p.38)",
+      "note": "Existing 7-year Allegro delivery contract runs through Nov-2027; on 16-Jun-26 InPost & Allegro signed a non-binding LoI to extend the partnership, mitigating headline contract-cliff risk."
+    },
+    {
+      "issuer_id": "inpost",
       "sector": "Industrials",
       "topic": "Filings & Credit Assessment",
       "source": "InPost FY24/FY25 Annual Reports & H1 2026 Filings",
-      "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
+      "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag.",
+      "issuer_name": "InPost S.A."
     }
   ],
   "historical_notes": [
@@ -485,6 +513,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BB+ Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 3600.0,
+      "fcf": 900.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "BB+ Stable (Fitch) / BB (S&P)",
       "price": null,
       "ytm": null,

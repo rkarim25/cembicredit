@@ -11,10 +11,10 @@
     "programme": "EFF",
     "size_usd_bn": 8.1,
     "approved": null,
-    "next_review": "Fourth review, 01-Jun-27 availability date on the July schedule; may have changed at the December review",
-    "risk_of_debt_distress": "IMF: debt unsustainable without further restructuring",
-    "source": "Interfax and Arab News/Reuters, 23-Dec-26; IMF CR 26/188, 06-Jul-26",
-    "asof": "23-Dec-26"
+    "next_review": "Combined 2nd/3rd EFF review (~$1.6bn disbursement tranche) & 4th review pending $165.5bn 2026-29 external financing gap assurance",
+    "risk_of_debt_distress": "IMF (late-Dec 26): public debt assessed unsustainable (~114.2% GDP 2026E) with $165.5bn 2026-29 financing gap requiring further official/commercial restructuring",
+    "source": "IMF / Interfax / Reuters (23-25 Dec 26)",
+    "asof": "25-Dec-26"
   },
   "politics": {
     "next_election": null,
@@ -162,7 +162,7 @@
     "gross_reserves_usd_bn": "NBU October-26 year-end forecast via Open4Business, 07-Dec-26"
   },
   "slug": "ukraine",
-  "asof": "23-Dec-26",
+  "asof": "26-Dec-26",
   "run": "2026-12-23_0800_ukraine-sovereign-credit",
   "derived": {
     "ex_ante_real_rate_pct": 4.5,

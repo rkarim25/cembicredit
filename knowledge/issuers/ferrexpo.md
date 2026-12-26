@@ -4,7 +4,7 @@ _Page created 25-Dec-26 from `database/issuers/ferrexpo.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash).
 

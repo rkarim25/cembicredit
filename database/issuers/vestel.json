@@ -389,6 +389,19 @@
       "ebitda": 1254.5,
       "fcf": -13774.6,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 61.42,
+      "ebitda": 1254.5,
+      "fcf": -13774.6,
+      "guidance_status": "On Track"
     }
   ]
 }

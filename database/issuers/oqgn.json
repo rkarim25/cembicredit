@@ -147,7 +147,7 @@
       "summary": "OQ Gas Networks (OQGN) is Oman's sole regulated natural gas transmission monopoly (4,368 km grid, OMR 1,158m RAB), delivering OMR 137.9m FY25 OCF (+94% YoY) and +6.7% H1-26 profit growth (OMR 27.1m) with 99.9% reliability. Leverage sits at a modest 3.29x net debt/regulated EBITDA (~31% Debt/RAB) after 2025 loan repricing (SOFR+125bps), poised to benefit from Fitch's Dec-26 Positive Outlook on Oman (BBB-)."
     },
     "positives": [
-      "Statutory natural monopoly: Exclusive 50-year concession to own and operate Oman's National Gas Transmission Network (42.4 BCM transported in FY25, 99.9%–100% availability).",
+      "Statutory natural monopoly: Exclusive 50-year concession to own and operate Oman's National Gas Transmission Network (42.4 BCM transported in FY25, 99.9%\u2013100% availability).",
       "Predictable RAB-based cash flows: PC3 regulatory framework grew RAB +9.6% to OMR 1,158m in FY25, lifting OCF +94% to OMR 137.9m and insulating margins from gas price volatility.",
       "Sovereign rising-star catalyst & lower funding cost: Majority owned by OQ/Oman Investment Authority (51%) with Fluxys (4.9%); repriced USD debt down 65bps to SOFR+1.25% alongside Dec-26 Fitch Oman Positive Outlook."
     ],
@@ -202,7 +202,7 @@
       "management_target": "Deliver OMR 294m pipeline capex by end-2027, >99.5% availability, maintain ~3.3x net leverage",
       "current_runrate": "H1-26 NPAT OMR 27.1m (+6.7%), 99.9% availability, FY25 RAB OMR 1,158m (+9.6%), leverage 3.29x",
       "tracking_status": "On Track",
-      "variance_analysis": "Loan repricing cut borrowing spreads by 55–65bps while PC3 opex efficiencies lifted core margins.",
+      "variance_analysis": "Loan repricing cut borrowing spreads by 55\u201365bps while PC3 opex efficiencies lifted core margins.",
       "last_guided_source": "OQGN FY25 AR & H1-26 Disclosures",
       "last_verified_period": "H126"
     }
@@ -215,7 +215,7 @@
   "historical_notes": [
     {
       "date": "2026-12-25",
-      "title": "Initiation — OQ Gas Networks SAOG (OQGN)",
+      "title": "Initiation \u2014 OQ Gas Networks SAOG (OQGN)",
       "source": "OQGN Audited FY24-FY25 FS & H1-26 MSX Disclosures (OMR m)",
       "status": "Active",
       "summary": "Initiated OMR utility model: FY25 rev OMR 209.0m, EBITDA OMR 82.4m, OCF OMR 137.9m, Capex OMR 109.4m, Net Debt OMR 357.7m (3.29x); H1-26 rev OMR 96.4m (+7%), NPAT OMR 27.1m."
@@ -235,6 +235,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.26,
+      "ebitda": 81.8,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
       "price": null,
       "ytm": null,

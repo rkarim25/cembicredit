@@ -16,7 +16,7 @@
     "model_file": "AngloGold_Ashanti_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-816e-97c8-f51a85d14f86",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AngloGold_Ashanti_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from AngloGold Ashanti FY24/FY25 SEC 20-F & Q3 2026 Financial Results (Nov-26); quotes await [BBG]",
@@ -41,7 +41,12 @@
       "calculated_ebitda": 2747.0,
       "net_profit": 1049.0,
       "cfo": 1968.0,
-      "cash": 1425.0
+      "cash": 1425.0,
+      "capex": 1090.0,
+      "cash_interest": 126.0,
+      "tax_expense": 189.0,
+      "fcf": 752.0,
+      "gross_debt": 1984.0
     },
     {
       "period": "2025A",
@@ -60,7 +65,12 @@
       "calculated_ebitda": 6290.0,
       "net_profit": 3174.0,
       "cfo": 4784.0,
-      "cash": 2905.0
+      "cash": 2905.0,
+      "capex": 1449.0,
+      "cash_interest": 164.0,
+      "tax_expense": 758.0,
+      "fcf": 3171.0,
+      "gross_debt": 2044.0
     },
     {
       "period": "Q326",
@@ -88,7 +98,8 @@
         "capex": 497.0,
         "fcf": 722.0,
         "note": "SEC Form 6-K Note F (05-Nov-26): IFRS CFO $1,380m less $161m distributions to non-controlling interests = $1,219m Non-GAAP operating cash flow, less $497m capex = $722m Free Cash Flow."
-      }
+      },
+      "gross_debt": 1804.0
     },
     {
       "period": "9M26",
@@ -111,7 +122,12 @@
         "fcf": 2617.0,
         "note": "SEC Form 6-K Note F (05-Nov-26): IFRS CFO $4,521m + $66m JV loan repayments less $558m distributions to non-controlling interests = $4,029m Non-GAAP operating cash flow, less $1,412m capex = $2,617m Free Cash Flow (headline summary rounds to $2.6bn)."
       },
-      "observations": "9M26 Non-GAAP FCF $2,617m (headline rounds to $2.6bn): IFRS CFO $4,521m + $66m JV loan repayments - $558m NCI distributions = $4,029m operating cash flow - $1,412m capex (Form 6-K Note F)."
+      "observations": "9M26 Non-GAAP FCF $2,617m (headline rounds to $2.6bn): IFRS CFO $4,521m + $66m JV loan repayments - $558m NCI distributions = $4,029m operating cash flow - $1,412m capex (Form 6-K Note F).",
+      "calculated_ebitda": 5833.0,
+      "reported_ebitda": 5833.0,
+      "ebitda": 5833.0,
+      "gross_debt": 1804.0,
+      "net_debt": -1256.0
     }
   ],
   "capital_structure_tranches": [
@@ -174,7 +190,7 @@
     "source": "SEC-registered USD senior notes curve (2028, 2030, 2040)."
   },
   "credit_view": {
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Overweight / Net-Cash Global Gold Producer Generating Windfall FCF (Baa3 / BB+)",
       "target_price": null,
@@ -199,6 +215,7 @@
       "ownership_governance": "NYSE listed (AU); widely held institutional equity."
     },
     "recent_drivers": [
+      "26-Dec-26 Peer Depth Enrichment: Added full FY24/FY25 SEC XBRL capex, cash interest, cash tax, gross debt ($1,984m/$2,044m) & 9M26 $5,833m EBITDA / -$1,256m net debt.",
       "Nov-26 (Q326): NI $787m at $4,239/oz realized gold; net cash balance sheet preserved; FY26 guidance reaffirmed.",
       "2025A: FY25 product sales $9.89bn, record adj EBITDA $6.29bn (+129% YoY), shifted to $879m adjusted net cash (-0.14x net leverage).",
       "Q326 EBITDA $1,568m (+12% YoY); FCF $722m; net income $787m on $4,239/oz realized gold price; net cash expanded to $1,256m (net_debt: -$1,256m)."
@@ -264,10 +281,27 @@
   "annotations": [
     {
       "issuer_id": "anglogold",
+      "issuer_name": "AngloGold Ashanti",
+      "sector": "Materials",
+      "topic": "9M26 $5.83bn EBITDA & $1.26bn Reported Net Cash Cushion",
+      "source": "AngloGold Q3/9M-26 Form 6-K",
+      "note": "9M26 Adjusted EBITDA reached $5,833m on CFO $4,521m, capex $1,412m, FCF $2,617m; total cash $3,060m vs $1,804m gross debt drove $1,256m headline net cash."
+    },
+    {
+      "issuer_id": "anglogold",
+      "issuer_name": "AngloGold Ashanti",
+      "sector": "Materials",
+      "topic": "FY24-FY25 SEC 20-F XBRL Cash Flow & FCF Waterfall",
+      "source": "SEC Form 20-F XBRL / Q3-26 6-K",
+      "note": "Audited FY24 CFO $1,968m / capex $1,090m / cash int $126m / cash tax $189m (FCF $752m); FY25 surged to CFO $4,784m / capex $1,449m / FCF $3,171m, funding shift to Net Cash."
+    },
+    {
+      "issuer_id": "anglogold",
       "sector": "Materials",
       "topic": "Q326 NI $787m & $879m Net Cash",
       "source": "AngloGold Ashanti Q326 (Nov-26)",
-      "note": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x)."
+      "note": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x).",
+      "issuer_name": "AngloGold Ashanti"
     }
   ],
   "next_earnings_release": {
@@ -590,6 +624,19 @@
       "ebitda": 2747.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.21,
+      "ebitda": 2747.0,
+      "fcf": 752.0,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -602,6 +649,13 @@
     "thesis": "Record gold prices ($4,239/oz realized in Q326) drove $787m Q3 net income after FY25 adj EBITDA hit $6.29bn (+129% YoY) and flipped the balance sheet to $879m net cash (-0.14x). Strong rising-star trajectory at S&P/Fitch (BB+ vs Moody's Baa3) with no bond maturities until Nov-2028. Structural recovery anchored by South Africa materials asset perimeter and AU 3.75% Oct 2030 (US03512TAE10) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "26-Dec-26 Peer Deepening \u2014 Full FY24/FY25 & 9M26 CF/BS Debt Reconciliation",
+      "source": "SEC 20-F XBRL & Q3-26 6-K",
+      "status": "Current Desk Update",
+      "summary": "Populated complete FY24-FY25 cash flow/debt items and 9M26 EBITDA/net-cash lines."
+    },
     {
       "date": "2026-11-30",
       "title": "9M26/Q326 Financial Depth Enrichment (Q326)",

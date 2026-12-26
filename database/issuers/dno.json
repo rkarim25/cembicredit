@@ -229,17 +229,17 @@
     ],
     "negatives": [
       "M&A cash outlay & reinvestment: Final cash offer of $5.214/share for Capricorn Energy plc (announced Sep-26) and North Sea capex/tax instalments ($136m Q3-26 tax) will absorb part of the $1.01bn cash pile.",
-      "Kurdistan geopolitical & KRG arrears risk: Precautionary Tawke shutdown in Q1/Q2-26 after US-Israel-Iran strikes halted exports; $291.5m past-due 2022–23 KRG arrears remain unpaid.",
+      "Kurdistan geopolitical & KRG arrears risk: Precautionary Tawke shutdown in Q1/Q2-26 after US-Israel-Iran strikes halted exports; $291.5m past-due 2022\u201323 KRG arrears remain unpaid.",
       "Structural subordination to OpCo prepayments & Norwegian tax: Senior HoldCo bonds ($1.0bn) sit behind Norwegian 78% petroleum tax and up to $910m North Sea offtake prepayment lines."
     ],
     "background": {
       "business_overview": "Oslo-listed international oil & gas producer operating the flagship Tawke license (75%, Kurdistan Iraq) and a scaled Norwegian/UK Continental Shelf portfolio post-Sval Energi acquisition.",
-      "asset_perimeter": "182 MMboe net 2P reserves + 236 MMboe 2C resources; Q3-26 net output 142.8 kboepd (85.4 North Sea, 54.9 Kurdistan, 2.5 Côte d'Ivoire — divested in Q3-26).",
-      "ownership_governance": "Oslo Børs listed (DNO); RAK Petroleum / Bijan Mossavar-Rahmani largest shareholder (~45%)."
+      "asset_perimeter": "182 MMboe net 2P reserves + 236 MMboe 2C resources; Q3-26 net output 142.8 kboepd (85.4 North Sea, 54.9 Kurdistan, 2.5 C\u00f4te d'Ivoire \u2014 divested in Q3-26).",
+      "ownership_governance": "Oslo B\u00f8rs listed (DNO); RAK Petroleum / Bijan Mossavar-Rahmani largest shareholder (~45%)."
     },
     "recent_drivers": [
       "Q3-26 Record Results (29-Oct-26): Revenue $1,023m (+35% QoQ), EBITDA $798.4m, EBIT $641.1m, NPAT $101.1m, OCF $660m, FCF $326.5m (9M26 $761.7m), Cash $1,007.6m, Net Debt $231.9m.",
-      "Kurdistan Price Surge & Côte d'Ivoire Exit: Tawke local sales raised to $45/bbl in Oct-26 (paid in advance offshore); divested Côte d'Ivoire at 24% IRR.",
+      "Kurdistan Price Surge & C\u00f4te d'Ivoire Exit: Tawke local sales raised to $45/bbl in Oct-26 (paid in advance offshore); divested C\u00f4te d'Ivoire at 24% IRR.",
       "Capricorn Energy Final Offer (28-Sep-26): Final cash offer of $5.214/share for UK-listed Capricorn Energy plc (Egypt/UK assets)."
     ],
     "catalysts": [
@@ -261,7 +261,7 @@
         "relevance": "Measures cash burn from Capricorn buyout against $1.01bn Q3-26 cash."
       },
       {
-        "question": "Detail terms for Iraq-Türkiye pipeline (ITP) export resumption vs. sustaining $45/bbl advance-paid local Kurdistan sales.",
+        "question": "Detail terms for Iraq-T\u00fcrkiye pipeline (ITP) export resumption vs. sustaining $45/bbl advance-paid local Kurdistan sales.",
         "focus_area": "Kurdistan Monetisation",
         "relevance": "Determines Kurdistan FCF stability and $291.5m KRG arrears recovery."
       },
@@ -278,7 +278,7 @@
       "management_target": "FY26 North Sea ~86 kboepd & Kurdistan ~50 kboepd gross; 2026 exploration spend cut $40m to $160m",
       "current_runrate": "Q3-26 total net 142.8 kboepd (North Sea 85.4, Kurdistan 54.9), 9M26 FCF $761.7m, Net Debt $231.9m",
       "tracking_status": "Ahead",
-      "variance_analysis": "Q3 Kurdistan resumption at $38.5–$45/bbl and record North Sea volumes drove $326.5m Q3 FCF.",
+      "variance_analysis": "Q3 Kurdistan resumption at $38.5\u2013$45/bbl and record North Sea volumes drove $326.5m Q3 FCF.",
       "last_guided_source": "DNO ASA Q3 2026 Presentation (29-Oct-26)",
       "last_verified_period": "9M26"
     }
@@ -291,10 +291,10 @@
   "historical_notes": [
     {
       "date": "2026-12-25",
-      "title": "Initiation — DNO ASA (DNO)",
+      "title": "Initiation \u2014 DNO ASA (DNO)",
       "source": "DNO FY24-FY25 Interim FS, Q1-26 & Q3-26 Results Presentation (Oslo Bors)",
       "status": "Active",
-      "summary": "Initiated USD HY E&P model: FY25 rev $1,474m, EBITDA $843.6m, Net Debt $885.9m; Q3-26 rev $1,023m, EBITDA $798.4m, 9M26 FCF $761.7m, Net Debt slashed to $231.9m ($1,007.6m cash) vs $1.0bn 2029–30 senior bonds."
+      "summary": "Initiated USD HY E&P model: FY25 rev $1,474m, EBITDA $843.6m, Net Debt $885.9m; Q3-26 rev $1,023m, EBITDA $798.4m, 9M26 FCF $761.7m, Net Debt slashed to $231.9m ($1,007.6m cash) vs $1.0bn 2029\u201330 senior bonds."
     }
   ],
   "annotations": [
@@ -311,6 +311,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.3,
+      "ebitda": 333.3,
+      "fcf": 58.8,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
       "price": null,
       "ytm": null,

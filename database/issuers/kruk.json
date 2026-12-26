@@ -1,0 +1,323 @@
+{
+  "metadata": {
+    "id": "kruk",
+    "name": "KRUK S.A.",
+    "ticker": "KRU",
+    "country": "Poland",
+    "region": "CEE",
+    "sector": "Diversified Financials",
+    "type": "corp",
+    "rating": "Ba1 Stable (Moody's, Oct-26)",
+    "tier": "BB",
+    "benchmark_bond": "KRUKPL EUR 150m & PLN 3.76bn Senior Unsecured FRN Bonds (WIBOR+250-465 / EURIBOR+400-650)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "KRUK_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KRUK_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "corp",
+    "financials_currency": "PLN",
+    "provenance": "KRUK S.A. Audited FY2024/FY2025 Consolidated IFRS FS & Unaudited Q3/9M 2026 Report + Presentation (WSE: KRU)",
+    "latest_audited_period": "2025A",
+    "fcf_2024a": -542.3,
+    "net_leverage_2024a": 2.71,
+    "fcf_latest_audited": 199.9,
+    "net_leverage_latest_audited": 2.64,
+    "current_net_leverage": 2.7,
+    "ltm_revenue": 3190.7,
+    "ltm_ebitda": 2665.0,
+    "ltm_net_debt": 7209.3,
+    "ltm_fcf": 546.0
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "KRUK S.A. Audited FY2024 & FY2025 Consolidated IFRS FS (Note 27 covenants), read 26-Dec-26",
+      "revenue": 2907.6,
+      "ebit": 1412.4,
+      "da": 62.5,
+      "calculated_ebitda": 1474.9,
+      "reported_ebitda": 2374.0,
+      "ebitda": 2374.0,
+      "ebitda_margin_pct": 81.6,
+      "net_profit": 1074.3,
+      "cfo": -499.1,
+      "capex": 43.2,
+      "cash_interest": 492.7,
+      "tax_expense": 34.5,
+      "fcf": -542.3,
+      "cash": 214.8,
+      "gross_debt": 6626.6,
+      "net_debt": 6411.8,
+      "net_leverage": 2.71,
+      "interest_coverage": 6.2,
+      "ebitda_reconciliation_comment": "Accounting EBITDA PLN 1,474.9m vs Cash EBITDA PLN 2,374.0m (standard NPL servicer basis adding portfolio principal amortisation back from IFRS revenue; Note 27 ND/CashEBITDA 2.71x).",
+      "observations": {
+        "notes": "FY24 audited: IFRS revenue PLN 2,907.6m, accounting EBITDA PLN 1,474.9m, Cash EBITDA (Note 27 implied PLN 6,411.8m / 2.71x) PLN ~2,374m; statutory IFRS CFO includes debt portfolio purchases (-PLN 499.1m). ND/CashEBITDA 2.71x, ICR 6.20x."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "PLN",
+      "source": "KRUK S.A. Audited FY2025 Consolidated IFRS FS (Note 27) & Q3-26 Presentation (p.17 Cash EBITDA), read 26-Dec-26",
+      "revenue": 3190.7,
+      "ebit": 1577.8,
+      "da": 65.4,
+      "calculated_ebitda": 1643.2,
+      "reported_ebitda": 2665.0,
+      "ebitda": 2665.0,
+      "ebitda_margin_pct": 83.5,
+      "net_profit": 1085.6,
+      "cfo": 293.3,
+      "capex": 93.4,
+      "cash_interest": 501.0,
+      "tax_expense": 51.2,
+      "fcf": 199.9,
+      "cash": 212.6,
+      "gross_debt": 7227.0,
+      "net_debt": 7014.4,
+      "net_leverage": 2.64,
+      "interest_coverage": 6.48,
+      "ebitda_reconciliation_comment": "Accounting EBITDA PLN 1,643.2m vs Q3-26 Presentation Cash EBITDA FY25 sum PLN 2,665.0m (618+682+707+658); covenant ND/CashEBITDA 2.64x.",
+      "observations": {
+        "notes": "FY25 audited: IFRS rev PLN 3,190.7m, Cash recoveries PLN 3,919.7m, Cash EBITDA PLN 2,665.0m, PAT PLN 1,085.6m, CFO +PLN 293.3m (after portfolio purchases), gross debt PLN 7,227.0m, net debt PLN 7,014.4m (2.64x Cash EBITDA), ICR 6.48x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "PLN",
+      "source": "KRUK S.A. Q3/9M 2026 Consolidated Interim FS & Investor Presentation, read 26-Dec-26",
+      "revenue": 2299.2,
+      "ebit": 1110.7,
+      "da": 58.1,
+      "calculated_ebitda": 1168.8,
+      "reported_ebitda": 2049.0,
+      "ebitda": 2049.0,
+      "ebitda_margin_pct": 89.1,
+      "net_profit": 753.3,
+      "cfo": 648.5,
+      "capex": 102.5,
+      "cash_interest": 368.4,
+      "tax_expense": 18.5,
+      "fcf": 546.0,
+      "cash": 265.4,
+      "gross_debt": 7474.7,
+      "net_debt": 7209.3,
+      "net_leverage": 2.7,
+      "interest_coverage": 6.3,
+      "ebitda_reconciliation_comment": "9M26 Accounting EBITDA PLN 1,168.8m vs Cash EBITDA PLN 2,049.0m (+2% YoY on record PLN 2,971m 9M recoveries); covenant ND/CashEBITDA 2.7x.",
+      "observations": {
+        "notes": "9M26: Cash recoveries PLN 2,971m (+2% YoY), Cash EBITDA PLN 2,049.0m (+2% YoY), IFRS rev PLN 2,299.2m (-4% YoY on smaller positive revaluations PLN 278m vs 386m), PAT PLN 753.3m, gross debt PLN 7,474.7m, net debt PLN 7,209.3m (2.7x Cash EBITDA, max 4.0x), ICR 6.3x. Upsized RCF +EUR 265m to EUR 1,020m to Jul-2031 in Oct-26."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Syndicated Multi-Currency Revolving Credit Facility (EUR 1,020m due Jul-2031)",
+      "instrument_type": "Senior Secured Multi-Currency RCF",
+      "currency": "EUR",
+      "amount_issued_usd_m": 1112.0,
+      "amount_outstanding_usd_m": 883.0,
+      "amount_outstanding_eur_m": 810.0,
+      "coupon": "1M/3M EURIBOR/WIBOR + 1.70%-2.95%",
+      "maturity_date": "2031-07-03",
+      "seniority": "Secured Bank Facility",
+      "governing_law": "Polish Law (DNB, ING, Santander, PKO BP, Pekao)",
+      "observation": "Upgraded in Oct-2026 by +EUR 265m from EUR 755m to EUR 1,020m (~PLN 4.4bn) and extended to 03-Jul-2031; PLN 3,710m bank borrowings+leases drawn at 30-Sep-26."
+    },
+    {
+      "tranche_name": "PLN Senior Unsecured Bond Programmes (WIBOR + 2.50%-4.65% Fixed/FRN)",
+      "instrument_type": "Senior Unsecured Domestic Bonds (WSE Catalyst)",
+      "currency": "PLN",
+      "amount_issued_usd_m": 738.0,
+      "amount_outstanding_usd_m": 738.0,
+      "coupon": "3M WIBOR + 2.50%-4.65%",
+      "maturity_date": "2027-2033",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Polish Law",
+      "observation": "PLN 2,952m nominal outstanding at 30-Sep-26; issued 7Y+ PLN 600m in 9M26 at record-tight +2.50% margin and called PLN 120m AL3 (+4.50%) early in Apr-26."
+    },
+    {
+      "tranche_name": "EUR Senior Unsecured Bond Series (Nordic / Euro FRN)",
+      "instrument_type": "Senior Unsecured Euro FRN Bonds",
+      "currency": "EUR",
+      "amount_issued_usd_m": 201.0,
+      "amount_outstanding_usd_m": 201.0,
+      "amount_outstanding_eur_m": 185.0,
+      "coupon": "3M EURIBOR + 4.00%-6.50%",
+      "maturity_date": "2027-2030",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Norwegian / Polish Law",
+      "observation": "PLN 804m (~EUR 185m) nominal carrying PLN 3,764m combined bond debt; total 30-Sep-26 interest-bearing debt PLN 7,474.7m (~EUR 1.72bn / USD 1.87bn)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 12.5,
+    "2027": 144.0,
+    "2028": 276.0,
+    "2029": 175.0,
+    "2030_plus": 331.0,
+    "total_outstanding_usd_m": 938.5,
+    "source": "KRUK Q3-26 Presentation p.21 bond maturity schedule (PLN 3,706m bonds in 2026-2033 -> USD at 4.0 PLN/USD: 50/577/1,104/700/1,325m PLN), excl. RCF extended to Jul-2031."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Interest-Bearing Net Debt / Cash EBITDA <= 4.00x (9M26 actual: 2.70x; FY25: 2.64x).",
+    "coverage_covenant": "Cash EBITDA / Net Interest >= 3.00x (9M26 actual: 6.30x; FY25: 6.48x).",
+    "gearing_covenant": "Net Interest-Bearing Debt / Equity <= 3.00x (9M26 actual: 1.24x vs equity PLN 5,803m).",
+    "data_quality": "Filings-Backed (FY25 Audited Note 27 + Q3/9M 2026 Presentation & Interim FS)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "EUR 1,020m Syndicated Revolving Credit Facility (upsized Oct-26)",
+    "total_committed_capacity_usd_m": 1112.0,
+    "drawn_amount_usd_m": 883.0,
+    "undrawn_available_usd_m": 229.0,
+    "source": "KRUK Q3-26 Pres p.6: PLN 4.6bn total credit lines incl ~PLN 1.0bn undrawn at 30-Sep-26, plus +EUR 265m upsize & maturity extension to 03-Jul-2031 completed Oct-26."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Moody's Ba1 Rating & Bank Facility Upsize",
+      "previous_target": "Diversify & term out PLN/EUR funding lines while maintaining ND/CashEBITDA <3.0x",
+      "management_target": "Moody's assigned/affirmed Ba1 Stable in Oct-26; upsized RCF by +EUR 265m to EUR 1,020m to Jul-2031 and priced record-tight 7Y+ PLN 600m bonds at WIBOR+250bp.",
+      "tracking_status": "AHEAD",
+      "forecasting_impact": "Eliminates liquidity constraint across 2027-2029 Italy/Poland/Spain portfolio acquisitions."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "kruk",
+      "issuer_name": "KRUK S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Accounting EBITDA vs Cash EBITDA Bridge (IFRS 9 NPL Servicer Mechanics)",
+      "source": "KRUK FY25 Note 27 & Q3-26 Pres p.17",
+      "note": "Under IFRS, NPL portfolio principal amortisation is netted inside portfolio revenue; KRUK's Cash EBITDA adds actual principal recoveries back (PLN 2,665m FY25 vs PLN 1,643m EBITDA; PLN 2,049m 9M26 vs PLN 1,169m EBITDA), keeping covenant leverage at 2.7x vs 4.0x max."
+    },
+    {
+      "issuer_id": "kruk",
+      "issuer_name": "KRUK S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Oct-26 RCF Upsize (+EUR 265m to EUR 1,020m due 2031) & Tighter Bond Margins",
+      "source": "KRUK Q3-26 Presentation p.6 & Moody's",
+      "note": "KRUK holds Moody's Ba1 Stable (Oct-26), upsized its DNB/ING/Santander/PKO/Pekao RCF to EUR 1,020m through Jul-2031, issued 7Y+ PLN bonds at record-tight WIBOR+250bp, and called higher-cost WIBOR+450bp AL3 notes."
+    },
+    {
+      "issuer_id": "kruk",
+      "issuer_name": "KRUK S.A.",
+      "sector": "Diversified Financials",
+      "topic": "Regional Mix & Q3-26 Recovery Variance in Romania/Spain",
+      "source": "KRUK Q3-26 Presentation pp.4-14",
+      "note": "Portfolio carrying value reached PLN 12.2bn (89% of assets; 37% Poland, 29% Italy, 17% Romania, 15% Spain). While 9M26 actual recoveries outperformed projections (+PLN 87m total), Q3 Romania and Spain collections lagged expectations and FX/revaluation trimmed IFRS profit -14% YoY to PLN 753m."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Constructive / Premier European Ba1 NPL Collector (Ba1 Stable Moody's)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "KRUK S.A. is CEE/Southern Europe's premier unsecured consumer debt collector (Moody's Ba1 Stable, 42% equity/assets ratio). Despite slightly lower IFRS revaluations weighing on 9M26 net profit (PLN 753m, -14% YoY), Cash EBITDA hit a record PLN 2,049m (+2% YoY) on PLN 2,971m recoveries, maintaining conservative 2.7x net leverage and 6.3x ICR alongside an upsized EUR 1,020m 2031 RCF."
+    },
+    "positives": [
+      "Strong conservative capital structure among European NPL peers: Net Debt / Cash EBITDA 2.7x (max 4.0x), Net Debt / Equity 1.2x, Cash EBITDA / Interest 6.3x.",
+      "Oct-26 RCF upsize by +EUR 265m to EUR 1,020m through Jul-2031 plus record-tight 7Y+ WIBOR+250bp bond pricing demonstrate premier market access.",
+      "Portfolio geographically diversified across Poland (37%), Italy (29%), Romania (17%), and Spain (15%) with 92-93% granular unsecured consumer debt."
+    ],
+    "negatives": [
+      "Two consecutive quarters (Q2-Q3 2026) of below-plan collections in Romania and Q3 softness in Spain.",
+      "Discretionary portfolio capex (PLN 1,212m in 9M26) plus dividend/buybacks (PLN 391m) require continual RCF/bond funding to maintain asset base growth.",
+      "IFRS vs Cash EBITDA divergence can widen if positive recovery curve revaluations (PLN 278m in 9M26) normalise further."
+    ],
+    "background": {
+      "business_overview": "Poland-headquartered European consumer debt purchasing and credit management leader operating in Poland, Italy, Romania, Spain, and France, plus consumer lender Wonga.pl.",
+      "asset_perimeter": "Consolidated KRUK S.A. (WSE: KRU); PLN 13.79bn total assets (PLN 12.2bn NPL portfolios + PLN 0.71bn Wonga/Novum loan book).",
+      "ownership_governance": "Widely held WSE-listed blue-chip financial (Polish pension/OFE funds, Norges Bank, Allianz); clean governance track record."
+    },
+    "recent_drivers": [
+      "Oct-26 Rating & Funding: Moody's Ba1 Stable; RCF expanded +EUR 265m to EUR 1,020m to Jul-2031; issued record-low margin 7Y+ PLN 600m bonds (WIBOR+250bp).",
+      "9M26 Results: Recoveries PLN 2,971m (+2% YoY), Cash EBITDA PLN 2,049m (+2% YoY), IFRS net profit PLN 753m (-14% YoY), Net Debt/Cash EBITDA 2.7x, ICR 6.3x."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Preliminary Results & Recovery Curve Review",
+        "impact": "Confirms Q4 Polish/Italian recovery strength and whether Romania/Spain collection softness stabilizes."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Explain root drivers of the Q2-Q3 2026 collection shortfall in Romania and Q3 softness in Spain vs accounting ERC curves.",
+        "focus_area": "Asset Valuation & Recoveries",
+        "relevance": "Tests whether additional negative curve revaluations could weigh on 2027 IFRS earnings.",
+        "conviction_trigger": "Deviation between actual and projected recoveries > +3%."
+      },
+      {
+        "question": "With Polish secondary NPL competition compressing portfolio IRRs, what 2027 capital deployment ceiling is targeted to keep ND/CashEBITDA < 2.8x?",
+        "focus_area": "Capital Discipline",
+        "relevance": "Balances IRR preservation vs shareholder payout expectations (PLN 391m 2026 dividend).",
+        "conviction_trigger": "ND/CashEBITDA sustained 2.4x-2.8x."
+      },
+      {
+        "question": "Provide hedging split post-Oct-26 RCF upsize given 55% fixed/swapped vs 26% EURIBOR and 19% WIBOR floating exposure.",
+        "focus_area": "Rate Risk",
+        "relevance": "Sustains ICR above 5.5x even if ECB holds.",
+        "conviction_trigger": "ICR > 5.0x."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-02-26",
+    "period": "FY 2026 Consolidated Results",
+    "source": "KRUK S.A. IR Calendar"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: KRUK S.A. (FY24/FY25 Audited, Q3/9M26 & Oct-26 Ba1 / EUR 1,020m RCF)",
+      "source": "KRUK FY25 Audited FS & Q3-26 Pres",
+      "status": "Current Desk Update",
+      "summary": "Onboarded KRUK S.A. with audited FY24-FY25 & 9M26 metrics, Cash EBITDA vs Accounting EBITDA bridge, Ba1 Moody's rating, and Oct-26 EUR 1,020m RCF extension."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Ba1 Stable (Moody's, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.71,
+      "ebitda": 2374.0,
+      "fcf": -542.3,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "Explain root drivers of the Q2-Q3 2026 collection shortfall in Romania and Q3 softness in Spain vs accounting ERC curves.",
+      "focus_area": "Asset Valuation & Recoveries",
+      "relevance": "Tests whether additional negative curve revaluations could weigh on 2027 IFRS earnings.",
+      "conviction_trigger": "Deviation between actual and projected recoveries > +3%."
+    },
+    {
+      "question": "With Polish secondary NPL competition compressing portfolio IRRs, what 2027 capital deployment ceiling is targeted to keep ND/CashEBITDA < 2.8x?",
+      "focus_area": "Capital Discipline",
+      "relevance": "Balances IRR preservation vs shareholder payout expectations (PLN 391m 2026 dividend).",
+      "conviction_trigger": "ND/CashEBITDA sustained 2.4x-2.8x."
+    },
+    {
+      "question": "Provide hedging split post-Oct-26 RCF upsize given 55% fixed/swapped vs 26% EURIBOR and 19% WIBOR floating exposure.",
+      "focus_area": "Rate Risk",
+      "relevance": "Sustains ICR above 5.5x even if ECB holds.",
+      "conviction_trigger": "ICR > 5.0x."
+    }
+  ]
+}

@@ -277,56 +277,111 @@
   },
   {
     "issuer_id": "air_global",
+    "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)",
+    "sector": "Consumer",
+    "topic": "01-Oct-26 $425m 7.875% 2031 Unsecured Notes & S&P BB- Stable",
+    "source": "AIR Global Form 6-K (Nov-26) & S&P",
+    "note": "Issued $425m 7.875% senior unsecured notes due Oct-2031 on 01-Oct-26 (S&P BB- Stable), fully retiring prior secured term loan & RCF; FY26 capex guided $11-14m ahead of Q1-27 Romania plant & ~15% ETR."
+  },
+  {
+    "issuer_id": "air_global",
     "sector": "Consumer",
     "topic": "Nasdaq Listing, $425m 2031 Notes & 9M26 Results",
     "source": "AIR Global 9M26 / S&P (Oct/Nov-26)",
-    "note": "9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, cash $38.9m; $425m 7.875% Oct-31 notes issued 01-Oct-26; S&P BB- Stable."
+    "note": "9M26 rev $306.7m (+6%), Adj EBITDA $102.7m, cash $38.9m; $425m 7.875% Oct-31 notes issued 01-Oct-26; S&P BB- Stable.",
+    "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
   },
   {
     "issuer_id": "air_global",
     "sector": "Consumer",
     "topic": "Oct-26 Bond Refinancing & Q326",
     "source": "AIR Global / S&P (Oct-26)",
-    "note": "Closed $425m 7.875% 2031 senior unsecured notes on 01-Oct-26 (S&P BB- Stable), repaying term loan & RCF; Q326 LTM Adj. EBITDA $141.6m, net debt $364.8m (2.6x), Nasdaq ticker AIIR."
+    "note": "Closed $425m 7.875% 2031 senior unsecured notes on 01-Oct-26 (S&P BB- Stable), repaying term loan & RCF; Q326 LTM Adj. EBITDA $141.6m, net debt $364.8m (2.6x), Nasdaq ticker AIIR.",
+    "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
   },
   {
     "sector": "Consumer",
     "topic": "Shisha & Inhalation Rituals Cash Generation",
     "source": "Audited Annual Disclosures",
-    "note": "Air Global generates high operating margins (34.5% EBITDA margin) across Gulf and European shisha tobacco and inhalation device retail networks, funding consistent positive FCF ( in 2024A)."
+    "note": "Air Global generates high operating margins (34.5% EBITDA margin) across Gulf and European shisha tobacco and inhalation device retail networks, funding consistent positive FCF ( in 2024A).",
+    "issuer_id": "air_global",
+    "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
   },
   {
     "sector": "Consumer",
     "topic": "Deleveraging & Balance Sheet Headroom",
     "source": "Desk Credit Profile",
-    "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x."
+    "note": "Net leverage declined to 2.19x in 2024A. Stable consumer demand in core Middle East geographies supports robust interest coverage of 4.8x.",
+    "issuer_id": "air_global",
+    "issuer_name": "AIR Global PLC (Al Fakher / Advanced Inhalation Rituals)"
+  },
+  {
+    "issuer_id": "airbaltic",
+    "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+    "sector": "Transportation",
+    "topic": "17–22 Dec 26 SDNY Final Order: EUR 125m Tranche 2 Draw (EUR 300m/350m Total DIP)",
+    "source": "SDNY Bankruptcy Court / Fitch (Dec-26)",
+    "note": "Judge Beckerman approved Final SDNY Ch.11 DIP Order unlocking the EUR 125m Tranche 2 superpriority draw (bringing cumulative state-backed priming DIP drawn/committed capacity to ~EUR 300m of EUR 350m framework); Fitch withdrew LT ratings while 13-Mar-27/12-May-27 plan deadlines govern recovery."
   },
   {
     "issuer_id": "airbaltic",
     "section": "Credit News Update",
     "date": "2026-12-19",
     "source": "SDNY Bankruptcy Court Filing / Latvian Gov (17–18 Dec-26)",
-    "note": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming liquidity; extends binding investment deadline to 13-Mar-27 and plan approval to 12-May-27."
+    "note": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming liquidity; extends binding investment deadline to 13-Mar-27 and plan approval to 12-May-27.",
+    "topic": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming li",
+    "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+    "sector": "Transportation"
   },
   {
     "issuer_id": "airbaltic",
     "section": "Restructuring & Ch.11 DIP",
     "date": "2026-12-18",
     "source": "SDNY Case 26-12188 (17-Dec-26)",
-    "note": "Final DIP priming order entered 17-Dec-26 unlocking €125m Tranche 2 DIP (€350m total framework); operations uninterrupted toward mid-2027 exit."
+    "note": "Final DIP priming order entered 17-Dec-26 unlocking €125m Tranche 2 DIP (€350m total framework); operations uninterrupted toward mid-2027 exit.",
+    "topic": "Final DIP priming order entered 17-Dec-26 unlocking €125m Tranche 2",
+    "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+    "sector": "Transportation"
   },
   {
     "issuer_id": "airbaltic",
     "section": "Restructuring & Financials",
     "date": "2026-12-17",
     "source": "airBaltic 9M26 / SDNY 26-12188",
-    "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m."
+    "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m.",
+    "topic": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR",
+    "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+    "sector": "Transportation"
   },
   {
     "sector": "TMT",
     "topic": "Deleveraging & Margin Expansion",
     "source": "Airtel Africa H1 FY27 LSE",
     "note": "H127 revenue $3.82bn at 50.3% margin; ex-lease leverage down to 0.5x (1.8x total)."
+  },
+  {
+    "issuer_id": "ajman_bank",
+    "issuer_name": "Ajman Bank PJSC",
+    "sector": "Banks",
+    "topic": "33.1% Government of Ajman Sovereignty Anchor & Fitch BBB+ Support",
+    "source": "Ajman Bank FY25/9M26 FS & Fitch",
+    "note": "Government of Ajman holds 33.1% (~25.0% Dept of Finance + 8.1% Ajman Holdings), underwriting Fitch 'BBB+' IDR (Government Support Rating bbb+) despite rapid balance sheet expansion (+43.8% assets in FY25)."
+  },
+  {
+    "issuer_id": "ajman_bank",
+    "issuer_name": "Ajman Bank PJSC",
+    "sector": "Banks",
+    "topic": "Jul-26 $300m AT1 Issuance & CET1 Cushion Watch",
+    "source": "Ajman Bank 9M26 Condensed Interim FS",
+    "note": "Jul-26 $300m 6.50% AT1 sukuk (AED 1,101.8m) lifted CAR from 14.05% (FY25) to 17.11% (Tier 1 15.94%), but rapid financing growth (RWA AED 27.23bn) trimmed CET1 from 12.88% to 11.90%."
+  },
+  {
+    "issuer_id": "ajman_bank",
+    "issuer_name": "Ajman Bank PJSC",
+    "sector": "Banks",
+    "topic": "Stage 3 NPL Clean-Up vs Deposit Tightening",
+    "source": "Ajman Bank FY24/FY25/9M26 IFRS FS",
+    "note": "Stage 3 impaired financing fell steadily from AED 1,577.5m (11.43%) at FY24 to AED 1,524.3m (8.28%) at FY25 and AED 1,214.1m (5.86%) at 9M26, while LDR rose from 74.66% to 90.03% as 9M26 deposits dipped 6.0% YTD to AED 22.32bn."
   },
   {
     "issuer_id": "akbank",
@@ -374,11 +429,52 @@
     "note": "9M26 net profit $422m (+44.3% YoY), assets $7.66bn; FY25 revenue $4.56bn, net leverage 0.52x."
   },
   {
+    "issuer_id": "albaraka_turk",
+    "issuer_name": "Albaraka Türk Katılım Bankası A.Ş.",
+    "sector": "Banks",
+    "topic": "TCMB 36.0% Policy Hold & Turkish SME Credit Cost Trajectory",
+    "source": "TCMB / Albaraka KAP",
+    "note": "NPL ratio ticked up from 1.70% (FY25) to 2.20% (9M26) amid tight 36.0% TCMB policy rates, though Stage 3 exposure remains below Turkish peer averages."
+  },
+  {
+    "issuer_id": "albaraka_turk",
+    "issuer_name": "Albaraka Türk Katılım Bankası A.Ş.",
+    "sector": "Banks",
+    "topic": "9M26 BRSA Balance Sheet & Deposit Growth (+41% YTD to TRY 392bn)",
+    "source": "Albaraka Turk KAP (Nov-26)",
+    "note": "9M26 assets reached TRY 589bn with funds collected surging +41% YTD to TRY 392bn; post-Nov-25 $250m Tier 2 sukuk redemption CAR held at 17.6%."
+  },
+  {
+    "issuer_id": "albaraka_turk",
+    "issuer_name": "Albaraka Türk Katılım Bankası A.Ş.",
+    "sector": "Banks",
+    "topic": "24-Dec-26 Fitch Affirms Long-Term IDR at 'B+' Stable (VR b, GSR b-)",
+    "source": "Fitch Ratings (24-Dec-26)",
+    "note": "Fitch affirmed Albaraka Turk's LT FC/LC IDRs at 'B+' with Stable Outlook (Viability Rating 'b', Government Support Rating 'b-'), citing resilient profit-share profitability, 17.6% CAR post-Nov-25 Tier 2 call, and Turkey macro normalization balancing 2.2% SME NPLs."
+  },
+  {
+    "issuer_id": "aldar",
+    "issuer_name": "Aldar Properties",
+    "sector": "Real Estate",
+    "topic": "AED 71.6bn Revenue Backlog & AED 11.4bn 9M26 Cash Collections",
+    "source": "Aldar 9M26 ADX Release",
+    "note": "9M26 collections reached AED 11.4bn (Q3 AED 3.9bn), backing AED 71.6bn development backlog (UAE AED 59.3bn / 89% sold; Egypt SODIC AED 9.5bn; UK London Square AED 2.8bn) with 12.1% effective tax rate."
+  },
+  {
+    "issuer_id": "aldar",
+    "issuer_name": "Aldar Properties",
+    "sector": "Real Estate",
+    "topic": "Q1-Q2 2026 Capital Buffer: $2bn Hybrids & AED 5bn Sustainability RCF",
+    "source": "Aldar 9M26 ADX Release",
+    "note": "Issued $2.0bn hybrid capital in Q1-26 alongside an AED 5.0bn sustainability-linked RCF in Q2-26, expanding group liquidity to AED 38.2bn (AED 18.3bn free cash + AED 19.9bn undrawn facilities)."
+  },
+  {
     "issuer_id": "aldar",
     "sector": "Real Estate",
     "topic": "9M26 Backlog AED 71.6bn & Liquidity AED 38.2bn",
     "source": "Aldar ADX (Nov-26)",
-    "note": "9M26 rev AED 26.2bn, NPAT AED 7.1bn (+19%), backlog AED 71.6bn, free cash AED 18.3bn + AED 19.9bn undrawn facilities."
+    "note": "9M26 rev AED 26.2bn, NPAT AED 7.1bn (+19%), backlog AED 71.6bn, free cash AED 18.3bn + AED 19.9bn undrawn facilities.",
+    "issuer_name": "Aldar Properties"
   },
   {
     "issuer_id": "aldar",
@@ -409,7 +505,8 @@
     "sector": "Real Estate",
     "topic": "9M26 AED 38.2bn Liquidity",
     "source": "Aldar Q3/9M 2026 Release",
-    "note": "9M26 rev AED 26.2bn (+11%), Group EBITDA AED 9.4bn (+20%), NPAT AED 7.1bn (+19%), Liquidity AED 38.2bn, Backlog AED 71.6bn."
+    "note": "9M26 rev AED 26.2bn (+11%), Group EBITDA AED 9.4bn (+20%), NPAT AED 7.1bn (+19%), Liquidity AED 38.2bn, Backlog AED 71.6bn.",
+    "issuer_name": "Aldar Properties"
   },
   {
     "issuer_id": "alinma",
@@ -460,10 +557,27 @@
   },
   {
     "issuer_id": "anglogold",
+    "issuer_name": "AngloGold Ashanti",
+    "sector": "Materials",
+    "topic": "9M26 $5.83bn EBITDA & $1.26bn Reported Net Cash Cushion",
+    "source": "AngloGold Q3/9M-26 Form 6-K",
+    "note": "9M26 Adjusted EBITDA reached $5,833m on CFO $4,521m, capex $1,412m, FCF $2,617m; total cash $3,060m vs $1,804m gross debt drove $1,256m headline net cash."
+  },
+  {
+    "issuer_id": "anglogold",
+    "issuer_name": "AngloGold Ashanti",
+    "sector": "Materials",
+    "topic": "FY24-FY25 SEC 20-F XBRL Cash Flow & FCF Waterfall",
+    "source": "SEC Form 20-F XBRL / Q3-26 6-K",
+    "note": "Audited FY24 CFO $1,968m / capex $1,090m / cash int $126m / cash tax $189m (FCF $752m); FY25 surged to CFO $4,784m / capex $1,449m / FCF $3,171m, funding shift to Net Cash."
+  },
+  {
+    "issuer_id": "anglogold",
     "sector": "Materials",
     "topic": "Q326 NI $787m & $879m Net Cash",
     "source": "AngloGold Ashanti Q326 (Nov-26)",
-    "note": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x)."
+    "note": "Q326 NI $787m at $4,239/oz gold; FY25 rev $9.89bn, adj EBITDA $6.29bn, net cash $879m (-0.14x).",
+    "issuer_name": "AngloGold Ashanti"
   },
   {
     "period": "9M26",
@@ -1016,90 +1130,125 @@
   },
   {
     "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials",
+    "topic": "25–26 Dec 26: Carlos Slim Discloses 3.2% Braskem Equity Stake (~11.2m Prefs)",
+    "source": "Market / Regulatory Disclosures (25-26 Dec 26)",
+    "note": "Mexican billionaire Carlos Slim (Control Empresarial de Capitales / Inbursa) accumulated ~11.2m Braskem shares (~3.2% equity stake; market cap ~$1.2bn), signaling deep-value industrial/restructuring optionality amid São Paulo Court's 30-day creditor adhesion window."
+  },
+  {
+    "issuer_id": "braskem",
     "section": "Credit News Update",
     "date": "2026-12-19",
     "source": "São Paulo 2nd Bankruptcy Court / Braskem CVM Filing (18-Dec-26)",
-    "note": "Court grants 30 days to formalize creditor adhesions and file definitive extrajudicial plan while extending stay protection to 20-Jun-27; Bahia 20 ktpa DCPD plant launched."
+    "note": "Court grants 30 days to formalize creditor adhesions and file definitive extrajudicial plan while extending stay protection to 20-Jun-27; Bahia 20 ktpa DCPD plant launched.",
+    "topic": "Court grants 30 days to formalize creditor adhesions and file defini",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials"
   },
   {
     "issuer_id": "braskem",
     "section": "Restructuring Timeline",
     "date": "2026-12-18",
     "source": "São Paulo Court / Braskem (17-Dec-26)",
-    "note": "São Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Camaçari specialty DCPD launch."
+    "note": "São Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Camaçari specialty DCPD launch.",
+    "topic": "São Paulo court granted 180-day stay extension & 30-day finalization",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials"
   },
   {
     "issuer_id": "braskem",
     "section": "News & Catalysts",
     "date": "2026-12-17",
     "source": "SDNY Docket / ICIS (Dec-26)",
-    "note": "Dissenting 2041 noteholders contested Braskem America Finance Ch.15 recognition while São Paulo court extended documentation window by 20 business days."
+    "note": "Dissenting 2041 noteholders contested Braskem America Finance Ch.15 recognition while São Paulo court extended documentation window by 20 business days.",
+    "topic": "Dissenting 2041 noteholders contested Braskem America Finance Ch",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials"
   },
   {
     "issuer_id": "braskem",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-16",
     "source": "SDNY Bankruptcy Docket / ElevenFlo (Dec-26)",
-    "note": "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap."
+    "note": "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap.",
+    "topic": "Mid-Dec-26 SDNY Ch",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials"
   },
   {
     "issuer_id": "braskem",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
-    "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec."
+    "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec.",
+    "topic": "07-08 Dec 2026 SDNY Ch",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials"
   },
   {
     "issuer_id": "braskem",
     "sector": "Materials",
     "topic": "08-Dec-26 NY Ch.15 Hearing & Opposition",
     "source": "Fitch / S&P / Filings (Dec-26)",
-    "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active."
+    "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active.",
+    "issuer_name": "Braskem S.A."
   },
   {
     "issuer_id": "braskem",
     "sector": "Materials",
     "topic": "24-Nov-26 Restructuring Details ($1.3bn Backstop / PIK Toggle)",
     "source": "Braskem Material Fact / PRNewswire (24-Nov-26)",
-    "note": "Agreement in principle ($10.9bn+ claims): $2.25bn rights ($1.3bn backstop), up to $3.6bn D2E, >=2031 10.5% takeback debt w/ PIK toggle thru Dec-28."
+    "note": "Agreement in principle ($10.9bn+ claims): $2.25bn rights ($1.3bn backstop), up to $3.6bn D2E, >=2031 10.5% takeback debt w/ PIK toggle thru Dec-28.",
+    "issuer_name": "Braskem S.A."
   },
   {
     "issuer_id": "braskem",
     "sector": "Materials",
     "topic": "Late-Nov 2026 Out-of-Court Restructuring Agreement in Principle",
     "source": "Morningstar / Bondblox (Nov-26)",
-    "note": "Agreement covering >$10.9bn claims: $2.25bn rights offering ($1.3bn Petrobras/IG4 backstop), up to $3.6bn D2E, maturities pushed to 2031 at 10.5% weighted coupon."
+    "note": "Agreement covering >$10.9bn claims: $2.25bn rights offering ($1.3bn Petrobras/IG4 backstop), up to $3.6bn D2E, maturities pushed to 2031 at 10.5% weighted coupon.",
+    "issuer_name": "Braskem S.A."
   },
   {
     "issuer_id": "braskem",
     "sector": "Materials",
     "topic": "Late-Nov 2026 $4.9B Rescue Agreement",
     "source": "Market / Company Disclosures (Nov-26)",
-    "note": "Agreed $4.9bn out-of-court restructuring ($1.3bn Petrobras/IG4 equity injection + $3.6bn D/E swap), averting formal RJ bankruptcy ahead of late-Nov deadline."
+    "note": "Agreed $4.9bn out-of-court restructuring ($1.3bn Petrobras/IG4 equity injection + $3.6bn D/E swap), averting formal RJ bankruptcy ahead of late-Nov deadline.",
+    "issuer_name": "Braskem S.A."
   },
   {
     "sector": "Materials / Chemicals",
     "topic": "Restructuring & Creditor Impasse",
     "source": "Desk Distressed Credit Strategy",
-    "note": "Braskem's filing for Recuperação Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45–56c are fundamentally backed by 66.3c Base Case recovery value."
+    "note": "Braskem's filing for Recuperação Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45–56c are fundamentally backed by 66.3c Base Case recovery value.",
+    "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A."
   },
   {
     "sector": "Materials / Chemicals",
     "topic": "Capital Structure Arbitrage (Long Senior / Short Hybrid)",
     "source": "Desk Distressed Credit Strategy",
-    "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10–18c recovery). The market is severely under-pricing the subordination risk of the 2081s."
+    "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10–18c recovery). The market is severely under-pricing the subordination risk of the 2081s.",
+    "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A."
   },
   {
     "sector": "Materials / Chemicals",
     "topic": "Strategic Value & Petrobras Integration Moat",
     "source": "J.P. Morgan Credit Research",
-    "note": "Braskem is the sole petrochemical cracker operator in Brazil, supplying over 70% of the country's resins and buying ~70% of Petrobras' domestic naphtha output. Petrobras cannot permit an uncontrolled operational liquidation of Braskem without paralyzing Brazilian industrial manufacturing. This strategic alignment ensures significant enterprise value preservation in restructuring."
+    "note": "Braskem is the sole petrochemical cracker operator in Brazil, supplying over 70% of the country's resins and buying ~70% of Petrobras' domestic naphtha output. Petrobras cannot permit an uncontrolled operational liquidation of Braskem without paralyzing Brazilian industrial manufacturing. This strategic alignment ensures significant enterprise value preservation in restructuring.",
+    "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A."
   },
   {
     "sector": "Materials / Chemicals",
     "topic": "Maceió Liabilities De-risking",
     "source": "Fitch Ratings",
-    "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Maceió relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises."
+    "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Maceió relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises.",
+    "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A."
   },
   {
     "issuer_id": "brd_ro",
@@ -1124,10 +1273,37 @@
   },
   {
     "issuer_id": "canpack",
+    "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+    "sector": "Industrials",
+    "topic": "15-Nov-26 Vyshgorod Ukraine Facility Drone Strike",
+    "source": "CANPACK Q3-26 Release (Subsequent Events)",
+    "note": "CANPACK's Vyshgorod beverage can plant in Ukraine suffered a drone strike on 15-Nov-26 and was taken offline for damage assessment; represents <3% of consolidated revenue but adds near-term CEE supply chain friction."
+  },
+  {
+    "issuer_id": "canpack",
+    "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+    "sector": "Industrials",
+    "topic": "10-Sep-26 Russia Exit ($122m Gross Proceeds / $355m Accounting Loss)",
+    "source": "CANPACK Q3-26 US GAAP Release",
+    "note": "Completed Russian business divestment on 10-Sep-26 for $122m gross cash proceeds, booking a non-cash/fx accounting disposal loss of ~$355m and removing Russian operational sanctions overhang."
+  },
+  {
+    "issuer_id": "canpack",
+    "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+    "sector": "Industrials",
+    "topic": "9M26 -$210m FCF Driven by $285m Capex & Factoring/Working Capital Timing",
+    "source": "CANPACK Q3-26 US GAAP Release",
+    "note": "9M26 beverage can volumes rose +8% YoY (sales +20%, Adj EBITDA $404m +5% YoY), while elevated growth capex ($285m vs $154m prior) & working capital/factoring swings pulled 9M26 FCF to -$210m."
+  },
+  {
+    "issuer_id": "canpack",
     "section": "Financials & Catalysts",
     "date": "2026-12-24",
     "source": "CANPACK Q3-26 Release (24-Nov-26) & Bond Profile",
-    "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch."
+    "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch.",
+    "topic": "9M26 Adj",
+    "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+    "sector": "Industrials"
   },
   {
     "sector": "Banks",
@@ -1762,6 +1938,30 @@
     "source": "Electrica 9M26 KPMG-Reviewed IAS 34 FS & FY25 IFRS FS"
   },
   {
+    "issuer_id": "eleving",
+    "issuer_name": "Eleving Group S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Oct/Nov-26 Liability Management: EUR 200m 9% 2032s Retire 13% 2028s",
+    "source": "Eleving 9M26 Interim Report (p.12)",
+    "note": "In Oct-26 Eleving issued EUR 200m 9.0% Oct-2032 senior secured bonds (XS3517354141), using proceeds to fully call EUR 90m 13% 2028 Eurobonds (DE000A3LL7M4) on 02-Nov-26 and pay down Mintos/euro facilities — eliminating Eurobond refinancing walls until Oct-2030."
+  },
+  {
+    "issuer_id": "eleving",
+    "issuer_name": "Eleving Group S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Strong Covenant Headroom (ICR 2.4x vs 1.25x min; Net Lev 3.6x vs 6.0x max)",
+    "source": "Eleving 9M26 Interim Report",
+    "note": "All three bond financial covenants maintain substantial cushions at 9M26: ICR 2.4x (min 1.25x), Net Debt/LTM Adj. EBITDA 3.6x (max 6.0x), and Capitalization >30% (min 15%)."
+  },
+  {
+    "issuer_id": "eleving",
+    "issuer_name": "Eleving Group S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Negative Headline CFO Reflects Sub-Prime Loan Book Originations",
+    "source": "Eleving FY25 AR & 9M26 Report",
+    "note": "9M26 CFO (-EUR 56.7m) reflects rapid working-capital deployment into vehicle financing & consumer loan originations rather than operating weakness (9M26 revenue EUR 263.8m already beat FY25 full-year EUR 250.0m, with Adj EBITDA EUR 103.4m)."
+  },
+  {
     "issuer_id": "emaar",
     "issuer_name": "Emaar Properties",
     "sector": "Real Estate",
@@ -2151,10 +2351,37 @@
   },
   {
     "issuer_id": "ferrexpo",
+    "issuer_name": "Ferrexpo plc",
+    "sector": "Materials",
+    "topic": "FPM Asset Freeze & Domestic Ukrainian Litigation Overhang",
+    "source": "Ferrexpo Filings (2026)",
+    "note": "Ukrainian judicial proceedings over 49.5% FPM share seizure and historic shareholder claims continue to weigh on corporate governance and domestic bank/supplier flexibility."
+  },
+  {
+    "issuer_id": "ferrexpo",
+    "issuer_name": "Ferrexpo plc",
+    "sector": "Materials",
+    "topic": "Sep-26 $100m Equity Raise & $2.97m Swiss Frozen Cash Recovery",
+    "source": "Ferrexpo H126 Interim Results (24-Sep-26)",
+    "note": "Zero funded financial debt (only $9.0m IFRS 16 leases vs $30.4m H126 cash prior to $100m Sep-26 equity issue); wartime Black Sea export & VAT refund blockage drove -$4.0m H126 EBITDA."
+  },
+  {
+    "issuer_id": "ferrexpo",
+    "issuer_name": "Ferrexpo plc",
+    "sector": "Materials",
+    "topic": "01–25 Dec 26: Ukraine Supreme Court FPM Ruling & UAH 676.5m Re-Audit Dispute",
+    "source": "Ferrexpo LSE RNS / Ukrainian Court Filings (Dec-26)",
+    "note": "Ukraine's Supreme Court upheld an adverse legal ruling affecting Ferrexpo Poltava Mining (FPM) alongside a ~UAH 676.5m (~$16m) tax/royalty re-audit assessment, adding judicial overhang despite the post-H126 $100m equity raise."
+  },
+  {
+    "issuer_id": "ferrexpo",
     "section": "Financials & Ukraine Peer Read-Across",
     "date": "2026-12-25",
     "source": "Ferrexpo FY25 & H1-26 LSE Filings",
-    "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT."
+    "note": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30.4m cash + $100m Sep-26 equity raise): H1-26 rev $196.4m (-57%), EBITDA -$4.0m, OCF -$24.0m on grid strikes & $82.7m withheld VAT.",
+    "topic": "Debt-free Ukrainian iron ore peer to Metinvest ($9m leases vs $30",
+    "issuer_name": "Ferrexpo plc",
+    "sector": "Materials"
   },
   {
     "issuer_id": "fertiglobe",
@@ -2322,6 +2549,30 @@
     "topic": "Sovereign Balancing & Guarantees",
     "source": "Ministry of Finance Disclosures",
     "note": "Strategic national utility champions benefit from government balancing accounts or explicit fuel supply guarantees, mitigating commodity price volatility."
+  },
+  {
+    "issuer_id": "genel",
+    "issuer_name": "Genel Energy plc",
+    "sector": "Oil & Gas",
+    "topic": "14-Dec-26 Capricorn Energy $436m Merger Close & $200m Unified Bond",
+    "source": "Genel LSE RNS / Q3-26 Update (Dec-26)",
+    "note": "Closed $436m acquisition of Capricorn Energy plc on 14-Dec-26 using standalone cash ($194m at Q3-26), $125m MCB bridge loan, and an expanded $200m unified Apr-2030 Nordic bond (NO0013512384) adding Egypt Western Desert production and EGPC/Shell receivables."
+  },
+  {
+    "issuer_id": "genel",
+    "issuer_name": "Genel Energy plc",
+    "sector": "Oil & Gas",
+    "topic": "H126 Standalone Earnings Air-Pocket (Rev $13.4m, EBITDAX -$4.2m)",
+    "source": "Genel H1 2026 Interim Results",
+    "note": "H126 standalone cash flow dropped to $0.3m (FCF -$25.4m) due to ITP export restart transition & delayed crude lifting payments at Tawke; standalone cash nevertheless exited Q3-26 at $194m (~$103m net cash) prior to Capricorn close."
+  },
+  {
+    "issuer_id": "genel",
+    "issuer_name": "Genel Energy plc",
+    "sector": "Oil & Gas",
+    "topic": "Post-Merger Dual Jurisdictional Risk: KRI / ITP + Egypt EGPC Working Capital",
+    "source": "Genel FY25 / H126 Filings",
+    "note": "Bondholders trade pure KRI sovereign-payment arrears risk for a mix of KRI plus Egypt's EGPC receivable cycle (~$150m+ historical Egypt overdue dynamics at Capricorn), making EGPC collection velocity the #1 2027 credit driver to retire the $125m MCB bridge."
   },
   {
     "issuer_id": "georgia_capital",
@@ -2758,10 +3009,35 @@
   },
   {
     "issuer_id": "inpost",
+    "issuer_name": "InPost S.A.",
+    "sector": "Industrials",
+    "topic": "Q2-26 LTM Geographic Mix & Structural Leverage (2.5x Net)",
+    "source": "InPost Sep-26 Bond Presentation (pp.4, 35)",
+    "note": "Across 68,925 APMs+PUDOs generating EUR 3.8bn LTM revenue, Poland contributed 46% revenue / higher EBITDA margin while UK/Ireland (26%) & Eurozone (28%) drive international volume scaling."
+  },
+  {
+    "issuer_id": "inpost",
+    "issuer_name": "InPost S.A.",
+    "sector": "Industrials",
+    "topic": "98% Expansion Capex Discretionary Flexibility & 15-Year APM Useful Life",
+    "source": "InPost Sep-26 Bond Presentation (pp.27-28)",
+    "note": "Maintenance capex runs <0.5% of revenue; ~98% of capex (PLN 864m in H126) is discretionary APM locker deployment across UK/Eurozone with APM depreciable life extended to 15 years."
+  },
+  {
+    "issuer_id": "inpost",
+    "issuer_name": "InPost S.A.",
+    "sector": "Industrials",
+    "topic": "16-Jun-26 Allegro Non-Binding LoI Renewal Framework (Pre-Nov-27 Expiry)",
+    "source": "InPost Sep-26 Bond Presentation (p.38)",
+    "note": "Existing 7-year Allegro delivery contract runs through Nov-2027; on 16-Jun-26 InPost & Allegro signed a non-binding LoI to extend the partnership, mitigating headline contract-cliff risk."
+  },
+  {
+    "issuer_id": "inpost",
     "sector": "Industrials",
     "topic": "Filings & Credit Assessment",
     "source": "InPost FY24/FY25 Annual Reports & H1 2026 Filings",
-    "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag."
+    "note": "InPost scaled past 68,000 APMs with FY25 revenue up 34.7% YoY to PLN 14.71bn and Q126 revenue +31% YoY. Net leverage sits comfortably at 2.5x following the Sep-25 EUR 850m 4.00% Apr-31 senior notes refinancing that redeemed the 2027 notes. Watch front-loaded international APM capex (PLN 864m in H126) and UK/Yodel integration margin drag.",
+    "issuer_name": "InPost S.A."
   },
   {
     "sector": "Banks",
@@ -3083,6 +3359,30 @@
     "topic": "9M26 $500m+ Debt Cut",
     "source": "Kosmos Energy Q3/9M 2026 Release",
     "note": "9M26 EBITDAX ~$800m (~2x YoY); net debt slashed >$500m YTD to $2.47bn (target <$2.4bn YE26)."
+  },
+  {
+    "issuer_id": "kruk",
+    "issuer_name": "KRUK S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Accounting EBITDA vs Cash EBITDA Bridge (IFRS 9 NPL Servicer Mechanics)",
+    "source": "KRUK FY25 Note 27 & Q3-26 Pres p.17",
+    "note": "Under IFRS, NPL portfolio principal amortisation is netted inside portfolio revenue; KRUK's Cash EBITDA adds actual principal recoveries back (PLN 2,665m FY25 vs PLN 1,643m EBITDA; PLN 2,049m 9M26 vs PLN 1,169m EBITDA), keeping covenant leverage at 2.7x vs 4.0x max."
+  },
+  {
+    "issuer_id": "kruk",
+    "issuer_name": "KRUK S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Oct-26 RCF Upsize (+EUR 265m to EUR 1,020m due 2031) & Tighter Bond Margins",
+    "source": "KRUK Q3-26 Presentation p.6 & Moody's",
+    "note": "KRUK holds Moody's Ba1 Stable (Oct-26), upsized its DNB/ING/Santander/PKO/Pekao RCF to EUR 1,020m through Jul-2031, issued 7Y+ PLN bonds at record-tight WIBOR+250bp, and called higher-cost WIBOR+450bp AL3 notes."
+  },
+  {
+    "issuer_id": "kruk",
+    "issuer_name": "KRUK S.A.",
+    "sector": "Diversified Financials",
+    "topic": "Regional Mix & Q3-26 Recovery Variance in Romania/Spain",
+    "source": "KRUK Q3-26 Presentation pp.4-14",
+    "note": "Portfolio carrying value reached PLN 12.2bn (89% of assets; 37% Poland, 29% Italy, 17% Romania, 15% Spain). While 9M26 actual recoveries outperformed projections (+PLN 87m total), Q3 Romania and Spain collections lagged expectations and FX/revaluation trimmed IFRS profit -14% YoY to PLN 753m."
   },
   {
     "sector": "Banks",
@@ -3528,10 +3828,19 @@
   },
   {
     "issuer_id": "mol",
+    "issuer_name": "MOL Group",
+    "sector": "Energy",
+    "topic": "9M26 Dual-Currency Cash Flow & Balance Sheet (HUF Statutory vs USD Reported)",
+    "source": "MOL Q3/9M-26 IR Report",
+    "note": "MOL 9M26 statutory HUF statements show HUF 835,843m OCF, HUF 1,225,495m gross debt, and HUF 686,398m cash (matching reported $1,367m net debt / 0.30x leverage and $2,748m USD OCF / $1,366m FCF)."
+  },
+  {
+    "issuer_id": "mol",
     "sector": "Energy",
     "topic": "Q326 Results: Net Debt $1.37bn & 0.30x Leverage",
     "source": "MOL Group IR Filings (Nov-26)",
-    "note": "Q326 net debt fell to $1,367m (from $1,541m YE25), net leverage 0.30x, upstream >95 mboepd."
+    "note": "Q326 net debt fell to $1,367m (from $1,541m YE25), net leverage 0.30x, upstream >95 mboepd.",
+    "issuer_name": "MOL Group"
   },
   {
     "issuer_id": "mol",
@@ -3562,7 +3871,8 @@
     "sector": "Energy",
     "topic": "9M26 0.3x Net Leverage",
     "source": "MOL Group Q3/9M 2026 Release",
-    "note": "Q326 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt down to $1.54bn (0.3x net leverage vs <1.0x target)."
+    "note": "Q326 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt down to $1.54bn (0.3x net leverage vs <1.0x target).",
+    "issuer_name": "MOL Group"
   },
   {
     "issuer_id": "mondi",
@@ -3853,17 +4163,27 @@
   },
   {
     "issuer_id": "ooredoo",
+    "issuer_name": "Ooredoo QPSC",
+    "sector": "Technology",
+    "topic": "Syntys AI Data-Centre Spinout & Zain TowerCo JV Carve-Outs",
+    "source": "Ooredoo 9M26 QSE Release",
+    "note": "Ooredoo achieved 9M26 FCF of QAR 5.71bn (+11.2% YoY) alongside zero net debt (QAR 11.2bn gross debt vs QAR 11.9bn net cash reserves) while scaling its Syntys data-centre platform and closing the first wave of the Zain Tower JV."
+  },
+  {
+    "issuer_id": "ooredoo",
     "sector": "Technology",
     "topic": "FY25 Audited & 9M26 QSE Results (0.4x Net Lev, QAR 5.7bn FCF)",
     "source": "Ooredoo IR (Nov-26)",
-    "note": "FY25 rev QAR 24.60bn, EBITDA QAR 10.49bn, net debt QAR 4.11bn (0.4x); 9M26 EBITDA QAR 8.48bn (44.7%), FCF QAR 5.71bn."
+    "note": "FY25 rev QAR 24.60bn, EBITDA QAR 10.49bn, net debt QAR 4.11bn (0.4x); 9M26 EBITDA QAR 8.48bn (44.7%), FCF QAR 5.71bn.",
+    "issuer_name": "Ooredoo QPSC"
   },
   {
     "issuer_id": "ooredoo",
     "sector": "Technology",
     "topic": "9M 2026 Earnings & Zain Tower JV",
     "source": "Ooredoo Earnings Release (28-Oct-26)",
-    "note": "9M26 rev QAR 19.0bn (+4.3% YoY), EBITDA QAR 8.5bn (+6.3%, 44.7% margin), FCF QAR 5.7bn (+11.2% YoY), NPAT QAR 2.9bn; completed first closing of Zain regional tower JV."
+    "note": "9M26 rev QAR 19.0bn (+4.3% YoY), EBITDA QAR 8.5bn (+6.3%, 44.7% margin), FCF QAR 5.7bn (+11.2% YoY), NPAT QAR 2.9bn; completed first closing of Zain regional tower JV.",
+    "issuer_name": "Ooredoo QPSC"
   },
   {
     "issuer_id": "ooredoo",
@@ -3978,6 +4298,30 @@
     "topic": "9M26 -0.06x Net Cash",
     "source": "PKN Orlen Q3/9M 2026 Release",
     "note": "Q326 LIFO EBITDA PLN 14.8bn, 9M26 LIFO EBITDA PLN 42.8bn, gross debt PLN 30.5bn, net leverage -0.06x (net cash)."
+  },
+  {
+    "issuer_id": "ormat",
+    "issuer_name": "Ormat Technologies, Inc.",
+    "sector": "Utilities",
+    "topic": "$1.0bn Mar-2031 Low-Coupon Convertible Financing & Cash Cushion",
+    "source": "Ormat 9M26 Form 10-Q (05-Nov-26)",
+    "note": "In 9M26 Ormat raised $976.1m net from $825m 1.50% Series A & $175m 0.00% Series B Convertible Notes due Mar-2031, prepaid $310.9m of 2027 converts (leaving $361.0m due 2027), and lifted unrestricted cash from $147.4m to $348.0m ($512.1m incl restricted)."
+  },
+  {
+    "issuer_id": "ormat",
+    "issuer_name": "Ormat Technologies, Inc.",
+    "sector": "Utilities",
+    "topic": "Growth Capex & ITC Tax-Equity Cash Flow Mechanics",
+    "source": "Ormat 10-K & 9M26 10-Q",
+    "note": "Strict FCF (CFO less capex) is structurally negative (-$76.8m FY24, -$284.7m FY25, -$195.6m 9M26) because Ormat invests $425-$620m/yr into US geothermal/BESS assets that monetize Federal tax credits via Financing CFs (+$51.9m in 9M26; +$109.8m in 9M25) rather than CFO."
+  },
+  {
+    "issuer_id": "ormat",
+    "issuer_name": "Ormat Technologies, Inc.",
+    "sector": "Utilities",
+    "topic": "Israeli / US Dual Debt & Non-Recourse Ring-Fencing (88.3% Fixed)",
+    "source": "Ormat 9M26 Form 10-Q Note",
+    "note": "Of $3,086.1m total carrying debt at 30-Sep-26, $761.1m is ring-fenced non-recourse project debt (incl. Jun-26 $75m PGIM 6.14% 2036 notes; OFC2 covenant cured Q3-26, DAC1 lockup trivial at $0.5m), leaving ~$2.32bn full-recourse parent debt supported by long-term PPAs & Israel/US industrial backlog."
   },
   {
     "issuer_id": "otp",
@@ -4550,17 +4894,27 @@
   },
   {
     "issuer_id": "sasol",
+    "issuer_name": "Sasol Ltd",
+    "sector": "Energy",
+    "topic": "FY25-FY26 Gross Debt Deleveraging (Ex-Leases vs IFRS 16 Leases)",
+    "source": "Sasol FY26 Audited AFS",
+    "note": "Ex-lease gross debt dropped from ZAR 105,495m (FY25) to ZAR 95,394m (FY26); including IFRS 16 lease liabilities (~ZAR 15.7bn) total debt declined from ZAR 120,672m to ZAR 111,084m."
+  },
+  {
+    "issuer_id": "sasol",
     "sector": "Energy",
     "topic": "S&P Outlook Revised to Stable (BB+)",
     "source": "S&P Global Ratings (Nov-26)",
-    "note": "Nov-26: S&P revised Sasol outlook to Stable from Negative (BB+ affirmed) on FY26 deleveraging ($3.3bn net debt)."
+    "note": "Nov-26: S&P revised Sasol outlook to Stable from Negative (BB+ affirmed) on FY26 deleveraging ($3.3bn net debt).",
+    "issuer_name": "Sasol Ltd"
   },
   {
     "issuer_id": "sasol",
     "sector": "Energy",
     "topic": "FY26 Audited Deleveraging & FCF",
     "source": "Sasol FY26 IFRS (2026)",
-    "note": "FY26 rev R272.1bn, Adj EBITDA R60.7bn (+17%), capex R20.9bn (-18%), FCF R11.9bn, cash R43.3bn, net debt $3.3bn."
+    "note": "FY26 rev R272.1bn, Adj EBITDA R60.7bn (+17%), capex R20.9bn (-18%), FCF R11.9bn, cash R43.3bn, net debt $3.3bn.",
+    "issuer_name": "Sasol Ltd"
   },
   {
     "issuer_id": "sasol",
@@ -4667,52 +5021,75 @@
   },
   {
     "issuer_id": "sibanye",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials",
+    "topic": "23-Dec-26 100% $500m 2028 Convertible Conversion (~399m Shares, -$500m Debt)",
+    "source": "Sibanye-Stillwater SENS (23-Dec-26)",
+    "note": "All $500m of 4.25% Nov-2028 convertible bonds (XS2725834043) elected conversion into 398,946,762 (~399m) ordinary shares ahead of call, slicing gross debt by $500m with $0 cash outflow."
+  },
+  {
+    "issuer_id": "sibanye",
     "sector": "Materials",
     "topic": "SEC 20-F FY24 ZAR Cash Flow Audit Trail",
     "source": "SEC EDGAR Form 20-F XBRL (CIK0001786909)",
-    "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call."
+    "note": "Stored FY24 audited ZAR lines (CFO R10.11bn, Capex R21.57bn, Cash Int R2.10bn, Tax R1.45bn, Borrowings R41.69bn) cleanly in ZAR supplementary_data alongside 21-Dec DRDGOLD R818m deal & $500m CB call.",
+    "issuer_name": "Sibanye-Stillwater"
   },
   {
     "issuer_id": "sibanye",
     "sector": "Metals & Mining",
     "topic": "18-Dec-26 $220m Mimosa Disposal & 21-Dec CB Call",
     "source": "Sibanye-Stillwater SENS / Miningmx (18-Dec-26)",
-    "note": "Agreed $220m cash disposal of 50% Mimosa PGM stake to Implats + Beatrix 4 extension; 21-Dec cash redemption of remaining unconverted $500m 2028 CBs."
+    "note": "Agreed $220m cash disposal of 50% Mimosa PGM stake to Implats + Beatrix 4 extension; 21-Dec cash redemption of remaining unconverted $500m 2028 CBs.",
+    "issuer_name": "Sibanye-Stillwater"
   },
   {
     "issuer_id": "sibanye",
     "section": "News & Catalysts",
     "date": "2026-12-17",
     "source": "Sibanye-Stillwater SENS / IR (16–17 Dec-26)",
-    "note": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted $500m 4.25% 2028 CBs (XS2725834043) alongside routine Kwezi shaft avoidance filings."
+    "note": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted $500m 4.25% 2028 CBs (XS2725834043) alongside routine Kwezi shaft avoidance filings.",
+    "topic": "Approaching 21-Dec-26 Optional Redemption settlement for unconverted",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials"
   },
   {
     "issuer_id": "sibanye",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-14",
     "source": "Sibanye-Stillwater / EQS / Sharenet (Dec-26)",
-    "note": "Post-11-Dec-26 conversion deadline: $500m 4.25% 2028 convertible bond (XS2725834043) heads to 21-Dec-26 cash redemption for any unconverted balance, finalizing ~50% gross debt reduction toward $1.1bn."
+    "note": "Post-11-Dec-26 conversion deadline: $500m 4.25% 2028 convertible bond (XS2725834043) heads to 21-Dec-26 cash redemption for any unconverted balance, finalizing ~50% gross debt reduction toward $1.1bn.",
+    "topic": "Post-11-Dec-26 conversion deadline",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials"
   },
   {
     "issuer_id": "sibanye",
     "section": "Recent News & Credit Catalysts",
     "date": "2026-12-12",
     "source": "Dec-26 Verified Research / Filings",
-    "note": "11-Dec-26 Convert Deadline Passed: Final conversion deadline expired 11-Dec-26 on $500m 4.25% 2028 convertible bonds (up to ~398.9m shares); unconverted notes set for cash redemption on 21-Dec-26."
+    "note": "11-Dec-26 Convert Deadline Passed: Final conversion deadline expired 11-Dec-26 on $500m 4.25% 2028 convertible bonds (up to ~398.9m shares); unconverted notes set for cash redemption on 21-Dec-26.",
+    "topic": "11-Dec-26 Convert Deadline Passed",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials"
   },
   {
     "issuer_id": "sibanye",
     "sector": "Materials",
     "topic": "Nov-26 $500m CB Early Redemption & Q326 EBITDA $662m",
     "source": "Sibanye-Stillwater / OrePulse (Nov-26)",
-    "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m)."
+    "note": "Announced Nov-26 early redemption of $500m 4.25% 2028 CB (XS2725834043) targeting ~$1.1bn gross debt; Q326 adj EBITDA R10.8bn ($662m).",
+    "issuer_name": "Sibanye-Stillwater"
   },
   {
     "issuer_id": "sibanye",
     "section": "Capital Structure",
     "date": "2026-12-24",
     "source": "Sibanye SENS (23-Dec-26)",
-    "note": "100% ($500m) 2028 CB converted into 398.9m shares on 21-Dec-26 redemption; gross debt cut -$500m with zero cash outflow."
+    "note": "100% ($500m) 2028 CB converted into 398.9m shares on 21-Dec-26 redemption; gross debt cut -$500m with zero cash outflow.",
+    "topic": "100% ($500m) 2028 CB converted into 398",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials"
   },
   {
     "sector": "TMT",
@@ -4997,6 +5374,30 @@
     "note": "9M26 rev SAR 60.10bn (+3.7%), op profit SAR 11.28bn (+4.1%), NI SAR 10.92bn, cash dividends SAR 8.2bn."
   },
   {
+    "issuer_id": "sweihan",
+    "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+    "sector": "Utilities",
+    "topic": "88.9% EBITDA Margin & 1.30x Scheduled Principal Cash Coverage",
+    "source": "Sweihan EY-Audited FY25 FS",
+    "note": "Minimal O&M/capex (AED 0.19m in FY25) enabled AED 200.79m EBITDA (88.9% margin) and AED 92.95m post-interest FCF, comfortably covering AED 71.57m scheduled bond amortisation while cutting net leverage from 11.48x to 10.83x."
+  },
+  {
+    "issuer_id": "sweihan",
+    "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+    "sector": "Utilities",
+    "topic": "60% TAQA Ownership & AA-Rated EWEC 30-Year Offtake",
+    "source": "Sweihan Offering / FY25 FS",
+    "note": "Owned 60% by TAQA (AA-), 20% Marubeni, 20% JinkoPower; zero merchant power exposure under 30Y take-or-pay PPA with Abu Dhabi's EWEC running past the Jan-2049 bond maturity."
+  },
+  {
+    "issuer_id": "sweihan",
+    "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+    "sector": "Utilities",
+    "topic": "Single-Asset Concentration & UAE 9% Corporate Tax Introduction",
+    "source": "Sweihan FY25 FS",
+    "note": "Incurred modest AED 0.16m UAE corporate tax in FY25 (first year) with PBT near breakeven (-AED 0.30m vs -AED 6.78m FY24 due to AED 105.5m annual depreciation). Single-site Al Ain solar plant relies on contractual deemed-generation protections for grid curtailment."
+  },
+  {
     "issuer_id": "tabreed",
     "sector": "Utilities",
     "topic": "Filings & Credit Assessment",
@@ -5268,38 +5669,51 @@
   },
   {
     "issuer_id": "tullow",
+    "issuer_name": "Tullow Oil",
+    "sector": "Energy",
+    "topic": "10–11 Dec 26: >=66.67% Consent Passed, 30-Apr-27 Milestone & $56.0m Redemption",
+    "source": "Tullow Oil RNS / Fourth Supplemental Indenture",
+    "note": "Consent solicitation passed with >=66.67% bondholder support executing the Fourth Supplemental Indenture: extends corporate debt restructuring milestone to 30-Apr-27 alongside a $56.0m cash partial redemption of Senior Secured Notes."
+  },
+  {
+    "issuer_id": "tullow",
     "sector": "Energy",
     "topic": "11-Dec-26 Consent Solicitation Passed",
     "source": "Tullow Oil RNS (11-Dec-26)",
-    "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments."
+    "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments.",
+    "issuer_name": "Tullow Oil"
   },
   {
     "issuer_id": "tullow",
     "sector": "Energy",
     "topic": "Late-Nov-26 Production >42 kboepd Beat",
     "source": "Fitch / S&P / Filings (Dec-26)",
-    "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance."
+    "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance.",
+    "issuer_name": "Tullow Oil"
   },
   {
     "issuer_id": "tullow",
     "sector": "Energy",
     "topic": "Late-Nov 26 Production Guidance Boost",
     "source": "Tullow Oil Late-Nov 2026 Operational Update",
-    "note": "Raised FY26 production guidance on Jubilee/TEN performance alongside $387m Ghana ICC settlement & $160m-$210m FCF guidance."
+    "note": "Raised FY26 production guidance on Jubilee/TEN performance alongside $387m Ghana ICC settlement & $160m-$210m FCF guidance.",
+    "issuer_name": "Tullow Oil"
   },
   {
     "issuer_id": "tullow",
     "sector": "Energy",
     "topic": "Nov-26 $387m Ghana Tax Arbitration Settlement & Revised $160m-$210m FCF",
     "source": "Tullow Oil RNS / Global Banking & Finance (Nov-26)",
-    "note": "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing."
+    "note": "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing.",
+    "issuer_name": "Tullow Oil"
   },
   {
     "issuer_id": "tullow",
     "sector": "Energy",
     "topic": "Nov-26 ~$48M Senior Secured Paydown",
     "source": "Tullow Oil RNS / S&P / Fitch (Nov-26)",
-    "note": "Executed ~$48m open-market senior secured note paydown following 2026 restructuring (maturities extended to Nov-28, rated CCC+); Ghana $393m ICC tax award cash vs offset structure remains critical."
+    "note": "Executed ~$48m open-market senior secured note paydown following 2026 restructuring (maturities extended to Nov-28, rated CCC+); Ghana $393m ICC tax award cash vs offset structure remains critical.",
+    "issuer_name": "Tullow Oil"
   },
   {
     "issuer_id": "tullow",
@@ -5327,17 +5741,29 @@
   },
   {
     "issuer_id": "tupras",
+    "issuer_name": "Tüpraş (Turkish Petroleum)",
+    "sector": "Energy",
+    "topic": "TRY 33bn Oct-26 Dividend Completion & $700m Entek/Refinery Capex",
+    "source": "Tupras 9M26 Interim Report",
+    "note": "Completed TRY 33bn total 2026 cash dividend on 02-Oct-26 while lifting net cash to TRY 165.4bn (cash TRY 255.5bn). 9M26 capex reached $531.5m (FY26 guidance $700m) including Entek's 214 MW Niculesti Romania solar investment."
+  },
+  {
+    "issuer_id": "tupras",
     "section": "9M26 Balance Sheet & Guidance",
     "date": "2026-12-18",
     "source": "Tüpraş 9M26 KAP / IR",
-    "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m."
+    "note": "9M26 cash surged to TRY 255.5bn (vs TRY 133.3bn YE25), total assets TRY 972.1bn, net profit TRY 121.3bn (after TRY 33bn 2026 dividends); FY26 capex guided at ~$700m.",
+    "topic": "9M26 cash surged to TRY 255",
+    "issuer_name": "Tüpraş (Turkish Petroleum)",
+    "sector": "Energy"
   },
   {
     "issuer_id": "tupras",
     "sector": "Energy",
     "topic": "9M26 Blockbuster Margins & Net Cash",
     "source": "Tüpraş KAP / IR (Nov-26)",
-    "note": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25)."
+    "note": "9M26 rev TRY 1,174.1bn, NPAT TRY 122.1bn, Q3 margin $36.3/bbl, net cash TRY 165.4bn (up from TRY 57bn YE25).",
+    "issuer_name": "Tüpraş (Turkish Petroleum)"
   },
   {
     "issuer_id": "tupras",
@@ -5368,7 +5794,8 @@
     "sector": "Energy",
     "topic": "FY26 Guidance Hike ($20-22/bbl NRM)",
     "source": "Tüpraş Q3/9M 2026 Release",
-    "note": "Upgraded FY26 Net Refining Margin guidance to $20.0-$22.0/bbl (from $13.0-$15.0/bbl) after 9M NRM hit $23.0/bbl at 106% Q3 utilization; net cash intact."
+    "note": "Upgraded FY26 Net Refining Margin guidance to $20.0-$22.0/bbl (from $13.0-$15.0/bbl) after 9M NRM hit $23.0/bbl at 106% Q3 utilization; net cash intact.",
+    "issuer_name": "Tüpraş (Turkish Petroleum)"
   },
   {
     "issuer_id": "turk_exim",
@@ -5529,10 +5956,37 @@
   },
   {
     "issuer_id": "united_group",
+    "issuer_name": "United Group B.V.",
+    "sector": "Technology, Media & Telecoms",
+    "topic": "9M26 Core Telecom Resilience (EBITDAaL EUR 734.5m +10% YoY, 4.56x Net Lev)",
+    "source": "United Group 9M26 Release",
+    "note": "9M26 revenue climbed +8% YoY to EUR 2,150.0m (LTM EUR 2.90bn) and Adjusted EBITDAaL grew +10% YoY to EUR 734.5m (LTM EUR 979m), edging net leverage down to 4.56x (vs 4.59x H126)."
+  },
+  {
+    "issuer_id": "united_group",
+    "issuer_name": "United Group B.V.",
+    "sector": "Technology, Media & Telecoms",
+    "topic": "Non-Core Asset Disposals (EUR 60.5m Nova ICT, Adria News, D Express)",
+    "source": "United Group 9M26 Release",
+    "note": "Accelerated Balkan non-core pruning via EUR 60.5m Nova ICT disposal alongside Adria News and D Express sales, channeling cash proceeds to fiber/5G capex (EUR 502.3m 9M26) and leverage stability."
+  },
+  {
+    "issuer_id": "united_group",
+    "issuer_name": "United Group B.V.",
+    "sector": "Technology, Media & Telecoms",
+    "topic": "EUR 2.06bn 2025-26 Refinancing + Oct-26 EUR 200m 2031s: Zero Maturities Pre-2030",
+    "source": "United Group 9M26 Results / Oct-26 RNS",
+    "note": "Executed EUR 2.06bn refinancing wave plus Oct-26 EUR 200m 2031 bond tap, completely clearing corporate bond maturities ahead of 2030 (XS2919880679 Oct-31, Jan-32, May-33)."
+  },
+  {
+    "issuer_id": "united_group",
     "section": "Financials & Capital Structure",
     "date": "2026-12-19",
     "source": "United Group 9M26 Release & Refinancing Docs",
-    "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes."
+    "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes.",
+    "topic": "9M26 rev EUR 2",
+    "issuer_name": "United Group B.V.",
+    "sector": "Technology, Media & Telecoms"
   },
   {
     "issuer_id": "uzauto",

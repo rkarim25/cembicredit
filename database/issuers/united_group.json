@@ -16,7 +16,7 @@
     "model_file": "United_Group_Credit_Model.xlsx",
     "notion_id": "43b1d0ad-68c6-8161-94f4-c3839e03490b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/United_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 19-Dec-26 from United Group Official Results Releases (FY23A, 9M25, H126, 9M26), Refinancing Disclosures & S&P Perimeter Summaries (EUR m); quotes await [BBG]",
@@ -222,7 +222,7 @@
     "thesis": "Post-April 2025 EUR 1.5bn Serbia SBB exit, United Group operates as a focused EU-4 converged telecom and fiber challenger (Greece, Bulgaria, Croatia, Slovenia) generating LTM Adjusted EBITDAaL of EUR 979m (+10% YoY in 9M26) with moderating FTTH capex (-8% YoY in 9M26 to EUR 502m) and a cleared bond maturity wall to Feb-2030."
   },
   "credit_view": {
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Marketweight / EU-Focused HY Telecom Refinancing Play (B2 / B Stable)",
       "target_price": null,
@@ -243,6 +243,7 @@
     ],
     "background": "BC Partners-backed United Group B.V. (headquartered in the Netherlands) is Southeast Europe's leading alternative converged telecom and pay-TV operator across Greece (Nova), Bulgaria (Vivacom), Croatia, and Slovenia (Telemach), following the April-25 EUR 1.5bn sale of SBB Serbia and Balkan sports rights.",
     "recent_drivers": [
+      "26-Dec-26 Peer Enrichment: Integrated Oct-26 EUR 200m 2031 notes (zero maturities pre-2030), EUR 60.5m Nova ICT / Adria News / D Express disposals, and 4.56x 9M26 leverage.",
       "9M26 Results (united.group): Revenue EUR 2,150.0m (+8% YoY; LTM EUR 2.90bn), Adjusted EBITDAaL EUR 734.5m (+10% YoY; LTM EUR 979m), ex-lease capex EUR 502.3m (-8% YoY), reported net leverage edged down to 4.56x (from 4.59x H126).",
       "2025\u20132026 Refinancing Wave: Issued EUR 400m 6.25% Jan-32 notes in Dec-25 and completed EUR 1.5bn 2033 FRN / PIYC PIK transaction in early 2026, leaving zero bond maturities before 2030.",
       "H126 Results & April-25 Serbia Sale: H126 revenue EUR 1,452.6m (+5% YoY), EBITDAaL EUR 487.5m (+9% YoY), cash EUR 305.8m; post-Serbia (EUR 1.5bn EV) portfolio focused 100% on EU core."
@@ -305,10 +306,37 @@
   "annotations": [
     {
       "issuer_id": "united_group",
+      "issuer_name": "United Group B.V.",
+      "sector": "Technology, Media & Telecoms",
+      "topic": "9M26 Core Telecom Resilience (EBITDAaL EUR 734.5m +10% YoY, 4.56x Net Lev)",
+      "source": "United Group 9M26 Release",
+      "note": "9M26 revenue climbed +8% YoY to EUR 2,150.0m (LTM EUR 2.90bn) and Adjusted EBITDAaL grew +10% YoY to EUR 734.5m (LTM EUR 979m), edging net leverage down to 4.56x (vs 4.59x H126)."
+    },
+    {
+      "issuer_id": "united_group",
+      "issuer_name": "United Group B.V.",
+      "sector": "Technology, Media & Telecoms",
+      "topic": "Non-Core Asset Disposals (EUR 60.5m Nova ICT, Adria News, D Express)",
+      "source": "United Group 9M26 Release",
+      "note": "Accelerated Balkan non-core pruning via EUR 60.5m Nova ICT disposal alongside Adria News and D Express sales, channeling cash proceeds to fiber/5G capex (EUR 502.3m 9M26) and leverage stability."
+    },
+    {
+      "issuer_id": "united_group",
+      "issuer_name": "United Group B.V.",
+      "sector": "Technology, Media & Telecoms",
+      "topic": "EUR 2.06bn 2025-26 Refinancing + Oct-26 EUR 200m 2031s: Zero Maturities Pre-2030",
+      "source": "United Group 9M26 Results / Oct-26 RNS",
+      "note": "Executed EUR 2.06bn refinancing wave plus Oct-26 EUR 200m 2031 bond tap, completely clearing corporate bond maturities ahead of 2030 (XS2919880679 Oct-31, Jan-32, May-33)."
+    },
+    {
+      "issuer_id": "united_group",
       "section": "Financials & Capital Structure",
       "date": "2026-12-19",
       "source": "United Group 9M26 Release & Refinancing Docs",
-      "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes."
+      "note": "9M26 rev EUR 2.15bn (+8%), EBITDAaL EUR 734.5m (+10%, LTM EUR 979m), capex EUR 502.3m (-8%), net leverage 4.56x; zero bond maturities before Feb-2030 across 2030-2033 notes.",
+      "topic": "9M26 rev EUR 2",
+      "issuer_name": "United Group B.V.",
+      "sector": "Technology, Media & Telecoms"
     }
   ],
   "market_history": [
@@ -394,6 +422,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "B2 Stable (Moody's) / B Stable (S&P)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "Tullow_Oil_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681c2ad7ddb4ae404fb62",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tullow_Oil_Credit_Model.xlsx",
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-26",
     "cognitive_credit_id": "tullowoil",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/tullowoil/description",
     "model_type": "corp",
@@ -477,38 +477,51 @@
   "annotations": [
     {
       "issuer_id": "tullow",
+      "issuer_name": "Tullow Oil",
+      "sector": "Energy",
+      "topic": "10\u201311 Dec 26: >=66.67% Consent Passed, 30-Apr-27 Milestone & $56.0m Redemption",
+      "source": "Tullow Oil RNS / Fourth Supplemental Indenture",
+      "note": "Consent solicitation passed with >=66.67% bondholder support executing the Fourth Supplemental Indenture: extends corporate debt restructuring milestone to 30-Apr-27 alongside a $56.0m cash partial redemption of Senior Secured Notes."
+    },
+    {
+      "issuer_id": "tullow",
       "sector": "Energy",
       "topic": "11-Dec-26 Consent Solicitation Passed",
       "source": "Tullow Oil RNS (11-Dec-26)",
-      "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments."
+      "note": "Received requisite noteholder consents on 11-Dec-26 following Nov-26 debt management adjustments.",
+      "issuer_name": "Tullow Oil"
     },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
       "topic": "Late-Nov-26 Production >42 kboepd Beat",
       "source": "Fitch / S&P / Filings (Dec-26)",
-      "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance."
+      "note": "Late-Nov trading update expects FY26 production above top end of 34-42 kboepd range on Jubilee/TEN well outperformance.",
+      "issuer_name": "Tullow Oil"
     },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
       "topic": "Late-Nov 26 Production Guidance Boost",
       "source": "Tullow Oil Late-Nov 2026 Operational Update",
-      "note": "Raised FY26 production guidance on Jubilee/TEN performance alongside $387m Ghana ICC settlement & $160m-$210m FCF guidance."
+      "note": "Raised FY26 production guidance on Jubilee/TEN performance alongside $387m Ghana ICC settlement & $160m-$210m FCF guidance.",
+      "issuer_name": "Tullow Oil"
     },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
       "topic": "Nov-26 $387m Ghana Tax Arbitration Settlement & Revised $160m-$210m FCF",
       "source": "Tullow Oil RNS / Global Banking & Finance (Nov-26)",
-      "note": "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing."
+      "note": "Nov-26: Reached comprehensive $387m settlement with Government of Ghana resolving two ICC tax arbitration disputes ($112m upfront cash + structured payments/receivables backstopped by 2032); trimmed FY26 FCF guidance to $160m-$210m while clearing a major roadblock to 2027 debt refinancing.",
+      "issuer_name": "Tullow Oil"
     },
     {
       "issuer_id": "tullow",
       "sector": "Energy",
       "topic": "Nov-26 ~$48M Senior Secured Paydown",
       "source": "Tullow Oil RNS / S&P / Fitch (Nov-26)",
-      "note": "Executed ~$48m open-market senior secured note paydown following 2026 restructuring (maturities extended to Nov-28, rated CCC+); Ghana $393m ICC tax award cash vs offset structure remains critical."
+      "note": "Executed ~$48m open-market senior secured note paydown following 2026 restructuring (maturities extended to Nov-28, rated CCC+); Ghana $393m ICC tax award cash vs offset structure remains critical.",
+      "issuer_name": "Tullow Oil"
     },
     {
       "issuer_id": "tullow",
@@ -1716,6 +1729,19 @@
       "ebitda": 1008.1,
       "fcf": 141.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "CCC+ / Caa2 (Post-Restructuring)",
+      "price": 97.0,
+      "ytm": 16.5,
+      "spread_bp": 1180,
+      "net_leverage": 1.41,
+      "ebitda": 1008.1,
+      "fcf": 141.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1912,7 +1938,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-21",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Neutral / Cautious (Overweight Withdrawn)",
       "target_price": null,
@@ -1940,6 +1966,7 @@
       "ownership_governance": "Rated CCC+ / CCC+ / Caa2; disclosures sourced from financials reconciled to the Cognitive Credit workbook (USD)."
     },
     "recent_drivers": [
+      "10\u201311 Dec 26 Consent Executed (>=66.67% Approval): Fourth Supplemental Indenture extended refinancing milestone to 30-Apr-27 and triggered a $56.0m cash partial redemption alongside >42 kboepd FY26 output.",
       "11-Dec-26 Consent Solicitation Passed: Tullow received requisite bondholder consents on 11-Dec-26 for its corporate debt management amendments alongside >42 kboepd FY26 production beat.",
       "Late-Nov-26 Trading Update: Tullow guided FY26 production to exceed the upper end of 34-42 kboepd on strong Jubilee/TEN Ghana well performance alongside steady debt reduction post 2026 restructuring.",
       "26 Nov 2026 \u2014 Trading Statement: FY26 Production >42 kboepd Upper Guidance: Jubilee stability supports $160m-$210m FY26 FCF and upcoming 2028 Holdco refinancing.",
@@ -1963,6 +1990,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "10\u201311 Dec 26: >=66.67% Bondholder Consent, 30-Apr-27 Extension & $56.0m Cash Redemption",
+      "source": "Tullow Oil Fourth Supplemental Indenture RNS",
+      "status": "Current Desk Update",
+      "summary": "Secured >=66.67% consent for Fourth Supplemental Indenture extending milestone to 30-Apr-27 and executing $56.0m cash partial redemption."
+    },
     {
       "date": "2026-12-02",
       "title": "02-Dec-26 News: FY26 Production Tracking Above 42 kboepd Guidance Ceiling",

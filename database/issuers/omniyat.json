@@ -165,12 +165,12 @@
       "currency": "AED",
       "amount_issued_usd_m": 325.7,
       "amount_outstanding_usd_m": 325.7,
-      "coupon": "EIBOR + 2.50%–2.75%",
+      "coupon": "EIBOR + 2.50%\u20132.75%",
       "maturity": "2028-12-31",
       "maturity_date": "2028-12-31",
       "seniority": "Project Secured",
       "governing_law": "UAE Law",
-      "observation": "Halved from AED 2,374.6m (YE24) to AED 1,196.1m (YE25) using Sukuk proceeds; only $93m debt maturing in 2026–2027 per H1-26 update."
+      "observation": "Halved from AED 2,374.6m (YE24) to AED 1,196.1m (YE25) using Sukuk proceeds; only $93m debt maturing in 2026\u20132027 per H1-26 update."
     }
   ],
   "debt_maturities": {
@@ -180,7 +180,7 @@
     "2029": 400.0,
     "2030_plus": 600.0,
     "total_outstanding_usd_m": 1825.7,
-    "source": "Omniyat Audited FY25 Note 20/21 & H1-26 LSE Market Update ($1,500m Sukuk across 2028/2029/2031 + ~$326m bank debt; $93m total due 2026–2027)."
+    "source": "Omniyat Audited FY25 Note 20/21 & H1-26 LSE Market Update ($1,500m Sukuk across 2028/2029/2031 + ~$326m bank debt; $93m total due 2026\u20132027)."
   },
   "covenant_analysis": {
     "summary": "Sukuk Trust Certificates under $2.0bn programme contain standard negative pledge, cross-default, change-of-control put, and consolidated leverage/limitation-on-indebtedness incurrence tests; RERA escrow ring-fencing governs buyer advances.",
@@ -189,7 +189,7 @@
         "covenant": "Sukuk Programme Indebtedness & Negative Pledge",
         "limit": "Permitted project/secured debt & negative pledge carve-outs",
         "actual": "Total Debt AED 4,451.2m vs Cash AED 4,679.3m (net cash ex-land payables) & Equity AED 9,459.6m at YE25",
-        "headroom": "Ample; H1-26 unrestricted cash >$1.0bn ($1.403bn total liquidity incl. escrow) vs $93m 2026–27 maturities"
+        "headroom": "Ample; H1-26 unrestricted cash >$1.0bn ($1.403bn total liquidity incl. escrow) vs $93m 2026\u201327 maturities"
       },
       {
         "covenant": "RERA Escrow & Project Funding Sufficiency",
@@ -207,7 +207,7 @@
     "cash_and_equivalents_usd_m": 1403.0,
     "total_liquidity_usd_m": 1403.0,
     "maturity_date": "2028-05-06",
-    "notes": "H1-26 total cash, escrow, deposits & liquid investments $1,403m (>$1.0bn unrestricted liquidity) vs $93m debt maturing across 2026–2027."
+    "notes": "H1-26 total cash, escrow, deposits & liquid investments $1,403m (>$1.0bn unrestricted liquidity) vs $93m debt maturing across 2026\u20132027."
   },
   "recovery_analysis": {
     "recovery_floor_pct": 80.0,
@@ -219,16 +219,16 @@
   "credit_view": {
     "last_updated": "2026-12-25",
     "verdict": {
-      "stance": "Neutral / Carry on 2028–2031 Sukuk Curve (Strong Backlog Offset by Working Capital Burn & Land Payables)",
+      "stance": "Neutral / Carry on 2028\u20132031 Sukuk Curve (Strong Backlog Offset by Working Capital Burn & Land Payables)",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Omniyat (Ba3/B+) scaled FY25 audited revenue +150% to AED 4,056.5m and core operating EBITDA ex-FV gains to AED 1,524.6m, entering 2026 with a USD 6.1bn backlog and >$1.0bn unrestricted cash after issuing $1.5bn of 2028–2031 Sukuks. While 2026–2027 maturities are minimal ($93m), negative OCF (-AED 205m in FY25), AED 2.92bn land payables, project-level secured debt, and ultra-luxury Dubai cycle concentration warrant close monitoring."
+      "summary": "Omniyat (Ba3/B+) scaled FY25 audited revenue +150% to AED 4,056.5m and core operating EBITDA ex-FV gains to AED 1,524.6m, entering 2026 with a USD 6.1bn backlog and >$1.0bn unrestricted cash after issuing $1.5bn of 2028\u20132031 Sukuks. While 2026\u20132027 maturities are minimal ($93m), negative OCF (-AED 205m in FY25), AED 2.92bn land payables, project-level secured debt, and ultra-luxury Dubai cycle concentration warrant close monitoring."
     },
     "positives": [
       "Explosive earnings & backlog visibility: FY25 revenue +150% to AED 4.06bn, gross margin 51.5%, core EBITDA AED 1.52bn; H1-26 revenue backlog reached USD 6.1bn (~5.5x FY25 revenue).",
-      "Fortress near-term liquidity: H1-26 cash & liquid investments of $1,403m (>$1.0bn unrestricted) versus only $93m debt maturing in 2026–2027 post 2025–2026 Sukuk refinancings.",
+      "Fortress near-term liquidity: H1-26 cash & liquid investments of $1,403m (>$1.0bn unrestricted) versus only $93m debt maturing in 2026\u20132027 post 2025\u20132026 Sukuk refinancings.",
       "De-risked construction funding: USD 11.7bn launched portfolio fully funded to completion with RERA escrow protections and 50%+ pre-sales."
     ],
     "negatives": [
@@ -244,7 +244,7 @@
     "recent_drivers": [
       "FY25 Audited Results (11-Feb-26): Revenue AED 4,056.5m (+150%), GP AED 2,090.6m, Core EBITDA AED 1,524.6m, NPAT AED 1,165.5m; OCF -AED 205.3m; Cash AED 4,679.3m vs Borrowings+Sukuk AED 4,451.2m.",
       "Sukuk Curve Expansion (May-25 to Q1-26): Issued $500m 8.375% May-28 (XS3065329446), $400m 7.25% Mar-29 (XS3171756714), and $600m 7.25% Mar-31 (XS3282968372), slashing bank debt from AED 2.37bn to AED 1.20bn.",
-      "H1-26 Update & LSE Disclosures (Mar/Mid-26): Total liquidity reached $1,403m (>$1.0bn unrestricted), H1-26 new sales $729m, revenue backlog $6.1bn, and 2026–2027 debt maturities just $93m."
+      "H1-26 Update & LSE Disclosures (Mar/Mid-26): Total liquidity reached $1,403m (>$1.0bn unrestricted), H1-26 new sales $729m, revenue backlog $6.1bn, and 2026\u20132027 debt maturities just $93m."
     ],
     "catalysts": [
       {
@@ -280,7 +280,7 @@
     {
       "guidance_metric": "Backlog Monetisation & Unrestricted Liquidity Buffer",
       "management_target": "Deliver USD 6.1bn revenue backlog across fully funded USD 11.7bn launched portfolio while holding >$1.0bn unrestricted liquidity",
-      "current_runrate": "FY25 Rev AED 4.06bn (+150% YoY), H1-26 cash/investments $1,403m, only $93m 2026–27 debt due",
+      "current_runrate": "FY25 Rev AED 4.06bn (+150% YoY), H1-26 cash/investments $1,403m, only $93m 2026\u201327 debt due",
       "tracking_status": "Ahead",
       "variance_analysis": "Q1-26 $600m 2031 Sukuk and strong off-plan escrow collections pre-funded all near-term maturities.",
       "last_guided_source": "Omniyat LSE RNS 2676Y (26-Mar-26) & H1-26 Update",
@@ -295,10 +295,10 @@
   "historical_notes": [
     {
       "date": "2026-12-25",
-      "title": "Initiation — Omniyat Holdings Ltd (OMNIYT)",
+      "title": "Initiation \u2014 Omniyat Holdings Ltd (OMNIYT)",
       "source": "Deloitte Audited CFS FY23-FY25 (AED m) & LSE RNS 2056T/2676Y",
       "status": "Active",
-      "summary": "Initiated AED corp model: FY25 audited rev AED 4,056.5m (+150%), core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m (AED 2,422.3m escrow), debt AED 4,451.2m + AED 2,920m land payables; $1.5bn 2028–2031 Sukuk stack."
+      "summary": "Initiated AED corp model: FY25 audited rev AED 4,056.5m (+150%), core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m (AED 2,422.3m escrow), debt AED 4,451.2m + AED 2,920m land payables; $1.5bn 2028\u20132031 Sukuk stack."
     }
   ],
   "annotations": [
@@ -307,7 +307,7 @@
       "section": "Financials & Sukuk Structure",
       "date": "2026-12-25",
       "source": "Omniyat Audited CFS FY25 & LSE RNS 2676Y",
-      "note": "FY25 rev AED 4,056.5m, core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m vs debt AED 4,451.2m (+AED 2,920m land payables); H1-26 $1.403bn liquidity & $6.1bn backlog vs $1.5bn 2028–31 Sukuks."
+      "note": "FY25 rev AED 4,056.5m, core EBITDA AED 1,524.6m, OCF -AED 205.3m, cash AED 4,679.3m vs debt AED 4,451.2m (+AED 2,920m land payables); H1-26 $1.403bn liquidity & $6.1bn backlog vs $1.5bn 2028\u201331 Sukuks."
     }
   ],
   "market_history": [
@@ -315,6 +315,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.68,
+      "ebitda": 385.5,
+      "fcf": -635.4,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
       "price": null,
       "ytm": null,

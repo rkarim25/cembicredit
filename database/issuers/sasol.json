@@ -16,7 +16,7 @@
     "model_file": "Sasol_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c68168a6b6e3b7106bfdda",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sasol_Credit_Model.xlsx",
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-26",
     "cognitive_credit_id": "sasol",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/sasol/description",
     "model_type": "corp",
@@ -61,13 +61,14 @@
       "capex": 25345.0,
       "fcf": 12500.0,
       "observations": {
-        "notes": "FY25 turnover R249.1bn, Adj EBITDA R51.8bn, CFO R47.8bn, capex R25.4bn, net debt ex-leases $3.7bn."
+        "notes": "FY25 turnover R249.1bn, Adj EBITDA R51.8bn, CFO R47.8bn, capex R25.4bn, net debt ex-leases $3.7bn. | FY25 debt ex-leases ZAR 105,495m (incl leases ZAR 120,672m). | FY25 debt ex-leases ZAR 105,495m (incl leases ZAR 120,672m)."
       },
       "calculated_ebitda": 51800.0,
       "cash_interest": 7998.0,
       "tax_expense": 7293.0,
       "change_in_working_capital": 1276.0,
-      "cash": 41049.0
+      "cash": 41049.0,
+      "gross_debt": 105495.0
     },
     {
       "period": "FY26",
@@ -85,12 +86,13 @@
       "net_debt": 58500.0,
       "net_leverage": 0.96,
       "observations": {
-        "notes": "FY26 (Jun-26) turnover R272.1bn (+9% YoY), Adj EBITDA R60.7bn (+17% YoY), capex R20.9bn (-18% YoY), CFO R42.0bn, FCF R11.9bn, cash R43.3bn, net debt ex-leases down 11% to $3.3bn (~R58.5bn)."
+        "notes": "FY26 (Jun-26) turnover R272.1bn (+9% YoY), Adj EBITDA R60.7bn (+17% YoY), capex R20.9bn (-18% YoY), CFO R42.0bn, FCF R11.9bn, cash R43.3bn, net debt ex-leases down 11% to $3.3bn (~R58.5bn). | FY26 debt ex-leases ZAR 95,394m (incl leases ZAR 111,084m; Sasol def Net Debt ZAR 58.5bn / $3.3bn). | FY26 debt ex-leases ZAR 95,394m (incl leases ZAR 111,084m; Sasol def Net Debt ZAR 58.5bn / $3.3bn)."
       },
       "calculated_ebitda": 60700.0,
       "cash_interest": 7063.0,
       "tax_expense": 5624.0,
-      "change_in_working_capital": -14724.0
+      "change_in_working_capital": -14724.0,
+      "gross_debt": 95394.0
     }
   ],
   "supplementary_data": {
@@ -123,17 +125,27 @@
   "annotations": [
     {
       "issuer_id": "sasol",
+      "issuer_name": "Sasol Ltd",
+      "sector": "Energy",
+      "topic": "FY25-FY26 Gross Debt Deleveraging (Ex-Leases vs IFRS 16 Leases)",
+      "source": "Sasol FY26 Audited AFS",
+      "note": "Ex-lease gross debt dropped from ZAR 105,495m (FY25) to ZAR 95,394m (FY26); including IFRS 16 lease liabilities (~ZAR 15.7bn) total debt declined from ZAR 120,672m to ZAR 111,084m."
+    },
+    {
+      "issuer_id": "sasol",
       "sector": "Energy",
       "topic": "S&P Outlook Revised to Stable (BB+)",
       "source": "S&P Global Ratings (Nov-26)",
-      "note": "Nov-26: S&P revised Sasol outlook to Stable from Negative (BB+ affirmed) on FY26 deleveraging ($3.3bn net debt)."
+      "note": "Nov-26: S&P revised Sasol outlook to Stable from Negative (BB+ affirmed) on FY26 deleveraging ($3.3bn net debt).",
+      "issuer_name": "Sasol Ltd"
     },
     {
       "issuer_id": "sasol",
       "sector": "Energy",
       "topic": "FY26 Audited Deleveraging & FCF",
       "source": "Sasol FY26 IFRS (2026)",
-      "note": "FY26 rev R272.1bn, Adj EBITDA R60.7bn (+17%), capex R20.9bn (-18%), FCF R11.9bn, cash R43.3bn, net debt $3.3bn."
+      "note": "FY26 rev R272.1bn, Adj EBITDA R60.7bn (+17%), capex R20.9bn (-18%), FCF R11.9bn, cash R43.3bn, net debt $3.3bn.",
+      "issuer_name": "Sasol Ltd"
     },
     {
       "issuer_id": "sasol",
@@ -1346,6 +1358,19 @@
       "ebitda": 60012.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+      "price": 98.4,
+      "ytm": 7.85,
+      "spread_bp": 365,
+      "net_leverage": 1.23,
+      "ebitda": 60012.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1452,7 +1477,7 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
-    "last_updated": "2026-12-06",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Constructive / S&P Outlook Revised to Stable (BB+ Stable / Ba1 Neg)",
       "target_price": null,
@@ -1477,6 +1502,7 @@
       "ownership_governance": "JSE & NYSE listed; South African sovereign ceiling linkage."
     },
     "recent_drivers": [
+      "26-Dec-26 Balance Sheet Deepening: Integrated audited FY25 (ZAR 105.5bn ex-leases / ZAR 120.7bn incl leases) and FY26 (ZAR 95.4bn / ZAR 111.1bn) gross debt series.",
       "18-Nov-26 Refinancing: Priced $750m 2.875% guaranteed senior unsecured convertible notes due Nov-2032 and repurchased $737.8m (98.4%) of $750m 4.5% 2027 convertibles.",
       "Nov-26: S&P Global Ratings revised Sasol's outlook to Stable from Negative while affirming BB+, citing improved FCF generation and FY26 deleveraging ($3.3bn net debt ex-leases, 0.96x).",
       "FY26 (Jun-26 Audited): Turnover R272.1bn (+9%), Adj EBITDA R60.7bn (+17%), capex R20.9bn (-18%), FCF R11.9bn, net debt $3.3bn (-11%).",

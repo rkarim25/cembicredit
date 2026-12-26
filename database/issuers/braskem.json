@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -795,90 +795,125 @@
   "annotations": [
     {
       "issuer_id": "braskem",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials",
+      "topic": "25\u201326 Dec 26: Carlos Slim Discloses 3.2% Braskem Equity Stake (~11.2m Prefs)",
+      "source": "Market / Regulatory Disclosures (25-26 Dec 26)",
+      "note": "Mexican billionaire Carlos Slim (Control Empresarial de Capitales / Inbursa) accumulated ~11.2m Braskem shares (~3.2% equity stake; market cap ~$1.2bn), signaling deep-value industrial/restructuring optionality amid S\u00e3o Paulo Court's 30-day creditor adhesion window."
+    },
+    {
+      "issuer_id": "braskem",
       "section": "Credit News Update",
       "date": "2026-12-19",
       "source": "S\u00e3o Paulo 2nd Bankruptcy Court / Braskem CVM Filing (18-Dec-26)",
-      "note": "Court grants 30 days to formalize creditor adhesions and file definitive extrajudicial plan while extending stay protection to 20-Jun-27; Bahia 20 ktpa DCPD plant launched."
+      "note": "Court grants 30 days to formalize creditor adhesions and file definitive extrajudicial plan while extending stay protection to 20-Jun-27; Bahia 20 ktpa DCPD plant launched.",
+      "topic": "Court grants 30 days to formalize creditor adhesions and file defini",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials"
     },
     {
       "issuer_id": "braskem",
       "section": "Restructuring Timeline",
       "date": "2026-12-18",
       "source": "S\u00e3o Paulo Court / Braskem (17-Dec-26)",
-      "note": "S\u00e3o Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Cama\u00e7ari specialty DCPD launch."
+      "note": "S\u00e3o Paulo court granted 180-day stay extension & 30-day finalization window for $10.9bn restructuring plan; 17-Dec Cama\u00e7ari specialty DCPD launch.",
+      "topic": "S\u00e3o Paulo court granted 180-day stay extension & 30-day finalization",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials"
     },
     {
       "issuer_id": "braskem",
       "section": "News & Catalysts",
       "date": "2026-12-17",
       "source": "SDNY Docket / ICIS (Dec-26)",
-      "note": "Dissenting 2041 noteholders contested Braskem America Finance Ch.15 recognition while S\u00e3o Paulo court extended documentation window by 20 business days."
+      "note": "Dissenting 2041 noteholders contested Braskem America Finance Ch.15 recognition while S\u00e3o Paulo court extended documentation window by 20 business days.",
+      "topic": "Dissenting 2041 noteholders contested Braskem America Finance Ch",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials"
     },
     {
       "issuer_id": "braskem",
       "section": "Recent News & Credit Catalysts",
       "date": "2026-12-16",
       "source": "SDNY Bankruptcy Docket / ElevenFlo (Dec-26)",
-      "note": "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap."
+      "note": "Mid-Dec-26 SDNY Ch.15 Docket: Dissenting noteholders continued contesting recognition for Braskem America Finance Co. (7.125% 2041s) in SDNY Ch.15 Case No. 26-11522 alongside Brazil court 20-day RJ documentation extension on the $4.9bn recap.",
+      "topic": "Mid-Dec-26 SDNY Ch",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials"
     },
     {
       "issuer_id": "braskem",
       "section": "Recent News & Credit Catalysts",
       "date": "2026-12-12",
       "source": "Dec-26 Verified Research / Filings",
-      "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec."
+      "note": "07-08 Dec 2026 SDNY Ch.15 Hearings: Judge Michael Wiles heard Braskem's Chapter 15 petition; recognition unopposed for Braskem S.A. & Dutch subs while Bracebridge/2041 bondholders contested Braskem America Finance Co., with court dates extending into mid-Dec.",
+      "topic": "07-08 Dec 2026 SDNY Ch",
+      "issuer_name": "Braskem S.A.",
+      "sector": "Materials"
     },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
       "topic": "08-Dec-26 NY Ch.15 Hearing & Opposition",
       "source": "Fitch / S&P / Filings (Dec-26)",
-      "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active."
+      "note": "NY Ch.15 recognition hearing set 08-Dec-26 (Case 26-11522); dissenting funds oppose Braskem America Finance recognition; Sao Paulo court keeps 120-day stay active.",
+      "issuer_name": "Braskem S.A."
     },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
       "topic": "24-Nov-26 Restructuring Details ($1.3bn Backstop / PIK Toggle)",
       "source": "Braskem Material Fact / PRNewswire (24-Nov-26)",
-      "note": "Agreement in principle ($10.9bn+ claims): $2.25bn rights ($1.3bn backstop), up to $3.6bn D2E, >=2031 10.5% takeback debt w/ PIK toggle thru Dec-28."
+      "note": "Agreement in principle ($10.9bn+ claims): $2.25bn rights ($1.3bn backstop), up to $3.6bn D2E, >=2031 10.5% takeback debt w/ PIK toggle thru Dec-28.",
+      "issuer_name": "Braskem S.A."
     },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
       "topic": "Late-Nov 2026 Out-of-Court Restructuring Agreement in Principle",
       "source": "Morningstar / Bondblox (Nov-26)",
-      "note": "Agreement covering >$10.9bn claims: $2.25bn rights offering ($1.3bn Petrobras/IG4 backstop), up to $3.6bn D2E, maturities pushed to 2031 at 10.5% weighted coupon."
+      "note": "Agreement covering >$10.9bn claims: $2.25bn rights offering ($1.3bn Petrobras/IG4 backstop), up to $3.6bn D2E, maturities pushed to 2031 at 10.5% weighted coupon.",
+      "issuer_name": "Braskem S.A."
     },
     {
       "issuer_id": "braskem",
       "sector": "Materials",
       "topic": "Late-Nov 2026 $4.9B Rescue Agreement",
       "source": "Market / Company Disclosures (Nov-26)",
-      "note": "Agreed $4.9bn out-of-court restructuring ($1.3bn Petrobras/IG4 equity injection + $3.6bn D/E swap), averting formal RJ bankruptcy ahead of late-Nov deadline."
+      "note": "Agreed $4.9bn out-of-court restructuring ($1.3bn Petrobras/IG4 equity injection + $3.6bn D/E swap), averting formal RJ bankruptcy ahead of late-Nov deadline.",
+      "issuer_name": "Braskem S.A."
     },
     {
       "sector": "Materials / Chemicals",
       "topic": "Restructuring & Creditor Impasse",
       "source": "Desk Distressed Credit Strategy",
-      "note": "Braskem's filing for Recupera\u00e7\u00e3o Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45\u201356c are fundamentally backed by 66.3c Base Case recovery value."
+      "note": "Braskem's filing for Recupera\u00e7\u00e3o Extrajudicial covering ~$11B of debt in late August 2026 marks the beginning of an intense game of chicken between bondholders and controlling shareholders Petrobras and Novonor. Creditors rightly rejected the company's low-ball proposal to inject $2B of debt buybacks at a 50% discount and are demanding an enforceable $3B equity check from Petrobras. Senior Unsecured notes at 45\u201356c are fundamentally backed by 66.3c Base Case recovery value.",
+      "issuer_id": "braskem",
+      "issuer_name": "Braskem S.A."
     },
     {
       "sector": "Materials / Chemicals",
       "topic": "Capital Structure Arbitrage (Long Senior / Short Hybrid)",
       "source": "Desk Distressed Credit Strategy",
-      "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10\u201318c recovery). The market is severely under-pricing the subordination risk of the 2081s."
+      "note": "The most compelling trade in the capital structure is Long Senior Unsecured Eurobonds (2030s @ 48.6c / 2050s @ 44.7c) versus Underweight/Short Subordinated Hybrid 2081s (@ 31.8c). Under any contested judicial restructuring or Chapter 11 plan, the 2081 notes sit below $9.2B of senior unsecured claims and will be almost entirely wiped out (10\u201318c recovery). The market is severely under-pricing the subordination risk of the 2081s.",
+      "issuer_id": "braskem",
+      "issuer_name": "Braskem S.A."
     },
     {
       "sector": "Materials / Chemicals",
       "topic": "Strategic Value & Petrobras Integration Moat",
       "source": "J.P. Morgan Credit Research",
-      "note": "Braskem is the sole petrochemical cracker operator in Brazil, supplying over 70% of the country's resins and buying ~70% of Petrobras' domestic naphtha output. Petrobras cannot permit an uncontrolled operational liquidation of Braskem without paralyzing Brazilian industrial manufacturing. This strategic alignment ensures significant enterprise value preservation in restructuring."
+      "note": "Braskem is the sole petrochemical cracker operator in Brazil, supplying over 70% of the country's resins and buying ~70% of Petrobras' domestic naphtha output. Petrobras cannot permit an uncontrolled operational liquidation of Braskem without paralyzing Brazilian industrial manufacturing. This strategic alignment ensures significant enterprise value preservation in restructuring.",
+      "issuer_id": "braskem",
+      "issuer_name": "Braskem S.A."
     },
     {
       "sector": "Materials / Chemicals",
       "topic": "Macei\u00f3 Liabilities De-risking",
       "source": "Fitch Ratings",
-      "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Macei\u00f3 relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises."
+      "note": "Downgrade to 'RD' reflects standstill on coupon payments during restructuring negotiations. However, the operational execution of the Macei\u00f3 relocation program (99.6% complete) and the long-dated installment structure of the R$1.2B Alagoas State settlement significantly reduce the probability of unforeseen cash-drain surprises.",
+      "issuer_id": "braskem",
+      "issuer_name": "Braskem S.A."
     }
   ],
   "diligence_questions": [
@@ -1984,10 +2019,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -2013,6 +2061,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "25\u201326 Dec 26 Carlos Slim 3.2% Equity Stake: Control Empresarial disclosed ~3.2% Braskem stake (~11.2m shares) as S\u00e3o Paulo 2nd Bankruptcy Court's 30-day extrajudicial restructuring adhesion window progresses.",
       "22-Dec-26 Cama\u00e7ari DCPD Product Launch & S\u00e3o Paulo 30-Day Adhesion Window: Launched enhanced dicyclopentadiene (DCPD) specialty resin grade in Cama\u00e7ari alongside S\u00e3o Paulo 2nd Bankruptcy Court's 30-day window to formalize creditor adhesions and file its definitive extrajudicial restructuring plan (lawsuit stay maintained through Jun-27).",
       "18-Dec-26 S\u00e3o Paulo Extrajudicial Restructuring Order: 2nd Bankruptcy Court granted 30-day window for creditors to formalize adhesions and file definitive plan while extending restructuring stay until 20-Jun-27; separately launched 20 ktpa Bahia specialty DCPD line.",
       "Mid-Dec 2026 S\u00e3o Paulo Stay Extension: Bankruptcy court granted a 180-day stay extension and 30-day window to finalize the $10.9bn restructuring plan; launched new Cama\u00e7ari specialty DCPD product on 17-Dec.",
@@ -2093,6 +2142,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "25\u201326 Dec 26: Carlos Slim Discloses 3.2% Equity Stake During Extrajudicial Window",
+      "source": "Regulatory Filings / News (26-Dec-26)",
+      "status": "Current Desk Update",
+      "summary": "Carlos Slim disclosed a ~3.2% stake (~11.2m shares) in Braskem alongside the active 30-day S\u00e3o Paulo creditor adhesion window under extended stay to 20-Jun-27."
+    },
     {
       "date": "2026-12-25",
       "title": "S\u00e3o Paulo 180-Day Stay & Jan-27 Creditor Adhesion Window",

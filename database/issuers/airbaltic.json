@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -157,7 +157,7 @@
     "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-23",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27",
       "target_price": null,
@@ -179,6 +179,7 @@
     ],
     "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
     "recent_drivers": [
+      "17\u201322 Dec 26 SDNY Final Order & EUR 125m Tranche 2 Draw (EUR 300m/350m): Judge Beckerman entered Final DIP Order unlocking second EUR 125m winter draw (~EUR 300m of EUR 350m DIP envelope) ahead of 13-Mar-27 investment & 12-May-27 plan deadlines; Fitch withdrew ratings.",
       "17\u201322 Dec 26 SDNY Final \u20ac175m DIP Order & Fitch Withdrawal: Judge Beckerman approved Final Order for \u20ac175m Latvian state-backed superpriority DIP facility (unlocking second \u20ac125m draw for winter liquidity), airBaltic announced Vilnius-D\u00fcsseldorf exit, and Fitch withdrew LT ratings on lack of Ch.11 participation.",
       "17\u201318 Dec 26 SDNY Ch.11 Order: Judge Beckerman entered Final Order approving EUR 175m ($190m) DIP/emergency financing backed by Latvian state guarantee with priming priority; Ch.11 reorganization deadlines extended to 13-Mar-27 (binding investment agreements) and 12-May-27 (plan approval).",
       "17-Dec-26 SDNY Final DIP Order: Judge Lisa G. Beckerman signed final orders authorizing access to \u20ac125m Tranche 2 DIP (within \u20ac350m DIP / \u20ac175m EC-approved Latvian guarantee), overcoming priming objections by prepetition 2029 bondholders/U.S. Bank Trustees.",
@@ -239,6 +240,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-26",
+      "title": "17\u201322 Dec 26: SDNY Final DIP Order Unlocking EUR 125m Tranche 2 (EUR 300m/350m) & Fitch Withdrawal",
+      "source": "SDNY Court Filing & Fitch",
+      "status": "Current Desk Update",
+      "summary": "Final DIP order unlocks second EUR 125m draw with priming seniority over XS2800678224 2029 notes."
+    },
+    {
       "date": "2026-12-25",
       "title": "Post-Final SDNY \u20ac175m State-Gtd DIP Priming Order",
       "source": "SDNY Case 26-12188 (Dec-26)",
@@ -284,24 +292,41 @@
   "annotations": [
     {
       "issuer_id": "airbaltic",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation",
+      "topic": "17\u201322 Dec 26 SDNY Final Order: EUR 125m Tranche 2 Draw (EUR 300m/350m Total DIP)",
+      "source": "SDNY Bankruptcy Court / Fitch (Dec-26)",
+      "note": "Judge Beckerman approved Final SDNY Ch.11 DIP Order unlocking the EUR 125m Tranche 2 superpriority draw (bringing cumulative state-backed priming DIP drawn/committed capacity to ~EUR 300m of EUR 350m framework); Fitch withdrew LT ratings while 13-Mar-27/12-May-27 plan deadlines govern recovery."
+    },
+    {
+      "issuer_id": "airbaltic",
       "section": "Credit News Update",
       "date": "2026-12-19",
       "source": "SDNY Bankruptcy Court Filing / Latvian Gov (17\u201318 Dec-26)",
-      "note": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming liquidity; extends binding investment deadline to 13-Mar-27 and plan approval to 12-May-27."
+      "note": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming liquidity; extends binding investment deadline to 13-Mar-27 and plan approval to 12-May-27.",
+      "topic": "Final SDNY order approves EUR 175m Latvian-guaranteed DIP/priming li",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation"
     },
     {
       "issuer_id": "airbaltic",
       "section": "Restructuring & Ch.11 DIP",
       "date": "2026-12-18",
       "source": "SDNY Case 26-12188 (17-Dec-26)",
-      "note": "Final DIP priming order entered 17-Dec-26 unlocking \u20ac125m Tranche 2 DIP (\u20ac350m total framework); operations uninterrupted toward mid-2027 exit."
+      "note": "Final DIP priming order entered 17-Dec-26 unlocking \u20ac125m Tranche 2 DIP (\u20ac350m total framework); operations uninterrupted toward mid-2027 exit.",
+      "topic": "Final DIP priming order entered 17-Dec-26 unlocking \u20ac125m Tranche 2",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation"
     },
     {
       "issuer_id": "airbaltic",
       "section": "Restructuring & Financials",
       "date": "2026-12-17",
       "source": "airBaltic 9M26 / SDNY 26-12188",
-      "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m."
+      "note": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR 380m 2029s (XS2800678224); 9M26 rev EUR 683.6m, Adj. EBITDA EUR 81.1m, net loss -EUR 154.8m.",
+      "topic": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation"
     }
   ],
   "market_history": [
@@ -413,6 +438,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

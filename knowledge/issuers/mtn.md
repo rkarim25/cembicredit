@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/mtn.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - MTNSJ Eurobond Curve: price 99.4, YTM 6.9%, spread 285bp (as of 2026-12-25).
 - Rating as recorded: Ba2 (Moody's) / BB- Pos (S&P).

@@ -16,7 +16,7 @@
     "model_file": "Ooredoo_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8104-b0c2-d4771573cd0a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ooredoo_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "cognitive_credit_id": "ooredoo",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/ooredoo/description",
     "model_type": "corp",
@@ -41,9 +41,11 @@
       "net_leverage": 0.4,
       "net_profit": 3865.0,
       "observations": {
-        "notes": "FY25 rev QAR 24.604bn (+4% YoY), EBITDA QAR 10.489bn (42.6% margin), capex QAR 4.564bn, FCF QAR 5.925bn, net debt QAR 4.108bn (0.4x net leverage), NPAT QAR 3.865bn."
+        "notes": "FY25 rev QAR 24.604bn (+4% YoY), EBITDA QAR 10.489bn (42.6% margin), capex QAR 4.564bn, FCF QAR 5.925bn, net debt QAR 4.108bn (0.4x net leverage), NPAT QAR 3.865bn. | FY25 gross debt QAR 12.8bn & gross cash QAR 15.0bn (excl restricted/lease adjustments behind QAR 4.1bn reported net debt). | FY25 gross debt QAR 12.8bn & gross cash QAR 15.0bn (excl restricted/lease adjustments behind QAR 4.1bn reported net debt)."
       },
-      "calculated_ebitda": 10489.0
+      "calculated_ebitda": 10489.0,
+      "gross_debt": 12800.0,
+      "cash": 15000.0
     },
     {
       "period": "9M26",
@@ -107,17 +109,27 @@
   "annotations": [
     {
       "issuer_id": "ooredoo",
+      "issuer_name": "Ooredoo QPSC",
+      "sector": "Technology",
+      "topic": "Syntys AI Data-Centre Spinout & Zain TowerCo JV Carve-Outs",
+      "source": "Ooredoo 9M26 QSE Release",
+      "note": "Ooredoo achieved 9M26 FCF of QAR 5.71bn (+11.2% YoY) alongside zero net debt (QAR 11.2bn gross debt vs QAR 11.9bn net cash reserves) while scaling its Syntys data-centre platform and closing the first wave of the Zain Tower JV."
+    },
+    {
+      "issuer_id": "ooredoo",
       "sector": "Technology",
       "topic": "FY25 Audited & 9M26 QSE Results (0.4x Net Lev, QAR 5.7bn FCF)",
       "source": "Ooredoo IR (Nov-26)",
-      "note": "FY25 rev QAR 24.60bn, EBITDA QAR 10.49bn, net debt QAR 4.11bn (0.4x); 9M26 EBITDA QAR 8.48bn (44.7%), FCF QAR 5.71bn."
+      "note": "FY25 rev QAR 24.60bn, EBITDA QAR 10.49bn, net debt QAR 4.11bn (0.4x); 9M26 EBITDA QAR 8.48bn (44.7%), FCF QAR 5.71bn.",
+      "issuer_name": "Ooredoo QPSC"
     },
     {
       "issuer_id": "ooredoo",
       "sector": "Technology",
       "topic": "9M 2026 Earnings & Zain Tower JV",
       "source": "Ooredoo Earnings Release (28-Oct-26)",
-      "note": "9M26 rev QAR 19.0bn (+4.3% YoY), EBITDA QAR 8.5bn (+6.3%, 44.7% margin), FCF QAR 5.7bn (+11.2% YoY), NPAT QAR 2.9bn; completed first closing of Zain regional tower JV."
+      "note": "9M26 rev QAR 19.0bn (+4.3% YoY), EBITDA QAR 8.5bn (+6.3%, 44.7% margin), FCF QAR 5.7bn (+11.2% YoY), NPAT QAR 2.9bn; completed first closing of Zain regional tower JV.",
+      "issuer_name": "Ooredoo QPSC"
     },
     {
       "issuer_id": "ooredoo",
@@ -1321,6 +1333,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
+      "price": 97.8,
+      "ytm": 5,
+      "spread_bp": 95,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1433,6 +1458,7 @@
       "ownership_governance": "Majority owned by Qatar Investment Authority (QIA) and Qatari state entities; listed on QSE."
     },
     "recent_drivers": [
+      "26-Dec-26 Balance Sheet Enrichment: Reconciled FY25 gross debt (QAR 12.8bn) & cash (QAR 15.0bn) and 9M26 net cash (-QAR 0.7bn) / FCF (QAR 5.71bn) + Syntys/TowerCo milestones.",
       "28-Oct-26 (9M26): Revenue QAR 19.0bn (+4.3% YoY), EBITDA QAR 8.5bn (+6.3% YoY, 44.7% margin), FCF QAR 5.7bn (+11.2% YoY).",
       "Q3 2026: Completed first closing of regional tower JV combining portfolios with Zain.",
       "9M26 rev QAR 18.960bn (+4.3% YoY), EBITDA QAR 8.476bn (+6.3% YoY, 44.7% margin), capex QAR 2.770bn, FCF QAR 5.706bn (+11.2% YoY), NPAT QAR 2.935bn."
@@ -1449,7 +1475,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Ooredoo QPSC."
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "management_questions": [
       {
         "question": "Quantify net cash proceeds expected from subsequent closings of the Zain tower JV and intended allocation (debt paydown vs AI data centers).",

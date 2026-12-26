@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "id": "sweihan",
+    "name": "Sweihan PV Power Company P.J.S.C.",
+    "ticker": "SWEIHAN",
+    "country": "UAE",
+    "region": "Middle East",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+    "tier": "BBB",
+    "benchmark_bond": "SWEIHA 3.625% Jan 2049 ($700.8m Senior Secured Green Amortising, XS2382853641)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Sweihan_Credit_Model.xlsx",
+    "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sweihan_Credit_Model.xlsx",
+    "last_updated": "2026-12-26",
+    "model_type": "corp",
+    "financials_currency": "AED",
+    "provenance": "EY-audited FY2024 & FY2025 Consolidated IFRS Financial Statements (Sweihan PV Power Company PJSC); US$ 1.00 = AED 3.6725",
+    "latest_audited_period": "2025A",
+    "fcf_2024a": 103.4,
+    "net_leverage_2024a": 11.48,
+    "fcf_latest_audited": 92.95,
+    "net_leverage_latest_audited": 10.83,
+    "current_net_leverage": 10.83,
+    "ltm_revenue": 225.82,
+    "ltm_ebitda": 200.79,
+    "ltm_net_debt": 2174.36,
+    "ltm_fcf": 92.95
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Sweihan PV Power Company PJSC EY-audited FY2025 IFRS Financial Statements (FY24 comparative), read 26-Dec-26",
+      "revenue": 224.13,
+      "gross_profit": 104.32,
+      "ebit": 91.29,
+      "da": 105.48,
+      "calculated_ebitda": 196.77,
+      "reported_ebitda": 196.77,
+      "ebitda": 196.77,
+      "ebitda_margin_pct": 87.8,
+      "net_profit": -6.78,
+      "cfo": 194.84,
+      "capex": 0.0,
+      "cash_interest": 91.44,
+      "tax_expense": 0.0,
+      "fcf": 103.4,
+      "cash": 139.67,
+      "gross_debt": 2397.78,
+      "net_debt": 2258.11,
+      "net_leverage": 11.48,
+      "interest_coverage": 2.15,
+      "equity": 275.95,
+      "observations": {
+        "notes": "EY-audited FY24 comp: Rev AED 224.13m under 30Y EWEC PPA; EBIT AED 91.29m + D&A AED 105.48m = Calc EBITDA AED 196.77m (87.8% margin). CFO AED 194.84m less AED 0.0m capex and AED 91.44m cash interest paid = Strict FCF AED 103.40m supporting bond amortisation. Carrying debt AED 2,397.78m (principal AED 2,429.33m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "Sweihan PV Power Company PJSC EY-audited FY2025 IFRS Financial Statements, read 26-Dec-26",
+      "revenue": 225.82,
+      "gross_profit": 106.27,
+      "ebit": 95.31,
+      "da": 105.48,
+      "calculated_ebitda": 200.79,
+      "reported_ebitda": 200.79,
+      "ebitda": 200.79,
+      "ebitda_margin_pct": 88.9,
+      "net_profit": -0.3,
+      "cfo": 181.55,
+      "capex": 0.19,
+      "cash_interest": 88.41,
+      "tax_expense": 0.16,
+      "fcf": 92.95,
+      "cash": 153.15,
+      "gross_debt": 2327.51,
+      "net_debt": 2174.36,
+      "net_leverage": 10.83,
+      "interest_coverage": 2.27,
+      "equity": 274.14,
+      "observations": {
+        "notes": "EY-audited FY25: Rev AED 225.82m (+0.8% YoY), Calc EBITDA AED 200.79m (88.9% margin), CFO AED 181.55m, capex AED 0.19m, cash interest AED 88.41m, UAE corp tax AED 0.16m -> Strict FCF AED 92.95m vs scheduled principal amortisation AED 71.57m (AED 2,429.33m -> AED 2,357.76m principal)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "USD 700.8m 3.625% Senior Secured Amortising Green Bonds due Jan-2049",
+      "instrument_type": "Senior Secured Project Finance Green Bond (Amortising)",
+      "isin": "XS2382853641",
+      "currency": "USD",
+      "amount_issued_usd_m": 700.8,
+      "amount_outstanding_usd_m": 642.0,
+      "coupon": "3.625% Fixed (Semi-Annual)",
+      "maturity_date": "2049-01-31",
+      "seniority": "First-Lien Senior Secured Project Debt",
+      "governing_law": "English Law",
+      "observation": "Reg S / 144A (XS2382853641 / XS2430553201). Carrying value AED 2,327.51m (principal AED 2,357.76m = $642.0m at 3.6725) at 31-Dec-25; fully amortising before May-2049 PPA expiry."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 21.0,
+    "2027": 22.0,
+    "2028": 23.0,
+    "2029": 24.0,
+    "2030_plus": 552.0,
+    "total_outstanding_usd_m": 642.0,
+    "source": "Sweihan EY-audited FY25 Note: AED 2,357.76m ($642.0m) principal amortising semi-annually under sculpted DSCR schedule to 31-Jan-2049 (~$19.5m amortised in FY25)."
+  },
+  "covenant_analysis": {
+    "distribution_lock_up": "Minimum Historical & Projected DSCR >= 1.15x / Event of Default DSCR >= 1.10x (6-month Debt Service Reserve Account funded via cash/LC).",
+    "contract_protection": "30-year take-or-pay Power Purchase Agreement (to May-2049) with EWEC (Abu Dhabi DoE / ADQ-owned off-taker, AA-rated sovereign proxy).",
+    "data_quality": "Filings-Backed (EY Audited FY2024 & FY2025 Project IFRS FS)"
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Project Debt Service Reserve & Operating Cash Accounts",
+    "total_committed_capacity_usd_m": 41.7,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 41.7,
+    "source": "Sweihan FY25 FS: Cash & bank balances AED 153.15m ($41.7m) alongside DSRA guarantee mechanics."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Sculpted Bond Amortisation & De-leveraging",
+      "previous_target": "FY24 principal AED 2,429.33m, Net Leverage 11.48x",
+      "management_target": "FY25 principal paid down by AED 71.57m to AED 2,357.76m; Net Leverage improved 0.65x YoY to 10.83x; FCF AED 92.95m covered principal 1.30x.",
+      "tracking_status": "ON_TRACK",
+      "forecasting_impact": "Single-asset Noor Abu Dhabi (~1.177 GWp) solar irradiance & panel degradation tracking stably."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "sweihan",
+      "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+      "sector": "Utilities",
+      "topic": "88.9% EBITDA Margin & 1.30x Scheduled Principal Cash Coverage",
+      "source": "Sweihan EY-Audited FY25 FS",
+      "note": "Minimal O&M/capex (AED 0.19m in FY25) enabled AED 200.79m EBITDA (88.9% margin) and AED 92.95m post-interest FCF, comfortably covering AED 71.57m scheduled bond amortisation while cutting net leverage from 11.48x to 10.83x."
+    },
+    {
+      "issuer_id": "sweihan",
+      "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+      "sector": "Utilities",
+      "topic": "60% TAQA Ownership & AA-Rated EWEC 30-Year Offtake",
+      "source": "Sweihan Offering / FY25 FS",
+      "note": "Owned 60% by TAQA (AA-), 20% Marubeni, 20% JinkoPower; zero merchant power exposure under 30Y take-or-pay PPA with Abu Dhabi's EWEC running past the Jan-2049 bond maturity."
+    },
+    {
+      "issuer_id": "sweihan",
+      "issuer_name": "Sweihan PV Power Company P.J.S.C.",
+      "sector": "Utilities",
+      "topic": "Single-Asset Concentration & UAE 9% Corporate Tax Introduction",
+      "source": "Sweihan FY25 FS",
+      "note": "Incurred modest AED 0.16m UAE corporate tax in FY25 (first year) with PBT near breakeven (-AED 0.30m vs -AED 6.78m FY24 due to AED 105.5m annual depreciation). Single-site Al Ain solar plant relies on contractual deemed-generation protections for grid curtailment."
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-26",
+    "verdict": {
+      "stance": "Constructive / Defensive Abu Dhabi Solar Infrastructure (A- / Baa1)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Sweihan PV Power (Noor Abu Dhabi, 1.177 GWp solar plant) is a textbook Abu Dhabi sovereign-linked project finance bond (A- S&P / Baa1 Moody's). EY-audited FY25 financials confirm AED 200.79m EBITDA (88.9% margin), near-zero capex (AED 0.19m), and AED 92.95m strict FCF comfortably servicing scheduled principal amortisation (AED 71.57m), reducing net leverage from 11.48x to 10.83x under a 30-year EWEC PPA."
+    },
+    "positives": [
+      "30-year take-or-pay PPA with AA-rated Abu Dhabi utility EWEC extending beyond Jan-2049 final bond maturity.",
+      "Majority-owned by TAQA (60%) alongside experienced industrial sponsors Marubeni (20%) and JinkoPower (20%).",
+      "88.9% EBITDA margin and AED 92.95m FY25 post-interest FCF easily cover scheduled sculpted amortisation."
+    ],
+    "negatives": [
+      "Single-asset concentration risk in Al Ain solar field (dust storms, irradiance variability, panel degradation).",
+      "Thin equity cushion (AED 274.1m vs AED 2,327.5m debt; 10.83x net leverage) typical of high-gear project finance SPVs.",
+      "Long duration exposure on 2049 maturity amortising bond makes spread performance sensitive to 30Y US Treasury moves."
+    ],
+    "background": {
+      "business_overview": "Special purpose project company owning and operating the ~1.177 GWp Noor Abu Dhabi solar PV power plant in Sweihan, Abu Dhabi.",
+      "asset_perimeter": "Ring-fenced project finance SPV under English-law security package over PPA receivables and plant assets.",
+      "ownership_governance": "60% Abu Dhabi National Energy Company (TAQA), 20% Marubeni Corp., 20% JinkoPower."
+    },
+    "recent_drivers": [
+      "FY25 Audited FS: Revenue edged up to AED 225.82m (+0.8% YoY), EBITDA rose to AED 200.79m, strict FCF AED 92.95m cut net debt to AED 2,174.36m (10.83x).",
+      "Amortisation Discipline: Paid down AED 71.57m of XS2382853641 principal during FY25, reducing principal outstanding to AED 2,357.76m ($642.0m)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Project FS & Semi-Annual DSCR Certificate",
+        "impact": "Confirms cumulative degradation alignment and ongoing >1.15x distribution DSCR cushion."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Compare FY25/FY26 actual solar irradiation and plant availability (%) against independent engineer P50/P90 base cases.",
+        "focus_area": "Operational Performance",
+        "relevance": "Validates long-term DSCR headroom above the 1.15x distribution lock-up.",
+        "conviction_trigger": "DSCR consistently >= 1.25x."
+      },
+      {
+        "question": "Quantify panel degradation rates and inverter replacement reserves budgeted through 2035.",
+        "focus_area": "Capex Reserve",
+        "relevance": "Confirms near-zero maintenance capex assumptions remain intact.",
+        "conviction_trigger": "Fully funded major maintenance reserve account (MMRA)."
+      },
+      {
+        "question": "Clarify cash distributions upstreamed to TAQA/sponsors in FY25-FY26 vs DSRA cash retention.",
+        "focus_area": "Cash Sweep / Distributions",
+        "relevance": "Ensures post-tax FCF preserves liquidity buffers.",
+        "conviction_trigger": "Unrestricted project cash >= AED 140m."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "expected_date": "2027-03-31",
+    "period": "FY 2026 Audited",
+    "source": "Abu Dhabi Project Finance Filing Cycle"
+  },
+  "historical_notes": [
+    {
+      "date": "2026-12-26",
+      "title": "Initial Coverage: Sweihan PV Power (EY Audited FY24/FY25 Project FS)",
+      "source": "Sweihan FY25 Audited IFRS FS",
+      "status": "Current Desk Update",
+      "summary": "Onboarded Sweihan PV Power Company PJSC with EY-audited FY24/FY25 P&L, cash flow, strict FCF waterfall (AED 92.95m FY25), and XS2382853641 amortising bond metrics."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 11.48,
+      "ebitda": 196.77,
+      "fcf": 103.4,
+      "guidance_status": "On Track"
+    }
+  ],
+  "management_questions": [
+    {
+      "question": "Compare FY25/FY26 actual solar irradiation and plant availability (%) against independent engineer P50/P90 base cases.",
+      "focus_area": "Operational Performance",
+      "relevance": "Validates long-term DSCR headroom above the 1.15x distribution lock-up.",
+      "conviction_trigger": "DSCR consistently >= 1.25x."
+    },
+    {
+      "question": "Quantify panel degradation rates and inverter replacement reserves budgeted through 2035.",
+      "focus_area": "Capex Reserve",
+      "relevance": "Confirms near-zero maintenance capex assumptions remain intact.",
+      "conviction_trigger": "Fully funded major maintenance reserve account (MMRA)."
+    },
+    {
+      "question": "Clarify cash distributions upstreamed to TAQA/sponsors in FY25-FY26 vs DSRA cash retention.",
+      "focus_area": "Cash Sweep / Distributions",
+      "relevance": "Ensures post-tax FCF preserves liquidity buffers.",
+      "conviction_trigger": "Unrestricted project cash >= AED 140m."
+    }
+  ]
+}

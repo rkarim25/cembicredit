@@ -4,7 +4,7 @@ _Page created 25-Dec-26 from `database/issuers/valterra_platinum.json`. Dated, s
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 25-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader).
 

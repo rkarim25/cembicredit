@@ -16,7 +16,7 @@
     "model_file": "CANPACK_Credit_Model.xlsx",
     "notion_id": "4401d0ad-68c6-8137-8054-d6d600ddad56",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CANPACK_Credit_Model.xlsx",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Built 24-Dec-26 from CANPACK FY25, Q2-26 & Q3-26 IR Results Releases, Bond Profile & Fitch/S&P April 2026 Rating Reports (US GAAP, USD m); quotes await [BBG].",
@@ -173,7 +173,7 @@
     "thesis": "Fitch assigns RR4 (average recovery) across BB senior unsecured notes ($1.84bn stack) backed by 15-country aluminum can manufacturing assets (Poland core, US, Brazil, Colombia, India) generating $500m+ normalized EBITDA once 2026\u20132027 greenfield capex tapers."
   },
   "credit_view": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-26",
     "verdict": {
       "stance": "Neutral / Carry on 2029\u20132032 Notes vs Peak 2026 Greenfield Capex & Fitch Negative Outlook",
       "target_price": null,
@@ -198,6 +198,7 @@
       "ownership_governance": "100%-owned by Giorgi Global Holdings, Inc. (private US family holding); US GAAP reporting in USD."
     },
     "recent_drivers": [
+      "26-Dec-26 Peer Enrichment: Highlighted 9M26 -$210m FCF ($285m capex/WC), Sep-10 $122m Russia exit ($355m loss), and Nov-15 Vyshgorod Ukraine strike assessment.",
       "9M26 Results (24-Nov-26): Volumes +8% YoY, Net Sales +20% YoY, Adj. EBITDA $404m (+5% YoY; Q3 $124m -9% YoY on freight/contract assets), Capex $285m (+85%), FCF -$210m.",
       "Ukraine Drone Strike (15-Nov-26) & Russia Exit (10-Sep-26): Vyshgorod Ukraine can facility struck and offline for assessment; Russian exit closed for $122m gross proceeds.",
       "2026 Bond Refinancing & Fitch Negative Outlook: Issued $500m 6.00% May-31 & EUR 500m 4.875% Jan-32 notes to retire 2027s; Fitch BB Negative on peak ~4.0x\u20134.3x leverage."
@@ -260,10 +261,37 @@
   "annotations": [
     {
       "issuer_id": "canpack",
+      "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+      "sector": "Industrials",
+      "topic": "15-Nov-26 Vyshgorod Ukraine Facility Drone Strike",
+      "source": "CANPACK Q3-26 Release (Subsequent Events)",
+      "note": "CANPACK's Vyshgorod beverage can plant in Ukraine suffered a drone strike on 15-Nov-26 and was taken offline for damage assessment; represents <3% of consolidated revenue but adds near-term CEE supply chain friction."
+    },
+    {
+      "issuer_id": "canpack",
+      "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+      "sector": "Industrials",
+      "topic": "10-Sep-26 Russia Exit ($122m Gross Proceeds / $355m Accounting Loss)",
+      "source": "CANPACK Q3-26 US GAAP Release",
+      "note": "Completed Russian business divestment on 10-Sep-26 for $122m gross cash proceeds, booking a non-cash/fx accounting disposal loss of ~$355m and removing Russian operational sanctions overhang."
+    },
+    {
+      "issuer_id": "canpack",
+      "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+      "sector": "Industrials",
+      "topic": "9M26 -$210m FCF Driven by $285m Capex & Factoring/Working Capital Timing",
+      "source": "CANPACK Q3-26 US GAAP Release",
+      "note": "9M26 beverage can volumes rose +8% YoY (sales +20%, Adj EBITDA $404m +5% YoY), while elevated growth capex ($285m vs $154m prior) & working capital/factoring swings pulled 9M26 FCF to -$210m."
+    },
+    {
+      "issuer_id": "canpack",
       "section": "Financials & Catalysts",
       "date": "2026-12-24",
       "source": "CANPACK Q3-26 Release (24-Nov-26) & Bond Profile",
-      "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch."
+      "note": "9M26 Adj. EBITDA $404m (+5% YoY), Capex $285m, FCF -$210m; sold Russia ($122m); Nov-15 Ukraine drone strike halted Vyshgorod plant; BB Stable S&P / BB Negative Fitch.",
+      "topic": "9M26 Adj",
+      "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
+      "sector": "Industrials"
     }
   ],
   "market_history": [
@@ -284,6 +312,19 @@
       "date": "2026-12-25",
       "period_name": "2026-12-25",
       "timestamp": "2026-12-25T05:13:08.559999",
+      "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.3,
+      "ebitda": 514.0,
+      "fcf": -26.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
       "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
       "price": null,
       "ytm": null,

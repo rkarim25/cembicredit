@@ -16,7 +16,7 @@
     "model_file": "MOL_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8168-8d54-e9b5f3d2a820",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MOL_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-26",
     "model_type": "corp",
     "fcf_2024a": -22.2,
     "net_leverage_2024a": 1.1,
@@ -48,7 +48,7 @@
       "net_debt": 1367.0,
       "net_leverage": 0.3,
       "observations": {
-        "notes": "9M26 USD: OCF before WC $3,712m, OCF $2,748m (+26% YoY), Tax paid $356m, Organic Capex $982m, Interest paid ~$106.6m (HUF 33,881m at 317.7 HUF/USD), Simplified FCF (Clean CCS EBITDA - Organic Capex) $1,366m (+42% YoY)."
+        "notes": "9M26 USD: OCF before WC $3,712m, OCF $2,748m (+26% YoY), Tax paid $356m, Organic Capex $982m, Interest paid ~$106.6m (HUF 33,881m at 317.7 HUF/USD), Simplified FCF (Clean CCS EBITDA - Organic Capex) $1,366m (+42% YoY). | Reported 9M26 HUF statutory figures: OCF HUF 835,843m, Gross Debt HUF 1,225,495m, Cash HUF 686,398m (Reported USD Net Debt $1,367m / 0.30x). | Reported 9M26 HUF statutory figures: OCF HUF 835,843m, Gross Debt HUF 1,225,495m, Cash HUF 686,398m (Reported USD Net Debt $1,367m / 0.30x)."
       },
       "ebitda": 3680.0,
       "calculated_ebitda": 3680.0,
@@ -102,10 +102,19 @@
   "annotations": [
     {
       "issuer_id": "mol",
+      "issuer_name": "MOL Group",
+      "sector": "Energy",
+      "topic": "9M26 Dual-Currency Cash Flow & Balance Sheet (HUF Statutory vs USD Reported)",
+      "source": "MOL Q3/9M-26 IR Report",
+      "note": "MOL 9M26 statutory HUF statements show HUF 835,843m OCF, HUF 1,225,495m gross debt, and HUF 686,398m cash (matching reported $1,367m net debt / 0.30x leverage and $2,748m USD OCF / $1,366m FCF)."
+    },
+    {
+      "issuer_id": "mol",
       "sector": "Energy",
       "topic": "Q326 Results: Net Debt $1.37bn & 0.30x Leverage",
       "source": "MOL Group IR Filings (Nov-26)",
-      "note": "Q326 net debt fell to $1,367m (from $1,541m YE25), net leverage 0.30x, upstream >95 mboepd."
+      "note": "Q326 net debt fell to $1,367m (from $1,541m YE25), net leverage 0.30x, upstream >95 mboepd.",
+      "issuer_name": "MOL Group"
     },
     {
       "issuer_id": "mol",
@@ -136,7 +145,8 @@
       "sector": "Energy",
       "topic": "9M26 0.3x Net Leverage",
       "source": "MOL Group Q3/9M 2026 Release",
-      "note": "Q326 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt down to $1.54bn (0.3x net leverage vs <1.0x target)."
+      "note": "Q326 Clean CCS EBITDA $1.76bn (9M $3.68bn), net debt down to $1.54bn (0.3x net leverage vs <1.0x target).",
+      "issuer_name": "MOL Group"
     }
   ],
   "earnings_presentation_intelligence": {
@@ -1317,6 +1327,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": 0.74,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1447,6 +1470,7 @@
       "ownership_governance": "Budapest Stock Exchange listed (MOL); Hungarian state/foundation stakes (~30%)."
     },
     "recent_drivers": [
+      "26-Dec-26 Filing Cross-Check: Reconciled 9M26 HUF statutory gross debt (HUF 1,225.5bn), cash (HUF 686.4bn), and OCF (HUF 835.8bn) alongside USD FCF ($1,366m).",
       "9M26 USD Cash Flow Added (Slides 8 & 11-12): OCF $2,748m (after $963m WC build & $356m cash taxes), Organic Capex $982m, Clean CCS EBITDA $3,680m, Net Debt $1,367m (0.30x).",
       "12-Dec-26 Filing Refresh: FY24 ($23,230m) & FY25 ($26,480m) consolidated revenue, $1,650m organic capex, and 9M26 Clean CCS EBITDA $3,680m integrated from MOL IR filings.",
       "Q326 (Nov-26): Net debt cut to $1,367m (0.30x leverage, down from 0.49x H126); upstream >95 mboepd.",
@@ -1465,7 +1489,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for MOL Group."
       }
     ],
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-26",
     "management_questions": [
       {
         "question": "Update on non-Russian crude intake share at Danube/Slovnaft and 2027 special tax burden.",

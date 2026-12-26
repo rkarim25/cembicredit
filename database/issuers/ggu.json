@@ -350,6 +350,19 @@
       "ebitda": 182.88,
       "fcf": -6.84,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-26",
+      "period_name": "2026-12-26",
+      "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.16,
+      "ebitda": 182.88,
+      "fcf": -6.84,
+      "guidance_status": "Ahead of Target"
     }
   ]
 }

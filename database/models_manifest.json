@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T12:08:41Z",
-  "verified_count": 358,
+  "generated_at": "2026-12-26T05:22:06Z",
+  "verified_count": 364,
   "excluded_count": 4,
   "issuers": {
     "abb_az": {
@@ -296,6 +296,18 @@
         "2025A",
         "FY26",
         "H127"
+      ],
+      "audit_passed": true
+    },
+    "ajman_bank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ajman_Bank_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -1448,6 +1460,18 @@
       ],
       "audit_passed": true
     },
+    "eleving": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Eleving_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "emaar": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1861,6 +1885,18 @@
         "2024A",
         "2025A",
         "LTM_1H26"
+      ],
+      "audit_passed": true
+    },
+    "genel": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Genel_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -2433,6 +2469,18 @@
       "provenance": "Filings-Full",
       "model_file": "Kosmos_Energy_Credit_Model.xlsx",
       "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "kruk": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "KRUK_Credit_Model.xlsx",
+      "currency": "PLN",
       "periods": [
         "2024A",
         "2025A",
@@ -3132,6 +3180,18 @@
       ],
       "audit_passed": true
     },
+    "ormat": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ormat_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "otp": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3787,6 +3847,17 @@
       "periods": [
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "sweihan": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sweihan_Credit_Model.xlsx",
+      "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A"
       ],
       "audit_passed": true
     },
