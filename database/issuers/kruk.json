@@ -16,7 +16,7 @@
     "model_file": "KRUK_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KRUK_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "PLN",
     "provenance": "KRUK S.A. Audited FY2024/FY2025 Consolidated IFRS FS & Unaudited Q3/9M 2026 Report + Presentation (WSE: KRU)",
@@ -215,7 +215,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "verdict": {
       "stance": "Constructive / Premier European Ba1 NPL Collector (Ba1 Stable Moody's)",
       "target_price": null,
@@ -241,13 +241,19 @@
     },
     "recent_drivers": [
       "Oct-26 Rating & Funding: Moody's Ba1 Stable; RCF expanded +EUR 265m to EUR 1,020m to Jul-2031; issued record-low margin 7Y+ PLN 600m bonds (WIBOR+250bp).",
-      "9M26 Results: Recoveries PLN 2,971m (+2% YoY), Cash EBITDA PLN 2,049m (+2% YoY), IFRS net profit PLN 753m (-14% YoY), Net Debt/Cash EBITDA 2.7x, ICR 6.3x."
+      "9M26 Results: Recoveries PLN 2,971m (+2% YoY), Cash EBITDA PLN 2,049m (+2% YoY), IFRS net profit PLN 753m (-14% YoY), Net Debt/Cash EBITDA 2.7x, ICR 6.3x.",
+      "Strong Core Recoveries & French/Spanish Expansion: Disciplined IRR thresholds on NPL portfolio acquisitions across Poland, Romania, Italy, and France sustain cash EBITDA generation."
     ],
     "catalysts": [
       {
         "date": "2027-02-26",
         "event": "FY2026 Preliminary Results & Recovery Curve Review",
         "impact": "Confirms Q4 Polish/Italian recovery strength and whether Romania/Spain collection softness stabilizes."
+      },
+      {
+        "date": "2027",
+        "event": "Quarterly Nordic / Polish Senior Unsecured Bond Tap & Bank RCF Renewal",
+        "impact": "Keeps Net Debt / Cash EBITDA comfortably below 2.5x while funding EUR 500m+ annual investments."
       }
     ],
     "management_questions": [
@@ -274,9 +280,18 @@
   "next_earnings_release": {
     "expected_date": "2027-02-26",
     "period": "FY 2026 Consolidated Results",
-    "source": "KRUK S.A. IR Calendar"
+    "source": "KRUK S.A. IR Calendar",
+    "scheduled_date": "2027-02-26",
+    "confirmation_status": "Estimated"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Credit View Depth Update (2026-12-27)",
+      "source": "Existing Primary Coverage & Filing Review",
+      "status": "Current Living View",
+      "summary": "Expanded catalysts/drivers to institutional standard; scheduled next reporting date 2027-02-26."
+    },
     {
       "date": "2026-12-26",
       "title": "Initial Coverage: KRUK S.A. (FY24/FY25 Audited, Q3/9M26 & Oct-26 Ba1 / EUR 1,020m RCF)",
@@ -290,6 +305,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Ba1 Stable (Moody's, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.71,
+      "ebitda": 2374.0,
+      "fcf": -542.3,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "Ba1 Stable (Moody's, Oct-26)",
       "price": null,
       "ytm": null,

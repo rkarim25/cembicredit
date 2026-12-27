@@ -13,7 +13,7 @@
     "asof": "13-Dec-26"
   },
   "imf": {
-    "programme": "EFF with RSF: final reviews completed (decision reported 11-Dec-26), EFF expired 15-Dec-26, no successor",
+    "programme": "EFF ($8B) & RSF completed 11-12 Dec-26 (~$2.3B final draw, $9.5B cumulative); EFF expired 15-Dec-26; homegrown National Economic Transformation Program (2027-2030) unveiled 24-Dec-26",
     "size_usd_bn": 8.0,
     "approved": null,
     "next_review": null,
@@ -193,7 +193,7 @@
     "interest_pct_revenue": "Fiscal years FY25/26 to FY27/28, S&P via EnterpriseAM, 11-Oct-26"
   },
   "slug": "egypt",
-  "asof": "25-Dec-26",
+  "asof": "27-Dec-26",
   "run": "2026-12-25_1000_egypt-sovereign-credit",
   "derived": {
     "ex_ante_real_rate_pct": 5.7,

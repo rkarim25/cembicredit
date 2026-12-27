@@ -991,6 +991,19 @@
       "ebitda": 521.0,
       "fcf": 508.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.05,
+      "ebitda": 521.0,
+      "fcf": 508.0,
+      "guidance_status": "On Track"
     }
   ],
   "debt_maturities": {

@@ -16,7 +16,7 @@
     "model_file": "Genel_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Genel_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Genel Energy plc FY2024/FY2025 Results, H1 2026 Results & Q3-26 Trading Update (LSE: GENL) + 14-Dec-26 Capricorn $436m Acquisition Close",
@@ -196,7 +196,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "verdict": {
       "stance": "Event-Driven Hold / Pro-Forma KRI + Egypt E&P Integration Watch (Unrated)",
       "target_price": null,
@@ -222,13 +222,19 @@
     },
     "recent_drivers": [
       "14-Dec-26 M&A Close: Completed $436m acquisition of Capricorn Energy; unified NO0013512384 11% Apr-2030 bond at $200m alongside $125m MCB bridge loan.",
-      "H126 & Q3-26 Standalone: H1 revenue $13.4m, EBITDAX -$4.2m, CFO $0.3m, capex $20.2m; Q3-26 standalone cash $194m / debt $91m (net cash $103m)."
+      "H126 & Q3-26 Standalone: H1 revenue $13.4m, EBITDAX -$4.2m, CFO $0.3m, capex $20.2m; Q3-26 standalone cash $194m / debt $91m (net cash $103m).",
+      "Iraq-Turkey Pipeline (ITP) & Domestic KRI Sales Pivot: Domestic Tawke PSC crude sales maintained free-cash-flow positive operations alongside Miran/Sarta arbitration awards watch."
     ],
     "catalysts": [
       {
         "date": "2027-03-18",
         "event": "FY2026 Pro-Forma Combined Results & Egypt EGPC Receivables Update",
         "impact": "First full financial disclosure of consolidated post-Capricorn cash, debt, Egypt FCF, and $125m MCB bridge paydown plan."
+      },
+      {
+        "date": "2027",
+        "event": "Tawke Export Resumption Terms & $66m+ KRI Receivable / Arbitration Settlement Milestones",
+        "impact": "Unlocking ITP exports materially increases realised pricing vs domestic KRI discounts."
       }
     ],
     "management_questions": [
@@ -255,9 +261,18 @@
   "next_earnings_release": {
     "expected_date": "2027-03-18",
     "period": "FY 2026 Pro-Forma Full Year",
-    "source": "Genel Energy LSE Calendar"
+    "source": "Genel Energy LSE Calendar",
+    "scheduled_date": "2027-03-18",
+    "confirmation_status": "Estimated"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Credit View Depth Update (2026-12-27)",
+      "source": "Existing Primary Coverage & Filing Review",
+      "status": "Current Living View",
+      "summary": "Expanded catalysts/drivers to institutional standard; scheduled next reporting date 2027-03-18."
+    },
     {
       "date": "2026-12-26",
       "title": "Initial Coverage: Genel Energy plc (FY24/FY25/H126 + 14-Dec-26 Capricorn Merger)",
@@ -271,6 +286,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 1.1,
+      "fcf": 19.6,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "Unrated",
       "price": null,
       "ytm": null,

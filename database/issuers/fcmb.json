@@ -1,0 +1,283 @@
+{
+  "metadata": {
+    "id": "fcmb",
+    "name": "FCMB Group Plc",
+    "ticker": "FCMB",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+    "tier": "B",
+    "benchmark_bond": "FCMB International AT1 / DFI On-Lending Debt Stack (NGN 950bn / ~$613m Total Debt)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "FCMB_Group_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/FCMB_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "bank",
+    "financials_currency": "NGN",
+    "provenance": "Built 27-Dec-26 from FCMB Group Plc FY2025 Audited Annual Report and Unaudited 9M 2026 NGX Interim FS (NGN m); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-8194-b453-c0a5c9345ea3"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "FCMB Group Plc FY2025 Audited Annual Report (FY24 Comparative NGX, NGN m)",
+      "assets": 7054165.9,
+      "loans": 2357303.2,
+      "deposits": 4296485.8,
+      "nii": 225300.2,
+      "total_income": 794430.1,
+      "total_operating_income": 382415.8,
+      "provisions": 41240.5,
+      "ppop": 153358.9,
+      "net_profit": 73337.5,
+      "equity": 688981.0,
+      "npl_pct": 5.95,
+      "ldr_pct": 54.87,
+      "observations": {
+        "notes": "FY24 PBT NGN 111.9bn, windfall tax NGN 17.7bn; Gross debt NGN 763.7bn (debt sec 199.1bn + borrowings 359.9bn + on-lending 204.8bn); cash/central bank balances NGN 795.4bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "FCMB Group Plc Audited FY2025 Annual Report & Accounts (NGX, NGN m)",
+      "assets": 7630988.8,
+      "loans": 2365686.4,
+      "deposits": 4418521.0,
+      "nii": 505907.0,
+      "total_income": 1131774.8,
+      "total_operating_income": 611111.2,
+      "provisions": 81706.9,
+      "ppop": 282619.6,
+      "net_profit": 177270.9,
+      "equity": 836411.4,
+      "car_pct": 35.4,
+      "npl_pct": 5.09,
+      "ldr_pct": 53.54,
+      "observations": {
+        "notes": "NII surged +124.5% YoY to NGN 505.9bn, driving PBT up +80.6% to NGN 202.1bn & PAT +141.7% to NGN 177.3bn. Gross debt NGN 805.3bn, cash NGN 1,298.9bn."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "FCMB Group Plc Unaudited 9M 2026 Interim FS (NGX filing 23-Oct-26, NGN m)",
+      "assets": 8371098.4,
+      "loans": 2169363.4,
+      "deposits": 4733599.5,
+      "nii": 534181.2,
+      "total_income": 1001850.1,
+      "total_operating_income": 618299.0,
+      "provisions": 76808.6,
+      "ppop": 349434.9,
+      "net_profit": 232914.7,
+      "equity": 1235955.7,
+      "car_pct": 24.6,
+      "npl_pct": 6.4,
+      "ldr_pct": 45.83,
+      "observations": {
+        "notes": "9M26 PAT exceeded full-year FY25 by 31% (NGN 232.9bn; PBT NGN 272.8bn) as NII rose 52.3% YoY to NGN 534.2bn. Equity jumped +47.8% YTD to NGN 1.24tn completing CBN NGN 500bn international bank recapitalisation."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Multilateral & DFI Borrowings (Afreximbank / AfDB / BII / FMO / Proparco)",
+      "instrument": "Multilateral & DFI Borrowings (Afreximbank / AfDB / BII / FMO / Proparco)",
+      "currency": "USD / EUR / NGN",
+      "amount_issued_usd_m": 410.9,
+      "outstanding_usd_m": 410.9,
+      "amount_outstanding_usd_m": 410.9,
+      "amount_usd_m": 410.9,
+      "coupon": "SOFR + DFI Margin / Fixed FC",
+      "maturity": "2027-2032",
+      "seniority": "Senior DFI / Trade Finance Facilities",
+      "instrument_type": "Wholesale DFI Bank Borrowings",
+      "governing_law": "English / Nigerian",
+      "notes": "NGN 636.85bn at 30-Sep-26 (~$410.9m at 1,550 NGN/USD), up from NGN 365.6bn at Dec-25 to support FC trade/SME lending."
+    },
+    {
+      "tranche_name": "CBN / BOI On-Lending Facilities & Issued Debt Securities",
+      "instrument": "CBN / BOI On-Lending Facilities & Issued Debt Securities",
+      "currency": "NGN",
+      "amount_issued_usd_m": 202.0,
+      "outstanding_usd_m": 202.0,
+      "amount_outstanding_usd_m": 202.0,
+      "amount_usd_m": 202.0,
+      "coupon": "5.0% - 14.5% NGN Fixed",
+      "maturity": "2026-2030",
+      "seniority": "On-Lending & Senior/Subordinated NGN Notes",
+      "instrument_type": "Domestic On-Lending & Local Notes",
+      "governing_law": "Nigerian",
+      "notes": "NGN 271.33bn on-lending facilities + NGN 41.75bn issued debt securities at 30-Sep-26 (~$202.0m at 1,550 NGN/USD)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 65.0,
+    "2027": 150.0,
+    "2028": 140.0,
+    "2029": 120.0,
+    "2030_plus": 137.9,
+    "total_outstanding_usd_m": 612.9,
+    "source": "FCMB Group 9M26 Interim FS BS (NGN 949.93bn wholesale/on-lending debt incl. NGN 41.75bn debt securities, NGN 636.85bn borrowings, NGN 271.33bn on-lending; ~$612.9m at 1,550 NGN/USD)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "CBN international commercial banking licence requires minimum 15% CAR and NGN 500bn qualifying paid-up share capital + premium.",
+    "incurrence_covenants": "DFI bilateral facilities (Afrexim, AfDB, BII, FMO, Proparco) include standard NPL, CAR, and open FX position covenants.",
+    "headroom_assessment": "Strong capital & liquidity cushion: 9M26 Group Equity reached NGN 1,236.0bn (+47.8% YTD), CAR 24.6% (vs 15% floor), and LDR 45.8%."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 0.0,
+    "drawn_usd_m": 0.0,
+    "available_usd_m": 0.0,
+    "maturity": "N/A",
+    "cash_unrestricted_usd_m": 1177.6,
+    "notes": "NGN 1,825.4bn cash & CBN balances at 30-Sep-26 (~$1,177.6m) covering 38.6% of customer deposits (NGN 4.73tn); LDR 45.8%."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 82.0,
+    "base_case_px": 98.0,
+    "recovery_floor_pct": 82.0,
+    "recovery_base_pct": 98.0,
+    "implied_stress_ev_multiple": 0.0,
+    "restructuring_framework": "CBN BOFIA 2020 Resolution Regime",
+    "thesis": "Wholesale DFI/bank debt well buffered by 24.6% CAR, 45.8% conservative LDR, and NGN 1.24tn equity after completing CBN recapitalisation."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Overweight / Recapitalised Tier-2 Nigerian Bank Outperforming on NII & Capital (24.6% CAR)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "FCMB Group is one of Nigeria's top-8 commercial/merchant banking and wealth groups, completing CBN's NGN 500bn international-licence recapitalisation ahead of deadline (Equity +47.8% YTD to NGN 1.24tn). 9M26 NII climbed 52.3% YoY to NGN 534.2bn and PAT reached NGN 232.9bn, backed by a 45.8% LDR and 24.6% CAR."
+    },
+    "positives": [
+      "Surging core profitability: 9M26 NII +52.3% YoY to NGN 534.2bn and PAT +85.7% YoY to NGN 232.9bn (already 31% above full-year FY25 PAT).",
+      "Fortress post-recap balance sheet: Total Equity rose +47.8% YTD to NGN 1.24tn; 24.6% CAR provides ~960bps buffer above CBN's 15% floor.",
+      "Conservative funding profile: 45.8% loan-to-deposit ratio and diversified asset management/pensions/fintech fee income."
+    ],
+    "negatives": [
+      "Reported NPL ratio ticked up to 6.40% at 30-Sep-26 (from 5.09% Dec-25) above CBN's 5% threshold following post-forbearance recognition.",
+      "Wholesale FC borrowings surged +74% YTD to NGN 636.8bn (Afrexim/DFI facilities), increasing FX funding sensitivity.",
+      "Nigerian sovereign rating cap ('B' Fitch / 'B3' Moody's) and CBN CRR liquidity sterilisation / windfall taxes."
+    ],
+    "background": {
+      "business_overview": "Tier-2 Nigerian financial holding group spanning First City Monument Bank, FCMB Pensions, CSL Stockbrokers, and FCMB UK.",
+      "asset_perimeter": "Consolidated FCMB Group Plc (NGN 8.37tn assets at 30-Sep-26); retail/SME bank plus non-bank asset management & UK subsidiary.",
+      "ownership_governance": "NGX-listed (FCMB); institutional & founding Balogun family stewardship under CBN Financial Holding Company oversight."
+    },
+    "recent_drivers": [
+      "9M26 NGX Results (23-Oct-26): NII NGN 534.2bn (+52.3% YoY), PPOP NGN 349.4bn, PBT NGN 272.8bn (+102.8% YoY), PAT NGN 232.9bn.",
+      "Recapitalisation Completion: Equity jumped from NGN 836.4bn (FY25) to NGN 1,236.0bn (9M26), holding CAR at 24.6% vs 15% CBN floor.",
+      "Asset Quality vs Cushion: NPL ratio rose to 6.40% on NGN 76.8bn 9M26 impairment charges, offset by conservative 45.8% LDR and NGN 1.83tn cash."
+    ],
+    "catalysts": [
+      {
+        "date": "Mar-2027",
+        "event": "FY2026 Audited Annual Report & Post-Forbearance NPL Cleanup Disclosure",
+        "impact": "Confirms CBN capital compliance sign-off and 2027 cost-of-risk normalisation."
+      },
+      {
+        "date": "2027",
+        "event": "Potential Inaugural International Eurobond Following Fidelity / UBA / Access Peer Playbook",
+        "impact": "Strong 9M26 profitability & 24.6% CAR position FCMB well if Nigerian bank Eurobond market opens."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Explain drivers of the 9M26 NPL uptick to 6.40% (vs 5.09% FY25) and timeline to return below CBN's 5% threshold.",
+        "focus_area": "Asset Quality",
+        "relevance": "Credit cost trajectory post-CBN forbearance"
+      },
+      {
+        "question": "Detail the currency, maturity, and lender breakdown of the NGN 636.8bn borrowings surge in 9M26.",
+        "focus_area": "FC Wholesale Funding",
+        "relevance": "Refinancing & FX risk"
+      },
+      {
+        "question": "Confirm dividend payout flexibility under CBN recapitalisation and potential 2027 Eurobond issuance plans.",
+        "focus_area": "Capital & DCM",
+        "relevance": "Potential CEMBI market entry"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "CBN Recapitalisation & Earnings Trajectory",
+      "management_target": "Meet NGN 500bn CBN minimum capital & drive digital/NII ROE",
+      "current_runrate": "9M26 Equity NGN 1.24tn, CAR 24.6%, PAT NGN 232.9bn (+85.7% YoY)",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "9M PAT already beat FY25 full-year by 31%",
+      "last_guided_source": "FCMB 9M26 Unaudited NGX Filing",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-28",
+    "period_reporting": "FY 2026 Audited",
+    "confirmation_status": "Estimated",
+    "call_time": "14:00 WAT",
+    "ir_webcast_url": "https://www.fcmb.com/investor-relations",
+    "days_to_earnings": 91
+  },
+  "management_questions": [
+    {
+      "question": "Explain drivers of the 9M26 NPL uptick to 6.40% (vs 5.09% FY25) and timeline to return below CBN's 5% threshold.",
+      "focus_area": "Asset Quality",
+      "relevance": "Credit cost trajectory post-CBN forbearance"
+    },
+    {
+      "question": "Detail the currency, maturity, and lender breakdown of the NGN 636.8bn borrowings surge in 9M26.",
+      "focus_area": "FC Wholesale Funding",
+      "relevance": "Refinancing & FX risk"
+    },
+    {
+      "question": "Confirm dividend payout flexibility under CBN recapitalisation and potential 2027 Eurobond issuance plans.",
+      "focus_area": "Capital & DCM",
+      "relevance": "Potential CEMBI market entry"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: FCMB Group (9M26 NGN 232.9bn PAT, 24.6% CAR, Equity NGN 1.24tn)",
+      "source": "FCMB Group FY25 Audited AR & 9M26 NGX Interim FS (23-Oct-26), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "9M26 gross earnings NGN 1,001.9bn, NII NGN 534.2bn (+52.3%), PAT NGN 232.9bn (+85.7%), assets NGN 8.37tn, deposits NGN 4.73tn, equity NGN 1.24tn, CAR 24.6%, NPL 6.40%, LDR 45.8%."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "fcmb",
+      "sector": "Banks",
+      "topic": "9M26 NII +52.3% & Recapitalisation",
+      "source": "FCMB 9M26 NGX Interim FS",
+      "note": "9M26 PAT NGN 232.9bn (+85.7% YoY), Equity NGN 1.24tn (+47.8% YTD), CAR 24.6%, LDR 45.8%, NPL 6.40%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

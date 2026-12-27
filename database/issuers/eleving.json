@@ -16,7 +16,7 @@
     "model_file": "Eleving_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eleving_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "Eleving Group FY2025 Annual Report (2024A/2025A) & 9M 2026 Unaudited Interim Report (Nasdaq Baltic / Luxembourg); Oct-26 EUR 200m 9.0% 2032 bond & Nov-26 13% 2028 call",
@@ -194,7 +194,7 @@
       "sector": "Diversified Financials",
       "topic": "Oct/Nov-26 Liability Management: EUR 200m 9% 2032s Retire 13% 2028s",
       "source": "Eleving 9M26 Interim Report (p.12)",
-      "note": "In Oct-26 Eleving issued EUR 200m 9.0% Oct-2032 senior secured bonds (XS3517354141), using proceeds to fully call EUR 90m 13% 2028 Eurobonds (DE000A3LL7M4) on 02-Nov-26 and pay down Mintos/euro facilities — eliminating Eurobond refinancing walls until Oct-2030."
+      "note": "In Oct-26 Eleving issued EUR 200m 9.0% Oct-2032 senior secured bonds (XS3517354141), using proceeds to fully call EUR 90m 13% 2028 Eurobonds (DE000A3LL7M4) on 02-Nov-26 and pay down Mintos/euro facilities \u2014 eliminating Eurobond refinancing walls until Oct-2030."
     },
     {
       "issuer_id": "eleving",
@@ -214,7 +214,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "verdict": {
       "stance": "Constructive / Single-B High-Carry Refinancing Winner (B Positive Fitch)",
       "target_price": null,
@@ -240,13 +240,19 @@
     },
     "recent_drivers": [
       "02-Nov-26 Debt Call: Fully redeemed EUR 90m 13% 2028 Eurobond (DE000A3LL7M4) following Oct-26 EUR 200m 9.0% Oct-2032 private placement (XS3517354141).",
-      "9M26 Results: Revenue EUR 263.8m, Statutory EBITDA EUR 108.2m (Adj EUR 103.4m), PAT EUR 27.8m, net debt EUR 473.8m (3.6x LTM Adj EBITDA), ICR 2.4x."
+      "9M26 Results: Revenue EUR 263.8m, Statutory EBITDA EUR 108.2m (Adj EUR 103.4m), PAT EUR 27.8m, net debt EUR 473.8m (3.6x LTM Adj EBITDA), ICR 2.4x.",
+      "Portfolio Growth & Margin Control: Healthy Baltic/Balkan consumer auto-finance & micro-loan yields continue offsetting funding costs with diversified ABS/Eurobond liquidity."
     ],
     "catalysts": [
       {
         "date": "2027-02-25",
         "event": "FY2026 Full-Year Results & Fitch Rating Review",
         "impact": "Tests post-November refinancing interest savings and potential Fitch upgrade to B+ on <3.5x leverage."
+      },
+      {
+        "date": "2027",
+        "event": "EUR Senior Eurobond & Baltic Debt Capital Market Refinancing Execution",
+        "impact": "Extends weighted-average debt maturity profile and locks in spread compression."
       }
     ],
     "management_questions": [
@@ -273,9 +279,18 @@
   "next_earnings_release": {
     "expected_date": "2027-02-25",
     "period": "FY 2026 Unaudited / Prelim",
-    "source": "Eleving IR / Nasdaq Baltic Calendar"
+    "source": "Eleving IR / Nasdaq Baltic Calendar",
+    "scheduled_date": "2027-02-25",
+    "confirmation_status": "Estimated"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Credit View Depth Update (2026-12-27)",
+      "source": "Existing Primary Coverage & Filing Review",
+      "status": "Current Living View",
+      "summary": "Expanded catalysts/drivers to institutional standard; scheduled next reporting date 2027-02-25."
+    },
     {
       "date": "2026-12-26",
       "title": "Initial Coverage: Eleving Group S.A. (FY25 AR, 9M26 Report & Oct/Nov-26 Refi)",
@@ -289,6 +304,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "B Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.3,
+      "ebitda": 92.8,
+      "fcf": 10.1,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "B Positive (Fitch)",
       "price": null,
       "ytm": null,

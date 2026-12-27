@@ -16,7 +16,7 @@
     "model_file": "Sweihan_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sweihan_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "AED",
     "provenance": "EY-audited FY2024 & FY2025 Consolidated IFRS Financial Statements (Sweihan PV Power Company PJSC); US$ 1.00 = AED 3.6725",
@@ -163,7 +163,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "verdict": {
       "stance": "Constructive / Defensive Abu Dhabi Solar Infrastructure (A- / Baa1)",
       "target_price": null,
@@ -189,13 +189,19 @@
     },
     "recent_drivers": [
       "FY25 Audited FS: Revenue edged up to AED 225.82m (+0.8% YoY), EBITDA rose to AED 200.79m, strict FCF AED 92.95m cut net debt to AED 2,174.36m (10.83x).",
-      "Amortisation Discipline: Paid down AED 71.57m of XS2382853641 principal during FY25, reducing principal outstanding to AED 2,357.76m ($642.0m)."
+      "Amortisation Discipline: Paid down AED 71.57m of XS2382853641 principal during FY25, reducing principal outstanding to AED 2,357.76m ($642.0m).",
+      "High Plant Availability & 30-Year EWEC PPA Indexation: Noor Abu Dhabi solar PV output tracks P50/P90 forecasts with direct contractual pass-through of O&M costs under sovereign-grade PPA."
     ],
     "catalysts": [
       {
         "date": "2027-03-31",
         "event": "FY2026 Audited Project FS & Semi-Annual DSCR Certificate",
         "impact": "Confirms cumulative degradation alignment and ongoing >1.15x distribution DSCR cushion."
+      },
+      {
+        "date": "Aug-2027",
+        "event": "Semi-Annual Amortising Project Bond Principal & Coupon Service Test",
+        "impact": "Confirms DSCR headroom >=1.25x and clean project reserve account funding."
       }
     ],
     "management_questions": [
@@ -222,9 +228,18 @@
   "next_earnings_release": {
     "expected_date": "2027-03-31",
     "period": "FY 2026 Audited",
-    "source": "Abu Dhabi Project Finance Filing Cycle"
+    "source": "Abu Dhabi Project Finance Filing Cycle",
+    "scheduled_date": "2027-03-31",
+    "confirmation_status": "Estimated"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Credit View Depth Update (2026-12-27)",
+      "source": "Existing Primary Coverage & Filing Review",
+      "status": "Current Living View",
+      "summary": "Expanded catalysts/drivers to institutional standard; scheduled next reporting date 2027-03-31."
+    },
     {
       "date": "2026-12-26",
       "title": "Initial Coverage: Sweihan PV Power (EY Audited FY24/FY25 Project FS)",
@@ -238,6 +253,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 11.48,
+      "ebitda": 196.77,
+      "fcf": 103.4,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "A- Stable (S&P) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

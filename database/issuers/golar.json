@@ -15,7 +15,7 @@
     "spread_bp": 420,
     "model_file": "Golar_LNG_Credit_Model.xlsx",
     "notion_id": "3e31d0ad-68c6-8104-ab60-c609ed22a0d9",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-27",
     "fcf_2024a": -80.0,
     "net_leverage_2024a": null,
     "ebitda_backlog_usd_b": 17.0,
@@ -163,7 +163,11 @@
       },
       "calculated_ebitda": 264.6,
       "cash_interest": 99.0,
-      "tax_expense": 3.5
+      "tax_expense": 3.5,
+      "da": 49.3,
+      "ebit": 99.7,
+      "total_assets": 5325.6,
+      "equity": 2067.6
     },
     {
       "period": "Q326",
@@ -195,7 +199,14 @@
       "calculated_ebitda": 288.8,
       "ebitda_margin_pct": 82.1,
       "net_debt": 2007.0,
-      "observations": "9M26 operating rev $351.8m, Adj. EBITDA $288.8m (82.1% margin), CFO $231.1m, NI attributable $144.5m; Note 15 consolidated gross principal debt $2,679.3m (carrying value $2,639.4m = $231.9m current + $2,407.4m non-current, net of $39.9m deferred financing costs; $2,657.9m Golar-share contractual debt); unrestricted cash $672.3m ($710.7m incl. $38.3m restricted) -> consolidated net debt $2,007.0m."
+      "observations": "9M26 operating rev $351.8m, Adj. EBITDA $288.8m (82.1% margin), CFO $231.1m, NI attributable $144.5m; Note 15 consolidated gross principal debt $2,679.3m (carrying value $2,639.4m = $231.9m current + $2,407.4m non-current, net of $39.9m deferred financing costs; $2,657.9m Golar-share contractual debt); unrestricted cash $672.3m ($710.7m incl. $38.3m restricted) -> consolidated net debt $2,007.0m.",
+      "da": 42.1,
+      "ebit": 210.3,
+      "capex": 459.9,
+      "fcf": -228.8,
+      "tax_expense": 4.1,
+      "total_assets": 5668.2,
+      "equity": 2200.3
     }
   ],
   "capital_structure_pf": {
@@ -1026,6 +1037,19 @@
       "ebitda": 240.5,
       "fcf": -80.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "B+ (S&P)",
+      "price": 99.5,
+      "ytm": 7.85,
+      "spread_bp": 420,
+      "net_leverage": null,
+      "ebitda": 240.5,
+      "fcf": -80.0,
+      "guidance_status": "On Track"
     }
   ],
   "annotations": [
@@ -1309,6 +1333,13 @@
     "source": "Golar Q3 2026 debt schedule: $300m 2029, $500m 2030 + $575m 2030 conv, $500m Dec-2031, $801m (70% of $1,144m) Gimi 2032, up to $960m Hilli Jun-2038 (excludes undrawn $600m Esperanza RCF)."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "2025A/9M26 SEC 6-K & 20-F XBRL Capex, EBIT, D&A & BS Enrichment",
+      "source": "Golar LNG Q3/9M26 Form 6-K (19-Nov-26) & FY25 20-F XBRL",
+      "status": "Current Living View",
+      "summary": "Added 9M26 D&A ($42.1m), EBIT ($210.3m), Capex ($459.9m: $391.1m Dev + $68.4m Hilli + $0.3m intang), FCF (-$228.8m), Assets ($5,668.2m), Equity ($2,200.3m); 2025A D&A ($49.3m), EBIT ($99.7m), Assets ($5,325.6m), Equity ($2,067.6m)."
+    },
     {
       "date": "2026-12-01",
       "title": "Q3 2026 Results & Liquidity Expansion to ~$2.27bn",

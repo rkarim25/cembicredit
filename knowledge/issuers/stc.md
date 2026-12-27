@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/stc.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 27-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- STC 3.922% 2029: price 97.5, YTM 4.85%, spread 80bp (as of 2026-12-20).
+- STC 3.922% 2029: price 97.5, YTM 4.85%, spread 80bp (as of 2026-12-27).
 - Rating as recorded: A1 / A+.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 77800.0 | 24500.0 | 6488.5 |  |  |  |
+| 2025A | 77800.0 | 24500.0 | 6488.5 | 111.5 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=stc) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/stc.json)

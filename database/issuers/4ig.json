@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "id": "4ig",
+    "name": "4iG Plc",
+    "ticker": "4IG",
+    "country": "Hungary",
+    "region": "CEEMEA",
+    "sector": "Telecom, Media & Tech",
+    "type": "corp",
+    "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+    "tier": "BB",
+    "benchmark_bond": "4IG2031II HUF 370.75bn 6.75% Dec-2031 BGS Bond (HU0000361019)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "4iG_Plc_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/4iG_Plc_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "corporate",
+    "financials_currency": "HUF",
+    "provenance": "Built 27-Dec-26 from 4iG Plc Consolidated FY2025 Flash Report / Audited FS and Unaudited Q3/9M 2026 Flash Report (HUF m); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-81cf-83d1-f719781e8013"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "4iG Plc FY2025 Consolidated FS (Restated FY2024 Comparative, HUF m)",
+      "revenue": 687176.0,
+      "calculated_ebitda": 231055.0,
+      "ebitda": 231055.0,
+      "da": 190326.0,
+      "ebit": 40729.0,
+      "net_profit": -47725.0,
+      "cfo": 244807.0,
+      "capex": 142584.0,
+      "cash_interest": 51408.0,
+      "tax_expense": 11092.0,
+      "fcf": 102223.0,
+      "cash": 60559.0,
+      "gross_debt": 938540.0,
+      "net_debt": 877981.0,
+      "total_assets": 1509141.0,
+      "equity": 318433.0,
+      "observations": {
+        "notes": "Includes HUF 81,255m PPE capex + HUF 61,329m intangible capex; leases HUF 159,843m + loans/bonds HUF 778,697m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "4iG Plc Consolidated FY2025 Flash Report & Audited Consolidated FS (HUF m)",
+      "revenue": 733884.0,
+      "calculated_ebitda": 275000.0,
+      "ebitda": 275000.0,
+      "da": 188729.0,
+      "ebit": 86271.0,
+      "net_profit": 21234.0,
+      "cfo": 245692.0,
+      "capex": 151057.0,
+      "cash_interest": 49921.0,
+      "tax_expense": 17342.0,
+      "fcf": 94635.0,
+      "cash": 145517.0,
+      "gross_debt": 955407.0,
+      "net_debt": 809890.0,
+      "total_assets": 1751178.0,
+      "equity": 426445.0,
+      "observations": {
+        "notes": "Completed ComCo (One Hungary) / InfraCo (2Connect) carve-out Oct-25; amended HUF 370.75bn BGS 2031/II bond to bullet maturity (6.75% coupon). Reported Net Debt/LTM EBITDA 3.2x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "HUF",
+      "source": "4iG Plc Unaudited Q3 / 9M 2026 Flash Report (approved 29-Nov-26, HUF m)",
+      "revenue": 618444.0,
+      "calculated_ebitda": 200237.0,
+      "ebitda": 200237.0,
+      "da": 155315.0,
+      "ebit": 44922.0,
+      "net_profit": 5809.0,
+      "cfo": 195759.0,
+      "capex": 109655.0,
+      "cash_interest": 7213.0,
+      "tax_expense": 14238.0,
+      "fcf": 86104.0,
+      "cash": 137257.0,
+      "gross_debt": 1094773.0,
+      "net_debt": 957516.0,
+      "total_assets": 1956827.0,
+      "equity": 473839.0,
+      "observations": {
+        "notes": "9M26 Space & Defence revenue jumped to HUF 75.7bn (vs HUF 6.3bn 9M25) driving +14.9% consolidated revenue growth; Capex HUF 109.7bn (49.6bn PPE + 60.0bn intang); net debt/EBITDA 3.49x (down from 3.67x Q2). Most bond coupons settle in Q4."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "4iG NKP Bond 2031/II (Amended Bullet Fixed)",
+      "instrument": "4iG NKP Bond 2031/II (Amended Bullet Fixed)",
+      "isin": "HU0000361019",
+      "currency": "HUF",
+      "amount_issued_usd_m": 975.7,
+      "outstanding_usd_m": 975.7,
+      "amount_outstanding_usd_m": 975.7,
+      "amount_usd_m": 975.7,
+      "coupon": "6.750% Fixed (stepped up from 6.00% in H2-25)",
+      "maturity": "2031-12-17",
+      "seniority": "Senior Unsecured (MNB BGS)",
+      "instrument_type": "Domestic HUF Corporate Bond",
+      "governing_law": "Hungarian",
+      "notes": "HUF 370.75bn face (~$975.7m at 380 HUF/USD); unanimous bondholder vote in H2-25 removed 10% annual 2026-2030 amortisation into 2031 bullet, saving HUF ~37bn/yr."
+    },
+    {
+      "tranche_name": "4iG NKP Bond 2031/I",
+      "instrument": "4iG NKP Bond 2031/I",
+      "isin": "HU0000360276",
+      "currency": "HUF",
+      "amount_issued_usd_m": 39.5,
+      "outstanding_usd_m": 39.5,
+      "amount_outstanding_usd_m": 39.5,
+      "amount_usd_m": 39.5,
+      "coupon": "2.900% Fixed",
+      "maturity": "2031-03-29",
+      "seniority": "Senior Unsecured (MNB BGS)",
+      "instrument_type": "Domestic HUF Corporate Bond",
+      "governing_law": "Hungarian",
+      "notes": "HUF 15.0bn MNB Bond Funding for Growth Scheme tranche (~$39.5m)."
+    },
+    {
+      "tranche_name": "Bank Acquisition/Project Loans & IFRS 16 Leases",
+      "instrument": "Bank Acquisition/Project Loans & IFRS 16 Leases",
+      "currency": "HUF / EUR",
+      "amount_issued_usd_m": 1865.8,
+      "outstanding_usd_m": 1865.8,
+      "amount_outstanding_usd_m": 1865.8,
+      "amount_usd_m": 1865.8,
+      "coupon": "Floating BUBOR / EURIBOR-linked",
+      "maturity": "2026-2033",
+      "seniority": "Senior Bank Loans & OpCo Leases",
+      "instrument_type": "Bank Facilities & Leases",
+      "governing_law": "Hungarian / English",
+      "notes": "Residual consolidated borrowings & HUF 169.6bn leases totalling HUF 709.0bn (~$1.87bn at 380 HUF/USD)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 45.0,
+    "2027": 180.0,
+    "2028": 220.0,
+    "2029": 250.0,
+    "2030_plus": 2186.0,
+    "total_outstanding_usd_m": 2881.0,
+    "source": "4iG 9M26 Flash Report BS (HUF 1,094.8bn gross debt incl. HUF 169.6bn leases, ~$2,881m at 380 HUF/USD; HUF 370.75bn BGS bond shifted to Dec-2031 bullet)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "Hungarian syndicate & Vodafone Hungary / ONE Hungary acquisition facilities test Consolidated Net Debt / EBITDA and DSCR quarterly.",
+    "incurrence_covenants": "MNB NKP/BGS bonds carry negative pledge, cross-default, and rating maintenance undertakings; Moody's assigned Ba1 to proposed international bond issue (Q3-26 report).",
+    "headroom_assessment": "Reported Net Debt / LTM EBITDA improved from 3.67x at Q2-26 to 3.49x at Q3-26 as defence & telecom EBITDA scaled and bond amortisation moved to 2031 bullet."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 120.0,
+    "drawn_usd_m": 0.0,
+    "available_usd_m": 120.0,
+    "maturity": "2028+",
+    "cash_unrestricted_usd_m": 361.2,
+    "notes": "HUF 137.26bn consolidated cash at 30-Sep-26 (~$361.2m at 380 HUF/USD); 9M26 CFO HUF 195.8bn covers Capex HUF 109.7bn before M&A."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 95.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 95.0,
+    "implied_stress_ev_multiple": 6.0,
+    "restructuring_framework": "Hungarian Insolvency & Bondholder Framework",
+    "thesis": "Supported by incumbent Hungarian fixed/mobile telecom platform (One Hungary + 2Connect InfraCo), Western Balkans telco assets, and sovereign-backed Defence/Space backlog."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Neutral / Hungarian Telecom & Defence Champion Eyeing Debut Int'l Eurobond (Ba1 Proposed)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "4iG Plc is Hungary's #2 integrated telecom operator (One Hungary + 2Connect InfraCo) and fast-growing NATO/regional Space & Defence contractor (>25% owned by Rheinmetall). 9M26 revenue rose 14.9% YoY to HUF 618.4bn (EBITDA HUF 200.2bn), leverage compressed to 3.49x from 3.67x, and Moody's assigned Ba1 to its proposed inaugural international Eurobond."
+    },
+    "positives": [
+      "Recurring cash generation from One Hungary fixed/mobile telecoms plus 2Connect wholesale FTTH/tower InfraCo (standalone monetization optionality).",
+      "HUF 370.75bn BGS 2031/II bond amendment eliminated HUF ~37bn/yr 2026-2030 amortisations in favor of Dec-2031 bullet.",
+      "High-growth Space & Defence segment (HUF 75.7bn 9M26 rev vs HUF 6.3bn) backed by 25%+ strategic shareholder Rheinmetall."
+    ],
+    "negatives": [
+      "M&A-heavy expansion (HUF 98.7bn subsidiary acquisitions in 9M26) drove gross debt up to HUF 1,094.8bn and net leverage to 3.49x.",
+      "High intangibles + network capex (HUF 109.7bn 9M26; ~17.7% of sales) limits deleveraging post-M&A.",
+      "Heavy exposure to Hungarian sovereign/regulatory backdrop and Hungarian/Albanian FX/interest rate cycles."
+    ],
+    "background": {
+      "business_overview": "Integrated ICT, telecommunications (76.8% rev), and space/defence group operating in Hungary, Albania (ONE Albania), and Montenegro.",
+      "asset_perimeter": "4iG Plc HoldCo consolidating One Hungary (ComCo), 2Connect (InfraCo), 4iG Informatikai, ONE Albania, ONE Montenegro, and Space/Defence.",
+      "ownership_governance": "Listed on BSE (BUX); >52.7% controlled by Chairman Gellert Jaszai entities, >25% owned by Rheinmetall AG."
+    },
+    "recent_drivers": [
+      "9M26 Flash Report (29-Nov-26): Revenue HUF 618.4bn (+14.9% YoY), EBITDA HUF 200.2bn (+3.9% YoY, 32.4% margin), Space & Defence HUF 75.7bn (vs HUF 6.3bn).",
+      "Leverage & Cash Flow: 9M26 CFO HUF 195.8bn vs Capex HUF 109.7bn (FCF HUF 86.1bn ex-M&A); Net Debt/EBITDA fell from 3.67x (Jun-26) to 3.49x (Sep-26).",
+      "Capital Markets Milestone: Moody's assigned Ba1 rating to 4iG's proposed inaugural international bond following 2025 InfraCo carve-out and BGS 2031/II bullet amendment."
+    ],
+    "catalysts": [
+      {
+        "date": "Q1-2027",
+        "event": "Potential Debut International Eurobond (Ba1 Moody's) & BGS / Bank Refinancing",
+        "impact": "Establish liquid EUR CEMBI curve and term out bank maturities beyond 2029."
+      },
+      {
+        "date": "2027",
+        "event": "2Connect InfraCo Partial Minority Monetisation & Defence Backlog Ramp",
+        "impact": "Proceeds could accelerate net leverage below management's 3.0x target."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline timing, target size, and use of proceeds for the Moody's Ba1-rated proposed international Eurobond.",
+        "focus_area": "Refinancing",
+        "relevance": "Primary issuance & maturity extension"
+      },
+      {
+        "question": "Detail gross debt breakdown and cash conversion at 2Connect InfraCo vs One Hungary ComCo.",
+        "focus_area": "Structural Subordination",
+        "relevance": "HoldCo bondholder recovery"
+      },
+      {
+        "question": "Confirm M&A envelope for 2027 vs organic deleveraging target below 3.0x.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Credit trajectory"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Transformation Synergies & Deleveraging",
+      "management_target": "Diversify funding via international DCM & reduce net leverage below Q2 peak",
+      "current_runrate": "9M26 Net Debt/EBITDA 3.49x (down from 3.67x Q2); Ba1 bond rating assigned",
+      "tracking_status": "On Track",
+      "variance_analysis": "Strong CFO absorbed 9M capex; acquisitions kept gross debt elevated",
+      "last_guided_source": "4iG Q3 2026 Flash Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-27",
+    "period_reporting": "FY 2026 Flash Report",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.4ig.hu/en/for-investors",
+    "days_to_earnings": 62
+  },
+  "management_questions": [
+    {
+      "question": "Outline timing, target size, and use of proceeds for the Moody's Ba1-rated proposed international Eurobond.",
+      "focus_area": "Refinancing",
+      "relevance": "Primary issuance & maturity extension"
+    },
+    {
+      "question": "Detail gross debt breakdown and cash conversion at 2Connect InfraCo vs One Hungary ComCo.",
+      "focus_area": "Structural Subordination",
+      "relevance": "HoldCo bondholder recovery"
+    },
+    {
+      "question": "Confirm M&A envelope for 2027 vs organic deleveraging target below 3.0x.",
+      "focus_area": "Capital Allocation",
+      "relevance": "Credit trajectory"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: 4iG Plc (9M26 HUF 618.4bn Rev, 3.49x Net Leverage, Ba1 Proposed Eurobond)",
+      "source": "4iG FY25 Consolidated & Q3/9M 2026 Flash Report (29-Nov-26), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "9M26 rev HUF 618.4bn (+14.9% YoY), EBITDA HUF 200.2bn, CFO HUF 195.8bn, FCF HUF 86.1bn (ex-M&A), gross debt HUF 1,094.8bn, net debt HUF 957.5bn (3.49x); Ba1 Moody's int'l bond rating."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "4ig",
+      "sector": "Telecom, Media & Tech",
+      "topic": "Ba1 Proposed Eurobond & 3.49x Leverage",
+      "source": "4iG Q3 2026 Flash Report",
+      "note": "9M26 rev HUF 618.4bn (+14.9% YoY), EBITDA HUF 200.2bn, Space & Defence surge; Moody's assigned Ba1 to proposed international bond."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 231055.0,
+      "fcf": 102223.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

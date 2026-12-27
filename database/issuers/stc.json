@@ -16,7 +16,7 @@
     "model_file": "STC_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8100-a93a-e95f56d5978b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/STC_Credit_Model.xlsx",
-    "last_updated": "2026-12-20",
+    "last_updated": "2026-12-27",
     "cognitive_credit_id": "stc",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/stc/description",
     "model_type": "corp",
@@ -44,7 +44,9 @@
       "ocf": 18283.2,
       "cfo": 18283.2,
       "capex": 11794.7,
-      "fcf": 6488.5
+      "fcf": 6488.5,
+      "net_debt": 111.5,
+      "total_assets": 157476.7
     },
     {
       "period": "9M26",
@@ -69,7 +71,10 @@
       "cash_interest": 535.5,
       "tax_expense": 577.5,
       "change_in_working_capital": -6769.6,
-      "fcf": 4140.7
+      "fcf": 4140.7,
+      "da": 7868.6,
+      "ebit": 10683.4,
+      "total_assets": 168305.2
     }
   ],
   "supplementary_data": {
@@ -1329,6 +1334,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "A1 / A+",
+      "price": 97.5,
+      "ytm": 4.85,
+      "spread_bp": 80,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1478,6 +1496,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "2025A/9M26 D&A, EBIT & Balance Sheet Enrichment",
+      "source": "STC Q3 2026 Interim Condensed Consolidated FS (pp.10-11, Segment Note 4)",
+      "status": "Current Living View",
+      "summary": "Added exact 9M26 D&A/Impairment (SAR 7,868.6m), derived EBIT ex-ERP (SAR 10,683.4m), and Segment Note Total Assets (SAR 168,305.2m 9M26, SAR 157,476.7m Dec-25)."
+    },
     {
       "date": "2026-12-20",
       "title": "FY25 Cash Flow Waterfall Verification (OCF SAR 18.28bn / FCF SAR 6.49bn)",

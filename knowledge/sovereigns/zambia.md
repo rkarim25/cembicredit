@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 27-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -75,3 +75,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [IMF] Concluded 38-month US$1.3bn ECF arrangement with completion of sixth review releasing US$190m in January 2026 (IMF, 22-Jan-26).
 - [Politics] President Hakainde Hichilema re-elected to second five-year term on 13-August-2026 with 60.49% of the vote (Electoral Commission of Zambia, 15-Aug-26).
 - [Calendar] 15-Dec-26: Bank of Zambia Monetary Policy Committee meeting (Bank of Zambia, 01-Oct-26).
+
+### 27-Dec-26 (CEMBI credit & macro desk update — 14-Dec IMF ECF Approval)
+- [IMF] IMF Executive Board approved new 36-month $1.43bn (SDR 1,076.02m) ECF arrangement on 14-Dec-26, releasing immediate $205m (SDR 153.72m) split evenly between fiscal budget financing and FX reserve rebuilding (IMF, 14-Dec-26).

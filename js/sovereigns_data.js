@@ -29298,7 +29298,7 @@ window.SOVEREIGNS = [
   "region": "Middle East",
   "group": "Middle East and North Africa",
   "ceemea": true,
-  "asof": "25-Dec-26",
+  "asof": "27-Dec-26",
   "fx_regime": "float",
   "commodity": "Fuel and gas about 30% of goods imports, so the oil price is the key external price (FY26/27 budget assumes USD75/bbl); Suez Canal receipts are a material FX source",
   "ratings": {
@@ -29319,7 +29319,7 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "EFF with RSF: final reviews completed (decision reported 11-Dec-26), EFF expired 15-Dec-26, no successor",
+   "programme": "EFF ($8B) & RSF completed 11-12 Dec-26 (~$2.3B final draw, $9.5B cumulative); EFF expired 15-Dec-26; homegrown National Economic Transformation Program (2027-2030) unveiled 24-Dec-26",
    "size_usd_bn": 8.0,
    "approved": null,
    "next_review": null,
@@ -31906,7 +31906,7 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "21-Dec-26",
+  "asof": "26-Dec-26",
   "fx_regime": "float",
   "commodity": "Artisanal gold purchases by the NBE (above USD 2.5bn annualised) support reserves; imported fuel and fertiliser prices drive inflation and the balance of payments; agriculture is the main output sector",
   "ratings": {
@@ -31937,9 +31937,9 @@ window.SOVEREIGNS = [
   },
   "politics": {
    "next_election": null,
-   "note": "Fano militias in Amhara and the OLA in Oromia disrupt transport, agriculture and local tax collection; federal authorities hold the main administrative hubs and arterial highways",
-   "source": "UN OCHA, Oct-26",
-   "asof": "Oct-26"
+   "note": "24\u201325 Dec 26 Sudan Border Flare-Up: RSF issued statement on Ethiopian border security amid heavy fighting in eastern Sudan's Gedaref state; Gallabat\u2013Metemma border crossing closed, elevating regional spillover & cross-border trade/FX risks alongside post-21-Dec-26 IMF ECF/RSF staff agreement ($804m combined Jan-27 Board target).",
+   "source": "Sudan Tribune / Reuters / IMF (21-25 Dec 26)",
+   "asof": "25-Dec-26"
   },
   "ind": {
    "gross_reserves_usd_bn": 3.784,
@@ -111249,7 +111249,7 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa (WAEMU)",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "09-Oct-26",
+  "asof": "27-Dec-26",
   "fx_regime": "peg to EUR",
   "commodity": "Hydrocarbon producer: Sangomar oil (about 100k bpd) and GTA Phase 1 gas (LNG); oil and LNG prices matter for exports and budget receipts, though government take is not sourced",
   "ratings": {
@@ -111265,13 +111265,13 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "USD 2.2bn arrangement, staff-level agreement Sep-26, replacing suspended USD 1.8bn facility",
-   "size_usd_bn": 2.2,
-   "approved": null,
-   "next_review": "Executive Board consideration 15-Dec-26",
-   "risk_of_debt_distress": null,
-   "source": "IMF (via knowledge page)",
-   "asof": "08-Oct-26"
+   "programme": "36-month $2.0bn-$2.1bn ECF (SDR 1,537.1m) approved 21-Dec-26 ($365.6m immediate); data misreporting waivers granted (~$900m); formal G20 Common Framework request ($6.55bn 2026-2029 relief need)",
+   "size_usd_bn": 2.0,
+   "approved": "2026-12-21",
+   "next_review": "Q2 2027 (First ECF Review & Official/Commercial Restructuring Benchmarks)",
+   "risk_of_debt_distress": "Unsustainable (In Debt Distress \u2014 G20 Common Framework, IMF/WB DSA 22-Dec-26)",
+   "source": "IMF Press Release / Joint IMF-WB DSA (21-22 Dec-26)",
+   "asof": "22-Dec-26"
   },
   "politics": {
    "next_election": null,
@@ -111282,7 +111282,7 @@ window.SOVEREIGNS = [
   "ind": {
    "cpi_latest_yoy_pct": 1.2,
    "policy_rate_pct": 3.0,
-   "gov_debt_pct_gdp": 132.0,
+   "gov_debt_pct_gdp": 112.4,
    "next_eurobond_maturity": "13-Mar-28",
    "fdi_net_pct_gdp": 0.099,
    "real_gdp_growth_pct": 6.8,
@@ -111296,7 +111296,7 @@ window.SOVEREIGNS = [
   "src": {
    "cpi_latest_yoy_pct": "ANSD 31-Aug-26",
    "policy_rate_pct": "BCEAO 09-Sep-26",
-   "gov_debt_pct_gdp": "Cour des Comptes / IMF (via knowledge page) 08-Oct-26 | Public debt, approximate; attribution to Cour des Comptes (Feb-25) versus later IMF/authorities reconciliation unresolved",
+   "gov_debt_pct_gdp": "IMF / World Bank Joint DSA (22-Dec-26) 22-Dec-26 | Total public debt end-2025 ($49.61bn) per joint IMF-World Bank DSA; 2024 post-audit hidden debt peaked near 132% GDP",
    "next_eurobond_maturity": "Ministry of Finance 08-Oct-26",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "real_gdp_growth_pct": "ANSD / IMF WEO 08-Oct-26",
@@ -112197,7 +112197,7 @@ window.SOVEREIGNS = [
   "asof_ind": {
    "cpi_latest_yoy_pct": "Aug-26",
    "policy_rate_pct": "Sep-26",
-   "gov_debt_pct_gdp": "2024",
+   "gov_debt_pct_gdp": "2025",
    "next_eurobond_maturity": "08-Oct-26",
    "fdi_net_pct_gdp": "2025",
    "real_gdp_growth_pct": "2026E",
@@ -130318,7 +130318,7 @@ window.SOVEREIGNS = [
   "region": "CEEMEA",
   "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "23-Dec-26",
+  "asof": "26-Dec-26",
   "fx_regime": "managed float",
   "commodity": "Grain and agricultural exports (cross-border grain logistics); imports of energy, power equipment and defence materiel; grain prices and energy prices matter",
   "ratings": {
@@ -130342,10 +130342,10 @@ window.SOVEREIGNS = [
    "programme": "EFF",
    "size_usd_bn": 8.1,
    "approved": null,
-   "next_review": "Fourth review, 01-Jun-27 availability date on the July schedule; may have changed at the December review",
-   "risk_of_debt_distress": "IMF: debt unsustainable without further restructuring",
-   "source": "Interfax and Arab News/Reuters, 23-Dec-26; IMF CR 26/188, 06-Jul-26",
-   "asof": "23-Dec-26"
+   "next_review": "Combined 2nd/3rd EFF review (~$1.6bn disbursement tranche) & 4th review pending $165.5bn 2026-29 external financing gap assurance",
+   "risk_of_debt_distress": "IMF (late-Dec 26): public debt assessed unsustainable (~114.2% GDP 2026E) with $165.5bn 2026-29 financing gap requiring further official/commercial restructuring",
+   "source": "IMF / Interfax / Reuters (23-25 Dec 26)",
+   "asof": "25-Dec-26"
   },
   "politics": {
    "next_election": null,
@@ -135397,7 +135397,7 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "09-Oct-26",
+  "asof": "27-Dec-26",
   "fx_regime": "float",
   "commodity": "Copper: mining FX receipts drive reserves and the Kwacha; copper output is exposed to hydroelectric (Kariba) generation deficits",
   "ratings": {
@@ -135418,13 +135418,13 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "Successor programme under negotiation; 38-month US$1.3bn ECF completed Jan-26",
-   "size_usd_bn": 1.3,
-   "approved": null,
-   "next_review": null,
+   "programme": "New 36-month $1.43bn ECF (SDR 1,076.02m) approved 14-Dec-26 ($205m / SDR 153.72m immediate disbursement, split 50/50 budget & reserves)",
+   "size_usd_bn": 1.43,
+   "approved": "2026-12-14",
+   "next_review": "H1 2027 (First ECF Review)",
    "risk_of_debt_distress": null,
-   "source": "IMF Press Release No. 26/18 (sixth and final ECF review, US$190m final disbursement); MoFNP, Sep-26",
-   "asof": "22-Jan-26"
+   "source": "IMF Executive Board Approval (14-Dec-26)",
+   "asof": "14-Dec-26"
   },
   "politics": {
    "next_election": null,

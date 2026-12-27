@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-25",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -1880,6 +1880,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -2126,6 +2139,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Post-Consent Execution Watch (18-Dec Rolling CF & Jan-27 Business Plan)",
+      "source": "Aragvi / Trans-Oil RNS Consent Notice (Dec-26)",
+      "status": "Current Living View",
+      "summary": "Post-15-Dec consent approval (93.51% on '29s / 99.19% on '31s) and PXF extension to 30-Jun-27, first monthly rolling 3M cash flow delivered 18-Dec ahead of 31-Jan-27 detailed FY27 business plan."
+    },
     {
       "date": "2026-12-25",
       "title": "6M Borrowings Extension & Monthly Rolling 3M CF Oversight",

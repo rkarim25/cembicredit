@@ -288,3 +288,8 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - Jul-31: Ajman Bank $300m 6.500% Perpetual AT1 Sukuk first call window (Ajman Bank 9M26 FS)
 - 31-Oct-32: Eleving Group EUR 200m 9.000% Senior Secured Bonds (XS3517354141) maturity (Eleving 9M26 Report)
 - 31-Jan-49: Sweihan PV Power (SWEIHA) $700.8m 3.625% Senior Secured Amortising Green Bonds (XS2382853641) final maturity (Sweihan FY25 FS)
+- 14-Dec-26: Zambia IMF Executive Board approved 36-month $1.43bn (SDR 1,076.02m) successor ECF with $205m immediate disbursement (IMF, 14-Dec-26).
+- 21–22 Dec-26: Senegal IMF Board approved $2.0bn-$2.1bn 36-month ECF ($365.6m immediate + misreporting waivers); IMF/WB DSA flagged public debt ($49.61bn, 112.4% GDP) unsustainable, triggering formal G20 Common Framework request ($6.55bn 2026-29 relief need) (IMF/WB, Dec-26).
+- 24-Dec-26: Egypt unveiled post-IMF National Economic Transformation Program (2027-2030) targeting 6.8% real GDP growth and ~20% investment rate by FY30 with semi-annual reporting (SIS / Prime Minister's Office, 24-Dec-26).
+- Q1-2027: ZIM Integrated Shipping (ZIM) Israeli GCA review of Hapag-Lloyd's 14-Dec-26 revised $35/sh merger structure; 4iG Plc (4IG) potential debut Moody's Ba1 international Eurobond.
+- Apr/May-2027: Tanger Med Port Authority (TMPA) MAD 1,025m 4.73% domestic bond maturity (16-May-27) & FY26 Rapport Financier; EEEC B.V. (Electrohold) FY26 audited IFRS FS (Apr-27) & July EWRC RAB tariff reset; Safaricom FY27 full-year results (May-27); FCMB Group FY26 audited AR (Mar-27).

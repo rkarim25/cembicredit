@@ -16,7 +16,7 @@
     "model_file": "Globe_Trade_Centre_Credit_Model.xlsx",
     "notion_id": "43a1d0ad-68c6-81dd-94cb-cc925a9749ee",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Globe_Trade_Centre_Credit_Model.xlsx",
-    "last_updated": "2026-12-18",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 18-Dec-26 from GTC Group FY2025 Audited Results & Q3/9M 2026 Consolidated Interim Report (30-Nov-26, EUR m); quotes await [BBG]",
@@ -64,7 +64,8 @@
       "equity": 1034.4,
       "observations": {
         "notes": "Audited FY25 rental & service rev EUR 202m (+8% YoY on German resi acquisition), Adj. EBITDA EUR 102m (reported EUR 75m post one-off refi costs), net loss -EUR 155m (EUR 146m reval loss), FFO I EUR 33m; cash EUR 107.2m + EUR 290m deposits (incl. EUR 238.8m escrow for Mar-26 Aurora bond payoff), gross debt EUR 1,914.2m, net debt EUR 1,568m, Net LTV 57.0%."
-      }
+      },
+      "total_assets": 3268.1
     },
     {
       "period": "9M26",
@@ -90,7 +91,8 @@
       "equity": 1005.1,
       "observations": {
         "notes": "9M26 rental & service rev EUR 156.4m (+3% YoY; +4% LFL ex-Germany), Gross margin EUR 105.1m (+6%), Adj. EBITDA EUR 92.2m (+12% YoY; reported EUR 88.4m; OCF before WC EUR 87.8m), FFO I EUR 29.0m (+20% YoY); OCF EUR 75.9m less interest paid EUR 60.8m less inv prop capex EUR 59.4m = -EUR 44.3m FCF (funded by EUR 122.1m asset disposals incl. Avenue Mall Zagreb); cash EUR 96.0m (+EUR 40m deposits), gross debt cut to EUR 1,594.6m (ST debt EUR 184.1m vs EUR 889.0m YE25), Net LTV 57.7%, ICR 1.83x."
-      }
+      },
+      "total_assets": 2888.6
     }
   ],
   "capital_structure_tranches": [
@@ -248,6 +250,13 @@
   },
   "historical_notes": [
     {
+      "date": "2026-12-27",
+      "title": "2025A/9M26 Balance Sheet Assets & Equity Enrichment",
+      "source": "GTC Q3/9M 2026 Interim Report (p.12)",
+      "status": "Current Living View",
+      "summary": "Added exact Total Assets (EUR 3,268.1m FY25, EUR 2,888.6m 9M26) and Equity (EUR 1,034.4m FY25, EUR 1,005.1m 9M26)."
+    },
+    {
       "date": "2026-12-18",
       "title": "Initial Institutional Coverage \u2014 Globe Trade Centre S.A. (Fitch B / B+ Secured)",
       "source": "GTC FY25 Results & Q3/9M 2026 Consolidated Interim Report (EUR m)",
@@ -373,6 +382,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 14.22,
+      "ebitda": 108.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
       "price": null,
       "ytm": null,

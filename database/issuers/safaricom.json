@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "id": "safaricom",
+    "name": "Safaricom PLC",
+    "ticker": "SAFARICM",
+    "country": "Kenya",
+    "region": "Africa",
+    "sector": "Telecom, Media & Tech",
+    "type": "corp",
+    "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+    "tier": "BB",
+    "benchmark_bond": "Safaricom KES 20.0bn 10.40% Dec-2030 Green DMTN Notes (Tranche 1)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Safaricom_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Safaricom_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "corporate",
+    "financials_currency": "KES",
+    "provenance": "Built 27-Dec-26 from Safaricom PLC Audited FY26 Annual Report (FY ended 31-Mar-26) and Unaudited HY27 Results (6M ended 30-Sep-26); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-814e-b730-fb255b782d8e"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KES",
+      "source": "Safaricom PLC FY2026 Audited Annual Report (FY25 Comparative ended 31-Mar-25, KES m)",
+      "revenue": 388688.9,
+      "calculated_ebitda": 172150.9,
+      "ebitda": 172150.9,
+      "da": 68100.8,
+      "ebit": 104050.1,
+      "net_profit": 45757.2,
+      "cfo": 137722.8,
+      "capex": 91300.0,
+      "cash_interest": 14893.5,
+      "tax_expense": 48626.4,
+      "fcf": 46422.8,
+      "cash": 29995.7,
+      "gross_debt": 159393.4,
+      "net_debt": 129397.7,
+      "total_assets": 515284.2,
+      "equity": 224021.1,
+      "observations": {
+        "notes": "Peak Ethiopia rollout year (Group capex KES 91.3bn); ETB depreciation weighed on reported bottom line prior to Ethiopia tariff & customer scale-up."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "KES",
+      "source": "Safaricom PLC FY2026 Audited Annual Report & Condensed Audited Results (FY ended 31-Mar-26, KES m)",
+      "revenue": 427559.1,
+      "calculated_ebitda": 220262.0,
+      "ebitda": 220262.0,
+      "da": 73940.1,
+      "ebit": 146321.9,
+      "net_profit": 73676.0,
+      "cfo": 169907.8,
+      "capex": 74500.0,
+      "cash_interest": 10110.8,
+      "tax_expense": 55426.9,
+      "fcf": 95407.8,
+      "cash": 26955.3,
+      "gross_debt": 166765.5,
+      "net_debt": 139810.2,
+      "total_assets": 518045.4,
+      "equity": 230921.1,
+      "observations": {
+        "notes": "EBITDA surged +27.9% YoY to KES 220.3bn while capex fell 18.4% (Ethiopia capex cut -52.2% to KES 18.7bn); net leverage dropped to 0.63x. Issued debut KES 20bn 10.40% Green Notes Dec-25."
+      }
+    },
+    {
+      "period": "H127",
+      "is_audited": false,
+      "currency": "KES",
+      "source": "Safaricom PLC Unaudited HY27 Results & Presentation (6M ended 30-Sep-26, KES m)",
+      "revenue": 233683.2,
+      "calculated_ebitda": 129184.7,
+      "ebitda": 129184.7,
+      "da": 38043.4,
+      "ebit": 91141.3,
+      "net_profit": 50351.1,
+      "cfo": 91923.5,
+      "capex": 40300.0,
+      "cash_interest": 4595.7,
+      "tax_expense": 30372.2,
+      "fcf": 51623.5,
+      "cash": 40484.6,
+      "gross_debt": 233885.0,
+      "net_debt": 193400.0,
+      "total_assets": 573803.1,
+      "equity": 236320.4,
+      "observations": {
+        "notes": "HY27 EBITDA +27.5% YoY (KES 129.2bn), M-PESA Kenya rev +13.6% to KES 100.1bn (46.3% of service rev), Net Income ex-NCI +35.9% to KES 58.15bn. Gross debt reflects spectrum/25Y licence obligations + borrowings."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Safaricom KES 20.0bn 10.40% Tax-Exempt Green DMTN (Due Dec-2030)",
+      "instrument": "Safaricom KES 20.0bn 10.40% Tax-Exempt Green DMTN (Due Dec-2030)",
+      "currency": "KES",
+      "amount_issued_usd_m": 155.0,
+      "outstanding_usd_m": 155.0,
+      "amount_outstanding_usd_m": 155.0,
+      "amount_usd_m": 155.0,
+      "coupon": "10.400% Fixed Tax-Exempt (Kenya)",
+      "maturity": "2030-12-11",
+      "seniority": "Senior Unsecured DMTN",
+      "instrument_type": "Domestic Green Medium-Term Note",
+      "governing_law": "Kenyan",
+      "notes": "Inaugural Tranche 1 under KES 40bn DMTN programme (upsized from KES 15bn to KES 20bn on 175.7% oversubscription, ~$155m at 129 KES/USD)."
+    },
+    {
+      "tranche_name": "Kenya & Ethiopia Bank Loans, IFC Facility & Licence/Lease Liabilities",
+      "instrument": "Kenya & Ethiopia Bank Loans, IFC Facility & Licence/Lease Liabilities",
+      "currency": "KES / USD / ETB",
+      "amount_issued_usd_m": 1658.1,
+      "outstanding_usd_m": 1658.1,
+      "amount_outstanding_usd_m": 1658.1,
+      "amount_usd_m": 1658.1,
+      "coupon": "Floating SOFR / KES Base + ETB",
+      "maturity": "2027-2034",
+      "seniority": "Senior Bank Facilities & Spectrum/Lease Obligations",
+      "instrument_type": "Term Loans, Spectrum Licence Payable & Leases",
+      "governing_law": "Kenyan / Ethiopian / English",
+      "notes": "Remainder of HY27 KES 233.9bn gross debt (KES 139.1bn total borrowings incl. Green Note + KES 94.8bn spectrum/IFRS 16 leases = ~KES 213.9bn ex-Green Note, ~$1,658m at 129 KES/USD)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 60.0,
+    "2027": 260.0,
+    "2028": 280.0,
+    "2029": 320.0,
+    "2030_plus": 893.1,
+    "total_outstanding_usd_m": 1813.1,
+    "source": "Safaricom HY27 Presentation & FY26 AR Note 16 (KES 233.89bn total debt incl. leases/spectrum at 30-Sep-26, ~$1,813.1m at 129 KES/USD)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "Kenyan bank syndicated facilities and Ethiopia IFC/DFC term facilities test Net Debt/EBITDA (<3.0x-3.5x) and Interest Cover.",
+    "incurrence_covenants": "KES 40bn DMTN programme includes negative pledge and cross-default provisions.",
+    "headroom_assessment": "Exceptionally conservative ~0.7x-0.8x LTM Net Debt/EBITDA at HY27 (reported KES 193.4bn net debt incl. leases vs >KES 248bn LTM EBITDA)."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 155.0,
+    "drawn_usd_m": 0.0,
+    "available_usd_m": 155.0,
+    "maturity": "2030-12-11",
+    "cash_unrestricted_usd_m": 313.8,
+    "notes": "KES 40.48bn cash at 30-Sep-26 (~$313.8m) plus remaining KES 20bn headroom under KES 40bn DMTN programme and KES 91.9bn half-year CFO."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.0,
+    "restructuring_framework": "Kenyan Insolvency Act / Vodacom Group Sponsorship",
+    "thesis": "Sub-1x net leverage, 69.8% Kenyan GSM market share, and dominant M-PESA fintech cash generation support near-100% debt recovery."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Overweight / East Africa Telecom & M-PESA Cash Machine (<0.8x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Safaricom PLC dominates Kenya mobile (69.8% share) and fintech via M-PESA (46.3% of Kenyan service revenue) while narrowing Ethiopia startup losses. HY27 (ended 30-Sep-26) EBITDA surged 27.5% YoY to KES 129.2bn and FCF exceeded KES 51.6bn in six months, maintaining sub-0.8x net leverage backed by majority-owner Vodacom Group."
+    },
+    "positives": [
+      "Unrivalled Kenyan market moat: 69.8% mobile share and M-PESA ecosystem (KES 23.6tn 6M transaction value, +16.6% YoY).",
+      "Rapid EBITDA growth (+27.9% in FY26 to KES 220.3bn; +27.5% in HY27 to KES 129.2bn) with FCF KES 95.4bn FY26 / KES 51.6bn HY27.",
+      "Ethiopia capex intensity inflecting sharply down (-52.2% in FY26 to KES 18.7bn) alongside Vodacom consolidation to 55% of Vodafone Kenya."
+    ],
+    "negatives": [
+      "Kenyan sovereign/macro ceiling (Kenya rated B-/B3) and local-currency FX convertibility considerations.",
+      "Safaricom Ethiopia (14.9% local inflation, ETB volatility) remains loss-making on a consolidated EBIT basis despite customer growth.",
+      "Kenyan regulatory & digital lending tax/interoperability scrutiny (National Payment Bill)."
+    ],
+    "background": {
+      "business_overview": "Integrated Kenyan telecom, fibre broadband, and M-PESA fintech leader with greenfield mobile & M-PESA operations in Ethiopia.",
+      "asset_perimeter": "Safaricom PLC (Kenya Core + M-PESA Holding) and majority-owned Safaricom Telecommunications Ethiopia Plc.",
+      "ownership_governance": "NSE-listed; 55% effectively held via Vodacom/Vodafone Kenya (post-2026 Vodacom reorganisation), 20% Government of Kenya, 25% free float."
+    },
+    "recent_drivers": [
+      "HY27 Unaudited (30-Sep-26): Revenue KES 233.7bn (+12.4% YoY), EBITDA KES 129.2bn (+27.5% YoY), FCF KES 51.6bn (CFO KES 91.9bn - Capex KES 40.3bn).",
+      "FY26 Audited (31-Mar-26): Revenue KES 427.6bn, EBITDA KES 220.3bn (+27.9% YoY), FCF KES 95.4bn; renewed 25-year Kenyan operating licence.",
+      "DCM Return: Raised KES 20.0bn 10.40% tax-exempt 5Y Green Notes (Dec-30 maturity) under KES 40bn DMTN programme (175.7% oversubscribed)."
+    ],
+    "catalysts": [
+      {
+        "date": "May-2027",
+        "event": "FY2027 Audited Full-Year Results (Period ending 31-Mar-27)",
+        "impact": "Expected to confirm full-year EBITDA >KES 250bn and Ethiopia EBITDA break-even trajectory."
+      },
+      {
+        "date": "2027",
+        "event": "Potential Tranche 2 Issuance under KES 40bn DMTN Programme & M-PESA Fintech 2.0 Monetisation",
+        "impact": "Further terms out bank loans and supports non-connectivity fintech revenue."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Provide updated FY27-28 Ethiopia EBITDA break-even timeline and hard-currency funding needs.",
+        "focus_area": "Ethiopia Drag",
+        "relevance": "Group margin & FX exposure"
+      },
+      {
+        "question": "Detail terms and multi-year payment schedule of the renewed 25-year operating licence and spectrum liabilities.",
+        "focus_area": "Debt-Like Obligations",
+        "relevance": "Lease/licence leverage"
+      },
+      {
+        "question": "Outline dividend payout floor vs Tranche 2 DMTN issuance plans after Vodacom's reorganisation.",
+        "focus_area": "Financial Policy",
+        "relevance": "Cash retention"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Group EBITDA Expansion & Ethiopia Loss Narrowing",
+      "management_target": "Strong Kenya growth + disciplined Group capex & Ethiopia operating leverage",
+      "current_runrate": "HY27 EBITDA KES 129.2bn (+27.5% YoY), FCF KES 51.6bn, Ethiopia losses narrowing",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "55.3% HY27 EBITDA margin vs 51.5% FY26",
+      "last_guided_source": "Safaricom HY27 Unaudited Release & FY26 AR",
+      "last_verified_period": "H127"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-05-08",
+    "period_reporting": "FY 2027 Audited (31-Mar-27)",
+    "confirmation_status": "Estimated",
+    "call_time": "09:00 EAT",
+    "ir_webcast_url": "https://www.safaricom.co.ke/investor-relations",
+    "days_to_earnings": 132
+  },
+  "management_questions": [
+    {
+      "question": "Provide updated FY27-28 Ethiopia EBITDA break-even timeline and hard-currency funding needs.",
+      "focus_area": "Ethiopia Drag",
+      "relevance": "Group margin & FX exposure"
+    },
+    {
+      "question": "Detail terms and multi-year payment schedule of the renewed 25-year operating licence and spectrum liabilities.",
+      "focus_area": "Debt-Like Obligations",
+      "relevance": "Lease/licence leverage"
+    },
+    {
+      "question": "Outline dividend payout floor vs Tranche 2 DMTN issuance plans after Vodacom's reorganisation.",
+      "focus_area": "Financial Policy",
+      "relevance": "Cash retention"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: Safaricom PLC (HY27 +27.5% EBITDA, <0.8x Net Leverage, KES 20bn Green DMTN)",
+      "source": "Safaricom FY26 Audited AR & HY27 Unaudited FS (30-Sep-26), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "FY26 rev KES 427.6bn, EBITDA KES 220.3bn, FCF KES 95.4bn; HY27 rev KES 233.7bn, EBITDA KES 129.2bn, CFO KES 91.9bn, capex KES 40.3bn, FCF KES 51.6bn, gross debt KES 233.9bn, net debt KES 193.4bn."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "safaricom",
+      "sector": "Telecom, Media & Tech",
+      "topic": "HY27 M-PESA & EBITDA Surge",
+      "source": "Safaricom HY27 Release (30-Sep-26)",
+      "note": "HY27 EBITDA +27.5% YoY to KES 129.2bn, M-PESA Kenya +13.6% to KES 100.1bn, net debt KES 193.4bn (~0.78x LTM EBITDA); KES 20bn 10.40% Dec-30 Green Notes."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/ihs.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 27-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- IHS 10.25% 2027: price 91.5, YTM 10.25%, spread 590bp (as of 2026-12-15).
+- IHS 10.25% 2027: price 91.5, YTM 10.25%, spread 590bp (as of 2026-12-27).
 - Rating as recorded: B+ / B2.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 1582.0 | 1353.9 |  |  | 3.3 |  |
+| 2025A | 1582.0 | 1353.9 | 718.7 | 2312.0 | 3.3 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=ihs) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/ihs.json)

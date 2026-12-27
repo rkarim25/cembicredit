@@ -83,3 +83,11 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - Index weights by country and the top issuer weights: `[BBG: JPEIGLBL Index / JPM index report]`.
 - Eurobond curves and spread levels for every sovereign: the dashboard's market columns are empty until Reza answers the `[BBG]` items.
 - Emirate-level pages (Abu Dhabi, Dubai, Sharjah) and the GCC quasi-sovereign issuer pages.
+
+## 27-Dec-26 Universe Expansion (+6 CEEMEA Issuers -> 374 Issuers Total)
+- **Bulgaria**: Added Eastern European Electric Company B.V. (Electrohold, `eeec`, Utilities, EUR 500m 6.50% May-2030 Guaranteed Secured, Ba2/BB).
+- **Hungary**: Added 4iG Plc (`4ig`, Telecom/Defence, HUF 370.75bn BGS 2031/II bullet, Moody's Ba3 / proposed Ba1 international bond).
+- **Kenya**: Added Safaricom PLC (`safaricom`, Telecom/M-PESA, KES 20bn 10.40% Dec-2030 Green DMTN under KES 40bn programme, Vodacom 55% consolidated).
+- **Morocco**: Added Tanger Med Port Authority (`tanger_med`, Infrastructure, BBB-/Baa3, MAD 4.61bn domestic bond stack).
+- **Nigeria**: Added FCMB Group Plc (`fcmb`, Banks, NGN 950bn debt / 24.6% CAR post-CBN recapitalisation).
+- **Israel**: Added ZIM Integrated Shipping Services Ltd. (`zim`, Industrials, $3.43bn cash/bonds vs $5.15bn charter leases + $82m loans, 14-Dec-26 revised Hapag-Lloyd GCA filing).

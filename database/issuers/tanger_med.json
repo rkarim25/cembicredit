@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "id": "tanger_med",
+    "name": "Tanger Med Port Authority (TMPA)",
+    "ticker": "TMPA",
+    "country": "Morocco",
+    "region": "Africa",
+    "sector": "Infrastructure",
+    "type": "corp",
+    "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+    "tier": "BBB",
+    "benchmark_bond": "TMPA Domestic MAD 4.61bn Senior Bond Stack (4.73% May-27 / 4.42% Mar-37)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Tanger_Med_TMPA_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tanger_Med_TMPA_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "corporate",
+    "financials_currency": "MAD",
+    "provenance": "Built 27-Dec-26 from Tanger Med Port Authority S.A. Audited FY2025 Rapport Financier (with FY24 comparative) & H1 2026 Interim FS (AMMC / Moroccan GAAP, MAD m); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-8198-bc80-ed23bce98ed7"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "TMPA FY2025 Rapport Financier (Audited FY24 Comparative Moroccan GAAP, KMAD -> MAD m)",
+      "revenue": 4018.7,
+      "calculated_ebitda": 2999.58,
+      "ebitda": 2958.7,
+      "da": 1007.37,
+      "ebit": 1992.21,
+      "net_profit": 1489.35,
+      "cfo": null,
+      "capex": 1190.74,
+      "cash_interest": 378.28,
+      "tax_expense": 168.69,
+      "fcf": null,
+      "cash": 1594.76,
+      "gross_debt": 9274.1,
+      "net_debt": 7679.34,
+      "total_assets": 32220.81,
+      "equity": 20595.93,
+      "observations": {
+        "notes": "Statutory EBE MAD 2,958.7m (73.6% margin); CAF (FFO) MAD 2,471.0m. Acquisitions PPE+Intang MAD 1,190.7m. Cash MAD 163.9m + TVP MAD 1,430.8m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "MAD",
+      "source": "TMPA FY2025 Rapport Financier (Audited Moroccan GAAP, published Apr-26, MAD m)",
+      "revenue": 4432.96,
+      "calculated_ebitda": 3357.41,
+      "ebitda": 3212.46,
+      "da": 908.06,
+      "ebit": 2449.35,
+      "net_profit": 1821.39,
+      "cfo": null,
+      "capex": 806.32,
+      "cash_interest": 377.68,
+      "tax_expense": 166.39,
+      "fcf": null,
+      "cash": 2198.34,
+      "gross_debt": 9338.78,
+      "net_debt": 7140.44,
+      "total_assets": 32677.12,
+      "equity": 21285.42,
+      "observations": {
+        "notes": "Handled 11.1m TEUs (+8.4% YoY) & 161m tonnes (+13.3% YoY), #1 port in Africa/Mediterranean & #17 globally. EBE MAD 3,212.5m (72.5% margin), CAF (FFO) MAD 2,585.5m vs Capex MAD 806.3m; Net Debt/EBE 2.22x."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "MAD",
+      "source": "TMPA S.A. Unaudited H1 2026 Interim FS (30-Jun-26, AMMC, MAD m)",
+      "revenue": 2479.2,
+      "calculated_ebitda": 1845.05,
+      "ebitda": 1830.51,
+      "da": 528.75,
+      "ebit": 1316.31,
+      "net_profit": 1050.49,
+      "cfo": null,
+      "capex": null,
+      "cash_interest": 196.67,
+      "tax_expense": 109.85,
+      "fcf": null,
+      "cash": 2782.61,
+      "gross_debt": 9118.39,
+      "net_debt": 6335.78,
+      "total_assets": 33614.16,
+      "equity": 20951.7,
+      "observations": {
+        "notes": "H126 revenue +10.2% YoY, EBE MAD 1,830.5m (73.8% margin), net profit MAD 1,050.5m (+15.2% YoY vs H125 MAD 911.8m). Net debt fell MAD 804.7m in 6M to MAD 6,335.8m (<1.9x LTM EBE)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "TMPA Domestic Senior Bonds Stack (incl. 4.73% May-27 & 4.42% Mar-37)",
+      "instrument": "TMPA Domestic Senior Bonds Stack (incl. 4.73% May-27 & 4.42% Mar-37)",
+      "isin": "MA0000091670",
+      "currency": "MAD",
+      "amount_issued_usd_m": 465.2,
+      "outstanding_usd_m": 465.2,
+      "amount_outstanding_usd_m": 465.2,
+      "amount_usd_m": 465.2,
+      "coupon": "4.42% - 4.73% Fixed MAD (AMMC Listed)",
+      "maturity": "2027-05 to 2037-03",
+      "seniority": "Senior Unsecured Domestic Bonds",
+      "instrument_type": "Moroccan Domestic Bond Programme",
+      "governing_law": "Moroccan",
+      "notes": "Total Emprunts Obligataires MAD 4,605.0m (~$465.2m at 9.90 MAD/USD), including MAD 1,025m 4.73% due 16-May-27 (MA0000091670) and MAD 275m 4.42% due 23-Mar-37 (MA0000093148)."
+    },
+    {
+      "tranche_name": "Diversified Bank & Multilateral Development Facilities",
+      "instrument": "Diversified Bank & Multilateral Development Facilities",
+      "currency": "MAD / EUR",
+      "amount_issued_usd_m": 455.9,
+      "outstanding_usd_m": 455.9,
+      "amount_outstanding_usd_m": 455.9,
+      "amount_usd_m": 455.9,
+      "coupon": "Fixed / Euribor & TMM-linked Long-Term",
+      "maturity": "2027-2040",
+      "seniority": "Senior Port Infrastructure Loans",
+      "instrument_type": "Project & DFI Bank Loans",
+      "governing_law": "Moroccan / English",
+      "notes": "Autres dettes de financement MAD 4,513.4m at 30-Jun-26 (~$455.9m at 9.90 MAD/USD)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 40.0,
+    "2027": 160.0,
+    "2028": 80.0,
+    "2029": 80.0,
+    "2030_plus": 561.1,
+    "total_outstanding_usd_m": 921.1,
+    "source": "TMPA H126 Interim BS (MAD 9,118.4m gross debt at 30-Jun-26, ~$921.1m at 9.90 MAD/USD; incl. MAD 4,605m bonds & MAD 4,513.4m long-term bank loans)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "Multilateral and local bank infrastructure facilities test DSCR and Net Debt/EBITDA comfortably inside tolerances.",
+    "incurrence_covenants": "AMMC-approved domestic bond issues carry standard negative pledge and pari passu clauses.",
+    "headroom_assessment": "Ultra-low <1.9x net leverage against 73%+ EBE landlord port margin and MAD 2.78bn cash/TVP liquidity."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 0.0,
+    "drawn_usd_m": 0.0,
+    "available_usd_m": 0.0,
+    "maturity": "N/A",
+    "cash_unrestricted_usd_m": 281.1,
+    "notes": "MAD 2,782.6m liquid cash + money-market TVP at 30-Jun-26 (~$281.1m) vs zero overdraft/treasury passif; FY25 CAF (FFO) MAD 2,585.5m funded 3.2x annual capex."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 8.0,
+    "restructuring_framework": "Moroccan Law / State Concession Landlord Model",
+    "thesis": "Africa's largest container port (11.1m TEUs) and strategic Gibraltar Strait gateway majority-owned via TMSA by Morocco (BBB-/Baa3 GRE) with <2.0x net leverage."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Overweight / High-Margin IG Gibraltar Strait Port Monopoly (<1.9x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Tanger Med Port Authority (TMPA) is the landlord and concession authority of Africa and the Mediterranean's #1 container hub (11.1m TEUs in 2025, 100% green power). Landlord terminal concessions generate >72% EBE margins, driving H126 EBE to MAD 1,830.5m and slashing net debt to MAD 6.34bn (<1.9x LTM EBE) alongside Morocco IG ratings (BBB-/Baa3)."
+    },
+    "positives": [
+      "Strait of Gibraltar transshipment & nearshoring hub handling 11.1m TEUs (+8.4% YoY) with landlord concessions yielding >72% EBE margins.",
+      "Red Sea rerouting structurally boosted Gibraltar/West Med hub volumes without heavy terminal operating cost exposure.",
+      "Deleveraging steadily: net debt fell from MAD 7.68bn (FY24) to MAD 7.14bn (FY25) and MAD 6.34bn (H126; <1.9x LTM EBE)."
+    ],
+    "negatives": [
+      "Moroccan GAAP interim statements omit working-capital cash flow and capex line disclosure until annual Rapport Financier.",
+      "Ongoing passenger/Ro-Ro port expansion (MAD 1.6bn CIP) and green maritime investments require sustained capital outlays.",
+      "MAD 1,025m 4.73% May-2027 domestic bond refinancing milestone and sovereign/trade exposure to Europe/Auto exports."
+    ],
+    "background": {
+      "business_overview": "Landlord operator of Tanger Med 1, Passengers/Ro-Ro Port, and Tanger Med 2 hosting Maersk (APM), Hapag-Lloyd, Eurogate, and Marsa Maroc.",
+      "asset_perimeter": "TMPA S.A. statutory landlord accounts under Tanger Med Group (TMSA); excludes Marsa Maroc standalone listed subsidiary.",
+      "ownership_governance": "Flagship operating subsidiary of State-controlled Tanger Med Special Agency (TMSA); rated aligned with Morocco sovereign GRE framework."
+    },
+    "recent_drivers": [
+      "H126 Unaudited FS (30-Jun-26): Revenue MAD 2,479.2m (+10.2% YoY), EBE MAD 1,830.5m (73.8% margin), Net Profit MAD 1,050.5m (+15.2% YoY).",
+      "Balance Sheet Deleveraging: Total liquidity (cash + TVP) climbed to MAD 2,782.6m vs gross debt MAD 9,118.4m, cutting net debt to MAD 6,335.8m.",
+      "FY25 Audited: 11.1m TEUs (+8.4%), Revenue MAD 4,433.0m (+10.3%), EBE MAD 3,212.5m, CAF (FFO) MAD 2,585.5m vs Capex MAD 806.3m."
+    ],
+    "catalysts": [
+      {
+        "date": "May-2027",
+        "event": "MAD 1,025m 4.73% Domestic Bond Maturity & FY2026 Audited Rapport Financier",
+        "impact": "Liquidity (MAD 2.78bn cash/TVP) easily covers maturity or supports opportunistic domestic/Eurobond refinancing."
+      },
+      {
+        "date": "2027",
+        "event": "Potential Debut Hard-Currency Eurobond Benchmark Check & Passenger/Ro-Ro Extension Commissioning",
+        "impact": "Would diversify investor base alongside Morocco's sovereign Eurobond curve."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline 2027 refinancing strategy for the MAD 1.025bn May-2027 bond and plans for international EUR/USD DCM access.",
+        "focus_area": "Refinancing & DCM",
+        "relevance": "Hard-currency curve development"
+      },
+      {
+        "question": "Quantify remaining 2026-2028 passenger/Ro-Ro port expansion capex and concession tariff escalators.",
+        "focus_area": "Capex & Tariffs",
+        "relevance": "FCF conversion"
+      },
+      {
+        "question": "Assess permanent vs cyclical impact of Red Sea rerouting on Tanger Med 2026-2027 transshipment volumes.",
+        "focus_area": "Volume Resilience",
+        "relevance": "Traffic baseline"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Port Traffic & Deleveraging Trajectory",
+      "management_target": "Sustain double-digit traffic & passenger port expansion while deleveraging",
+      "current_runrate": "H126 Rev +10.2% YoY, EBE margin 73.8%, Net Debt down to MAD 6.34bn (<1.9x)",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Strong container/Ro-Ro volume growth driving rapid net debt paydown",
+      "last_guided_source": "TMPA FY25 Annual Report & H126 Interim FS",
+      "last_verified_period": "H126"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-29",
+    "period_reporting": "FY 2026 Audited Rapport Financier",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.tangermed.ma/en/tanger-med-group/financial-communication/",
+    "days_to_earnings": 123
+  },
+  "management_questions": [
+    {
+      "question": "Outline 2027 refinancing strategy for the MAD 1.025bn May-2027 bond and plans for international EUR/USD DCM access.",
+      "focus_area": "Refinancing & DCM",
+      "relevance": "Hard-currency curve development"
+    },
+    {
+      "question": "Quantify remaining 2026-2028 passenger/Ro-Ro port expansion capex and concession tariff escalators.",
+      "focus_area": "Capex & Tariffs",
+      "relevance": "FCF conversion"
+    },
+    {
+      "question": "Assess permanent vs cyclical impact of Red Sea rerouting on Tanger Med 2026-2027 transshipment volumes.",
+      "focus_area": "Volume Resilience",
+      "relevance": "Traffic baseline"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: Tanger Med Port Authority (H126 MAD 1.83bn EBE, <1.9x Net Leverage)",
+      "source": "TMPA FY25 Audited Rapport Financier & H126 Unaudited FS (AMMC), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "FY25 rev MAD 4,433.0m, EBE MAD 3,212.5m (72.5%), CAF MAD 2,585.5m, Capex MAD 806.3m; H126 rev MAD 2,479.2m (+10.2%), EBE MAD 1,830.5m, net profit MAD 1,050.5m, net debt MAD 6,335.8m."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "tanger_med",
+      "sector": "Infrastructure",
+      "topic": "H126 <1.9x Net Leverage & 73.8% EBE Margin",
+      "source": "TMPA H126 Interim FS & FY25 Rapport Financier",
+      "note": "H126 EBE MAD 1,830.5m (73.8% margin), cash/TVP MAD 2.78bn, net debt down MAD 805m YTD to MAD 6.34bn."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 2958.7,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

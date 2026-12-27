@@ -1,5 +1,12 @@
 [
   {
+    "issuer_id": "4ig",
+    "sector": "Telecom, Media & Tech",
+    "topic": "Ba1 Proposed Eurobond & 3.49x Leverage",
+    "source": "4iG Q3 2026 Flash Report",
+    "note": "9M26 rev HUF 618.4bn (+14.9% YoY), EBITDA HUF 200.2bn, Space & Defence surge; Moody's assigned Ba1 to proposed international bond."
+  },
+  {
     "issuer_id": "abb_az",
     "sector": "Banks",
     "topic": "H126 Net Profit +61.2% & Eurobond Pipeline",
@@ -202,6 +209,13 @@
     "topic": "Fitch AA Affirmation & $5.5bn Debt Stack",
     "source": "Fitch Ratings / LSE (Aug-26)",
     "note": "Fitch affirmed AA Stable on ADNOC Murban RSC Ltd (~$5.5bn raised across 2029/2035/2054 USD bonds & sukuk)."
+  },
+  {
+    "issuer_id": "adnoc_murban",
+    "sector": "Energy",
+    "topic": "H126 $13.34bn Crude Assignment Cash Flow",
+    "source": "ADNOC Murban H126 RNS (27-Aug-26) & FY24 RNS",
+    "note": "Integrated exact IFRS cash flows ($13,336.7m H126 CFO, $30,114.5m FY24 CFO) and balance sheets ($3,583.8m cash vs $5,433.7m bonds/sukuk = $1,849.9m net debt at 30-Jun-26)."
   },
   {
     "issuer_id": "adq",
@@ -1911,6 +1925,13 @@
     "note": "FY25 revenue $14.77bn, equity $11.63bn post-$3.31bn shareholder loan conversion, <1x leverage; Jan-36 sukuk XS3037926865."
   },
   {
+    "issuer_id": "eeec",
+    "sector": "Utilities",
+    "topic": "9M26 +21.8% EBITDA & Eurozone Adoption",
+    "source": "EEEC 9M26 Interim FS (23-Nov-26)",
+    "note": "9M26 EBITDA EUR 124.7m (+21.8% YoY), gross debt EUR 546.8m, cash EUR 77.2m; Bulgaria's 01-Jan-26 Euro adoption aligns functional currency with EUR 500m May-30 notes."
+  },
+  {
     "issuer_id": "eesti_energia",
     "section": "Capital Structure",
     "date": "2026-12-16",
@@ -2348,6 +2369,13 @@
     "topic": "9M26 CET1 14.0% & NPL 2.1%",
     "source": "FAB Q3/9M 2026 Release",
     "note": "9M26 NP AED 16.46bn (+3% YoY), Assets AED 1.47tn (+7% YTD), NPL improved to 2.1% (vs 2.6%), CET1 14.0%."
+  },
+  {
+    "issuer_id": "fcmb",
+    "sector": "Banks",
+    "topic": "9M26 NII +52.3% & Recapitalisation",
+    "source": "FCMB 9M26 NGX Interim FS",
+    "note": "9M26 PAT NGN 232.9bn (+85.7% YoY), Equity NGN 1.24tn (+47.8% YTD), CAR 24.6%, LDR 45.8%, NPL 6.40%."
   },
   {
     "issuer_id": "ferrexpo",
@@ -4833,6 +4861,13 @@
     "note": "Controls world-class mineral or petrochemical reserves essential to the domestic economy, ensuring sovereign backstop support in stress scenarios."
   },
   {
+    "issuer_id": "safaricom",
+    "sector": "Telecom, Media & Tech",
+    "topic": "HY27 M-PESA & EBITDA Surge",
+    "source": "Safaricom HY27 Release (30-Sep-26)",
+    "note": "HY27 EBITDA +27.5% YoY to KES 129.2bn, M-PESA Kenya +13.6% to KES 100.1bn, net debt KES 193.4bn (~0.78x LTM EBITDA); KES 20bn 10.40% Dec-30 Green Notes."
+  },
+  {
     "sector": "Banks",
     "topic": "LDR Improvement & CAR",
     "source": "SAIB 9M26 Filing",
@@ -5090,6 +5125,13 @@
     "topic": "100% ($500m) 2028 CB converted into 398",
     "issuer_name": "Sibanye-Stillwater",
     "sector": "Materials"
+  },
+  {
+    "issuer_id": "sibanye",
+    "sector": "Materials",
+    "topic": "Dec-26 $500m Convertible Bond 100% Equity Conversion",
+    "source": "Sibanye-Stillwater JSE SENS (23-Dec-26)",
+    "note": "Confirmed 100% conversion of $500m 4.25% 2028 convertible bonds (XS2725834043) into 398,946,762 ordinary shares on 21-Dec-26 (settlement finalisation 28-Dec-26) with $0 cash outflow, removing $500m debt overhang."
   },
   {
     "sector": "TMT",
@@ -5417,6 +5459,13 @@
     "topic": "Initiation — Audited FY23-FY25 & Reviewed H126 IFRS Statements",
     "source": "Tamar Petroleum FY25 & Q2/H1 2026 TASE Filings (tamarpetroleum.co.il)",
     "note": "H126 net rev $139.68m (+13% YoY), pre-levy EBITDA $114.55m, OCF $40.91m, Capex $13.83m, Cash Int $20.37m, FCF $6.71m; Gross Debt $729.10m (Net Debt $655.77m / 2.86x)."
+  },
+  {
+    "issuer_id": "tanger_med",
+    "sector": "Infrastructure",
+    "topic": "H126 <1.9x Net Leverage & 73.8% EBE Margin",
+    "source": "TMPA H126 Interim FS & FY25 Rapport Financier",
+    "note": "H126 EBE MAD 1,830.5m (73.8% margin), cash/TVP MAD 2.78bn, net debt down MAD 805m YTD to MAD 6.34bn."
   },
   {
     "issuer_id": "taqa",
@@ -6152,6 +6201,13 @@
     "topic": "9M26 NGX Results & Ratings",
     "source": "Zenith NGX / Fitch / Moody's (Nov-26)",
     "note": "9M26 assets NGN 34.39tn, deposits NGN 27.11tn, loans NGN 11.64tn, equity NGN 5.07tn, NII NGN 1.93tn, PAT NGN 675.83bn, impairments -70.5% to NGN 230.77bn; NPL ~3.8%, ROE ~23%, Fitch B Stable / Moody's B3 Stable."
+  },
+  {
+    "issuer_id": "zim",
+    "sector": "Industrials",
+    "topic": "Dec-26 Hapag-Lloyd Revised GCA Proposal & Q3 Cash Surge",
+    "source": "ZIM Form 6-K (18-Nov-26 & 14-Dec-26)",
+    "note": "9M26 FCF $1.84bn lifts cash & bonds to $3.43bn (0.8x net lev; $3.29bn net cash ex-leases); FY26 Adj. EBITDA guidance raised to $3.3bn-$3.5bn; revised Hapag-Lloyd GCA filing 14-Dec-26."
   },
   {
     "issuer_id": "ziraat",

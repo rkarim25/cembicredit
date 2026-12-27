@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 27-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -194,3 +194,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 31-Jan-27: $2.0bn 7.5% Eurobond matures (africaneurobonds, 25-Dec-26)
 - [Calendar] 01-Apr-27: first month of Saudi deposit instalments, day not specified (Al Manassa, 03-Dec-26)
 - [Calendar] 30-Sep-27: $1.12bn 5.8% Eurobond matures (africaneurobonds, 25-Dec-26)
+
+### 27-Dec-26 (CEMBI credit & macro desk update — Post-IMF Transformation Plan)
+- [Growth] Government unveiled its homegrown National Economic Transformation Program (2027-2030) on 24-Dec-26 following 15-Dec EFF expiration, targeting 6.8% real GDP growth and ~20% investment-to-GDP by FY30 via private investment, tax expansion, and half-yearly public progress tracking with no immediate follow-up IMF loan sought (SIS / Daily News Egypt, 24-Dec-26).

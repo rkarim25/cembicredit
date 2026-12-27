@@ -16,7 +16,7 @@
     "model_file": "IHS_Towers_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6811bbee5fc02b3b044c7",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/IHS_Towers_Credit_Model.xlsx",
-    "last_updated": "2026-12-15",
+    "last_updated": "2026-12-27",
     "cognitive_credit_id": "ihstowers",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/ihstowers/description",
     "model_type": "corp",
@@ -43,7 +43,12 @@
       "cfo": 936.2,
       "capex": 217.5,
       "tax_expense": 44.7,
-      "cash": 825.7
+      "cash": 825.7,
+      "da": 315.8,
+      "ebit": 821.4,
+      "cash_interest": 309.0,
+      "fcf": 718.7,
+      "net_debt": 2312.0
     },
     {
       "period": "Q326",
@@ -1342,6 +1347,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "B+ / B2",
+      "price": 91.5,
+      "ytm": 10.25,
+      "spread_bp": 590,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1491,6 +1509,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "2025A SEC 20-F XBRL D&A, EBIT, Cash Interest & FCF Enrichment",
+      "source": "IHS Holding FY25 Form 20-F XBRL (CIK 0001876183)",
+      "status": "Current Living View",
+      "summary": "Added exact 2025A D&A ($315.8m), EBIT ($821.4m), cash interest paid ($309.0m), FCF ($718.7m = $936.2m CFO - $217.5m Capex), and net debt ($2,312.0m)."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3 2026 Results: Adj EBITDA +8.1% to $282.7m & Net Leverage Slashed to 1.8x",

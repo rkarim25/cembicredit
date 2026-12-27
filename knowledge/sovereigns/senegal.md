@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 27-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -13,7 +13,7 @@ _Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the 
 | Real policy rate | 1.8 % | derived |  |
 | Current account | -6.2 % GDP | 2026E | IMF WEO |
 | Terms of trade, 12m change | -1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
-| Government debt | 132 % GDP | 2024 | Cour des Comptes / IMF (via knowledge page) |
+| Government debt | 112.4 % GDP | 2025 | IMF / World Bank Joint DSA (22-Dec-26) |
 | Fiscal balance | -6.7 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 6.8 % | 2026E | ANSD / IMF WEO |
 | Nominal GDP | 40.47 USD bn | 2026E | IMF WEO |
@@ -102,3 +102,7 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 13-Mar-28: EUR 500M 4.750% Eurobond maturity (Ministry of Finance, Sep-26)
 - [Calendar] 02-Dec-26: BCEAO Monetary Policy Committee meeting (BCEAO, Sep-26)
 - [Calendar] 15-Dec-26: IMF Executive Board consideration of the $2.2B arrangement (IMF, Sep-26)
+
+### 27-Dec-26 (CEMBI credit & macro desk update — Dec 21-22 IMF/DSA)
+- [IMF] IMF Executive Board approved 36-month $2.0bn-$2.1bn (SDR 1,537.1m) Extended Credit Facility on 21-Dec-26 with ~$365.6m immediate budget support and waivers covering ~$900m historical data-misreporting breaches (IMF, 21-Dec-26).
+- [Restructuring] Joint IMF/World Bank DSA (22-Dec-26) assessed public debt ($49.61bn or 112.4% of GDP at end-2025) as unsustainable, estimating $6.55bn creditor relief required across 2026-2029; Senegal formally requested G20 Common Framework treatment backed by 20-member Official Creditor Committee co-chaired by France & China (IMF/WB DSA, 22-Dec-26).

@@ -13,13 +13,13 @@
     "asof": "30-Sep-26"
   },
   "imf": {
-    "programme": "Successor programme under negotiation; 38-month US$1.3bn ECF completed Jan-26",
-    "size_usd_bn": 1.3,
-    "approved": null,
-    "next_review": null,
+    "programme": "New 36-month $1.43bn ECF (SDR 1,076.02m) approved 14-Dec-26 ($205m / SDR 153.72m immediate disbursement, split 50/50 budget & reserves)",
+    "size_usd_bn": 1.43,
+    "approved": "2026-12-14",
+    "next_review": "H1 2027 (First ECF Review)",
     "risk_of_debt_distress": null,
-    "source": "IMF Press Release No. 26/18 (sixth and final ECF review, US$190m final disbursement); MoFNP, Sep-26",
-    "asof": "22-Jan-26"
+    "source": "IMF Executive Board Approval (14-Dec-26)",
+    "asof": "14-Dec-26"
   },
   "politics": {
     "next_election": null,
@@ -149,7 +149,7 @@
     "interest_pct_revenue": "IMF, Jan-26"
   },
   "slug": "zambia",
-  "asof": "09-Oct-26",
+  "asof": "27-Dec-26",
   "run": "2026-10-08_1730_zambia-sovereign-credit",
   "derived": {
     "ex_ante_real_rate_pct": 4.65,

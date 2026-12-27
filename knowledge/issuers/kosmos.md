@@ -4,15 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/kosmos.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 27-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- KOS 10.45% 2027: price 89.5, YTM 10.45%, spread 610bp (as of 2026-12-16).
+- KOS 10.45% 2027: price 89.5, YTM 10.45%, spread 610bp (as of 2026-12-27).
 - Rating as recorded: B- / B3.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2024A | 1675.4 |  |  | 2450.0 |  |  |
-| 2025A | 1288.4 |  |  | 2961.2 |  |  |
+| 2024A | 1675.4 |  | 103.2 | 2450.0 |  |  |
+| 2025A | 1288.4 |  | -158.0 | 2961.2 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=kosmos) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/kosmos.json)

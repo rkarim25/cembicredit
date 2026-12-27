@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "id": "eeec",
+    "name": "Eastern European Electric Company B.V. (Electrohold)",
+    "ticker": "EEECBV",
+    "country": "Bulgaria",
+    "region": "CEEMEA",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
+    "tier": "BB",
+    "benchmark_bond": "EEECBV EUR 500m 6.500% May-2030 Guaranteed Secured (XS3073101712)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "EEEC_Electrohold_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/EEEC_Electrohold_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "corporate",
+    "financials_currency": "EUR",
+    "provenance": "Built 27-Dec-26 from EEEC B.V. Audited FY2024/FY2025 Consolidated IFRS Financial Statements and Unaudited 9M 2026 Interim Condensed Consolidated FS (EUR m); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-8105-b9d4-c3f8d2ef06fe"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "EEEC B.V. FY2025 Audited Consolidated IFRS FS (FY24 Comparative EUR'000, converted from BGN at 1.95583 fixed peg)",
+      "revenue": 1166.25,
+      "gross_profit": 233.47,
+      "calculated_ebitda": 132.61,
+      "ebitda": 132.61,
+      "da": 57.05,
+      "ebit": 75.56,
+      "net_profit": 34.82,
+      "cfo": 75.99,
+      "capex": 63.74,
+      "cash_interest": 32.87,
+      "tax_expense": 8.41,
+      "fcf": 12.25,
+      "cash": 85.92,
+      "gross_debt": 507.97,
+      "net_debt": 422.05,
+      "total_assets": 954.34,
+      "equity": 223.33,
+      "observations": {
+        "notes": "Pre-Eurobond refinancing legacy syndicate debt (EUR 479.9m bank loans + EUR 28.1m leases). Net leverage 3.18x."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "EEEC B.V. Audited FY2025 Consolidated FS & Unaudited 9M26 Comparative EUR BS (Grant Thornton)",
+      "revenue": 1315.15,
+      "gross_profit": 249.25,
+      "calculated_ebitda": 132.72,
+      "ebitda": 132.72,
+      "da": 61.11,
+      "ebit": 71.61,
+      "net_profit": 18.82,
+      "cfo": 135.63,
+      "capex": 85.83,
+      "cash_interest": 12.79,
+      "tax_expense": 7.89,
+      "fcf": 49.8,
+      "cash": 114.82,
+      "gross_debt": 560.06,
+      "net_debt": 445.24,
+      "total_assets": 1087.89,
+      "equity": 234.01,
+      "observations": {
+        "notes": "May 2025 debut EUR 500m 6.500% 2030 bond refinanced acquisition/opco syndicate loans (EUR 512.3m BS carrying value incl. accrued coupon, EUR 21.4m bank loans, EUR 26.3m leases). Net debt/EBITDA 3.35x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "EEEC B.V. Unaudited 9M 2026 Interim Condensed Consolidated FS (EUR'000, signed 23-Nov-26)",
+      "revenue": 1178.94,
+      "gross_profit": 210.0,
+      "calculated_ebitda": 124.67,
+      "ebitda": 124.67,
+      "da": 48.72,
+      "ebit": 75.95,
+      "net_profit": 40.18,
+      "cfo": 87.05,
+      "capex": 71.3,
+      "cash_interest": 33.17,
+      "tax_expense": 6.44,
+      "fcf": 15.75,
+      "cash": 77.21,
+      "gross_debt": 546.82,
+      "net_debt": 469.61,
+      "total_assets": 1083.46,
+      "equity": 275.15,
+      "observations": {
+        "notes": "9M26 EBITDA +21.8% YoY (EUR 124.7m vs EUR 102.4m in 9M25) following Bulgaria's Jan-26 Eurozone entry and liberalised grid tariff uplift. Gross debt down EUR 13.2m YTD to EUR 546.8m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "EEEC EUR 500m 6.500% May-2030 Guaranteed Secured Notes",
+      "instrument": "EEEC EUR 500m 6.500% May-2030 Guaranteed Secured Notes",
+      "isin": "XS3073101712",
+      "currency": "EUR",
+      "amount_issued_usd_m": 545.0,
+      "outstanding_usd_m": 545.0,
+      "amount_outstanding_usd_m": 545.0,
+      "amount_usd_m": 545.0,
+      "coupon": "6.500% Fixed (May-15 & Nov-15)",
+      "maturity": "2030-05-15",
+      "seniority": "Senior Secured (Guaranteed by Bulgarian OpCos)",
+      "instrument_type": "Eurobond (Reg S / 144A)",
+      "governing_law": "English",
+      "notes": "EUR 500m face value (~$545m at 1.09 EUR/USD); BS carrying value EUR 505.47m at 30-Sep-26 (EUR 493.16m LT + EUR 12.31m ST accrued/unamortised). Listed LuxSE Euro MTF."
+    },
+    {
+      "tranche_name": "Bulgarian OpCo EBRD & UBB Bank Loans / Overdrafts + Leases",
+      "instrument": "Bulgarian OpCo EBRD & UBB Bank Loans / Overdrafts + Leases",
+      "currency": "EUR",
+      "amount_issued_usd_m": 45.1,
+      "outstanding_usd_m": 45.1,
+      "amount_outstanding_usd_m": 45.1,
+      "amount_usd_m": 45.1,
+      "coupon": "EURIBOR-linked / Lease Implicit",
+      "maturity": "2027-04 to 2030+",
+      "seniority": "OpCo Bank Loans & Leases",
+      "instrument_type": "Bank Facilities & IFRS 16 Leases",
+      "governing_law": "Bulgarian / English",
+      "notes": "Includes EUR 10.76m EBRD loan (Apr-27), EUR 6.18m drawn on EUR 20.0m UBB overdraft (Mar-28), and EUR 24.41m IFRS 16 leases = EUR 41.35m total (~$45.1m)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 1.1,
+    "2027": 12.5,
+    "2028": 8.2,
+    "2029": 2.0,
+    "2030_plus": 566.3,
+    "total_outstanding_usd_m": 590.1,
+    "source": "EEEC 9M 2026 Interim FS Notes 24, 25, 27 (EUR 546.82m total BS debt incl. leases, ~$590.1m at 1.09 EUR/USD; May-2030 Eurobond bullet EUR 500m)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "Bulgarian OpCo grid licences enforce EWRC regulatory capital/capex standards; EBRD facility carries standard OpCo DSCR/leverage undertakings.",
+    "incurrence_covenants": "May-2030 6.50% Guaranteed Secured Notes contain Eurobond incurrence tests restricting additional priority OpCo debt and dividends beyond Permitted Payments baskets.",
+    "headroom_assessment": "Ample headroom: 9M26 EBITDA EUR 124.7m (+21.8% YoY) implies ~EUR 155m LTM EBITDA and ~3.0x net leverage vs EUR 500m bullet maturing May 2030."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 21.8,
+    "drawn_usd_m": 6.7,
+    "available_usd_m": 15.1,
+    "maturity": "2028-03-31",
+    "cash_unrestricted_usd_m": 84.2,
+    "notes": "EUR 77.21m consolidated cash at 30-Sep-26 plus EUR 13.82m undrawn portion of EUR 20m UBB overdraft facility (excl. EUR 38.6m current financial assets)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.5,
+    "restructuring_framework": "Dutch / Bulgarian Law Security Package",
+    "thesis": "Full recovery underpinned by regulated electricity distribution monopoly across Western Bulgaria (Sofia & 11 regions), 59% RAB asset base, and upstream OpCo guarantees."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Overweight / Western Bulgaria Regulated Power Grid Anchor (Ba2/BB)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Electrohold (EEEC B.V.) operates the regulated electricity distribution grid and supply business for Sofia and Western Bulgaria. 9M26 EBITDA jumped +21.8% YoY to EUR 124.7m as Bulgaria's Jan-2026 Eurozone entry eliminated currency mismatch against its May-2030 EUR 500m 6.50% Guaranteed Secured Notes (~3.0x LTM net leverage)."
+    },
+    "positives": [
+      "Natural monopoly electricity distribution concession across Sofia and Western Bulgaria (~40% of national demand).",
+      "Bulgaria's 01-Jan-2026 Eurozone adoption permanently removes BGN/EUR peg tail risk for EUR 500m Eurobonds.",
+      "Clean debt runway post-May-2025 Eurobond takeout: LTM net leverage ~3.0x and no bond maturity until May 2030."
+    ],
+    "negatives": [
+      "High distribution grid modernisation capex (EUR 85.8m FY25, EUR 71.3m 9M26) compresses post-capex FCF.",
+      "Regulatory reset and liberalised household electricity market transition risk under EWRC.",
+      "Working capital sensitivity to wholesale power price spikes and imbalance settlements."
+    ],
+    "background": {
+      "business_overview": "Owner of former CEZ Bulgaria electricity distribution (ERM Zapad) and supply/trading businesses serving >2m customers.",
+      "asset_perimeter": "EEEC B.V. (Dutch HoldCo issuer) guaranteed by Bulgarian operating grid and supply subsidiaries.",
+      "ownership_governance": "Owned by Eurohold Bulgaria AD (Sofia-listed conglomerate); rated Ba2 (Moody's) / BB (Fitch), Stable outlooks."
+    },
+    "recent_drivers": [
+      "9M26 Unaudited FS (23-Nov-26): Revenue EUR 1,178.9m (+28.4% YoY), EBITDA EUR 124.7m (+21.8% YoY), Net Profit EUR 40.2m (up from EUR 14.3m).",
+      "Cash Flow 9M26: CFO EUR 87.1m vs Capex EUR 71.3m delivered EUR 15.8m FCF after EUR 33.2m bond/bank cash interest paid.",
+      "Balance Sheet: Gross debt fell to EUR 546.8m (cash EUR 77.2m, net debt EUR 469.6m); Bulgaria Eurozone entry eliminated FX mismatch on EUR 500m 2030s."
+    ],
+    "catalysts": [
+      {
+        "date": "Apr-2027",
+        "event": "FY2026 Audited Consolidated IFRS Financial Statements",
+        "impact": "Verifies full-year EUR ~155m+ EBITDA run-rate and de-leveraging below 3.0x."
+      },
+      {
+        "date": "Jul-2027",
+        "event": "Annual EWRC Regulatory Tariff & RAB WACC Reset",
+        "impact": "Sets permitted grid capex recovery and distribution margin for 2027–2028."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Clarify FY2027-2028 distribution grid RAB capex plan vs EU Modernization Fund grant co-financing.",
+        "focus_area": "FCF & Capex",
+        "relevance": "Determines deleveraging pace ahead of May-2030 bond"
+      },
+      {
+        "question": "Detail wholesale power procurement hedging and retail market liberalisation margin impact in 2027.",
+        "focus_area": "Supply Margins",
+        "relevance": "EBITDA stability"
+      },
+      {
+        "question": "Confirm dividend upstream policy to parent Eurohold Bulgaria relative to Eurobond restricted-payment baskets.",
+        "focus_area": "Governance / RP",
+        "relevance": "Ring-fencing integrity"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "9M26 EBITDA & Deleveraging Trajectory",
+      "management_target": "Sustain regulated grid EBITDA expansion & fund capex internally",
+      "current_runrate": "9M26 EBITDA EUR 124.7m (+21.8% YoY), Net Debt EUR 469.6m",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Stronger supply & grid tariff recovery in 2026",
+      "last_guided_source": "EEEC 9M26 Interim FS & FY25 Annual Report",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-28",
+    "period_reporting": "FY 2026 Audited",
+    "confirmation_status": "Estimated",
+    "call_time": "TBD",
+    "ir_webcast_url": "https://www.electrohold.bg/",
+    "days_to_earnings": 122
+  },
+  "management_questions": [
+    {
+      "question": "Clarify FY2027-2028 distribution grid RAB capex plan vs EU Modernization Fund grant co-financing.",
+      "focus_area": "FCF & Capex",
+      "relevance": "Determines deleveraging pace ahead of May-2030 bond"
+    },
+    {
+      "question": "Detail wholesale power procurement hedging and retail market liberalisation margin impact in 2027.",
+      "focus_area": "Supply Margins",
+      "relevance": "EBITDA stability"
+    },
+    {
+      "question": "Confirm dividend upstream policy to parent Eurohold Bulgaria relative to Eurobond restricted-payment baskets.",
+      "focus_area": "Governance / RP",
+      "relevance": "Ring-fencing integrity"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: EEEC B.V. (Electrohold EUR 500m 6.50% May-30s, +21.8% YoY 9M26 EBITDA)",
+      "source": "EEEC FY25 Audited & 9M26 Unaudited Consolidated FS (Grant Thornton), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "9M26 rev EUR 1,178.9m, EBITDA EUR 124.7m (+21.8% YoY), net profit EUR 40.2m, CFO EUR 87.1m, capex EUR 71.3m, FCF EUR 15.8m, gross debt EUR 546.8m, net debt EUR 469.6m."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "eeec",
+      "sector": "Utilities",
+      "topic": "9M26 +21.8% EBITDA & Eurozone Adoption",
+      "source": "EEEC 9M26 Interim FS (23-Nov-26)",
+      "note": "9M26 EBITDA EUR 124.7m (+21.8% YoY), gross debt EUR 546.8m, cash EUR 77.2m; Bulgaria's 01-Jan-26 Euro adoption aligns functional currency with EUR 500m May-30 notes."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 132.61,
+      "fcf": 12.25,
+      "guidance_status": "On Track"
+    }
+  ]
+}

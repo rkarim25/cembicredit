@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 26-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 27-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -103,3 +103,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 24-Dec-26 (CEMBI credit & macro desk update)
 - [Restructuring] Ethiopia MoFED (22–23 Dec-26) confirmed final settled aggregate size of USD 897.54m on the new 6.15% amortising Eurobond due 15-Jul-29 following the 18-Dec-26 exchange settlement (98.46% / $984.58m participation against $880m base principal haircut equivalent; sovereign exited RD/SD).
+
+### 27-Dec-26 (CEMBI credit & macro desk update — Post-Exchange Settlement Window)
+- [Restructuring] Post-18-Dec settlement of $880m/$897.54m 6.15% Jul-2029 replacement Eurobonds (98.46% vote); holding-period instruction deadline stands at 17-Feb-27 ahead of late Jan-27 IMF Board vote on 6th ECF Review ($205m) + new 18-month RSF ($599m) (MoFED / IMF, Dec-26).

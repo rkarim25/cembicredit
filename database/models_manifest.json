@@ -1,8 +1,20 @@
 {
-  "generated_at": "2026-12-26T05:22:06Z",
-  "verified_count": 364,
+  "generated_at": "2026-12-27T05:29:14Z",
+  "verified_count": 370,
   "excluded_count": 4,
   "issuers": {
+    "4ig": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "4iG_Plc_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "abb_az": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -173,10 +185,11 @@
       "currency": "USD",
       "periods": [
         "2024A",
-        "2025A"
+        "2025A",
+        "H126"
       ],
       "audit_passed": false,
-      "reason": "Corporate filings insufficient for institutional model: revenue=0<2, ebitda=0<1"
+      "reason": "Corporate filings insufficient for institutional model: ebitda=0<1"
     },
     "adq": {
       "verified": true,
@@ -1411,6 +1424,18 @@
       ],
       "audit_passed": true
     },
+    "eeec": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "EEEC_Electrohold_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "eesti_energia": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1729,6 +1754,18 @@
       "model_file": "FAB_Abu_Dhabi_Credit_Model.xlsx",
       "currency": "AED",
       "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "fcmb": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "FCMB_Group_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2024A",
         "2025A",
         "9M26"
       ],
@@ -3547,6 +3584,18 @@
       ],
       "audit_passed": true
     },
+    "safaricom": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Safaricom_Credit_Model.xlsx",
+      "currency": "KES",
+      "periods": [
+        "2025A",
+        "2026A",
+        "H127"
+      ],
+      "audit_passed": true
+    },
     "saib": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3892,6 +3941,18 @@
       "currency": "USD",
       "periods": [
         "2023A",
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
+    "tanger_med": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Tanger_Med_TMPA_Credit_Model.xlsx",
+      "currency": "MAD",
+      "periods": [
         "2024A",
         "2025A",
         "H126"
@@ -4354,6 +4415,18 @@
       "provenance": "Filings-Full",
       "model_file": "Zenith_Bank_Credit_Model.xlsx",
       "currency": "NGN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "zim": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ZIM_Shipping_Credit_Model.xlsx",
+      "currency": "USD",
       "periods": [
         "2024A",
         "2025A",

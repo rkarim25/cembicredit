@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "id": "zim",
+    "name": "ZIM Integrated Shipping Services Ltd.",
+    "ticker": "ZIM",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Industrials",
+    "type": "corp",
+    "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+    "tier": "BB",
+    "benchmark_bond": "ZIM Capitalized Vessel Lease Portfolio ($5.15bn Leases / $3.43bn Cash & Bonds)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ZIM_Shipping_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ZIM_Shipping_Credit_Model.xlsx",
+    "last_updated": "2026-12-27",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Built 27-Dec-26 from ZIM SEC Form 20-F XBRL (CIK 0001654126) and Form 6-K Filings through 14-Dec-26 (USD m); quotes await [BBG].",
+    "notion_id": "4431d0ad-68c6-81ae-8fa8-ca53d4491c05"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "ZIM Integrated Shipping FY2024 Form 20-F (SEC EDGAR CIK 0001654126, USD m)",
+      "revenue": 8427.4,
+      "calculated_ebitda": 3669.8,
+      "ebitda": 3669.8,
+      "da": 1142.5,
+      "ebit": 2527.3,
+      "net_profit": 2153.8,
+      "cfo": 3752.7,
+      "capex": 214.1,
+      "cash_interest": 465.6,
+      "tax_expense": 18.4,
+      "fcf": 3538.6,
+      "cash": 1314.7,
+      "gross_debt": 6030.0,
+      "net_debt": 2880.0,
+      "total_assets": 11389.5,
+      "equity": 4020.2,
+      "observations": {
+        "notes": "Red Sea diversion spike lifted 2024 EBIT to $2.53bn & CFO to $3.75bn; cash excl. ~$1.84bn sovereign/corporate bond reserves."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "ZIM FY2025 Form 20-F & 9M26 6-K Comparative Statements (USD m)",
+      "revenue": 6904.2,
+      "calculated_ebitda": 2302.1,
+      "ebitda": 2302.1,
+      "da": 1286.1,
+      "ebit": 1016.0,
+      "net_profit": 481.5,
+      "cfo": 2299.5,
+      "capex": 217.7,
+      "cash_interest": 474.3,
+      "tax_expense": 24.3,
+      "fcf": 2081.8,
+      "cash": 1051.7,
+      "gross_debt": 5738.2,
+      "net_debt": 2920.0,
+      "total_assets": 11008.1,
+      "equity": 4025.6,
+      "observations": {
+        "notes": "Total liquidity $2,838.5m ($1,051.7m cash + $1,786.8m bond/deposit investments); reported Net Debt $2,920m (1.3x). EBIT incl. $137.0m impairment reversal."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "ZIM Q3/9M 2026 Form 6-K Ex. 99.1 & 99.2 (18-Nov-26) + Dec-26 6-Ks (USD m)",
+      "revenue": 5889.2,
+      "calculated_ebitda": 2248.3,
+      "ebitda": 2130.0,
+      "da": 973.5,
+      "ebit": 1274.8,
+      "net_profit": 808.0,
+      "cfo": 1897.8,
+      "capex": 61.4,
+      "cash_interest": 322.7,
+      "tax_expense": 48.5,
+      "fcf": 1836.4,
+      "cash": 1802.7,
+      "gross_debt": 5233.0,
+      "net_debt": 1860.0,
+      "total_assets": 11763.9,
+      "equity": 4702.7,
+      "observations": {
+        "notes": "Q3 freight rate surged +55% YoY to $2,480/TEU (Hormuz/Red Sea disruptions), lifting Q3 Adj EBITDA +124% to $1.33bn & 9M26 reported Adj EBITDA to $2,130.0m (IFRS EBITDA incl. $197m impairment reversal = $2,248.3m). Total cash & investments $3,427.6m ($1,802.7m cash + $1,624.9m investments) = $3.29bn net cash ex-leases!"
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Vessel, Container & Terminal Charter Lease Liabilities (IFRS 16)",
+      "instrument": "Vessel, Container & Terminal Charter Lease Liabilities (IFRS 16)",
+      "currency": "USD",
+      "amount_issued_usd_m": 5150.9,
+      "outstanding_usd_m": 5150.9,
+      "amount_outstanding_usd_m": 5150.9,
+      "amount_usd_m": 5150.9,
+      "coupon": "~6.5%-8.0% Implied Lease Discount Rate",
+      "maturity": "2026-2039",
+      "seniority": "Charter Vessel Leases (Asset-Backed)",
+      "instrument_type": "IFRS 16 Time-Charter Obligations",
+      "governing_law": "English / Maritime",
+      "notes": "Represents 98.4% of ZIM's $5,233.0m total debt; $847.4m lease principal + debt repaid in 9M26 alone."
+    },
+    {
+      "tranche_name": "Vessel Mortgages & Bilateral Financial Debt",
+      "instrument": "Vessel Mortgages & Bilateral Financial Debt",
+      "currency": "USD",
+      "amount_issued_usd_m": 82.1,
+      "outstanding_usd_m": 82.1,
+      "amount_outstanding_usd_m": 82.1,
+      "amount_usd_m": 82.1,
+      "coupon": "SOFR-linked",
+      "maturity": "2027-2030",
+      "seniority": "Senior Secured Financial Debt",
+      "instrument_type": "Bank Loans / Vessel Financings",
+      "governing_law": "Israeli / English",
+      "notes": "Minimal $82.1m financial debt vs $3,427.6m total cash & investment securities = $3.29bn net cash ex-leases."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 280.0,
+    "2027": 1050.0,
+    "2028": 950.0,
+    "2029": 850.0,
+    "2030_plus": 2103.0,
+    "total_outstanding_usd_m": 5233.0,
+    "source": "ZIM 9M26 Form 6-K Note 6 & Ex. 99.1 (USD 5,150.9m charter leases + USD 82.1m loans = USD 5,233.0m gross debt; offset by $3,427.6m cash & bond portfolio)."
+  },
+  "covenant_analysis": {
+    "maintenance_covenants": "No corporate Eurobond covenants; individual vessel charter & bilateral mortgage agreements contain standard charter-hire & minimum liquidity undertakings.",
+    "incurrence_covenants": "Feb-2026 Hapag-Lloyd Merger Agreement restricts extraordinary dividends outside ZIM's regular 30% net income payout policy.",
+    "headroom_assessment": "Fortress balance sheet: $3.29bn net cash ex-leases ($3.43bn cash & marketable sovereign/corp bond portfolio) and 0.8x total net leverage including leases."
+  },
+  "rcf_facility_liquidity": {
+    "facility_size_usd_m": 0.0,
+    "drawn_usd_m": 0.0,
+    "available_usd_m": 0.0,
+    "maturity": "N/A",
+    "cash_unrestricted_usd_m": 1802.7,
+    "notes": "$1,802.7m cash & cash equivalents plus $1,624.9m sovereign/corporate bond & equity reserves = $3,427.6m total liquidity ($1,845m management FCF in 9M26)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.0,
+    "restructuring_framework": "Israeli Companies Law / Maritime Charter Framework",
+    "thesis": "Only $82.1m financial debt sits against $3.43bn cash/marketable securities; pending Hapag-Lloyd $35/sh cash acquisition (revised proposal filed 14-Dec-26) provides parent upgrade optionality if approved."
+  },
+  "credit_view": {
+    "last_updated": "2026-12-27",
+    "verdict": {
+      "stance": "Overweight / Fortress Liquidity ($3.29bn Net Cash Ex-Leases) & Hapag-Lloyd M&A Catalyst",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Israeli-listed global container liner ZIM delivered blowout Q3/9M26 profitability as Hormuz/Red Sea disruptions lifted Q3 freight rates +55% YoY to $2,480/TEU (Q3 Adj. EBITDA $1.33bn, 9M26 FCF $1.84bn). ZIM holds $3.43bn cash & bonds against just $82.1m financial debt (total net leverage 0.8x incl. $5.15bn leases), while Hapag-Lloyd submitted a revised post-closing structure on 14-Dec-26 for Israeli state approval."
+    },
+    "positives": [
+      "Fortress balance sheet: $3,427.6m total cash & marketable securities vs only $82.1m financial debt ($3.29bn net cash ex-leases; 0.8x total net leverage incl. leases).",
+      "Surging cash flow & guidance raise: 9M26 CFO $1,897.8m, FCF $1,836.4m; FY26 Adj. EBITDA guidance raised to $3.3bn-$3.5bn (Adj. EBIT $2.0bn-$2.2bn).",
+      "Potential credit transformation: Hapag-Lloyd (Ba2/BB+) submitted revised Israeli Special State Share proposal on 14-Dec-26 for $35/sh merger."
+    ],
+    "negatives": [
+      "Off-balance-sheet/charter leverage concentration: $5.15bn IFRS 16 lease liabilities plus $1.8bn Sep-26 8x 11,500-TEU newbuild LNG charters (52 future deliveries).",
+      "Severe container freight rate cyclicality once Red Sea / Hormuz disruptions normalise and industry newbuild supply lands.",
+      "Geopolitical & regulatory risks: Israeli Special State Share objections to original Hapag-Lloyd structure, October 2026 Black Sea vessel drone strike, US FMC probe."
+    ],
+    "background": {
+      "business_overview": "Asset-light global container liner (Trans-Pacific 50%+ of freight rev) operating >130 chartered/owned vessels and car carriers.",
+      "asset_perimeter": "ZIM Integrated Shipping Services Ltd. consolidated group; 52 newbuild vessels/car-carriers under long-term charter through 2027-2029.",
+      "ownership_governance": "NYSE-listed widely held following Kenon exit; State of Israel holds Special State Share blocking unapproved M&A."
+    },
+    "recent_drivers": [
+      "14-Dec-26 6-K Milestone: Hapag-Lloyd submitted a revised post-closing structure proposal to Israel's Government Companies Authority (GCA) for its $35/sh merger after Sep-26 security objections.",
+      "Q3/9M26 Results (18-Nov-26): 9M rev $5,889.2m, Adj. EBITDA $2,130.0m, Q3 Adj. EBITDA $1,326m (+124% YoY), 9M CFO $1,897.8m, FCF $1,836.4m; FY26 Adj. EBITDA guidance raised to $3.3bn-$3.5bn.",
+      "Dividend & Liquidity: Paid $243m ($2.01/sh) dividend on 08-Dec-26 while ending Q3 with $3,427.6m cash/bonds and 0.8x net leverage (down from 1.6x Q2)."
+    ],
+    "catalysts": [
+      {
+        "date": "Q1-2027",
+        "event": "Israeli Government Companies Authority (GCA) Ruling on Hapag-Lloyd Revised Merger Proposal (Filed 14-Dec-26)",
+        "impact": "Determines whether ZIM folds into Hapag-Lloyd + FIMI Special-Share carve-out or remains standalone cash-rich liner."
+      },
+      {
+        "date": "Mar-2027",
+        "event": "FY2026 Form 20-F & $3.3bn-$3.5bn Adj. EBITDA Delivery Verification",
+        "impact": "Confirms full-year >$2bn FCF and 2027 charter commitment coverage."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Outline key structural concessions in Hapag-Lloyd's 14-Dec-26 revised GCA submission to satisfy Israeli Ministry of Defense/State Share conditions.",
+        "focus_area": "M&A / Event Risk",
+        "relevance": "Deal completion odds & Special Share mechanics"
+      },
+      {
+        "question": "Quantify annual time-charter commitments across 2027-2029 for the 52 contracted newbuild vessels ($1.8bn Sep-26 TMS LNG deal + prior orders) under normalised spot rates.",
+        "focus_area": "Lease Commitments",
+        "relevance": "Downcycle cash burn protection"
+      },
+      {
+        "question": "Confirm minimum unrestricted cash & bond reserve floor management intends to preserve ahead of potential 2027 freight rate normalisation.",
+        "focus_area": "Capital Allocation",
+        "relevance": "Liquidity cushion"
+      }
+    ]
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY2026 Full-Year Adjusted EBITDA & EBIT",
+      "management_target": "Adj. EBITDA $3.3bn-$3.5bn; Adj. EBIT $2.0bn-$2.2bn (raised 18-Nov-26)",
+      "current_runrate": "9M26 Adj. EBITDA $2.13bn (+15.5% YoY), Q3 run-rate $1.33bn alone",
+      "tracking_status": "Outperforming",
+      "variance_analysis": "Q3 $2,480/TEU rate surge drove 49% Adj. EBITDA margin",
+      "last_guided_source": "ZIM Q3 2026 6-K Earnings Release",
+      "last_verified_period": "9M26"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-11",
+    "period_reporting": "FY 2026 Audited 20-F",
+    "confirmation_status": "Estimated",
+    "call_time": "08:00 EST / 15:00 Tel Aviv",
+    "ir_webcast_url": "https://investors.zim.com/",
+    "days_to_earnings": 74
+  },
+  "management_questions": [
+    {
+      "question": "Outline key structural concessions in Hapag-Lloyd's 14-Dec-26 revised GCA submission to satisfy Israeli Ministry of Defense/State Share conditions.",
+      "focus_area": "M&A / Event Risk",
+      "relevance": "Deal completion odds & Special Share mechanics"
+    },
+    {
+      "question": "Quantify annual time-charter commitments across 2027-2029 for the 52 contracted newbuild vessels ($1.8bn Sep-26 TMS LNG deal + prior orders) under normalised spot rates.",
+      "focus_area": "Lease Commitments",
+      "relevance": "Downcycle cash burn protection"
+    },
+    {
+      "question": "Confirm minimum unrestricted cash & bond reserve floor management intends to preserve ahead of potential 2027 freight rate normalisation.",
+      "focus_area": "Capital Allocation",
+      "relevance": "Liquidity cushion"
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Initial Coverage: ZIM Shipping (9M26 $1.84bn FCF, 0.8x Net Lev, 14-Dec Hapag-Lloyd GCA Filing)",
+      "source": "ZIM SEC Form 20-F & Form 6-K Filings (18-Nov-26 to 14-Dec-26), read 27-Dec-26",
+      "status": "Current Living View",
+      "summary": "9M26 rev $5,889.2m, Adj. EBITDA $2,130.0m (Q3 $1,326m), CFO $1,897.8m, FCF $1,836.4m, cash/investments $3,427.6m, gross debt $5,233.0m ($5.15bn leases), net leverage 0.8x; revised Hapag-Lloyd proposal filed 14-Dec-26."
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "zim",
+      "sector": "Industrials",
+      "topic": "Dec-26 Hapag-Lloyd Revised GCA Proposal & Q3 Cash Surge",
+      "source": "ZIM Form 6-K (18-Nov-26 & 14-Dec-26)",
+      "note": "9M26 FCF $1.84bn lifts cash & bonds to $3.43bn (0.8x net lev; $3.29bn net cash ex-leases); FY26 Adj. EBITDA guidance raised to $3.3bn-$3.5bn; revised Hapag-Lloyd GCA filing 14-Dec-26."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 3669.8,
+      "fcf": 3538.6,
+      "guidance_status": "On Track"
+    }
+  ]
+}

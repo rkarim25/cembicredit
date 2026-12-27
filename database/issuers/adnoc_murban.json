@@ -16,10 +16,10 @@
     "model_file": "ADNOC_Murban_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8181-8bde-f5325dea8a99",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ADNOC_Murban_Credit_Model.xlsx",
-    "last_updated": "2026-11-28",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "USD",
-    "provenance": "financials built 25-Nov-26 from ADNOC Murban LSE filings & Fitch AA affirmation (Aug-26); quotes await [BBG]",
+    "provenance": "Updated 27-Dec-26 from ADNOC Murban RSC Ltd LSE RNS Audited FY24 (20-Mar-25) & Reviewed H126 (27-Aug-26) Financial Statements; IFRS 9 FVTPL SPV reports 0 gross margin (remains Excluded-Insufficient for corporate EBITDA).",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -28,19 +28,56 @@
       "period": "2024A",
       "is_audited": true,
       "currency": "USD",
-      "source": "ADNOC Murban RSC Ltd Fitch 'AA' Credit Report & GMTN Filings, read 27-Nov-26",
+      "source": "ADNOC Murban RSC Ltd Audited FY2024 Financial Statements (LSE RNS 20-Mar-25, EY, USD m)",
+      "revenue": 6915.1,
+      "net_profit": -38016.4,
+      "cfo": 30114.5,
+      "capex": 0.0,
+      "cash_interest": 0.0,
+      "tax_expense": 0.0,
+      "fcf": 30114.5,
+      "cash": 2320.3,
+      "gross_debt": 3946.4,
+      "net_debt": 1626.1,
+      "total_assets": 477292.0,
+      "equity": 473287.4,
       "observations": {
-        "notes": "Dedicated ADNOC debt-issuance vehicle backed by assigned Murban crude production volumes (AA Fitch Stable); operating P&L consolidated at parent ADNOC."
+        "notes": "Crude-assignment SPV (COGS=Revenue per IFRS 9 FVTPL accounting, gross margin=0). Generated $30,114.5m operating cash flows ($8.07bn crude receipts + $22.11bn FVTPL settlement) covering $3.95bn debut bonds >7.6x."
       }
     },
     {
       "period": "2025A",
       "is_audited": true,
       "currency": "USD",
-      "source": "ADNOC Murban RSC Ltd Audited Financial Statements & Fitch Rating Report (Aug-26), read 25-Nov-26",
-      "gross_debt": 5500.0,
+      "source": "ADNOC Murban RSC Ltd Audited Dec-25 Comparative BS & H126 RNS Note (EY, USD m)",
+      "cash": 2257.0,
+      "gross_debt": 5431.5,
+      "net_debt": 3174.5,
+      "total_assets": 461882.6,
+      "equity": 456381.0,
       "observations": {
-        "notes": "Dedicated ADNOC debt funding vehicle backed by contractual rights over designated Murban onshore crude production; ~$5.5bn total debt raised across 2024-2025 bonds/sukuk. Fitch affirmed AA Stable in Aug-26."
+        "notes": "Issued $1.48bn sukuk in H1-25 lifting gross bonds/sukuk to $5,431.5m vs $2,257.0m year-end cash."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "ADNOC Murban RSC Ltd Reviewed H1 2026 Interim Condensed Consolidated FS (LSE RNS 27-Aug-26, EY, USD m)",
+      "revenue": 2724.5,
+      "net_profit": 3029.3,
+      "cfo": 13336.7,
+      "capex": 0.0,
+      "cash_interest": 129.1,
+      "tax_expense": 0.0,
+      "fcf": 13336.7,
+      "cash": 3583.8,
+      "gross_debt": 5433.7,
+      "net_debt": 1849.9,
+      "total_assets": 453029.6,
+      "equity": 447526.6,
+      "observations": {
+        "notes": "H126 operating cash flows $13,336.7m ($3,461.4m crude receipts + $9,875.6m FVTPL settlement), paid $129.1m finance costs and $11,883.6m capital return to ADNOC; ending cash $3,583.8m vs $5,433.7m bonds/sukuk ($1.85bn net debt)."
       }
     }
   ],
@@ -205,6 +242,13 @@
       "topic": "Fitch AA Affirmation & $5.5bn Debt Stack",
       "source": "Fitch Ratings / LSE (Aug-26)",
       "note": "Fitch affirmed AA Stable on ADNOC Murban RSC Ltd (~$5.5bn raised across 2029/2035/2054 USD bonds & sukuk)."
+    },
+    {
+      "issuer_id": "adnoc_murban",
+      "sector": "Energy",
+      "topic": "H126 $13.34bn Crude Assignment Cash Flow",
+      "source": "ADNOC Murban H126 RNS (27-Aug-26) & FY24 RNS",
+      "note": "Integrated exact IFRS cash flows ($13,336.7m H126 CFO, $30,114.5m FY24 CFO) and balance sheets ($3,583.8m cash vs $5,433.7m bonds/sukuk = $1,849.9m net debt at 30-Jun-26)."
     }
   ],
   "next_earnings_release": {
@@ -540,6 +584,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 30114.5,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -552,6 +609,13 @@
     "thesis": "ADNOC Murban RSC Ltd serves as ADNOC Group's primary international debt funding vehicle backed by contractual cash flows from ultra-low-cost onshore Murban crude volumes, rated Aa2/AA/AA Stable (Fitch affirmed Aug-26). Tightly aligned to Abu Dhabi sovereign risk; main watchpoint is incremental multi-billion supply and Fujairah bypass resilience. Structural recovery anchored by UAE energy asset perimeter and ADNOCM 4.75% May 2035 Sukuk ($1.5B, XS3044357047) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "H126 Reviewed LSE RNS Integration ($13.34bn CFO, $1.85bn Net Debt)",
+      "source": "ADNOC Murban H126 RNS (27-Aug-26) & FY24 RNS",
+      "status": "Current Living View",
+      "summary": "Integrated exact IFRS cash flows ($13,336.7m H126 CFO, $30,114.5m FY24 CFO) and balance sheets ($3,583.8m cash vs $5,433.7m bonds/sukuk = $1,849.9m net debt at 30-Jun-26)."
+    },
     {
       "date": "2026-11-28",
       "title": "Late-Nov 26 Group Ecosystem Update (AA Stable / Borouge Intl A-)",

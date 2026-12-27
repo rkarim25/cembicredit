@@ -1,10 +1,10 @@
 {
-  "generated_at": "26-Dec-26",
+  "generated_at": "27-Dec-26",
   "summary": {
-    "improving": 184,
-    "deteriorating": 92,
+    "improving": 189,
+    "deteriorating": 94,
     "watch": 40,
-    "total_flagged": 316
+    "total_flagged": 323
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-25)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1878,7 +1878,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 55,
@@ -2364,7 +2364,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -45,
@@ -4429,6 +4429,48 @@
         }
       ]
     },
+    "fcmb": {
+      "id": "fcmb",
+      "name": "FCMB Group Plc",
+      "ticker": "FCMB",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-8194-b453-c0a5c9345ea3",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -30,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 6.4,
+          "period": "9M26",
+          "source": "FCMB Group Plc Unaudited 9M 2026 Interim FS (NGX filing 23-Oct-26, NGN m)",
+          "explanation": "Reported 9M26 NPL ratio of 6.40% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.31,
+          "period": "9M26",
+          "source": "FCMB Group Plc Unaudited 9M 2026 Interim FS (NGX filing 23-Oct-26, NGN m)",
+          "explanation": "NPL ratio deteriorated by +1.31pp from 5.09% (2025A) to 6.40% (9M26)."
+        }
+      ]
+    },
     "ggu": {
       "id": "ggu",
       "name": "Georgia Global Utilities JSC (GWP)",
@@ -4606,6 +4648,48 @@
           "period": "LTM_2Q26",
           "source": "Cognitive Credit workbook cognitive-credit-aviasolutions-financials-07-Oct-2026.xlsx, sheet 'Rolling LTM' (€mm, Dec year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_2Q26 free cash flow was -EUR 164.2m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    "ihs": {
+      "id": "ihs",
+      "name": "IHS Towers",
+      "ticker": "IHS",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B+ / B2",
+      "spread_bp": 590,
+      "ytm": 10.25,
+      "price": 91.5,
+      "notion_id": "3df1d0ad68c6811bbee5fc02b3b044c7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 718.7,
+          "period": "2025A",
+          "source": "IHS Holding Ltd FY2025 Form 20-F / Q3-26 6-K (SEC EDGAR)",
+          "explanation": "Generated USD 718.7m of positive free cash flow in 2025A (53% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "IHS Towers slashed consolidated net leverage nearly in half to 1.8x at Q326 (from 3.3x a year earlier) using LatAm tower disposal proceeds while continuing-ops revenue surged 21.4% YoY to $490.5m ($282.7m adj EBITDA, 57.6% margin). Naira stability and MTN Nige"
         }
       ]
     },
@@ -5959,6 +6043,48 @@
         }
       ]
     },
+    "elbit_systems": {
+      "id": "elbit_systems",
+      "name": "Elbit Systems Ltd.",
+      "ticker": "ESLT",
+      "sector": "Industrials",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 552.8,
+          "period": "2025A",
+          "source": "Elbit Systems Ltd FY2025 Form 20-F XBRL & Q3-26 6-K Comparative BS (SEC EDGAR)",
+          "explanation": "Generated USD 552.8m of positive free cash flow in 2025A (63% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-02)",
+          "explanation": "Elbit Systems accelerated through 9M26 with $6.73bn revenue (Q3 +17.2% YoY to $2.25bn), surging CFO of $862.5m (+87% YoY), and $636m FCF. A record $33.0bn order backlog (~74% international, led by European rearmament) and ~$913m net cash position create a fort"
+        }
+      ]
+    },
     "eleving": {
       "id": "eleving",
       "name": "Eleving Group S.A.",
@@ -5970,7 +6096,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -6008,7 +6134,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Agency rating (B Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -6883,6 +7009,48 @@
         }
       ]
     },
+    "safaricom": {
+      "id": "safaricom",
+      "name": "Safaricom PLC",
+      "ticker": "SAFARICM",
+      "sector": "Telecom, Media & Tech",
+      "region": "Africa",
+      "country": "Kenya",
+      "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-814e-b730-fb255b782d8e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (KES M)",
+          "metric_value": 95407.8,
+          "period": "2026A",
+          "source": "Safaricom PLC FY2026 Audited Annual Report & Condensed Audited Results (FY ended 31-Mar-26, KES m)",
+          "explanation": "Generated KES 95,407.8m of positive free cash flow in 2026A (43% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H127",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Safaricom PLC dominates Kenya mobile (69.8% share) and fintech via M-PESA (46.3% of Kenyan service revenue) while narrowing Ethiopia startup losses. HY27 (ended 30-Sep-26) EBITDA surged 27.5% YoY to KES 129.2bn and FCF exceeded KES 51.6bn in six months, mainta"
+        }
+      ]
+    },
     "sampa": {
       "id": "sampa",
       "name": "Sampa Otomotiv Sanayi ve Ticaret A.S.",
@@ -7327,6 +7495,48 @@
         }
       ]
     },
+    "zim": {
+      "id": "zim",
+      "name": "ZIM Integrated Shipping Services Ltd.",
+      "ticker": "ZIM",
+      "sector": "Industrials",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-81ae-8fa8-ca53d4491c05",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 2081.8,
+          "period": "2025A",
+          "source": "ZIM FY2025 Form 20-F & 9M26 6-K Comparative Statements (USD m)",
+          "explanation": "Generated USD 2,081.8m of positive free cash flow in 2025A (90% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Israeli-listed global container liner ZIM delivered blowout Q3/9M26 profitability as Hormuz/Red Sea disruptions lifted Q3 freight rates +55% YoY to $2,480/TEU (Q3 Adj. EBITDA $1.33bn, 9M26 FCF $1.84bn). ZIM holds $3.43bn cash & bonds against just $82.1m financ"
+        }
+      ]
+    },
     "firstrand": {
       "id": "firstrand",
       "name": "FirstRand Bank",
@@ -7698,7 +7908,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 20,
@@ -7948,6 +8158,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/inte"
+        }
+      ]
+    },
+    "kosmos": {
+      "id": "kosmos",
+      "name": "Kosmos Energy",
+      "ticker": "KOS",
+      "sector": "Energy",
+      "region": "Africa",
+      "country": "Ghana",
+      "rating": "B- / B3",
+      "spread_bp": 610,
+      "ytm": 10.45,
+      "price": 89.5,
+      "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -158.0,
+          "period": "2025A",
+          "source": "Kosmos Energy Ltd FY2025 Form 10-K XBRL (SEC EDGAR)",
+          "explanation": "Reported 2025A free cash flow was -USD 158.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -8425,6 +8665,36 @@
         }
       ]
     },
+    "4ig": {
+      "id": "4ig",
+      "name": "4iG Plc",
+      "ticker": "4IG",
+      "sector": "Telecom, Media & Tech",
+      "region": "CEEMEA",
+      "country": "Hungary",
+      "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-81cf-83d1-f719781e8013",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (HUF M)",
+          "metric_value": 94635.0,
+          "period": "2025A",
+          "source": "4iG Plc Consolidated FY2025 Flash Report & Audited Consolidated FS (HUF m)",
+          "explanation": "Generated HUF 94,635.0m of positive free cash flow in 2025A (34% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
     "abb_az": {
       "id": "abb_az",
       "name": "International Bank of Azerbaijan (ABB)",
@@ -8542,6 +8812,36 @@
           "period": "2025A",
           "source": "ADNOC Distribution FY25 Audited Statements (ADX), read 27-Nov-26",
           "explanation": "Generated AED 2,721.3m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    "adnoc_murban": {
+      "id": "adnoc_murban",
+      "name": "ADNOC Murban",
+      "ticker": "ADNOCM",
+      "sector": "Energy",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8181-8bde-f5325dea8a99",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 30114.5,
+          "period": "2024A",
+          "source": "ADNOC Murban RSC Ltd Audited FY2024 Financial Statements (LSE RNS 20-Mar-25, EY, USD m)",
+          "explanation": "Generated USD 30,114.5m of positive free cash flow in 2024A, supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -10129,66 +10429,6 @@
         }
       ]
     },
-    "kosmos": {
-      "id": "kosmos",
-      "name": "Kosmos Energy",
-      "ticker": "KOS",
-      "sector": "Energy",
-      "region": "Africa",
-      "country": "Ghana",
-      "rating": "B- / B3",
-      "spread_bp": 610,
-      "ytm": 10.45,
-      "price": 89.5,
-      "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
-          "explanation": "Sharp credit turnaround in 2026: 9M26 EBITDAX nearly doubled YoY to ~$800m on rising production and lower opex, enabling Kosmos to slash net debt by >$500m YTD to $2.47bn (from $2.98bn at start of 2026), with management targeting <$2.4bn by YE26."
-        }
-      ]
-    },
-    "ihs": {
-      "id": "ihs",
-      "name": "IHS Towers",
-      "ticker": "IHS",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B+ / B2",
-      "spread_bp": 590,
-      "ytm": 10.25,
-      "price": 91.5,
-      "notion_id": "3df1d0ad68c6811bbee5fc02b3b044c7",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "IHS Towers slashed consolidated net leverage nearly in half to 1.8x at Q326 (from 3.3x a year earlier) using LatAm tower disposal proceeds while continuing-ops revenue surged 21.4% YoY to $490.5m ($282.7m adj EBITDA, 57.6% margin). Naira stability and MTN Nige"
-        }
-      ]
-    },
     "ittihad": {
       "id": "ittihad",
       "name": "Ittihad Investment",
@@ -11035,18 +11275,18 @@
         }
       ]
     },
-    "elbit_systems": {
-      "id": "elbit_systems",
-      "name": "Elbit Systems Ltd.",
-      "ticker": "ESLT",
-      "sector": "Industrials",
-      "region": "Middle East",
-      "country": "Israel",
-      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+    "eeec": {
+      "id": "eeec",
+      "name": "Eastern European Electric Company B.V. (Electrohold)",
+      "ticker": "EEECBV",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Bulgaria",
+      "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
+      "notion_id": "4431d0ad-68c6-8105-b9d4-c3f8d2ef06fe",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -11060,8 +11300,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
-          "explanation": "Elbit Systems accelerated through 9M26 with $6.73bn revenue (Q3 +17.2% YoY to $2.25bn), surging CFO of $862.5m (+87% YoY), and $636m FCF. A record $33.0bn order backlog (~74% international, led by European rearmament) and ~$913m net cash position create a fort"
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Electrohold (EEEC B.V.) operates the regulated electricity distribution grid and supply business for Sofia and Western Bulgaria. 9M26 EBITDA jumped +21.8% YoY to EUR 124.7m as Bulgaria's Jan-2026 Eurozone entry eliminated currency mismatch against its May-2030"
         }
       ]
     },
@@ -12205,6 +12445,36 @@
         }
       ]
     },
+    "tanger_med": {
+      "id": "tanger_med",
+      "name": "Tanger Med Port Authority (TMPA)",
+      "ticker": "TMPA",
+      "sector": "Infrastructure",
+      "region": "Africa",
+      "country": "Morocco",
+      "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-8198-bc80-ed23bce98ed7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Tanger Med Port Authority (TMPA) is the landlord and concession authority of Africa and the Mediterranean's #1 container hub (11.1m TEUs in 2025, 100% green power). Landlord terminal concessions generate >72% EBE margins, driving H126 EBE to MAD 1,830.5m and s"
+        }
+      ]
+    },
     "tbc": {
       "id": "tbc",
       "name": "TBC Bank Group Plc",
@@ -12566,7 +12836,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -12624,7 +12894,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -12846,7 +13116,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-8173-a113-c71c97ae5716",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 0,
@@ -13372,7 +13642,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13516,7 +13786,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-25)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13594,7 +13864,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -15128,7 +15398,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 55,
@@ -15614,7 +15884,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -45,
@@ -17680,6 +17950,48 @@
       ]
     },
     {
+      "id": "fcmb",
+      "name": "FCMB Group Plc",
+      "ticker": "FCMB",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-8194-b453-c0a5c9345ea3",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -30,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 6.4,
+          "period": "9M26",
+          "source": "FCMB Group Plc Unaudited 9M 2026 Interim FS (NGX filing 23-Oct-26, NGN m)",
+          "explanation": "Reported 9M26 NPL ratio of 6.40% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 1.31,
+          "period": "9M26",
+          "source": "FCMB Group Plc Unaudited 9M 2026 Interim FS (NGX filing 23-Oct-26, NGN m)",
+          "explanation": "NPL ratio deteriorated by +1.31pp from 5.09% (2025A) to 6.40% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "ggu",
       "name": "Georgia Global Utilities JSC (GWP)",
       "ticker": "GEOGLB",
@@ -17856,6 +18168,48 @@
           "period": "LTM_2Q26",
           "source": "Cognitive Credit workbook cognitive-credit-aviasolutions-financials-07-Oct-2026.xlsx, sheet 'Rolling LTM' (€mm, Dec year-end), ingested 2026-12-02",
           "explanation": "Reported LTM_2Q26 free cash flow was -EUR 164.2m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        }
+      ]
+    },
+    {
+      "id": "ihs",
+      "name": "IHS Towers",
+      "ticker": "IHS",
+      "sector": "Technology",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "B+ / B2",
+      "spread_bp": 590,
+      "ytm": 10.25,
+      "price": 91.5,
+      "notion_id": "3df1d0ad68c6811bbee5fc02b3b044c7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 718.7,
+          "period": "2025A",
+          "source": "IHS Holding Ltd FY2025 Form 20-F / Q3-26 6-K (SEC EDGAR)",
+          "explanation": "Generated USD 718.7m of positive free cash flow in 2025A (53% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-11-25)",
+          "explanation": "IHS Towers slashed consolidated net leverage nearly in half to 1.8x at Q326 (from 3.3x a year earlier) using LatAm tower disposal proceeds while continuing-ops revenue surged 21.4% YoY to $490.5m ($282.7m adj EBITDA, 57.6% margin). Naira stability and MTN Nige"
         }
       ]
     },
@@ -19210,6 +19564,48 @@
       ]
     },
     {
+      "id": "elbit_systems",
+      "name": "Elbit Systems Ltd.",
+      "ticker": "ESLT",
+      "sector": "Industrials",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 552.8,
+          "period": "2025A",
+          "source": "Elbit Systems Ltd FY2025 Form 20-F XBRL & Q3-26 6-K Comparative BS (SEC EDGAR)",
+          "explanation": "Generated USD 552.8m of positive free cash flow in 2025A (63% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-02)",
+          "explanation": "Elbit Systems accelerated through 9M26 with $6.73bn revenue (Q3 +17.2% YoY to $2.25bn), surging CFO of $862.5m (+87% YoY), and $636m FCF. A record $33.0bn order backlog (~74% international, led by European rearmament) and ~$913m net cash position create a fort"
+        }
+      ]
+    },
+    {
       "id": "eleving",
       "name": "Eleving Group S.A.",
       "ticker": "ELEV",
@@ -19220,7 +19616,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -25,
@@ -19258,7 +19654,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Agency rating (B Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -20134,6 +20530,48 @@
       ]
     },
     {
+      "id": "safaricom",
+      "name": "Safaricom PLC",
+      "ticker": "SAFARICM",
+      "sector": "Telecom, Media & Tech",
+      "region": "Africa",
+      "country": "Kenya",
+      "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-814e-b730-fb255b782d8e",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (KES M)",
+          "metric_value": 95407.8,
+          "period": "2026A",
+          "source": "Safaricom PLC FY2026 Audited Annual Report & Condensed Audited Results (FY ended 31-Mar-26, KES m)",
+          "explanation": "Generated KES 95,407.8m of positive free cash flow in 2026A (43% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H127",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Safaricom PLC dominates Kenya mobile (69.8% share) and fintech via M-PESA (46.3% of Kenyan service revenue) while narrowing Ethiopia startup losses. HY27 (ended 30-Sep-26) EBITDA surged 27.5% YoY to KES 129.2bn and FCF exceeded KES 51.6bn in six months, mainta"
+        }
+      ]
+    },
+    {
       "id": "sampa",
       "name": "Sampa Otomotiv Sanayi ve Ticaret A.S.",
       "ticker": "SAMPA",
@@ -20578,6 +21016,48 @@
       ]
     },
     {
+      "id": "zim",
+      "name": "ZIM Integrated Shipping Services Ltd.",
+      "ticker": "ZIM",
+      "sector": "Industrials",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-81ae-8fa8-ca53d4491c05",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 2081.8,
+          "period": "2025A",
+          "source": "ZIM FY2025 Form 20-F & 9M26 6-K Comparative Statements (USD m)",
+          "explanation": "Generated USD 2,081.8m of positive free cash flow in 2025A (90% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Israeli-listed global container liner ZIM delivered blowout Q3/9M26 profitability as Hormuz/Red Sea disruptions lifted Q3 freight rates +55% YoY to $2,480/TEU (Q3 Adj. EBITDA $1.33bn, 9M26 FCF $1.84bn). ZIM holds $3.43bn cash & bonds against just $82.1m financ"
+        }
+      ]
+    },
+    {
       "id": "firstrand",
       "name": "FirstRand Bank",
       "ticker": "FIRSTR",
@@ -20948,7 +21428,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 20,
@@ -21198,6 +21678,36 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-11-29)",
           "explanation": "QNB Bank A.Ş. (99.88% owned by Qatar National Bank, rated Aa2/A+) is a top-tier Turkish private bank with TRY 2.38trn assets, 30.2% RoAE, and TRY 43.7bn 9M26 net profit. Strong institutional support from QNB Group and 15.4% BRSA CAR mitigate Turkish macro/inte"
+        }
+      ]
+    },
+    {
+      "id": "kosmos",
+      "name": "Kosmos Energy",
+      "ticker": "KOS",
+      "sector": "Energy",
+      "region": "Africa",
+      "country": "Ghana",
+      "rating": "B- / B3",
+      "spread_bp": 610,
+      "ytm": 10.45,
+      "price": 89.5,
+      "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -158.0,
+          "period": "2025A",
+          "source": "Kosmos Energy Ltd FY2025 Form 10-K XBRL (SEC EDGAR)",
+          "explanation": "Reported 2025A free cash flow was -USD 158.0m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -21676,6 +22186,36 @@
       ]
     },
     {
+      "id": "4ig",
+      "name": "4iG Plc",
+      "ticker": "4IG",
+      "sector": "Telecom, Media & Tech",
+      "region": "CEEMEA",
+      "country": "Hungary",
+      "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-81cf-83d1-f719781e8013",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (HUF M)",
+          "metric_value": 94635.0,
+          "period": "2025A",
+          "source": "4iG Plc Consolidated FY2025 Flash Report & Audited Consolidated FS (HUF m)",
+          "explanation": "Generated HUF 94,635.0m of positive free cash flow in 2025A (34% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
       "id": "abb_az",
       "name": "International Bank of Azerbaijan (ABB)",
       "ticker": "ABB",
@@ -21792,6 +22332,36 @@
           "period": "2025A",
           "source": "ADNOC Distribution FY25 Audited Statements (ADX), read 27-Nov-26",
           "explanation": "Generated AED 2,721.3m of positive free cash flow in 2025A (64% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
+      "id": "adnoc_murban",
+      "name": "ADNOC Murban",
+      "ticker": "ADNOCM",
+      "sector": "Energy",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-8181-8bde-f5325dea8a99",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 30114.5,
+          "period": "2024A",
+          "source": "ADNOC Murban RSC Ltd Audited FY2024 Financial Statements (LSE RNS 20-Mar-25, EY, USD m)",
+          "explanation": "Generated USD 30,114.5m of positive free cash flow in 2024A, supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -23380,66 +23950,6 @@
       ]
     },
     {
-      "id": "kosmos",
-      "name": "Kosmos Energy",
-      "ticker": "KOS",
-      "sector": "Energy",
-      "region": "Africa",
-      "country": "Ghana",
-      "rating": "B- / B3",
-      "spread_bp": 610,
-      "ytm": 10.45,
-      "price": 89.5,
-      "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-30)",
-          "explanation": "Sharp credit turnaround in 2026: 9M26 EBITDAX nearly doubled YoY to ~$800m on rising production and lower opex, enabling Kosmos to slash net debt by >$500m YTD to $2.47bn (from $2.98bn at start of 2026), with management targeting <$2.4bn by YE26."
-        }
-      ]
-    },
-    {
-      "id": "ihs",
-      "name": "IHS Towers",
-      "ticker": "IHS",
-      "sector": "Technology",
-      "region": "Africa",
-      "country": "Nigeria",
-      "rating": "B+ / B2",
-      "spread_bp": 590,
-      "ytm": 10.25,
-      "price": 91.5,
-      "notion_id": "3df1d0ad68c6811bbee5fc02b3b044c7",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-11-25)",
-          "explanation": "IHS Towers slashed consolidated net leverage nearly in half to 1.8x at Q326 (from 3.3x a year earlier) using LatAm tower disposal proceeds while continuing-ops revenue surged 21.4% YoY to $490.5m ($282.7m adj EBITDA, 57.6% margin). Naira stability and MTN Nige"
-        }
-      ]
-    },
-    {
       "id": "ittihad",
       "name": "Ittihad Investment",
       "ticker": "ITTIHAD",
@@ -24286,17 +24796,17 @@
       ]
     },
     {
-      "id": "elbit_systems",
-      "name": "Elbit Systems Ltd.",
-      "ticker": "ESLT",
-      "sector": "Industrials",
-      "region": "Middle East",
-      "country": "Israel",
-      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+      "id": "eeec",
+      "name": "Eastern European Electric Company B.V. (Electrohold)",
+      "ticker": "EEECBV",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Bulgaria",
+      "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
+      "notion_id": "4431d0ad-68c6-8105-b9d4-c3f8d2ef06fe",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 10,
@@ -24310,8 +24820,8 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
-          "explanation": "Elbit Systems accelerated through 9M26 with $6.73bn revenue (Q3 +17.2% YoY to $2.25bn), surging CFO of $862.5m (+87% YoY), and $636m FCF. A record $33.0bn order backlog (~74% international, led by European rearmament) and ~$913m net cash position create a fort"
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Electrohold (EEEC B.V.) operates the regulated electricity distribution grid and supply business for Sofia and Western Bulgaria. 9M26 EBITDA jumped +21.8% YoY to EUR 124.7m as Bulgaria's Jan-2026 Eurozone entry eliminated currency mismatch against its May-2030"
         }
       ]
     },
@@ -25456,6 +25966,36 @@
       ]
     },
     {
+      "id": "tanger_med",
+      "name": "Tanger Med Port Authority (TMPA)",
+      "ticker": "TMPA",
+      "sector": "Infrastructure",
+      "region": "Africa",
+      "country": "Morocco",
+      "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4431d0ad-68c6-8198-bc80-ed23bce98ed7",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 10,
+      "flags": [
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-27)",
+          "explanation": "Tanger Med Port Authority (TMPA) is the landlord and concession authority of Africa and the Mediterranean's #1 container hub (11.1m TEUs in 2025, 100% green power). Landlord terminal concessions generate >72% EBE margins, driving H126 EBE to MAD 1,830.5m and s"
+        }
+      ]
+    },
+    {
       "id": "tbc",
       "name": "TBC Bank Group Plc",
       "ticker": "TBCG",
@@ -25816,7 +26356,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-27)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -25874,7 +26414,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 5,
@@ -26096,7 +26636,7 @@
       "spread_bp": null,
       "ytm": null,
       "price": null,
-      "notion_id": null,
+      "notion_id": "4421d0ad-68c6-8173-a113-c71c97ae5716",
       "direction": "watch",
       "recommendation": "Hold / Watch",
       "score": 0,

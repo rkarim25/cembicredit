@@ -16,7 +16,7 @@
     "model_file": "Kosmos_Energy_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6819e9cbaff7593216ed5",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Kosmos_Energy_Credit_Model.xlsx",
-    "last_updated": "2026-12-16",
+    "last_updated": "2026-12-27",
     "cognitive_credit_id": "kosmos",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/kosmos/description",
     "model_type": "corp",
@@ -39,7 +39,9 @@
       },
       "cfo": 678.2,
       "tax_expense": 281.0,
-      "net_profit": 189.9
+      "net_profit": 189.9,
+      "cash_interest": 194.8,
+      "fcf": 103.2
     },
     {
       "period": "2025A",
@@ -58,7 +60,8 @@
       "gross_debt": 3052.8,
       "cash_interest": 223.5,
       "da": 564.7,
-      "net_profit": -699.8
+      "net_profit": -699.8,
+      "fcf": -158.0
     },
     {
       "period": "9M26",
@@ -1357,6 +1360,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "B- / B3",
+      "price": 89.5,
+      "ytm": 10.45,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 103.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1525,6 +1541,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "2024A/2025A SEC 10-K XBRL Cash Interest & FCF Enrichment",
+      "source": "Kosmos Energy FY25 Form 10-K XBRL (CIK 0001509991)",
+      "status": "Current Living View",
+      "summary": "Added exact 2024A cash interest ($194.8m) & FCF ($103.2m = $678.2m CFO - $575.0m Capex) and 2025A FCF (-$158.0m = $134.0m CFO - $292.0m Capex)."
+    },
     {
       "date": "2026-11-30",
       "title": "Q326 Results Reconciliation: $410m Rev, $35m Adj. NI & >$500m YTD Net Debt Cut",

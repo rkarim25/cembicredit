@@ -16,7 +16,7 @@
     "model_file": "Ormat_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ormat_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "SEC EDGAR Form 10-K (FY24/FY25 XBRL CIK0001296445) & Form 10-Q Q3/9M 2026 (ora-20260930.htm, 05-Nov-26)",
@@ -211,7 +211,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-27",
     "verdict": {
       "stance": "Neutral / High-Capex Geothermal & Storage Compounder (BB Equivalent, Unrated)",
       "target_price": null,
@@ -237,13 +237,19 @@
     },
     "recent_drivers": [
       "05-Nov-26 Form 10-Q (9M26): Revenue $937.8m (+31.4% YoY), GP $266.4m, EBIT $159.7m, Calc EBITDA $398.1m, CFO $228.9m, Capex $424.5m, unrestricted cash $348.0m, gross debt $3,086.1m.",
-      "Mar-2026 & Q3 Refinancing: Issued $825m 1.50% Ser A & $175m 0.00% Ser B Convertibles due Mar-2031; prepaid $310.9m 2027 converts; issued Jun-26 $75m 6.14% PGIM geothermal project notes due 2036."
+      "Mar-2026 & Q3 Refinancing: Issued $825m 1.50% Ser A & $175m 0.00% Ser B Convertibles due Mar-2031; prepaid $310.9m 2027 converts; issued Jun-26 $75m 6.14% PGIM geothermal project notes due 2036.",
+      "Energy Storage & Geothermal PPA Backlog Expansion: New US/global storage capacities and long-term Puna/Nevada/Olkaria geothermal PPAs underwrite predictable recurring cash flows."
     ],
     "catalysts": [
       {
         "date": "2027-02-26",
         "event": "FY2026 Form 10-K & 2027 Capex / Storage EBITDA Guidance",
         "impact": "Confirms full-year 2026 tax-equity proceeds, net leverage trajectory, and refinancing plan for remaining $361m 2027 convertibles."
+      },
+      {
+        "date": "2027",
+        "event": "US Tax-Equity ITC Monetisation & Project Debt Drawdowns",
+        "impact": "Recycles project development capital and protects consolidated corporate liquidity."
       }
     ],
     "management_questions": [
@@ -270,9 +276,18 @@
   "next_earnings_release": {
     "expected_date": "2027-02-26",
     "period": "FY 2026 Form 10-K",
-    "source": "SEC Filing Cycle"
+    "source": "SEC Filing Cycle",
+    "scheduled_date": "2027-02-26",
+    "confirmation_status": "Estimated"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-27",
+      "title": "Credit View Depth Update (2026-12-27)",
+      "source": "Existing Primary Coverage & Filing Review",
+      "status": "Current Living View",
+      "summary": "Expanded catalysts/drivers to institutional standard; scheduled next reporting date 2027-02-26."
+    },
     {
       "date": "2026-12-26",
       "title": "Initial Coverage: Ormat Technologies, Inc. (SEC 10-K FY24/FY25 & 10-Q 9M26)",
@@ -286,6 +301,19 @@
       "date": "2026-12-26",
       "period_name": "2026-12-26",
       "timestamp": "2026-12-26T05:22:51.018477",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.18,
+      "ebitda": 435.4,
+      "fcf": -76.8,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-27",
+      "period_name": "2026-12-27",
+      "timestamp": "2026-12-27T05:19:23.596041",
       "rating": "Unrated",
       "price": null,
       "ytm": null,
