@@ -11,12 +11,12 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | CPI y/y | 5.6 % | Sep-26 | INS Consumer Price Index release |
 | Policy rate | 7 % | Oct-26 | Banque Centrale de Tunisie, Executive Board meeting |
 | Real policy rate | 1.4 % | derived |  |
-| Gross reserves | 8.82 USD bn | 2026-10 | IMF International Liquidity |
-| Reserves, 12m change | -2.8 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Gross reserves | 8.23 USD bn | 2026-11 | IMF International Liquidity |
+| Reserves, 12m change | -9.5 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Import cover | 3 months | 06-Oct-26 | Banque Centrale de Tunisie (92 days of imports, converted to |
 | Current account, last 4Q | -1.33 USD bn | 2025-Q1 to 2025-Q4 | IMF BOP |
 | Current account | -4.2 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 2.03 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 2.01 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 82 % GDP | 2026E | Ministry of Finance Tunisia, budget implementation report |
 | Fiscal balance | -5.2 % GDP | 2026E | Ministry of Finance Tunisia, budget implementation report (d |

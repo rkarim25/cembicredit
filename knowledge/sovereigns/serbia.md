@@ -11,8 +11,8 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | CPI y/y | 2.2 % | Aug-26 | Statistical Office of the Republic of Serbia |
 | Policy rate | 5.75 % | Sep-26 | National Bank of Serbia, Executive Board decision |
 | Real policy rate | 3.55 % | derived |  |
-| Gross reserves | 32.63 USD bn | 2026-10 | IMF International Liquidity |
-| Reserves, 12m change | -4 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Gross reserves | 29.89 USD bn | 2026-11 | IMF International Liquidity |
+| Reserves, 12m change | -12.2 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 26.91 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 6.2 months | Aug-26 | National Bank of Serbia (goods and services imports) |
 | Current account, last 4Q | -4.15 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |

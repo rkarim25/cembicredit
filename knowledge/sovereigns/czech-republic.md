@@ -23,8 +23,8 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Fiscal balance | -2.3 % GDP | 2026E | IMF WEO |
 | Real GDP growth | 2.2 % | 2026E | IMF WEO |
 | Nominal GDP | 432.6 USD bn | 2026E | IMF WEO |
-| Bank NPL ratio | 1.01 % | 2026-Q2 | IMF FSI |
-| Bank capital ratio | 20.97 % | 2026-Q2 | IMF FSI |
+| Bank NPL ratio | 0.97 % | 2026-Q3 | IMF FSI |
+| Bank capital ratio | 21.23 % | 2026-Q3 | IMF FSI |
 
 Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_reserves_usd_bn, gross_reserves_usd_bn, official_reserve_assets_usd_bn, policy_rate_imf_pct, policy_rate_pct, predetermined_drains_usd_bn, reer_broad_real, reer_imf_2010, reserves_ex_gold_usd_bn, reserves_net_of_drains_usd_bn.
 

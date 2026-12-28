@@ -8,9 +8,9 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 5.54 % | 2026-09 | IMF CPI database |
+| CPI y/y | 6.17 % | 2026-11 | IMF CPI database |
 | Policy rate | 5.25 % | 2026-09 | BIS |
-| Real policy rate | -0.29 % | derived |  |
+| Real policy rate | -0.92 % | derived |  |
 | Gross reserves | 713.97 USD bn | 2026-10 | IMF International Liquidity |
 | Reserves, 12m change | 3.5 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 668.77 USD bn | 2026-10 | IMF reserve template |

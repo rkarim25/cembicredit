@@ -16,7 +16,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Import cover | 4.2 months | Sep-26 | Bank of Zambia (stated as 'over 4.2 months') |
 | Current account, last 4Q | -0.9 USD bn | 2025-Q2 to 2026-Q1 | IMF BOP |
 | Current account | 0.9 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 1.72 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 1.71 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | 6.9 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 91 % GDP | Jun-26 | Ministry of Finance and National Planning |
 | Fiscal balance | -4.9 % GDP | 2026E | IMF WEO |

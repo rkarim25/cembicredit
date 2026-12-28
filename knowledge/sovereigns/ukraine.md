@@ -17,7 +17,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Import cover | 4.9 months | 01-Dec-26 | NBU via Open4Business, 07-Dec-26 |
 | Current account, last 4Q | -24.81 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -18.9 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | -0.14 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | -0.02 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 114.2 % GDP | 2026E | IMF via Arab News/Reuters and Interfax |
 | Fiscal balance | -14.9 % GDP | 2027 budget | 2027 state budget via Ukrainska Pravda |

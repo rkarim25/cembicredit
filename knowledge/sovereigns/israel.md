@@ -12,7 +12,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 3.25 % | 2026-11 | BIS |
 | Real policy rate | 1.71 % | derived |  |
 | Gross reserves | 241.63 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | 2.5 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Reserves, 12m change | 1.4 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 226.6 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 14.36 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 4.53 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |

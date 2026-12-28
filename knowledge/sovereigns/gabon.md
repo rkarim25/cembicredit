@@ -13,7 +13,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Reserves, 12m change | -51.4 % | derived | gross reserves incl. gold, 2023-11 to 2024-12 (IMF Internati |
 | Import cover | 4.25 months | 2015 | World Bank WDI |
 | Current account | -4.3 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | -0.76 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | -0.78 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | 5.4 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 70 % GDP | latest (approximate) | Fitch Ratings Sovereign Rating Action on Gabon |
 | Fiscal balance | -10 % GDP | 2026E | IMF WEO |

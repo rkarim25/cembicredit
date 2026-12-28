@@ -17,7 +17,7 @@
     "size_usd_bn": 2.0,
     "approved": "2026-12-21",
     "next_review": "Q2 2027 (First ECF Review & Official/Commercial Restructuring Benchmarks)",
-    "risk_of_debt_distress": "Unsustainable (In Debt Distress — G20 Common Framework, IMF/WB DSA 22-Dec-26)",
+    "risk_of_debt_distress": "Unsustainable (In Debt Distress \u2014 G20 Common Framework, IMF/WB DSA 22-Dec-26)",
     "source": "IMF Press Release / Joint IMF-WB DSA (21-22 Dec-26)",
     "asof": "22-Dec-26"
   },
@@ -87,7 +87,7 @@
     "eurobonds_outstanding_usd_bn": {
       "value": 3.2,
       "period": "Sep-26",
-      "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+      "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
       "asof": "Sep-26"
     }
   },
@@ -546,14 +546,14 @@
     "debt_service_pct_exports": "World Bank WDI (API)",
     "fdi_net_pct_gdp": "World Bank WDI (API)",
     "exports_pct_gdp": "World Bank WDI (API)",
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "ppg_external_debt_usd_bn": "World Bank WDI (API)",
     "ppg_debt_service_usd_bn": "World Bank WDI (API)",
     "short_term_external_debt_usd_bn": "World Bank WDI (API)",
@@ -1004,13 +1004,13 @@
         "cpi_latest_yoy_pct": {
           "value": 1.2,
           "period": "Aug-26",
-          "source": "ANSD, Bulletin Mensuel des Prix à la Consommation Août 2026",
+          "source": "ANSD, Bulletin Mensuel des Prix \u00e0 la Consommation Ao\u00fbt 2026",
           "asof": "Aug-26"
         },
         "policy_rate_pct": {
           "value": 3.0,
           "period": "09-Sep-26",
-          "source": "BCEAO Monetary Policy Committee communiqué",
+          "source": "BCEAO Monetary Policy Committee communiqu\u00e9",
           "asof": "09-Sep-26"
         },
         "gov_debt_pct_gdp": {
@@ -1063,7 +1063,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1135,7 +1135,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1209,7 +1209,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1283,7 +1283,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1357,7 +1357,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1431,7 +1431,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },
@@ -1505,7 +1505,7 @@
         "eurobonds_outstanding_usd_bn": {
           "value": 3.2,
           "period": "Sep-26",
-          "source": "Ministry of Finance, Stratégie de Dette à Moyen Terme et Exécution Budgétaire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
+          "source": "Ministry of Finance, Strat\u00e9gie de Dette \u00e0 Moyen Terme et Ex\u00e9cution Budg\u00e9taire 2026 (approx. USD equivalent of EUR 500M 2028, USD 500M 2031, USD 1.1B 2033, EUR 1.0B 2037, USD 1.0B 2048)",
           "asof": "Sep-26"
         }
       },

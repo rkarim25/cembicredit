@@ -15,7 +15,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Reserves, 12m change | -26 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 67.92 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 5.13 months | 2025 | World Bank WDI |
-| Current account, last 4Q | -39.15 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
+| Current account, last 4Q | -39.03 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
 | Current account | -2.7 % GDP | 2026 projection (range -2.6 to -2.8, midpoint) | TCMB, Jul-26 |
 | REER z-score (10y) | 0.55 sd | derived | latest 2026-11 vs trailing 120-month mean (BIS real broad EE |
 | Terms of trade, 12m change | -0.6 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |

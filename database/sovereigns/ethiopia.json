@@ -73,20 +73,20 @@
     "eurobonds_outstanding_usd_bn": {
       "value": 0.898,
       "period": "18-Dec-26 ($897.54m final new 6.15% amortising notes due 15-Jul-29 post-98.46% exchange; $880m base haircut equiv.)",
-      "source": "Ethiopia MoFED / Capital Ethiopia / Fitch (18–23 Dec-26)",
+      "source": "Ethiopia MoFED / Capital Ethiopia / Fitch (18\u201323 Dec-26)",
       "asof": "23-Dec-26"
     },
     "next_eurobond_maturity": {
       "value": "15-Jul-29",
-      "note": "15-Jul-29, $897.54m final settled new 6.15% amortising notes (98.46% / $984.58m participation; settled 18-Dec-26 per MoFED 22–23 Dec announcement).",
-      "source": "Ethiopia MoFED (22–23 Dec-26)",
+      "note": "15-Jul-29, $897.54m final settled new 6.15% amortising notes (98.46% / $984.58m participation; settled 18-Dec-26 per MoFED 22\u201323 Dec announcement).",
+      "source": "Ethiopia MoFED (22\u201323 Dec-26)",
       "asof": "23-Dec-26"
     },
     "current_account_4q_usd_bn": {
       "value": -3.79,
       "period": "2024-Q1 to 2024-Q4",
       "source": "IMF BOP",
-      "asof": "21-Dec-26",
+      "asof": "28-Dec-26",
       "definition": "Current account balance, sum of the last four reported quarters, USD bn (auto-filled)"
     }
   },
@@ -640,14 +640,14 @@
     "exports_pct_gdp": "World Bank WDI (API)",
     "import_cover_months": "World Bank WDI (API)",
     "short_term_debt_pct_reserves": "World Bank WDI (API)",
-    "real_gdp_growth_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_avg_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "cpi_eop_pct": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "current_account_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gov_debt_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
-    "gdp_per_capita_usd": "IMF WEO (vintage as served 21-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "real_gdp_growth_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_avg_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "cpi_eop_pct": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "current_account_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gov_debt_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "fiscal_balance_pct_gdp": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "nominal_gdp_usd_bn": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
+    "gdp_per_capita_usd": "IMF WEO (vintage as served 28-Dec-26), DataMapper; values after the WEO's last actual year are IMF projections",
     "ppg_external_debt_usd_bn": "World Bank WDI (API)",
     "ppg_debt_service_usd_bn": "World Bank WDI (API)",
     "short_term_external_debt_usd_bn": "World Bank WDI (API)",
@@ -2157,7 +2157,7 @@
   },
   "politics": {
     "next_election": null,
-    "note": "24–25 Dec 26 Sudan Border Flare-Up: RSF issued statement on Ethiopian border security amid heavy fighting in eastern Sudan's Gedaref state; Gallabat–Metemma border crossing closed, elevating regional spillover & cross-border trade/FX risks alongside post-21-Dec-26 IMF ECF/RSF staff agreement ($804m combined Jan-27 Board target).",
+    "note": "24\u201325 Dec 26 Sudan Border Flare-Up: RSF issued statement on Ethiopian border security amid heavy fighting in eastern Sudan's Gedaref state; Gallabat\u2013Metemma border crossing closed, elevating regional spillover & cross-border trade/FX risks alongside post-21-Dec-26 IMF ECF/RSF staff agreement ($804m combined Jan-27 Board target).",
     "source": "Sudan Tribune / Reuters / IMF (21-25 Dec 26)",
     "asof": "25-Dec-26"
   },

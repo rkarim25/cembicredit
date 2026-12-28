@@ -11,8 +11,8 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | CPI y/y | 1.97 % | 2026-10 | IMF CPI database |
 | Policy rate | 5.5 % | 2026-11 | BIS |
 | Real policy rate | 3.53 % | derived |  |
-| Gross reserves | 55.57 USD bn | 2026-10 | IMF International Liquidity |
-| Reserves, 12m change | 24.7 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
+| Gross reserves | 66.88 USD bn | 2026-11 | IMF International Liquidity |
+| Reserves, 12m change | 15.3 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 60.39 USD bn | 2026-10 | IMF reserve template |
 | Import cover | 3.5 months | 2025 | World Bank WDI |
 | Current account, last 4Q | 2.37 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |

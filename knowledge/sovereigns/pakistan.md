@@ -14,7 +14,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Import cover | 3.75 months | 2025 | World Bank WDI |
 | Current account, last 4Q | -0.51 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
 | Current account | -0.4 % GDP | 2026E | IMF WEO |
-| REER z-score (10y) | 1.02 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 1.11 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -0.7 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 70.1 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.2 % GDP | 2026E | IMF WEO |

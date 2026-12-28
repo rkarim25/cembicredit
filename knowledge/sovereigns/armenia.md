@@ -17,7 +17,7 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Import cover | 5 months | Sep-26 | Central Bank of Armenia (reported as more than 5 months) |
 | Current account, last 4Q | -2.74 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | -9.8 % GDP | Q2-26 | Armstat, Balance of Payments Q2 2026 |
-| REER z-score (10y) | 1.42 sd | derived | latest 2026-10 vs trailing 120-month mean (IMF CPI-based REE |
+| REER z-score (10y) | 1.37 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | -1.1 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
 | Government debt | 50.6 % GDP | 2026E | IMF WEO |
 | Fiscal balance | -3.4 % GDP | 2026 (tracking) | Ministry of Finance, State Budget Execution |

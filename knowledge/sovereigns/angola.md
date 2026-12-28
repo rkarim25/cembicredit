@@ -12,8 +12,8 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 | Policy rate | 14.75 % | Sep-26 | BNA, Comité de Política Monetária communiqué |
 | Real policy rate | 5.97 % | derived |  |
 | Gross reserves | 15.82 USD bn | Aug-26 | IMF International Liquidity |
-| Reserves, 12m change | -5.2 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Reserves net of 1y drains | 2.51 USD bn | 2026-10 | IMF reserve template |
+| Reserves, 12m change | -2.4 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
+| Reserves net of 1y drains | 2.03 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 6.8 months | Q2-26 | BNA (reserves reported at $14.9B; definition not reconciled  |
 | Current account, last 4Q | 3.39 USD bn | 2025-Q4 to 2026-Q3 | IMF BOP |
 | Current account | 2.2 % GDP | 2026E | IMF/BNA |

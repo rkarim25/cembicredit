@@ -8,9 +8,9 @@ _Auto data snapshot, 28-Dec-26: latest sourced values from the data record; the 
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 0.5 % | 2026-09 | IMF CPI database |
+| CPI y/y | 2.95 % | 2026-11 | IMF CPI database |
 | Policy rate | 2.25 % | Sep-26 | Bank Al-Maghrib |
-| Real policy rate | 1.75 % | derived |  |
+| Real policy rate | -0.7 % | derived |  |
 | Gross reserves | 55.65 USD bn | 2026E | Bank Al-Maghrib |
 | Reserves, 12m change | 12.8 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
 | Reserves net of 1y drains | 51.06 USD bn | 2026-08 | IMF reserve template |
