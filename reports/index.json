@@ -1,5 +1,14 @@
 [
   {
+    "topic": "Turkey",
+    "slug": "turkey",
+    "updated": "28-Dec-26",
+    "status": "Draft",
+    "open_items": 8,
+    "run": "2026-12-28_0504_turkey",
+    "path": "reports/turkey.md"
+  },
+  {
     "topic": "Egypt sovereign credit",
     "slug": "egypt-sovereign-credit",
     "updated": "25-Dec-26",
@@ -565,14 +574,5 @@
     "open_items": 10,
     "run": "2026-11-03_1200_metinvest-barclays-report-and-model",
     "path": "reports/metinvest-barclays-report-and-model.md"
-  },
-  {
-    "topic": "Turkey",
-    "slug": "turkey",
-    "updated": "02-Nov-26",
-    "status": "Draft",
-    "open_items": 11,
-    "run": "2026-11-02_1000_turkey",
-    "path": "reports/turkey.md"
   }
 ]

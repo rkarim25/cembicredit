@@ -16,7 +16,7 @@
     "model_file": "Limak_Port_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6814ab652d1e6a4fb5446",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Limak_Port_Credit_Model.xlsx",
-    "last_updated": "2026-12-22",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "fcf_2024a": null,
     "net_leverage_2024a": null,
@@ -1165,6 +1165,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+      "price": 98.5,
+      "ytm": 7.85,
+      "spread_bp": 345,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
@@ -1229,6 +1242,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "limak-20261228",
+      "date": "28-Dec-26",
+      "title": "Fitch B- Negative Context & $105m Cumulative Insurance Proceeds",
+      "source": "Fitch Ratings (2025-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Fitch maintains B- Negative on $370m Jul-2036 senior secured notes; cumulative earthquake insurance proceeds >$105m cushion liquidity ($45-95m+) against Red Sea/Middle East shipping headwinds."
+    },
     {
       "date": "2026-12-22",
       "title": "22-Dec-26 Hygiene Cleanup \u2014 Purged Legacy Unverified RCF/Consensus Templates",

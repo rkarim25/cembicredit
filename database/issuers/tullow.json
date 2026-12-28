@@ -16,7 +16,7 @@
     "model_file": "Tullow_Oil_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681c2ad7ddb4ae404fb62",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tullow_Oil_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-28",
     "cognitive_credit_id": "tullowoil",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/tullowoil/description",
     "model_type": "corp",
@@ -1755,6 +1755,19 @@
       "ebitda": 1008.1,
       "fcf": 141.8,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC+ / Caa2 (Post-Restructuring)",
+      "price": 97.0,
+      "ytm": 16.5,
+      "spread_bp": 1180,
+      "net_leverage": 1.41,
+      "ebitda": 1008.1,
+      "fcf": 141.8,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -2003,6 +2016,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "tullow-20261228",
+      "date": "28-Dec-26",
+      "title": "$56m Late-Dec Pro-Rata Senior Secured Partial Redemption",
+      "source": "ADVFN / Tullow RNS (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Executing $56m pro-rata partial redemption of senior secured notes in late Dec-26 using cash on balance sheet."
+    },
     {
       "date": "2026-12-26",
       "title": "10\u201311 Dec 26: >=66.67% Bondholder Consent, 30-Apr-27 Extension & $56.0m Cash Redemption",

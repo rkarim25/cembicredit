@@ -1,10 +1,10 @@
 {
-  "generated_at": "27-Dec-26",
+  "generated_at": "28-Dec-26",
   "summary": {
     "improving": 189,
-    "deteriorating": 94,
-    "watch": 40,
-    "total_flagged": 323
+    "deteriorating": 98,
+    "watch": 42,
+    "total_flagged": 329
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1442,7 +1442,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1522,84 +1522,6 @@
           "period": "2025A",
           "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS (KZT m)",
           "explanation": "EBITDA margin expanded by +3.7pp from 24.0% (2024A) to 27.7% (2025A), improving unit profitability and cash conversion."
-        }
-      ]
-    },
-    "bank_centercredit": {
-      "id": "bank_centercredit",
-      "name": "Bank CenterCredit JSC",
-      "ticker": "CCBN",
-      "sector": "Banks",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 60,
-      "flags": [
-        {
-          "code": "bank_capital_fortress",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Fortress Bank Capital Cushion",
-          "metric_label": "CET1 Ratio (%)",
-          "metric_value": 17.6,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "Strong 2025A cet1 ratio (%) of 17.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-12)",
-          "explanation": "Agency rating (BB+ Positive (S&P) / Baa3 Stable (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        },
-        {
-          "code": "bank_capital_trend_yoy",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Improving CET1 Capital Ratio Trend",
-          "metric_label": "CET1 Ratio YoY Change (pp)",
-          "metric_value": 1.0,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "CET1 ratio strengthened by +1.00pp from 16.60% (2024A) to 17.60% (2025A)."
-        },
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 31.6,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "Return on equity of 31.6% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Bank CenterCredit holds Moody's investment-grade 'Baa3' Stable and S&P 'BB+' Positive ratings following full repayment of legacy state support and surging profitability (FY25 PAT +32.6% to KZT 268.3bn, ROE 31.61%). 9M26 NII grew +17.4% YoY to KZT 271.1bn, posi"
         }
       ]
     },
@@ -2353,6 +2275,48 @@
         }
       ]
     },
+    "nostrum": {
+      "id": "nostrum",
+      "name": "Nostrum Oil & Gas PLC",
+      "ticker": "NOG",
+      "sector": "Energy",
+      "region": "CEEMEA",
+      "country": "Kazakhstan",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81b5-b4be-d6b7d7d2343e",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -45,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -9.4,
+          "period": "2025A",
+          "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (RPGCC LLP, signed 28-Apr-26, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 9.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Distressed Hold",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-28)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wind-Down Residual) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
     "ormat": {
       "id": "ormat",
       "name": "Ormat Technologies, Inc.",
@@ -3085,6 +3049,36 @@
         }
       ]
     },
+    "interpipe": {
+      "id": "interpipe",
+      "name": "Interpipe Holdings PLC",
+      "ticker": "INRP",
+      "sector": "Metals & Mining",
+      "region": "CEEMEA",
+      "country": "Ukraine",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8104-8d97-fc0d9df211de",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "rating_default_distressed",
+          "category": "rating_distress",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Default / Distressed Rating Territory",
+          "metric_label": "Credit Rating",
+          "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
+          "period": "H125",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+        }
+      ]
+    },
     "kuveyt_turk": {
       "id": "kuveyt_turk",
       "name": "Kuveyt Türk Katılım Bankası A.Ş.",
@@ -3626,7 +3620,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -3734,7 +3728,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -5417,11 +5411,11 @@
           "direction": "improving",
           "severity": "medium",
           "title": "Fortress Bank Capital Cushion",
-          "metric_label": "Total CAR (%)",
-          "metric_value": 19.66,
-          "period": "2025A",
-          "source": "Bank Muscat FY2025 Audited MSX Financial Statements, read 26-Nov-26; Bank Muscat S.A.O.G. FY25 Audited Financial Statements (MSX / LSE)",
-          "explanation": "Strong 2025A total car (%) of 19.66% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 18.0,
+          "period": "9M26",
+          "source": "Bank Muscat 9M 2026 Unaudited MSX Financial Statements (Nov-26), read 26-Nov-26",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 18.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
           "code": "stance_overweight",
@@ -6134,7 +6128,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Agency rating (B Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -8725,6 +8719,36 @@
         }
       ]
     },
+    "absa": {
+      "id": "absa",
+      "name": "Absa Group Limited",
+      "ticker": "ABG",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 / BB- / AAA(zaf)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 5.3,
+          "period": "H126",
+          "source": "Absa Group H1 2026 Interim Results (ended 30-Jun-26), read 22-Nov-26",
+          "explanation": "Reported H126 NPL ratio of 5.30% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        }
+      ]
+    },
     "access": {
       "id": "access",
       "name": "Access Holdings Plc (Access Bank)",
@@ -9085,6 +9109,36 @@
         }
       ]
     },
+    "bazan": {
+      "id": "bazan",
+      "name": "Bazan Group (Oil Refineries Ltd.)",
+      "ticker": "ORL",
+      "sector": "Energy",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81e0-9608-d3f0b18d181a",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Agency rating (ilA+ Negative (S&P Maalot)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
     "bbk": {
       "id": "bbk",
       "name": "Bank of Bahrain and Kuwait B.S.C.",
@@ -9142,6 +9196,36 @@
           "period": "2025A",
           "source": "BCP FY25 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY25 Consolidated Financial Results (AMMC / Groupe BCP)",
           "explanation": "Reported 2025A Total CAR of 13.68% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
+    "bezeq": {
+      "id": "bezeq",
+      "name": "Bezeq The Israel Telecommunication Corp.",
+      "ticker": "BEZQ",
+      "sector": "Telecom, Media & Tech",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8124-861a-c58431820207",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ILS M)",
+          "metric_value": 1130.0,
+          "period": "2025A",
+          "source": "Bezeq Group FY2025 Consolidated Financial Statements (09-Mar-26, ILS m)",
+          "explanation": "Generated ILS 1,130.0m of positive free cash flow in 2025A (31% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -9610,6 +9694,36 @@
           "period": "2024A",
           "source": "InPost Introduction Presentation Nov 2025 (p.5 FY24 PLN summary) & FY24 AR",
           "explanation": "Generated PLN 900.0m of positive free cash flow in 2024A (25% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    "isdb": {
+      "id": "isdb",
+      "name": "Islamic Development Bank (IsDB-OCR)",
+      "ticker": "ISDB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81f2-891a-cb9439336dc4",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 64.0,
+          "period": "2025A",
+          "source": "IsDB-OCR Deloitte-Audited FY2025 Financial Statements & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+          "explanation": "Strong 2025A total car (%) of 64.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -10879,36 +10993,6 @@
         }
       ]
     },
-    "absa": {
-      "id": "absa",
-      "name": "Absa Group Limited",
-      "ticker": "ABG",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba2 / BB- / AAA(zaf)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "H126",
-          "source": "Desk Credit View (2026-11-22)",
-          "explanation": "South Africa Tier-1 peer to Standard Bank & FirstRand: H126 headline earnings rose 8% YoY to R12.8bn (15.0% ROE) with CET1 strengthening to 12.8% (above 11.0-12.5% board target) and Total CAR 16.1%. Credit loss ratio compressed to 88bp in FY25; Fitch lifted na"
-        }
-      ]
-    },
     "arab_bank": {
       "id": "arab_bank",
       "name": "Arab Bank Plc",
@@ -10966,6 +11050,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Azrieli Group delivered Q326 FFO growth of +13% YoY to NIS 472m and annualized NOI of ~NIS 2.6bn across its >NIS 54bn portfolio (96%-99% occupancy). Conservative ~37% net LTV, 40%-41% equity-to-assets, and ~NIS 38bn unencumbered assets anchor top-tier local cr"
+        }
+      ]
+    },
+    "bank_centercredit": {
+      "id": "bank_centercredit",
+      "name": "Bank CenterCredit JSC",
+      "ticker": "CCBN",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 10,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 5.5,
+          "period": "2025A",
+          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
+          "explanation": "Reported 2025A NPL ratio of 5.50% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Agency rating (BB+ Positive (S&P) / Baa3 Stable (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 1.0,
+          "period": "2025A",
+          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
+          "explanation": "CET1 ratio strengthened by +1.00pp from 16.60% (2024A) to 17.60% (2025A)."
         }
       ]
     },
@@ -12529,6 +12667,48 @@
         }
       ]
     },
+    "ukreximbank": {
+      "id": "ukreximbank",
+      "name": "JSC Ukreximbank (State Export-Import Bank of Ukraine)",
+      "ticker": "EXIMUK",
+      "sector": "Banks",
+      "region": "CEEMEA",
+      "country": "Ukraine",
+      "rating": "CCC / VR ccc (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8183-b176-e82aa15e4340",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 23.6,
+          "period": "2025A",
+          "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+          "explanation": "Reported 2025A NPL ratio of 23.60% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -12.8,
+          "period": "2025A",
+          "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+          "explanation": "NPL ratio improved by 12.80pp from 36.40% (2024A) to 23.60% (2025A)."
+        }
+      ]
+    },
     "vodacom": {
       "id": "vodacom",
       "name": "Vodacom Group Limited",
@@ -13642,7 +13822,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13720,7 +13900,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13864,7 +14044,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14962,7 +15142,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -15042,84 +15222,6 @@
           "period": "2025A",
           "source": "NC KazMunayGas JSC FY2025 PwC-Audited Consolidated FS (KZT m)",
           "explanation": "EBITDA margin expanded by +3.7pp from 24.0% (2024A) to 27.7% (2025A), improving unit profitability and cash conversion."
-        }
-      ]
-    },
-    {
-      "id": "bank_centercredit",
-      "name": "Bank CenterCredit JSC",
-      "ticker": "CCBN",
-      "sector": "Banks",
-      "region": "Central Asia",
-      "country": "Kazakhstan",
-      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 60,
-      "flags": [
-        {
-          "code": "bank_capital_fortress",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Fortress Bank Capital Cushion",
-          "metric_label": "CET1 Ratio (%)",
-          "metric_value": 17.6,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "Strong 2025A cet1 ratio (%) of 17.60% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
-        },
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-12)",
-          "explanation": "Agency rating (BB+ Positive (S&P) / Baa3 Stable (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        },
-        {
-          "code": "bank_capital_trend_yoy",
-          "category": "capital",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Improving CET1 Capital Ratio Trend",
-          "metric_label": "CET1 Ratio YoY Change (pp)",
-          "metric_value": 1.0,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "CET1 ratio strengthened by +1.00pp from 16.60% (2024A) to 17.60% (2025A)."
-        },
-        {
-          "code": "bank_roe_strong",
-          "category": "profitability",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Strong Internal Capital Generation (ROE)",
-          "metric_label": "ROE (%)",
-          "metric_value": 31.6,
-          "period": "2025A",
-          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
-          "explanation": "Return on equity of 31.6% (2025A) with benign asset quality supports organic capital accretion and coupon coverage."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "9M26",
-          "source": "Desk Credit View (2026-12-12)",
-          "explanation": "Bank CenterCredit holds Moody's investment-grade 'Baa3' Stable and S&P 'BB+' Positive ratings following full repayment of legacy state support and surging profitability (FY25 PAT +32.6% to KZT 268.3bn, ROE 31.61%). 9M26 NII grew +17.4% YoY to KZT 271.1bn, posi"
         }
       ]
     },
@@ -15874,6 +15976,48 @@
       ]
     },
     {
+      "id": "nostrum",
+      "name": "Nostrum Oil & Gas PLC",
+      "ticker": "NOG",
+      "sector": "Energy",
+      "region": "CEEMEA",
+      "country": "Kazakhstan",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81b5-b4be-d6b7d7d2343e",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -45,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -9.4,
+          "period": "2025A",
+          "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (RPGCC LLP, signed 28-Apr-26, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 9.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Distressed Hold",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-28)",
+          "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wind-Down Residual) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
+    {
       "id": "ormat",
       "name": "Ormat Technologies, Inc.",
       "ticker": "ORA",
@@ -16606,6 +16750,36 @@
       ]
     },
     {
+      "id": "interpipe",
+      "name": "Interpipe Holdings PLC",
+      "ticker": "INRP",
+      "sector": "Metals & Mining",
+      "region": "CEEMEA",
+      "country": "Ukraine",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8104-8d97-fc0d9df211de",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -40,
+      "flags": [
+        {
+          "code": "rating_default_distressed",
+          "category": "rating_distress",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Default / Distressed Rating Territory",
+          "metric_label": "Credit Rating",
+          "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
+          "period": "H125",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
+        }
+      ]
+    },
+    {
       "id": "kuveyt_turk",
       "name": "Kuveyt Türk Katılım Bankası A.Ş.",
       "ticker": "KUVEYT",
@@ -17146,7 +17320,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-26)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -17254,7 +17428,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-22)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Agency rating (B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -18937,11 +19111,11 @@
           "direction": "improving",
           "severity": "medium",
           "title": "Fortress Bank Capital Cushion",
-          "metric_label": "Total CAR (%)",
-          "metric_value": 19.66,
-          "period": "2025A",
-          "source": "Bank Muscat FY2025 Audited MSX Financial Statements, read 26-Nov-26; Bank Muscat S.A.O.G. FY25 Audited Financial Statements (MSX / LSE)",
-          "explanation": "Strong 2025A total car (%) of 19.66% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 18.0,
+          "period": "9M26",
+          "source": "Bank Muscat 9M 2026 Unaudited MSX Financial Statements (Nov-26), read 26-Nov-26",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 18.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         },
         {
           "code": "stance_overweight",
@@ -19654,7 +19828,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-28)",
           "explanation": "Agency rating (B Positive (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         }
       ]
@@ -22246,6 +22420,36 @@
       ]
     },
     {
+      "id": "absa",
+      "name": "Absa Group Limited",
+      "ticker": "ABG",
+      "sector": "Banks",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "Ba2 / BB- / AAA(zaf)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 5.3,
+          "period": "H126",
+          "source": "Absa Group H1 2026 Interim Results (ended 30-Jun-26), read 22-Nov-26",
+          "explanation": "Reported H126 NPL ratio of 5.30% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        }
+      ]
+    },
+    {
       "id": "access",
       "name": "Access Holdings Plc (Access Bank)",
       "ticker": "ACCESS",
@@ -22606,6 +22810,36 @@
       ]
     },
     {
+      "id": "bazan",
+      "name": "Bazan Group (Oil Refineries Ltd.)",
+      "ticker": "ORL",
+      "sector": "Energy",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81e0-9608-d3f0b18d181a",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "outlook_negative",
+          "category": "rating_outlook",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Agency Rating Outlook / Watch",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Negative Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Agency rating (ilA+ Negative (S&P Maalot)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    {
       "id": "bbk",
       "name": "Bank of Bahrain and Kuwait B.S.C.",
       "ticker": "BBK",
@@ -22662,6 +22896,36 @@
           "period": "2025A",
           "source": "BCP FY25 Audited Casablanca Annual Report; Groupe Banque Centrale Populaire (BCP) FY25 Consolidated Financial Results (AMMC / Groupe BCP)",
           "explanation": "Reported 2025A Total CAR of 13.68% sits below the 14.0% comfort buffer for EM banks, constraining balance-sheet growth and AT1/Tier-2 absorption."
+        }
+      ]
+    },
+    {
+      "id": "bezeq",
+      "name": "Bezeq The Israel Telecommunication Corp.",
+      "ticker": "BEZQ",
+      "sector": "Telecom, Media & Tech",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8124-861a-c58431820207",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ILS M)",
+          "metric_value": 1130.0,
+          "period": "2025A",
+          "source": "Bezeq Group FY2025 Consolidated Financial Statements (09-Mar-26, ILS m)",
+          "explanation": "Generated ILS 1,130.0m of positive free cash flow in 2025A (31% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -23130,6 +23394,36 @@
           "period": "2024A",
           "source": "InPost Introduction Presentation Nov 2025 (p.5 FY24 PLN summary) & FY24 AR",
           "explanation": "Generated PLN 900.0m of positive free cash flow in 2024A (25% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
+      "id": "isdb",
+      "name": "Islamic Development Bank (IsDB-OCR)",
+      "ticker": "ISDB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "Saudi Arabia",
+      "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-81f2-891a-cb9439336dc4",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "Total CAR (%)",
+          "metric_value": 64.0,
+          "period": "2025A",
+          "source": "IsDB-OCR Deloitte-Audited FY2025 Financial Statements & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+          "explanation": "Strong 2025A total car (%) of 64.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
         }
       ]
     },
@@ -24400,36 +24694,6 @@
       ]
     },
     {
-      "id": "absa",
-      "name": "Absa Group Limited",
-      "ticker": "ABG",
-      "sector": "Banks",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "Ba2 / BB- / AAA(zaf)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 10,
-      "flags": [
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "H126",
-          "source": "Desk Credit View (2026-11-22)",
-          "explanation": "South Africa Tier-1 peer to Standard Bank & FirstRand: H126 headline earnings rose 8% YoY to R12.8bn (15.0% ROE) with CET1 strengthening to 12.8% (above 11.0-12.5% board target) and Total CAR 16.1%. Credit loss ratio compressed to 88bp in FY25; Fitch lifted na"
-        }
-      ]
-    },
-    {
       "id": "arab_bank",
       "name": "Arab Bank Plc",
       "ticker": "ARABBK",
@@ -24486,6 +24750,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Azrieli Group delivered Q326 FFO growth of +13% YoY to NIS 472m and annualized NOI of ~NIS 2.6bn across its >NIS 54bn portfolio (96%-99% occupancy). Conservative ~37% net LTV, 40%-41% equity-to-assets, and ~NIS 38bn unencumbered assets anchor top-tier local cr"
+        }
+      ]
+    },
+    {
+      "id": "bank_centercredit",
+      "name": "Bank CenterCredit JSC",
+      "ticker": "CCBN",
+      "sector": "Banks",
+      "region": "Central Asia",
+      "country": "Kazakhstan",
+      "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 10,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 5.5,
+          "period": "2025A",
+          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
+          "explanation": "Reported 2025A NPL ratio of 5.50% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2026-12-28)",
+          "explanation": "Agency rating (BB+ Positive (S&P) / Baa3 Stable (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Improving CET1 Capital Ratio Trend",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": 1.0,
+          "period": "2025A",
+          "source": "Bank CenterCredit FY25 Audited KASE Annual Report",
+          "explanation": "CET1 ratio strengthened by +1.00pp from 16.60% (2024A) to 17.60% (2025A)."
         }
       ]
     },
@@ -26046,6 +26364,48 @@
           "period": "9M26",
           "source": "TBC Bank Group Q3/9M 2026 Results (06-Nov-26, LSE RNS), read 21-Nov-26",
           "explanation": "Return on equity of 23.4% (9M26) with benign asset quality supports organic capital accretion and coupon coverage."
+        }
+      ]
+    },
+    {
+      "id": "ukreximbank",
+      "name": "JSC Ukreximbank (State Export-Import Bank of Ukraine)",
+      "ticker": "EXIMUK",
+      "sector": "Banks",
+      "region": "CEEMEA",
+      "country": "Ukraine",
+      "rating": "CCC / VR ccc (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4441d0ad-68c6-8183-b176-e82aa15e4340",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": -10,
+      "flags": [
+        {
+          "code": "bank_npl_elevated",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Non-Performing Loans",
+          "metric_label": "NPL Ratio (%)",
+          "metric_value": 23.6,
+          "period": "2025A",
+          "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+          "explanation": "Reported 2025A NPL ratio of 23.60% exceeds the 5.0% credit-quality threshold, pointing to elevated provisioning needs and capital drag."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Asset-Quality Cleanup / NPL Reduction",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": -12.8,
+          "period": "2025A",
+          "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+          "explanation": "NPL ratio improved by 12.80pp from 36.40% (2024A) to 23.60% (2025A)."
         }
       ]
     },

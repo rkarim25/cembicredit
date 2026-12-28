@@ -16,7 +16,7 @@
     "model_file": "Ormat_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ormat_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "SEC EDGAR Form 10-K (FY24/FY25 XBRL CIK0001296445) & Form 10-Q Q3/9M 2026 (ora-20260930.htm, 05-Nov-26)",
@@ -322,6 +322,19 @@
       "ebitda": 435.4,
       "fcf": -76.8,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.18,
+      "ebitda": 435.4,
+      "fcf": -76.8,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [
@@ -343,5 +356,14 @@
       "relevance": "Key EM operating asset backing ~$1B non-recourse/DFC commitments.",
       "conviction_trigger": "Current Kenyan receivables with zero DFC covenant waivers needed."
     }
-  ]
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.5,
+    "restructuring_framework": "US Chapter 11 / Delaware Parent Recourse & Ring-Fenced Project SPVs",
+    "thesis": "Long-dated geothermal PPAs (US, Kenya, Indonesia, Guadeloupe) generating $398m 9M26 EBITDA (~$530m+ annualised) and $348m cash cushion $1.96bn recourse parent debt after $761m non-recourse project debt."
+  }
 }

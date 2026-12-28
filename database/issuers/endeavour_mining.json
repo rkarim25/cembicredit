@@ -16,7 +16,7 @@
     "model_file": "Endeavour_Mining_plc_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-8143-9022-fa4c5d31497a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Endeavour_Mining_plc_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 27-Nov-26 from Endeavour Mining FY24/FY25 Annual Reports & Q326 Results (LSE/TSX); quotes await [BBG]"
@@ -34,7 +34,9 @@
         "notes": "FY24 Adjusted EBITDA ~$1.33bn, net debt ~$732m, net debt/Adj EBITDA 0.55x."
       },
       "calculated_ebitda": 1330.0,
-      "revenue": 2675.9
+      "revenue": 2675.9,
+      "cfo": 943.4,
+      "fcf": 313.0
     },
     {
       "period": "2025A",
@@ -47,24 +49,32 @@
       "net_debt": 158.0,
       "net_leverage": 0.07,
       "observations": {
-        "notes": "FY25 production 1,209 koz at $1,433/oz AISC; Adj EBITDA $2,316m (+75% YoY), record FCF $1,156m, net debt slashed to $158m (0.07x leverage)."
+        "notes": "Record FY25 CFO $1,663.7m and FCF $1,156.0m cut net debt by $574m to $158m."
       },
-      "revenue": 4233.9
+      "revenue": 4233.9,
+      "cfo": 1663.7,
+      "cash": 452.0,
+      "gross_debt": 597.0
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "Endeavour Mining Q3/9M26 Financial Results (LSE), read 27-Nov-26",
+      "source": "Endeavour Mining plc Q3/9M 2026 Financial Results (12-Nov-26, USD m)",
       "ebitda": 2250.0,
       "cash": 849.0,
       "gross_debt": 586.0,
       "net_debt": -263.0,
       "net_leverage": -0.1,
       "observations": {
-        "notes": "9M26 YTD Adj EBITDA $2.25bn (+38% YoY); gross debt cut to $586m vs cash $849m -> moved to $263m NET CASH at Q326."
+        "notes": "9M26 record FCF $1,023m (Q3 $261m) flipped balance sheet to $263m net cash ($586m gross debt)."
       },
-      "calculated_ebitda": 2250.0
+      "calculated_ebitda": 2250.0,
+      "revenue": 3680.0,
+      "reported_ebitda": 2250.0,
+      "cfo": 1461.0,
+      "capex": 438.9,
+      "fcf": 1023.0
     }
   ],
   "capital_structure_tranches": [
@@ -520,6 +530,19 @@
       "net_leverage": 0.55,
       "ebitda": 1330.0,
       "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "BB- / Ba3 (S&P / Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.55,
+      "ebitda": 1330.0,
+      "fcf": 313.0,
       "guidance_status": "On Track"
     }
   ],

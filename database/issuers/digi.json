@@ -16,7 +16,7 @@
     "model_file": "Digi_Communications_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8123-abce-d7fe6b23679d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Digi_Communications_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26"
@@ -42,7 +42,7 @@
       "is_audited": false,
       "currency": "EUR",
       "source": "Digi Communications Q3/9M 2026 Results Filing, read 28-Nov-26",
-      "revenue": 1800.0,
+      "revenue": 1823.5,
       "ebitda": 528.0,
       "reported_ebitda": 528.0,
       "ebitda_margin_pct": 29.3,
@@ -50,9 +50,10 @@
       "net_debt": 1800.0,
       "net_leverage": 2.7,
       "observations": {
-        "notes": "9M26 revenue \u20ac1.8bn (+11% YoY; Q3 \u20ac633m-\u20ac640m), Adj EBITDA ex-leases \u20ac528m (+21% YoY; Q3 \u20ac197m), Q326 capex \u20ac207m, net debt ~\u20ac1.8bn (co. leverage 2.7x)."
+        "notes": "9M26 rev EUR 1,823.5m (+11.3% YoY), Adj EBITDA ex-leases EUR 528.0m (+21% YoY, Q3 EUR 197.2m), CFO EUR 473.6m; FY26 group capex guidance EUR 720-730m."
       },
-      "calculated_ebitda": 528.0
+      "calculated_ebitda": 528.0,
+      "cfo": 473.6
     },
     {
       "period": "2024A",
@@ -498,6 +499,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "e_PPF_Telecom_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81ba-84f1-d64600f35b5f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/e_PPF_Telecom_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "e& PPF Telecom FY25 Audited Annual Report & H126 Euronext Dublin Filings, read 28-Nov-26"
@@ -35,7 +35,8 @@
       "observations": {
         "notes": "FY24 revenue EUR 2,123m, EBITDA EUR 1,005m."
       },
-      "net_leverage": 1.9
+      "net_leverage": 1.9,
+      "capex": 352.0
     },
     {
       "period": "2025A",
@@ -65,8 +66,9 @@
       "ebitda_margin_pct": 48.4,
       "net_leverage": 1.9,
       "observations": {
-        "notes": "H126 revenue EUR 1,292m (+14.2% YoY), EBITDA EUR 625m (EBITDAaL EUR 582m, +13.6% YoY), net leverage improved to 1.90x (<2.0x target)."
-      }
+        "notes": "H126 revenue EUR 1.3bn (+14.2% YoY incl SBB/UPC Slovakia), EBITDA EUR 625m (+13.6%), capex ex-spectrum EUR 190m (14.7% of rev)."
+      },
+      "capex": 190.0
     }
   ],
   "capital_structure_tranches": [
@@ -496,6 +498,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.9,
+      "ebitda": 1005.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
       "price": null,
       "ytm": null,

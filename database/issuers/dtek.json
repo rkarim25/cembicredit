@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-28",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1383,6 +1383,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1495,6 +1508,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "26-Dec-26 post-Christmas ballistic strikes hit Kyiv, Odesa & Dnipropetrovsk grid infrastructure; H126 repair investments totaled UAH 7.2bn (FY25: UAH 16bn).",
       "Dec 22\u201323 Coordinated Grid & Frontline Strikes: Ballistic/drone assault entering 23-Dec left ~330,000 Kyiv households without power under Ukrenergo emergency blackouts, following 22-Dec aerial bomb strike on a frontline production site injuring 3 energy workers.",
       "Dec 20 Odesa Restoration: Restored cable infrastructure reconnecting 75,000 Odesa households amid heavy December grid attrition.",
       "22-Dec-26 Frontline Production Site Aerial Strike: On Energy Workers' Day (22-Dec-26), a Russian aerial bomb struck a DTEK production facility in a frontline region, injuring 3 employees and damaging operational vehicles and buildings, underscoring persistent physical grid/asset attrition.",
@@ -1533,6 +1547,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "dtek-20261228",
+      "date": "28-Dec-26",
+      "title": "Post-Christmas Ballistic Strikes & 2026 Grid Restoration Update",
+      "source": "DTEK / Reuters / WAM (26-28 Dec 26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "26-Dec-26 post-Christmas ballistic missile attacks caused blackouts across Kyiv, Odesa (>60% high-voltage substations hit cumulatively), and Dnipropetrovsk; ~9m customer restorations in 2026; H126 repair capex UAH 7.2bn (FY25 UAH 16bn)."
+    },
     {
       "date": "2026-12-24",
       "title": "22\u201323 Dec-26 Operational Update \u2014 Kyiv 330k Blackouts & Frontline Strike",

@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "id": "isdb",
+    "name": "Islamic Development Bank (IsDB-OCR)",
+    "ticker": "ISDB",
+    "country": "Saudi Arabia",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+    "tier": "AA",
+    "benchmark_bond": "ISDB 4.781% Sep 2031 Trust Certificates ($1.5B, XS3498841942)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Islamic_Development_Bank_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Islamic_Development_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "bank",
+    "financials_currency": "USD",
+    "provenance": "Built 28-Dec-26 from IsDB-OCR Deloitte-Audited FY2025 Financial Statements (ID converted at official YE25 rate 1 ID = $1.36950 per Nov-26 Investor Presentation, USD m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-81f2-891a-cb9439336dc4"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "IsDB-OCR Deloitte-Audited FY2025 FS (2024 Comparative) & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+      "assets": 40703.0,
+      "loans": 23809.0,
+      "deposits": 0.0,
+      "equity": 16419.4,
+      "total_income": 1709.1,
+      "nii": 1020.1,
+      "provisions": 232.9,
+      "net_profit": 531.5,
+      "npl_pct": 4.19,
+      "car_pct": 64.0,
+      "observations": {
+        "notes": "Audited ID totals (Assets ID 29,721.05m, Project Assets ID 17,385.20m, Sukuk ID 16,618.87m, Equity ID 11,989.37m, Total Income ID 1,247.99m, Financing Costs ID 503.11m, ECL ID 170.06m, Net Income ID 388.13m) converted at official YE25 1.36950 USD/ID rate. ECL allowance ID 728.5m / Gross Project Assets ID 18,113.8m = 4.02% (4.19% of net). Wholesale MDB (zero retail deposits)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "IsDB-OCR Deloitte-Audited FY2025 Financial Statements & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+      "assets": 42367.8,
+      "loans": 24307.8,
+      "deposits": 0.0,
+      "equity": 18066.9,
+      "total_income": 1981.5,
+      "nii": 1213.0,
+      "provisions": 75.5,
+      "net_profit": 874.3,
+      "npl_pct": 4.38,
+      "car_pct": 64.0,
+      "observations": {
+        "notes": "Audited ID totals (Assets ID 30,936.67m, Project Assets ID 17,749.41m, Sukuk ID 17,205.27m [$23.56bn], Equity ID 13,192.31m, Total Income ID 1,446.87m, Financing Costs ID 561.12m, ECL ID 55.13m, Net Income ID 638.41m). Equity/Assets 42.6%, Debt/Equity 132.6%, Liquid Assets/Liabilities 65.2%, S&P RAC Ratio 64.0% (Jun-26). 95.5% of financing sovereign-guaranteed."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "IsDB Trust Certificates 4.781% due Sep-2031",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1500.0,
+      "coupon": "4.781% Fixed",
+      "maturity": "2031-09-30",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS3498841942"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.211% due Mar-2030",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1750.0,
+      "coupon": "4.211% Fixed",
+      "maturity": "2030-03-18",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS3019726523"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.246% due Jun-2030",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1700.0,
+      "coupon": "4.246% Fixed",
+      "maturity": "2030-06-25",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS3091029911"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 2.793% Green due Oct-2030",
+      "instrument_type": "Senior Unsecured Green Sukuk",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 590.0,
+      "coupon": "2.793% Fixed",
+      "maturity": "2030-10-15",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS3201253328"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.754% due May-2029",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 2000.0,
+      "coupon": "4.754% Fixed",
+      "maturity": "2029-05-15",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS2817911170"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.906% due Oct-2028",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 2125.0,
+      "coupon": "4.906% Fixed",
+      "maturity": "2028-10-03",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS2679288519"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.598% due Mar-2028",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 2000.0,
+      "coupon": "4.598% Fixed",
+      "maturity": "2028-03-14",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS2589321020"
+    },
+    {
+      "tranche_name": "IsDB Trust Certificates 4.747% due Oct-2027",
+      "instrument_type": "Senior Unsecured Sukuk",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1000.0,
+      "coupon": "4.747% Fixed",
+      "maturity": "2027-10-27",
+      "seniority": "Senior Unsecured (BIS 0% RW)",
+      "governing_law": "English",
+      "isin": "XS2545634557"
+    }
+  ],
+  "debt_maturities": {
+    "2027": 4000.0,
+    "2028": 4800.0,
+    "2029": 4200.0,
+    "2030_plus": 8100.0
+  },
+  "covenant_analysis": {
+    "capital_adequacy": "S&P Risk-Adjusted Capital (RAC) Ratio 64.0% (vs 23% 'extremely strong' threshold); Equity/Assets 42.6%.",
+    "liquidity_policy": "Must cover 24 months commitments (normal) / 12 months (stress); Liquid Assets/Liabilities 65.2% ($15.8bn treasury)."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "2026 Annual Sukuk Funding Program & 6th General Capital Increase",
+      "management_target": "~$3.4bn 2026 funding program; ID 5.5bn (~$7.5bn) 100% cash 6th GCI",
+      "current_runrate": "Sep-26 $1.5bn 5Y Sukuk (4.781%) closed; Paid-up capital $11.3bn (+$1.1bn YoY)",
+      "tracking_status": "On Track"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Neutral / Core AAA Sovereign-Proxy Sukuk",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Headquartered in Jeddah (23.5% Saudi Arabia shareholding), IsDB is one of the highest-capitalized AAA/Aaa multilateral institutions globally (42.6% equity/assets, 64% S&P RAC, 0% BIS/EBA risk weight, EU HQLA Level 1). Preferred creditor status across 95.5% sovereign-guaranteed project financing and $66.5bn callable capital keep Sukuk credit risk negligible."
+    },
+    "positives": [
+      "Triple-AAA ratings reaffirmed May-Aug 2026 (Moody's Aaa / S&P AAA / Fitch AAA, all Stable; S&P standalone AAA).",
+      "Fortress capitalization: $18.1bn equity (42.6% of assets), 64% S&P RAC ratio, $66.5bn callable capital, plus 6th GCI ($7.5bn 100% cash).",
+      "High liquidity ($15.8bn treasury, 65.2% liquid assets/total liabilities) and 0% BIS/EBA Basel III risk weight.",
+      "Record FY25 net income of $874.3m (+64% YoY) and lowest top-5 exposure concentration (30%) among major MDBs."
+    ],
+    "negatives": [
+      "Member base includes lower-rated / sanction-exposed sovereigns (Iran 8.3%, Libya 7.9%, Egypt 7.1%, Nigeria 6.5%, T\u00fcrkiye 6.0%).",
+      "ECL allowance on project assets remains ID 778m (4.38%) reflecting member-country sovereign stresses."
+    ],
+    "background": {
+      "operational_perimeter": "Multilateral development bank across 57 OIC member countries ($42.4bn assets, $24.3bn project assets, $25bn TCIP Sukuk programme).",
+      "ownership_and_parentage": "57 sovereign member countries; Saudi Arabia 23.5%, Iran 8.3%, Libya 7.9%, Qatar 7.2%, Indonesia 7.1%, Egypt 7.1%, Kuwait 6.9%, Nigeria 6.5%, T\u00fcrkiye 6.0%, UAE 6.0%."
+    },
+    "recent_drivers": [
+      "FY25 net income surged +64.5% YoY to $874.3m (ID 638.4m) on $1,981.5m total income and lower ECL charges ($75.5m vs $232.9m).",
+      "Issued $1.5bn 5-year 4.781% Sukuk due Sep-2031 (XS3498841942) in Sep-26 under its updated $25bn programme."
+    ],
+    "catalysts": [
+      {
+        "date": "Q1/Q2-2027",
+        "event": "2027 Annual USD/EUR Benchmark Sukuk Issuance & FY26 Audited FS",
+        "impact": "Technical supply indicator for GCC/SSA Sukuk curve."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected 2027 funding programme size and breakdown between USD conventional-format benchmark Sukuk and EUR Green/Sustainable Sukuk?",
+        "relevance": "Informs secondary curve supply.",
+        "conviction_trigger": "Funding <=$4.0bn preserves 40%+ equity/assets."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-05-15",
+    "period_reporting": "FY 2026 Audited Financial Statements (Annual Meeting)",
+    "confirmation_status": "Estimated (Annual Cycle)",
+    "ir_webcast_url": "https://www.isdb.org/what-we-do/investor-relations"
+  },
+  "historical_notes": [
+    {
+      "id": "isdb-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Islamic Development Bank (Audited FY25 & Nov-26 Pres)",
+      "source": "IsDB FY25 Audited FS & Nov-26 IR Pres",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 assets $42.4bn, equity $18.1bn (42.6%), sukuk $23.6bn, net income $874.3m (+64% YoY), S&P RAC 64%, Sep-26 $1.5bn 4.781% Sep-31 Sukuk."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

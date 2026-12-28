@@ -32,7 +32,7 @@ State-owned issuers with explicit or implicit support sit in EMBI by index rule 
 
 ## CEMBI Broad Diversified, CEEMEA
 
-The corporate universe lives in `database/issuers/*.json` (368 issuers today: 225 corporates, 143 banks; 364 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
+The corporate universe lives in `database/issuers/*.json` (380 issuers today: 234 corporates, 146 banks; 376 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
 
 | CEEMEA country | Where CEMBI weight sits | Issuers covered (examples) |
 |---|---|---|
@@ -91,3 +91,9 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - **Morocco**: Added Tanger Med Port Authority (`tanger_med`, Infrastructure, BBB-/Baa3, MAD 4.61bn domestic bond stack).
 - **Nigeria**: Added FCMB Group Plc (`fcmb`, Banks, NGN 950bn debt / 24.6% CAR post-CBN recapitalisation).
 - **Israel**: Added ZIM Integrated Shipping Services Ltd. (`zim`, Industrials, $3.43bn cash/bonds vs $5.15bn charter leases + $82m loans, 14-Dec-26 revised Hapag-Lloyd GCA filing).
+
+## 28-Dec-26 Universe Expansion (+6 CEEMEA Issuers -> 380 Issuers Total)
+- **Israel**: Added Bazan Group (`bazan`, Energy, EY-reviewed 9M26 EBITDA $964m / Net Debt $690m / Series J–Q & USD bank stack) and Bezeq (`bezeq`, TMT, `ilAA / Aa2.il`, 9M26 EBITDA ILS 2,920m / Net Debt ILS 5,540m / Series 11–14).
+- **Ukraine**: Added Interpipe Holdings PLC (`interpipe`, Metals & Mining, H125 EBITDA $160.9m / net cash $12.8m pre-May-26 full redemption of $300m 8.375% Eurobond) and JSC Ukreximbank (`ukreximbank`, Banks, FY25 net profit UAH 6.96bn / 1Q26 CAR 17.5% / Stage 3 NPL down to 23.6% / `XS2010039209` Nov-29 Sub LPN).
+- **Kazakhstan**: Added Nostrum Oil & Gas PLC (`nostrum`, Energy, Distressed Wind-Down post Oct-26 Zhaikmunai sale & $240m SSN par payoff leaving ~$100m 1%/13% SUN stub `USN64884AE41`).
+- **Saudi Arabia (Supranational)**: Added Islamic Development Bank (`isdb`, Banks/MDB, `Aaa/AAA/AAA`, FY25 assets $42.37bn / equity $18.07bn / S&P RAC 64.0% / 95.5% sovereign-guaranteed portfolio).

@@ -1,0 +1,228 @@
+{
+  "metadata": {
+    "id": "bezeq",
+    "name": "Bezeq The Israel Telecommunication Corp.",
+    "ticker": "BEZQ",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Telecom, Media & Tech",
+    "type": "corp",
+    "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+    "tier": "A",
+    "benchmark_bond": "Bezeq Series 11 3.20% Jun-2030 & Series 13 2.79% Dec-2035 (TASE NIS)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bezeq_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bezeq_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "corporate",
+    "financials_currency": "ILS",
+    "provenance": "Built 28-Dec-26 from Bezeq Audited FY2025 Consolidated FS (09-Mar-26) & Reviewed Q3/9M 2026 Results (11-Nov-26, ILS m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-8124-861a-c58431820207"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "ILS",
+      "source": "Bezeq Group FY2024 & FY2025 Consolidated Financial Statements (ILS m)",
+      "revenue": 8880.0,
+      "calculated_ebitda": 3494.0,
+      "reported_ebitda": 3800.0,
+      "ebitda": 3494.0,
+      "da": 1844.0,
+      "ebit": 1650.0,
+      "cfo": 3420.0,
+      "capex": 1742.0,
+      "fcf": 1271.0,
+      "gross_debt": 9614.0,
+      "net_debt": 4950.0,
+      "observations": {
+        "notes": "FY24 total gross debt incl. leases ILS 9,614m (ST bank/debentures 1,123 + ST leases 438 + LT bank/debentures 6,523 + LT leases 1,530); company net financial debt ILS 4,950m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ILS",
+      "source": "Bezeq Group FY2025 Consolidated Financial Statements (09-Mar-26, ILS m)",
+      "revenue": 8700.0,
+      "calculated_ebitda": 3704.0,
+      "reported_ebitda": 4000.0,
+      "ebitda": 3704.0,
+      "da": 1687.0,
+      "ebit": 2017.0,
+      "net_profit": 1420.0,
+      "cfo": 3100.0,
+      "capex": 1680.0,
+      "fcf": 1130.0,
+      "cash": 643.0,
+      "gross_debt": 9765.0,
+      "net_debt": 4980.0,
+      "observations": {
+        "notes": "FY25 Comparable EBITDA ILS 3,740m, Adj. EBITDA ILS 4,000m, Comp Net Profit ILS 1,090m. Gross debt incl. leases ILS 9,765m (ST debt 992 + ST leases 425 + LT debt 6,818 + LT leases 1,530); net financial debt ILS 4,980m (1.4x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "ILS",
+      "source": "Bezeq Group Q3/9M 2026 Financial Results Release (11-Nov-26, ILS m)",
+      "revenue": 6505.0,
+      "calculated_ebitda": 2920.0,
+      "reported_ebitda": 2920.0,
+      "ebitda": 2920.0,
+      "ebit": 1308.0,
+      "capex": 1239.0,
+      "fcf": 859.0,
+      "cash": 1450.0,
+      "net_debt": 5540.0,
+      "observations": {
+        "notes": "9M26 Core revenues ILS 6,095m (+3.0% YoY), Q3 Comp EBITDA crossed ILS 1.01bn (+8.0% YoY), Q3 Comp Net Profit ILS 372m (+44% YoY). Cash & ST investments ILS 1,450m; net financial debt ILS 5,540m (1.6x) post dividend timing; Dec-26 issued >ILS 1.2bn additional domestic debentures."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bezeq Series 11 Unlinked Fixed Debentures due Jun-2030 (TASE 2300234)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 650.0,
+      "coupon": "3.200% Fixed",
+      "maturity": "2030-06-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli"
+    },
+    {
+      "tranche_name": "Bezeq Series 12 CPI-Linked Debentures due Jun-2030 (TASE 2300242)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "1.700% + CPI",
+      "maturity": "2030-06-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli"
+    },
+    {
+      "tranche_name": "Bezeq Series 14 CPI-Linked Debentures due Jun-2035 (TASE 2300317)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 450.0,
+      "coupon": "0.580% + CPI",
+      "maturity": "2035-06-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli"
+    },
+    {
+      "tranche_name": "Bezeq Series 13 Unlinked Fixed Debentures due Dec-2035 (TASE 2300309)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 600.0,
+      "coupon": "2.790% Fixed",
+      "maturity": "2035-12-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 450.0,
+    "2027": 992.0,
+    "2030_plus": 6818.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 98.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 98.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Israeli Insolvency & Economic Rehabilitation Law",
+    "thesis": "Incumbent national fixed-line & fiber monopoly (>3m homes passed) plus Pelephone 5G and yes TV; 1.6x net leverage and ILS 1.1bn+ annual FCF provide >4x EV coverage over net debt."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Deed of trust & financial policy guardrail ~1.5x-2.0x Net Debt / Comp EBITDA (Actual Q3-26: 1.6x)",
+    "headroom": "Ample IG headroom backed by ilAA / Aa2.il ratings and >ILS 1.45bn cash + Dec-26 ILS 1.2bn+ tap."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY26 Gross Capex & FCF Inflection Post-Fiber Peak",
+      "management_target": "FY26 gross capex ~ILS 1.6bn; 2029 core revenue target ILS 8.7bn-8.9bn",
+      "current_runrate": "9M26 Net Capex ILS 1,239m, 9M26 FCF ILS 859m (+4.4% YoY)",
+      "tracking_status": "On Track"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Neutral (High-Grade Domestic Anchor)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Israel's incumbent telecom operator continues compounding FCF as nationwide fiber deployment (>3m homes) passes peak capex, lifting 9M26 FCF +4.4% YoY to ILS 859m and Q3 Comp EBITDA above ILS 1.01bn. Leverage remains conservative at 1.6x net debt/EBITDA (ilAA / Aa2.il) following Dec-26 >ILS 1.2bn bond issuance."
+    },
+    "positives": [
+      "Incumbent fixed broadband/fiber backbone (>3m homes passed) driving +3.0% YoY core revenue growth in 9M26.",
+      "Declining capex intensity post-fiber peak supporting >ILS 1.1bn annual FCF conversion.",
+      "Conservative 1.6x net leverage and deep TASE institutional market access (Dec-26 >ILS 1.2bn debenture tap)."
+    ],
+    "negatives": [
+      "Generous dividend and share buyback distributions keep net debt near ILS 5.0-5.5bn rather than zeroing out.",
+      "Intense domestic mobile/TV competition (Pelephone/yes) and Israeli regulatory wholesale tariff oversight.",
+      "Domestic ILS-only revenue base and regional geopolitical/CPI indexation sensitivity on Series 12/14."
+    ],
+    "background": {
+      "operational_perimeter": "Integrated Israeli telecom group spanning Bezeq Fixed-Line (fiber/wholesale), Pelephone (mobile/5G), Bezeq International, and yes (pay-TV).",
+      "ownership_and_parentage": "TASE-listed (BEZQ); widely held following historic B Communications stake sell-down."
+    },
+    "recent_drivers": [
+      "Q3-26 Comp EBITDA surpassed ILS 1.01bn (+8.0% YoY) and Comp Net Profit jumped +44% to ILS 372m.",
+      "Issued >ILS 1.2bn domestic debentures in Dec-26 to pre-fund 2027 maturities and bolster liquidity."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-10",
+        "event": "FY 2026 Audited Results & FY27 Capex/FCF Guidance",
+        "impact": "Positive if capex steps down below ILS 1.5bn."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the sustainable post-fiber maintenance capex run-rate in 2027-2028 and target dividend payout ratio?",
+        "relevance": "Determines deleveraging pace vs shareholder distributions.",
+        "conviction_trigger": "Capex <16% of revenue keeps net leverage <=1.5x."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY 2026 Audited Financial Statements",
+    "confirmation_status": "Estimated (TASE Annual Cycle)",
+    "ir_webcast_url": "https://www.bezeq.co.il/ir/reports/reports/"
+  },
+  "historical_notes": [
+    {
+      "id": "bezeq-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Bezeq Group (FY25 Audited & 9M26 Results)",
+      "source": "Bezeq FY25 FS & Q3-26 Release",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev ILS 8,700m, Comp EBITDA ILS 3,740m, FCF ILS 1,130m; 9M26 rev ILS 6,505m, FCF ILS 859m, Net Debt ILS 5,540m (1.6x); Dec-26 >ILS 1.2bn bond issue."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 3494.0,
+      "fcf": 1271.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

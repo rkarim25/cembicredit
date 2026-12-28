@@ -16,7 +16,7 @@
     "model_file": "KRUK_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KRUK_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "PLN",
     "provenance": "KRUK S.A. Audited FY2024/FY2025 Consolidated IFRS FS & Unaudited Q3/9M 2026 Report + Presentation (WSE: KRU)",
@@ -326,6 +326,19 @@
       "ebitda": 2374.0,
       "fcf": -542.3,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Ba1 Stable (Moody's, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.71,
+      "ebitda": 2374.0,
+      "fcf": -542.3,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [
@@ -347,5 +360,14 @@
       "relevance": "Sustains ICR above 5.5x even if ECB holds.",
       "conviction_trigger": "ICR > 5.0x."
     }
-  ]
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "Polish Restructuring Law & Syndicated EUR 1,020m RCF Intercreditor",
+    "thesis": "PLN 2,049m 9M26 Cash EBITDA and diversified Polish/Romanian/Italian/Spanish NPL ERC book comfortably cover PLN 7.21bn net debt (2.7x net leverage, 6.3x ICR); EUR 1,020m 2031 RCF provides ample liquidity."
+  }
 }

@@ -4,14 +4,14 @@ _Page created 12-Dec-26 from `database/issuers/allwyn.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 27-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 28-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB / Ba2 Corporate HY Benchmark.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 4002.8 | 1545.5 |  | 3365.3 | 2.2 |  |
-| 2025A | 4112.0 | 1584.0 |  |  | 2.7 |  |
+| 2025A | 4112.0 | 1584.0 | 259.0 |  | 2.7 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=allwyn) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/allwyn.json)

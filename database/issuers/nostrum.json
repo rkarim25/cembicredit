@@ -1,0 +1,220 @@
+{
+  "metadata": {
+    "id": "nostrum",
+    "name": "Nostrum Oil & Gas PLC",
+    "ticker": "NOG",
+    "country": "Kazakhstan",
+    "region": "CEEMEA",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+    "tier": "CCC",
+    "benchmark_bond": "NOG 1%/13% PIK SUN due Jun-26 (USN64884AE41; ~$100m stub post-Oct-26 buyback)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Nostrum_Oil_and_Gas_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nostrum_Oil_and_Gas_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Built 28-Dec-26 from Nostrum Oil & Gas PLC RPGCC-Audited FY2025 Annual Report (28-Apr-26) & LSE RNS H1/9M 2026 Updates (06-Nov-26, USD m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-81b5-b4be-d6b7d7d2343e"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (2024 Comparative, RPGCC LLP, USD m)",
+      "revenue": 137.1,
+      "gross_profit": 65.1,
+      "calculated_ebitda": 48.9,
+      "reported_ebitda": 48.9,
+      "ebitda": 48.9,
+      "da": 25.6,
+      "ebit": 109.7,
+      "net_profit": -26.6,
+      "cfo": 33.1,
+      "capex": 32.5,
+      "cash_interest": 16.5,
+      "change_in_working_capital": -11.5,
+      "tax_expense": 7.1,
+      "fcf": 0.5,
+      "cash": 150.4,
+      "gross_debt": 571.4,
+      "net_debt": 404.4,
+      "total_assets": 606.0,
+      "equity": -92.5,
+      "observations": {
+        "notes": "EBIT includes $86.7m impairment reversal (pre-impairment EBIT $23.0m). Capex $26.8m PPE + $5.8m E&E. Gross debt carrying $571.4m ($688.1m principal); restricted cash $25.9m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (RPGCC LLP, signed 28-Apr-26, USD m)",
+      "revenue": 118.0,
+      "gross_profit": 38.8,
+      "calculated_ebitda": 37.6,
+      "reported_ebitda": 37.6,
+      "ebitda": 37.6,
+      "da": 33.5,
+      "ebit": -82.8,
+      "net_profit": -214.2,
+      "cfo": 13.5,
+      "capex": 22.9,
+      "cash_interest": 0.0,
+      "change_in_working_capital": -0.8,
+      "tax_expense": 1.8,
+      "fcf": -9.4,
+      "cash": 143.3,
+      "gross_debt": 701.8,
+      "net_debt": 541.5,
+      "total_assets": 501.8,
+      "equity": -306.8,
+      "observations": {
+        "notes": "FY25 net loss reflects $87.2m impairment and $146.6m finance costs; Jun/Dec-25 bond coupons delayed pending OFAC/sanctions licenses ($2.75m consent/bank fees paid). Gross debt carrying $701.8m ($672.8m principal + $57.5m PIK + $16.8m cash coupon - $45.3m FV adj) vs $143.3m cash + $26.6m restricted."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Nostrum Oil & Gas PLC H1 2026 Interim Results RNS (25-Aug-26, USD m)",
+      "revenue": 72.6,
+      "calculated_ebitda": 27.7,
+      "reported_ebitda": 27.7,
+      "ebitda": 27.7,
+      "cfo": 22.6,
+      "cash": 154.4,
+      "net_debt": 606.1,
+      "observations": {
+        "notes": "H126 Brent $92.2/bbl and Ural O&G tolling drove +13.3% rev growth; cleared $25.2m delayed coupons; 9M26 RNS (06-Nov-26) rev $115m, FCF >$26m, cash >$170m, followed by Oct-26 sale of Zhaikmunai LLP."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Nostrum 1.00% Cash / 13.00% PIK Senior Unsecured Notes (Stub Post-Oct-26 Tender)",
+      "instrument_type": "Senior Unsecured Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 100.0,
+      "coupon": "1.000% Cash + 13.000% PIK",
+      "maturity": "2026-06-30",
+      "seniority": "Senior Unsecured (Wind-Down Stub)",
+      "governing_law": "New York",
+      "isin": "USN64884AE41",
+      "notes": "Post-Oct-26 sale of Zhaikmunai LLP, Nostrum repurchased $417.5m of SUNs for $170m (~40.7c), leaving ~$100m stub during managed wind-down."
+    },
+    {
+      "tranche_name": "Nostrum 5.00% Senior Secured Notes \u2014 REDEEMED AT PAR OCT-26",
+      "instrument_type": "Senior Secured Notes (Redeemed)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 0.0,
+      "coupon": "5.000%",
+      "maturity": "2026-06-30",
+      "seniority": "Senior Secured (Extinguished)",
+      "governing_law": "New York",
+      "isin": "USN64884AF16",
+      "notes": "$240m SSNs redeemed in full at par + accrued interest in Oct-26 from Zhaikmunai disposal proceeds."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 100.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 40.7,
+    "base_case_px": 50.0,
+    "recovery_floor_pct": 40.7,
+    "recovery_base_pct": 50.0,
+    "implied_stress_ev_multiple": 0.0,
+    "restructuring_framework": "English/Dutch Managed Wind-Down & NY Indenture",
+    "thesis": "SSNs took 100c par payoff from the Oct-26 Zhaikmunai LLP sale to Altaris Holding; ~$417.5m of SUNs settled at ~40.7c ($170m cash), leaving ~$100m SUN stub claiming residual holdco cash net of wind-down costs."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "9M26 accounts prepared on non-going-concern basis following Oct-26 Kazakhstan asset disposal.",
+    "headroom": "No operating asset cash generation remaining; residual recovery depends on holdco cash distributions and wind-down expense burn."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Orderly Managed Wind-Down & Residual SUN Settlement",
+      "management_target": "Conclude entity dissolution and distribute residual net cash after settling remaining ~$100m SUNs",
+      "current_runrate": "Oct-26 completed Zhaikmunai sale, paid $240m SSN at par & $170m for $417.5m SUNs",
+      "tracking_status": "In Execution"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Distressed Hold / Wind-Down Residual",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Following the Oct-26 sale of its Kazakhstan operating subsidiary Zhaikmunai LLP to Altaris Holding, Nostrum redeemed its $240m 5.00% SSNs at par and bought back $417.5m of 1%/13% SUNs for $170m (~40.7c). Remaining ~$100m SUN stub represents a pure residual cash/wind-down claim as operations move onto a non-going-concern dissolution footing."
+    },
+    "positives": [
+      "Clean par exit (100c + accrued) achieved for Senior Secured Noteholders in Oct-26.",
+      "Eliminated operational field decline, sanctions-clearing delays, and $306.8m negative-equity debt overhang via asset monetization."
+    ],
+    "negatives": [
+      "Operating assets disposed in Oct-26; 9M26 statements prepared on a non-going-concern wind-down basis.",
+      "~$100m SUN holdout/stub faces uncertain residual recovery dependent on escrow releases, tax clearances, and wind-down legal fees."
+    ],
+    "background": {
+      "operational_perimeter": "Former operator of Chinarevskoye field and gas processing facilities in NW Kazakhstan (sold Oct-26); UK PLC holdco & Dutch finance SPVs entering wind-down.",
+      "ownership_and_parentage": "LSE-listed (NOG); post-2023 restructuring major equity/note holders led by ICU Holdings and bondholder funds."
+    },
+    "recent_drivers": [
+      "Oct-26 closed Zhaikmunai LLP sale; redeemed $240m SSN at par and tendered $417.5m SUNs for $170m.",
+      "06-Nov-26 9M26 RNS reported $115m 9M revenue and >$26m FCF prior to disposal close."
+    ],
+    "catalysts": [
+      {
+        "date": "H1-2027",
+        "event": "Holdco wind-down cash distribution / final SUN stub settlement",
+        "impact": "Determines final recovery on remaining ~$100m SUNs."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the exact unrestricted cash balance at HoldCo post-Oct-26 SSN/SUN settlements and expected wind-down cost reserve?",
+        "relevance": "Sets exact recovery ceiling for the ~$100m SUN stub.",
+        "conviction_trigger": "Net cash >$50m post-reserves implies >50c stub recovery."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-28",
+    "period_reporting": "FY 2026 Annual Report & Wind-Down Update",
+    "confirmation_status": "Estimated (LSE RNS Cycle)",
+    "ir_webcast_url": "https://www.nostrumoilandgas.com/investors/reports-presentations/"
+  },
+  "historical_notes": [
+    {
+      "id": "nostrum-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Nostrum Oil & Gas (AR25 Audited & Oct-26 Sale / Redemption)",
+      "source": "NOG AR25 & Nov-26 RNS",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev $118.0m, EBITDA $37.6m, FCF -$9.4m; Oct-26 sold Zhaikmunai LLP, redeemed $240m SSN at par & bought back $417.5m SUN for $170m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 48.9,
+      "fcf": 0.5,
+      "guidance_status": "On Track"
+    }
+  ]
+}

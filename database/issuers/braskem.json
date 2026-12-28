@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -2045,6 +2045,19 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
@@ -2155,6 +2168,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "braskem-20261228",
+      "date": "28-Dec-26",
+      "title": "Late-Dec NY Restructuring Talks ($11B Debt / $4.9B Recap Plan)",
+      "source": "ICIS / El-Fondo (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "High-level NY creditor talks continued into late Dec-26 on final maturity schedules, coupons, and cross-class treatment under the ~$4.9bn recap plan ($1.3bn Petrobras + $3.6bn D2E)."
+    },
     {
       "date": "2026-12-27",
       "title": "17-Jan-27 Definitive Plan Window Post-180-Day RJ Stay Extension",

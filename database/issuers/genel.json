@@ -16,7 +16,7 @@
     "model_file": "Genel_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Genel_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Genel Energy plc FY2024/FY2025 Results, H1 2026 Results & Q3-26 Trading Update (LSE: GENL) + 14-Dec-26 Capricorn $436m Acquisition Close",
@@ -307,6 +307,19 @@
       "ebitda": 1.1,
       "fcf": 19.6,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 1.1,
+      "fcf": 19.6,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [
@@ -328,5 +341,14 @@
       "relevance": "Non-operating receipts could accelerate $125m bridge extinguishment.",
       "conviction_trigger": "Cash receipt >$30m applied to bridge debt reduction."
     }
-  ]
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "English / Norwegian Bond Terms (Post-Capricorn $436m Combination)",
+    "thesis": "Post-14-Dec-26 Capricorn Energy all-share merger unifies $194m Q3-26 Genel cash ($108m net cash) with UK North Sea, Egypt, and Kurdistan Tawke production backing the $200m Apr-30 bond and $125m MCB bridge."
+  }
 }

@@ -1,0 +1,185 @@
+{
+  "metadata": {
+    "id": "ukreximbank",
+    "name": "JSC Ukreximbank (State Export-Import Bank of Ukraine)",
+    "ticker": "EXIMUK",
+    "country": "Ukraine",
+    "region": "CEEMEA",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "CCC / VR ccc (Fitch)",
+    "tier": "CCC",
+    "benchmark_bond": "Biz Finance PLC / Ukreximbank 10.45% Sub Notes due Nov 2029 (XS2010039209)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ukreximbank_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ukreximbank_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "bank",
+    "financials_currency": "UAH",
+    "provenance": "Built 28-Dec-26 from NBU / Ukraine Ministry of Finance FY2024 & FY2025 Bank Disclosures, Fitch Ratings VR Upgrade Report, and Dragon Capital Q1 2026 Banking Monitor (UAH m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-8183-b176-e82aa15e4340"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "UAH",
+      "source": "NBU / Ukraine MoF FY2024 Bank Disclosures & Fitch Ratings (UAH m)",
+      "assets": 314689.0,
+      "loans": 78664.0,
+      "deposits": 243549.0,
+      "equity": 11370.0,
+      "net_profit": 5900.0,
+      "npl_pct": 36.4,
+      "observations": {
+        "notes": "Pre-tax profit UAH 5.9bn (+20.1% YoY); Stage 3 / POCI impaired loans ratio 36.4% at YE24 per Fitch."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "UAH",
+      "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+      "assets": 325528.0,
+      "loans": 86239.0,
+      "deposits": 260172.0,
+      "equity": 19526.0,
+      "net_profit": 6960.0,
+      "car_pct": 17.1,
+      "cet1_pct": 14.5,
+      "npl_pct": 23.6,
+      "observations": {
+        "notes": "Top-4 profitable Ukrainian bank in FY25 (UAH 6.96bn net profit); retained earnings rebuilt CET1 to 14.5% / CAR to 17.1% while write-offs & workouts cut Stage 3 impaired loans from 36.4% to 23.6%."
+      }
+    },
+    {
+      "period": "1Q26",
+      "is_audited": false,
+      "currency": "UAH",
+      "source": "Dragon Capital / NBU Q1 2026 Banking Sector Disclosures (UAH m)",
+      "assets": 280000.0,
+      "net_profit": 1200.0,
+      "car_pct": 17.5,
+      "observations": {
+        "notes": "1Q26 net profit UAH 1.2bn ($28m), NIM 4.2% (UAH basis), CAR improved +0.6pp QoQ (+5.6pp YoY) to 17.5%; total assets ~$6.6bn & deposits ~$5.4bn."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Biz Finance PLC / Ukreximbank Subordinated LPNs due Nov-2029",
+      "instrument_type": "Subordinated Eurobond (LPN)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 100.0,
+      "coupon": "9.95% Fixed-to-Reset (10.45% Reset)",
+      "maturity": "2029-11-14",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "English",
+      "isin": "XS2010039209"
+    },
+    {
+      "tranche_name": "IFI Risk-Sharing & Trade Finance Facilities (EBRD / EIB / World Bank)",
+      "instrument_type": "IFI Senior Term Funding",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 170.0,
+      "coupon": "Concessional / SOFR + spread",
+      "maturity": "2030-12-31",
+      "seniority": "Senior Unsecured / IFI",
+      "governing_law": "English / Ukrainian"
+    }
+  ],
+  "debt_maturities": {
+    "2027": 30.0,
+    "2028": 40.0,
+    "2029": 120.0,
+    "2030_plus": 80.0
+  },
+  "covenant_analysis": {
+    "capital_adequacy": "NBU Regulatory CAR 17.5% (1Q26) / Fitch CET1 14.5% \u2014 restored well above NBU minimum thresholds via retained earnings.",
+    "asset_quality": "Impaired loans (Stage 3/POCI) reduced from 36.4% (YE24) to 23.6% (YE25) via write-offs and workouts."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capital Adequacy Restoration & Legacy NPL Workout",
+      "management_target": "Sustain CAR >15% through retained profits while reducing state-bank NPL stock",
+      "current_runrate": "1Q26 CAR 17.5%, YE25 NPL 23.6% (-12.8pp YoY), FY25 NPAT UAH 6.96bn",
+      "tracking_status": "Outperforming"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Neutral (Sovereign-Proxy State Bank)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "100% state-owned Ukreximbank has executed a notable solvency turnaround, rebuilding CAR to 17.5% (CET1 14.5%) and cutting impaired loans from 36.4% to 23.6% on UAH 6.96bn FY25 net profit (earning a Fitch VR upgrade to 'ccc'). Sovereign CCC rating, NBU FX controls, and heavy exposure to war-impacted SOEs keep the Nov-2029 sub notes tightly linked to Ukraine sovereign risk."
+    },
+    "positives": [
+      "100% owned by the Cabinet of Ministers of Ukraine and primary state financial agent for EBRD/EIB/IBRD credit lines.",
+      "Strong internal capital accretion: equity expanded +72% in FY25 to UAH 19.5bn, lifting CAR to 17.5% in 1Q26.",
+      "Liquid balance sheet anchored by UAH 260.2bn customer deposits (33% LDR) and high-yield sovereign T-bill/NBU certificate holdings."
+    ],
+    "negatives": [
+      "Elevated Stage 3 / POCI impaired loans (23.6% at YE25) concentrated in legacy war-damaged corporate/SOE borrowers.",
+      "2029 LPNs (XS2010039209) are subordinated Tier 2 and exposed to NBU cross-border restrictions and sovereign debt sustainability risks.",
+      "Dec-26 IMF warning of $165.5bn 2026-29 Ukraine financing gap and -0.8% 2026E GDP contraction."
+    ],
+    "background": {
+      "operational_perimeter": "State-owned corporate and trade-finance bank serving Ukrainian exporters, SOEs, and IFI programmes.",
+      "ownership_and_parentage": "100% Government of Ukraine (Cabinet of Ministers)."
+    },
+    "recent_drivers": [
+      "1Q26 net profit UAH 1.2bn ($28m) and CAR rose to 17.5% (+5.6pp YoY) on 4.2% NIM.",
+      "23-Dec-26 IMF completed 2nd/3rd EFF reviews unlocking $1.6bn for Ukraine."
+    ],
+    "catalysts": [
+      {
+        "date": "Q1/Q2-2027",
+        "event": "FY26 Audited IFRS FS & NBU Monetary Policy Path post-Governor change",
+        "impact": "Tracks NIM compression and Stage 3 workout velocity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the current cash/sovereign-bond recovery schedule on the remaining 23.6% Stage 3 loan book under 2026 winter grid attacks?",
+        "relevance": "Tests whether 2027 provisioning remains benign.",
+        "conviction_trigger": "NPLs <20% and CAR >17% preserve Tier 2 coupon service."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-30",
+    "period_reporting": "FY 2026 Audited IFRS Financial Statements",
+    "confirmation_status": "Estimated (NBU Annual Audit Cycle)",
+    "ir_webcast_url": "https://www.eximb.com/en/"
+  },
+  "historical_notes": [
+    {
+      "id": "ukreximbank-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Ukreximbank (FY24-25 NBU/Fitch & 1Q26 Monitor)",
+      "source": "NBU / Fitch / Dragon Capital",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 assets UAH 325.5bn, equity UAH 19.5bn, NPAT UAH 6.96bn, CAR 17.1%, NPL 23.6% (down from 36.4%); 1Q26 CAR 17.5%."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC / VR ccc (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

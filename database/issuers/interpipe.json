@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "id": "interpipe",
+    "name": "Interpipe Holdings PLC",
+    "ticker": "INRP",
+    "country": "Ukraine",
+    "region": "CEEMEA",
+    "sector": "Metals & Mining",
+    "type": "corp",
+    "rating": "CCC+ (S&P) / CCC- (Fitch)",
+    "tier": "CCC",
+    "benchmark_bond": "EX-2026 Eurobond (XS2333664717 $300m 8.375% Redeemed in Full 13-May-26)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Interpipe_Holdings_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Interpipe_Holdings_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Built 28-Dec-26 from Interpipe Holdings PLC Audited FY2024 FS, Reviewed H1 2025 Interim IFRS FS, and May-26 S&P/Fitch Eurobond Redemption Disclosures (USD m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-8104-8d97-fc0d9df211de"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Interpipe Holdings PLC Audited FY2024 IFRS FS & H1 2025 Comparative BS (USD m)",
+      "revenue": 1050.4,
+      "calculated_ebitda": 284.0,
+      "reported_ebitda": 284.0,
+      "ebitda": 284.0,
+      "net_profit": 277.4,
+      "capex": 40.0,
+      "fcf": 113.0,
+      "cash": 285.5,
+      "gross_debt": 319.8,
+      "net_debt": 34.3,
+      "total_assets": 1185.4,
+      "equity": 646.5,
+      "observations": {
+        "notes": "FY24 steel production 834kt, pipes 507kt, railway wheels 112kt; year-end borrowings $301.67m LT + $18.12m ST vs $285.5m cash."
+      }
+    },
+    {
+      "period": "H125",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Interpipe Holdings PLC Reviewed H1 2025 Interim Consolidated IFRS FS (25-Sep-25, USD m)",
+      "revenue": 572.3,
+      "gross_profit": 207.7,
+      "calculated_ebitda": 160.9,
+      "reported_ebitda": 165.6,
+      "ebitda": 160.9,
+      "da": 18.7,
+      "ebit": 142.2,
+      "net_profit": 107.4,
+      "cfo": 114.6,
+      "capex": 28.0,
+      "cash_interest": 12.4,
+      "tax_expense": 8.3,
+      "fcf": 86.7,
+      "cash": 263.2,
+      "gross_debt": 250.4,
+      "net_debt": -12.8,
+      "total_assets": 1236.4,
+      "equity": 766.0,
+      "observations": {
+        "notes": "H125 SG&A $73.9m (S&D $51.7m + G&A $22.2m), Operating Profit $142.2m, D&A $18.7m -> Calc Cash EBITDA $160.9m vs Reported EBITDA $165.6m (pass-through). 9M25 rev $758.8m; May 13, 2026 repaid final $111m of 8.375% Eurobond leaving ~$67m bank debt vs ~$65m cash (zero net debt)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Local Bank Working Capital & Term Facilities (Post-May-26)",
+      "instrument_type": "Senior Bank Debt",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 67.0,
+      "coupon": "Floating / Local Bank",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Secured / Bank",
+      "governing_law": "Ukrainian / English",
+      "notes": "Post-May-13-26 $111m final Eurobond payoff, gross debt stood near $67m vs ~$65m cash (S&P CCC+)."
+    },
+    {
+      "tranche_name": "8.375% Senior Unsecured Notes due May-2026 (XS2333664717) \u2014 REDEEMED",
+      "instrument_type": "Eurobond (Redeemed)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 0.0,
+      "coupon": "8.375%",
+      "maturity": "2026-05-13",
+      "seniority": "Senior Unsecured (Extinguished)",
+      "governing_law": "English",
+      "notes": "Original $300m issue tendered/repurchased through 2025 ($119.1m -> $111m) and fully redeemed at par on 13-May-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 20.0,
+    "2028_plus": 47.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 3.0,
+    "restructuring_framework": "English / Ukrainian Law",
+    "thesis": "Full par payoff of the $300m 8.375% May-2026 Eurobond eliminated offshore bond debt, leaving minimal ~$67m bank debt covered ~1.0x by cash and >2x by FY25/26E EBITDA ($150-185m)."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Zero net debt post May-26 Eurobond extinguishment; ~$90m local bank liquidity lines under arrangement.",
+    "headroom": "Sovereign transfer/convertibility (NBU FX controls) and wartime Dnipro/Nikopol power/EAF downtime are primary credit constraints."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Eurobond Liquidity & Working Capital Normalization",
+      "management_target": "Fund $110-120m billet/WC rebuild via ~$90m bank credit lines while holding >$150m EBITDA",
+      "current_runrate": "FY25 sales 470kt pipes / 89kt wheels; May-26 Eurobond cleared in full ($0m remaining)",
+      "tracking_status": "On Track"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Neutral (Debt-Free Offshore / Sovereign-Capped)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Interpipe stands out among Ukrainian corporates after redeeming its entire $300m 8.375% May-2026 Eurobond on maturity (13-May-26 final $111m tranche), reaching zero net debt (~$67m bank debt vs ~$65m cash) and earning an S&P upgrade to CCC+. Wartime power/EAF disruptions in Dnipro/Nikopol and $110-120m WC rebuild temper 2026 FOCF."
+    },
+    "positives": [
+      "Clean balance sheet: redeemed $300m 8.375% May-26 Eurobonds in full without restructuring, slashing gross debt from $320m (YE24) to ~$67m.",
+      "Resilient hard-currency export footprint (EU and North America OCTG/line pipes and railway wheels) generating $165.6m EBITDA in H125.",
+      "Vertical integration via Dniprostal electric arc furnace steelmaking reduces external billet cost over the cycle."
+    ],
+    "negatives": [
+      "Central Ukrainian production sites (Dnipro, Nikopol, Novomoskovsk) face recurring Russian missile/drone grid attacks and EAF downtime.",
+      "Working capital rebuild ($110-120m) expected to push 2026 FOCF negative (-$55m to -$75m per S&P) requiring local bank lines.",
+      "NBU wartime capital controls constrain cross-border cash movement and cap sovereign-linked rating ceiling (CCC+/CCC-)."
+    ],
+    "background": {
+      "operational_perimeter": "Vertically integrated Ukrainian seamless/welded pipe and railway wheel producer with European/US distribution hubs.",
+      "ownership_and_parentage": "Interpipe Holdings PLC (Cyprus), controlled by Victor Pinchuk family trusts."
+    },
+    "recent_drivers": [
+      "13-May-26 paid off final $111m of 8.375% 2026 Eurobonds from cash reserves; S&P upgraded to CCC+.",
+      "FY25 shipments totaled 470kt pipes and 89kt railway products amid H2-25 EAF downtime."
+    ],
+    "catalysts": [
+      {
+        "date": "Q1/Q2-2027",
+        "event": "Publication of Audited FY25/FY26 IFRS FS & EU/US Trade Quota Renewals",
+        "impact": "Positive if EBITDA holds >$150m and WC rebuild completes."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What share of FY26 cash balances sits offshore vs onshore Ukraine and how much of the $90m bank facility has been signed?",
+        "relevance": "Assesses liquidity buffer against winter grid strikes.",
+        "conviction_trigger": "Committed undrawn lines >$75m and positive H2-26 FOCF."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-30",
+    "period_reporting": "FY 2026 Audited IFRS Financial Statements",
+    "confirmation_status": "Estimated",
+    "ir_webcast_url": "https://interpipe.biz/en/financial-and-operational-results/"
+  },
+  "historical_notes": [
+    {
+      "id": "interpipe-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Interpipe Holdings (Audited FY24, Reviewed H125 & May-26 Bond Payoff)",
+      "source": "Interpipe IFRS & S&P/Fitch",
+      "status": "Archived / Previous Note Run",
+      "summary": "H125 rev $572.3m, EBITDA $165.6m, FCF $86.7m; May-13-26 redeemed final $111m of 8.375% Eurobond -> zero net debt ($67m bank debt vs $65m cash)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 284.0,
+      "fcf": 113.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -16,7 +16,7 @@
     "model_file": "Metinvest_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-28",
     "cognitive_credit_id": "metinvest",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
     "model_type": "corp",
@@ -1460,6 +1460,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1634,6 +1647,14 @@
     "last_reconciled": "2026-09-20"
   },
   "historical_notes": [
+    {
+      "id": "metinvest-20261228",
+      "date": "28-Dec-26",
+      "title": "Year-End CEO Outlook: $3.5bn FY26 Revenue & H2 Operating Loss Warning",
+      "source": "MegaProject / GMK (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "CEO Ryzhenkov guided FY26 revenue halving to ~$3.5bn (vs $7bn FY25) with H2 operating loss amid grid outages, Black Sea port blocks, and EU quota risks."
+    },
     {
       "date": "2026-12-24",
       "title": "22\u201323 Dec-26 Trade Policy Update \u2014 CEO Warning on EU CBAM & Quotas",

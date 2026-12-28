@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
@@ -215,6 +215,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "vfu-20261228",
+      "date": "28-Dec-26",
+      "title": "31-Dec-26 $273.66m Eurobond Early Redemption via US DFC Package",
+      "source": "Kyiv Independent / MediaSat (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Finalized arrangements to deploy US DFC financing (up to $350m package) for 31-Dec-26 early par redemption of $273.66m Eurobonds alongside tower solar resiliency rollout."
+    },
     {
       "date": "2026-12-27",
       "title": "31-Dec-26 Par Call Milestone: $273.66m 9.625% Feb-27 Notes via DFC Facility",
@@ -583,6 +591,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

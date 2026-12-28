@@ -1359,7 +1359,7 @@ const MASTER_ISSUERS = [
       "model_file": "Absa_Group_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-81eb-add0-ff0460aff5c5",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Absa_Group_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "bank",
       "financials_currency": "ZAR",
       "provenance": "financials built 22-Nov-26 from Absa Group FY2025 audited results and H1 2026 interim filings; quotes await [BBG] capture",
@@ -1395,10 +1395,11 @@ const MASTER_ISSUERS = [
         "cet1_pct": 12.8,
         "car_pct": 16.1,
         "observations": {
-          "notes": "H126 headline earnings R12.8bn (+8% YoY), revenue R58.8bn (+4% YoY), assets R2,282.4bn, ROE 15.0%, CET1 12.8% (12.1% ex-unappropriated profits; above 11.0-12.5% target), Total CAR 16.1%."
+          "notes": "H126 NPL ratio improved to 5.3% (vs 5.9% prior); CET1 12.8% (target 11.0-12.5%), CAR 16.1%."
         },
         "loans": 1400000.0,
-        "deposits": 1500000.0
+        "deposits": 1500000.0,
+        "npl_pct": 5.3
       }
     ],
     "capital_structure_tranches": [
@@ -12770,7 +12771,7 @@ const MASTER_ISSUERS = [
       "model_file": "Afreximbank_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-8140-99d7-d7dd5be43111",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Afreximbank_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "bank",
       "financials_currency": "USD",
       "provenance": "financials built 25-Nov-26 from Afreximbank FY2025 Audited & 9M 2026 IFRS Financial Statements; quotes await [BBG]",
@@ -12788,12 +12789,13 @@ const MASTER_ISSUERS = [
         "net_profit": 1200.0,
         "equity": 8400.0,
         "observations": {
-          "notes": "FY25 on-BS assets $42.3bn ($48.5bn incl. contingencies), net loans $33.5bn, deposits & customer accounts $9,087.7m, equity $8.4bn, PAT $1,200m."
+          "notes": "FY25 NPL ratio 2.43% with 194% coverage (97.57% Stage 1/2)."
         },
         "assets": 42300.0,
         "loans": 33500.0,
         "deposits": 9087.7,
-        "car_pct": 23.0
+        "car_pct": 23.0,
+        "npl_pct": 2.43
       },
       {
         "period": "9M26",
@@ -12805,9 +12807,10 @@ const MASTER_ISSUERS = [
         "equity": 9000.0,
         "net_profit": 813.5,
         "observations": {
-          "notes": "9M26 total assets $54.1bn incl. contingencies ($45.9bn on-BS), loans $36.2bn, equity $9.0bn, PAT $813.5m, CAR ~22.0%."
+          "notes": "9M26 NPL ratio 2.48% with 188% coverage; equity $9.0bn (+7.1% YTD), assets+contingencies $54.1bn."
         },
-        "car_pct": 22.0
+        "car_pct": 22.0,
+        "npl_pct": 2.48
       },
       {
         "period": "2024A",
@@ -17125,7 +17128,7 @@ const MASTER_ISSUERS = [
       "model_file": "airBaltic_Credit_Model.xlsx",
       "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -17290,6 +17293,7 @@ const MASTER_ISSUERS = [
       ],
       "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
       "recent_drivers": [
+        "23-Dec-26 received EUR 125m Tranche 2 DIP bringing drawn total to EUR 300m of EUR 350m; Ch.11 exit targeted mid-2027.",
         "17–22 Dec 26 SDNY Final Order & EUR 125m Tranche 2 Draw (EUR 300m/350m): Judge Beckerman entered Final DIP Order unlocking second EUR 125m winter draw (~EUR 300m of EUR 350m DIP envelope) ahead of 13-Mar-27 investment & 12-May-27 plan deadlines; Fitch withdrew ratings.",
         "17–22 Dec 26 SDNY Final €175m DIP Order & Fitch Withdrawal: Judge Beckerman approved Final Order for €175m Latvian state-backed superpriority DIP facility (unlocking second €125m draw for winter liquidity), airBaltic announced Vilnius-Düsseldorf exit, and Fitch withdrew LT ratings on lack of Ch.11 participation.",
         "17–18 Dec 26 SDNY Ch.11 Order: Judge Beckerman entered Final Order approving EUR 175m ($190m) DIP/emergency financing backed by Latvian state guarantee with priming priority; Ch.11 reorganization deadlines extended to 13-Mar-27 (binding investment agreements) and 12-May-27 (plan approval).",
@@ -17350,6 +17354,14 @@ const MASTER_ISSUERS = [
       "source": "airBaltic IR / SDNY Bankruptcy Docket"
     },
     "historical_notes": [
+      {
+        "id": "airbaltic-20261228",
+        "date": "28-Dec-26",
+        "title": "EUR 125m Tranche 2 DIP Receipt & Mid-2027 Ch.11 Exit Target",
+        "source": "airBaltic / Radio Skonto (23-28 Dec 26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Received EUR 125m Tranche 2 DIP on 23-Dec-26 (total drawn EUR 300m / EUR 350m state-guaranteed facility) post 17-Dec SDNY Final Order; restructuring completion targeted mid-2027."
+      },
       {
         "date": "2026-12-27",
         "title": "SDNY Ch.11 Final DIP Priming Order Entered (EUR 125m Tranche 2)",
@@ -23995,7 +24007,7 @@ const MASTER_ISSUERS = [
       "model_file": "Allwyn_Credit_Model.xlsx",
       "notion_id": "4341d0ad-68c6-8100-9ac9-cde689e9386a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Allwyn_Credit_Model.xlsx",
-      "last_updated": "2026-12-13",
+      "last_updated": "2026-12-28",
       "model_type": "Corporate Credit Model (9-Tab)",
       "financials_currency": "EUR",
       "provenance": "Allwyn International FY24/FY25 Annual Reports & Q3 2026 Interim Results (IR), read 12-Dec-26; quotes await [BBG]",
@@ -24017,7 +24029,8 @@ const MASTER_ISSUERS = [
         "net_leverage": 2.2,
         "observations": {
           "notes": "FY24 net revenue EUR 4,002.8m (total rev EUR 8,794.6m), Adj EBITDA EUR 1,545.5m (+4% YoY), net debt (incl. leases) EUR 3,365.3m (2.2x)."
-        }
+        },
+        "cfo": 529.0
       },
       {
         "period": "2025A",
@@ -24031,8 +24044,11 @@ const MASTER_ISSUERS = [
         "ebitda_margin_pct": 38.5,
         "net_leverage": 2.7,
         "observations": {
-          "notes": "FY25 net revenue EUR 4,112m (+4% YoY), Adj EBITDA EUR 1,584m (pro forma incl. PrizePicks EUR 1,905m), net debt/Adj EBITDA 2.7x."
-        }
+          "notes": "AR25 consolidated CFO EUR 513m (2024: EUR 529m); cash capex EUR 254m (2024: EUR 256m); Adj EBITDA - Capex EUR 1,330m (+5% YoY)."
+        },
+        "cfo": 513.0,
+        "capex": 254.0,
+        "fcf": 259.0
       },
       {
         "period": "Q326",
@@ -24044,10 +24060,12 @@ const MASTER_ISSUERS = [
         "reported_ebitda": 396.0,
         "ebitda": 396.0,
         "ebitda_margin_pct": 32.5,
-        "net_debt": 6641.0,
+        "net_debt": 6658.0,
         "observations": {
-          "notes": "Q326 standalone quarter net revenue EUR 1,220m (+19% YoY), Adj EBITDA EUR 396m (+6% YoY), net debt incl. leases EUR 6,641m post-OPAP combination & PrizePicks acquisition; FY26 Adj EBITDA consensus EUR 1,769m-1,891m."
-        }
+          "notes": "Q326 capex EUR 51m (-29% YoY post-UK tech rollout); net debt EUR 6,658m (3.5x LTM Adj EBITDA)."
+        },
+        "capex": 51.0,
+        "net_leverage": 3.5
       }
     ],
     "capital_structure_tranches": [
@@ -35823,7 +35841,7 @@ const MASTER_ISSUERS = [
       "model_file": "Attijariwafa_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-81eb-a52b-e64a9d1f949a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Attijariwafa_Credit_Model.xlsx",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-28",
       "model_type": "bank",
       "financials_currency": "MAD",
       "provenance": "Updated 25-Dec-26 from Attijariwafa Bank H1 2026 Results & AMMC Filing (30-Jun-26, MAD m); quotes await [BBG].",
@@ -35857,14 +35875,16 @@ const MASTER_ISSUERS = [
         "source": "Attijariwafa Bank FY25 Audited Consolidated Results (Casablanca / AMMC), read 27-Nov-26",
         "assets": 795500.0,
         "nii": 34900.0,
-        "net_profit": 12400.0,
+        "net_profit": 10600.0,
         "equity": 80500.0,
         "car_pct": 13.13,
         "observations": {
-          "notes": "FY25 assets MAD 795.5bn (+9.5% YoY), NBI MAD 34.9bn, total net income MAD 12.4bn (group share MAD 10.6bn, +16.2%), equity MAD 80.5bn (+11%), Tier 1 11.9%, Solvency/CAR 13.13% (13.73% H125), Cost of Risk 0.78%."
+          "notes": "FY25 NBI MAD 34.9bn (+5.6%), Group share NI MAD 10.6bn (+16.2%), CoR 0.78%."
         },
         "loans": 292841.1,
-        "deposits": 365270.4
+        "deposits": 365270.4,
+        "total_income": 34900.0,
+        "provisions": 3700.0
       },
       {
         "period": "H126",
@@ -35872,14 +35892,15 @@ const MASTER_ISSUERS = [
         "currency": "MAD",
         "source": "Attijariwafa Bank H1 2026 Consolidated Results & AMMC Filing (30-Jun-26, MAD m), read 25-Dec-26",
         "assets": 825300.0,
-        "loans": 355800.0,
+        "loans": 464300.0,
         "revenue": 18400.0,
         "net_profit": 7100.0,
         "car_pct": 13.31,
         "cost_to_income_pct": 36.8,
         "observations": {
-          "notes": "H1-26 Consolidated: Total Assets MAD 825.3bn (+11.9% YoY), Customer Loans MAD 355.8bn (+3.7% YTD), Morocco Deposits MAD 382bn (+12% YoY), NBI MAD 18.4bn (+4.0%), Net Income MAD 7.1bn (Group share MAD 5.9bn), Cost of Risk down 11.2% to MAD 1.2bn (50bps vs 62bps), CIR 36.8%, Consolidated CAR 13.31% (vs 12.0% BAM floor)."
-        }
+          "notes": "H126 NBI MAD 18.4bn (+4.0%), assets MAD 825.3bn (+11.9%), loans MAD 464.3bn (+11.2%), CoR dropped to 0.50% (MAD 1.2bn)."
+        },
+        "provisions": 1200.0
       }
     ],
     "capital_structure_tranches": [
@@ -42860,7 +42881,7 @@ const MASTER_ISSUERS = [
       "model_file": "Bank_CenterCredit_Credit_Model.xlsx",
       "notion_id": "42a1d0ad-68c6-8130-837f-fd086a325b7d",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_CenterCredit_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "Bank Credit Model (6-Tab Basel III)",
       "financials_currency": "KZT",
       "provenance": "Bank CenterCredit FY25 Audited KASE & 9M 2026 Financial Filings, read 2026-12-02; quotes await [BBG]",
@@ -42894,12 +42915,13 @@ const MASTER_ISSUERS = [
         "net_profit": 268325.0,
         "roe_pct": 31.61,
         "observations": {
-          "notes": "FY25 audited assets KZT 8,521.0bn, net loans KZT 4,500.3bn, deposits KZT 6,615.0bn, PAT KZT 268.3bn, ROE 31.6%, k2 CAR 17.6%, k1 CET1 17.6%."
+          "notes": "Moody's upgraded to Baa3 (Sep-25) & affirmed Baa3 Stable (Sep-26); S&P Stage 3/NPA metric ~5.5-6.0% vs ~7% sector average."
         },
         "loans": 4500319.0,
         "deposits": 6615016.0,
         "car_pct": 17.6,
-        "cet1_pct": 17.6
+        "cet1_pct": 17.6,
+        "npl_pct": 5.5
       },
       {
         "period": "9M26",
@@ -43849,7 +43871,7 @@ const MASTER_ISSUERS = [
       "model_file": "Bank_Muscat_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-81f6-8679-d02412a75853",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bank_Muscat_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "bank",
       "financials_currency": "OMR",
       "provenance": "financials built 26-Nov-26 from Bank Muscat FY24/FY25 Audited & 9M 2026 MSX Statements + XS3184474891; quotes await [BBG]",
@@ -43884,7 +43906,9 @@ const MASTER_ISSUERS = [
         },
         "loans": 10731.0,
         "deposits": 10430.0,
-        "assets": 15114.0
+        "assets": 15114.0,
+        "npl_pct": 3.6,
+        "cet1_pct": 18.0
       },
       {
         "period": "9M26",
@@ -43894,10 +43918,14 @@ const MASTER_ISSUERS = [
         "assets": 15998.0,
         "net_profit": 209.2,
         "observations": {
-          "notes": "9M26 NPAT OMR 209.18m (+9.2% YoY vs OMR 191.57m), assets OMR 15.998bn (+9.9% YoY), net impairment charges fell 25% YoY to OMR 32.76m."
+          "notes": "9M26 net profit OMR 209.18m (+9.2% YoY), impairments down to OMR 32.76m (vs 43.63m 9M25); Stage 3 NPL 3.6% (87% coverage), CAR 18.69%, CET1 ~18.0%."
         },
         "loans": 11552.0,
-        "deposits": 10919.0
+        "deposits": 10919.0,
+        "npl_pct": 3.6,
+        "car_pct": 18.69,
+        "cet1_pct": 18.0,
+        "provisions": 32.76
       }
     ],
     "capital_structure_tranches": [
@@ -47435,6 +47463,280 @@ const MASTER_ISSUERS = [
   },
   {
     "metadata": {
+      "id": "bazan",
+      "name": "Bazan Group (Oil Refineries Ltd.)",
+      "ticker": "ORL",
+      "country": "Israel",
+      "region": "Middle East",
+      "sector": "Energy",
+      "type": "corp",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "tier": "BBB",
+      "benchmark_bond": "Bazan Series O NIS Debentures (~$215m) & Series Q 4.50% 2030-36 ($138m)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Bazan_Group_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bazan_Group_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "corporate",
+      "financials_currency": "USD",
+      "provenance": "Built 28-Dec-26 from Bazan Ltd. EY-Reviewed Q3/9M 2026 Interim Financial Report (24-Nov-26) and EY-Audited FY2025 Consolidated FS & Presentations (USD m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-81e0-9608-d3f0b18d181a",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Bazan Ltd. FY2025 Annual Consolidated FS & Investor Presentation (2024 Comparative, USD m)",
+        "revenue": 7542.0,
+        "calculated_ebitda": 396.0,
+        "reported_ebitda": 396.0,
+        "ebitda": 396.0,
+        "net_profit": 113.0,
+        "cfo": 441.0,
+        "capex": 187.0,
+        "fcf": 254.0,
+        "cash": 752.0,
+        "gross_debt": 1204.0,
+        "net_debt": 452.0,
+        "equity": 1764.0,
+        "observations": {
+          "notes": "Refining margin $10.2/bbl ($9.6/bbl pro forma). Cash figure reflects liquid financial assets ($752m); presentation gross financial debt $1,204m vs net financial debt $452m (1.1x LTM)."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Bazan Ltd. Audited FY2025 Consolidated FS (Q3 2026 Report Comparative, Kost Forer Gabbay & Kasierer / EY, USD m)",
+        "revenue": 5841.0,
+        "gross_profit": 170.0,
+        "calculated_ebitda": 352.0,
+        "reported_ebitda": 446.0,
+        "ebitda": 352.0,
+        "da": 206.0,
+        "ebit": 146.0,
+        "net_profit": 47.0,
+        "cfo": 297.0,
+        "capex": 259.0,
+        "cash_interest": 99.0,
+        "change_in_working_capital": 26.0,
+        "tax_expense": 66.0,
+        "fcf": 38.0,
+        "cash": 615.0,
+        "gross_debt": 1261.0,
+        "net_debt": 667.0,
+        "total_assets": 4450.0,
+        "equity": 1746.0,
+        "observations": {
+          "notes": "Operating income $146m includes $160m loss-of-income insurance recognition following June 2025 Operation Rising Lion missile damage. Accounting gross debt $1,261m (ST $191m + LT bank $376m + Debentures $694m); presentation net financial debt $667m incl 52% Cantium ($633m ex-Cantium, 1.5x)."
+        }
+      },
+      {
+        "period": "9M26",
+        "is_audited": false,
+        "currency": "USD",
+        "source": "Bazan Ltd. EY-Reviewed Q3/9M 2026 Condensed Consolidated Interim FS (approved 24-Nov-26, USD m)",
+        "revenue": 7752.0,
+        "gross_profit": 900.0,
+        "calculated_ebitda": 964.0,
+        "reported_ebitda": 971.0,
+        "ebitda": 964.0,
+        "da": 164.0,
+        "ebit": 800.0,
+        "net_profit": 609.0,
+        "cfo": 352.0,
+        "capex": 144.0,
+        "cash_interest": 85.0,
+        "change_in_working_capital": -606.0,
+        "tax_expense": 43.0,
+        "fcf": 208.0,
+        "cash": 740.0,
+        "gross_debt": 1383.0,
+        "net_debt": 690.0,
+        "total_assets": 5548.0,
+        "equity": 2236.0,
+        "observations": {
+          "notes": "Record 9M26 refining margin $21.4/bbl (Q3 $32.5/bbl, Q3 Adj EBITDA $500m, Q3 NI $354m) amid regional distillate tightness; $606m working capital build absorbed part of cash flow. Accounting debt $1,383m (ST $217m + LT bank $419m + Debentures $747m); presentation net debt $690m incl Cantium (0.6x LTM; 0.4x covenant ratio)."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Bazan Debentures Series L (TASE NIS, swapped to USD)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 284.0,
+        "coupon": "NIS Fixed (swapped to USD)",
+        "maturity": "2032-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli",
+        "notes": "Adjusted par value $284m (fair value $288m) as at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Bazan Debentures Series O (TASE NIS, swapped to USD)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 215.0,
+        "coupon": "NIS Fixed (swapped to USD)",
+        "maturity": "2034-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli",
+        "notes": "Adjusted par value $215m (fair value $223m) as at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Bazan Debentures Series M (TASE NIS, swapped to USD)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 161.0,
+        "coupon": "NIS Fixed (swapped to USD)",
+        "maturity": "2031-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli",
+        "notes": "Adjusted par value $161m (fair value $168m) as at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Bazan Debentures Series Q 4.50% Amortising 2030-2036",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 131.0,
+        "coupon": "4.500% Fixed (swapped to USD)",
+        "maturity": "2036-09-25",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli",
+        "notes": "Issued Jun-26 ($138m net proceeds); 14 semi-annual installments Mar-30 to Sep-36."
+      },
+      {
+        "tranche_name": "Bazan Debentures Series J (TASE NIS)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 79.0,
+        "coupon": "NIS Fixed",
+        "maturity": "2028-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli",
+        "notes": "Adjusted par value $79m (fair value $75m) as at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Syndicated & Bilateral USD Bank Term Loans (SOFR + Spread)",
+        "instrument_type": "Senior Bank Term Loans",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 636.0,
+        "coupon": "SOFR + spread",
+        "maturity": "2034-12-31",
+        "seniority": "Senior Bank Debt (Cross-Default Syndication)",
+        "governing_law": "Israeli",
+        "notes": "$419m non-current + $217m current loans & borrowings incl. $130m new 2032-2034 bank loans raised Jan/Mar/Apr-26."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 189.0,
+      "2027": 195.0,
+      "2028": 204.0,
+      "2029": 168.0,
+      "2030_plus": 706.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 4.5,
+      "restructuring_framework": "Israeli Companies Law & Debenture Deeds of Trust",
+      "thesis": "Strong asset coverage anchored by Israel's largest coastal refinery (9.8mtpa, 65% local fuel share), $2,095m PP&E, and $1,131m liquidity vs $690m net financial debt (0.6x LTM EBITDA); cyclicality and Haifa Bay 2030 relocation policy represent medium-term overhangs."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "< 5.0x Net Debt / Adj. EBITDA (Actual 30-Sep-26: 0.4x)",
+      "equity_covenant": "> $750m Adj. Equity (Actual: $2,086.8m) & > 20.0% Equity/Assets (Actual: 44.1%)",
+      "liquidity_covenant": "> $75m Cash + Unused Binding Facilities (Actual: $1,130.7m); DSCR > 1.1x (Actual: 6.8x)",
+      "headroom": "Substantial covenant headroom across all syndication and debenture tests as at 30-Sep-26."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Q4 2026 CCR Periodic Maintenance & Liquidity Buffer",
+        "management_target": "Complete CCR turnaround in Q4 2026 while preserving >$1.1bn liquidity and sub-1.0x leverage",
+        "current_runrate": "9M26 Adj EBITDA $971m (margin $21.4/bbl), Net Debt $690m (0.6x), Liquidity $1,130.7m",
+        "tracking_status": "Outperforming"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Neutral / Constructive Crossover",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Bazan's 9M26 earnings surged to $971m Adj. EBITDA and $609m net income on $21.4/bbl refining margins, deleveraging net debt to 0.6x ($690m incl. Cantium) with $1.13bn liquidity. Geopolitical war damage risk (Haifa Bay), Q4-26 CCR turnaround capex, and Israel Gov Resolution 1231 relocation negotiations keep credit quality capped around ilA+ Negative."
+      },
+      "positives": [
+        "Dominant 65% domestic fuel market share with 9.8mtpa complex refining capacity and integrated Carmel Olefins/Gadiv petchem chain.",
+        "Massive 9M26 earnings inflection ($971m Adj. EBITDA vs $248m 9M25) reduced covenant net leverage to 0.4x and DSCR to 6.8x.",
+        "Proactive maturity extension via $138m Series Q 2030-2036 debentures and $130m 2032-2034 bank loans; $550m short-term secured credit lines extended to Sep-27.",
+        "52% US Gulf shallow-water oil & gas associate Cantium contributed $91m proportionate 9M26 Adj. EBITDA."
+      ],
+      "negatives": [
+        "Acute physical security exposure at Haifa Bay (Operation Rising Lion Jun-25 missile strike required $50m/$41m restoration capex and $160m/$85m insurance recoveries).",
+        "Long-term regulatory overhang from Government Resolution 1231 (Haifa Bay phase-out/relocation; Bazan served formal breach notice Sep-26).",
+        "Polymers segment remains loss-making (-$5m 9M26 EBITDA) and Q4-26 CCR turnaround temporarily curtails throughput.",
+        "High working capital sensitivity ($606m WC outflow in 9M26 on higher crude/product prices)."
+      ],
+      "background": {
+        "operational_perimeter": "9.8mtpa Haifa crude refinery, 800ktpa polymers (Carmel Olefins), Gadiv aromatics, and 52% stake in Cantium (Gulf of America).",
+        "ownership_and_parentage": "Listed on TASE (ORL); controlled by Israel Petrochemical Enterprises Ltd."
+      },
+      "recent_drivers": [
+        "Q3 2026 Adjusted EBITDA hit $500m ($32.5/bbl refining margin) lifting 9M26 Adj. EBITDA to $971m and net profit to $609m.",
+        "Issued Series Q 4.50% NIS debentures ($138m net) in Jun-26 and raised $130m 2032-34 bank loans; paid $155m YTD dividends."
+      ],
+      "catalysts": [
+        {
+          "date": "Q4-2026 / Q1-2027",
+          "event": "Q4 CCR turnaround completion & FY26 audited results (Mar-27)",
+          "impact": "Neutral/Positive — confirms post-turnaround run-rate and insurance settlement close."
+        },
+        {
+          "date": "2027",
+          "event": "Israel Gov Resolution 1231 taskforce negotiations",
+          "impact": "High — determines Haifa Bay transition compensation and timeline."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What is the expected Q4-26 CCR turnaround capex and throughput impact, and how much of the remaining insurance claim is still unrecognised?",
+          "relevance": "Bridges Q4 cash flow and full-year 2026 FCF.",
+          "conviction_trigger": "Full insurance collection and smooth Q1-27 restart sustain <0.8x net leverage."
+        },
+        {
+          "question": "What is the base-case timeline and compensation framework for Government Resolution 1231 following the Sep-26 breach notice?",
+          "relevance": "Existential medium-term capex/asset life driver for Haifa Bay.",
+          "conviction_trigger": "Binding extension or compensated transition framework."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-03-25",
+      "period_reporting": "FY 2026 Audited Financial Statements",
+      "confirmation_status": "Estimated (TASE Annual Cycle)",
+      "ir_webcast_url": "https://www.bazan.co.il/en/investors/"
+    },
+    "historical_notes": [
+      {
+        "id": "bazan-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Bazan Group (EY-Reviewed 9M26 & Audited FY25)",
+        "source": "Bazan Q3 2026 Report (24-Nov-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "9M26 rev $7,752m, Adj EBITDA $971m (Q3 $500m), NI $609m, CFO $352m, FCF $208m, Net Debt $690m (0.6x), Liquidity $1,131m."
+      }
+    ]
+  },
+  {
+    "metadata": {
       "id": "bbk",
       "name": "Bank of Bahrain and Kuwait B.S.C.",
       "ticker": "BBK",
@@ -49448,6 +49750,221 @@ const MASTER_ISSUERS = [
     "supplementary_data": {
       "debt_maturities_quality": "legacy_unverified_needs_prospectus"
     }
+  },
+  {
+    "metadata": {
+      "id": "bezeq",
+      "name": "Bezeq The Israel Telecommunication Corp.",
+      "ticker": "BEZQ",
+      "country": "Israel",
+      "region": "Middle East",
+      "sector": "Telecom, Media & Tech",
+      "type": "corp",
+      "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+      "tier": "A",
+      "benchmark_bond": "Bezeq Series 11 3.20% Jun-2030 & Series 13 2.79% Dec-2035 (TASE NIS)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Bezeq_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bezeq_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "corporate",
+      "financials_currency": "ILS",
+      "provenance": "Built 28-Dec-26 from Bezeq Audited FY2025 Consolidated FS (09-Mar-26) & Reviewed Q3/9M 2026 Results (11-Nov-26, ILS m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-8124-861a-c58431820207",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "ILS",
+        "source": "Bezeq Group FY2024 & FY2025 Consolidated Financial Statements (ILS m)",
+        "revenue": 8880.0,
+        "calculated_ebitda": 3494.0,
+        "reported_ebitda": 3800.0,
+        "ebitda": 3494.0,
+        "da": 1844.0,
+        "ebit": 1650.0,
+        "cfo": 3420.0,
+        "capex": 1742.0,
+        "fcf": 1271.0,
+        "gross_debt": 9614.0,
+        "net_debt": 4950.0,
+        "observations": {
+          "notes": "FY24 total gross debt incl. leases ILS 9,614m (ST bank/debentures 1,123 + ST leases 438 + LT bank/debentures 6,523 + LT leases 1,530); company net financial debt ILS 4,950m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "ILS",
+        "source": "Bezeq Group FY2025 Consolidated Financial Statements (09-Mar-26, ILS m)",
+        "revenue": 8700.0,
+        "calculated_ebitda": 3704.0,
+        "reported_ebitda": 4000.0,
+        "ebitda": 3704.0,
+        "da": 1687.0,
+        "ebit": 2017.0,
+        "net_profit": 1420.0,
+        "cfo": 3100.0,
+        "capex": 1680.0,
+        "fcf": 1130.0,
+        "cash": 643.0,
+        "gross_debt": 9765.0,
+        "net_debt": 4980.0,
+        "observations": {
+          "notes": "FY25 Comparable EBITDA ILS 3,740m, Adj. EBITDA ILS 4,000m, Comp Net Profit ILS 1,090m. Gross debt incl. leases ILS 9,765m (ST debt 992 + ST leases 425 + LT debt 6,818 + LT leases 1,530); net financial debt ILS 4,980m (1.4x)."
+        }
+      },
+      {
+        "period": "9M26",
+        "is_audited": false,
+        "currency": "ILS",
+        "source": "Bezeq Group Q3/9M 2026 Financial Results Release (11-Nov-26, ILS m)",
+        "revenue": 6505.0,
+        "calculated_ebitda": 2920.0,
+        "reported_ebitda": 2920.0,
+        "ebitda": 2920.0,
+        "ebit": 1308.0,
+        "capex": 1239.0,
+        "fcf": 859.0,
+        "cash": 1450.0,
+        "net_debt": 5540.0,
+        "observations": {
+          "notes": "9M26 Core revenues ILS 6,095m (+3.0% YoY), Q3 Comp EBITDA crossed ILS 1.01bn (+8.0% YoY), Q3 Comp Net Profit ILS 372m (+44% YoY). Cash & ST investments ILS 1,450m; net financial debt ILS 5,540m (1.6x) post dividend timing; Dec-26 issued >ILS 1.2bn additional domestic debentures."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Bezeq Series 11 Unlinked Fixed Debentures due Jun-2030 (TASE 2300234)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 650.0,
+        "coupon": "3.200% Fixed",
+        "maturity": "2030-06-01",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli"
+      },
+      {
+        "tranche_name": "Bezeq Series 12 CPI-Linked Debentures due Jun-2030 (TASE 2300242)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 450.0,
+        "coupon": "1.700% + CPI",
+        "maturity": "2030-06-01",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli"
+      },
+      {
+        "tranche_name": "Bezeq Series 14 CPI-Linked Debentures due Jun-2035 (TASE 2300317)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 450.0,
+        "coupon": "0.580% + CPI",
+        "maturity": "2035-06-01",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli"
+      },
+      {
+        "tranche_name": "Bezeq Series 13 Unlinked Fixed Debentures due Dec-2035 (TASE 2300309)",
+        "instrument_type": "TASE Domestic Debenture",
+        "currency": "ILS",
+        "amount_outstanding_usd_m": 600.0,
+        "coupon": "2.790% Fixed",
+        "maturity": "2035-12-01",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Israeli"
+      }
+    ],
+    "debt_maturities": {
+      "2026": 450.0,
+      "2027": 992.0,
+      "2030_plus": 6818.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 98.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 98.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 5.5,
+      "restructuring_framework": "Israeli Insolvency & Economic Rehabilitation Law",
+      "thesis": "Incumbent national fixed-line & fiber monopoly (>3m homes passed) plus Pelephone 5G and yes TV; 1.6x net leverage and ILS 1.1bn+ annual FCF provide >4x EV coverage over net debt."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Deed of trust & financial policy guardrail ~1.5x-2.0x Net Debt / Comp EBITDA (Actual Q3-26: 1.6x)",
+      "headroom": "Ample IG headroom backed by ilAA / Aa2.il ratings and >ILS 1.45bn cash + Dec-26 ILS 1.2bn+ tap."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "FY26 Gross Capex & FCF Inflection Post-Fiber Peak",
+        "management_target": "FY26 gross capex ~ILS 1.6bn; 2029 core revenue target ILS 8.7bn-8.9bn",
+        "current_runrate": "9M26 Net Capex ILS 1,239m, 9M26 FCF ILS 859m (+4.4% YoY)",
+        "tracking_status": "On Track"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Neutral (High-Grade Domestic Anchor)",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Israel's incumbent telecom operator continues compounding FCF as nationwide fiber deployment (>3m homes) passes peak capex, lifting 9M26 FCF +4.4% YoY to ILS 859m and Q3 Comp EBITDA above ILS 1.01bn. Leverage remains conservative at 1.6x net debt/EBITDA (ilAA / Aa2.il) following Dec-26 >ILS 1.2bn bond issuance."
+      },
+      "positives": [
+        "Incumbent fixed broadband/fiber backbone (>3m homes passed) driving +3.0% YoY core revenue growth in 9M26.",
+        "Declining capex intensity post-fiber peak supporting >ILS 1.1bn annual FCF conversion.",
+        "Conservative 1.6x net leverage and deep TASE institutional market access (Dec-26 >ILS 1.2bn debenture tap)."
+      ],
+      "negatives": [
+        "Generous dividend and share buyback distributions keep net debt near ILS 5.0-5.5bn rather than zeroing out.",
+        "Intense domestic mobile/TV competition (Pelephone/yes) and Israeli regulatory wholesale tariff oversight.",
+        "Domestic ILS-only revenue base and regional geopolitical/CPI indexation sensitivity on Series 12/14."
+      ],
+      "background": {
+        "operational_perimeter": "Integrated Israeli telecom group spanning Bezeq Fixed-Line (fiber/wholesale), Pelephone (mobile/5G), Bezeq International, and yes (pay-TV).",
+        "ownership_and_parentage": "TASE-listed (BEZQ); widely held following historic B Communications stake sell-down."
+      },
+      "recent_drivers": [
+        "Q3-26 Comp EBITDA surpassed ILS 1.01bn (+8.0% YoY) and Comp Net Profit jumped +44% to ILS 372m.",
+        "Issued >ILS 1.2bn domestic debentures in Dec-26 to pre-fund 2027 maturities and bolster liquidity."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-03-10",
+          "event": "FY 2026 Audited Results & FY27 Capex/FCF Guidance",
+          "impact": "Positive if capex steps down below ILS 1.5bn."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What is the sustainable post-fiber maintenance capex run-rate in 2027-2028 and target dividend payout ratio?",
+          "relevance": "Determines deleveraging pace vs shareholder distributions.",
+          "conviction_trigger": "Capex <16% of revenue keeps net leverage <=1.5x."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-03-10",
+      "period_reporting": "FY 2026 Audited Financial Statements",
+      "confirmation_status": "Estimated (TASE Annual Cycle)",
+      "ir_webcast_url": "https://www.bezeq.co.il/ir/reports/reports/"
+    },
+    "historical_notes": [
+      {
+        "id": "bezeq-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Bezeq Group (FY25 Audited & 9M26 Results)",
+        "source": "Bezeq FY25 FS & Q3-26 Release",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev ILS 8,700m, Comp EBITDA ILS 3,740m, FCF ILS 1,130m; 9M26 rev ILS 6,505m, FCF ILS 859m, Net Debt ILS 5,540m (1.6x); Dec-26 >ILS 1.2bn bond issue."
+      }
+    ]
   },
   {
     "metadata": {
@@ -55303,7 +55820,7 @@ const MASTER_ISSUERS = [
       "model_file": "Braskem_Credit_Model.xlsx",
       "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "cognitive_credit_id": "braskem",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
       "model_type": "corp",
@@ -57444,6 +57961,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "braskem-20261228",
+        "date": "28-Dec-26",
+        "title": "Late-Dec NY Restructuring Talks ($11B Debt / $4.9B Recap Plan)",
+        "source": "ICIS / El-Fondo (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "High-level NY creditor talks continued into late Dec-26 on final maturity schedules, coupons, and cross-class treatment under the ~$4.9bn recap plan ($1.3bn Petrobras + $3.6bn D2E)."
+      },
       {
         "date": "2026-12-27",
         "title": "17-Jan-27 Definitive Plan Window Post-180-Day RJ Stay Extension",
@@ -79542,7 +80067,7 @@ const MASTER_ISSUERS = [
       "model_file": "Digi_Communications_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-8123-abce-d7fe6b23679d",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Digi_Communications_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "Digi Communications FY25 Audited Report & Q3/9M 2026 Earnings Filing, read 28-Nov-26",
@@ -79570,7 +80095,7 @@ const MASTER_ISSUERS = [
         "is_audited": false,
         "currency": "EUR",
         "source": "Digi Communications Q3/9M 2026 Results Filing, read 28-Nov-26",
-        "revenue": 1800.0,
+        "revenue": 1823.5,
         "ebitda": 528.0,
         "reported_ebitda": 528.0,
         "ebitda_margin_pct": 29.3,
@@ -79578,9 +80103,10 @@ const MASTER_ISSUERS = [
         "net_debt": 1800.0,
         "net_leverage": 2.7,
         "observations": {
-          "notes": "9M26 revenue €1.8bn (+11% YoY; Q3 €633m-€640m), Adj EBITDA ex-leases €528m (+21% YoY; Q3 €197m), Q326 capex €207m, net debt ~€1.8bn (co. leverage 2.7x)."
+          "notes": "9M26 rev EUR 1,823.5m (+11.3% YoY), Adj EBITDA ex-leases EUR 528.0m (+21% YoY, Q3 EUR 197.2m), CFO EUR 473.6m; FY26 group capex guidance EUR 720-730m."
         },
-        "calculated_ebitda": 528.0
+        "calculated_ebitda": 528.0,
+        "cfo": 473.6
       },
       {
         "period": "2024A",
@@ -83203,7 +83729,7 @@ const MASTER_ISSUERS = [
       "model_file": "DTEK_Credit_Model.xlsx",
       "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-28",
       "cognitive_credit_id": "dtek",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
       "model_type": "corp",
@@ -84684,6 +85210,7 @@ const MASTER_ISSUERS = [
         "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
       },
       "recent_drivers": [
+        "26-Dec-26 post-Christmas ballistic strikes hit Kyiv, Odesa & Dnipropetrovsk grid infrastructure; H126 repair investments totaled UAH 7.2bn (FY25: UAH 16bn).",
         "Dec 22–23 Coordinated Grid & Frontline Strikes: Ballistic/drone assault entering 23-Dec left ~330,000 Kyiv households without power under Ukrenergo emergency blackouts, following 22-Dec aerial bomb strike on a frontline production site injuring 3 energy workers.",
         "Dec 20 Odesa Restoration: Restored cable infrastructure reconnecting 75,000 Odesa households amid heavy December grid attrition.",
         "22-Dec-26 Frontline Production Site Aerial Strike: On Energy Workers' Day (22-Dec-26), a Russian aerial bomb struck a DTEK production facility in a frontline region, injuring 3 employees and damaging operational vehicles and buildings, underscoring persistent physical grid/asset attrition.",
@@ -84722,6 +85249,14 @@ const MASTER_ISSUERS = [
       ]
     },
     "historical_notes": [
+      {
+        "id": "dtek-20261228",
+        "date": "28-Dec-26",
+        "title": "Post-Christmas Ballistic Strikes & 2026 Grid Restoration Update",
+        "source": "DTEK / Reuters / WAM (26-28 Dec 26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "26-Dec-26 post-Christmas ballistic missile attacks caused blackouts across Kyiv, Odesa (>60% high-voltage substations hit cumulatively), and Dnipropetrovsk; ~9m customer restorations in 2026; H126 repair capex UAH 7.2bn (FY25 UAH 16bn)."
+      },
       {
         "date": "2026-12-24",
         "title": "22–23 Dec-26 Operational Update — Kyiv 330k Blackouts & Frontline Strike",
@@ -89062,7 +89597,7 @@ const MASTER_ISSUERS = [
       "model_file": "Eleving_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eleving_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "Eleving Group FY2025 Annual Report (2024A/2025A) & 9M 2026 Unaudited Interim Report (Nasdaq Baltic / Luxembourg); Oct-26 EUR 200m 9.0% 2032 bond & Nov-26 13% 2028 call",
@@ -89394,7 +89929,16 @@ const MASTER_ISSUERS = [
         "relevance": "IPO equity listing raises dividend expectations vs bondholder deleveraging.",
         "conviction_trigger": "Capitalization sustained >30%."
       }
-    ]
+    ],
+    "recovery_analysis": {
+      "distressed_floor_px": 82.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 82.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 4.5,
+      "restructuring_framework": "Luxembourg / Baltic Senior Secured Bond Trust Deed",
+      "thesis": "EUR 475m Senior Secured 2030/2032 bonds backed by diversified Baltic/African vehicle & consumer loan receivables (~EUR 372m+ net portfolio) and EUR 108m 9M26 EBITDA (3.6x net leverage)."
+    }
   },
   {
     "metadata": {
@@ -95343,7 +95887,7 @@ const MASTER_ISSUERS = [
       "model_file": "Endeavour_Mining_plc_Credit_Model.xlsx",
       "notion_id": "3e81d0ad-68c6-8143-9022-fa4c5d31497a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Endeavour_Mining_plc_Credit_Model.xlsx",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "financials built 27-Nov-26 from Endeavour Mining FY24/FY25 Annual Reports & Q326 Results (LSE/TSX); quotes await [BBG]",
@@ -95363,7 +95907,9 @@ const MASTER_ISSUERS = [
           "notes": "FY24 Adjusted EBITDA ~$1.33bn, net debt ~$732m, net debt/Adj EBITDA 0.55x."
         },
         "calculated_ebitda": 1330.0,
-        "revenue": 2675.9
+        "revenue": 2675.9,
+        "cfo": 943.4,
+        "fcf": 313.0
       },
       {
         "period": "2025A",
@@ -95376,24 +95922,32 @@ const MASTER_ISSUERS = [
         "net_debt": 158.0,
         "net_leverage": 0.07,
         "observations": {
-          "notes": "FY25 production 1,209 koz at $1,433/oz AISC; Adj EBITDA $2,316m (+75% YoY), record FCF $1,156m, net debt slashed to $158m (0.07x leverage)."
+          "notes": "Record FY25 CFO $1,663.7m and FCF $1,156.0m cut net debt by $574m to $158m."
         },
-        "revenue": 4233.9
+        "revenue": 4233.9,
+        "cfo": 1663.7,
+        "cash": 452.0,
+        "gross_debt": 597.0
       },
       {
         "period": "9M26",
         "is_audited": false,
         "currency": "USD",
-        "source": "Endeavour Mining Q3/9M26 Financial Results (LSE), read 27-Nov-26",
+        "source": "Endeavour Mining plc Q3/9M 2026 Financial Results (12-Nov-26, USD m)",
         "ebitda": 2250.0,
         "cash": 849.0,
         "gross_debt": 586.0,
         "net_debt": -263.0,
         "net_leverage": -0.1,
         "observations": {
-          "notes": "9M26 YTD Adj EBITDA $2.25bn (+38% YoY); gross debt cut to $586m vs cash $849m -> moved to $263m NET CASH at Q326."
+          "notes": "9M26 record FCF $1,023m (Q3 $261m) flipped balance sheet to $263m net cash ($586m gross debt)."
         },
-        "calculated_ebitda": 2250.0
+        "calculated_ebitda": 2250.0,
+        "revenue": 3680.0,
+        "reported_ebitda": 2250.0,
+        "cfo": 1461.0,
+        "capex": 438.9,
+        "fcf": 1023.0
       }
     ],
     "capital_structure_tranches": [
@@ -99048,7 +99602,7 @@ const MASTER_ISSUERS = [
       "model_file": "e_PPF_Telecom_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-81ba-84f1-d64600f35b5f",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/e_PPF_Telecom_Credit_Model.xlsx",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "e& PPF Telecom FY25 Audited Annual Report & H126 Euronext Dublin Filings, read 28-Nov-26",
@@ -99069,7 +99623,8 @@ const MASTER_ISSUERS = [
         "observations": {
           "notes": "FY24 revenue EUR 2,123m, EBITDA EUR 1,005m."
         },
-        "net_leverage": 1.9
+        "net_leverage": 1.9,
+        "capex": 352.0
       },
       {
         "period": "2025A",
@@ -99099,8 +99654,9 @@ const MASTER_ISSUERS = [
         "ebitda_margin_pct": 48.4,
         "net_leverage": 1.9,
         "observations": {
-          "notes": "H126 revenue EUR 1,292m (+14.2% YoY), EBITDA EUR 625m (EBITDAaL EUR 582m, +13.6% YoY), net leverage improved to 1.90x (<2.0x target)."
-        }
+          "notes": "H126 revenue EUR 1.3bn (+14.2% YoY incl SBB/UPC Slovakia), EBITDA EUR 625m (+13.6%), capex ex-spectrum EUR 190m (14.7% of rev)."
+        },
+        "capex": 190.0
       }
     ],
     "capital_structure_tranches": [
@@ -107923,7 +108479,7 @@ const MASTER_ISSUERS = [
       "model_file": "Ferrexpo_Credit_Model.xlsx",
       "notion_id": "4411d0ad-68c6-81f8-8dc8-dfed1a1c9f9a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ferrexpo_Credit_Model.xlsx",
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "Built 25-Dec-26 from Ferrexpo plc Audited FY24-FY25 Annual Results & MHA-Reviewed H1 2026 Interim Results PDFs + Q3-26 Production Report (USD m); quotes await [BBG].",
@@ -108154,6 +108710,14 @@ const MASTER_ISSUERS = [
       "source": "Ferrexpo plc LSE Reporting Calendar"
     },
     "historical_notes": [
+      {
+        "id": "ferrexpo-20261228",
+        "date": "28-Dec-26",
+        "title": "Grid-Driven Pellet Line Halts & Delayed VAT Refunds",
+        "source": "Mining.com / SteelOrbis (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Late-Dec grid missile strikes forced intermittent Poltava pellet production halts, servicing European clients from inventory amid delayed state VAT refunds."
+      },
       {
         "date": "2026-12-26",
         "title": "Dec-26 Legal Update: Supreme Court FPM Ruling & UAH 676.5m Re-Audit",
@@ -117056,7 +117620,7 @@ const MASTER_ISSUERS = [
       "model_file": "Genel_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-8191-960e-d1669e7d5c78",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Genel_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "Genel Energy plc FY2024/FY2025 Results, H1 2026 Results & Q3-26 Trading Update (LSE: GENL) + 14-Dec-26 Capricorn $436m Acquisition Close",
@@ -117370,7 +117934,16 @@ const MASTER_ISSUERS = [
         "relevance": "Non-operating receipts could accelerate $125m bridge extinguishment.",
         "conviction_trigger": "Cash receipt >$30m applied to bridge debt reduction."
       }
-    ]
+    ],
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 4.0,
+      "restructuring_framework": "English / Norwegian Bond Terms (Post-Capricorn $436m Combination)",
+      "thesis": "Post-14-Dec-26 Capricorn Energy all-share merger unifies $194m Q3-26 Genel cash ($108m net cash) with UK North Sea, Egypt, and Kurdistan Tawke production backing the $200m Apr-30 bond and $125m MCB bridge."
+    }
   },
   {
     "metadata": {
@@ -138774,6 +139347,191 @@ const MASTER_ISSUERS = [
   },
   {
     "metadata": {
+      "id": "interpipe",
+      "name": "Interpipe Holdings PLC",
+      "ticker": "INRP",
+      "country": "Ukraine",
+      "region": "CEEMEA",
+      "sector": "Metals & Mining",
+      "type": "corp",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "tier": "CCC",
+      "benchmark_bond": "EX-2026 Eurobond (XS2333664717 $300m 8.375% Redeemed in Full 13-May-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Interpipe_Holdings_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Interpipe_Holdings_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "corporate",
+      "financials_currency": "USD",
+      "provenance": "Built 28-Dec-26 from Interpipe Holdings PLC Audited FY2024 FS, Reviewed H1 2025 Interim IFRS FS, and May-26 S&P/Fitch Eurobond Redemption Disclosures (USD m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-8104-8d97-fc0d9df211de",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Interpipe Holdings PLC Audited FY2024 IFRS FS & H1 2025 Comparative BS (USD m)",
+        "revenue": 1050.4,
+        "calculated_ebitda": 284.0,
+        "reported_ebitda": 284.0,
+        "ebitda": 284.0,
+        "net_profit": 277.4,
+        "capex": 40.0,
+        "fcf": 113.0,
+        "cash": 285.5,
+        "gross_debt": 319.8,
+        "net_debt": 34.3,
+        "total_assets": 1185.4,
+        "equity": 646.5,
+        "observations": {
+          "notes": "FY24 steel production 834kt, pipes 507kt, railway wheels 112kt; year-end borrowings $301.67m LT + $18.12m ST vs $285.5m cash."
+        }
+      },
+      {
+        "period": "H125",
+        "is_audited": false,
+        "currency": "USD",
+        "source": "Interpipe Holdings PLC Reviewed H1 2025 Interim Consolidated IFRS FS (25-Sep-25, USD m)",
+        "revenue": 572.3,
+        "gross_profit": 207.7,
+        "calculated_ebitda": 160.9,
+        "reported_ebitda": 165.6,
+        "ebitda": 160.9,
+        "da": 18.7,
+        "ebit": 142.2,
+        "net_profit": 107.4,
+        "cfo": 114.6,
+        "capex": 28.0,
+        "cash_interest": 12.4,
+        "tax_expense": 8.3,
+        "fcf": 86.7,
+        "cash": 263.2,
+        "gross_debt": 250.4,
+        "net_debt": -12.8,
+        "total_assets": 1236.4,
+        "equity": 766.0,
+        "observations": {
+          "notes": "H125 SG&A $73.9m (S&D $51.7m + G&A $22.2m), Operating Profit $142.2m, D&A $18.7m -> Calc Cash EBITDA $160.9m vs Reported EBITDA $165.6m (pass-through). 9M25 rev $758.8m; May 13, 2026 repaid final $111m of 8.375% Eurobond leaving ~$67m bank debt vs ~$65m cash (zero net debt)."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Local Bank Working Capital & Term Facilities (Post-May-26)",
+        "instrument_type": "Senior Bank Debt",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 67.0,
+        "coupon": "Floating / Local Bank",
+        "maturity": "2028-12-31",
+        "seniority": "Senior Secured / Bank",
+        "governing_law": "Ukrainian / English",
+        "notes": "Post-May-13-26 $111m final Eurobond payoff, gross debt stood near $67m vs ~$65m cash (S&P CCC+)."
+      },
+      {
+        "tranche_name": "8.375% Senior Unsecured Notes due May-2026 (XS2333664717) — REDEEMED",
+        "instrument_type": "Eurobond (Redeemed)",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 0.0,
+        "coupon": "8.375%",
+        "maturity": "2026-05-13",
+        "seniority": "Senior Unsecured (Extinguished)",
+        "governing_law": "English",
+        "notes": "Original $300m issue tendered/repurchased through 2025 ($119.1m -> $111m) and fully redeemed at par on 13-May-26."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 0.0,
+      "2027": 20.0,
+      "2028_plus": 47.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 3.0,
+      "restructuring_framework": "English / Ukrainian Law",
+      "thesis": "Full par payoff of the $300m 8.375% May-2026 Eurobond eliminated offshore bond debt, leaving minimal ~$67m bank debt covered ~1.0x by cash and >2x by FY25/26E EBITDA ($150-185m)."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Zero net debt post May-26 Eurobond extinguishment; ~$90m local bank liquidity lines under arrangement.",
+      "headroom": "Sovereign transfer/convertibility (NBU FX controls) and wartime Dnipro/Nikopol power/EAF downtime are primary credit constraints."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Post-Eurobond Liquidity & Working Capital Normalization",
+        "management_target": "Fund $110-120m billet/WC rebuild via ~$90m bank credit lines while holding >$150m EBITDA",
+        "current_runrate": "FY25 sales 470kt pipes / 89kt wheels; May-26 Eurobond cleared in full ($0m remaining)",
+        "tracking_status": "On Track"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Neutral (Debt-Free Offshore / Sovereign-Capped)",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Interpipe stands out among Ukrainian corporates after redeeming its entire $300m 8.375% May-2026 Eurobond on maturity (13-May-26 final $111m tranche), reaching zero net debt (~$67m bank debt vs ~$65m cash) and earning an S&P upgrade to CCC+. Wartime power/EAF disruptions in Dnipro/Nikopol and $110-120m WC rebuild temper 2026 FOCF."
+      },
+      "positives": [
+        "Clean balance sheet: redeemed $300m 8.375% May-26 Eurobonds in full without restructuring, slashing gross debt from $320m (YE24) to ~$67m.",
+        "Resilient hard-currency export footprint (EU and North America OCTG/line pipes and railway wheels) generating $165.6m EBITDA in H125.",
+        "Vertical integration via Dniprostal electric arc furnace steelmaking reduces external billet cost over the cycle."
+      ],
+      "negatives": [
+        "Central Ukrainian production sites (Dnipro, Nikopol, Novomoskovsk) face recurring Russian missile/drone grid attacks and EAF downtime.",
+        "Working capital rebuild ($110-120m) expected to push 2026 FOCF negative (-$55m to -$75m per S&P) requiring local bank lines.",
+        "NBU wartime capital controls constrain cross-border cash movement and cap sovereign-linked rating ceiling (CCC+/CCC-)."
+      ],
+      "background": {
+        "operational_perimeter": "Vertically integrated Ukrainian seamless/welded pipe and railway wheel producer with European/US distribution hubs.",
+        "ownership_and_parentage": "Interpipe Holdings PLC (Cyprus), controlled by Victor Pinchuk family trusts."
+      },
+      "recent_drivers": [
+        "13-May-26 paid off final $111m of 8.375% 2026 Eurobonds from cash reserves; S&P upgraded to CCC+.",
+        "FY25 shipments totaled 470kt pipes and 89kt railway products amid H2-25 EAF downtime."
+      ],
+      "catalysts": [
+        {
+          "date": "Q1/Q2-2027",
+          "event": "Publication of Audited FY25/FY26 IFRS FS & EU/US Trade Quota Renewals",
+          "impact": "Positive if EBITDA holds >$150m and WC rebuild completes."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What share of FY26 cash balances sits offshore vs onshore Ukraine and how much of the $90m bank facility has been signed?",
+          "relevance": "Assesses liquidity buffer against winter grid strikes.",
+          "conviction_trigger": "Committed undrawn lines >$75m and positive H2-26 FOCF."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-04-30",
+      "period_reporting": "FY 2026 Audited IFRS Financial Statements",
+      "confirmation_status": "Estimated",
+      "ir_webcast_url": "https://interpipe.biz/en/financial-and-operational-results/"
+    },
+    "historical_notes": [
+      {
+        "id": "interpipe-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Interpipe Holdings (Audited FY24, Reviewed H125 & May-26 Bond Payoff)",
+        "source": "Interpipe IFRS & S&P/Fitch",
+        "status": "Archived / Previous Note Run",
+        "summary": "H125 rev $572.3m, EBITDA $165.6m, FCF $86.7m; May-13-26 redeemed final $111m of 8.375% Eurobond -> zero net debt ($67m bank debt vs $65m cash)."
+      }
+    ]
+  },
+  {
+    "metadata": {
       "id": "investec",
       "name": "Investec Group (Investec Ltd / Investec plc)",
       "ticker": "INVP",
@@ -141338,6 +142096,239 @@ const MASTER_ISSUERS = [
         "source": "İşbank 9M 2026 Filing",
         "status": "Q3/9M 2026 Credit Update",
         "summary": "9M26 net profit TRY 40.43bn, Q3 swap-adj NIM 2.4% (+30bp QoQ), NPL 4.2%, Consol CAR 15.6% (Bank-only 17.2% via IRB)."
+      }
+    ]
+  },
+  {
+    "metadata": {
+      "id": "isdb",
+      "name": "Islamic Development Bank (IsDB-OCR)",
+      "ticker": "ISDB",
+      "country": "Saudi Arabia",
+      "region": "Middle East",
+      "sector": "Banks",
+      "type": "bank",
+      "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+      "tier": "AA",
+      "benchmark_bond": "ISDB 4.781% Sep 2031 Trust Certificates ($1.5B, XS3498841942)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Islamic_Development_Bank_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Islamic_Development_Bank_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "bank",
+      "financials_currency": "USD",
+      "provenance": "Built 28-Dec-26 from IsDB-OCR Deloitte-Audited FY2025 Financial Statements (ID converted at official YE25 rate 1 ID = $1.36950 per Nov-26 Investor Presentation, USD m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-81f2-891a-cb9439336dc4",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "IsDB-OCR Deloitte-Audited FY2025 FS (2024 Comparative) & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+        "assets": 40703.0,
+        "loans": 23809.0,
+        "deposits": 0.0,
+        "equity": 16419.4,
+        "total_income": 1709.1,
+        "nii": 1020.1,
+        "provisions": 232.9,
+        "net_profit": 531.5,
+        "npl_pct": 4.19,
+        "car_pct": 64.0,
+        "observations": {
+          "notes": "Audited ID totals (Assets ID 29,721.05m, Project Assets ID 17,385.20m, Sukuk ID 16,618.87m, Equity ID 11,989.37m, Total Income ID 1,247.99m, Financing Costs ID 503.11m, ECL ID 170.06m, Net Income ID 388.13m) converted at official YE25 1.36950 USD/ID rate. ECL allowance ID 728.5m / Gross Project Assets ID 18,113.8m = 4.02% (4.19% of net). Wholesale MDB (zero retail deposits)."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "IsDB-OCR Deloitte-Audited FY2025 Financial Statements & Nov-26 Investor Presentation (1 ID = $1.36950, USD m)",
+        "assets": 42367.8,
+        "loans": 24307.8,
+        "deposits": 0.0,
+        "equity": 18066.9,
+        "total_income": 1981.5,
+        "nii": 1213.0,
+        "provisions": 75.5,
+        "net_profit": 874.3,
+        "npl_pct": 4.38,
+        "car_pct": 64.0,
+        "observations": {
+          "notes": "Audited ID totals (Assets ID 30,936.67m, Project Assets ID 17,749.41m, Sukuk ID 17,205.27m [$23.56bn], Equity ID 13,192.31m, Total Income ID 1,446.87m, Financing Costs ID 561.12m, ECL ID 55.13m, Net Income ID 638.41m). Equity/Assets 42.6%, Debt/Equity 132.6%, Liquid Assets/Liabilities 65.2%, S&P RAC Ratio 64.0% (Jun-26). 95.5% of financing sovereign-guaranteed."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "IsDB Trust Certificates 4.781% due Sep-2031",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 1500.0,
+        "coupon": "4.781% Fixed",
+        "maturity": "2031-09-30",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS3498841942"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.211% due Mar-2030",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 1750.0,
+        "coupon": "4.211% Fixed",
+        "maturity": "2030-03-18",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS3019726523"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.246% due Jun-2030",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 1700.0,
+        "coupon": "4.246% Fixed",
+        "maturity": "2030-06-25",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS3091029911"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 2.793% Green due Oct-2030",
+        "instrument_type": "Senior Unsecured Green Sukuk",
+        "currency": "EUR",
+        "amount_outstanding_usd_m": 590.0,
+        "coupon": "2.793% Fixed",
+        "maturity": "2030-10-15",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS3201253328"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.754% due May-2029",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 2000.0,
+        "coupon": "4.754% Fixed",
+        "maturity": "2029-05-15",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS2817911170"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.906% due Oct-2028",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 2125.0,
+        "coupon": "4.906% Fixed",
+        "maturity": "2028-10-03",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS2679288519"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.598% due Mar-2028",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 2000.0,
+        "coupon": "4.598% Fixed",
+        "maturity": "2028-03-14",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS2589321020"
+      },
+      {
+        "tranche_name": "IsDB Trust Certificates 4.747% due Oct-2027",
+        "instrument_type": "Senior Unsecured Sukuk",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 1000.0,
+        "coupon": "4.747% Fixed",
+        "maturity": "2027-10-27",
+        "seniority": "Senior Unsecured (BIS 0% RW)",
+        "governing_law": "English",
+        "isin": "XS2545634557"
+      }
+    ],
+    "debt_maturities": {
+      "2027": 4000.0,
+      "2028": 4800.0,
+      "2029": 4200.0,
+      "2030_plus": 8100.0
+    },
+    "covenant_analysis": {
+      "capital_adequacy": "S&P Risk-Adjusted Capital (RAC) Ratio 64.0% (vs 23% 'extremely strong' threshold); Equity/Assets 42.6%.",
+      "liquidity_policy": "Must cover 24 months commitments (normal) / 12 months (stress); Liquid Assets/Liabilities 65.2% ($15.8bn treasury)."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "2026 Annual Sukuk Funding Program & 6th General Capital Increase",
+        "management_target": "~$3.4bn 2026 funding program; ID 5.5bn (~$7.5bn) 100% cash 6th GCI",
+        "current_runrate": "Sep-26 $1.5bn 5Y Sukuk (4.781%) closed; Paid-up capital $11.3bn (+$1.1bn YoY)",
+        "tracking_status": "On Track"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Neutral / Core AAA Sovereign-Proxy Sukuk",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Headquartered in Jeddah (23.5% Saudi Arabia shareholding), IsDB is one of the highest-capitalized AAA/Aaa multilateral institutions globally (42.6% equity/assets, 64% S&P RAC, 0% BIS/EBA risk weight, EU HQLA Level 1). Preferred creditor status across 95.5% sovereign-guaranteed project financing and $66.5bn callable capital keep Sukuk credit risk negligible."
+      },
+      "positives": [
+        "Triple-AAA ratings reaffirmed May-Aug 2026 (Moody's Aaa / S&P AAA / Fitch AAA, all Stable; S&P standalone AAA).",
+        "Fortress capitalization: $18.1bn equity (42.6% of assets), 64% S&P RAC ratio, $66.5bn callable capital, plus 6th GCI ($7.5bn 100% cash).",
+        "High liquidity ($15.8bn treasury, 65.2% liquid assets/total liabilities) and 0% BIS/EBA Basel III risk weight.",
+        "Record FY25 net income of $874.3m (+64% YoY) and lowest top-5 exposure concentration (30%) among major MDBs."
+      ],
+      "negatives": [
+        "Member base includes lower-rated / sanction-exposed sovereigns (Iran 8.3%, Libya 7.9%, Egypt 7.1%, Nigeria 6.5%, Türkiye 6.0%).",
+        "ECL allowance on project assets remains ID 778m (4.38%) reflecting member-country sovereign stresses."
+      ],
+      "background": {
+        "operational_perimeter": "Multilateral development bank across 57 OIC member countries ($42.4bn assets, $24.3bn project assets, $25bn TCIP Sukuk programme).",
+        "ownership_and_parentage": "57 sovereign member countries; Saudi Arabia 23.5%, Iran 8.3%, Libya 7.9%, Qatar 7.2%, Indonesia 7.1%, Egypt 7.1%, Kuwait 6.9%, Nigeria 6.5%, Türkiye 6.0%, UAE 6.0%."
+      },
+      "recent_drivers": [
+        "FY25 net income surged +64.5% YoY to $874.3m (ID 638.4m) on $1,981.5m total income and lower ECL charges ($75.5m vs $232.9m).",
+        "Issued $1.5bn 5-year 4.781% Sukuk due Sep-2031 (XS3498841942) in Sep-26 under its updated $25bn programme."
+      ],
+      "catalysts": [
+        {
+          "date": "Q1/Q2-2027",
+          "event": "2027 Annual USD/EUR Benchmark Sukuk Issuance & FY26 Audited FS",
+          "impact": "Technical supply indicator for GCC/SSA Sukuk curve."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What is the expected 2027 funding programme size and breakdown between USD conventional-format benchmark Sukuk and EUR Green/Sustainable Sukuk?",
+          "relevance": "Informs secondary curve supply.",
+          "conviction_trigger": "Funding <=$4.0bn preserves 40%+ equity/assets."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-05-15",
+      "period_reporting": "FY 2026 Audited Financial Statements (Annual Meeting)",
+      "confirmation_status": "Estimated (Annual Cycle)",
+      "ir_webcast_url": "https://www.isdb.org/what-we-do/investor-relations"
+    },
+    "historical_notes": [
+      {
+        "id": "isdb-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Islamic Development Bank (Audited FY25 & Nov-26 Pres)",
+        "source": "IsDB FY25 Audited FS & Nov-26 IR Pres",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 assets $42.4bn, equity $18.1bn (42.6%), sukuk $23.6bn, net income $874.3m (+64% YoY), S&P RAC 64%, Sep-26 $1.5bn 4.781% Sep-31 Sukuk."
       }
     ]
   },
@@ -154711,7 +155702,7 @@ const MASTER_ISSUERS = [
       "model_file": "KRUK_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-81eb-9dbe-c75597a38c9a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/KRUK_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "PLN",
       "provenance": "KRUK S.A. Audited FY2024/FY2025 Consolidated IFRS FS & Unaudited Q3/9M 2026 Report + Presentation (WSE: KRU)",
@@ -155044,7 +156035,16 @@ const MASTER_ISSUERS = [
         "relevance": "Sustains ICR above 5.5x even if ECB holds.",
         "conviction_trigger": "ICR > 5.0x."
       }
-    ]
+    ],
+    "recovery_analysis": {
+      "distressed_floor_px": 90.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 90.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 4.5,
+      "restructuring_framework": "Polish Restructuring Law & Syndicated EUR 1,020m RCF Intercreditor",
+      "thesis": "PLN 2,049m 9M26 Cash EBITDA and diversified Polish/Romanian/Italian/Spanish NPL ERC book comfortably cover PLN 7.21bn net debt (2.7x net leverage, 6.3x ICR); EUR 1,020m 2031 RCF provides ample liquidity."
+    }
   },
   {
     "metadata": {
@@ -159495,7 +160495,7 @@ const MASTER_ISSUERS = [
       "model_file": null,
       "notion_id": "3df1d0ad68c6814ab652d1e6a4fb5446",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Limak_Port_Credit_Model.xlsx",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "fcf_2024a": null,
       "net_leverage_2024a": null,
@@ -160710,6 +161710,14 @@ const MASTER_ISSUERS = [
       ]
     },
     "historical_notes": [
+      {
+        "id": "limak-20261228",
+        "date": "28-Dec-26",
+        "title": "Fitch B- Negative Context & $105m Cumulative Insurance Proceeds",
+        "source": "Fitch Ratings (2025-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Fitch maintains B- Negative on $370m Jul-2036 senior secured notes; cumulative earthquake insurance proceeds >$105m cushion liquidity ($45-95m+) against Red Sea/Middle East shipping headwinds."
+      },
       {
         "date": "2026-12-22",
         "title": "22-Dec-26 Hygiene Cleanup — Purged Legacy Unverified RCF/Consensus Templates",
@@ -170769,7 +171777,7 @@ const MASTER_ISSUERS = [
       "model_file": "Metinvest_Credit_Model.xlsx",
       "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-28",
       "cognitive_credit_id": "metinvest",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
       "model_type": "corp",
@@ -172389,6 +173397,14 @@ const MASTER_ISSUERS = [
       "last_reconciled": "2026-09-20"
     },
     "historical_notes": [
+      {
+        "id": "metinvest-20261228",
+        "date": "28-Dec-26",
+        "title": "Year-End CEO Outlook: $3.5bn FY26 Revenue & H2 Operating Loss Warning",
+        "source": "MegaProject / GMK (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "CEO Ryzhenkov guided FY26 revenue halving to ~$3.5bn (vs $7bn FY25) with H2 operating loss amid grid outages, Black Sea port blocks, and EU quota risks."
+      },
       {
         "date": "2026-12-24",
         "title": "22–23 Dec-26 Trade Policy Update — CEO Warning on EU CBAM & Quotas",
@@ -189403,6 +190419,213 @@ const MASTER_ISSUERS = [
   },
   {
     "metadata": {
+      "id": "nostrum",
+      "name": "Nostrum Oil & Gas PLC",
+      "ticker": "NOG",
+      "country": "Kazakhstan",
+      "region": "CEEMEA",
+      "sector": "Energy",
+      "type": "corp",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "tier": "CCC",
+      "benchmark_bond": "NOG 1%/13% PIK SUN due Jun-26 (USN64884AE41; ~$100m stub post-Oct-26 buyback)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Nostrum_Oil_and_Gas_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nostrum_Oil_and_Gas_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "corporate",
+      "financials_currency": "USD",
+      "provenance": "Built 28-Dec-26 from Nostrum Oil & Gas PLC RPGCC-Audited FY2025 Annual Report (28-Apr-26) & LSE RNS H1/9M 2026 Updates (06-Nov-26, USD m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-81b5-b4be-d6b7d7d2343e",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (2024 Comparative, RPGCC LLP, USD m)",
+        "revenue": 137.1,
+        "gross_profit": 65.1,
+        "calculated_ebitda": 48.9,
+        "reported_ebitda": 48.9,
+        "ebitda": 48.9,
+        "da": 25.6,
+        "ebit": 109.7,
+        "net_profit": -26.6,
+        "cfo": 33.1,
+        "capex": 32.5,
+        "cash_interest": 16.5,
+        "change_in_working_capital": -11.5,
+        "tax_expense": 7.1,
+        "fcf": 0.5,
+        "cash": 150.4,
+        "gross_debt": 571.4,
+        "net_debt": 404.4,
+        "total_assets": 606.0,
+        "equity": -92.5,
+        "observations": {
+          "notes": "EBIT includes $86.7m impairment reversal (pre-impairment EBIT $23.0m). Capex $26.8m PPE + $5.8m E&E. Gross debt carrying $571.4m ($688.1m principal); restricted cash $25.9m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Nostrum Oil & Gas PLC Audited FY2025 Annual Report (RPGCC LLP, signed 28-Apr-26, USD m)",
+        "revenue": 118.0,
+        "gross_profit": 38.8,
+        "calculated_ebitda": 37.6,
+        "reported_ebitda": 37.6,
+        "ebitda": 37.6,
+        "da": 33.5,
+        "ebit": -82.8,
+        "net_profit": -214.2,
+        "cfo": 13.5,
+        "capex": 22.9,
+        "cash_interest": 0.0,
+        "change_in_working_capital": -0.8,
+        "tax_expense": 1.8,
+        "fcf": -9.4,
+        "cash": 143.3,
+        "gross_debt": 701.8,
+        "net_debt": 541.5,
+        "total_assets": 501.8,
+        "equity": -306.8,
+        "observations": {
+          "notes": "FY25 net loss reflects $87.2m impairment and $146.6m finance costs; Jun/Dec-25 bond coupons delayed pending OFAC/sanctions licenses ($2.75m consent/bank fees paid). Gross debt carrying $701.8m ($672.8m principal + $57.5m PIK + $16.8m cash coupon - $45.3m FV adj) vs $143.3m cash + $26.6m restricted."
+        }
+      },
+      {
+        "period": "H126",
+        "is_audited": false,
+        "currency": "USD",
+        "source": "Nostrum Oil & Gas PLC H1 2026 Interim Results RNS (25-Aug-26, USD m)",
+        "revenue": 72.6,
+        "calculated_ebitda": 27.7,
+        "reported_ebitda": 27.7,
+        "ebitda": 27.7,
+        "cfo": 22.6,
+        "cash": 154.4,
+        "net_debt": 606.1,
+        "observations": {
+          "notes": "H126 Brent $92.2/bbl and Ural O&G tolling drove +13.3% rev growth; cleared $25.2m delayed coupons; 9M26 RNS (06-Nov-26) rev $115m, FCF >$26m, cash >$170m, followed by Oct-26 sale of Zhaikmunai LLP."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Nostrum 1.00% Cash / 13.00% PIK Senior Unsecured Notes (Stub Post-Oct-26 Tender)",
+        "instrument_type": "Senior Unsecured Notes",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 100.0,
+        "coupon": "1.000% Cash + 13.000% PIK",
+        "maturity": "2026-06-30",
+        "seniority": "Senior Unsecured (Wind-Down Stub)",
+        "governing_law": "New York",
+        "isin": "USN64884AE41",
+        "notes": "Post-Oct-26 sale of Zhaikmunai LLP, Nostrum repurchased $417.5m of SUNs for $170m (~40.7c), leaving ~$100m stub during managed wind-down."
+      },
+      {
+        "tranche_name": "Nostrum 5.00% Senior Secured Notes — REDEEMED AT PAR OCT-26",
+        "instrument_type": "Senior Secured Notes (Redeemed)",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 0.0,
+        "coupon": "5.000%",
+        "maturity": "2026-06-30",
+        "seniority": "Senior Secured (Extinguished)",
+        "governing_law": "New York",
+        "isin": "USN64884AF16",
+        "notes": "$240m SSNs redeemed in full at par + accrued interest in Oct-26 from Zhaikmunai disposal proceeds."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 100.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 40.7,
+      "base_case_px": 50.0,
+      "recovery_floor_pct": 40.7,
+      "recovery_base_pct": 50.0,
+      "implied_stress_ev_multiple": 0.0,
+      "restructuring_framework": "English/Dutch Managed Wind-Down & NY Indenture",
+      "thesis": "SSNs took 100c par payoff from the Oct-26 Zhaikmunai LLP sale to Altaris Holding; ~$417.5m of SUNs settled at ~40.7c ($170m cash), leaving ~$100m SUN stub claiming residual holdco cash net of wind-down costs."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "9M26 accounts prepared on non-going-concern basis following Oct-26 Kazakhstan asset disposal.",
+      "headroom": "No operating asset cash generation remaining; residual recovery depends on holdco cash distributions and wind-down expense burn."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Orderly Managed Wind-Down & Residual SUN Settlement",
+        "management_target": "Conclude entity dissolution and distribute residual net cash after settling remaining ~$100m SUNs",
+        "current_runrate": "Oct-26 completed Zhaikmunai sale, paid $240m SSN at par & $170m for $417.5m SUNs",
+        "tracking_status": "In Execution"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Distressed Hold / Wind-Down Residual",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Following the Oct-26 sale of its Kazakhstan operating subsidiary Zhaikmunai LLP to Altaris Holding, Nostrum redeemed its $240m 5.00% SSNs at par and bought back $417.5m of 1%/13% SUNs for $170m (~40.7c). Remaining ~$100m SUN stub represents a pure residual cash/wind-down claim as operations move onto a non-going-concern dissolution footing."
+      },
+      "positives": [
+        "Clean par exit (100c + accrued) achieved for Senior Secured Noteholders in Oct-26.",
+        "Eliminated operational field decline, sanctions-clearing delays, and $306.8m negative-equity debt overhang via asset monetization."
+      ],
+      "negatives": [
+        "Operating assets disposed in Oct-26; 9M26 statements prepared on a non-going-concern wind-down basis.",
+        "~$100m SUN holdout/stub faces uncertain residual recovery dependent on escrow releases, tax clearances, and wind-down legal fees."
+      ],
+      "background": {
+        "operational_perimeter": "Former operator of Chinarevskoye field and gas processing facilities in NW Kazakhstan (sold Oct-26); UK PLC holdco & Dutch finance SPVs entering wind-down.",
+        "ownership_and_parentage": "LSE-listed (NOG); post-2023 restructuring major equity/note holders led by ICU Holdings and bondholder funds."
+      },
+      "recent_drivers": [
+        "Oct-26 closed Zhaikmunai LLP sale; redeemed $240m SSN at par and tendered $417.5m SUNs for $170m.",
+        "06-Nov-26 9M26 RNS reported $115m 9M revenue and >$26m FCF prior to disposal close."
+      ],
+      "catalysts": [
+        {
+          "date": "H1-2027",
+          "event": "Holdco wind-down cash distribution / final SUN stub settlement",
+          "impact": "Determines final recovery on remaining ~$100m SUNs."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What is the exact unrestricted cash balance at HoldCo post-Oct-26 SSN/SUN settlements and expected wind-down cost reserve?",
+          "relevance": "Sets exact recovery ceiling for the ~$100m SUN stub.",
+          "conviction_trigger": "Net cash >$50m post-reserves implies >50c stub recovery."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-04-28",
+      "period_reporting": "FY 2026 Annual Report & Wind-Down Update",
+      "confirmation_status": "Estimated (LSE RNS Cycle)",
+      "ir_webcast_url": "https://www.nostrumoilandgas.com/investors/reports-presentations/"
+    },
+    "historical_notes": [
+      {
+        "id": "nostrum-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Nostrum Oil & Gas (AR25 Audited & Oct-26 Sale / Redemption)",
+        "source": "NOG AR25 & Nov-26 RNS",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev $118.0m, EBITDA $37.6m, FCF -$9.4m; Oct-26 sold Zhaikmunai LLP, redeemed $240m SSN at par & bought back $417.5m SUN for $170m."
+      }
+    ]
+  },
+  {
+    "metadata": {
       "id": "oab",
       "name": "Oman Arab Bank SAOG",
       "ticker": "OAB",
@@ -198242,7 +199465,7 @@ const MASTER_ISSUERS = [
       "model_file": "Ormat_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ormat_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "SEC EDGAR Form 10-K (FY24/FY25 XBRL CIK0001296445) & Form 10-Q Q3/9M 2026 (ora-20260930.htm, 05-Nov-26)",
@@ -198571,7 +199794,16 @@ const MASTER_ISSUERS = [
         "relevance": "Key EM operating asset backing ~$1B non-recourse/DFC commitments.",
         "conviction_trigger": "Current Kenyan receivables with zero DFC covenant waivers needed."
       }
-    ]
+    ],
+    "recovery_analysis": {
+      "distressed_floor_px": 88.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 88.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 7.5,
+      "restructuring_framework": "US Chapter 11 / Delaware Parent Recourse & Ring-Fenced Project SPVs",
+      "thesis": "Long-dated geothermal PPAs (US, Kenya, Indonesia, Guadeloupe) generating $398m 9M26 EBITDA (~$530m+ annualised) and $348m cash cushion $1.96bn recourse parent debt after $761m non-recourse project debt."
+    }
   },
   {
     "metadata": {
@@ -246107,7 +247339,7 @@ const MASTER_ISSUERS = [
       "model_file": "Sweihan_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sweihan_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "AED",
       "provenance": "EY-audited FY2024 & FY2025 Consolidated IFRS Financial Statements (Sweihan PV Power Company PJSC); US$ 1.00 = AED 3.6725",
@@ -246388,7 +247620,16 @@ const MASTER_ISSUERS = [
         "relevance": "Ensures post-tax FCF preserves liquidity buffers.",
         "conviction_trigger": "Unrestricted project cash >= AED 140m."
       }
-    ]
+    ],
+    "recovery_analysis": {
+      "distressed_floor_px": 96.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 96.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 11.0,
+      "restructuring_framework": "ADGM / English Law Project Finance Security & EWEC PPA",
+      "thesis": "First-lien senior secured amortising 2049 project bond (A-/Baa1) backed by 30-year EWEC (AA- Abu Dhabi) take-or-pay solar PPA, 88.9% EBITDA margin (AED 200.8m), and DSRA reserves."
+    }
   },
   {
     "metadata": {
@@ -260791,7 +262032,7 @@ const MASTER_ISSUERS = [
       "model_file": "Tullow_Oil_Credit_Model.xlsx",
       "notion_id": "3df1d0ad68c681c2ad7ddb4ae404fb62",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tullow_Oil_Credit_Model.xlsx",
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-28",
       "cognitive_credit_id": "tullowoil",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/tullowoil/description",
       "model_type": "corp",
@@ -262780,6 +264021,14 @@ const MASTER_ISSUERS = [
       ]
     },
     "historical_notes": [
+      {
+        "id": "tullow-20261228",
+        "date": "28-Dec-26",
+        "title": "$56m Late-Dec Pro-Rata Senior Secured Partial Redemption",
+        "source": "ADVFN / Tullow RNS (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Executing $56m pro-rata partial redemption of senior secured notes in late Dec-26 using cash on balance sheet."
+      },
       {
         "date": "2026-12-26",
         "title": "10–11 Dec 26: >=66.67% Bondholder Consent, 30-Apr-27 Extension & $56.0m Cash Redemption",
@@ -270738,6 +271987,178 @@ const MASTER_ISSUERS = [
   },
   {
     "metadata": {
+      "id": "ukreximbank",
+      "name": "JSC Ukreximbank (State Export-Import Bank of Ukraine)",
+      "ticker": "EXIMUK",
+      "country": "Ukraine",
+      "region": "CEEMEA",
+      "sector": "Banks",
+      "type": "bank",
+      "rating": "CCC / VR ccc (Fitch)",
+      "tier": "CCC",
+      "benchmark_bond": "Biz Finance PLC / Ukreximbank 10.45% Sub Notes due Nov 2029 (XS2010039209)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Ukreximbank_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ukreximbank_Credit_Model.xlsx",
+      "last_updated": "2026-12-28",
+      "model_type": "bank",
+      "financials_currency": "UAH",
+      "provenance": "Built 28-Dec-26 from NBU / Ukraine Ministry of Finance FY2024 & FY2025 Bank Disclosures, Fitch Ratings VR Upgrade Report, and Dragon Capital Q1 2026 Banking Monitor (UAH m); quotes await [BBG].",
+      "notion_id": "4441d0ad-68c6-8183-b176-e82aa15e4340",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "UAH",
+        "source": "NBU / Ukraine MoF FY2024 Bank Disclosures & Fitch Ratings (UAH m)",
+        "assets": 314689.0,
+        "loans": 78664.0,
+        "deposits": 243549.0,
+        "equity": 11370.0,
+        "net_profit": 5900.0,
+        "npl_pct": 36.4,
+        "observations": {
+          "notes": "Pre-tax profit UAH 5.9bn (+20.1% YoY); Stage 3 / POCI impaired loans ratio 36.4% at YE24 per Fitch."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "UAH",
+        "source": "NBU / Ukraine MoF FY2025 Bank Disclosures & Fitch Ratings (UAH m)",
+        "assets": 325528.0,
+        "loans": 86239.0,
+        "deposits": 260172.0,
+        "equity": 19526.0,
+        "net_profit": 6960.0,
+        "car_pct": 17.1,
+        "cet1_pct": 14.5,
+        "npl_pct": 23.6,
+        "observations": {
+          "notes": "Top-4 profitable Ukrainian bank in FY25 (UAH 6.96bn net profit); retained earnings rebuilt CET1 to 14.5% / CAR to 17.1% while write-offs & workouts cut Stage 3 impaired loans from 36.4% to 23.6%."
+        }
+      },
+      {
+        "period": "1Q26",
+        "is_audited": false,
+        "currency": "UAH",
+        "source": "Dragon Capital / NBU Q1 2026 Banking Sector Disclosures (UAH m)",
+        "assets": 280000.0,
+        "net_profit": 1200.0,
+        "car_pct": 17.5,
+        "observations": {
+          "notes": "1Q26 net profit UAH 1.2bn ($28m), NIM 4.2% (UAH basis), CAR improved +0.6pp QoQ (+5.6pp YoY) to 17.5%; total assets ~$6.6bn & deposits ~$5.4bn."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Biz Finance PLC / Ukreximbank Subordinated LPNs due Nov-2029",
+        "instrument_type": "Subordinated Eurobond (LPN)",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 100.0,
+        "coupon": "9.95% Fixed-to-Reset (10.45% Reset)",
+        "maturity": "2029-11-14",
+        "seniority": "Subordinated Tier 2",
+        "governing_law": "English",
+        "isin": "XS2010039209"
+      },
+      {
+        "tranche_name": "IFI Risk-Sharing & Trade Finance Facilities (EBRD / EIB / World Bank)",
+        "instrument_type": "IFI Senior Term Funding",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 170.0,
+        "coupon": "Concessional / SOFR + spread",
+        "maturity": "2030-12-31",
+        "seniority": "Senior Unsecured / IFI",
+        "governing_law": "English / Ukrainian"
+      }
+    ],
+    "debt_maturities": {
+      "2027": 30.0,
+      "2028": 40.0,
+      "2029": 120.0,
+      "2030_plus": 80.0
+    },
+    "covenant_analysis": {
+      "capital_adequacy": "NBU Regulatory CAR 17.5% (1Q26) / Fitch CET1 14.5% — restored well above NBU minimum thresholds via retained earnings.",
+      "asset_quality": "Impaired loans (Stage 3/POCI) reduced from 36.4% (YE24) to 23.6% (YE25) via write-offs and workouts."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Capital Adequacy Restoration & Legacy NPL Workout",
+        "management_target": "Sustain CAR >15% through retained profits while reducing state-bank NPL stock",
+        "current_runrate": "1Q26 CAR 17.5%, YE25 NPL 23.6% (-12.8pp YoY), FY25 NPAT UAH 6.96bn",
+        "tracking_status": "Outperforming"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-28",
+      "verdict": {
+        "stance": "Neutral (Sovereign-Proxy State Bank)",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "100% state-owned Ukreximbank has executed a notable solvency turnaround, rebuilding CAR to 17.5% (CET1 14.5%) and cutting impaired loans from 36.4% to 23.6% on UAH 6.96bn FY25 net profit (earning a Fitch VR upgrade to 'ccc'). Sovereign CCC rating, NBU FX controls, and heavy exposure to war-impacted SOEs keep the Nov-2029 sub notes tightly linked to Ukraine sovereign risk."
+      },
+      "positives": [
+        "100% owned by the Cabinet of Ministers of Ukraine and primary state financial agent for EBRD/EIB/IBRD credit lines.",
+        "Strong internal capital accretion: equity expanded +72% in FY25 to UAH 19.5bn, lifting CAR to 17.5% in 1Q26.",
+        "Liquid balance sheet anchored by UAH 260.2bn customer deposits (33% LDR) and high-yield sovereign T-bill/NBU certificate holdings."
+      ],
+      "negatives": [
+        "Elevated Stage 3 / POCI impaired loans (23.6% at YE25) concentrated in legacy war-damaged corporate/SOE borrowers.",
+        "2029 LPNs (XS2010039209) are subordinated Tier 2 and exposed to NBU cross-border restrictions and sovereign debt sustainability risks.",
+        "Dec-26 IMF warning of $165.5bn 2026-29 Ukraine financing gap and -0.8% 2026E GDP contraction."
+      ],
+      "background": {
+        "operational_perimeter": "State-owned corporate and trade-finance bank serving Ukrainian exporters, SOEs, and IFI programmes.",
+        "ownership_and_parentage": "100% Government of Ukraine (Cabinet of Ministers)."
+      },
+      "recent_drivers": [
+        "1Q26 net profit UAH 1.2bn ($28m) and CAR rose to 17.5% (+5.6pp YoY) on 4.2% NIM.",
+        "23-Dec-26 IMF completed 2nd/3rd EFF reviews unlocking $1.6bn for Ukraine."
+      ],
+      "catalysts": [
+        {
+          "date": "Q1/Q2-2027",
+          "event": "FY26 Audited IFRS FS & NBU Monetary Policy Path post-Governor change",
+          "impact": "Tracks NIM compression and Stage 3 workout velocity."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What is the current cash/sovereign-bond recovery schedule on the remaining 23.6% Stage 3 loan book under 2026 winter grid attacks?",
+          "relevance": "Tests whether 2027 provisioning remains benign.",
+          "conviction_trigger": "NPLs <20% and CAR >17% preserve Tier 2 coupon service."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-04-30",
+      "period_reporting": "FY 2026 Audited IFRS Financial Statements",
+      "confirmation_status": "Estimated (NBU Annual Audit Cycle)",
+      "ir_webcast_url": "https://www.eximb.com/en/"
+    },
+    "historical_notes": [
+      {
+        "id": "ukreximbank-20261228",
+        "date": "28-Dec-26",
+        "title": "Initial Dossier — Ukreximbank (FY24-25 NBU/Fitch & 1Q26 Monitor)",
+        "source": "NBU / Fitch / Dragon Capital",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 assets UAH 325.5bn, equity UAH 19.5bn, NPAT UAH 6.96bn, CAR 17.1%, NPL 23.6% (down from 36.4%); 1Q26 CAR 17.5%."
+      }
+    ]
+  },
+  {
+    "metadata": {
       "id": "ulker",
       "name": "Ülker Bisküvi Sanayi A.Ş.",
       "ticker": "ULKER",
@@ -276172,7 +277593,7 @@ const MASTER_ISSUERS = [
       "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
       "notion_id": "4251d0ad68c681d88145cf1973929efb",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "model_type": "corp",
       "financials_currency": "UAH",
       "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]",
@@ -276373,6 +277794,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "vfu-20261228",
+        "date": "28-Dec-26",
+        "title": "31-Dec-26 $273.66m Eurobond Early Redemption via US DFC Package",
+        "source": "Kyiv Independent / MediaSat (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Finalized arrangements to deploy US DFC financing (up to $350m package) for 31-Dec-26 early par redemption of $273.66m Eurobonds alongside tower solar resiliency rollout."
+      },
       {
         "date": "2026-12-27",
         "title": "31-Dec-26 Par Call Milestone: $273.66m 9.625% Feb-27 Notes via DFC Facility",
@@ -291110,5 +292539,5 @@ const MASTER_ANNOTATIONS = [
     "note": "FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; Net Debt EUR 856.2m (1.97x) with EUR 288.8m cash + EUR 297.1m undrawn."
   }
 ];
-const SITE_BUILD_META = {"updated": "27-Dec-26", "issuer_count": 374, "verified_model_count": 370};
+const SITE_BUILD_META = {"updated": "28-Dec-26", "issuer_count": 380, "verified_model_count": 376};
 window.CEMBI_DATA = { issuers: MASTER_ISSUERS, annotations: MASTER_ANNOTATIONS, meta: SITE_BUILD_META };

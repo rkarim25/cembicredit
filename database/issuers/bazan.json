@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "id": "bazan",
+    "name": "Bazan Group (Oil Refineries Ltd.)",
+    "ticker": "ORL",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "ilA+ Negative (S&P Maalot)",
+    "tier": "BBB",
+    "benchmark_bond": "Bazan Series O NIS Debentures (~$215m) & Series Q 4.50% 2030-36 ($138m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Bazan_Group_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bazan_Group_Credit_Model.xlsx",
+    "last_updated": "2026-12-28",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Built 28-Dec-26 from Bazan Ltd. EY-Reviewed Q3/9M 2026 Interim Financial Report (24-Nov-26) and EY-Audited FY2025 Consolidated FS & Presentations (USD m); quotes await [BBG].",
+    "notion_id": "4441d0ad-68c6-81e0-9608-d3f0b18d181a"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Bazan Ltd. FY2025 Annual Consolidated FS & Investor Presentation (2024 Comparative, USD m)",
+      "revenue": 7542.0,
+      "calculated_ebitda": 396.0,
+      "reported_ebitda": 396.0,
+      "ebitda": 396.0,
+      "net_profit": 113.0,
+      "cfo": 441.0,
+      "capex": 187.0,
+      "fcf": 254.0,
+      "cash": 752.0,
+      "gross_debt": 1204.0,
+      "net_debt": 452.0,
+      "equity": 1764.0,
+      "observations": {
+        "notes": "Refining margin $10.2/bbl ($9.6/bbl pro forma). Cash figure reflects liquid financial assets ($752m); presentation gross financial debt $1,204m vs net financial debt $452m (1.1x LTM)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Bazan Ltd. Audited FY2025 Consolidated FS (Q3 2026 Report Comparative, Kost Forer Gabbay & Kasierer / EY, USD m)",
+      "revenue": 5841.0,
+      "gross_profit": 170.0,
+      "calculated_ebitda": 352.0,
+      "reported_ebitda": 446.0,
+      "ebitda": 352.0,
+      "da": 206.0,
+      "ebit": 146.0,
+      "net_profit": 47.0,
+      "cfo": 297.0,
+      "capex": 259.0,
+      "cash_interest": 99.0,
+      "change_in_working_capital": 26.0,
+      "tax_expense": 66.0,
+      "fcf": 38.0,
+      "cash": 615.0,
+      "gross_debt": 1261.0,
+      "net_debt": 667.0,
+      "total_assets": 4450.0,
+      "equity": 1746.0,
+      "observations": {
+        "notes": "Operating income $146m includes $160m loss-of-income insurance recognition following June 2025 Operation Rising Lion missile damage. Accounting gross debt $1,261m (ST $191m + LT bank $376m + Debentures $694m); presentation net financial debt $667m incl 52% Cantium ($633m ex-Cantium, 1.5x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Bazan Ltd. EY-Reviewed Q3/9M 2026 Condensed Consolidated Interim FS (approved 24-Nov-26, USD m)",
+      "revenue": 7752.0,
+      "gross_profit": 900.0,
+      "calculated_ebitda": 964.0,
+      "reported_ebitda": 971.0,
+      "ebitda": 964.0,
+      "da": 164.0,
+      "ebit": 800.0,
+      "net_profit": 609.0,
+      "cfo": 352.0,
+      "capex": 144.0,
+      "cash_interest": 85.0,
+      "change_in_working_capital": -606.0,
+      "tax_expense": 43.0,
+      "fcf": 208.0,
+      "cash": 740.0,
+      "gross_debt": 1383.0,
+      "net_debt": 690.0,
+      "total_assets": 5548.0,
+      "equity": 2236.0,
+      "observations": {
+        "notes": "Record 9M26 refining margin $21.4/bbl (Q3 $32.5/bbl, Q3 Adj EBITDA $500m, Q3 NI $354m) amid regional distillate tightness; $606m working capital build absorbed part of cash flow. Accounting debt $1,383m (ST $217m + LT bank $419m + Debentures $747m); presentation net debt $690m incl Cantium (0.6x LTM; 0.4x covenant ratio)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bazan Debentures Series L (TASE NIS, swapped to USD)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 284.0,
+      "coupon": "NIS Fixed (swapped to USD)",
+      "maturity": "2032-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli",
+      "notes": "Adjusted par value $284m (fair value $288m) as at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Bazan Debentures Series O (TASE NIS, swapped to USD)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 215.0,
+      "coupon": "NIS Fixed (swapped to USD)",
+      "maturity": "2034-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli",
+      "notes": "Adjusted par value $215m (fair value $223m) as at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Bazan Debentures Series M (TASE NIS, swapped to USD)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 161.0,
+      "coupon": "NIS Fixed (swapped to USD)",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli",
+      "notes": "Adjusted par value $161m (fair value $168m) as at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Bazan Debentures Series Q 4.50% Amortising 2030-2036",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 131.0,
+      "coupon": "4.500% Fixed (swapped to USD)",
+      "maturity": "2036-09-25",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli",
+      "notes": "Issued Jun-26 ($138m net proceeds); 14 semi-annual installments Mar-30 to Sep-36."
+    },
+    {
+      "tranche_name": "Bazan Debentures Series J (TASE NIS)",
+      "instrument_type": "TASE Domestic Debenture",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 79.0,
+      "coupon": "NIS Fixed",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Israeli",
+      "notes": "Adjusted par value $79m (fair value $75m) as at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Syndicated & Bilateral USD Bank Term Loans (SOFR + Spread)",
+      "instrument_type": "Senior Bank Term Loans",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 636.0,
+      "coupon": "SOFR + spread",
+      "maturity": "2034-12-31",
+      "seniority": "Senior Bank Debt (Cross-Default Syndication)",
+      "governing_law": "Israeli",
+      "notes": "$419m non-current + $217m current loans & borrowings incl. $130m new 2032-2034 bank loans raised Jan/Mar/Apr-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 189.0,
+    "2027": 195.0,
+    "2028": 204.0,
+    "2029": 168.0,
+    "2030_plus": 706.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "Israeli Companies Law & Debenture Deeds of Trust",
+    "thesis": "Strong asset coverage anchored by Israel's largest coastal refinery (9.8mtpa, 65% local fuel share), $2,095m PP&E, and $1,131m liquidity vs $690m net financial debt (0.6x LTM EBITDA); cyclicality and Haifa Bay 2030 relocation policy represent medium-term overhangs."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "< 5.0x Net Debt / Adj. EBITDA (Actual 30-Sep-26: 0.4x)",
+    "equity_covenant": "> $750m Adj. Equity (Actual: $2,086.8m) & > 20.0% Equity/Assets (Actual: 44.1%)",
+    "liquidity_covenant": "> $75m Cash + Unused Binding Facilities (Actual: $1,130.7m); DSCR > 1.1x (Actual: 6.8x)",
+    "headroom": "Substantial covenant headroom across all syndication and debenture tests as at 30-Sep-26."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Q4 2026 CCR Periodic Maintenance & Liquidity Buffer",
+      "management_target": "Complete CCR turnaround in Q4 2026 while preserving >$1.1bn liquidity and sub-1.0x leverage",
+      "current_runrate": "9M26 Adj EBITDA $971m (margin $21.4/bbl), Net Debt $690m (0.6x), Liquidity $1,130.7m",
+      "tracking_status": "Outperforming"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-28",
+    "verdict": {
+      "stance": "Neutral / Constructive Crossover",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Bazan's 9M26 earnings surged to $971m Adj. EBITDA and $609m net income on $21.4/bbl refining margins, deleveraging net debt to 0.6x ($690m incl. Cantium) with $1.13bn liquidity. Geopolitical war damage risk (Haifa Bay), Q4-26 CCR turnaround capex, and Israel Gov Resolution 1231 relocation negotiations keep credit quality capped around ilA+ Negative."
+    },
+    "positives": [
+      "Dominant 65% domestic fuel market share with 9.8mtpa complex refining capacity and integrated Carmel Olefins/Gadiv petchem chain.",
+      "Massive 9M26 earnings inflection ($971m Adj. EBITDA vs $248m 9M25) reduced covenant net leverage to 0.4x and DSCR to 6.8x.",
+      "Proactive maturity extension via $138m Series Q 2030-2036 debentures and $130m 2032-2034 bank loans; $550m short-term secured credit lines extended to Sep-27.",
+      "52% US Gulf shallow-water oil & gas associate Cantium contributed $91m proportionate 9M26 Adj. EBITDA."
+    ],
+    "negatives": [
+      "Acute physical security exposure at Haifa Bay (Operation Rising Lion Jun-25 missile strike required $50m/$41m restoration capex and $160m/$85m insurance recoveries).",
+      "Long-term regulatory overhang from Government Resolution 1231 (Haifa Bay phase-out/relocation; Bazan served formal breach notice Sep-26).",
+      "Polymers segment remains loss-making (-$5m 9M26 EBITDA) and Q4-26 CCR turnaround temporarily curtails throughput.",
+      "High working capital sensitivity ($606m WC outflow in 9M26 on higher crude/product prices)."
+    ],
+    "background": {
+      "operational_perimeter": "9.8mtpa Haifa crude refinery, 800ktpa polymers (Carmel Olefins), Gadiv aromatics, and 52% stake in Cantium (Gulf of America).",
+      "ownership_and_parentage": "Listed on TASE (ORL); controlled by Israel Petrochemical Enterprises Ltd."
+    },
+    "recent_drivers": [
+      "Q3 2026 Adjusted EBITDA hit $500m ($32.5/bbl refining margin) lifting 9M26 Adj. EBITDA to $971m and net profit to $609m.",
+      "Issued Series Q 4.50% NIS debentures ($138m net) in Jun-26 and raised $130m 2032-34 bank loans; paid $155m YTD dividends."
+    ],
+    "catalysts": [
+      {
+        "date": "Q4-2026 / Q1-2027",
+        "event": "Q4 CCR turnaround completion & FY26 audited results (Mar-27)",
+        "impact": "Neutral/Positive \u2014 confirms post-turnaround run-rate and insurance settlement close."
+      },
+      {
+        "date": "2027",
+        "event": "Israel Gov Resolution 1231 taskforce negotiations",
+        "impact": "High \u2014 determines Haifa Bay transition compensation and timeline."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What is the expected Q4-26 CCR turnaround capex and throughput impact, and how much of the remaining insurance claim is still unrecognised?",
+        "relevance": "Bridges Q4 cash flow and full-year 2026 FCF.",
+        "conviction_trigger": "Full insurance collection and smooth Q1-27 restart sustain <0.8x net leverage."
+      },
+      {
+        "question": "What is the base-case timeline and compensation framework for Government Resolution 1231 following the Sep-26 breach notice?",
+        "relevance": "Existential medium-term capex/asset life driver for Haifa Bay.",
+        "conviction_trigger": "Binding extension or compensated transition framework."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026 Audited Financial Statements",
+    "confirmation_status": "Estimated (TASE Annual Cycle)",
+    "ir_webcast_url": "https://www.bazan.co.il/en/investors/"
+  },
+  "historical_notes": [
+    {
+      "id": "bazan-20261228",
+      "date": "28-Dec-26",
+      "title": "Initial Dossier \u2014 Bazan Group (EY-Reviewed 9M26 & Audited FY25)",
+      "source": "Bazan Q3 2026 Report (24-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "9M26 rev $7,752m, Adj EBITDA $971m (Q3 $500m), NI $609m, CFO $352m, FCF $208m, Net Debt $690m (0.6x), Liquidity $1,131m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 396.0,
+      "fcf": 254.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

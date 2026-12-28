@@ -204,7 +204,7 @@
       {
         "date": "Jul-2027",
         "event": "Annual EWRC Regulatory Tariff & RAB WACC Reset",
-        "impact": "Sets permitted grid capex recovery and distribution margin for 2027–2028."
+        "impact": "Sets permitted grid capex recovery and distribution margin for 2027\u20132028."
       }
     ],
     "management_questions": [
@@ -284,6 +284,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 132.61,
+      "fcf": 12.25,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
       "price": null,
       "ytm": null,

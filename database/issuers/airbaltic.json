@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -179,6 +179,7 @@
     ],
     "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
     "recent_drivers": [
+      "23-Dec-26 received EUR 125m Tranche 2 DIP bringing drawn total to EUR 300m of EUR 350m; Ch.11 exit targeted mid-2027.",
       "17\u201322 Dec 26 SDNY Final Order & EUR 125m Tranche 2 Draw (EUR 300m/350m): Judge Beckerman entered Final DIP Order unlocking second EUR 125m winter draw (~EUR 300m of EUR 350m DIP envelope) ahead of 13-Mar-27 investment & 12-May-27 plan deadlines; Fitch withdrew ratings.",
       "17\u201322 Dec 26 SDNY Final \u20ac175m DIP Order & Fitch Withdrawal: Judge Beckerman approved Final Order for \u20ac175m Latvian state-backed superpriority DIP facility (unlocking second \u20ac125m draw for winter liquidity), airBaltic announced Vilnius-D\u00fcsseldorf exit, and Fitch withdrew LT ratings on lack of Ch.11 participation.",
       "17\u201318 Dec 26 SDNY Ch.11 Order: Judge Beckerman entered Final Order approving EUR 175m ($190m) DIP/emergency financing backed by Latvian state guarantee with priming priority; Ch.11 reorganization deadlines extended to 13-Mar-27 (binding investment agreements) and 12-May-27 (plan approval).",
@@ -239,6 +240,14 @@
     "source": "airBaltic IR / SDNY Bankruptcy Docket"
   },
   "historical_notes": [
+    {
+      "id": "airbaltic-20261228",
+      "date": "28-Dec-26",
+      "title": "EUR 125m Tranche 2 DIP Receipt & Mid-2027 Ch.11 Exit Target",
+      "source": "airBaltic / Radio Skonto (23-28 Dec 26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Received EUR 125m Tranche 2 DIP on 23-Dec-26 (total drawn EUR 300m / EUR 350m state-guaranteed facility) post 17-Dec SDNY Final Order; restructuring completion targeted mid-2027."
+    },
     {
       "date": "2026-12-27",
       "title": "SDNY Ch.11 Final DIP Priming Order Entered (EUR 125m Tranche 2)",
@@ -471,6 +480,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

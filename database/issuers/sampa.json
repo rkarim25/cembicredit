@@ -1259,6 +1259,19 @@
       "ebitda": 78.0,
       "fcf": -96.76,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.15,
+      "ebitda": 78.0,
+      "fcf": -96.76,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [

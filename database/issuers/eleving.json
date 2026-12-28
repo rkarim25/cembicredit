@@ -16,7 +16,7 @@
     "model_file": "Eleving_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81ac-8fa6-f8144a75760d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eleving_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "Eleving Group FY2025 Annual Report (2024A/2025A) & 9M 2026 Unaudited Interim Report (Nasdaq Baltic / Luxembourg); Oct-26 EUR 200m 9.0% 2032 bond & Nov-26 13% 2028 call",
@@ -325,6 +325,19 @@
       "ebitda": 92.8,
       "fcf": 10.1,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "B Positive (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.3,
+      "ebitda": 92.8,
+      "fcf": 10.1,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [
@@ -346,5 +359,14 @@
       "relevance": "IPO equity listing raises dividend expectations vs bondholder deleveraging.",
       "conviction_trigger": "Capitalization sustained >30%."
     }
-  ]
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 82.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 82.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "Luxembourg / Baltic Senior Secured Bond Trust Deed",
+    "thesis": "EUR 475m Senior Secured 2030/2032 bonds backed by diversified Baltic/African vehicle & consumer loan receivables (~EUR 372m+ net portfolio) and EUR 108m 9M26 EBITDA (3.6x net leverage)."
+  }
 }

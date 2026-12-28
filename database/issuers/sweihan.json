@@ -16,7 +16,7 @@
     "model_file": "Sweihan_Credit_Model.xlsx",
     "notion_id": "4421d0ad-68c6-81c2-8ef3-d2b6c965e1b1",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sweihan_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-28",
     "model_type": "corp",
     "financials_currency": "AED",
     "provenance": "EY-audited FY2024 & FY2025 Consolidated IFRS Financial Statements (Sweihan PV Power Company PJSC); US$ 1.00 = AED 3.6725",
@@ -274,6 +274,19 @@
       "ebitda": 196.77,
       "fcf": 103.4,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 11.48,
+      "ebitda": 196.77,
+      "fcf": 103.4,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [
@@ -295,5 +308,14 @@
       "relevance": "Ensures post-tax FCF preserves liquidity buffers.",
       "conviction_trigger": "Unrestricted project cash >= AED 140m."
     }
-  ]
+  ],
+  "recovery_analysis": {
+    "distressed_floor_px": 96.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 96.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 11.0,
+    "restructuring_framework": "ADGM / English Law Project Finance Security & EWEC PPA",
+    "thesis": "First-lien senior secured amortising 2049 project bond (A-/Baa1) backed by 30-year EWEC (AA- Abu Dhabi) take-or-pay solar PPA, 88.9% EBITDA margin (AED 200.8m), and DSRA reserves."
+  }
 }

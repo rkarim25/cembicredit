@@ -16,7 +16,7 @@
     "model_file": "Allwyn_Credit_Model.xlsx",
     "notion_id": "4341d0ad-68c6-8100-9ac9-cde689e9386a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Allwyn_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-28",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "EUR",
     "provenance": "Allwyn International FY24/FY25 Annual Reports & Q3 2026 Interim Results (IR), read 12-Dec-26; quotes await [BBG]"
@@ -36,7 +36,8 @@
       "net_leverage": 2.2,
       "observations": {
         "notes": "FY24 net revenue EUR 4,002.8m (total rev EUR 8,794.6m), Adj EBITDA EUR 1,545.5m (+4% YoY), net debt (incl. leases) EUR 3,365.3m (2.2x)."
-      }
+      },
+      "cfo": 529.0
     },
     {
       "period": "2025A",
@@ -50,8 +51,11 @@
       "ebitda_margin_pct": 38.5,
       "net_leverage": 2.7,
       "observations": {
-        "notes": "FY25 net revenue EUR 4,112m (+4% YoY), Adj EBITDA EUR 1,584m (pro forma incl. PrizePicks EUR 1,905m), net debt/Adj EBITDA 2.7x."
-      }
+        "notes": "AR25 consolidated CFO EUR 513m (2024: EUR 529m); cash capex EUR 254m (2024: EUR 256m); Adj EBITDA - Capex EUR 1,330m (+5% YoY)."
+      },
+      "cfo": 513.0,
+      "capex": 254.0,
+      "fcf": 259.0
     },
     {
       "period": "Q326",
@@ -63,10 +67,12 @@
       "reported_ebitda": 396.0,
       "ebitda": 396.0,
       "ebitda_margin_pct": 32.5,
-      "net_debt": 6641.0,
+      "net_debt": 6658.0,
       "observations": {
-        "notes": "Q326 standalone quarter net revenue EUR 1,220m (+19% YoY), Adj EBITDA EUR 396m (+6% YoY), net debt incl. leases EUR 6,641m post-OPAP combination & PrizePicks acquisition; FY26 Adj EBITDA consensus EUR 1,769m-1,891m."
-      }
+        "notes": "Q326 capex EUR 51m (-29% YoY post-UK tech rollout); net debt EUR 6,658m (3.5x LTM Adj EBITDA)."
+      },
+      "capex": 51.0,
+      "net_leverage": 3.5
     }
   ],
   "capital_structure_tranches": [
@@ -395,6 +401,19 @@
       "date": "2026-12-27",
       "period_name": "2026-12-27",
       "timestamp": "2026-12-27T05:19:23.596041",
+      "rating": "BB / Ba2 Corporate HY Benchmark",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.2,
+      "ebitda": 1545.5,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-28",
+      "period_name": "2026-12-28",
+      "timestamp": "2026-12-28T05:26:53.356036",
       "rating": "BB / Ba2 Corporate HY Benchmark",
       "price": null,
       "ytm": null,

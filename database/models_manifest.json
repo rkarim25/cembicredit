@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:29:14Z",
-  "verified_count": 370,
+  "generated_at": "2026-12-28T05:22:32Z",
+  "verified_count": 376,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -805,6 +805,18 @@
       ],
       "audit_passed": true
     },
+    "bazan": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bazan_Group_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "bbk": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -849,6 +861,18 @@
       "periods": [
         "2024A",
         "2025A"
+      ],
+      "audit_passed": true
+    },
+    "bezeq": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Bezeq_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2287,6 +2311,17 @@
       ],
       "audit_passed": true
     },
+    "interpipe": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Interpipe_Holdings_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "H125"
+      ],
+      "audit_passed": true
+    },
     "investec": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -2319,6 +2354,17 @@
       "periods": [
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "isdb": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Islamic_Development_Bank_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A"
       ],
       "audit_passed": true
     },
@@ -3093,6 +3139,18 @@
       "periods": [
         "FY25",
         "FY26"
+      ],
+      "audit_passed": true
+    },
+    "nostrum": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Nostrum_Oil_and_Gas_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
       ],
       "audit_passed": true
     },
@@ -4238,6 +4296,18 @@
       "periods": [
         "2024A",
         "2025A"
+      ],
+      "audit_passed": true
+    },
+    "ukreximbank": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ukreximbank_Credit_Model.xlsx",
+      "currency": "UAH",
+      "periods": [
+        "2024A",
+        "2025A",
+        "1Q26"
       ],
       "audit_passed": true
     },
