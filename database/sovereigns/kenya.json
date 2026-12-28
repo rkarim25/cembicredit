@@ -4,67 +4,67 @@
   "fiscal_year": "Jul-Jun",
   "fx_regime": {
     "value": null,
-    "source": "BIS FX series shows KES between 129.35 and 129.48 per USD, Mar-26 to Aug-26; no regime classification in the material",
-    "asof": "Aug-26"
+    "source": "No regime classification in the material",
+    "asof": "28-Dec-26"
   },
   "commodity_exposure": {
-    "value": "Oil importer; Brent matters (about 112 on 30-Oct-26); commodity terms-of-trade index down 2.9% over twelve months to May-26",
-    "source": "Knowledge base (Trading Economics); IMF CTOT",
-    "asof": "30-Oct-26"
+    "value": null,
+    "source": "Main exports and import price exposure not stated in the material",
+    "asof": "28-Dec-26"
   },
   "imf": {
-    "programme": "None (previous programme expired uncompleted Apr-25; new programme requested Mar-25, no staff-level agreement)",
+    "programme": "None; Article IV mission ended 11-Dec-26 with no formal talks on a successor programme",
     "size_usd_bn": null,
     "approved": null,
-    "next_review": "IMF mission expected early Dec-26",
+    "next_review": "Feb-27 (Article IV Board discussion, not a programme review)",
     "risk_of_debt_distress": null,
-    "source": "IMF programme status statement Sep-26; Kenyan Wall Street, Oct-26; Rio Times, Oct-26",
-    "asof": "15-Oct-26"
+    "source": "IntelliNews via Yahoo Finance",
+    "asof": "14-Dec-26"
   },
   "indicators": {
     "cpi_latest_yoy_pct": {
-      "value": 6.76,
-      "period": "Sep-26",
-      "source": "IMF data portal / KNBS (KNBS 6.8%)",
-      "asof": "Sep-26"
+      "value": 7.6,
+      "period": "Nov-26",
+      "source": "Central Bank of Kenya MPC press release",
+      "asof": "09-Dec-26"
     },
     "policy_rate_pct": {
       "value": 8.75,
-      "period": "07-Oct-26",
-      "source": "CBK MPC press release (CBR held, fourth consecutive hold)",
-      "asof": "07-Oct-26"
+      "period": "Dec-26",
+      "source": "Central Bank of Kenya MPC press release",
+      "asof": "09-Dec-26"
     },
     "gross_reserves_usd_bn": {
-      "value": 14.702,
-      "definition": "CBK gross reserves; gold negligible (IMF International Liquidity). IMF series: US$14.729bn at Aug-26",
-      "period": "07-Oct-26",
-      "source": "Central Bank of Kenya",
-      "asof": "07-Oct-26"
+      "value": 13.355,
+      "definition": "CBK official FX reserves; not net of swaps, forwards or FX liabilities",
+      "period": "23-Dec-26",
+      "source": "CBK bulletin of 24-Dec-26 as reported by Birr Metrics",
+      "asof": "23-Dec-26"
     },
     "gov_debt_pct_gdp": {
       "value": 68.5,
-      "definition": "Public debt Ksh13.01tn; Treasury anchor 55% of GDP",
+      "definition": "Public debt, % of GDP; nominal or present value basis not stated in the material (anchor 55%)",
       "period": "Jun-26",
-      "source": "National Treasury",
-      "asof": "Jun-26"
+      "source": "National Treasury, via repo knowledge base",
+      "asof": "30-Jun-26"
     },
     "interest_pct_revenue": {
-      "value": 33,
-      "period": "latest (approximate, ordinary revenue)",
-      "source": "National Treasury / World Bank",
-      "asof": "03-Nov-26"
+      "value": 34,
+      "period": "FY2025/26",
+      "source": "IntelliNews and Capital FM coverage of the IMF Article IV mission",
+      "asof": "16-Dec-26"
     },
     "fiscal_balance_pct_gdp": {
       "value": -5.5,
-      "period": "FY2026/27 budget (Ksh1.14tn deficit; earlier press Ksh1.16tn)",
-      "source": "TechTrendsKE (press)",
-      "asof": "31-Oct-26"
+      "period": "FY2026/27 Treasury target; at risk after the Jul-Oct overrun",
+      "source": "National Treasury, as cited by Kenyans.co.ke",
+      "asof": "Aug-26"
     },
     "import_cover_months": {
-      "value": 4.63,
-      "period": "2025",
-      "source": "World Bank WDI",
-      "asof": "03-Nov-26"
+      "value": 5.2,
+      "period": "23-Dec-26",
+      "source": "CBK bulletin of 24-Dec-26 as reported by Birr Metrics",
+      "asof": "23-Dec-26"
     },
     "fdi_net_pct_gdp": {
       "value": 0.8,
@@ -73,29 +73,41 @@
       "asof": "03-Nov-26"
     },
     "real_gdp_growth_pct": {
-      "value": 4.9,
-      "period": "2026F",
-      "source": "S&P forecast as reported in press (tier 3, undated)",
-      "asof": ""
+      "value": 5.0,
+      "period": "2026E",
+      "source": "Central Bank of Kenya MPC press release",
+      "asof": "09-Dec-26"
     },
     "current_account_pct_gdp": {
-      "value": -4.1,
-      "period": "2026E",
-      "source": "IMF WEO",
-      "asof": "03-Nov-26"
+      "value": -3.4,
+      "period": "12 months to Oct-26",
+      "source": "Central Bank of Kenya MPC press release",
+      "asof": "09-Dec-26"
     },
     "nominal_gdp_usd_bn": {
       "value": 147.3,
       "period": "IMF WEO (year not stated)",
       "source": "IMF WEO",
       "asof": "03-Nov-26"
+    },
+    "eurobonds_outstanding_usd_bn": {
+      "value": 10.23,
+      "period": "24-Dec-26, 11 bonds",
+      "source": "African Eurobonds aggregator (tier 4)",
+      "asof": "24-Dec-26"
+    },
+    "next_eurobond_maturity": {
+      "value": "22-May-27",
+      "note": "22-May-27, 7.0% Eurobond, US$320m outstanding",
+      "source": "African Eurobonds aggregator (tier 4)",
+      "asof": "24-Dec-26"
     }
   },
   "ratings": {
     "sp": {
       "rating": "B",
       "outlook": "Stable",
-      "date": "22-Aug-25"
+      "date": "21-Aug-26"
     },
     "fitch": {
       "rating": "B-",
@@ -111,7 +123,9 @@
   "series": {
     "fiscal_balance_pct_gdp": {
       "FY25/26E": -6.4,
-      "2026E": -6.4
+      "2026E": -6.4,
+      "2027F": -5.5,
+      "2028F": -5.4
     },
     "gov_debt_pct_gdp": {
       "2026E": 68.5,
@@ -121,32 +135,35 @@
       "2026E": 14.702
     },
     "interest_pct_revenue": {
-      "2026E": 33.0
+      "2026E": 34.0,
+      "2028F": 33.5
     },
     "real_gdp_growth_pct": {
-      "2026E": 4.5
+      "2026E": 5.0,
+      "2027F": 5.3
     },
     "current_account_pct_gdp": {
-      "2026E": -4.1
+      "2026E": -3.5,
+      "2027F": -3.5
     },
     "nominal_gdp_usd_bn": {
       "2026E": 147.3
     }
   },
   "series_sources": {
-    "fiscal_balance_pct_gdp": "National Treasury, FY2025/26 projection (year to Jun-26), Jul-26",
-    "gov_debt_pct_gdp": "National Treasury, Jun-26 (FY end)",
+    "fiscal_balance_pct_gdp": "Fiscal years labelled by ending year. 2027F: FY2026/27 Treasury target (Kenyans.co.ke, Aug-26). 2028F: FY2027/28 plan (Capital FM via AllAfrica, 13-Dec-26)",
+    "gov_debt_pct_gdp": "National Treasury, Jun-26 (end of FY2025/26)",
     "gross_reserves_usd_bn": "Central Bank of Kenya, 07-Oct-26; Oct-26 level, not a year-end figure",
-    "interest_pct_revenue": "National Treasury / World Bank, approximate, FY2025/26, Jul-26",
-    "real_gdp_growth_pct": "IMF WEO, 08-Oct-26",
-    "current_account_pct_gdp": "IMF WEO, 03-Nov-26",
+    "interest_pct_revenue": "Fiscal years labelled by ending year. 2026E: FY2025/26 (IntelliNews, 14-Dec-26; Capital FM, 16-Dec-26). 2028F: FY2027/28 plan, interest Ksh1.315tn / total revenue Ksh3.923tn, computed (Capital FM via AllAfrica, 13-Dec-26)",
+    "real_gdp_growth_pct": "Central Bank of Kenya projections, calendar years, 09-Dec-26",
+    "current_account_pct_gdp": "Central Bank of Kenya projections, calendar years, 09-Dec-26",
     "nominal_gdp_usd_bn": "IMF WEO, Sep-26"
   },
   "slug": "kenya",
-  "asof": "03-Nov-26",
-  "run": "2026-11-03_1000_kenya-sovereign-credit",
+  "asof": "28-Dec-26",
+  "run": "2026-12-28_1000_kenya-sovereign-credit",
   "derived": {
-    "ex_ante_real_rate_pct": 1.99,
+    "ex_ante_real_rate_pct": 1.15,
     "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
     "reserves_12m_pct": 29.1,
     "reserves_12m_pct_note": "gross reserves incl. gold, 2025-09 to 2026-09 (IMF International Liquidity)",
@@ -2600,13 +2617,107 @@
         "ctot_12m_pct": -2.9,
         "ctot_12m_pct_note": "commodity terms of trade, 2025-05 to 2026-05 (IMF CTOT, net exports to GDP weights)"
       }
+    },
+    {
+      "asof": "03-Nov-26",
+      "run": "2026-11-03_1000_kenya-sovereign-credit",
+      "indicators": {
+        "cpi_latest_yoy_pct": {
+          "value": 7.6,
+          "period": "Nov-26",
+          "source": "Central Bank of Kenya MPC press release",
+          "asof": "09-Dec-26"
+        },
+        "policy_rate_pct": {
+          "value": 8.75,
+          "period": "Dec-26",
+          "source": "Central Bank of Kenya MPC press release",
+          "asof": "09-Dec-26"
+        },
+        "gross_reserves_usd_bn": {
+          "value": 13.355,
+          "definition": "CBK official FX reserves; not net of swaps, forwards or FX liabilities",
+          "period": "23-Dec-26",
+          "source": "CBK bulletin of 24-Dec-26 as reported by Birr Metrics",
+          "asof": "23-Dec-26"
+        },
+        "gov_debt_pct_gdp": {
+          "value": 68.5,
+          "definition": "Public debt, % of GDP; nominal or present value basis not stated in the material (anchor 55%)",
+          "period": "Jun-26",
+          "source": "National Treasury, via repo knowledge base",
+          "asof": "30-Jun-26"
+        },
+        "interest_pct_revenue": {
+          "value": 34,
+          "period": "FY2025/26",
+          "source": "IntelliNews and Capital FM coverage of the IMF Article IV mission",
+          "asof": "16-Dec-26"
+        },
+        "fiscal_balance_pct_gdp": {
+          "value": -5.5,
+          "period": "FY2026/27 Treasury target; at risk after the Jul-Oct overrun",
+          "source": "National Treasury, as cited by Kenyans.co.ke",
+          "asof": "Aug-26"
+        },
+        "import_cover_months": {
+          "value": 5.2,
+          "period": "23-Dec-26",
+          "source": "CBK bulletin of 24-Dec-26 as reported by Birr Metrics",
+          "asof": "23-Dec-26"
+        },
+        "fdi_net_pct_gdp": {
+          "value": 0.8,
+          "period": "2025",
+          "source": "World Bank WDI",
+          "asof": "03-Nov-26"
+        },
+        "real_gdp_growth_pct": {
+          "value": 5.0,
+          "period": "2026E",
+          "source": "Central Bank of Kenya MPC press release",
+          "asof": "09-Dec-26"
+        },
+        "current_account_pct_gdp": {
+          "value": -3.4,
+          "period": "12 months to Oct-26",
+          "source": "Central Bank of Kenya MPC press release",
+          "asof": "09-Dec-26"
+        },
+        "nominal_gdp_usd_bn": {
+          "value": 147.3,
+          "period": "IMF WEO (year not stated)",
+          "source": "IMF WEO",
+          "asof": "03-Nov-26"
+        },
+        "eurobonds_outstanding_usd_bn": {
+          "value": 10.23,
+          "period": "24-Dec-26, 11 bonds",
+          "source": "African Eurobonds aggregator (tier 4)",
+          "asof": "24-Dec-26"
+        },
+        "next_eurobond_maturity": {
+          "value": "22-May-27",
+          "note": "22-May-27, 7.0% Eurobond, US$320m outstanding",
+          "source": "African Eurobonds aggregator (tier 4)",
+          "asof": "24-Dec-26"
+        }
+      },
+      "derived": {
+        "ex_ante_real_rate_pct": 1.99,
+        "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
+        "reserves_12m_pct": 29.1,
+        "reserves_12m_pct_note": "gross reserves incl. gold, 2025-09 to 2026-09 (IMF International Liquidity)",
+        "ctot_12m_pct": -1.2,
+        "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
+      }
     }
   ],
   "politics": {
-    "next_election": "09-Aug-27",
-    "note": "Election limits consolidation in H2 FY2026/27; IMF reported reluctant to agree a programme before the vote",
-    "source": "Kenya Times, Oct-26",
-    "asof": "Oct-26"
+    "next_election": "10-Aug-27",
+    "note": "General election; government and opposition dispute electoral arrangements, with talks offered for 12-Jan-27",
+    "source": "HapaKenya and The Star",
+    "asof": "25-Dec-26"
   },
   "fsi": {
     "car_pct": {

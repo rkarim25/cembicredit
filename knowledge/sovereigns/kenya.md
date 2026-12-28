@@ -45,6 +45,8 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Moody's upgraded Kenya to B3 from Caa1, outlook stable, on 27-Jan-26 (CNBC Africa, 27-Jan-26; AllAfrica, 28-Jan-26; press, agency text not seen) [03-Nov-26]
 - Fitch B-/Stable dated 23-Jan-26 and S&P B/Stable dated 22-Aug-25 per aggregator (FXEmpire, 03-Nov-26; agency text not seen) [03-Nov-26]
 - Planned Eurobond of about Ksh145.6bn (US$1.12bn) to refinance the Ksh194bn 9.75% note due 2031; Bloomberg headline instead cites US$815m by end-Dec-26 (Kenyans.co.ke; Business Daily/Zawya via search summary; Bloomberg, 14-Aug-26, paywalled) [03-Nov-26]
+- S&P B/Stable affirmed 21-Aug-26 (Investing.com, 21-Aug-26; agency text not accessible) [28-Dec-26]
+- Eurobonds outstanding US$10.23bn across 11 bonds: May-27 320m, Feb-28 281m, Feb-31 1.5bn, May-32 875m, Oct-33 750m, Jan-34 1.0bn, Feb-34 900m, Mar-36 1.5bn, Oct-38 750m, Feb-39 1.35bn, Feb-48 1.0bn (African Eurobonds aggregator, 24-Dec-26) [28-Dec-26]
 
 ## 1. External position
 - Central Bank of Kenya gross foreign exchange reserves reached US$14.702B in October 2026 (Central Bank of Kenya, 07-Oct-26) [08-Oct-26]
@@ -53,6 +55,9 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Current account -4.1% of GDP; nominal GDP US$147.265B (IMF WEO, 2026E) [08-Oct-26]
 - KES per USD about 129.35 to 129.48 over Mar-26 to Aug-26 (BIS, Aug-26) [08-Oct-26]
 - IMF International Liquidity gross reserves US$14.729bn at Aug-26, gold negligible (IMF, Aug-26) [03-Nov-26]
+- CBK FX reserves US$14,699m (05-Nov-26), US$13,542m (10-Dec-26, 5.3 months of import cover, 36-month average imports of goods and non-factor services) (CBK Weekly Bulletin, 11-Dec-26) [28-Dec-26]
+- CBK FX reserves US$13,355m, 5.2 months, at 23-Dec-26 (CBK bulletin of 24-Dec-26 as reported by Birr Metrics, 25-Dec-26) [28-Dec-26]
+- Current account deficit 3.4% of GDP in the 12 months to Oct-26; projected 3.5% for 2026 and 2027 (CBK MPC press release, 09-Dec-26) [28-Dec-26]
 ## 2. Fiscal position
 - Total public debt stood at Ksh 13.01 trillion (68.5% of GDP) as of end-June 2026 against the statutory 55% debt anchor (National Treasury, Jun-26) [08-Oct-26]
 - Interest payments consume approximately 33% of ordinary revenue, with the FY2025/26 fiscal deficit projected at Ksh 1.199 trillion (6.4% of GDP) (National Treasury, Jul-26) [08-Oct-26]
@@ -71,6 +76,11 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Oct-25 Eurobond of US$1.5bn: Ksh86.4bn for a buyback of US$1bn of the 2028s, Ksh103.1bn for budget support (People Daily, undated) [03-Nov-26]
 - Ksh64.5bn Eurobond buyback initiated ahead of the Feb-26 issue (HapaKenya, 19-Feb-26) [03-Nov-26]
 - Planned Eurobond buyback of up to US$500m (about Ksh64.6bn) (The Star, 15-Jul-26) [03-Nov-26]
+- Public debt Ksh13,532.78bn at Sep-26, provisional: domestic Ksh7,784.63bn, public and publicly guaranteed external US$44.29bn (CBK Weekly Bulletin, 11-Dec-26) [28-Dec-26]
+- Domestic debt holders at 04-Dec-26: commercial banks 32.75%, insurers 14.13%, pension funds 13.88%, non-residents 4.10% (CBK, 11-Dec-26) [28-Dec-26]
+- July-October FY2026/27 deficit Ksh472.8bn against a Ksh144.3bn target (The Standard, 04-Dec-26) [28-Dec-26]
+- FY2027/28 plan: deficit Ksh1.229tn (5.4% of GDP), interest Ksh1.315tn, total revenue Ksh3.923tn (Capital FM via AllAfrica, 13-Dec-26) [28-Dec-26]
+- 2026/27 borrowing plan includes a US$815m Eurobond, US$500m sustainability-linked instrument, US$500m Samurai and US$1bn DFC debt swap (Rio Times, 16-Aug-26) [28-Dec-26]
 ## 3. Monetary and financial
 - Central Bank of Kenya held the Central Bank Rate (CBR) at 8.75% at its MPC meeting on 07-Oct-26 (Central Bank of Kenya, 07-Oct-26) [08-Oct-26]
 - Headline CPI inflation printed at 6.8% YoY in September 2026, delivering an ex-ante real policy rate of +195 bps (Kenya National Bureau of Statistics, Sep-26) [08-Oct-26]
@@ -79,15 +89,20 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - CBR held at 8.75% on 07-Oct-26, the fourth consecutive hold; MPC cited higher energy prices from the Middle East conflict (CBK MPC press release, 07-Oct-26) [15-Oct-26]
 - CBR held at 8.75% on 07-Oct-26, the fourth consecutive hold; MPC cited higher energy prices from the Middle East conflict (CBK MPC press release, 07-Oct-26) [23-Oct-26]
 - CBR held at 8.75% on 07-Oct-26, the fourth consecutive hold; MPC cited higher energy prices from the Middle East conflict (CBK MPC press release, 07-Oct-26) [03-Nov-26]
+- CBR held at 8.75% on 09-Dec-26; CPI 7.6% and core 4.6% in Nov-26 (CBK MPC press release, 09-Dec-26) [28-Dec-26]
+- Gross NPL ratio 13.8% in Nov-26; private sector credit growth 10.6% (CBK, 09-Dec-26) [28-Dec-26]
 ## 4. Growth and structure
 - Real GDP growth 4.5% (IMF WEO, 2026E) [08-Oct-26]
 - Commodity terms-of-trade index down 2.9% over twelve months to May-26 (IMF CTOT, May-26) [08-Oct-26]
+- Growth averaged 5.1% in H1-26; CBK projects 5.0% for 2026 and 5.3% for 2027 (CBK, 09-Dec-26) [28-Dec-26]
 ## 5. Institutions, politics, willingness
+- High Court voided the 15% Safaricom stake sale to Vodacom on 15-Sep-26; Court of Appeal refused a stay pending appeal (The Standard, 13-Oct-26) [28-Dec-26]
 ## 6. IMF and official sector
 - The previous IMF EFF/ECF/RSF programme expired uncompleted in April 2025; technical discussions for a successor facility remain ongoing (IMF, Sep-26) [08-Oct-26]
 - Kenya requested a new programme in Mar-25; missions in Sep-Oct-25 and Feb-Mar-26 produced no staff-level agreement (Kenyan Wall Street; Kenya Times, Oct-26) [15-Oct-26]
 - Kenya requested a new programme in Mar-25; missions in Sep-Oct-25 and Feb-Mar-26 produced no staff-level agreement (Times Live, 26-Feb-26; Kenyan Wall Street; Kenya Times, Oct-26) [23-Oct-26]
 - Previous programme ended Apr-25; missions in Sep-Oct-25 and Feb-Mar-26 produced no staff-level agreement; governor called a loan "not that crucial" for the balance of payments on 15-Oct-26 (Times Live, 26-Feb-26; Rio Times, Oct-26) [03-Nov-26]
+- Article IV mission ended 11-Dec-26 with no programme talks; interest was 34% of revenue in FY2025/26 (IntelliNews, 14-Dec-26; Capital FM, 16-Dec-26) [28-Dec-26]
 ## 7. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 - Banking system FSI Q3-25: CAR 19.97%, Tier 1 17.65%, NPL 13.54%, provisions/NPL 51.97%, ROA 3.63%, ROE 27.23%, FX open position -0.82% of capital (IMF FSI, Q3-25) [08-Oct-26]
@@ -104,6 +119,11 @@ _(levels from Reza via [BBG]; never from memory)_
 - Early Dec-26: IMF mission expected (Treasury, 12-Oct-26, via Kenyan Wall Street; Rio Times) [03-Nov-26]
 - Nov-26: supplementary budget expected (Business Daily, Oct-26) [03-Nov-26]
 - 09-Aug-27: general election (Kenya Times, Oct-26) [03-Nov-26]
+- 12-Jan-27: proposed IEBC talks with the opposition (HapaKenya, 25-Dec-26) [28-Dec-26]
+- Feb-27: CBK MPC meeting (CBK, 09-Dec-26) [28-Dec-26]
+- Feb-27: IMF Board discussion of the Article IV (IntelliNews, 14-Dec-26) [28-Dec-26]
+- 22-May-27: 7.0% Eurobond maturity, US$320m outstanding (African Eurobonds, 24-Dec-26) [28-Dec-26]
+- 10-Aug-27: general election (HapaKenya, 25-Dec-26) [28-Dec-26]
 ## 10. Questions for the finance ministry / IMF mission
 
 ## Data sources
@@ -185,3 +205,25 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] Early Dec-26: IMF mission expected (Treasury, 12-Oct-26, via Kenyan Wall Street; Rio Times)
 - [Calendar] Nov-26: supplementary budget expected (Business Daily, Oct-26)
 - [Calendar] 09-Aug-27: general election (Kenya Times, Oct-26)
+
+### 28-Dec-26 (run 2026-12-28_1000_kenya-sovereign-credit)
+- [Snapshot] S&P B/Stable affirmed 21-Aug-26 (Investing.com, 21-Aug-26; agency text not accessible)
+- [Snapshot] Eurobonds outstanding US$10.23bn across 11 bonds: May-27 320m, Feb-28 281m, Feb-31 1.5bn, May-32 875m, Oct-33 750m, Jan-34 1.0bn, Feb-34 900m, Mar-36 1.5bn, Oct-38 750m, Feb-39 1.35bn, Feb-48 1.0bn (African Eurobonds aggregator, 24-Dec-26)
+- [External] CBK FX reserves US$14,699m (05-Nov-26), US$13,542m (10-Dec-26, 5.3 months of import cover, 36-month average imports of goods and non-factor services) (CBK Weekly Bulletin, 11-Dec-26)
+- [External] CBK FX reserves US$13,355m, 5.2 months, at 23-Dec-26 (CBK bulletin of 24-Dec-26 as reported by Birr Metrics, 25-Dec-26)
+- [External] Current account deficit 3.4% of GDP in the 12 months to Oct-26; projected 3.5% for 2026 and 2027 (CBK MPC press release, 09-Dec-26)
+- [Fiscal] Public debt Ksh13,532.78bn at Sep-26, provisional: domestic Ksh7,784.63bn, public and publicly guaranteed external US$44.29bn (CBK Weekly Bulletin, 11-Dec-26)
+- [Fiscal] Domestic debt holders at 04-Dec-26: commercial banks 32.75%, insurers 14.13%, pension funds 13.88%, non-residents 4.10% (CBK, 11-Dec-26)
+- [Fiscal] July-October FY2026/27 deficit Ksh472.8bn against a Ksh144.3bn target (The Standard, 04-Dec-26)
+- [Fiscal] FY2027/28 plan: deficit Ksh1.229tn (5.4% of GDP), interest Ksh1.315tn, total revenue Ksh3.923tn (Capital FM via AllAfrica, 13-Dec-26)
+- [Fiscal] 2026/27 borrowing plan includes a US$815m Eurobond, US$500m sustainability-linked instrument, US$500m Samurai and US$1bn DFC debt swap (Rio Times, 16-Aug-26)
+- [Monetary] CBR held at 8.75% on 09-Dec-26; CPI 7.6% and core 4.6% in Nov-26 (CBK MPC press release, 09-Dec-26)
+- [Monetary] Gross NPL ratio 13.8% in Nov-26; private sector credit growth 10.6% (CBK, 09-Dec-26)
+- [Growth] Growth averaged 5.1% in H1-26; CBK projects 5.0% for 2026 and 5.3% for 2027 (CBK, 09-Dec-26)
+- [IMF] Article IV mission ended 11-Dec-26 with no programme talks; interest was 34% of revenue in FY2025/26 (IntelliNews, 14-Dec-26; Capital FM, 16-Dec-26)
+- [Politics] High Court voided the 15% Safaricom stake sale to Vodacom on 15-Sep-26; Court of Appeal refused a stay pending appeal (The Standard, 13-Oct-26)
+- [Calendar] 12-Jan-27: proposed IEBC talks with the opposition (HapaKenya, 25-Dec-26)
+- [Calendar] Feb-27: CBK MPC meeting (CBK, 09-Dec-26)
+- [Calendar] Feb-27: IMF Board discussion of the Article IV (IntelliNews, 14-Dec-26)
+- [Calendar] 22-May-27: 7.0% Eurobond maturity, US$320m outstanding (African Eurobonds, 24-Dec-26)
+- [Calendar] 10-Aug-27: general election (HapaKenya, 25-Dec-26)

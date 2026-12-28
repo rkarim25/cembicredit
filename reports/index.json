@@ -9,6 +9,15 @@
     "path": "reports/ghana-sovereign-credit.md"
   },
   {
+    "topic": "Kenya sovereign credit",
+    "slug": "kenya-sovereign-credit",
+    "updated": "28-Dec-26",
+    "status": "Draft",
+    "open_items": 13,
+    "run": "2026-12-28_1000_kenya-sovereign-credit",
+    "path": "reports/kenya-sovereign-credit.md"
+  },
+  {
     "topic": "Turkey",
     "slug": "turkey",
     "updated": "28-Dec-26",
@@ -556,15 +565,6 @@
     "open_items": 11,
     "run": "2026-11-04_1000_south-africa-sovereign-credit",
     "path": "reports/south-africa-sovereign-credit.md"
-  },
-  {
-    "topic": "Kenya sovereign credit",
-    "slug": "kenya-sovereign-credit",
-    "updated": "03-Nov-26",
-    "status": "Draft",
-    "open_items": 13,
-    "run": "2026-11-03_1000_kenya-sovereign-credit",
-    "path": "reports/kenya-sovereign-credit.md"
   },
   {
     "topic": "Metinvest Barclays report and model",
