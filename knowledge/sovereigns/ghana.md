@@ -53,6 +53,10 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Fitch upgraded Ghana to B from B-, outlook positive, on 08-May-26 per Bloomberg headline and several outlets; knowledge base earlier gave 22-May-26 (Bloomberg, 08-May-26) [03-Nov-26]
 - S&P B-/B stable, affirmed 27-Mar-26 after the Nov-25 upgrade from CCC+; press reports a further affirmation in Sep-26 with no day (Financial Afrik, 29-Mar-26; Graphic, ModernGhana, Capmad, 2026) [03-Nov-26]
 - Jul-26 issue of further 2035 Step-Up and 1.5% 2037 amortising notes against US$253.2m of 12.5% 2026 secured bonds (RNS, 10-Jul-26) [03-Nov-26]
+- Fitch upgraded Ghana to B from B-, outlook positive, on 08-May-26; this supersedes the 22-May-26 date (Graphic, 09-May-26; Bloomberg, 08-May-26) [28-Dec-26]
+- S&P affirmed Ghana at B-/B stable in late Sep-26, reported 28-Sep-26; action date most likely 25-Sep-26 (MyJoyOnline, 28-Sep-26) [28-Dec-26]
+- 5% 2029 step-up note (XS2893147251): coupon rises to 6% from Jul-28; eight instalments of 12.5% from Jan-26 to Jul-29; original face US$2.876bn (africaneurobonds.com, read 28-Dec-26) [28-Dec-26]
+- 5% 2035 step-up note (XS2893151287): coupon rises to 6% from Jul-28; amortises from Jan-30 to Jul-35; US$4.252bn outstanding (africaneurobonds.com, read 28-Dec-26) [28-Dec-26]
 
 ## 1. External position
 - Gross international reserves stood at US$12.0B at end-September 2026, representing 5.2 months of import cover (Bank of Ghana, 28-Sep-26) [08-Oct-26]
@@ -73,6 +77,13 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - BoG gross reserves US$12.9bn with 5.0 months of cover (Jun-26) and US$12.0bn (end-Sep-26); press-reported peak US$14.5bn in Feb-26; end-Sep import cover is 4.5 or 5.2 months, unreconciled (BoG via press, 2026) [03-Nov-26]
 - Gold was 67% of goods exports in 2025; trade surplus US$8.85bn by Aug-26; cedi fell nearly 10% Mar–Jun-26 (press, World Bank Africa Economic Update, Oct-26) [03-Nov-26]
 - Current account US$10.06bn over 2025-Q2 to 2026-Q1; quarterly US$1.715bn, 0.579bn, 4.667bn, 3.097bn (IMF BOP) [03-Nov-26]
+- BoG headline gross reserves: US$13.83bn (Dec-25), US$14.47bn (Feb-26 peak), US$12.94bn (Jun-26), US$11.07bn (Aug-26), US$12.07bn (Sep-26), US$11.90bn (Oct-26) (BoG Summary of Economic and Financial Data, Nov-26) [28-Dec-26]
+- Programme-definition gross reserves, excluding encumbered assets, Ghana International Bank equity and petroleum funds: US$11.91bn (Dec-25), US$9.83bn (Sep-26), US$9.65bn (Oct-26) (BoG, Nov-26) [28-Dec-26]
+- BoG net international reserves: US$11.71bn (Dec-25), US$9.82bn (Sep-26), US$9.54bn (Oct-26) (BoG, Nov-26) [28-Dec-26]
+- BoG gold holdings: 18.6 tonnes, US$2.68bn (Dec-25); 26.2 tonnes, US$4.00bn (Oct-26) (BoG, Nov-26) [28-Dec-26]
+- Gross reserves US$12.1bn, 4.4 months of import cover, at 17-Nov-26; import cover at end-Sep-26 was 4.5 months (BoG, 18-Nov-26) [28-Dec-26]
+- Trade surplus US$13.0bn in Jan–Oct-26 against US$8.7bn a year earlier; gold about 67% of export earnings (BoG, 18-Nov-26) [28-Dec-26]
+- Current account surplus US$11.14bn over 2025-Q4 to 2026-Q3; quarterly US$4.667bn, 3.196bn, 1.624bn, 1.654bn (IMF BOP) [28-Dec-26]
 ## 2. Fiscal position
 - Total Eurobond principal and coupon debt service obligations due between 2027 and 2030 equal US$6.4B (World Bank, Oct-26) [08-Oct-26]
 - Ministry of Finance halted international Eurobond issuance for FY2026 to focus on domestic market reconstruction (Ministry of Finance, Sep-26) [08-Oct-26]
@@ -87,6 +98,11 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Interest 17.2% of H1-26 revenue (Moody's via MyJoyOnline, Oct-26) [03-Nov-26]
 - Eurobond principal and coupon of about US$6.4bn due 2027–30 (World Bank Africa Economic Update, Oct-26) [03-Nov-26]
 - US$700m Eurobond obligation settled early on 02-Jul-26 (US$525.2m principal, US$174.8m interest); US$2.1bn paid to bondholders since Jan-25 (Ecofin, Arise, Jul-26) [03-Nov-26]
+- Jan–Oct-26: commitment deficit 1.0% of GDP, cash deficit 2.3%, commitment primary surplus 1.4%, cash primary surplus 0.1% (2027 Budget Speech, 12-Nov-26) [28-Dec-26]
+- 2027 budget: commitment primary surplus 0.5% of GDP, commitment deficit 2.9%, cash deficit 3.6% (GH¢65.8bn), interest GH¢61.0bn, domestic revenue GH¢320.2bn (2027 Budget Speech, 12-Nov-26) [28-Dec-26]
+- Public debt GH¢759.3bn, 47.5% of GDP, at Oct-26; external US$28.5bn, domestic GH¢427.9bn (BoG, Nov-26) [28-Dec-26]
+- First buyback of Feb-27 DDEP bonds: GH¢12.60bn principal tendered, 44.1% of the GH¢28.58bn outstanding (Graphic, Nov-26) [28-Dec-26]
+- Government ruled out Eurobond issuance for 2027–30 (GNA, 06-Nov-26) [28-Dec-26]
 ## 3. Monetary and financial
 - Bank of Ghana maintained the Monetary Policy Rate at 14.0% at its 132nd MPC meeting on 28-Sep-26 (Bank of Ghana, 28-Sep-26) [08-Oct-26]
 - Headline CPI inflation printed at 5.2% YoY in September 2026 (5.0% in August 2026), yielding an ex-ante real policy rate of +880 bps (Ghana Statistical Service, 07-Oct-26) [08-Oct-26]
@@ -102,10 +118,14 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Policy rate held at 14.0% for the third time at the September-26 MPC; date reported as 25-Sep-26 (GNA) and 28-Sep-26 (knowledge base) (BoG, GNA, Sep-26) [03-Nov-26]
 - CPI 5.0% (Aug-26) and 5.2% (Sep-26); non-food 6.8% in Aug-26 (GSS, 2026) [03-Nov-26]
 - Banks 2026-Q2: NPL 16.06%, CAR 20.45%, provisions 77.64% of NPLs (IMF FSI) [03-Nov-26]
+- Policy rate cut to 11.0% from 14.0% and corridor narrowed to ±100bp (BoG, 18-Nov-26) [28-Dec-26]
+- CPI 5.4% y/y in Nov-26, non-food 7.8%, food 2.6% (GSS via Graphic, Dec-26) [28-Dec-26]
+- Banks at Oct-26: NPL 13.1%, CAR 18.5%; private sector credit +37.2% y/y (BoG, 18-Nov-26) [28-Dec-26]
 ## 4. Growth and structure
 - Q2-26 real GDP growth 6.0% (press quoting GSS, 2026) [15-Oct-26]
 - Real GDP growth 6.4% (Q1-26) and 6.0% (Q2-26) (press quoting GSS, 2026) [23-Oct-26]
 - Real GDP growth 6.4% (Q1-26) and 6.0% (Q2-26) (press quoting GSS, 2026) [03-Nov-26]
+- Real GDP growth 6.9% y/y in Q3-26, 6.3% excluding petroleum (GSS via 3News, Dec-26) [28-Dec-26]
 ## 5. Institutions, politics, willingness
 ## 6. IMF and official sector
 - IMF Executive Board completed 6th and final review of $3.0B ECF arrangement on 27-Jul-26 with $371M disbursement (IMF, 27-Jul-26) [08-Oct-26]
@@ -114,10 +134,15 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - ECF of US$3bn over 39 months completed on 27-Jul-26 with a US$371m final disbursement; 36-month non-financing PCI approved; risk of debt distress moderate (IMF, GNA, 27-Jul-26) [15-Oct-26]
 - ECF of US$3bn over 39 months completed 27-Jul-26 with US$371m final disbursement; 36-month non-financing PCI approved; risk of debt distress moderate (IMF, GNA, 27-Jul-26) [23-Oct-26]
 - ECF of US$3bn completed 27-Jul-26 with US$371m final disbursement; 36-month non-financing PCI reviewed; risk of debt distress moved from high to moderate in the 2026 Article IV (IMF, GNA, 27-Jul-26) [03-Nov-26]
+- PCI net international reserves floor, cumulative from end of previous year: +US$1.0bn (Sep-26), +US$2.0bn (Dec-26), +US$1.25bn (Jun-27), +US$2.5bn (Dec-27) (IMF Country Report 26/212) [28-Dec-26]
+- End-Mar-26 net reserves indicative target not met, outturn -US$132m (IMF Country Report 26/212) [28-Dec-26]
+- Staff-level agreement on the first PCI review reached after the 22-Oct to 04-Nov-26 mission (Graphic, 05-Nov-26) [28-Dec-26]
+- Debt distress risk moderate with limited space to absorb shocks; external debt service to revenue above 15% until 2036 against an 18% threshold (IMF Country Report 26/212) [28-Dec-26]
 ## 7. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 - IMF CPI-based REER index 90.46 (Aug-26); z-score +1.86 vs trailing 120-month mean (IMF) [08-Oct-26]
 ## 8. Restructuring and recovery (if relevant)
+- Bilateral agreements signed with 16 of 24 creditors; four commercial lenders signed and ten with agreements in principle (Afreeque, 13-Dec-26) [28-Dec-26]
 ## 9. Catalyst calendar
 - 23-Nov-26: Bank of Ghana 133rd Monetary Policy Committee meeting (Bank of Ghana calendar, Sep-26) [08-Oct-26]
 - 15-Dec-26: IMF first monitoring mission under the Policy Coordination Instrument (PCI) (IMF calendar, Jul-26) [08-Oct-26]
@@ -130,6 +155,12 @@ _(levels from Reza via [BBG]; never from memory)_
 - 03-Nov-26 to 07-Nov-26: 2027 budget expected to be presented to Parliament, first week of November per the finance minister (MyJoyOnline, Oct-26) [03-Nov-26]
 - 23-Nov-26: Bank of Ghana 133rd MPC meeting (Bank of Ghana calendar, Sep-26) [03-Nov-26]
 - 15-Dec-26: first IMF monitoring mission under the PCI (IMF calendar, Jul-26) [03-Nov-26]
+- 29-Dec-26: second Feb-27 DDEP buyback closes, up to GH¢15.98bn, settling 30-Dec-26 (News Ghana, Dec-26) [28-Dec-26]
+- 02-Jan-27: Eurobond payment of US$590m (2027 Budget Speech, 12-Nov-26) [28-Dec-26]
+- 15-Jan-27: latest scheduled date for the IMF Board discussion of the first PCI review (IMF Country Report 26/212) [28-Dec-26]
+- 20-Jan-27: Bank of Ghana policy decision, meeting 18 to 20-Jan-27 (BoG, 18-Nov-26) [28-Dec-26]
+- 16-Feb-27: DDEP payment of GH¢40.1bn before buybacks (2027 Budget Speech, 12-Nov-26) [28-Dec-26]
+- 02-Jul-27: Eurobond payment of US$580m (2027 Budget Speech, 12-Nov-26) [28-Dec-26]
 ## 10. Questions for the finance ministry / IMF mission
 
 ## Data sources
@@ -235,3 +266,36 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 03-Nov-26 to 07-Nov-26: 2027 budget expected to be presented to Parliament, first week of November per the finance minister (MyJoyOnline, Oct-26)
 - [Calendar] 23-Nov-26: Bank of Ghana 133rd MPC meeting (Bank of Ghana calendar, Sep-26)
 - [Calendar] 15-Dec-26: first IMF monitoring mission under the PCI (IMF calendar, Jul-26)
+
+### 28-Dec-26 (run 2026-12-28_0800_ghana-sovereign-credit)
+- [Snapshot] Fitch upgraded Ghana to B from B-, outlook positive, on 08-May-26; this supersedes the 22-May-26 date (Graphic, 09-May-26; Bloomberg, 08-May-26)
+- [Snapshot] S&P affirmed Ghana at B-/B stable in late Sep-26, reported 28-Sep-26; action date most likely 25-Sep-26 (MyJoyOnline, 28-Sep-26)
+- [Snapshot] 5% 2029 step-up note (XS2893147251): coupon rises to 6% from Jul-28; eight instalments of 12.5% from Jan-26 to Jul-29; original face US$2.876bn (africaneurobonds.com, read 28-Dec-26)
+- [Snapshot] 5% 2035 step-up note (XS2893151287): coupon rises to 6% from Jul-28; amortises from Jan-30 to Jul-35; US$4.252bn outstanding (africaneurobonds.com, read 28-Dec-26)
+- [External] BoG headline gross reserves: US$13.83bn (Dec-25), US$14.47bn (Feb-26 peak), US$12.94bn (Jun-26), US$11.07bn (Aug-26), US$12.07bn (Sep-26), US$11.90bn (Oct-26) (BoG Summary of Economic and Financial Data, Nov-26)
+- [External] Programme-definition gross reserves, excluding encumbered assets, Ghana International Bank equity and petroleum funds: US$11.91bn (Dec-25), US$9.83bn (Sep-26), US$9.65bn (Oct-26) (BoG, Nov-26)
+- [External] BoG net international reserves: US$11.71bn (Dec-25), US$9.82bn (Sep-26), US$9.54bn (Oct-26) (BoG, Nov-26)
+- [External] BoG gold holdings: 18.6 tonnes, US$2.68bn (Dec-25); 26.2 tonnes, US$4.00bn (Oct-26) (BoG, Nov-26)
+- [External] Gross reserves US$12.1bn, 4.4 months of import cover, at 17-Nov-26; import cover at end-Sep-26 was 4.5 months (BoG, 18-Nov-26)
+- [External] Trade surplus US$13.0bn in Jan–Oct-26 against US$8.7bn a year earlier; gold about 67% of export earnings (BoG, 18-Nov-26)
+- [External] Current account surplus US$11.14bn over 2025-Q4 to 2026-Q3; quarterly US$4.667bn, 3.196bn, 1.624bn, 1.654bn (IMF BOP)
+- [Fiscal] Jan–Oct-26: commitment deficit 1.0% of GDP, cash deficit 2.3%, commitment primary surplus 1.4%, cash primary surplus 0.1% (2027 Budget Speech, 12-Nov-26)
+- [Fiscal] 2027 budget: commitment primary surplus 0.5% of GDP, commitment deficit 2.9%, cash deficit 3.6% (GH¢65.8bn), interest GH¢61.0bn, domestic revenue GH¢320.2bn (2027 Budget Speech, 12-Nov-26)
+- [Fiscal] Public debt GH¢759.3bn, 47.5% of GDP, at Oct-26; external US$28.5bn, domestic GH¢427.9bn (BoG, Nov-26)
+- [Fiscal] First buyback of Feb-27 DDEP bonds: GH¢12.60bn principal tendered, 44.1% of the GH¢28.58bn outstanding (Graphic, Nov-26)
+- [Fiscal] Government ruled out Eurobond issuance for 2027–30 (GNA, 06-Nov-26)
+- [IMF] PCI net international reserves floor, cumulative from end of previous year: +US$1.0bn (Sep-26), +US$2.0bn (Dec-26), +US$1.25bn (Jun-27), +US$2.5bn (Dec-27) (IMF Country Report 26/212)
+- [IMF] End-Mar-26 net reserves indicative target not met, outturn -US$132m (IMF Country Report 26/212)
+- [IMF] Staff-level agreement on the first PCI review reached after the 22-Oct to 04-Nov-26 mission (Graphic, 05-Nov-26)
+- [IMF] Debt distress risk moderate with limited space to absorb shocks; external debt service to revenue above 15% until 2036 against an 18% threshold (IMF Country Report 26/212)
+- [Monetary] Policy rate cut to 11.0% from 14.0% and corridor narrowed to ±100bp (BoG, 18-Nov-26)
+- [Monetary] CPI 5.4% y/y in Nov-26, non-food 7.8%, food 2.6% (GSS via Graphic, Dec-26)
+- [Monetary] Banks at Oct-26: NPL 13.1%, CAR 18.5%; private sector credit +37.2% y/y (BoG, 18-Nov-26)
+- [Growth] Real GDP growth 6.9% y/y in Q3-26, 6.3% excluding petroleum (GSS via 3News, Dec-26)
+- [Restructuring] Bilateral agreements signed with 16 of 24 creditors; four commercial lenders signed and ten with agreements in principle (Afreeque, 13-Dec-26)
+- [Calendar] 29-Dec-26: second Feb-27 DDEP buyback closes, up to GH¢15.98bn, settling 30-Dec-26 (News Ghana, Dec-26)
+- [Calendar] 02-Jan-27: Eurobond payment of US$590m (2027 Budget Speech, 12-Nov-26)
+- [Calendar] 15-Jan-27: latest scheduled date for the IMF Board discussion of the first PCI review (IMF Country Report 26/212)
+- [Calendar] 20-Jan-27: Bank of Ghana policy decision, meeting 18 to 20-Jan-27 (BoG, 18-Nov-26)
+- [Calendar] 16-Feb-27: DDEP payment of GH¢40.1bn before buybacks (2027 Budget Speech, 12-Nov-26)
+- [Calendar] 02-Jul-27: Eurobond payment of US$580m (2027 Budget Speech, 12-Nov-26)

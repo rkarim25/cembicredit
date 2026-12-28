@@ -71,6 +71,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 21-Dec-26: Sibanye-Stillwater (SSW) $500m 4.25% 2028 convertible bond (XS2725834043) redeemed with 100% conversion into 398,946,762 ordinary shares (total 3,229.5m shares; $0 cash outflow confirmed via 23-Dec SENS)
 - 24-Dec-26: Egypt unveiled post-IMF National Economic Transformation Program (2027-2030) targeting 6.8% real GDP growth and ~20% investment rate by FY30 with semi-annual reporting (SIS / Prime Minister's Office, 24-Dec-26).
 - 28-Dec-26: Sibanye-Stillwater settlement finalisation post-$500m 2028 CB 100% share conversion (XS2725834043) (Sibanye SENS, 23-Dec-26)
+- 29-Dec-26: second Feb-27 DDEP buyback closes, up to GH¢15.98bn, settling 30-Dec-26 (News Ghana, Dec-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 31-Dec-26: Valterra Platinum (VAL) SARB JIBAR cessation & ZARONIA benchmark transition on R2.0bn VAL001–VAL003 FRNs & R27.7bn facilities (Valterra H1-26 Note 15)
 - 31-Dec-26: Vodafone Ukraine early full Eurobond redemption at par ($273.66m remaining principal on 9.625% Feb-27 notes XS2114201622 via up to $350m US DFC financing) (VF Ukraine, Dec-26)
 - 31-Dec-26: Arçelik December 2026 bank covenant waiver testing deadline & IFRS 18 transition following Nov-26 Fitch (B / Sr Unsec CCC+) & S&P (B / '28 Notes B-) downgrades (Fitch / S&P, Nov-26)
@@ -80,6 +81,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 31-Dec-26: Sampa Otomotiv (SAMPA) Phase 1 (61.7k sqm) Sampa Valley factory completion milestone ahead of 2027 Phase 2 air-spring/foundry capex (Sampa Q3-26 Oslo Bors Report)
 - 31-Dec-26 holiday truce to 02-Jan-27, second window 06-Jan-27 to 08-Jan-27 (Al Jazeera, CBS News, Dec-26) (Ukraine sovereign credit, run 2026-12-23_0800_ukraine-sovereign-credit)
 - 01-Jan-27: Georgia Global Utilities / GWP (GEOGLB) GNERC Regulatory Period 4 (2027-2029) Tbilisi water tariff implementation (GGU 9M26 Filings)
+- 02-Jan-27: Eurobond payment of US$590m (2027 Budget Speech, 12-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 09-Jan-27: Argentina debt payment of about $4.4bn (Gramercy EM Weekly, 19-Dec-26) (EM sovereign issuance, index flows and positioning, run 2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning)
 - 15-Jan-27: Ferrexpo plc (FXPO) Q4 / FY 2026 Production Report & Black Sea / Ukrainian Power Utilization Update (Ferrexpo IR Cycle)
 - 15-Jan-27: Petra Diamonds deferred senior debt interest payment date & delayed FY26 audited accounts deadline; $348m net debt / $7m cash watch (S&P SD / Petra release, Nov-26)
@@ -87,8 +89,10 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 15-Jan-27: National Treasury release of FY2026/27 Budget Policy Statement (National Treasury, Oct-26) (Kenya sovereign credit, run 2026-10-08_1222_kenya-sovereign-credit)
 - 15-Jan-27 Fitch scheduled review date for Turkey (tafs.uz, 21-Dec-26) (Oil and EM credit: exporters versus importers, run 2026-12-25_0800_oil-and-em-credit-exporters-versus-importers)
 - 15-Jan-27 Fitch scheduled review (tafs/Anadolu, 21-Dec-26) (Turkey, run 2026-12-28_0504_turkey)
+- 15-Jan-27: latest scheduled date for the IMF Board discussion of the first PCI review (IMF Country Report 26/212) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26) (Nigeria sovereign credit, run 2026-11-04_0800_nigeria-sovereign-credit)
 - 17-Jan-27: Braskem (BRASKEM) 30-day São Paulo 2nd Bankruptcy Court window to formalize creditor adhesions & file definitive extrajudicial plan; stay extended through 20-Jun-27 (Braskem CVM / Court Filing, 18-Dec-26)
+- 20-Jan-27: Bank of Ghana policy decision, meeting 18 to 20-Jan-27 (BoG, 18-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 21-Jan-27: Bahrain Mumtalakat Sukuk Holding $500m 4.100% Senior Sukuk final maturity (XS2103157991) (Cbonds / Fitch, Dec-26)
 - 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26) (Local-currency EM rates: ex-ante real rates and FX carry ranking, run 2026-12-24_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank)
 - 21-Jan-27 EU leaders due to revisit 2027 Ukraine financing (Euromaidan Press, 22-Dec-26) (Ukraine sovereign credit, run 2026-12-23_0800_ukraine-sovereign-credit)
@@ -111,6 +115,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 15-Feb-27: Fertiglobe plc (FERTIGLB) FY 2026 Full-Year Results & TA'ZIZ Cash Return Confirmation (Fertiglobe ADX Reporting Calendar)
 - 16-Feb-27: Axian Telecom $420m 7.375% Senior Notes maturity (XS2445185916) (Axian 9M26 release, Nov-26)
 - 16-Feb-27: Bank of Industry (Nigeria) EUR 750m 7.500% FGN-guaranteed Eurobond (XS2442763699) final maturity (BOI Nigeria FY25 Annual Report, Dec-26)
+- 16-Feb-27: DDEP payment of GH¢40.1bn before buybacks (2027 Budget Speech, 12-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 17-Feb-27: deadline for Ethiopia holding period instructions (Ethiopia MoF, 22-Dec-26) (Frontier sovereign restructurings: Common Framework pipeline and precedents, run 2026-12-23_1200_frontier-sovereign-restructurings-common-framework-pipeline-)
 - 18-Feb-27: CTP N.V. EUR 500m 0.750% Green EMTN (XS2303052695) maturity (CTP Q3-26 Results, Oct-26)
 - 18-Feb-27: Bank of Cyprus Holdings (BOCH) FY2026 Full-Year Results & 2027 Capital Distribution Update (Bank of Cyprus 9M26 Press Release)
@@ -162,6 +167,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 30-Jun-27: Gulf Investment Corporation (GIC) MYR 155m ($38m) 5.30% EMTN maturity / programme funding window (GIC AR 2025)
 - 30-Jun-27: deadline for MSCI decision on Indonesia's equity market classification (The TRADE, Oct-26) (EM sovereign issuance, index flows and positioning, run 2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning)
 - 30-Jun-27: first Bank of Sharjah instalment (Pearl 1Q26 statements, 12-May-26) (Pearl Petroleum, run 2026-12-25_1200_pearl-petroleum)
+- 02-Jul-27: Eurobond payment of US$580m (2027 Budget Speech, 12-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 05-Jul-27: TAURON Polska Energia €500m 2.375% Senior Unsecured Eurobond maturity (XS1577960203) (TAURON / Fitch, Nov-26)
 - 24-Jul-27: SQB (Uzpromstroybank) $179m Sustainability Notes maturity (XS2855478496) (SQB / S&P, Nov-26)
 - 25-Jul-27: Bank of Cyprus (BOCYPR) EUR 350m 7.375% Senior Preferred Notes (XS2648493570) First Call Date (Bank of Cyprus 9M26 Filings)
@@ -221,13 +227,17 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) (Metinvest Barclays report and model, run 2026-11-03_1200_metinvest-barclays-report-and-model)
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) (Metinvest, run 2026-12-24_1200_metinvest)
 - 28-Oct-29: Telekom Srbija $900m 7.000% Senior Unsecured Eurobond maturity (XS2921374273) (Telekom Srbija / Cbonds, Dec-26)
+- 14-Nov-29: JSC Ukreximbank / Biz Finance PLC $100m 9.95%/10.45% Subordinated LPN maturity (`XS2010039209`) (Ukreximbank / Fitch, Dec-26).
 - 15-Nov-29: CANPACK Group (CANPCK) $800m 3.875% Senior Unsecured Notes (USU1390CAA46) maturity ahead of $500m 6.000% May-31 & EUR 500m 4.875% Jan-32 notes (CANPACK Q3-26 Filings)
 - 10-Dec-29: AS Citadele banka (CITADE) EUR 300m 3.875% Senior Preferred Notes (XS3148256913, Moody's Baa2) maturity (Citadele Oct-26 Base Prospectus)
 - 03-Feb-30: ForteBank $400m 7.750% Senior Eurobond maturity (XS2985300156) (AIX / Vienna MTF, Dec-26)
 - 12-Mar-30: Al Ahli Bank of Kuwait (ABK) $300m 6.500% Perpetual AT1 first call/reset date (XS2880005140) (ABK / Cbonds, Dec-26)
+- 18-Mar-30: Islamic Development Bank (IsDB) $1.75bn 4.211% Senior Trust Certificates maturity (`XS3019726523`) (IsDB Nov-26 Presentation).
 - 30-Apr-30: Ajman Bank (AJMANB) $500m 5.125% Senior Unsecured Sukuk (XS3048482783) maturity (Ajman Bank 9M26 FS)
 - 30-Apr-30: Genel Energy (GENEL) $200m 11.000% Senior Unsecured Callable Bonds (NO0013512384, unified post-Capricorn merger) maturity (Genel RNS, Dec-26)
+- 01-Jun-30: Bezeq Series 11 (`3.20%`) & Series 12 (`1.70%+CPI`) domestic debenture maturities (Bezeq Q3-26 FS).
 - 18-Jun-30: AB Artea Bankas (ARTBANK) EUR 300m 4.597% Senior Preferred Notes (XS3025213102, Moody's Baa1 Pos) maturity (Artea 9M26 FS)
+- 25-Jun-30: Islamic Development Bank (IsDB) $1.70bn 4.246% Senior Trust Certificates maturity (`XS3091029911`) (IsDB Nov-26 Presentation).
 - 30-Jun-30: Energo-Pro EUR 750m 8.000% Green Senior Notes maturity (XS3063695715) (Energo-Pro / Fitch, Dec-26)
 - 07-Jul-30 Maturity of $1.25bn JOR 5.850% Eurobond (XS2199272662) (Ministry of Finance, Sep-26). (Jordan sovereign credit, run 2026-10-08_1404_jordan-sovereign-credit)
 - 08-Jul-30: Hikma Pharmaceuticals (Hikma Finance USA LLC) $500m 5.125% Guaranteed Notes (XS3066661185) maturity (Hikma AR25, Feb-26)
@@ -253,6 +263,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 09-Jun-31: SPP – distribúcia, a.s. (SPPDIS) EUR 500m 1.000% Senior Unsecured Eurobond (XS2348408514) maturity (SPPD AR FY26)
 - 03-Jul-31: KRUK S.A. (KRUKPL) EUR 1,020m Syndicated Multi-Currency RCF maturity (upsized +EUR 265m Oct-26) (KRUK Q3-26 Pres)
 - 16-Jul-31 maturity of the 7.50% senior notes (The Lekki Playbook, Jul-26) (Dangote Refinery, run 2026-10-09_0935_dangote-refinery)
+- 30-Sep-31: Islamic Development Bank (IsDB) $1.50bn 4.781% Senior Trust Certificates maturity (`XS3498841942`) (IsDB Nov-26 Presentation).
 - 18-Nov-31: Ahli Bank Qatar $500m 6.125% Senior Unsecured EMTN maturity (Moody's A2) (Cbonds / Ahli Bank, Nov-26)
 - 19-Nov-31: Masraf Al Rayan $500m 5.875% Senior Sukuk maturity (Al Rayan Nov-26 settlement)
 - 27-Nov-31 Maturity of €1.0bn EUR 1.500% Eurobond (XS2262963189) (Ministry of Economy and Finance, Sep-26). (Morocco sovereign credit, run 2026-10-08_1419_morocco-sovereign-credit)
@@ -271,6 +282,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 31-Mar-36: Galaxy Pipeline Assets BidCo (GALAXY) $1.55bn 2.625% Senior Secured Amortising Bonds (XS2249741245) final maturity (Galaxy Q3-26 Update)
 - 10-Jun-36 Maturity of $1.0bn BHRAIN 7.125% Eurobond (XS3381699902) (Ministry of Finance, Jun-26). (Bahrain sovereign credit, run 2026-10-08_1350_bahrain-sovereign-credit)
 - 11-Aug-36: EIG Pearl Holdings (EIGPRL) $1.25bn 3.545% Senior Secured Amortising Notes (XS2400630005) final maturity (EIG Pearl FY25 FS)
+- 25-Sep-36: Bazan Group Series Q 4.50% Amortising Debentures final maturity (Mar-30 to Sep-36 semi-annual amortization) (Bazan Q3-26 FS).
 - 10-Oct-47 Maturity of $1.0bn JOR 7.375% Eurobond (XS1577950311) (Ministry of Finance, Sep-26). (Jordan sovereign credit, run 2026-10-08_1404_jordan-sovereign-credit)
 - 31-Jan-49: Sweihan PV Power (SWEIHA) $700.8m 3.625% Senior Secured Amortising Green Bonds (XS2382853641) final maturity (Sweihan FY25 FS)
 - 01/02-Dec-26: NBP (Poland) held reference rate unchanged at 3.75% for 9th straight meeting (Nov flash CPI 3.1%, Q3 GDP 3.5%) (NBP, Dec-26)
@@ -296,9 +308,3 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - Q1-2027: ZIM Integrated Shipping (ZIM) Israeli GCA review of Hapag-Lloyd's 14-Dec-26 revised $35/sh merger structure; 4iG Plc (4IG) potential debut Moody's Ba1 international Eurobond.
 - Apr/May-2027: Tanger Med Port Authority (TMPA) MAD 1,025m 4.73% domestic bond maturity (16-May-27) & FY26 Rapport Financier; EEEC B.V. (Electrohold) FY26 audited IFRS FS (Apr-27) & July EWRC RAB tariff reset; Safaricom FY27 full-year results (May-27); FCMB Group FY26 audited AR (Mar-27).
 - Mar/Apr-2027: Bazan Group (ORL) FY2026 audited consolidated FS & post-Operation Rising Lion insurance settlement watch; Bezeq (BEZQ) FY2026 audited FS; Nostrum Oil & Gas (NOG) managed wind-down residual distribution watch on ~$100m SUN stub (`USN64884AE41`); IsDB-OCR (ISDB) & Ukreximbank (EXIMUK) FY2026 audited FS; Interpipe Holdings (INRP) audited FY2025/FY2026 post-Eurobond redemption reporting.
-- 14-Nov-29: JSC Ukreximbank / Biz Finance PLC $100m 9.95%/10.45% Subordinated LPN maturity (`XS2010039209`) (Ukreximbank / Fitch, Dec-26).
-- 18-Mar-30: Islamic Development Bank (IsDB) $1.75bn 4.211% Senior Trust Certificates maturity (`XS3019726523`) (IsDB Nov-26 Presentation).
-- 01-Jun-30: Bezeq Series 11 (`3.20%`) & Series 12 (`1.70%+CPI`) domestic debenture maturities (Bezeq Q3-26 FS).
-- 25-Jun-30: Islamic Development Bank (IsDB) $1.70bn 4.246% Senior Trust Certificates maturity (`XS3091029911`) (IsDB Nov-26 Presentation).
-- 30-Sep-31: Islamic Development Bank (IsDB) $1.50bn 4.781% Senior Trust Certificates maturity (`XS3498841942`) (IsDB Nov-26 Presentation).
-- 25-Sep-36: Bazan Group Series Q 4.50% Amortising Debentures final maturity (Mar-30 to Sep-36 semi-annual amortization) (Bazan Q3-26 FS).

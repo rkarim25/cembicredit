@@ -38504,9 +38504,9 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "03-Nov-26",
+  "asof": "28-Dec-26",
   "fx_regime": "float",
-  "commodity": "Gold was 67% of goods exports in 2025, so the gold price and terms of trade matter most; COCOBOD cocoa crop financing is a second exposure",
+  "commodity": "Gold is about 67% of export earnings (Jan-Oct-26); the gold price is the key external and revenue sensitivity",
   "ratings": {
    "fitch": {
     "rating": "B",
@@ -38516,7 +38516,7 @@ window.SOVEREIGNS = [
    "sp": {
     "rating": "B-",
     "outlook": "Stable",
-    "date": "27-Mar-26"
+    "date": "25-Sep-26"
    },
    "moodys": {
     "rating": "B3",
@@ -38525,13 +38525,13 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": "36-month non-financing Policy Coordination Instrument (PCI) following completion of the US$3bn ECF",
+   "programme": "36-month Policy Coordination Instrument (non-financing), following the US$3bn ECF completed 27-Jul-26",
    "size_usd_bn": null,
-   "approved": "27-Jul-26",
-   "next_review": "15-Dec-26 (first IMF monitoring mission under the PCI)",
-   "risk_of_debt_distress": "Moderate",
-   "source": "IMF via GNA, MyJoyOnline",
-   "asof": "27-Jul-26"
+   "approved": null,
+   "next_review": "First PCI review: Board discussion due by 15-Jan-27",
+   "risk_of_debt_distress": "Moderate, with limited space to absorb shocks",
+   "source": "IMF Country Report 26/212; Graphic",
+   "asof": "05-Nov-26"
   },
   "politics": {
    "next_election": null,
@@ -38540,39 +38540,45 @@ window.SOVEREIGNS = [
    "asof": "Oct-26"
   },
   "ind": {
-   "cpi_latest_yoy_pct": 5.2,
-   "policy_rate_pct": 14.0,
-   "gross_reserves_usd_bn": 9.72,
-   "import_cover_months": 5.0,
+   "cpi_latest_yoy_pct": 5.4,
+   "policy_rate_pct": 11.0,
+   "gross_reserves_usd_bn": 12.1,
+   "import_cover_months": 4.4,
    "fdi_net_pct_gdp": 1.671,
-   "real_gdp_growth_pct": 6.0,
+   "real_gdp_growth_pct": 6.9,
    "current_account_pct_gdp": 10.1,
-   "gov_debt_pct_gdp": 45.0,
-   "fiscal_balance_pct_gdp": -0.4,
+   "gov_debt_pct_gdp": 47.5,
+   "fiscal_balance_pct_gdp": -1.0,
    "nominal_gdp_usd_bn": 118.3,
    "current_account_4q_usd_bn": 11.14,
-   "interest_pct_revenue": 17.2,
-   "next_eurobond_maturity": "Jan-27",
-   "ex_ante_real_rate_pct": 8.8,
+   "interest_pct_revenue": 17.8,
+   "next_eurobond_maturity": "02-Jan-27",
+   "net_reserves_usd_bn": 9.54,
+   "external_debt_pct_gdp": 20.7,
+   "primary_balance_pct_gdp": 1.4,
+   "ex_ante_real_rate_pct": 5.6,
    "reer_z_10y": 1.99,
    "reer_latest": 92.8242,
    "reserves_12m_pct": 11.9,
    "ctot_12m_pct": 1.5
   },
   "src": {
-   "cpi_latest_yoy_pct": "GSS 03-Nov-26",
-   "policy_rate_pct": "Bank of Ghana MPC via GNA (date reported as 25-Sep-26 or 28-Sep-26) 25-Sep-26",
-   "gross_reserves_usd_bn": "IMF International Liquidity 03-Nov-26 | gross incl. gold, IMF International Liquidity; ex-gold US$6.53bn. BoG reports US$12.0bn at end-Sep-26 and US$12.9bn at Jun-26 on a different definition, unreconciled",
-   "import_cover_months": "Bank of Ghana via press (end-Sep-26 cover 4.5 or 5.2, unreconciled) 03-Nov-26",
+   "cpi_latest_yoy_pct": "Ghana Statistical Service via Graphic 30-Nov-26",
+   "policy_rate_pct": "Bank of Ghana MPC press release 18-Nov-26",
+   "gross_reserves_usd_bn": "Bank of Ghana MPC press release 17-Nov-26 | BoG headline gross reserves; includes gold, and is wider than the programme definition, which excludes encumbered assets, Ghana International Bank equity and petroleum funds",
+   "import_cover_months": "Bank of Ghana MPC press release 17-Nov-26",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "real_gdp_growth_pct": "Press quoting GSS 03-Nov-26",
+   "real_gdp_growth_pct": "Ghana Statistical Service via 3News 30-Sep-26",
    "current_account_pct_gdp": "IMF WEO 08-Oct-26",
-   "gov_debt_pct_gdp": "Ministry of Finance 2026 Mid-Year Budget Review via GNA Jul-26 | Official public debt per 2026 Mid-Year Budget Review (WEO 2026E shows 53%, unreconciled)",
-   "fiscal_balance_pct_gdp": "Ministry of Finance 2026 Mid-Year Budget Review via GNA (commitment basis; cash deficit 0.8%) Jul-26",
+   "gov_debt_pct_gdp": "Bank of Ghana Summary of Economic and Financial Data, Nov-26 31-Oct-26 | Public debt (GH\u00a2759.3bn), external and domestic",
+   "fiscal_balance_pct_gdp": "Ministry of Finance 2027 Budget Speech 12-Nov-26",
    "nominal_gdp_usd_bn": "IMF WEO 08-Oct-26",
    "current_account_4q_usd_bn": "IMF BOP 28-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
-   "interest_pct_revenue": "Moody's via MyJoyOnline 09-Oct-26",
-   "next_eurobond_maturity": "Press citing World Bank Africa Economic Update (ModernGhana) 03-Nov-26",
+   "interest_pct_revenue": "Ministry of Finance 2027 Budget Speech 12-Nov-26",
+   "next_eurobond_maturity": "Ministry of Finance 2027 Budget Speech; africaneurobonds.com 12-Nov-26",
+   "net_reserves_usd_bn": "Bank of Ghana Summary of Economic and Financial Data, Nov-26 31-Oct-26 | BoG net international reserves; not identical to the IMF PCI definition",
+   "external_debt_pct_gdp": "Bank of Ghana Summary of Economic and Financial Data, Nov-26 31-Oct-26 | External component of public debt only (US$28.5bn); excludes private external debt",
+   "primary_balance_pct_gdp": "Ministry of Finance 2027 Budget Speech 12-Nov-26",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER))",
    "reer_latest": "derived from the inputs above ()",
@@ -38580,7 +38586,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 8.8,
+   "ex_ante_real_rate_pct": 5.6,
    "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
    "reer_z_10y": 1.99,
    "reer_z_10y_note": "latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER)",
@@ -38598,7 +38604,8 @@ window.SOVEREIGNS = [
     "2026E": 10.1
    },
    "fiscal_balance_pct_gdp": {
-    "2026E": -2.3
+    "2026E": -2.3,
+    "2027F": -2.9
    },
    "gov_debt_pct_gdp": {
     "2026E": 53.0,
@@ -38607,6 +38614,15 @@ window.SOVEREIGNS = [
    },
    "nominal_gdp_usd_bn": {
     "2026E": 118.3
+   },
+   "primary_balance_pct_gdp": {
+    "2027F": 0.5
+   },
+   "gross_reserves_usd_bn": {
+    "2025": 13.83
+   },
+   "interest_pct_revenue": {
+    "2027F": 19.1
    }
   },
   "hist": {
@@ -40922,19 +40938,22 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "Sep-26",
-   "gross_reserves_usd_bn": "Jul-26",
-   "import_cover_months": "Jun-26",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Nov-26",
+   "gross_reserves_usd_bn": "17-Nov-26",
+   "import_cover_months": "17-Nov-26",
    "fdi_net_pct_gdp": "2025",
-   "real_gdp_growth_pct": "Q2-26",
+   "real_gdp_growth_pct": "Q3-26 y/y",
    "current_account_pct_gdp": "2026E",
-   "gov_debt_pct_gdp": "Jun-26",
-   "fiscal_balance_pct_gdp": "H1-26",
+   "gov_debt_pct_gdp": "Oct-26",
+   "fiscal_balance_pct_gdp": "Jan-Oct-26 year to date, commitment basis, provisional (cash basis -2.3)",
    "nominal_gdp_usd_bn": "2026E",
    "current_account_4q_usd_bn": "2025-Q4 to 2026-Q3",
-   "interest_pct_revenue": "H1-26",
-   "next_eurobond_maturity": "03-Nov-26",
+   "interest_pct_revenue": "Jan-Oct-26, interest / domestic revenue",
+   "next_eurobond_maturity": "12-Nov-26",
+   "net_reserves_usd_bn": "Oct-26",
+   "external_debt_pct_gdp": "Oct-26",
+   "primary_balance_pct_gdp": "Jan-Oct-26 year to date, commitment basis, provisional (cash basis 0.1)",
    "ex_ante_real_rate_pct": "derived",
    "reer_z_10y": "derived",
    "reer_latest": "derived",
@@ -40942,8 +40961,8 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived"
   },
   "report": {
-   "open_items": "14",
-   "updated": "03-Nov-26",
+   "open_items": "10",
+   "updated": "28-Dec-26",
    "status": "Draft"
   }
  },
