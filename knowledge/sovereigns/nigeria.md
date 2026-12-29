@@ -42,6 +42,7 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Fitch moved the outlooks on 11 Nigerian banks to Positive on 15–16-Oct-26 (Nairametrics, 15-Oct-26; ThisDay, 16-Oct-26) [26-Oct-26]
 - Ratings: S&P B/Stable (upgraded from B-, 15-May-26); Fitch B/Positive (affirmed 09-Oct-26, outlook from Stable); Moody's B3/Positive (28/29-Aug-26) (Nairametrics, 16-May-26, 10-Oct-26, 29-Aug-26) [04-Nov-26]
 - Fitch moved the outlooks on 11 Nigerian banks to Positive on 15–16-Oct-26 (Nairametrics, 15-Oct-26; ThisDay, 16-Oct-26) [04-Nov-26]
+- Ratings: S&P B/Stable (15-May-26); Fitch B/Positive (09-Oct-26); Moody's B3/Positive (28-Aug-26) (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
 
 ## 1. External position
 - Gross foreign exchange reserves were $54.98B as of 05-Oct-26 (CBN, 05-Oct-26) [08-Oct-26]
@@ -59,6 +60,11 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - Gross reserves incl. gold $54.73B and ex gold $51.85B in Sep-26, up 27.2% in 12 months (IMF International Liquidity, Sep-26) [04-Nov-26]
 - Current account $17.49B over 2025-Q3 to 2026-Q2; 2026-Q2 $7.54B (IMF BOP, 2026-Q2) [04-Nov-26]
 - Reserves reported at $55.26B on 30-Oct-26; press says a substantial part of inflows is foreign portfolio investment (Nairametrics, 03-Nov-26; secondary) [04-Nov-26]
+- Gross reserves $55.26bn on 27-Oct-26 (2026 peak), $53.99bn on 26-Nov-26 (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
+- Gross reserves $50.94bn and liquid reserves $50.47bn on 23-Dec-26 (Nairametrics citing CBN, 28-Dec-26) [29-Dec-26]
+- Gross reserves $54.02bn on 17-Nov-26, 10.26 months of goods and services imports (CBN Communiqué 165, 24-Nov-26) [29-Dec-26]
+- Net FX reserves $34.8bn at end-2025; gross $45.71bn (CBN statement via TheCable and Vanguard, Mar-26) [29-Dec-26]
+- Q3-26 current account surplus $4.08bn (Q2 $7.36bn); portfolio liability inflow $5.22bn; direct investment $0.99bn (CBN provisional via Nairametrics, 16-Dec-26) [29-Dec-26]
 ## 2. Fiscal position
 - Federal government debt-to-GDP stood at ~32.3% as of end-June 2026 (IMF, 01-Jun-26) [08-Oct-26]
 - Federal interest payments absorb over 55% of retained budget revenue (IMF Article IV, 01-Jun-26) [08-Oct-26]
@@ -67,6 +73,11 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - IMF Article IV projects interest at 53.7% of revenue in 2026 and 52.4% in 2027, and public external debt rising from $51.9B in 2025 to $72.6B in 2027 (IMF Article IV, 01-Jun-26, via BusinessDay) [04-Nov-26]
 - Fitch expects government debt averaging about 32% of GDP over 2026–28 against a 56% median for B-rated sovereigns (Fitch via press, 09-Oct-26) [04-Nov-26]
 - S&P projects revenue at 12.4% of GDP in 2026 against 7.3% in 2023 (S&P via press, May-26) [04-Nov-26]
+- Public debt ₦166.79tn at 30-Jun-26, 35.5% of GDP: domestic ₦91.59tn, external ₦75.20tn (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
+- Federal revenue ₦5.07tn (Q1-26) and ₦6.81tn (Q2-26); debt service ₦4.63tn and ₦3.21tn (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
+- January–October 2026 statutory revenue ₦26.14tn against a ₦46.87tn target (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
+- Revised 2026 framework: revenue ₦35.89tn, deficit ₦31.46tn (5.64% of GDP), oil $82.63, output about 1.845m b/d, ₦1,400/USD (Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
+- First Abu Dhabi Bank total return swap: up to $5bn, 6 years with 3-year break, SOFR+395bp then +400bp, 133.3% naira FGN collateral, monthly dollar margining, 5-business-day cure, $30m threshold (DMO, 27-Aug-26) [29-Dec-26]
 ## 3. Monetary and financial
 - CBN reset Monetary Policy Rate (MPR) to 23.00% (+50/-300 bps corridor) on 22-Sep-26 (CBN, 22-Sep-26) [08-Oct-26]
 - Headline CPI decelerated to 15.39% YoY (0.71% MoM) in August 2026, yielding an ex-ante real policy rate of +761 bps (NBS, 15-Sep-26) [08-Oct-26]
@@ -74,9 +85,14 @@ Monthly series held: cpi_yoy_pct, ctot_net_export_gdp_idx, fx_per_usd, gold_rese
 - CPI 14.63% y/y in Sep-26 (14.63% vs 15.39% Aug-26), 0.06% m/m; food 19.59% y/y; core 12.95% (NBS via Legit.ng, Tekedia, VON, 15-Oct-26) [26-Oct-26]
 - CPI 14.63% y/y in Sep-26 (15.39% in Aug-26), 0.06% m/m; food 19.59%; core 12.95% (NBS via Legit.ng, Tekedia, VON, 15-Oct-26) [04-Nov-26]
 - Fitch expects 2026 average inflation of 15.4%; S&P forecast 17.7% in May-26 (Fitch via press, 09-Oct-26; S&P via press, May-26) [04-Nov-26]
+- Policy rate held at 23.00%, corridor +50/-300bp (CBN Communiqué 165, 24-Nov-26) [29-Dec-26]
+- CPI 13.92% y/y and 1.10% m/m in Nov-26, core 11.49% (NBS via press, 15-Dec-26) [29-Dec-26]
 ## 4. Growth and structure
+- Real GDP growth 4.99% y/y in Q3-26, 4.43% in Q2-26 (NBS via Federal Ministry of Finance, 07-Dec-26) [29-Dec-26]
 ## 5. Institutions, politics, willingness
+- Obi's manifesto pledges to restore fuel subsidy (Nigerian Eye, 09-Dec-26); Atiku pledged the same (Reuters via CNBC Africa, 08-Dec-26) [29-Dec-26]
 ## 6. IMF and official sector
+- 2026 Article IV concluded 01-Jun-26: moderate risk of debt distress; interest 53.7% of federal government revenue in 2026 (IMF via press, Jun-26) [29-Dec-26]
 ## 7. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 - DMO issued $2.35B dual-tranche Eurobonds in November 2025: $1.15B 2036 at 8.63% and $1.20B 2046 at 9.13% (DMO, Nov-25) [08-Oct-26]
@@ -86,6 +102,7 @@ _(levels from Reza via [BBG]; never from memory)_
 - IMF Oct-26 WEO oil assumption: USD 95.74 average in 2026, USD 87.39 in 2027 (Bernama and others summarising the IMF WEO, 13-Oct-26) [26-Oct-26]
 - IMF Oct-26 WEO oil assumption: USD 95.74 average in 2026, USD 87.39 in 2027; Hormuz reopening gradually from Mar-27 (summaries of the IMF WEO, 13-Oct-26) [04-Nov-26]
 - Nov-25 Eurobond drew more than $13B of orders for $2.35B (Nairametrics, 06-Nov-25) [04-Nov-26]
+- Average yield on 15 Eurobonds 7.86% on 09-Dec-26 and 8.16% on 16-Dec-26 (DMO data via Nairametrics, 21-Dec-26) [29-Dec-26]
 ## 8. Restructuring and recovery (if relevant)
 ## 9. Catalyst calendar
 - 24-Nov-26: Central Bank of Nigeria 308th Monetary Policy Committee meeting (CBN calendar, Sep-26) [08-Oct-26]
@@ -94,6 +111,11 @@ _(levels from Reza via [BBG]; never from memory)_
 - 24-Nov-26: CBN 308th MPC meeting (CBN calendar, Sep-26) [04-Nov-26]
 - 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26) [04-Nov-26]
 - 28-Nov-27: $1.50B 6.500% Eurobond maturity (DMO, Sep-26) [04-Nov-26]
+- 29-Dec-26: 2027 budget presentation scheduled (New Telegraph, 28-Dec-26) [29-Dec-26]
+- 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26) [29-Dec-26]
+- 16-Feb-27: Bank of Industry EUR750m government-guaranteed bond matures (BOI 2025 annual report) [29-Dec-26]
+- 22-Feb-27: CBN policy meeting, 22–23-Feb-27 (CBN Communiqué 165, 24-Nov-26) [29-Dec-26]
+- 31-Mar-27: revised 2026 budget period ends (New Telegraph, 28-Dec-26) [29-Dec-26]
 ## 10. Questions for the finance ministry / IMF mission
 
 ## Data sources
@@ -166,3 +188,27 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 16-Dec-26 (CEMBI credit & macro desk update)
 - [Market] Nigeria's DMO offered NGN 2.0 trillion across domestic bonds at its 14-Dec-26 auction with coupons ranging from 17.945% to 21.00%; investor demand declined ~29% as yields adjusted higher (Intellinews, Dec-26).
+
+### 29-Dec-26 (run 2026-12-29_1000_nigeria-sovereign-credit)
+- [Snapshot] Ratings: S&P B/Stable (15-May-26); Fitch B/Positive (09-Oct-26); Moody's B3/Positive (28-Aug-26) (Federal Ministry of Finance, 07-Dec-26)
+- [External] Gross reserves $55.26bn on 27-Oct-26 (2026 peak), $53.99bn on 26-Nov-26 (Federal Ministry of Finance, 07-Dec-26)
+- [External] Gross reserves $50.94bn and liquid reserves $50.47bn on 23-Dec-26 (Nairametrics citing CBN, 28-Dec-26)
+- [External] Gross reserves $54.02bn on 17-Nov-26, 10.26 months of goods and services imports (CBN Communiqué 165, 24-Nov-26)
+- [External] Net FX reserves $34.8bn at end-2025; gross $45.71bn (CBN statement via TheCable and Vanguard, Mar-26)
+- [External] Q3-26 current account surplus $4.08bn (Q2 $7.36bn); portfolio liability inflow $5.22bn; direct investment $0.99bn (CBN provisional via Nairametrics, 16-Dec-26)
+- [Fiscal] Public debt ₦166.79tn at 30-Jun-26, 35.5% of GDP: domestic ₦91.59tn, external ₦75.20tn (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] Federal revenue ₦5.07tn (Q1-26) and ₦6.81tn (Q2-26); debt service ₦4.63tn and ₦3.21tn (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] January–October 2026 statutory revenue ₦26.14tn against a ₦46.87tn target (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] Revised 2026 framework: revenue ₦35.89tn, deficit ₦31.46tn (5.64% of GDP), oil $82.63, output about 1.845m b/d, ₦1,400/USD (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] First Abu Dhabi Bank total return swap: up to $5bn, 6 years with 3-year break, SOFR+395bp then +400bp, 133.3% naira FGN collateral, monthly dollar margining, 5-business-day cure, $30m threshold (DMO, 27-Aug-26)
+- [Monetary] Policy rate held at 23.00%, corridor +50/-300bp (CBN Communiqué 165, 24-Nov-26)
+- [Monetary] CPI 13.92% y/y and 1.10% m/m in Nov-26, core 11.49% (NBS via press, 15-Dec-26)
+- [Growth] Real GDP growth 4.99% y/y in Q3-26, 4.43% in Q2-26 (NBS via Federal Ministry of Finance, 07-Dec-26)
+- [IMF] 2026 Article IV concluded 01-Jun-26: moderate risk of debt distress; interest 53.7% of federal government revenue in 2026 (IMF via press, Jun-26)
+- [Politics] Obi's manifesto pledges to restore fuel subsidy (Nigerian Eye, 09-Dec-26); Atiku pledged the same (Reuters via CNBC Africa, 08-Dec-26)
+- [Market] Average yield on 15 Eurobonds 7.86% on 09-Dec-26 and 8.16% on 16-Dec-26 (DMO data via Nairametrics, 21-Dec-26)
+- [Calendar] 29-Dec-26: 2027 budget presentation scheduled (New Telegraph, 28-Dec-26)
+- [Calendar] 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26)
+- [Calendar] 16-Feb-27: Bank of Industry EUR750m government-guaranteed bond matures (BOI 2025 annual report)
+- [Calendar] 22-Feb-27: CBN policy meeting, 22–23-Feb-27 (CBN Communiqué 165, 24-Nov-26)
+- [Calendar] 31-Mar-27: revised 2026 budget period ends (New Telegraph, 28-Dec-26)

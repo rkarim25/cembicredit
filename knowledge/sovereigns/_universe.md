@@ -1,6 +1,6 @@
 # HY CEEMEA sovereign universe
 
-_Status table regenerated 28-Dec-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
+_Status table regenerated 29-Dec-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
 
 | Sovereign | Page | Latest report | Updated | Open items | Ratings (as filed) |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ _Status table regenerated 28-Dec-26 by the pipeline from knowledge pages and rep
 | Israel | `knowledge/sovereigns/israel.md` | `reports/israel-sovereign-credit.md` | 09-Oct-26 | 8 |  |
 | Jordan | `knowledge/sovereigns/jordan.md` | `reports/jordan-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BB- (Stable, 28-Aug-26); Fitch BB- (Stable, May-26); Moody's Ba3 (Stable, Apr-26) (Rating Agencies, Aug-26). |
 | Kazakhstan | `knowledge/sovereigns/kazakhstan.md` | `reports/kazakhstan-sovereign-credit.md` | 09-Oct-26 | 9 | Reported ratings: S&P BBB stable (upgrade, Aug-26), Fitch BBB stable (Jun-26), Moody's Baa1 stable (Sep-26); unverified against agency relea |
-| Kenya | `knowledge/sovereigns/kenya.md` | `reports/kenya-sovereign-credit.md` | 28-Dec-26 | 13 | | Real GDP growth | 4.9 % | 2026F | S&P forecast as reported in press (tier 3, undated) | |
+| Kenya | `knowledge/sovereigns/kenya.md` | `reports/kenya-sovereign-credit.md` | 28-Dec-26 | 13 | Ratings: S&P B/Stable (21-Aug-26), Fitch B-/Stable (17-Jul-26), Moody's B3/Stable (Jul-26) (Rating Agencies, Aug-26) |
 | Kuwait | `knowledge/sovereigns/kuwait.md` | `reports/kuwait-sovereign-credit.md` | 09-Oct-26 | 9 | Fitch affirmed Kuwait at AA-, stable outlook (CBK-published Fitch release, Aug-26) |
 | Lebanon | `knowledge/sovereigns/lebanon.md` | `reports/lebanon-sovereign-credit.md` | 09-Oct-26 | 7 |  |
 | Malaysia | `knowledge/sovereigns/malaysia.md` | none yet |  |  |  |
@@ -39,7 +39,7 @@ _Status table regenerated 28-Dec-26 by the pipeline from knowledge pages and rep
 | Morocco | `knowledge/sovereigns/morocco.md` | `reports/morocco-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Mar-26); Moody's Ba1 (Positive, 06-Mar-26); Fitch BB+ (Stable, 17-Sep-26) (Rating Agencies, Sep-26). |
 | Mozambique | `knowledge/sovereigns/mozambique.md` | `reports/mozambique-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch LTFC CC (24-Jul-26); S&P LTFC CCC / LC SD (25-Sep-26); Moody's LTFC Caa3 Stable (18-Oct-24). |
 | Namibia | `knowledge/sovereigns/namibia.md` | `reports/namibia-sovereign-credit.md` | 08-Oct-26 | 8 |  |
-| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 04-Nov-26 | 14 | | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics | |
+| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 29-Dec-26 | 10 | | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics | |
 | North Macedonia | `knowledge/sovereigns/north-macedonia.md` | `reports/north-macedonia-sovereign-credit.md` | 08-Oct-26 | 9 |  |
 | Oman | `knowledge/sovereigns/oman.md` | `reports/oman-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Positive, 04-Dec-26 — revised from Sta |
 | Pakistan | `knowledge/sovereigns/pakistan.md` | `reports/pakistan-sovereign-credit.md` | 08-Oct-26 | 10 |  |

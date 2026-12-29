@@ -18,6 +18,15 @@
     "path": "reports/metinvest-barclays-report-and-model.md"
   },
   {
+    "topic": "Nigeria sovereign credit",
+    "slug": "nigeria-sovereign-credit",
+    "updated": "29-Dec-26",
+    "status": "Draft",
+    "open_items": 10,
+    "run": "2026-12-29_1000_nigeria-sovereign-credit",
+    "path": "reports/nigeria-sovereign-credit.md"
+  },
+  {
     "topic": "Ghana sovereign credit",
     "slug": "ghana-sovereign-credit",
     "updated": "28-Dec-26",
@@ -556,15 +565,6 @@
     "open_items": 12,
     "run": "2026-11-05_1000_turkey-sovereign-credit",
     "path": "reports/turkey-sovereign-credit.md"
-  },
-  {
-    "topic": "Nigeria sovereign credit",
-    "slug": "nigeria-sovereign-credit",
-    "updated": "04-Nov-26",
-    "status": "Draft",
-    "open_items": 14,
-    "run": "2026-11-04_0800_nigeria-sovereign-credit",
-    "path": "reports/nigeria-sovereign-credit.md"
   },
   {
     "topic": "South Africa sovereign credit",

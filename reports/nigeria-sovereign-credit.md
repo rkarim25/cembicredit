@@ -1,156 +1,181 @@
 ---
 topic: Nigeria sovereign credit
 slug: nigeria-sovereign-credit
-updated: 04-Nov-26
-run: 2026-11-04_0800_nigeria-sovereign-credit
+updated: 29-Dec-26
+run: 2026-12-29_1000_nigeria-sovereign-credit
 status: Draft
-open_items: 14
+open_items: 10
 ---
 
 # Nigeria sovereign credit
 
-_Updated 04-Nov-26 · run 2026-11-04_0800_nigeria-sovereign-credit_
+_Updated 29-Dec-26 · run 2026-12-29_1000_nigeria-sovereign-credit_
 
 ## Open items
-1. [BBG: NGERIA 8.630 11/05/2036 and NGERIA 9.130 11/05/2046 / YAS yield, Z-spread, spread vs EMBI GD B-rated] Current levels on the Nov-25 issues, and whether they price the three positive rating actions.
-2. [BBG: NGERIA 8.747 01/21/2031, NGERIA 7.875 02/16/2032 and NGERIA 6.500 11/28/2027 / price, YAS yield, Z-spread] Levels to build the curve and price the 2027 bullet.
-3. [BBG: NGERIA CDS USD SR 5Y / PX_LAST; JPEMNIGR / index weight] 5Y CDS with 52-week range, and the EMBI GD weight.
-4. [BBG: Nigeria 12M-forward CPI consensus] Forward inflation, to compute a true ex-ante real rate. The +8.4 pp shown is ex-post.
-5. [BBG: CBN net reserves / net forward, swap and OMO book / FPI share] Net usable reserves, and how much of the build is portfolio money.
-6. [BBG: Brent and forward curve vs 2027 budget benchmark] Oil against the budget assumption.
-7. [REZA] Paste the Fitch 09-Oct-26 and Moody's 28/29-Aug-26 releases (rationale, triggers, any interest/revenue figure). Both actions are known from press only.
-8. [REZA] Is the IMF relationship a programme or surveillance only, and what is the DSA debt-distress rating?
-9. [REZA] Is the 53.7% interest/revenue figure federal or consolidated? The repo carries ">55%".
-10. [REZA] The BusinessDay report on Eurobond adviser mandates (undated in the search snippet): what are the date, size and tenor of the planned issue?
-11. [REZA] Nov-25 tranche split: $1.15B/$1.20B (repo, DMO) or $1.25B/$1.10B (press). Check the DMO release or prospectus.
-12. [REZA] Which MPR path took the rate from 27.0% (IMF series to Apr-26) to 23.00% on 22-Sep-26? One position says a direct cut on 22-Sep-26 from 27%. Not verified against the CBN communiqués.
-13. [REZA] Any Bloomberg view on 2027 election polling? The 16-Jan-27 vote date rests on press only.
-14. [REZA] With the MPR at 23.00% and CPI at 14.63%, do we initiate local FGN bond duration (2029/2034), or stay in USD Eurobonds (2031/2036)?
+1. [BBG: NGERIA 6.5 11/28/27, 8.747 01/21/31, 7.875 02/16/32, 8.63 11/05/36, 9.13 11/05/46 / YAS yield, Z-spread, spread vs EMBI GD B] Do current levels already price the two Positive outlooks and the election?
+2. [BBG: NGERIA CDS USD SR 5Y / PX_LAST; JPEMNIGR / index weight] What are 5Y CDS, its 52-week range and the index weight?
+3. [BBG: CBN net reserves, forwards, swaps, foreign OMO and T-bill holdings / latest] How much portfolio money can leave, and is net above $45bn (Finance Ministry, Nov-26) on the same basis as $34.8bn (CBN, end-25)?
+4. [BBG: Nigeria 12M-forward CPI consensus] What is the forward real policy rate?
+5. [BBG: CO1 Comdty / PX_LAST and 2027 forward curve] Does the curve cover the 2027 budget oil benchmark?
+6. [REZA] Paste Bloomberg coverage of the 29-Dec-26 budget speech: oil benchmark, output, FX rate, revenue, deficit, debt service.
+7. [REZA] Any Bloomberg or broker polling on 16-Jan-27, and the status of the appeal against the ruling that voided Atiku's nomination?
+8. [REZA] Paste the Fitch 09-Oct-26 and Moody's 28-Aug-26 releases: what would trigger an upgrade?
+9. [REZA] Do we wait until after 16-Jan-27 before adding local FGN bonds or the 2031/2036 Eurobonds?
+10. [MANAGEMENT] DMO: what are the First Abu Dhabi Bank swap's drawn amount and collateral cover, and do rating or default events terminate it?
 
 ## View
-- Constructive on ability to pay through the 28-Nov-27 $1.50B bullet. All three agencies have a positive action in 2026: S&P B (15-May-26), Moody's B3/Positive (28/29-Aug-26), Fitch B/Positive (09-Oct-26) (press, Medium-High).
-- External position is the strongest leg. Gross reserves were $55.07B at 09-Oct-26 (CBN, after a downward revision from about $58B). The current account surplus was $17.49B over the last four quarters (IMF BOP to 2026-Q2, High).
-- Disinflation continues: CPI was 14.63% in Sep-26 (15.39% in Aug-26) against an MPR of 23%.
-- Fiscal is the binding constraint. Debt is low at 32.3% of GDP (Fitch expects about 32% on average over 2026–28, against a 56% median for B-rated peers), but interest is projected at 53.7% of revenue in 2026 (Medium).
-- Biggest risk: oil. The external surplus and the S&P upgrade rest on Brent near USD 100. The IMF Oct-26 WEO assumes USD 87.39 for 2027, with Hormuz reopening gradually from Mar-27. The 16-Jan-27 election is the second risk, through fiscal slippage.
-- Reserve quality is below the headline. Press says a substantial share of inflows is portfolio money, unquantified (Medium-Low).
-- No market levels, net reserves, IMF status or 2027 budget are sourced, so relative value cannot be judged. Confidence: Medium on fundamentals, Low on value.
+- Ability to pay through the 28-Nov-27 $1.50bn bullet is sound. Ratings are S&P B/Stable, Fitch B/Positive and Moody's B3/Positive.
+- Gross reserves were $50.94bn on 23-Dec-26, down $4.32bn from the 27-Oct-26 peak. The Q3-26 current account surplus narrowed to $4.08bn.
+- CPI was 13.92% in Nov-26 against a 23% policy rate. Q3-26 real GDP growth was 4.99%.
+- Fiscal is the binding constraint. Federal debt service took 66% of revenue in H1-26.
+- Main risk is the 16-Jan-27 election. Atiku and Obi both pledge to restore fuel subsidy.
+- The oil cushion has narrowed: Brent $90.80 (24-Dec-26) against a revised 2026 budget benchmark of $82.63.
+- Positioning judgement: do not add long duration or local bonds before the vote; the 2027 maturity is preferred, subject to levels.
+- Confidence: Medium on fundamentals, Low on value and on the election outcome.
 
 ## What changed
-- No new captures. The view is unchanged, with Medium confidence in the direction of the rating trend.
-- Added the reserve-quality caveat: press commentary says a substantial share of the reserve build is portfolio inflow (Nairametrics, 03-Nov-26, Medium-Low). Reserves were reported at $55.26B on 30-Oct-26 (secondary, Medium).
-- Added Fitch's comparison of debt/GDP with B-rated peers, S&P's revenue/GDP path, and the forecast gap between Fitch and S&P on 2026 inflation.
-- Added Brent at 112.44 on 30-Oct-26 (repo log, Medium) and the MTEF benchmark ($75 Brent, ₦1,400/USD) as the only budget oil assumption found.
-- Open items merged: the two Bloomberg bond requests now include the EMBI GD weight and CDS. A net-reserves item now covers the FPI share. An election-period fiscal risk was added to the analysis.
-- Items 10 and 12 stay open: the adviser report is undated, and the MPR path is not verified.
+- Reserves turned from accumulation to drawdown, and the naira weakened to about ₦1,400/USD.
+- The election moved to the top of the risk list. Both main challengers' subsidy pledges and the first polls are now sourced.
+- Fiscal execution data from the Finance Ministry (07-Dec-26) replace estimates. Debt/GDP is now shown at 35.5% (previously 32.3%).
+- The First Abu Dhabi Bank total return swap (up to $5bn) is added as a contingent call on dollar liquidity.
+- Closed: IMF relationship (surveillance only, no programme found; debt distress risk "moderate").
+- Closed: interest/revenue basis (53.7% is on federal government revenue).
+- Closed: Eurobond plan (January 2027 possible, 5–10 years, 7.5–8%; size undisclosed).
+- Closed as not material to the view: Nov-25 tranche split and the pre-Sep-26 policy rate path.
 
 ## Analysis
 
-### Ratings and reform trajectory
-- Fitch affirmed B and revised the outlook to Positive on 09-Oct-26. It cited reserves of $54.9B at 25-Sep-26 against $32B in mid-April 2024, a 2026 current account surplus of 6.4% of GDP, and reserve cover of 6.3 months of current external payments by end-2026 (Nairametrics, 10-Oct-26; VON; ThisDay, 11-Oct-26, Medium-High; release not read).
-- Fitch moved 11 Nigerian banks to Positive on 15–16-Oct-26, on lower sovereign risk (Nairametrics, 15-Oct-26; ThisDay, 16-Oct-26, Medium).
-- Moody's affirmed B3 and moved the outlook to positive on 28/29-Aug-26 (Nairametrics, 29-Aug-26; Capmad, Medium). It cited reserves, growth and the current account, and flagged weak revenue capacity and debt affordability.
-- S&P upgraded to B from B- (stable) on 15-May-26, assuming Brent at USD 100 for the rest of 2026 (Nairametrics, 16-May-26; AllAfrica, 19-May-26, Medium). S&P names reversal of FX or subsidy reforms and expansionary fiscal policy as downgrade triggers (position, Medium). S&P projected 2026 inflation of 17.7% in May-26, against Fitch's 15.4% (Medium).
-- The IMF April reference oil scenario was USD 82 (IMF WEO, Apr-26, High), so the upgrade is oil-sensitive.
+### Ratings
+- S&P upgraded to B/Stable on 15-May-26. Fitch holds B and moved the outlook to Positive on 09-Oct-26. Moody's holds B3 and moved the outlook to Positive on 28-Aug-26 (Federal Ministry of Finance, 07-Dec-26, High). No rating action in November or December was found.
+- Fitch downgrade sensitivities are weaker policy and FX credibility, renewed external liquidity stress (for example from lower oil) and a sustained wider fiscal deficit (ThisDay, 11-Oct-26, Medium).
+- S&P described investment grade by 2029 as difficult; it knows of no sovereign moving from single B to investment grade in three years (BusinessDay, 13-Nov-26, Medium).
 
 ### External position
-- Gross reserves were $55.07B at 09-Oct-26 (CBN via Nairametrics corrigendum, 14-Oct-26, Medium-High). A $55.26B print on 30-Oct-26 is reported in market coverage (Nairametrics, 03-Nov-26, Medium, secondary). The IMF series including gold was $54.85B in Aug-26 and $54.73B in Sep-26, up 27.2% in 12 months. Ex gold it was $51.85B in Sep-26 (IMF International Liquidity, High).
-- The CBN revised an early-October print of about $58B down to $55.07B. This lowers confidence in headline prints (Medium).
-- Current account (IMF BOP, High), USD bn: 2025-Q3 4.06, 2025-Q4 1.40, 2026-Q1 4.49, 2026-Q2 7.54; last four quarters $17.49B. 2025-Q4 shows the sensitivity. Primary income deficit was -$4.20B in 2026-Q2.
-- Fitch projects a 2026 surplus of 6.4% of GDP, against 5.8% in the IMF WEO as cited earlier (Medium).
-- The commodity terms-of-trade index rose 4.6% over 12 months and jumped in Mar-26, consistent with the oil shock (IMF CTOT, High).
-- Quality caveat: press says a substantial portion of the reserve build is foreign portfolio inflow (Nairametrics, 03-Nov-26, Medium-Low). The share is unquantified, and net reserves are unknown (open item 5).
-- Import cover is 9.2 months in the repo (Medium), against Fitch's 6.3 months of current external payments. The definitions differ and are not reconciled.
-- REER (IMF, CPI-based) is 93.29 in Aug-26, 10-year z-score -0.51: no overvaluation signal (High). ₦ per USD was 1,352.97 in Aug-26 (BIS, High). Fitch cites about 7% naira appreciation in the first nine months of 2026 (ThisDay, 16-Oct-26, Medium).
-- Upstream output was 1.68M bpd in Aug-26, with crude at the 1.50M bpd OPEC quota. Dangote throughput was 736,470 bpd (NUPRC, Aug-26, Medium). The quota caps the volume benefit of higher prices.
-
-### Oil
-- Brent was 112.44 on 30-Oct-26, up 13% in October (Trading Economics, repo log, Medium).
-- The IMF Oct-26 WEO assumes USD 95.74 in 2026 and USD 87.39 in 2027, with Hormuz reopening gradually from Mar-27 (summaries of the WEO, 13-Oct-26, Medium).
-- The only budget benchmark found is the 2025–27 MTEF at $75 Brent and ₦1,400/USD (Medium-Low, old). No 2027 budget proposal was found.
-- Normalisation of Hormuz flows would erode the oil cushion just as the election and the 2027 budget approach.
-
-### Monetary policy and real rates
-- MPR is 23.00% from the 307th MPC on 22-Sep-26 (CBN, High). The path from 27.0% in the IMF series to Apr-26 is unreconciled (open item 12).
-- CPI was 14.63% y/y in Sep-26 and 0.06% m/m. Food was 19.59% and core 12.95% (NBS release 15-Oct-26 via Legit.ng, Tekedia, VON, Medium; NBS report not read). MPR minus CPI is about +837 bps ex-post.
-- Risk: a deep cut on 24-Nov-26 ahead of the election would raise the risk of an FX relapse (judgement).
-- Next MPC: 24-Nov-26 (CBN calendar, Medium).
+- Gross reserves: $55.26bn on 27-Oct-26, $53.99bn on 26-Nov-26 (Finance Ministry, 07-Dec-26, High), $53.49bn on 01-Dec-26 and $50.94bn on 23-Dec-26, of which liquid $50.47bn (Nairametrics citing CBN, 28-Dec-26, Medium).
+- The cause of the December fall is not established. The published data do not separate FX sales, debt service and government payments (Nairametrics, 28-Dec-26, Medium). CBN support for the naira against portfolio exit is plausible but unproven (Low).
+- Import cover was 10.26 months of goods and services on $54.02bn at 17-Nov-26 (CBN Communiqué 165, High). Fitch's 6.3 months of current external payments by end-2026 uses a wider denominator.
+- Net reserves were $34.8bn at end-2025 (CBN, Mar-26, Medium). The Finance Ministry shows above $45bn alongside its 26-Nov-26 gross figure without a stated definition (07-Dec-26, Low on comparability).
+- Q3-26 current account surplus was $4.08bn against a revised $7.36bn in Q2. Imports rose to $13.50bn from $11.11bn, and the primary income deficit widened to $4.20bn (CBN provisional via Nairametrics, 16-Dec-26, Medium).
+- Q3-26 portfolio liability inflows were $5.22bn (Q2 $5.39bn) against direct investment of $0.99bn (Q2 $1.39bn) (same source, Medium). The funding mix is reversible.
+- The official rate was about ₦1,399.94 on 23-Dec-26, the weakest in 12 months (Tribune citing CBN, Medium). The parallel premium was about 7.5% on 17-Dec-26 (₦1,503 against ₦1,397.50; Nairametrics, 21-Dec-26, Medium), below the 10–15% stress threshold.
+- The IMF CPI-based REER z-score is -0.27 (to Nov-26), showing no overvaluation against its 10-year history (IMF data record, High).
 
 ### Fiscal and debt
-- Total public debt was ₦166.79T ($120.93B) at 30-Jun-26: domestic ₦91.59T, external $54.52B (DMO, 25-Sep-26, High). Debt/GDP is 32.3% (DMO, Jun-26, Medium).
-- IMF Article IV: interest/revenue is 53.7% for 2026 and 52.4% for 2027. Public external debt is projected to rise from $51.9B in 2025 to $72.6B in 2027 (IMF Article IV, 01-Jun-26, via BusinessDay, Medium). The basis is unresolved and the repo says ">55%" (open item 9). Both figures are well above the framework's 30% danger line.
-- S&P projects revenue at 12.4% of GDP in 2026 against 7.3% in 2023 (S&P, via position, Medium). This is the main structural improvement in the fiscal story.
-- IMF WEO 2026E: fiscal balance -4.4% of GDP, real growth 4.1%, nominal GDP $377.4B (Medium).
-- The IMF Article IV flags budget execution gaps (Guardian Nigeria, 2026, Medium-Low).
-- No primary balance or gross financing need is available, so the pb* gap cannot be computed.
+- Federal revenue was ₦5.07tn in Q1-26 and ₦6.81tn in Q2. Debt service was ₦4.63tn and ₦3.21tn, or 91% and 47% of revenue (Finance Ministry, 07-Dec-26, High). The H1 ratio of 66% is computed from these figures.
+- The Ministry reports debt service/revenue below 65% at Sep-26, against 68% in 2025 (07-Dec-26, High).
+- The IMF projects interest alone at 53.7% of federal government revenue in 2026 and 52.4% in 2027 (Article IV via press, Jun-26, Medium).
+- January–October statutory revenue was ₦26.14tn against a ₦46.87tn target, with oil output of 1.72m b/d against 1.84m (Finance Ministry, 07-Dec-26, High).
+- The revised 2026 budget is ₦66.45tn with debt service of ₦20.29tn and runs to 31-Mar-27 (New Telegraph, 28-Dec-26, Medium). The revised framework has revenue of ₦35.89tn and a deficit of ₦31.46tn, 5.64% of GDP (Finance Ministry, High). The IMF WEO deficit of 4.4% is on a different perimeter.
+- Public debt was ₦166.79tn ($120.93bn) at 30-Jun-26, 35.5% of GDP: domestic ₦91.59tn, external ₦75.20tn (Finance Ministry, 07-Dec-26, High).
+- The IMF rates Nigeria at moderate risk of debt distress (Article IV, concluded 01-Jun-26, via press, Medium). The IMF report itself was not accessible.
 
-### Eurobonds and market access
-- Eurobonds outstanding are $15.12B, 27.7% of external debt (DMO, 30-Jun-26, High).
-- The Nov-25 dual tranche raised $2.35B, with more than $13B of orders (Nairametrics, 06-Nov-25, Medium). The 2036 priced at 8.63% and the 2046 at 9.13%. The split is disputed (open item 11).
-- Next maturity: $1.50B 6.500% bullet, 28-Nov-27 (DMO, High). Near-term refinancing risk is low.
-- BusinessDay reports Nigeria is seeking advisers for its first Eurobond sale since November. The date was not confirmed, so treat it as unverified (Low; open item 10).
-- No levels are available, so relative value cannot be assessed.
+### 2027 budget
+- Presentation was scheduled for 29-Dec-26 at about ₦68tn. No post-speech figures were found (pre-speech reports, Medium-Low).
+- The 2026–28 medium-term framework had 2027 revenue of ₦37.07tn, a deficit of ₦22.55tn and debt service of ₦19.50tn. The Senate version used $65 oil, 1.88m b/d and ₦1,432.15/USD (New Telegraph, 28-Dec-26, Medium). The speech may change all of these.
+- The 2027–29 framework had not been sent to the National Assembly by 14-Dec-26 (New Telegraph, Medium).
 
-### Politics
-- The presidential election is reported for 16-Jan-27 and the governorship elections for 06-Feb-27 (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26, Medium). APC zones backed Tinubu as sole candidate (AllAfrica, 26-Mar-26, Medium).
-- Commentary is split on relief spending and borrowing (Investadvocate, 03-Nov-26, Low; Vanguard, Nov-26, Low). It is not weighted. Fitch cited reform continuity ahead of the election.
+### First Abu Dhabi Bank swap
+- Up to $5bn for six years with a three-year break, at SOFR+395bp on the first tranche and SOFR+400bp afterwards (DMO, 27-Aug-26, High).
+- Collateral is naira FGN bonds at 133.3%. Margin is monthly, paid in dollars, with a five-business-day cure and a $30m threshold (DMO, High).
+- About $1.5bn had been drawn (Nigeria CommunicationsWeek, 04-Oct-26, Medium).
+- Starting at exactly 133.3% cover, a 10% rise in ₦/USD implies a call of about $180m on $1.5bn, or $610m on $5bn, at unchanged bond prices (computed). The risk is manageable against reserves but coincides with naira stress.
+
+### Election
+- The presidential election is on 16-Jan-27 and governorship elections on 06-Feb-27 (Wikipedia and prior press, Medium).
+- Atiku said "I will bring back subsidy" (Reuters via CNBC Africa, 08-Dec-26, Medium). The campaign has since described a capped, targeted production subsidy rather than the old import subsidy (press, Medium-Low).
+- Obi's manifesto pledges to restore fuel subsidy; full costing had not been published (Nigerian Eye, 09-Dec-26, Medium).
+- 774 Elections (telephone, about 13,000 respondents, Nov-26) models Tinubu 40.3%, Obi 32.6%, Atiku 23.2%. Unadjusted figures are 30.8%, 20.7% and 16.2%, with 30.9% naming nobody (BusinessDay, 18-Dec-26, Medium-Low).
+- SBM Intelligence, as cited by Obi's party campaign, has Obi 49.1%, Atiku 21.8%, Tinubu 17.3% from an unweighted sample (Dec-26, Low).
+- A court voided Atiku's nomination on 05-Nov-26; he remained listed pending appeal (press, Low).
+- Base case is an incumbent win (judgement, Low). The polls conflict too widely to price it with confidence.
+
+### Monetary policy
+- The policy rate was held at 23.00% on 24-Nov-26, with a +50/-300bp corridor. The next meeting is 22–23-Feb-27 (CBN Communiqué 165, High).
+- CPI was 13.92% y/y in Nov-26 (Oct 14.06%). Month-on-month rose to 1.10% from 0.43% (NBS via press, 15-Dec-26, Medium). Core was 11.49% against 10.78%.
+- The ex-post real policy rate is about 9.1pp (computed). The CBN flags election and festive spending and energy prices as upside risks (High).
+
+### Oil
+- The revised 2026 benchmark is $82.63 with output of about 1.845m b/d (Finance Ministry, High).
+- October output was 1.51m b/d crude and 1.69m b/d with condensate, at the OPEC quota (Finance Ministry, High). Higher prices therefore bring limited volume upside.
+- Brent was $90.80 on 24-Dec-26 (Nation Thailand, Medium-Low), against 112.44 on 30-Oct-26 (repo log, Medium).
+
+### Market access and maturities
+- The average yield on 15 Eurobonds rose from 7.86% on 09-Dec-26 to 8.16% on 16-Dec-26 after the Fed's rate rise. The Jan-31 was at 8.01% and the Feb-32 at 8.26% (DMO data via Nairametrics, 21-Dec-26, Medium).
+- The government is considering a 5–10 year Eurobond, possibly in January 2027, at a targeted 7.5–8% (BusinessDay, 03-Dec-26; QNC, 03-Dec-26, Medium). The lower end looks ambitious against current yields, and pricing around the vote would carry a premium.
+- The next sovereign Eurobond maturity is the $1.50bn 6.5% bond on 28-Nov-27 (DMO, High).
+- Bank of Industry's government-guaranteed EUR750m 7.5% bond matures on 16-Feb-27 (BOI 2025 annual report, High). The report's cash and securities holdings point to adequate cover (Medium); an aggregator shows EUR700m.
 
 ### Banking system
-- Q2-26 FSIs: CAR 13.15%, Tier 1 11.43%, NPL 10.82% (10.59% in Q1), provisions/NPL 64.11% (51.45%), ROE 28.11%, FX open position -12.67% of capital (IMF FSI, High). NPLs rise slowly while provisioning improves. NPLs above 12% or the end of forbearance would change this view.
+- Q2-26: capital adequacy 13.15%, NPLs 10.82%, provisions/NPLs 64.11%, ROE 28.11% (IMF FSI, High). No newer data were found.
 
 ### Gaps
-- Not sourced: Bloomberg levels, EMBI weight, CDS, IMF programme status and DSA, the 2027 budget, Brent against the budget benchmark, parallel-market premium, net reserves and the FPI share.
-- Primary pages (CBN, DMO, NBS, IMF, FMF) were not reached in this run's inputs. Press is tier 3.
-- This adjudication relies on the two positions' research and the brief. I ran no independent search of my own.
-- A sovereign model workbook exists in the repo. It is not rebuilt from new data in this run.
+- Not sourced: spreads, CDS, index weight, net reserves on a consistent basis, the final 2027 budget, 12-month external amortisation.
+- External financing requirement and the debt-stabilising primary balance are not computed for lack of inputs.
+- The sovereign data record and model need updating for CPI, reserves, Q3 current account, Q3 GDP and debt ratio.
 
 ## Where the models disagreed
-The positions did not materially disagree. The one open dispute is carried forward unresolved.
-1. Nov-25 tranche split ($1.15B/$1.20B vs $1.25B/$1.10B): no source above tier 3 resolves it, so it stays open (rule: no splitting).
+Only one position (Claude) was supplied, with no second position or rebuttals, so there was no cross-model test. The judge's checks changed or qualified these points:
+1. Reserve fall: the position attributed it to CBN support against portfolio exit. Kept as Low, because the sales estimates were weak sources and the reserve data give no breakdown (evidence hierarchy).
+2. Polling: the position found none. Two conflicting polls are now included (newer, specific evidence).
+3. Bank of Industry amount: EUR750m from the annual report is preferred to an aggregator's EUR700m (primary source over secondary).
 
 ## Management questions
-1. What is the DMO's refinancing or pre-funding plan for the $1.50B 6.500% Eurobond due 28-Nov-27, and is a 2026/27 issue planned?
-2. What are the CBN's net reserves after the forward and swap book, and what share of reserves is portfolio inflow?
-3. Is the interest/revenue ratio federal or consolidated, and what is it for 2026 and 2027?
-4. What Brent benchmark, deficit and interest/revenue ratio underlie the 2027 budget?
-5. What non-oil revenue measures are planned, and with what yield in 2027?
+1. DMO: what is drawn on the swap, what is current collateral cover, and what events allow termination or accelerate margin?
+2. CBN: what are net reserves today and on what definition, and what explains the December fall?
+3. CBN: how large are non-resident holdings of OMO bills, T-bills and FGN bonds, and what matures before end-Q1 27?
+4. Finance Ministry: what oil benchmark, deficit and debt service/revenue underlie the 2027 budget, and what is cut if Brent is below the benchmark?
+5. DMO: what are the size, tenor and timing of the next Eurobond, and how will the Nov-27 maturity be funded?
+6. Finance Ministry and Bank of Industry: how is the Feb-27 EUR bond being repaid?
 
 ## Knowledge base updates
-- [Snapshot] Ratings: S&P B/Stable (upgraded from B-, 15-May-26); Fitch B/Positive (affirmed 09-Oct-26, outlook from Stable); Moody's B3/Positive (28/29-Aug-26) (Nairametrics, 16-May-26, 10-Oct-26, 29-Aug-26)
-- [Snapshot] Fitch moved the outlooks on 11 Nigerian banks to Positive on 15–16-Oct-26 (Nairametrics, 15-Oct-26; ThisDay, 16-Oct-26)
-- [External] Fitch: gross reserves $54.9B at 25-Sep-26 against $32B in mid-April 2024; 2026 current account surplus 6.4% of GDP; reserve cover 6.3 months of current external payments by end-2026 (Nairametrics, 10-Oct-26)
-- [External] Gross reserves incl. gold $54.73B and ex gold $51.85B in Sep-26, up 27.2% in 12 months (IMF International Liquidity, Sep-26)
-- [External] Current account $17.49B over 2025-Q3 to 2026-Q2; 2026-Q2 $7.54B (IMF BOP, 2026-Q2)
-- [External] Reserves reported at $55.26B on 30-Oct-26; press says a substantial part of inflows is foreign portfolio investment (Nairametrics, 03-Nov-26; secondary)
-- [Monetary] CPI 14.63% y/y in Sep-26 (15.39% in Aug-26), 0.06% m/m; food 19.59%; core 12.95% (NBS via Legit.ng, Tekedia, VON, 15-Oct-26)
-- [Monetary] Fitch expects 2026 average inflation of 15.4%; S&P forecast 17.7% in May-26 (Fitch via press, 09-Oct-26; S&P via press, May-26)
-- [Fiscal] IMF Article IV projects interest at 53.7% of revenue in 2026 and 52.4% in 2027, and public external debt rising from $51.9B in 2025 to $72.6B in 2027 (IMF Article IV, 01-Jun-26, via BusinessDay)
-- [Fiscal] Fitch expects government debt averaging about 32% of GDP over 2026–28 against a 56% median for B-rated sovereigns (Fitch via press, 09-Oct-26)
-- [Fiscal] S&P projects revenue at 12.4% of GDP in 2026 against 7.3% in 2023 (S&P via press, May-26)
-- [Market] IMF Oct-26 WEO oil assumption: USD 95.74 average in 2026, USD 87.39 in 2027; Hormuz reopening gradually from Mar-27 (summaries of the IMF WEO, 13-Oct-26)
-- [Market] Nov-25 Eurobond drew more than $13B of orders for $2.35B (Nairametrics, 06-Nov-25)
-- [Calendar] 24-Nov-26: CBN 308th MPC meeting (CBN calendar, Sep-26)
-- [Calendar] 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26; Semafor, 16-Feb-26)
-- [Calendar] 28-Nov-27: $1.50B 6.500% Eurobond maturity (DMO, Sep-26)
+- [Snapshot] Ratings: S&P B/Stable (15-May-26); Fitch B/Positive (09-Oct-26); Moody's B3/Positive (28-Aug-26) (Federal Ministry of Finance, 07-Dec-26)
+- [External] Gross reserves $55.26bn on 27-Oct-26 (2026 peak), $53.99bn on 26-Nov-26 (Federal Ministry of Finance, 07-Dec-26)
+- [External] Gross reserves $50.94bn and liquid reserves $50.47bn on 23-Dec-26 (Nairametrics citing CBN, 28-Dec-26)
+- [External] Gross reserves $54.02bn on 17-Nov-26, 10.26 months of goods and services imports (CBN Communiqué 165, 24-Nov-26)
+- [External] Net FX reserves $34.8bn at end-2025; gross $45.71bn (CBN statement via TheCable and Vanguard, Mar-26)
+- [External] Q3-26 current account surplus $4.08bn (Q2 $7.36bn); portfolio liability inflow $5.22bn; direct investment $0.99bn (CBN provisional via Nairametrics, 16-Dec-26)
+- [Fiscal] Public debt ₦166.79tn at 30-Jun-26, 35.5% of GDP: domestic ₦91.59tn, external ₦75.20tn (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] Federal revenue ₦5.07tn (Q1-26) and ₦6.81tn (Q2-26); debt service ₦4.63tn and ₦3.21tn (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] January–October 2026 statutory revenue ₦26.14tn against a ₦46.87tn target (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] Revised 2026 framework: revenue ₦35.89tn, deficit ₦31.46tn (5.64% of GDP), oil $82.63, output about 1.845m b/d, ₦1,400/USD (Federal Ministry of Finance, 07-Dec-26)
+- [Fiscal] First Abu Dhabi Bank total return swap: up to $5bn, 6 years with 3-year break, SOFR+395bp then +400bp, 133.3% naira FGN collateral, monthly dollar margining, 5-business-day cure, $30m threshold (DMO, 27-Aug-26)
+- [Monetary] Policy rate held at 23.00%, corridor +50/-300bp (CBN Communiqué 165, 24-Nov-26)
+- [Monetary] CPI 13.92% y/y and 1.10% m/m in Nov-26, core 11.49% (NBS via press, 15-Dec-26)
+- [Growth] Real GDP growth 4.99% y/y in Q3-26, 4.43% in Q2-26 (NBS via Federal Ministry of Finance, 07-Dec-26)
+- [IMF] 2026 Article IV concluded 01-Jun-26: moderate risk of debt distress; interest 53.7% of federal government revenue in 2026 (IMF via press, Jun-26)
+- [Politics] Obi's manifesto pledges to restore fuel subsidy (Nigerian Eye, 09-Dec-26); Atiku pledged the same (Reuters via CNBC Africa, 08-Dec-26)
+- [Market] Average yield on 15 Eurobonds 7.86% on 09-Dec-26 and 8.16% on 16-Dec-26 (DMO data via Nairametrics, 21-Dec-26)
+- [Calendar] 29-Dec-26: 2027 budget presentation scheduled (New Telegraph, 28-Dec-26)
+- [Calendar] 16-Jan-27: presidential election; 06-Feb-27: governorship elections (AllAfrica, 27-Feb-26)
+- [Calendar] 16-Feb-27: Bank of Industry EUR750m government-guaranteed bond matures (BOI 2025 annual report)
+- [Calendar] 22-Feb-27: CBN policy meeting, 22–23-Feb-27 (CBN Communiqué 165, 24-Nov-26)
+- [Calendar] 31-Mar-27: revised 2026 budget period ends (New Telegraph, 28-Dec-26)
 
 ## Sources
-- Nairametrics, "Fitch revises Nigeria's credit outlook to positive, affirms B rating", 10-Oct-26, https://nairametrics.com/2026/10/10/fitch-revises-nigerias-credit-outlook-to-positive-affirms-b-rating/ (tier 3)
-- VON, Fitch revises Nigeria's credit outlook to positive, Oct-26, https://von.gov.ng/fitch-revises-nigerias-credit-outlook-to-positive/ (tier 3)
-- ThisDay, Fitch outlook to Positive, 11-Oct-26, https://www.thisdaylive.com/2026/10/11/citing-policy-reforms-stronger-external-buffers-fitch-revises-nigerias-outlook-to-positive-affirms-b-rating/ (tier 3)
-- Nairametrics, Fitch revises outlooks of nine Nigerian banks and two holding companies, 15-Oct-26, https://nairametrics.com/2026/10/15/fitch-ratings-revises-outlooks-of-nine-nigerian-banks-two-bank-holding-companies/ (tier 3)
-- ThisDay, Fitch revises outlooks on 11 Nigerian banks, 16-Oct-26, https://www.thisdaylive.com/2026/10/16/fitch-revises-outlooks-on-11-nigerian-banks-to-positive-from-stable-cites-lower-sovereign-risk/ (tier 3)
-- Nairametrics, Moody's turns positive on Nigeria, 29-Aug-26, https://nairametrics.com/2026/08/29/moodys-turns-positive-on-nigeria-as-reserves-strengthen-affirms-b3-rating/ (tier 3)
-- Capmad, Moody's lifts Nigeria's outlook to positive, Aug-26, https://www.capmad.com/post/moodys-lifts-nigerias-outlook-to-positive-on-record-reserves-and-stronger-growth (tier 3)
-- Nairametrics, S&P upgrade, 16-May-26, https://nairametrics.com/2026/05/16/sp-upgrades-nigerias-credit-rating-to-b-on-tinubu-reforms-fx-gains/ (tier 3); AllAfrica, 19-May-26 (tier 3)
-- Nairametrics, reserves corrigendum, 14-Oct-26, https://nairametrics.com/2026/10/14/corrigendum-nigerias-external-reserves-figure-corrected-following-cbn-data-revision/ (tier 3, citing CBN)
-- Nairametrics, market coverage, 03-Nov-26 (tier 3, secondary, not re-read)
-- Legit.ng, September inflation 14.63%, Oct-26, https://www.legit.ng/business-economy/economy/1736354-good-news-nigerians-september-inflation-rate-drops-1463-food-prices-fall/ (tier 3, citing NBS); Tekedia, Oct-26 (tier 3)
-- BusinessDay on IMF Article IV, 2026 (tier 3); BusinessDay on Eurobond advisers, https://businessday.ng/pro/article/nigeria-seeks-advisers-for-first-eurobond-sale-since-november/ (tier 3, undated)
-- Bernama and others summarising the IMF Oct-26 WEO, 13-Oct-26 (tier 3); Trading Economics, Brent, 30-Oct-26 (tier 4)
-- AllAfrica, INEC reschedules 2027 election, 27-Feb-26, https://allafrica.com/stories/202602270088.html; Semafor, 16-Feb-26 (tier 3)
-- gazettengr.com, Nov-25 Eurobond, https://gazettengr.com/nigeria-sells-2-35-billion-in-10-year-20-year-eurobonds/ (tier 3); Nairametrics, 06-Nov-25 (tier 3)
-- Investadvocate, 03-Nov-26; Vanguard, Nov-26; Guardian Nigeria, 2026 (tier 4)
-- CBN, 307th MPC Communiqué, 22-Sep-26; CBN reserves bulletin, 05-Oct-26 (tier 2)
-- DMO, Nigeria Public Debt Stock as at 30-Jun-26, 25-Sep-26; DMO Nov-25 Eurobond (tier 2)
-- IMF data portal (BOP to 2026-Q2, FSI 2026-Q2, International Liquidity Sep-26, CTOT, WEO 2026E); BIS, Aug-26 (tier 2)
-- Repo knowledge/sovereigns/nigeria.md and database/sovereigns/nigeria.json, 26-Oct-26 (tier 2)
+- Federal Ministry of Finance, Nigeria Economic Update, 07-Dec-26, https://www.finance.gov.ng/Nigeria%20Economic%20Update_HMFCME_7%20Dec%202026.pdf (tier 2)
+- CBN, Monetary Policy Communiqué 165, 24-Nov-26, https://www.cbn.gov.ng/Out/2026/CCD/MPC%20Communique%20No%20165%20of%20November%202026.pdf (tier 2)
+- DMO, FAB total return swap FAQ, 27-Aug-26, https://www.dmo.gov.ng/6035-the-usd-5-billion-total-return-swap-with-first-abu-dhabi-bank-pjsc-faq/file (tier 2)
+- Bank of Industry 2025 annual report, via repo record, 16-Dec-26 (tier 2)
+- IMF Article IV 2026, via search summaries of ThisDay, 16-Jun-26, and TheCable, https://www.thisdaylive.com/2026/06/16/imf-nigerias-debt-level-sustainable-but-paying-50-of-tax-revenue-on-interest-concerning/ (tier 3)
+- IMF data portal (REER, FSI), repo data record (tier 2)
+- Nairametrics, reserves, 28-Dec-26, https://nairametrics.com/2026/12/28/nigerias-fx-reserves-shed-2-55-billion-in-17-trading-days-fall-below-51-billion/ (tier 3)
+- Nairametrics, Q3 current account, 16-Dec-26, https://nairametrics.com/2026/12/16/nigerias-current-account-surplus-falls-44-6-to-4-08-billion-in-q3-2026-cbn/ (tier 3)
+- Nairametrics, Eurobond yields, 21-Dec-26, https://nairametrics.com/2026/12/21/nigerias-eurobond-yields-rise-30-basis-points-after-feds-december-rate-hike/ (tier 3)
+- Tribune Online, naira, Dec-26, https://tribuneonlineng.com/analysts-see-temporary-currency-volatility-cite-reforms-remittance-prospects/ (tier 3)
+- TheCable, net reserves, Mar-26, https://www.thecable.ng/cardoso-nigerias-net-reserves-hit-34-8bn-in-2025-exceeds-2023-gross-fx-reserves/ (tier 3)
+- ThisDay, Fitch outlook, 11-Oct-26, https://www.thisdaylive.com/2026/10/11/citing-policy-reforms-stronger-external-buffers-fitch-revises-nigerias-outlook-to-positive-affirms-b-rating/ (tier 3)
+- BusinessDay, S&P comment, 13-Nov-26, https://businessday.ng/companies/article/sp-casts-doubt-on-nigerias-plan-to-reach-investment-grade-by-2029/ (tier 3)
+- New Telegraph, budget preview, 28-Dec-26, https://newtelegraphng.com/tinubu-to-present-2027-budget-tuesday-amid-questions-over-late-mtef-overlapping-2026-plan/ (tier 3)
+- Parrot Nigeria, budget preview, 29-Dec-26, https://parrotnigeria.com/2026/12/29/tinubu-presents-n68tn-2027-budget-today/ (tier 4)
+- BusinessDay, Eurobond plan, 03-Dec-26, https://businessday.ng/business-economy/article/nigeria-eyes-january-eurobond-sale-at-8-borrowing-cost/ (tier 3, partly paywalled)
+- QNC, Eurobond pricing target, 03-Dec-26, https://qncnews.com/2026/12/03/nigeria-targets-eurobond-sale-at-7-5-to-8-per-cent-as-borrowing-costs-fall/ (tier 4)
+- Nigeria CommunicationsWeek, swap drawdown, 04-Oct-26, https://www.nigeriacommunicationsweek.com.ng/2026/10/04/dmo-says-fg-has-paid-225m-in-charges-on-controversial-uaes-15-bn-loan (tier 4)
+- CNBC Africa (Reuters), Atiku pledge, 08-Dec-26, https://www.cnbcafrica.com/2026/nigerias-atiku-pledges-to-restore-fuel-subsidies-overhaul-security-if-elected (tier 3)
+- Nigerian Eye, Obi manifesto, 09-Dec-26, https://www.nigerianeye.com/2026/12/fuel-subsidy-return-lifting-100m-out-of.html (tier 4)
+- BusinessDay, 774 Elections poll, 18-Dec-26, https://businessday.ng/politics/article/2027-poll-puts-tinubu-ahead-of-obi-atiku-despite-widespread-discontent/ (tier 3)
+- Platform Times, SBM Intelligence poll, Dec-26, https://platformtimes.com.ng/obi-leads-tinubu-atiku-in-new-2027-presidential-election-poll-sbm-intelligence/ (tier 4)
+- Wikipedia, 2027 Nigerian general election, read 29-Dec-26, https://en.wikipedia.org/wiki/2027_Nigerian_general_election (tier 4)
+- Nation Thailand, Brent, 24-Dec-26, https://www.nationthailand.com/news/world/40075037 (tier 4)
+- Cbonds, Bank of Industry bond, https://cbonds.com/bonds/1215553/ (tier 4)
+- Repo knowledge page and data record for Nigeria, to Nov-26 (tier 2)
+- Searched without result: post-speech 2027 budget figures, November–December rating actions, a second swap drawdown. The IMF report page and IntelliNews refused access.

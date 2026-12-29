@@ -82693,12 +82693,12 @@ window.SOVEREIGNS = [
  {
   "slug": "nigeria",
   "country": "Nigeria",
-  "region": "Sub-Saharan Africa",
-  "group": "Sub-Saharan Africa",
+  "region": "CEEMEA",
+  "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "04-Nov-26",
+  "asof": "29-Dec-26",
   "fx_regime": "managed float",
-  "commodity": "Crude oil exports; Brent drives the external surplus and the S&P upgrade case (S&P assumed Brent at USD 100 for the rest of 2026). Upstream output 1.68M bpd in Aug-26, with crude at the 1.50M bpd OPEC quota.",
+  "commodity": "Oil exporter (crude and condensate 1.69m b/d in Oct-26); key price is Brent against the revised 2026 budget benchmark of $82.63",
   "ratings": {
    "sp": {
     "rating": "B",
@@ -82717,60 +82717,64 @@ window.SOVEREIGNS = [
    }
   },
   "imf": {
-   "programme": null,
+   "programme": "None found (surveillance only)",
    "size_usd_bn": null,
    "approved": null,
    "next_review": null,
-   "risk_of_debt_distress": null,
-   "source": "IMF Article IV concluding statement (programme status and DSA not in record)",
+   "risk_of_debt_distress": "Moderate",
+   "source": "IMF 2026 Article IV via press",
    "asof": "01-Jun-26"
   },
   "politics": {
    "next_election": "16-Jan-27",
-   "note": "Presidential election 16-Jan-27, governorship elections 06-Feb-27 (press only); APC zones backed Tinubu as sole candidate; election-period fiscal slippage is a risk",
-   "source": "AllAfrica, 27-Feb-26; Semafor, 16-Feb-26",
-   "asof": "27-Feb-26"
+   "note": "Presidential election 16-Jan-27; governorship elections 06-Feb-27. Atiku and Obi both pledge to restore fuel subsidy.",
+   "source": "AllAfrica, 27-Feb-26; Reuters via CNBC Africa, 08-Dec-26; Nigerian Eye, 09-Dec-26",
+   "asof": "09-Dec-26"
   },
   "ind": {
-   "cpi_latest_yoy_pct": 14.63,
+   "cpi_latest_yoy_pct": 13.92,
    "policy_rate_pct": 23.0,
-   "gross_reserves_usd_bn": 55.07,
-   "gov_debt_pct_gdp": 32.3,
+   "gross_reserves_usd_bn": 50.94,
+   "gov_debt_pct_gdp": 35.5,
    "interest_pct_revenue": 53.7,
    "next_eurobond_maturity": "28-Nov-27",
-   "import_cover_months": 6.3,
+   "import_cover_months": 10.26,
    "fdi_net_pct_gdp": 1.377,
-   "real_gdp_growth_pct": 4.1,
+   "real_gdp_growth_pct": 4.99,
    "current_account_pct_gdp": 6.4,
-   "fiscal_balance_pct_gdp": -4.4,
+   "fiscal_balance_pct_gdp": -5.64,
    "nominal_gdp_usd_bn": 377.4,
    "eurobonds_outstanding_usd_bn": 15.12,
    "current_account_4q_usd_bn": 17.49,
    "external_debt_pct_gdp": 14.4,
    "revenue_pct_gdp": 12.4,
-   "ex_ante_real_rate_pct": 8.37,
+   "net_reserves_usd_bn": 34.8,
+   "parallel_fx_premium_pct": 7.5,
+   "ex_ante_real_rate_pct": 9.08,
    "reer_z_10y": -0.27,
    "reer_latest": 98.9788,
    "reserves_12m_pct": 24.6,
    "ctot_12m_pct": 1.5
   },
   "src": {
-   "cpi_latest_yoy_pct": "NBS via Legit.ng, Tekedia, VON 15-Oct-26",
-   "policy_rate_pct": "CBN 307th MPC communiqu\u00e9 22-Sep-26",
-   "gross_reserves_usd_bn": "CBN via Nairametrics corrigendum 14-Oct-26 | CBN headline gross reserves (gold treatment not stated); IMF series incl. gold was 54.73 and ex gold 51.85 in Sep-26",
-   "gov_debt_pct_gdp": "DMO Public Debt Stock 25-Sep-26 | Total public debt (federal, states, FCT; domestic plus external) per DMO; NGN 166.79T / USD 120.93B",
-   "interest_pct_revenue": "IMF Article IV via BusinessDay 01-Jun-26",
-   "next_eurobond_maturity": "DMO 25-Sep-26",
-   "import_cover_months": "Fitch via Nairametrics 10-Oct-26",
+   "cpi_latest_yoy_pct": "NBS via press 15-Dec-26",
+   "policy_rate_pct": "CBN Monetary Policy Communiqu\u00e9 165 24-Nov-26",
+   "gross_reserves_usd_bn": "Nairametrics citing CBN, 28-Dec-26 23-Dec-26 | CBN gross external reserves (liquid reserves $50.47bn)",
+   "gov_debt_pct_gdp": "Federal Ministry of Finance, 07-Dec-26 30-Jun-26 | Public debt, domestic and external (\u20a6166.79tn)",
+   "interest_pct_revenue": "IMF 2026 Article IV via press 16-Jun-26",
+   "next_eurobond_maturity": "DMO, as cited in the adjudicated document 29-Dec-26",
+   "import_cover_months": "CBN Monetary Policy Communiqu\u00e9 165, 24-Nov-26 17-Nov-26",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "real_gdp_growth_pct": "IMF WEO 13-Oct-26",
+   "real_gdp_growth_pct": "NBS via Federal Ministry of Finance 07-Dec-26",
    "current_account_pct_gdp": "Fitch via Nairametrics 10-Oct-26",
-   "fiscal_balance_pct_gdp": "IMF WEO 13-Oct-26",
+   "fiscal_balance_pct_gdp": "Federal Ministry of Finance, Nigeria Economic Update 07-Dec-26",
    "nominal_gdp_usd_bn": "IMF WEO 13-Oct-26",
    "eurobonds_outstanding_usd_bn": "DMO Public Debt Stock 25-Sep-26",
    "current_account_4q_usd_bn": "IMF BOP 28-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "external_debt_pct_gdp": "DMO Nigeria Public Debt Stock as at 30-Jun-26; IMF WEO (computed) 25-Sep-26 | Computed: public external debt $54.52B (DMO, 30-Jun-26) / 2026E IMF WEO nominal GDP $377.4B; mixed periods, public sector only",
    "revenue_pct_gdp": "S&P via press 16-May-26",
+   "net_reserves_usd_bn": "CBN statement via TheCable and Vanguard, Mar-26 31-Dec-25 | CBN net FX reserves",
+   "parallel_fx_premium_pct": "Nairametrics, 21-Dec-26 17-Dec-26",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER))",
    "reer_latest": "derived from the inputs above ()",
@@ -82778,7 +82782,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 8.37,
+   "ex_ante_real_rate_pct": 9.08,
    "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
    "reer_z_10y": -0.27,
    "reer_z_10y_note": "latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER)",
@@ -82800,7 +82804,7 @@ window.SOVEREIGNS = [
     "2026F": 6.4
    },
    "fiscal_balance_pct_gdp": {
-    "2026E": -4.4
+    "2026E": -5.64
    },
    "nominal_gdp_usd_bn": {
     "2026E": 377.4
@@ -82816,6 +82820,9 @@ window.SOVEREIGNS = [
    "revenue_pct_gdp": {
     "2023": 7.3,
     "2026F": 12.4
+   },
+   "gross_reserves_usd_bn": {
+    "2025": 45.71
    }
   },
   "hist": {
@@ -85094,22 +85101,24 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "Sep-26",
-   "gross_reserves_usd_bn": "09-Oct-26",
-   "gov_debt_pct_gdp": "30-Jun-26",
-   "interest_pct_revenue": "2026F",
-   "next_eurobond_maturity": "25-Sep-26",
-   "import_cover_months": "end-2026F (months of current external payments)",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Nov-26",
+   "gross_reserves_usd_bn": "23-Dec-26",
+   "gov_debt_pct_gdp": "Jun-26",
+   "interest_pct_revenue": "2026E (federal government revenue)",
+   "next_eurobond_maturity": "29-Dec-26",
+   "import_cover_months": "17-Nov-26 (goods and services imports)",
    "fdi_net_pct_gdp": "2025",
-   "real_gdp_growth_pct": "2026E",
+   "real_gdp_growth_pct": "Q3-26",
    "current_account_pct_gdp": "2026F",
-   "fiscal_balance_pct_gdp": "2026E",
+   "fiscal_balance_pct_gdp": "2026E (revised budget framework)",
    "nominal_gdp_usd_bn": "2026E",
    "eurobonds_outstanding_usd_bn": "30-Jun-26",
    "current_account_4q_usd_bn": "2025-Q3 to 2026-Q2",
    "external_debt_pct_gdp": "Jun-26",
    "revenue_pct_gdp": "2026F",
+   "net_reserves_usd_bn": "End-2025",
+   "parallel_fx_premium_pct": "17-Dec-26",
    "ex_ante_real_rate_pct": "derived",
    "reer_z_10y": "derived",
    "reer_latest": "derived",
@@ -85117,8 +85126,8 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived"
   },
   "report": {
-   "open_items": "14",
-   "updated": "04-Nov-26",
+   "open_items": "10",
+   "updated": "29-Dec-26",
    "status": "Draft"
   }
  },
