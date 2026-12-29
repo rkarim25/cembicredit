@@ -1,142 +1,212 @@
 ---
 topic: China and EM: growth, commodity demand and China as a creditor
 slug: china-and-em-growth-commodity-demand-and-china-as-a-creditor
-updated: 04-Nov-26
-run: 2026-11-04_1200_china-and-em-growth-commodity-demand-and-china-as-a-creditor
+updated: 29-Dec-26
+run: 2026-12-29_0800_china-and-em-growth-commodity-demand-and-china-as-a-creditor
 status: Draft
-open_items: 13
+open_items: 8
 ---
 
 # China and EM: growth, commodity demand and China as a creditor
 
-_Updated 04-Nov-26 · run 2026-11-04_1200_china-and-em-growth-commodity-demand-and-china-as-a-creditor_
+_Updated 29-Dec-26 · run 2026-12-29_0800_china-and-em-growth-commodity-demand-and-china-as-a-creditor_
 
 ## Open items
-1. [BBG: CNGDPQOQ Index / 3Q26] What was the 3Q26 q/q print, and what was consensus? The y/y figure is confirmed, but q/q was not retrieved.
-2. [BBG: China property investment, new home prices and sales / latest monthly NBS print] Is the property drag easing? Press reports FAI at -7.2% year-to-date, but no dated property series was read.
-3. [BBG: IOE1 Comdty / front-month price and 3-month change] Is iron ore price action consistent with September volumes of -5.6% y/y?
-4. [BBG: LMCADY Comdty / price and 3-month change] Is the copper price confirming weak cathode imports (-23.8% y/y in September)?
-5. [BBG: CO1 Comdty / price and 3-month change] Where is crude against its 90-day range, given the IMF's reference to Iran-war energy prices?
-6. [BBG: USDCNH, CNY REER / spot, 3M change and 3M implied vol] Is RMB depreciating alongside the export surge?
-7. [BBG: Ethiopia, Zambia and Egypt USD bonds / spreads] Is the market pricing the China creditor channel?
-8. [BBG: China customs data / October exports and imports y/y, due about 7-Nov-26] Does the +36% export growth of September hold in October?
-9. [REZA] Bloomberg, FT and Reuters coverage of China's trade data, of any PBoC/MoF stimulus after the 3Q print and of the October PMI is paywalled. What did it say on property or consumption support, and on whether the import surge is price- or volume-driven?
-10. [REZA] The search tool returned a summary that an EU-China deal to curb Chinese hybrid-vehicle exports was struck on 9-Oct, and that the EU was preparing measures on chemicals and machine tools. Neither could be tied to a dated article. What do your sources show on EU and US trade measures and the US-China truce?
-11. [REZA] Is Chinese policy-bank participation in Ethiopia, Ghana or Sri Lanka restructuring talks visible on Bloomberg or from management in the last 90 days? Nothing dated and current was found beyond the Ethiopia yuan-conversion talks.
-12. [REZA] Which portfolio credits have material Chinese bilateral or policy-bank claims, and in which is a rollover, yuan conversion or restructuring negotiation open?
-13. [REZA] Is the portfolio more exposed to China-linked commodity exporters (copper, iron ore, oil) or to manufacturers competing with Chinese exports? This sets which half of the view matters.
+1. [BBG: IOE1 Comdty, LMCADY Comdty, CO1 Comdty / last price and 3-month change] Do exchange prices confirm iron ore as the weak leg? Press quotes for copper and Brent are unconfirmed or conflicting.
+2. [BBG: USDCNH Curncy and China REER index / spot, 3-month change, 3-month implied vol] Is the RMB appreciating in real terms?
+3. [BBG: Ethiopia 6.15% 15-Jul-29, Zambia, Angola, Argentina and Egypt USD bonds / yield and Z-spread] Is the market pricing China-creditor or China-demand risk?
+4. [REZA] What do Bloomberg or FT show on the price and volume split of November's +41.8% import growth?
+5. [REZA] Has Beijing decided on rare-earth curbs in response to the US chip bill? Reuters reported options on 23-Dec-26 but no decision.
+6. [REZA] Do you have terms or timing for Ethiopia's Common Framework bilateral agreement with China Exim, or news of policy-bank talks in Ghana, Sri Lanka, Laos or Zambia?
+7. [REZA] Which portfolio credits carry material Chinese bilateral, policy-bank or swap-line claims, and where is a rollover, RMB conversion or restructuring open?
+8. [REZA] Is the portfolio more exposed to China-linked commodity exporters or to manufacturers competing with Chinese exports?
 
 ## View
-- Confidence is Medium. Official data are read through vendor and press relays, and no NBS, GAC or PBoC primary page was read in full. Creditor flow data are 2025 vintage.
-- China is growing at about 4.5% on exports and industry, not domestic demand. 3Q26 GDP was +4.5% y/y and January–September +4.6%. Retail sales were +1.1% y/y and FAI -7.2% year-to-date.
-- The October official manufacturing PMI fell to 49.3 from 50.1, against 50.0 expected. This is the first fresh datapoint since the last run and points to softer momentum in 4Q.
-- September exports were +36.3% y/y and the surplus US$133.5bn. This is a competition and disinflation shock for EM manufacturers, and it raises the odds of trade measures.
-- Commodity pull is weak in volume. Iron ore imports were -5.6% y/y and copper cathode imports -23.8% y/y in September. The form of copper imports is shifting, so cathode overstates the weakness.
-- As creditor, China is a net collector from developing countries. Restructuring is moving to yuan conversion with longer tenors and lower margins (Kenya, Ethiopia talks), not principal write-downs.
-- China's sovereign ratings are stable at all three agencies and are not an EM stress source.
-- Biggest risk: a trade-measure response to the export surge, or a property-driven import slump hitting metals exporters (Chile, Peru, Zambia, Indonesia).
+- China enters 2027 growing on exports while domestic demand weakens: November retail sales +0.5% y/y, January–November fixed-asset investment (FAI) -8.9%.
+- The December policy conference gave no quantified step-up. Expect a narrow EM commodity impulse in 1H27.
+- Iron ore is the exposed leg, near a four-year low. Copper volumes are mixed and crude imports have rebounded.
+- The export surge (January–November surplus US$1.16tn) is a volume shock for EM manufacturers. The US truce runs to 10-Jul-27, while EU trade defence and US chip controls are tightening.
+- As creditor, China is a net collector. Relief comes through tenor and currency, with selective liquidity (Argentina swap draw) and token cancellations (Ethiopia).
+- China's own sovereign ratings are stable.
+- Biggest risk: a deeper property and investment slump in 1H27 hitting iron ore and bulk exporters.
+- Confidence: Medium. Activity data are primary; commodity, trade-volume and creditor-flow evidence is mostly secondary.
 
 ## What changed
-- Added the October official manufacturing PMI of 49.3 (September 50.1, consensus 50.0), which supports the weak-momentum reading.
-- Added the Kenya yuan conversion and the Ethiopia talks. They confirm the pattern of Chinese restructuring through currency and tenor terms.
-- The trade-measure search returned only undated or unreliable summaries. Nothing was added to the tariff conclusion, and open item 10 was reworded.
-- No item from the prior version could be closed. The October trade release was not out at the cut-off, so open item 8 was added for it.
+Since the 04-Nov-26 version:
+- Domestic demand weakened further. FAI went from -7.2% (January–September) to -8.9% (January–November), and retail sales from +1.1% y/y (September) to +0.5% (November).
+- The property question is closed: it is not easing.
+- 3Q26 GDP q/q is confirmed at 1.2%, after 0.9% in 2Q26.
+- The export surge held through October and November.
+- Trade policy is now dated: truce extended to 10-Jul-27, US chip bill set to become law, EU package proposed.
+- Ethiopia settled its Eurobond exchange, was upgraded by all three agencies, and signed a small cancellation accord with China.
+- Argentina drew on its China swap line.
 
 ## Analysis
 
-### Growth
-- 3Q26 GDP was +4.5% y/y and January–September +4.6%, against 4.4% consensus (NBS via Mysteel, 19-Oct-26, Medium: tier 2 data via vendor relay). H1-26 was +4.7%, so 3Q is below the H1 average (NBS via SMM, 24-Jul-26, Medium).
-- The October official manufacturing PMI was 49.3 against 50.1 in September and 50.0 expected, the lowest since July (Trading Economics, 31-Oct-26, Medium: tier 2 data via tier 3 relay; Mysteel carries a headline on the same release). The September release is on the NBS site (NBS, 8-Oct-26, High for the September release only).
-- September retail sales were +1.1% y/y and industrial output +5.5% (Seoul Economic Daily, Outlook India, SBS, 19-Oct-26, Medium).
-- FAI was -7.2% January–September and CPI about +0.8% (press summaries of NBS data via FreePressJournal, 19-Oct-26, Medium: wording on CPI is loose).
-- The IMF projects 4.5% for 2026 and 4.0% for 2027, citing energy prices linked to the Iran war and weak domestic demand (IMF WEO via The Star, 14-Oct-26, Medium).
-- Policy support is described as incremental. The Politburo made domestic demand the top 2026 priority with a measured approach (Business Standard and Caixin, 8-Dec-25, Medium, dated). The 15th Five-Year Plan ranks property last among eight 2026 priorities (Caixin, 16-Mar-26, Medium, dated). No fresh stimulus announcement was found.
+### Growth and policy
+- November retail sales were +0.5% y/y and industrial output +4.6%; January–November FAI was -8.9%; urban unemployment was 5.1% (NBS, 15-Dec-26, High).
+- Retail and output missed consensus of +0.7% and +5.0% (search coverage of the NBS release, Dec-26, Medium).
+- The November manufacturing PMI was 49.4 (October 49.3), new export orders 48.9, non-manufacturing 49.7 and composite 50.0 (NBS, 1-Dec-26, High).
+- 3Q26 GDP was +4.5% y/y and +1.2% q/q; January–September was +4.6% (NBS, 21-Oct-26, High).
+- Industrial profits rose 14.8% y/y in January–November but only 4.9% in November, against 20.1% in October. Auto profits fell 28.5% year to date (China Daily and Khaleej Times, 27-Dec-26, Medium).
+- The IMF projects growth of 4.5% in 2026 and 4.0% in 2027 (WEO via The Star, 14-Oct-26, Medium).
+- The 9–10-Dec-26 Central Economic Work Conference put domestic demand first among 2027 priorities. Deficit and growth targets are not due until March 2027 (secondary coverage, Dec-26, Medium).
+- Standard Chartered expects the official deficit to narrow to 3.8% of GDP from 4.0%; CITIC Securities expects about 4% (TMGM and BigGo coverage, Dec-26, Medium).
+- Loan prime rates were held at 3.00% and 3.50% (FinScans, 21-Dec-26, Medium).
 
-### Trade and competition
-- September exports were US$447.18bn (+36.3% y/y), imports US$313.66bn (+31%) and the surplus US$133.53bn. The January–September surplus was US$938.11bn (GAC via Trading Economics and political.org, 13-Oct-26, Medium).
-- The 2025 surplus was a record of about US$1.19tn (GAC via Asia Pacific Foundation, 2026, Medium).
-- The import jump may be partly price-driven, and no GAC volume index was read. Growth of this size should be checked against GAC directly (Low-Medium).
-- Search results referred to an EU-China arrangement on hybrid-vehicle exports and EU measures on chemicals and machine tools. The dates could not be confirmed and these items are not relied on (Low).
-- The view would change on new tariff or quota action, a sharp reversal of the monthly surplus, or material RMB appreciation.
+### Property
+- January–November property investment was -22.1% y/y, floor area sold -14.6% and sales value -14.7% (NBS, 15-Dec-26, High).
+- November new-home prices fell 0.16% m/m and used-home prices 0.29%, both slightly faster than in October (ING, 15-Dec-26, Medium).
+
+### Trade, prices and currency
+- November exports were US$429.73bn (+30.2% y/y), imports US$312.19bn (+41.8%) and the surplus US$117.54bn. The January–November surplus was US$1.16tn (customs data via press, Dec-26, Medium).
+- Export growth slowed from 35.2% in October (Investing.com, 7-Dec-26, Medium).
+- Part of the import jump reflects price, including chips, and part pulled-forward buying. No volume index was read (press analysis, Dec-26, Low-Medium).
+- PPI was +5.3% y/y and -0.3% m/m. Mining was +22.8% and oil and gas extraction +29.8%, while ferrous ores were -8.4% (NBS, 10-Dec-26, High).
+- CPI was +0.6% and core CPI +0.8% (NBS, 15-Dec-26, High).
+- PPI is a domestic, commodity-led index. It does not show that Chinese export prices have stopped falling (inference, Medium).
+- The offshore RMB was about 6.68 per US dollar on 28-Dec-26, roughly 5% stronger than a year earlier (Business Recorder, Trading Economics, Macrotrends, Medium). Devaluation is not the current EM risk.
+
+### Trade and technology policy
+- The US and China extended the truce to 10-Jul-27. China's commerce ministry confirmed it, with implementing notices to follow (Al Jazeera, 24-Dec-26, High for the extension).
+- China's October 2025 rare-earth controls remain suspended under the extension (Asia Times, 25-Dec-26, Medium).
+- Trump said on 27-Dec-26 that he will not sign the chip export bill and will let it become law without signature (CNBC, 27-Dec-26, Medium). This supersedes earlier reports that he would sign.
+- China has threatened "resolute countermeasures". Reuters reported that options include a full rare-earth export ban; no decision is reported (TNW and Asia Times, 24–25-Dec-26, Medium).
+- The EU imposed a provisional hybrid-car safeguard from 1-Dec-26 (Agence Europe, Dec-26, Medium).
+- On 9-Dec-26 the Commission proposed a new trade-defence instrument. It is not adopted and member-state support is uncertain (Euronews, 9-Dec-26, Medium).
+- No verified new action by Turkey, Mexico, Brazil or India against Chinese goods was found.
 
 ### Commodity demand
-- Iron ore imports were 109.8mt in September (-5.6% y/y), and January–September was +4.1% (SteelOrbis, Oct-26, Medium). Another source shows 110.54mt, so the level is not fully reconciled but the direction is the same.
-- Copper cathode imports were 254.6kt in September (-23.84% y/y) and 2.1383mt January–September (-16.34% y/y). Cathode exports were up 81% and anode imports up 58%, which suggests a shift in the form of copper imports (SMM, Oct-26, Medium).
-- Other press shows total copper imports of 722,450t in September against 668,486t in August (Low-Medium). The series definition and the y/y base are unconfirmed, so it cannot be reconciled with the cathode series.
-- Earlier 2026 data are soft: August copper about -10% y/y and crude +6.2% m/m (Trading Economics, 08-Sep-26, Medium). January–May crude imports were -4.8% y/y (GAC via SMM, Medium).
-- Commodity prices were not retrieved, so import value cannot be separated from price.
+- Iron ore imports were 109.8mt in November, -0.67% y/y (customs table via search summary, Dec-26, Medium). January–November was +2.8% (IndexBox, Dec-26, Low-Medium).
+- Unwrought copper and product imports were 503kt in November, +17% y/y (Bloomberg headline data, 8-Dec-26, Low-Medium; article not read).
+- Refined cathode imports were 324.7kt (+19.8% y/y) but -12.4% January–November (SMM, Dec-26, Medium).
+- Copper concentrate imports were 2.246mt in November, -11.1% y/y, and -4.4% January–November (SMM, Dec-26, Medium). The customs table shows -4.4% for ore and concentrate without a clear period, so the monthly figure needs checking.
+- Crude imports were 50.31mt in November, the 2026 high and up about 20% m/m, as refiners rebuilt stocks (Longbridge and Rigzone, 8-Dec-26, Medium).
+- Iron ore was US$88.70/t on 28-Dec-26 (Rio Times citing Trading Economics, Low-Medium). Platts marked US$86.90 on 14-Dec-26, the lowest since November 2022 (FinScans, 16-Dec-26, Medium).
+- Brent was quoted at about US$88–91 on 28-Dec-26, with sources disagreeing (Low). Copper was about US$5.42–5.48/lb (Low).
+- Judgement: iron ore exporters carry more China demand risk than copper or oil exporters (Medium).
 
 ### China as a creditor
-- The poorest 75 countries faced record repayments of about US$22bn to China in 2025 (Lowy Institute, May-25, Medium).
-- Net transfers from developing countries to China turned negative in 2022–23, at about US$3.9bn a year (Boston University GDP Center via Reuters, 2025, Medium). No 2026 update was found.
-- Kenya converted three Chinese dollar loans into renminbi in October 2025. The saving of about US$215m a year in debt service came mainly from longer tenors, grace periods and lower margins, so AidData calls it a restructuring in disguise (Kenyans.co.ke, Nation Africa and AidData, 2025–26, Medium: dates from search summaries).
-- Ethiopia is negotiating conversion of part of its US$5.38bn Chinese debt into yuan, including US$2.6bn of China Exim railway loans. Ethiopia, Mozambique, Zambia, Pakistan and Indonesia were named as possible followers (Africa.com, Kenyans.co.ke and Pakistan Today, Jun–Aug-26, Low-Medium: talks, not agreements). The IMF has warned Kenya and Ethiopia on yuan swaps (People's Daily Digital, 2026, Low).
-- Africa BRI announcements were US$33.5bn in 1H26 (+254% y/y), with Ethiopia (US$14.8bn) and Egypt (US$12.2bn) over 80% of the total (Green Finance & Development Center via Africa.com/Stratfor, 28-Jul-26, Low-Medium). About US$10bn of RMB credit lines were pledged to Latin America at the China-CELAC meeting (ProActivo, 2026, Low-Medium). Neither is a disbursement.
-- Zambia signed deals with Chinese lenders including China Exim in October 2025 (Bloomberg, 13-Oct-25, headline only, Medium). The creditor committee deal covers US$6.3bn over 20 years (Cleary, Atlantic Council, undated, Low-Medium).
-- Inference: China is a net collector from the poorest borrowers. New engagement is investment- and RMB-led, and relief comes as tenor and currency terms rather than principal cuts. Disbursement data would confirm or reverse this.
+
+**Flows**
+- Net transfers from developing countries to China turned negative in 2022–23, at about US$3.9bn a year (Boston University GDP Center via Reuters, 2025, Medium).
+- Lowy reports net flows of -US$34bn in 2024 (Lowy, May-25, Low-Medium: read through a search summary, basis not checked). The series differs from the Boston University measure and the two are not comparable.
+- The poorest 75 countries faced about US$22bn of repayments to China in 2025 (Lowy, May-25, Medium).
+- No 2025–26 actual lending or repayment data were found.
+
+**Ethiopia**
+- A resolution with China on debt treatment was announced in April 2026 (Reuters headline, 3-Apr-26, Medium; body not read).
+- On 11-Dec-26 China cancelled US$39m of interest-free loans. This is under 0.8% of the US$5.38bn owed to China at end-June 2025 (Ecofin, 14-Dec-26, Medium).
+- Ethiopia still has to sign bilateral agreements to implement the official creditor MoU of July 2025, worth more than US$3.5bn of relief (Ecofin, 14-Dec-26, Medium).
+- The Eurobond exchange settled on 18-Dec-26: US$897.54m of 6.15% amortising notes due 15-Jul-29 (Ethiopian Business Review, 23-Dec-26, Medium).
+- Ratings moved to Caa1 positive (Moody's, 16-Dec-26), CCC+ (S&P, 17-Dec-26) and CCC+ (Fitch, 18-Dec-26) (press reports, Medium; agency pages not read).
+
+**Other borrowers**
+- Argentina drew about US$1.8bn from the US$5bn China swap tranche ahead of a US$4.4bn bond payment on 9-Jan-27. A further tranche is expected in June (Reuters via WHTC, 21-Dec-26; El Fondo, Dec-26, Medium).
+- Kenya's RMB conversion with longer tenors saves about US$215m a year (Pulse, 10-Dec-26; AidData, Medium).
+- Angola owed Chinese creditors US$11.8bn in 3Q26 and is discussing RMB borrowing. China's share of public debt fell from 34% in 2020 to 19% in 2025 (Friends of Angola, 7-Dec-26, Low-Medium).
+- No new December 2026 China creditor agreement was found for Ghana, Sri Lanka, Laos or Zambia.
+
+**Judgement**
+- New Chinese money should not be assumed to fill EM financing gaps. Support is selective and relief comes mainly as tenor and currency terms (Medium).
 
 ### China sovereign credit
-- Moody's A1, outlook moved from Negative to Stable on 27-Apr-26. S&P A+ stable, affirmed Aug-26. Fitch A stable (Hellenic Shipping News and iTiger, 2026, Medium: secondary press, agency pages not read).
+- Moody's A1 stable (outlook revised 27-Apr-26), S&P A+ stable (affirmed 28-Aug-26), Fitch A stable (affirmed 15-Jun-26) (secondary reports of agency actions, Medium).
 
 ### Exporter exposure
-- Zambia, Chile, Peru, Indonesia and Angola are most exposed to a slowdown in Chinese bulk and copper demand (inference, Low-Medium). Weak cathode and iron ore volumes and the soft PMI support this, but price confirmation is missing.
-- Manufacturing exporters (Mexico, Turkey, Brazil, Eastern Europe, ASEAN) face the competition channel (inference, Low-Medium).
-- Ethiopia and Egypt are the main recipients of announced Chinese investment (Low-Medium).
+- Iron ore and bulk exporters are most exposed to the property and investment slump; Brazil is the main EM case (inference, Medium).
+- Copper exporters (Chile, Peru, Zambia) face mixed volume signals (inference, Low-Medium).
+- Manufacturers in Mexico, Turkey, Eastern Europe, Brazil and ASEAN face the competition channel (inference, Low-Medium).
 
 ### Data gaps
-- NBS, GAC, PBoC and MoF primary pages were not read in full.
-- 3Q26 q/q GDP, the property series and commodity price levels.
-- Stimulus or property-policy announcements in the last 90 days.
-- 2026 disbursement and repayment data for developing countries.
-- Dated status of trade measures and the US-China truce.
-- October 2026 trade and activity data (due in November).
-- RMB level and PBoC policy rate.
-- Cross-check against `knowledge/themes/macro-monitor.md` was not done.
-- A sovereign model for China was not built. It would come from NBS, GAC, PBoC, MoF and IMF sources.
+- No primary customs or PBoC page was read; the customs site failed to load.
+- The official Economic Work Conference readout was not read.
+- No China export or import volume and price indices, or RMB REER.
+- No verified China share of exports by EM country.
+- No IMF mainland China statement newer than the Article IV concluded in February 2026 was found.
+- No China sovereign model or `macro-monitor.md` cross-check was done.
 
 ## Where the models disagreed
-There was one position and no rebuttals, so no disputes arose. Two reconciliation gaps (iron ore 109.8mt vs 110.54mt, and cathode vs total copper imports) are recorded in the analysis and not resolved. The position also flagged that the +36% export growth looks unusually large, which is carried as open item 8.
+There was one position and no rebuttals. The judge changed it on these points:
+1. **Factory-gate prices:** the position said China no longer exports deflation in aggregate. Not adopted, as PPI is not an export price index (evidence hierarchy).
+2. **Creditor data vintage:** the position said flow data run only to 2023. Lowy's 2024 figure is added at Low-Medium confidence (more recent source).
+3. **Ethiopia–China:** the position had an April agreement with no terms. The 11-Dec-26 accord and the pending implementation are added (more recent, more specific source).
+4. **Commodity year-on-year price changes:** the position's iron ore -17% and copper -5.9% are not carried, as the cited pages did not reliably support them.
+5. **Latin American export shares:** not carried, as the only source describes itself as AI-produced (tier 4).
 
 ## Management questions
-1. For any Chinese-exposed issuer, what share of revenue is Chinese offtake, and is it contracted or spot?
-2. For issuers or sovereigns with Chinese policy-bank debt, are rollover, yuan-conversion or maturity-extension talks open, and on what terms?
-3. For EM manufacturers, how much of the margin pressure comes from Chinese export pricing, and is there any trade-remedy filing?
+1. For China-exposed issuers, what share of revenue is Chinese offtake, is it contracted or spot, and what volume and price assumption underpins 2027 guidance?
+2. For issuers or sovereigns with Chinese policy-bank or swap-line debt, are rollover, RMB conversion or extension talks open, and on what terms?
+3. For EM manufacturers, how much margin pressure comes from Chinese pricing or volume, and is a trade-remedy filing planned?
+4. For issuers reliant on rare earths or related inputs, how much inventory cover and non-China supply do they have?
 
 ## Knowledge base updates
-- [Growth] China October 2026 official manufacturing PMI 49.3, against 50.1 in September and 50.0 consensus; lowest since July (NBS via Trading Economics, 31-Oct-26)
-- [Growth] China September 2026 official manufacturing PMI 50.1, new export orders 50.0 (NBS, 8-Oct-26)
-- [External] China 2025 trade surplus about US$1.19tn, a record (GAC via Asia Pacific Foundation, 2026)
-- [Market] Kenya converted three China Exim dollar loans into renminbi in October 2025; annual debt service saving about US$215m (Kenyans.co.ke, Oct-25)
-- [Market] Ethiopia is negotiating conversion of part of its US$5.38bn Chinese debt into yuan, including US$2.6bn of China Exim railway loans; no agreement reported (Africa.com and Kenyans.co.ke, 2026)
-- [Calendar] 07-Nov-26: China October trade data (GAC, approximate date, unverified against the GAC calendar)
+- [Growth] China November 2026 retail sales +0.5% y/y, industrial output +4.6%, January–November FAI -8.9%, urban unemployment 5.1% (NBS, 15-Dec-26)
+- [Growth] China January–November 2026 property investment -22.1% y/y, floor area sold -14.6%, sales value -14.7% (NBS, 15-Dec-26)
+- [Growth] China 3Q26 GDP +1.2% q/q and +4.5% y/y; 2Q26 +0.9% q/q (NBS, 21-Oct-26)
+- [Growth] China November 2026 manufacturing PMI 49.4, new export orders 48.9, non-manufacturing 49.7 (NBS, 1-Dec-26)
+- [Monetary] China November 2026 PPI +5.3% y/y and -0.3% m/m (NBS, 10-Dec-26); CPI +0.6%, core +0.8% (NBS, 15-Dec-26)
+- [External] China November 2026 exports US$429.73bn (+30.2% y/y), imports US$312.19bn (+41.8%), surplus US$117.54bn; January–November surplus US$1.16tn (customs data via press, Dec-26)
+- [External] China November 2026 crude imports 50.31mt, iron ore 109.8mt (press reports of customs data, Dec-26)
+- [Politics] US–China trade truce extended to 10-Jul-27 (Al Jazeera, 24-Dec-26)
+- [Restructuring] China and Ethiopia signed on 11-Dec-26 a cancellation of US$39m of interest-free loans; China's claims were US$5.38bn at end-June 2025 (Ecofin, 14-Dec-26)
+- [Restructuring] Ethiopia settled its Eurobond exchange on 18-Dec-26: US$897.54m of 6.15% notes due 15-Jul-29 (Ethiopian Business Review, 23-Dec-26)
+- [Market] Argentina drew about US$1.8bn from its China swap line in December 2026 (Reuters via WHTC, 21-Dec-26)
+- [Calendar] 09-Jan-27: Argentina US$4.4bn bond payment (El Fondo, Dec-26)
+- [Calendar] 10-Jul-27: US–China trade truce expiry (Al Jazeera, 24-Dec-26)
 
 ## Sources
-- Trading Economics, China manufacturing PMI October 2026 (https://tradingeconomics.com/china/business-confidence/news/596971), 31-Oct-26 — tier 3 relay of NBS data
-- Mysteel, NBS October manufacturing PMI headline (https://www.mysteel.net/news/5102735-nbs-chinas-oct-manufacturing-pmi-slips-to-49), search snippet only, Oct-26 — tier 3
-- NBS, Purchasing Managers' Index for September 2026 (https://www.stats.gov.cn/english/PressRelease/202610/t20261008_1965466.html), 8-Oct-26 — tier 2
-- Mysteel, NBS China Jan–Sept GDP +4.6% y/y, Q3 +4.5% (https://www.mysteel.net/news/5144962-nbs-chinas-jan-sept-gdp-rises-46-yoy-q3-growth-accelerates-to-45), 19-Oct-26 — tier 2 data, vendor relay
-- FreePressJournal, China GDP growth beats estimates (https://www.freepressjournal.in/business/china-gdp-growth-beats-estimates-at-45-in-jul-sep-quarter), 19-Oct-26 — tier 3
-- Seoul Economic Daily (https://en.sedaily.com/international/2026/10/19/chinas-third-quarter-gdp-grows-45-percent-beating-forecasts), Outlook India, SBS, 19-Oct-26 — tier 3
-- SMM, China September 2026 copper cathode imports (https://news.metal.com/newscontent/104171237-chinas-september-2026-copper-cathode-imports-rebound-net-imports-up-2938-mom-smm-analysis), Oct-26 — tier 2 data, vendor relay
-- SMM, NBS 2026 H1 GDP (https://news.metal.com/en/newscontent/104023431-nbs-2026-h1-gdp-up-47-yoy), 24-Jul-26 — tier 2 data, vendor relay
-- IMF WEO China forecast via The Star (https://www.thestar.com.my/business/business-news/2026/10/14/imf-lowers-beijings-2026-growth-forecast), 14-Oct-26 — tier 2 via tier 3 relay
-- political.org (https://political.org/2026/10/13/chinas-september-exports-rise-36-3-and-imports-31-year-over-year-beating-expectations/), 13-Oct-26 — tier 3
-- Trading Economics, China balance of trade (https://tradingeconomics.com/china/balance-of-trade/news/591695), Oct-26 — tier 3
-- Trading Economics, China imports y/y (https://tradingeconomics.com/china/imports-yoy/news/581817), 08-Sep-26 — tier 3
-- SteelOrbis, China iron ore imports January–September 2026 (https://www.steelorbis.com/steel-news/latest-news/chinas-iron-ore-imports-increase-by-41-percent-in-january-september-2026-1483753.htm), Oct-26 — tier 3
-- GAC first-five-month data via SMM (https://news.metal.com/newscontent/103945784-general-administration-of-customs-in-the-first-five-months-copper-semis-imports-fell-7-rare-earth-imports-fell-28-and-al), 2026 — tier 2 data, vendor relay
-- Asia Pacific Foundation, China 2025 trade surplus (https://www.asiapacific.ca/fr/node/59394), 2026 — tier 3
-- Caixin, 15th Five-Year Plan and property (https://www.caixinglobal.com/2026-03-16/chinas-new-five-year-plan-maps-overhaul-of-property-sector-102423424.html), 16-Mar-26 — tier 3
-- Business Standard and Caixin on the Politburo meeting, 8-Dec-25 — tier 3
-- Kenyans.co.ke, more nations consider repaying Chinese loans in yuan (https://www.kenyans.co.ke/news/124576-more-nations-consider-repaying-chinese-loans-yuan-after-kenya-deal), 2026 — tier 3
-- AidData, Kenya's switch to RMB debt was a restructuring in disguise (https://www.aiddata.org/blog/kenyas-switch-to-chinese-rmb-denominated-debt-was-a-restructuring-in-disguise), 2025–26 — tier 2/3, snippet only
-- Africa.com, Ethiopia exploring yuan debt swap with China (https://africa.com/ethiopia-exploring-yuan-debt-swap-with-china/), 2026 — tier 3
-- Pakistan Today (https://profit.pakistantoday.com.pk/2026/06/25/pakistan-among-countries-that-may-seek-yuan-conversion-for-chinese-loans-report), 25-Jun-26 — tier 3
-- Bloomberg, Zambia signs deals with Chinese lenders (https://www.bloomberg.com/news/articles/2025-10-13/zambia-signs-deals-with-chinese-lenders-to-revamp-some-loans), 13-Oct-25 — tier 3, headline only
-- Green Finance & Development Center via Africa.com/Stratfor (https://worldview.ranenetwork.com/content/situational-report/2026-07-28/africa-chinese-investments-in-africa-more-than-triple-in-first-half-of-2026-report-finds), 28-Jul-26 — tier 3
-- Hellenic Shipping News (https://www.hellenicshippingnews.com/?p=1137406) and iTiger (https://www.itiger.com/news/1119605214), rating summaries, 2026 — tier 3
-- ProActivo, China-CELAC credit lines, 2026 — tier 3
-- Lowy Institute via Al Jazeera (https://www.aljazeera.com/news/2025/5/28/tidal-wave-how-75-nations-face-chinese-debt-crisis-in-2025), 28-May-25 — tier 3
-- Boston University Global Development Policy Center via Reuters/TradingView, 2025 — tier 3
-- Cleary, Atlantic Council, GlobalCapital extracts on the Zambia creditor deal, undated — tier 3
-- Previous truth document, run 2026-10-27_1000 — tier 2/4
+Tier 2 (primary):
+- [NBS November activity](https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html), 15-Dec-26
+- [NBS November PPI](https://www.stats.gov.cn/english/PressRelease/202612/t20261210_1966055.html), 10-Dec-26
+- [NBS November PMI](https://www.stats.gov.cn/english/PressRelease/202612/t20261201_1965979.html), 1-Dec-26
+- [NBS 3Q26 GDP](https://www.stats.gov.cn/english/PressRelease/202610/t20261021_1965671.html), 21-Oct-26
+
+Tier 2 data through secondary relay:
+- [China Daily, industrial profits](https://global.chinadaily.com.cn/a/202612/27/WS6b3088a7e4b03ebf851a4961.html), 27-Dec-26
+- [The Star, IMF WEO](https://www.thestar.com.my/business/business-news/2026/10/14/imf-lowers-beijings-2026-growth-forecast), 14-Oct-26
+- [IMF 2025 Article IV](https://www.imf.org/en/publications/cr/issues/2026/02/17/peoples-republic-of-china-2025-article-iv-consultation-press-release-staff-report-and-574028), 17-Feb-26 (search summary)
+- [SMM, copper cathode](https://news.metal.com/newscontent/VXFGIRWBQUJJOO4BA3UW2LXV2DLI7HO75UQSNJA-smm-copper-chinas-november-2026-copper-cathode-imports-hit-a-yearly-high-q4-imports-expected-to-rebound-sharply), Dec-26
+- [SMM, copper concentrate](https://news.metal.com/newscontent/JZTC7LI5B4CPNQ457PUTYOY3XV2HJ36FBQ7WX7Y-smm-imported-copper-concentrate-chinas-copper-concentrate-imports-reached-2246-million-mt-in-november-up-365-mom), Dec-26
+- [China customs table](http://english.customs.gov.cn/Statics/70ddf460-f99d-41f7-984d-762a52d46581.html), Dec-26 (search summary only; page did not load)
+
+Tier 3 (press and research):
+- [Khaleej Times, profits](https://www.khaleejtimes.com/business/chinas-industrial-profit-growth-slows-to-3-month-low-in-november-as-demand-stays-weak), 27-Dec-26
+- [ING, November data](https://think.ing.com/articles/china-november-data), 15-Dec-26
+- [TMGM, Standard Chartered view](https://www.tmgm.com/en-eu/analysis/market-news/article/china-fiscal-effectiveness-takes-centre-stage-for-2027-standard-chartered-202612111635), 11-Dec-26
+- [BigGo, Work Conference fiscal tone](https://finance.biggo.com/news/6842e693-2dd1-4aab-b66f-81eefa313941), Dec-26
+- [FinScans, loan prime rates](https://finscans.com/news/2026/12/21/pboc-holds-loan-prime-rates-steady-at-300-and-350-in-2), 21-Dec-26
+- [Investing.com, November trade](https://www.investing.com/news/economic-indicators/china-trade-surplus-widens-as-imports-beat-forecasts-exports-growth-cools-5072385), 7-Dec-26
+- [Al Jazeera, truce](https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says), 24-Dec-26
+- [TNW, truce and chip bill](https://thenextweb.com/news/us-china-trade-truce-july-2027-chip-bill), 24-Dec-26
+- [Asia Times, rare earths](https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/), 25-Dec-26
+- [CNBC, chip bill](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html), 27-Dec-26
+- [Agence Europe, hybrid safeguard](https://agenceurope.eu/en/bulletin/article/13989/6/eu-officially-imposes-safeguard-measures-on-hybrid-vehicle-imports), Dec-26
+- [Euronews, EU package](https://www.euronews.com/2026/12/09/europe-is-arming-itself-for-a-trade-fight-with-china-will-it-pull-the-trigger), 9-Dec-26
+- [IndexBox, iron ore](https://www.indexbox.io/blog/chinas-november-iron-ore-imports-rise-392-to-1098-million-tons/), Dec-26
+- [Bloomberg, copper imports](https://www.bloomberg.com/news/articles/2026-12-08/china-copper-imports-jumped-in-november-as-arbitrage-window-open), 8-Dec-26 (headline data only)
+- [Longbridge, crude and copper](https://longbridge.com/en/news/308039656), Dec-26
+- [Rigzone, crude stocks](https://www.rigzone.com/news/wire/china_rebuilds_oil_stocks-08-dec-2026-185264-article/), 8-Dec-26
+- [Rio Times, iron ore](https://www.riotimesonline.com/iron-ore-markets-latam-monday-december-28-2026/), 28-Dec-26 (AI-generated wrap; price only)
+- [FinScans, iron ore low](https://finscans.com/news/2026/12/16/iron-ore-hits-4-year-low-of-8690-as-2027-surplus-forecasts), 16-Dec-26
+- [HDFC Sky, Brent](https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push), 28-Dec-26
+- [Trading Economics, copper](https://tradingeconomics.com/commodity/copper), 29-Dec-26
+- [Business Recorder, yuan](https://www.brecorder.com/news/40455748/chinas-yuan-dips-against-dollar), Dec-26
+- [Trading Economics, yuan](https://tradingeconomics.com/china/currency), Dec-26
+- [Macrotrends, USD/CNY history](https://www.macrotrends.net/2575/us-dollar-yuan-exchange-rate-historical-chart), Dec-26
+- [Reuters via Investing.com, net transfers](https://www.investing.com/news/stock-market-news/developing-nations-rack-up-39-billion-in-net-debt-payments-to-china-a-year-study-finds-4282420), 2025
+- [Lowy Institute, peak repayment](https://lowy-institute.github.io/publications/2025/DUKE-peak-repayment-china-global-lending.pdf), May-25 (search summary)
+- [Al Jazeera, Lowy repayments](https://www.aljazeera.com/news/2025/5/28/tidal-wave-how-75-nations-face-chinese-debt-crisis-in-2025), 28-May-25
+- [Reuters via TradingView, Ethiopia–China](https://www.tradingview.com/news/reuters.com,2026:newsml_S8N3WG022:0-ethiopia-says-reaches-resolution-with-china-on-debt-treatment/), Apr-26 (headline only)
+- [Ecofin, Ethiopia–China accord](https://www.ecofinagency.com/news-finances/1412-61811-ethiopia-wins-token-debt-relief-from-china-as-restructuring-drags-on), 14-Dec-26
+- [Ethiopian Business Review, exchange](https://ethiopianbusinessreview.net/ethiopia-completes-1-billion-eurobond-exchange-issues-897-5-million-in-new-notes/), 23-Dec-26
+- [allAfrica, Moody's action](https://allafrica.com/stories/202612170333.html), 17-Dec-26
+- [Capital Ethiopia, Fitch action](https://capitalethiopia.com/2026/12/19/ethiopia-exits-default-as-fitch-upgrades-rating-to-ccc-completing-big-three-sweep/), 19-Dec-26
+- [WHTC/Reuters, Argentina swap](https://whtc.com/2026/12/21/argentina-receives-1-8-billion-from-china-swap-minister-says/), 21-Dec-26
+- [El Fondo, Argentina swap](https://www.el-fondo.com/en/news/bcra-activates-179b-china-swap-ahead-of-debt-payment), Dec-26
+- [Pulse, Kenya conversion](https://www.pulse.co.ke/story/no-debt-trap-the-sgr-move-saving-kenya-sh279-billion-annually-on-chinese-loans-2026121003565421835), 10-Dec-26
+- [AidData, Kenya conversion note](https://docs.aiddata.org/ad4/pdfs/Kenya_Debt_Conversion_Policy_Note.pdf), 2026
+- [Friends of Angola](https://friendsofangola.org/chinas-development-diplomacy-and-angolas-2027-election/), 7-Dec-26
+- [FXEmpire, China ratings](https://www.fxempire.com/credit-ratings/china), 2026
+- [Reuters via TradingView, S&P](https://www.tradingview.com/news/reuters.com,2026:newsml_FWN44O1Q3:0-s-p-affirms-china-at-a-says-outlook-stable/), 28-Aug-26
+- [Investing.com, Fitch](https://www.investing.com/news/economy-news/chinas-sovereign-rating-affirmed-at-a-by-fitch-ratings-93CH-4741626), 15-Jun-26

@@ -1,5 +1,14 @@
 [
   {
+    "topic": "China and EM: growth, commodity demand and China as a creditor",
+    "slug": "china-and-em-growth-commodity-demand-and-china-as-a-creditor",
+    "updated": "29-Dec-26",
+    "status": "Draft",
+    "open_items": 8,
+    "run": "2026-12-29_0800_china-and-em-growth-commodity-demand-and-china-as-a-creditor",
+    "path": "reports/china-and-em-growth-commodity-demand-and-china-as-a-creditor.md"
+  },
+  {
     "topic": "Metinvest Barclays report and model",
     "slug": "metinvest-barclays-report-and-model",
     "updated": "29-Dec-26",
@@ -547,15 +556,6 @@
     "open_items": 12,
     "run": "2026-11-05_1000_turkey-sovereign-credit",
     "path": "reports/turkey-sovereign-credit.md"
-  },
-  {
-    "topic": "China and EM: growth, commodity demand and China as a creditor",
-    "slug": "china-and-em-growth-commodity-demand-and-china-as-a-creditor",
-    "updated": "04-Nov-26",
-    "status": "Draft",
-    "open_items": 13,
-    "run": "2026-11-04_1200_china-and-em-growth-commodity-demand-and-china-as-a-creditor",
-    "path": "reports/china-and-em-growth-commodity-demand-and-china-as-a-creditor.md"
   },
   {
     "topic": "Nigeria sovereign credit",
