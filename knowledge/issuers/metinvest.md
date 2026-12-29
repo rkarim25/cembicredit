@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/metinvest.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 28-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 29-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - METINV 7.65% 2027 ($322-332m): price 93.27, YTM 14.98%, spread 1022bp (as of 2026-12-28).
 - Rating as recorded: CCC+ (S&P) / CCC- (Fitch).
@@ -31,6 +31,7 @@ _USD m unless the record says otherwise; audited years only._
 - Ratings recorded via Barclays, unverified: Moody's Caa3 Stable (Aug-26), S&P CCC+ Negative, Fitch CCC- (Barclays, Oct-26) [03-Nov-26]
 - Ratings on the issuer's investor page: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26), Fitch CCC (Jun-26); the H1 26 presentation shows Fitch CCC-, affirmed and off Rating Watch Negative (Metinvest IR, read 24-Dec-26; H1 26 presentation, 14-Sep-26) [24-Dec-26]
 - Shareholders: SCM Group 71.24%, Smart Holding 23.76% (Interfax-Ukraine, 06-Nov-26) [24-Dec-26]
+- Ratings: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26) per the issuer investor page; Fitch CCC- per the H1 26 presentation against CCC on the investor page (Metinvest, read 29-Dec-26) [29-Dec-26]
 
 ## 1. Business and jurisdiction
 - Zaporizhstal halted from 11-Aug-26 after strikes on 11-Aug, 27-Aug and 12-Sep; force majeure to be declared on part of the contracts (Kurs.com.ua, Sep-26) [09-Oct-26]
@@ -47,6 +48,8 @@ _USD m unless the record says otherwise; audited years only._
 - Zaporizhstal had not resumed normal operations since Aug-26; 26 ballistic missiles fired at the plant from August to 09-Dec-26 (Metinvest, 09-Dec-26) [24-Dec-26]
 - Southern Iron Ore JV suspended operations after Black Sea shipping disruption (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
 - EU steel quotas for Ukraine cut by 59% against a 46% average cut (EU Perspectives, 22-Dec-26) [24-Dec-26]
+- CEO: both remaining steel mills close to idle, two of four iron ore mines idle and the other two at 40–45% of capacity (SteelOrbis relaying FT, 08-Dec-26) [29-Dec-26]
+- United Coal issued closure notices on 15-Dec-26 for all mines and offices, 309 jobs (Skillings, 21-Dec-26) [29-Dec-26]
 ## 2. Financials and liquidity
 - End-June 26: gross debt $1,057mn, cash $191mn, net debt $866mn, 1.2x LTM EBITDA ex-JVs (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
 - H1 26: revenue $3,657mn, EBITDA ex-JVs $300mn, net loss $202mn (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
@@ -66,6 +69,8 @@ _USD m unless the record says otherwise; audited years only._
 - H1 26 segment EBITDA: mining $119mn (down 30%), metallurgy $249mn (up 17%) (GMK Center, 14-Sep-26) [03-Nov-26]
 - H1 26 adjusted EBITDA, including share of JV EBITDA, was $311mn (H1 25 $339mn); net debt $866mn was 1.2x LTM on that basis (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
 - Cash and equivalents excluding held-for-sale operations: $376mn at 31-Dec-25, $191mn at 30-Jun-26 (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- H1 26: revenue $3,657mn, adjusted EBITDA including JVs $311mn, capex $103mn, interest paid $67mn, working capital inflow $62mn (Metinvest H1 26 presentation, 14-Sep-26) [29-Dec-26]
+- Net debt of $866mn at 30-Jun-26 was 1.2x LTM adjusted EBITDA including JV EBITDA; total debt $1,057mn, cash $191mn (Metinvest H1 26 presentation, 14-Sep-26) [29-Dec-26]
 ## 3. Capital structure and documentation
 - 2027 notes: $332.354mn outstanding, due 01-Oct-27, coupon 7.650% paid 1-Mar and 1-Sep per the issuer page (Metinvest IR, 09-Oct-26) [09-Oct-26]
 - The 2029 notes are $500mn; coupon unconfirmed (H1 26 summary, 14-Sep-26) [09-Oct-26]
@@ -96,6 +101,10 @@ _USD m unless the record says otherwise; audited years only._
 - Extension talks with an ad hoc group holding more than 50% of 2026 and 2027 notes and more than 35% of 2029 notes ended without agreement (Interfax-Ukraine, 03-Feb-26) [24-Dec-26]
 - Bondholder identification process begun in Nov-26 (Debtwire via ION Analytics, 09-Dec-26) [24-Dec-26]
 - The 2029 coupon due 17-Nov-26 was paid on time (Forbes.ua, 17-Nov-26) [24-Dec-26]
+- Scheduled principal at 30-Jun-26: $52mn in 2026, $356mn in 2027, $12mn in 2028, $531mn in 2029 and later, excluding trade finance rollovers and IFRS 16 leases (Metinvest H1 26 presentation, 14-Sep-26) [29-Dec-26]
+- EUR20mn seven-year loan signed with the Black Sea Trade and Development Bank in Jul-26 (Metinvest H1 26 presentation, 14-Sep-26) [29-Dec-26]
+- Extension talks ended without agreement; the ad hoc group held more than 50% of the 2026 and 2027 notes and more than 35% of the 2029 notes (Interfax-Ukraine, 03-Feb-26) [29-Dec-26]
+- Bondholder identification began in Nov-26; no transaction announced in the article (Debtwire, 09-Dec-26) [29-Dec-26]
 ## 4. Ownership, governance, sovereign links
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
@@ -118,6 +127,8 @@ _(levels from Reza via [BBG]; never from memory)_
 - 01-Mar-27: coupon on 2027 notes (Metinvest IR, read 24-Dec-26) [24-Dec-26]
 - 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 24-Dec-26) [24-Dec-26]
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) [24-Dec-26]
+- 01-Mar-27: coupon on the 7.650% 2027 notes (Metinvest IR, read 29-Dec-26) [29-Dec-26]
+- 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 29-Dec-26) [29-Dec-26]
 ## 7. Questions for management
 - Does the company utilize any supply chain financing, reverse factoring, or vendor financing programs with banks, and are these liabilities classified under trade payables or financial debt?
 - What is the current undrawn committed revolving credit facility (RCF) capacity, when does it expire, and what are the specific financial covenant thresholds (e.g. Net Debt/EBITDA, Interest Coverage) with current headroom?
@@ -126,6 +137,8 @@ _(levels from Reza via [BBG]; never from memory)_
 - The shareholder is providing funding to support the business; amount not disclosed (Metinvest, 17-Dec-26) [24-Dec-26]
 - CEO expects an operating loss in H2 26 and repairs restoring about 40% of capacity, as relayed from the FT (SteelOrbis, 08-Dec-26) [24-Dec-26]
 - United Coal sale in its final stage (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
+- CEO expects further production cuts and an operating loss in H2 26 (SteelOrbis relaying FT, 08-Dec-26) [29-Dec-26]
+- The company states its shareholder is providing funding to support the business; no amount disclosed (Metinvest, 17-Dec-26) [29-Dec-26]
 ## Data sources
 - Issuer filings and investor relations site; exchange (RNS, Oslo Bors NewsWeb, SEC EDGAR, Euronext Dublin, local exchange).
 - Cognitive Credit when covered; the parsed archive is `database/cognitive_credit_models/metinvest_cognitive_credit.json` if present.
@@ -238,3 +251,18 @@ _(levels from Reza via [BBG]; never from memory)_
 - [Calendar] 01-Mar-27: coupon on 2027 notes (Metinvest IR, read 24-Dec-26)
 - [Calendar] 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 24-Dec-26)
 - [Calendar] 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26)
+
+### 29-Dec-26 (run 2026-12-29_0502_metinvest-barclays-report-and-model)
+- [Financials] H1 26: revenue $3,657mn, adjusted EBITDA including JVs $311mn, capex $103mn, interest paid $67mn, working capital inflow $62mn (Metinvest H1 26 presentation, 14-Sep-26)
+- [Financials] Net debt of $866mn at 30-Jun-26 was 1.2x LTM adjusted EBITDA including JV EBITDA; total debt $1,057mn, cash $191mn (Metinvest H1 26 presentation, 14-Sep-26)
+- [Capital] Scheduled principal at 30-Jun-26: $52mn in 2026, $356mn in 2027, $12mn in 2028, $531mn in 2029 and later, excluding trade finance rollovers and IFRS 16 leases (Metinvest H1 26 presentation, 14-Sep-26)
+- [Capital] EUR20mn seven-year loan signed with the Black Sea Trade and Development Bank in Jul-26 (Metinvest H1 26 presentation, 14-Sep-26)
+- [Capital] Extension talks ended without agreement; the ad hoc group held more than 50% of the 2026 and 2027 notes and more than 35% of the 2029 notes (Interfax-Ukraine, 03-Feb-26)
+- [Capital] Bondholder identification began in Nov-26; no transaction announced in the article (Debtwire, 09-Dec-26)
+- [Business] CEO: both remaining steel mills close to idle, two of four iron ore mines idle and the other two at 40–45% of capacity (SteelOrbis relaying FT, 08-Dec-26)
+- [Business] United Coal issued closure notices on 15-Dec-26 for all mines and offices, 309 jobs (Skillings, 21-Dec-26)
+- [Management] CEO expects further production cuts and an operating loss in H2 26 (SteelOrbis relaying FT, 08-Dec-26)
+- [Management] The company states its shareholder is providing funding to support the business; no amount disclosed (Metinvest, 17-Dec-26)
+- [Snapshot] Ratings: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26) per the issuer investor page; Fitch CCC- per the H1 26 presentation against CCC on the investor page (Metinvest, read 29-Dec-26)
+- [Calendar] 01-Mar-27: coupon on the 7.650% 2027 notes (Metinvest IR, read 29-Dec-26)
+- [Calendar] 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 29-Dec-26)

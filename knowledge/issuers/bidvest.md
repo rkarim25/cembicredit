@@ -4,13 +4,13 @@ _Page created 29-Nov-26 from `database/issuers/bidvest.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 28-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 29-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Stable (Fitch) / Ba2 Positive (Moody's).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 126610.0 | 13900.0 |  | 30580.0 | 2.2 | 5.5 |
+| 2025A | 126605.4 | 15109.8 | 6630.3 | 32894.2 | 2.2 | 5.5 |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=bidvest) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/bidvest.json)

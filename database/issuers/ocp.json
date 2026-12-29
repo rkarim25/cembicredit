@@ -1363,6 +1363,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+)",
+      "price": 99.5,
+      "ytm": 6.45,
+      "spread_bp": 155,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {

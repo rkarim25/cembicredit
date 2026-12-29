@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1396,6 +1396,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1526,7 +1539,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
       }
     ],
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-29",
     "management_questions": [
       {
         "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables \u20ac281m Nov-2027 green bond.",
@@ -1547,6 +1560,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "dtek-20261229",
+      "date": "29-Dec-26",
+      "title": "Late-Dec Winter Grid Strikes & 28-Dec Supreme Court Energy Billing Ruling",
+      "source": "Ukrainska Pravda / Sud.ua (28-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Managed emergency winter blackouts in Dnipropetrovsk/Dnipro following late-Dec grid strikes; 28-Dec Supreme Court ruling addressed Donetsk enterprise billing disputes."
+    },
     {
       "id": "dtek-20261228",
       "date": "28-Dec-26",

@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
@@ -101,7 +101,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-29",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -126,6 +126,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "29-Dec-26 update: 2 days ahead of 31-Dec-26 early par redemption of remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) via $350m US DFC facility & $280m RBI deposit clearance; announced Jan 1, 2027 IoT business tariff adjustments to offset diesel/power blackout expenses while 5G test base hit 2m nationwide.",
       "23-Dec-26 Tariff Adjustments & 31-Dec Par Call Countdown: Implemented Flexx TOP pricing adjustments for new subscribers (effective 23-Dec-26) to offset diesel/battery grid backup costs ahead of the 31-Dec-26 early par redemption of $273.66m Feb-27 notes via $350m US DFC financing.",
       "19-Dec-26 Par Call & 9M26 Operational Update: 12 days remaining until the 31-Dec-26 par redemption call step-down on the ~$300m 9.625% Feb-27 Eurobond; 9M26 revenue +13% YoY to UAH 22.88bn, OIBDA UAH 11.21bn (49.0%), NPAT +20% to UAH 3.03bn, capex UAH 5.51bn.",
       "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing."
@@ -215,6 +216,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "vodafone-ukraine-20261229",
+      "date": "29-Dec-26",
+      "title": "31-Dec-26 Eurobond Par Redemption Countdown & Jan-27 Tariff Update",
+      "source": "Vodafone Ukraine / Caucasus Business Journal / Mediasat (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Full $273.66m early par call set for 31-Dec-26 via $350m US DFC loan; Jan 1, 2027 IoT tariff uplift offsets generator fuel costs; 5G test users topped 2m."
+    },
     {
       "id": "vfu-20261228",
       "date": "28-Dec-26",
@@ -604,6 +613,19 @@
       "date": "2026-12-28",
       "period_name": "2026-12-28",
       "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

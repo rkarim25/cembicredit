@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "id": "freedom_holding",
+    "name": "Freedom Holding Corp.",
+    "ticker": "FRHC",
+    "country": "Kazakhstan",
+    "region": "CEEMEA",
+    "sector": "Diversified Financials",
+    "type": "corp",
+    "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+    "tier": "B",
+    "benchmark_bond": "Freedom SPC $400m 9.0% Mar-2029 & $270m 9.5% Oct-2028 USD Bonds",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Freedom_Holding_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Freedom_Holding_Credit_Model.xlsx",
+    "last_updated": "2026-12-29",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Built 29-Dec-26 from SEC EDGAR CIK 0000924805 Form 10-K (FY24-FY26, ended 31-Mar-26) & Form 10-Q (H1 FY27, ended 30-Sep-26, filed 16-Nov-26, USD m); quotes await [BBG].",
+    "notion_id": "4451d0ad-68c6-816e-ba8c-c3f9064a4dce"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Freedom Holding Corp. Form 10-K FY2026 (FY2024 Recasted Comparative, ended 31-Mar-24, USD m)",
+      "revenue": 1647.3,
+      "calculated_ebitda": 954.7,
+      "reported_ebitda": 954.7,
+      "ebitda": 954.7,
+      "da": 14.6,
+      "ebit": 940.0,
+      "net_profit": 378.5,
+      "cfo": -1064.4,
+      "capex": 43.8,
+      "cash_interest": 474.7,
+      "tax_expense": 30.3,
+      "fcf": -1108.2,
+      "cash": 545.1,
+      "equity": 1178.7,
+      "observations": {
+        "notes": "FY ended 31-Mar-24 (recasted). Financial conglomerate: pre-tax income $438.9m + interest expense $501.1m + D&A $14.6m = $954.7m pre-interest EBITDA proxy. Cash excludes $462.6m restricted cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Freedom Holding Corp. Form 10-K FY2026 (FY2025 Recasted Comparative, ended 31-Mar-25, USD m)",
+      "revenue": 2004.2,
+      "calculated_ebitda": 657.6,
+      "reported_ebitda": 657.6,
+      "ebitda": 657.6,
+      "da": 17.2,
+      "ebit": 640.5,
+      "net_profit": 76.2,
+      "cfo": 1681.1,
+      "capex": 95.3,
+      "cash_interest": 512.0,
+      "tax_expense": 53.9,
+      "fcf": 1585.8,
+      "cash": 837.3,
+      "equity": 1394.8,
+      "observations": {
+        "notes": "FY ended 31-Mar-25. Pre-tax $104.6m + interest exp $535.9m + D&A $17.2m = $657.6m. Cash excludes $807.5m restricted cash."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Freedom Holding Corp. Form 10-K FY2026 (ended 31-Mar-26, filed 01-Jun-26, USD m)",
+      "revenue": 2191.3,
+      "calculated_ebitda": 749.6,
+      "reported_ebitda": 749.6,
+      "ebitda": 749.6,
+      "da": 34.6,
+      "ebit": 715.0,
+      "net_profit": 153.3,
+      "cfo": 185.2,
+      "capex": 222.1,
+      "cash_interest": 453.0,
+      "tax_expense": 81.3,
+      "fcf": -36.9,
+      "cash": 966.1,
+      "gross_debt": 2286.0,
+      "net_debt": 1319.9,
+      "total_assets": 13155.2,
+      "equity": 1489.3,
+      "observations": {
+        "notes": "FY ended 31-Mar-26. Pre-tax $226.0m + interest exp $489.0m + D&A $34.6m = $749.6m. Gross funding debt $2,286.0m = $1,261.1m debt securities issued + $1,024.9m repo obligations (excl. $7,104.0m customer deposits/liabilities); cash $966.1m (excl. $1,246.3m restricted cash)."
+      }
+    },
+    {
+      "period": "H1_FY27",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Freedom Holding Corp. Form 10-Q Q2 FY2027 (6M ended 30-Sep-26, filed 16-Nov-26, USD m)",
+      "revenue": 1642.6,
+      "calculated_ebitda": 484.4,
+      "reported_ebitda": 484.4,
+      "ebitda": 484.4,
+      "da": 21.6,
+      "ebit": 462.8,
+      "net_profit": 78.2,
+      "cfo": -7.6,
+      "capex": 257.6,
+      "cash_interest": 360.7,
+      "tax_expense": 36.6,
+      "fcf": -265.2,
+      "cash": 1097.8,
+      "gross_debt": 2683.0,
+      "net_debt": 1585.2,
+      "total_assets": 16611.5,
+      "equity": 2015.5,
+      "observations": {
+        "notes": "6M ended 30-Sep-26 (Q2 FY27 rev jumped +81% YoY to $910.1m). Pre-tax ~$77.9m + interest exp $384.9m + D&A $21.6m = $484.4m. Gross funding debt $2,683.0m = $1,403.8m Freedom SPC debt securities + $1,198.6m repo + $80.6m finance lease (excl. $9,007.2m customer liabilities); cash $1,097.8m (excl. $2,064.5m restricted cash) + $5,193.7m investment securities."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Freedom SPC Bonds due March 2029 (9.0% USD)",
+      "instrument_type": "AIX / Senior Unsecured Bond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 400.0,
+      "coupon": "9.000% Quarterly",
+      "maturity": "2029-03-31",
+      "seniority": "Senior Unsecured (Parent Guaranteed)",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "Carrying value $399.95m at 30-Sep-26 (vs $186.50m at 31-Mar-26)."
+    },
+    {
+      "tranche_name": "Freedom SPC Bonds due October 2028 (9.5% USD)",
+      "instrument_type": "AIX / Senior Unsecured Bond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 269.5,
+      "coupon": "9.500% Quarterly",
+      "maturity": "2028-10-31",
+      "seniority": "Senior Unsecured (Parent Guaranteed)",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "Carrying value $269.53m at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Freedom SPC Bonds due December 2028 (12%/10.39% Step-Down USD)",
+      "instrument_type": "AIX / Senior Unsecured Bond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 195.9,
+      "coupon": "10.39% Monthly (yr 3-5)",
+      "maturity": "2028-12-31",
+      "seniority": "Senior Unsecured (Parent Guaranteed)",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "Carrying value $195.89m at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Freedom SPC Bonds due May 2027 (10.0% USD / 8.0% EUR / 9.0% CNY)",
+      "instrument_type": "Multi-Currency AIX Bonds",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 325.8,
+      "coupon": "10.0% USD / 8.0% EUR / 9.0% CNY",
+      "maturity": "2027-05-31",
+      "seniority": "Senior Unsecured (Parent Guaranteed)",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "Combined May-27 tranches: $193.66m USD + $100.04m EUR + $32.07m CNY at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Freedom SPC Bonds due September 2029 (8.5% USD)",
+      "instrument_type": "AIX / Senior Unsecured Bond",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 135.3,
+      "coupon": "8.500% Quarterly",
+      "maturity": "2029-09-30",
+      "seniority": "Senior Unsecured (Parent Guaranteed)",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "Issued Sep-26 ($135.28m carrying value at 30-Sep-26) to replace matured Sep-26 10.5% bonds ($199.3m repaid)."
+    },
+    {
+      "tranche_name": "Freedom SPC Bonds due October 2026 (5.5% USD) & Repo Funding",
+      "instrument_type": "Short-Term Notes & Securities Repo",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1263.7,
+      "coupon": "5.500% / Repo",
+      "maturity": "2026-10-31",
+      "seniority": "Secured Repo / Senior Unsecured",
+      "governing_law": "AIFC / Kazakh",
+      "notes": "$65.19m Oct-26 bond (matured Oct-26) + $1,198.56m securities repurchase agreement obligations at 30-Sep-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 65.2,
+    "2027": 325.8,
+    "2028": 465.4,
+    "2029": 535.2,
+    "2030_plus": 0.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 70.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 70.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "US Chapter 11 (Nevada Parent) / AIFC & Kazakh Bank Resolution",
+    "thesis": "Rapidly scaling Kazakh financial ecosystem ($16.6bn assets, $2.02bn equity, $1.10bn unrestricted cash + $5.19bn investment securities vs $1.40bn Freedom SPC bonds) offset by high structural subordination (Freedom Bank KZ / insurance regulated subs), aggressive asset growth (+26% in 6M), and 2027-2029 retail bond maturity wall ($1.33bn)."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Private placement covenants: Corporate Debt / Equity <= 3.5x; Liquid Assets / Corporate Debt >= 1.1x (late-26 10-Q).",
+    "regulatory_capital": "Freedom Bank KZ & insurance subsidiaries subject to ARDFM Kazakhstan CAR and solvency ratios; Turkey bank acquired in H1 FY27.",
+    "headroom": "Compliant post-$300m private placement equity raise in H1 FY27 lifting shareholders' equity to $2.02bn."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Ecosystem Scaling & Bond Refinancing Ladder (2026-2029)",
+      "management_target": "Maintain >1.1x liquid assets/corporate debt while scaling Freedom Bank KZ, insurance, and Turkish banking",
+      "current_runrate": "H1 FY27 rev $1,642.6m (+60% YoY), assets $16.61bn, equity $2.02bn; repaid $200m Sep-26 bonds & issued $343m new 2029s",
+      "tracking_status": "On Track"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-29",
+    "verdict": {
+      "stance": "Neutral / High-Coupon Carry with Governance Watch",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Freedom Holding Corp. posted 60% YoY top-line expansion in H1 FY27 ($1.64bn rev, $16.6bn assets) and raised $300m equity lifting shareholders' equity to $2.02bn. While liquid investment securities ($5.19bn) and cash ($1.10bn) provide solid asset cover against $1.40bn of 8.5%-10.4% AIX bonds, rapid credit/insurance/Turkey M&A expansion, $1.20bn repo reliance, and HoldCo structural subordination cap credit upside."
+    },
+    "positives": [
+      "SEC-reporting Nasdaq issuer with audited Form 10-K financials; equity expanded 35% in 6M to $2.02bn via $300m private placement and retained earnings.",
+      "Strong unrestricted cash ($1.10bn) and liquid investment securities ($5.19bn) relative to $1.40bn Freedom SPC bond stack.",
+      "Diversified ecosystem across brokerage, Freedom Bank KZ, insurance ($379m H1 FY27 net insurance rev), and telecom/lifestyle."
+    ],
+    "negatives": [
+      "High funding costs (8.5%-10.4% USD bonds; $360.7m H1 FY27 cash interest paid) and concentrated $1.33bn 2027-2029 retail bond maturity wall.",
+      "Structural subordination: HoldCo/SPC creditors sit behind $9.01bn customer liabilities, $1.20bn secured repos, and $1.08bn insurance reserves.",
+      "Rapid M&A & geographic expansion (including Freedom Bank Turkey acquisition in H1 FY27) elevates operational and regulatory risk."
+    ],
+    "background": {
+      "operational_perimeter": "Kazakhstan-anchored integrated financial services group operating Freedom Broker, Freedom Bank KZ, Freedom Insurance/Life, and Freedom Telecom across Central Asia, Europe, and Turkey.",
+      "ownership_and_parentage": "Nevada-incorporated Nasdaq-listed (FRHC), majority-owned by founder Timur Turlov."
+    },
+    "recent_drivers": [
+      "Q2 FY27 (Sep-26) revenue surged 81% YoY to $910.1m (H1 FY27 $1,642.6m) while assets expanded from $13.16bn to $16.61bn.",
+      "Completed Freedom Bank TR acquisition, repaid $200m Sep-26 bonds, issued $135.3m 8.5% Sep-29 & tap of 9.0% Mar-29 bonds, and raised $300m equity."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-09",
+        "event": "Q3 FY2027 Form 10-Q filing (period ended 31-Dec-26)",
+        "impact": "Medium \u2014 verifies Oct-26 $65.2m bond payoff and Turkish bank integration."
+      },
+      {
+        "date": "2027-05-31",
+        "event": "$325.8m Freedom SPC multi-currency bond maturities (USD/EUR/CNY)",
+        "impact": "High \u2014 tests AIX retail/institutional rollover appetite."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How is the May-2027 $325.8m multi-currency Freedom SPC maturity wall being pre-funded between internal liquidity and new 2030+ issuances?",
+        "relevance": "Key near-term refinancing test.",
+        "conviction_trigger": "Early refinancing below 8.5% coupon compresses funding costs."
+      },
+      {
+        "question": "What are the standalone regulatory capital (CAR/K2) and NPL metrics at Freedom Bank KZ and newly acquired Freedom Bank Turkey?",
+        "relevance": "Determines dividend upstreaming capacity to HoldCo.",
+        "conviction_trigger": "CAR >14% and controlled credit losses."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-09",
+    "period_reporting": "Q3 FY2027 Form 10-Q (ended 31-Dec-26)",
+    "confirmation_status": "Estimated (SEC 10-Q Cycle)",
+    "ir_webcast_url": "https://ir.freedomholdingcorp.com/sec-filings"
+  },
+  "historical_notes": [
+    {
+      "id": "frhc-20261229",
+      "date": "29-Dec-26",
+      "title": "Initial Dossier \u2014 Freedom Holding Corp. (SEC 10-K FY24-26 & 10-Q H1 FY27)",
+      "source": "SEC EDGAR Form 10-K / Form 10-Q (16-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "H1 FY27 rev $1,642.6m, NI $78.2m, assets $16.61bn, equity $2.02bn, unrestricted cash $1.10bn vs $1.40bn Freedom SPC bonds."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 954.7,
+      "fcf": -1108.2,
+      "guidance_status": "On Track"
+    }
+  ]
+}

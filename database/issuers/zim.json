@@ -301,6 +301,19 @@
       "ebitda": 3669.8,
       "fcf": 3538.6,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 3669.8,
+      "fcf": 3538.6,
+      "guidance_status": "On Track"
     }
   ]
 }

@@ -1,5 +1,14 @@
 [
   {
+    "topic": "Metinvest Barclays report and model",
+    "slug": "metinvest-barclays-report-and-model",
+    "updated": "29-Dec-26",
+    "status": "Draft",
+    "open_items": 10,
+    "run": "2026-12-29_0502_metinvest-barclays-report-and-model",
+    "path": "reports/metinvest-barclays-report-and-model.md"
+  },
+  {
     "topic": "Ghana sovereign credit",
     "slug": "ghana-sovereign-credit",
     "updated": "28-Dec-26",
@@ -565,14 +574,5 @@
     "open_items": 11,
     "run": "2026-11-04_1000_south-africa-sovereign-credit",
     "path": "reports/south-africa-sovereign-credit.md"
-  },
-  {
-    "topic": "Metinvest Barclays report and model",
-    "slug": "metinvest-barclays-report-and-model",
-    "updated": "03-Nov-26",
-    "status": "Draft",
-    "open_items": 10,
-    "run": "2026-11-03_1200_metinvest-barclays-report-and-model",
-    "path": "reports/metinvest-barclays-report-and-model.md"
   }
 ]

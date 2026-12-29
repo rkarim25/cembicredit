@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "id": "net4gas",
+    "name": "NET4GAS, s.r.o.",
+    "ticker": "NETGAS",
+    "country": "Czech Republic",
+    "region": "CEEMEA",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+    "tier": "BBB",
+    "benchmark_bond": "CZK 6.90bn 2.745% Jan-2031 (CZ0003529794) & CZK 4.098bn 6M PRIBOR+95bps Jan-2028 (CZ0003529786)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "NET4GAS_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NET4GAS_Credit_Model.xlsx",
+    "last_updated": "2026-12-29",
+    "model_type": "corporate",
+    "financials_currency": "CZK",
+    "provenance": "Built 29-Dec-26 from NET4GAS Group Consolidated Annual Reports FY2024 & FY2025 (Deloitte-audited IFRS-EU, CZK m); quotes await [BBG].",
+    "notion_id": "4451d0ad-68c6-81bd-8fd4-ca5aa08489ba"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2023A",
+      "is_audited": true,
+      "currency": "CZK",
+      "source": "NET4GAS Group Consolidated Annual Report 2024 (2023 Comparative, IFRS-EU, CZK m)",
+      "revenue": 3005.0,
+      "calculated_ebitda": 1972.0,
+      "reported_ebitda": 1972.0,
+      "ebitda": 1972.0,
+      "da": 2543.0,
+      "ebit": -571.0,
+      "net_profit": -1706.0,
+      "cfo": 328.0,
+      "capex": 1030.0,
+      "cash_interest": 2013.0,
+      "tax_expense": 0.0,
+      "fcf": -702.0,
+      "cash": 4453.0,
+      "gross_debt": 34069.0,
+      "net_debt": 29616.0,
+      "total_assets": 61877.0,
+      "equity": 18232.0,
+      "observations": {
+        "notes": "Post-Gazprom arbitration shock trough year (transit collapse). Calculated EBITDA = EBIT (-571) + D&A (2,543) = CZK 1,972m. Gross debt CZK 34,069m = borrowings (33,240 LT + 584 ST) + leases (209 LT + 36 ST); excludes CZK 4,500m short-term deposits in other financial assets. Tax refund CZK 8m."
+      }
+    },
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "CZK",
+      "source": "NET4GAS Group Consolidated Annual Report 2025 (2024 Comparative, IFRS-EU, CZK m)",
+      "revenue": 5133.0,
+      "calculated_ebitda": 4060.0,
+      "reported_ebitda": 4060.0,
+      "ebitda": 4060.0,
+      "da": 2494.0,
+      "ebit": 1566.0,
+      "net_profit": 9.0,
+      "cfo": 3035.0,
+      "capex": 650.0,
+      "cash_interest": 1825.0,
+      "tax_expense": 54.0,
+      "fcf": 2385.0,
+      "cash": 3731.0,
+      "gross_debt": 34058.0,
+      "net_debt": 30327.0,
+      "total_assets": 62124.0,
+      "equity": 18122.0,
+      "observations": {
+        "notes": "Domestic ERO tariff step-up under state ownership (CEPS acquired 100% in Dec-23). Calculated EBITDA = EBIT (1,566) + D&A (2,494) = CZK 4,060m. Cash & deposits totaled CZK 11,320m (CZK 3,731m cash + CZK 7,589m term deposits in other financial assets); borrowings CZK 33,827m + leases CZK 231m = CZK 34,058m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "CZK",
+      "source": "NET4GAS Group Consolidated Annual Report 2025 (IFRS-EU, signed 27-Mar-26, CZK m)",
+      "revenue": 6457.0,
+      "calculated_ebitda": 5542.0,
+      "reported_ebitda": 4682.0,
+      "ebitda": 4682.0,
+      "da": 2443.0,
+      "ebit": 3099.0,
+      "net_profit": 2056.0,
+      "cfo": 4213.0,
+      "capex": 792.0,
+      "cash_interest": 1239.0,
+      "tax_expense": 36.0,
+      "fcf": 3421.0,
+      "cash": 1717.0,
+      "gross_debt": 24026.0,
+      "net_debt": 22309.0,
+      "total_assets": 53752.0,
+      "equity": 20040.0,
+      "observations": {
+        "notes": "International gas transit rebounded to ~13 TWh (vs 2.2 TWh in FY24). Operating profit CZK 3,099m includes CZK 860m net derivative FV gain & -CZK 398m FX; pre-derivative/FX cash EBITDA ~CZK 4,682m (vs EBIT+D&A CZK 5,542m). Slashed borrowings by CZK 9,717m in May/Jul-25 (CZK 7,074m bank loan + CZK 2,643m Bond #5). Cash CZK 1,717m plus CZK 3,300m short-term deposits (CZK 5,017m total liquidity) vs CZK 23,832m borrowings + CZK 194m leases."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "EUR 160m 3.50% Notes due Jul 2026 (XS1090449627 \u2014 Matured 28-Jul-26)",
+      "instrument_type": "EUR Senior Unsecured Eurobond (Irish SE)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 188.0,
+      "coupon": "3.500% Fixed",
+      "maturity": "2026-07-28",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "English / Irish SE Listed",
+      "notes": "FY25 carrying value CZK 3,932m (current). Matured 28-Jul-26; backed by CZK 5.02bn cash/deposits & undrawn CZK 4.0bn 2032 bank line."
+    },
+    {
+      "tranche_name": "EUR 50m 2.80% Private Placement due Jul 2026 (XS1172113638 \u2014 Matured 28-Jul-26)",
+      "instrument_type": "EUR Senior Unsecured Private Placement",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 59.0,
+      "coupon": "2.800% Fixed",
+      "maturity": "2026-07-28",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "English",
+      "notes": "FY25 carrying value CZK 1,226m (current). Matured 28-Jul-26."
+    },
+    {
+      "tranche_name": "CZK 4,098m Floating Rate Notes due Jan 2028 (CZ0003529786)",
+      "instrument_type": "CZK Senior Unsecured Bond (Prague SE)",
+      "currency": "CZK",
+      "amount_outstanding_usd_m": 198.0,
+      "coupon": "6M PRIBOR + 95bps",
+      "maturity": "2028-01-28",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "Czech",
+      "notes": "FY25 carrying value CZK 4,171m (CZK 4,092m LT + CZK 79m accrued)."
+    },
+    {
+      "tranche_name": "CZK 6,900m 2.745% Fixed Notes due Jan 2031 (CZ0003529794)",
+      "instrument_type": "CZK Senior Unsecured Bond (Prague SE)",
+      "currency": "CZK",
+      "amount_outstanding_usd_m": 336.0,
+      "coupon": "2.745% Fixed",
+      "maturity": "2031-01-28",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "Czech",
+      "notes": "FY25 carrying value CZK 7,055m (CZK 6,881m LT + CZK 174m accrued)."
+    },
+    {
+      "tranche_name": "Syndicated Bank Term Loan due Jul 2028 (5-Bank Consortium)",
+      "instrument_type": "Senior Unsecured Bank Term Loan",
+      "currency": "CZK",
+      "amount_outstanding_usd_m": 355.0,
+      "coupon": "Floating PRIBOR + Margin",
+      "maturity": "2028-07-31",
+      "seniority": "Senior Unsecured (Pari Passu)",
+      "governing_law": "Czech",
+      "notes": "FY25 carrying value CZK 7,448m (CZK 7,383m LT + CZK 65m current). Plus undrawn CZK 4,000m refinancing facility committed Apr-25 due Apr-32."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 5476.0,
+    "2027": 0.0,
+    "2028": 11475.0,
+    "2029": 0.0,
+    "2030_plus": 6881.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 100.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 100.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.0,
+    "restructuring_framework": "Czech Insolvency Act / EU Regulated TSO Framework",
+    "thesis": "100% Czech Republic-owned (via \u010cEPS) regulated gas transmission monopoly holding CZK 47.9bn PPE / RAB against CZK 19.0bn net debt (incl. CZK 3.3bn term deposits) after ~30% FY25 deleveraging and transition to pure single revenue-cap RP6 (2026-2030)."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "No quantitative financial maintenance covenants on drawn bank facilities; Fitch BBB+ / Sr Unsecured A- (late-25).",
+    "negative_pledge": "Negative pledge, change-of-control put, and licence-loss redemption across bonds and bank loans.",
+    "liquidity_covenant": "CZK 5,017m cash & term deposits + CZK 4,000m undrawn committed 2032 bank facility as of 31-Dec-25.",
+    "headroom": "Ample headroom; Jul-26 EUR 210m maturities fully pre-funded via cash/deposits and committed CZK 4.0bn 2032 line."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "RP6 (2026-2030) Pure Regulated Domestic Revenue Cap & Deleveraging",
+      "management_target": "Transition to ~CZK 5.7bn avg. allowed domestic revenue under ERO RP6 and reduce debt by ~30%",
+      "current_runrate": "FY25 debt reduced CZK 9.7bn (-30% YoY) to CZK 23.8bn; FCF +CZK 3,421m; Jul-26 EUR 210m covered by liquidity",
+      "tracking_status": "Outperforming"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-29",
+    "verdict": {
+      "stance": "Overweight / Core IG Regulated Utility",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO \u010cEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-2030) single revenue-cap (~CZK 5.7bn/yr) insulates cash flows from transit volatility, supporting Fitch's BBB+ / A- senior unsecured rating."
+    },
+    "positives": [
+      "100% sovereign-linked Czech gas transmission monopoly (wholly owned by state electricity TSO \u010cEPS, a.s. since Dec-23).",
+      "ERO 6th Regulatory Period (2026-2030) shifts 100% to a single domestic revenue-cap (~CZK 5.7bn/yr), eliminating international transit volume risk.",
+      "Aggressive CZK 9.7bn FY25 debt reduction (+CZK 3.42bn FCF) and CZK 9.02bn total liquidity/undrawn 2032 bank line pre-funded Jul-26 EUR 210m maturities.",
+      "Conservative capex profile (CZK 792m in FY25 vs CZK 2.44bn D&A) drives structurally high cash conversion."
+    ],
+    "negatives": [
+      "2028 refinancing wall of CZK 11.48bn (CZK 7.38bn bank loan + CZK 4.09bn FRN) requires proactive refinancing or 2032 facility utilisation.",
+      "Long-term European gas decarbonisation lowers long-horizon RAB growth despite near-term hydrogen/biomethane readiness.",
+      "Zero quantitative maintenance covenants in bank debt places reliance on negative pledge and state parent oversight."
+    ],
+    "background": {
+      "operational_perimeter": "Sole natural gas transmission system operator (TSO) in the Czech Republic operating ~4,000 km high-pressure pipelines plus BRAWA subsidiary.",
+      "ownership_and_parentage": "100% owned by state-owned Czech electricity TSO \u010cEPS, a.s. (Republic of Czechia, Aa3/AA-)."
+    },
+    "recent_drivers": [
+      "FY25 revenue rose 25.8% YoY to CZK 6,457m (transit 13 TWh vs 2.2 TWh in FY24) and net profit surged to CZK 2,056m (vs CZK 9m FY24).",
+      "Repaid CZK 7,074m bank loan (May-25) and CZK 2,643m bond (Jul-25), lifting Fitch IDR to BBB+ and Senior Unsecured to A-."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-04-30",
+        "event": "FY2026 Audited Consolidated Annual Report (first full year under RP6)",
+        "impact": "Medium \u2014 confirms RP6 regulated cash flow floor and post-Jul-26 EUR redemption net debt."
+      },
+      {
+        "date": "2028-01-28",
+        "event": "CZK 4,098m FRN maturity (CZ0003529786) & Jul-28 bank loan refinancing",
+        "impact": "Medium \u2014 expected smooth refinancing via CZK 4bn 2032 facility and FCF."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Was the CZK 4.0bn April 2032 bank facility drawn to retire the 28-Jul-26 EUR 210m Eurobonds, or were internal cash/term deposits used?",
+        "relevance": "Sets post-July 2026 gross debt and cash interest run-rate.",
+        "conviction_trigger": "Full retirement from internal cash/deposits keeps gross debt below CZK 19bn."
+      },
+      {
+        "question": "What is the approved ERO RP6 annual allowed revenue trajectory for 2027-2030 after the FY25 transit surplus?",
+        "relevance": "Confirms regulatory clawback/correction factor timing.",
+        "conviction_trigger": "Predictable CZK 5.5bn+ allowed revenue anchors <4.5x FFO net leverage."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-28",
+    "period_reporting": "FY 2026 Consolidated Annual Report",
+    "confirmation_status": "Estimated (Annual April Cycle)",
+    "ir_webcast_url": "https://www.net4gas.cz/en/investors/financial-reports"
+  },
+  "historical_notes": [
+    {
+      "id": "net4gas-20261229",
+      "date": "29-Dec-26",
+      "title": "Initial Dossier \u2014 NET4GAS Group (Audited FY23-FY25 IFRS-EU)",
+      "source": "NET4GAS Group FY2025 Annual Report (27-Mar-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev CZK 6,457m, EBIT CZK 3,099m, CFO CZK 4,213m, FCF CZK 3,421m, gross borrowings CZK 23,832m (-29.5% YoY), cash+deposits CZK 5,017m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 4060.0,
+      "fcf": 2385.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

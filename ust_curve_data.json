@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T05:02:55.823165+00:00",
-  "latest_date": "2026-12-24",
+  "generated_at": "2026-12-29T05:01:41.901538+00:00",
+  "latest_date": "2026-12-28",
   "yields": {
     "2y": {
       "symbol": "2YY=F",
@@ -18,9 +18,9 @@
       "symbol": "^FVX",
       "name": "US 5-Year Treasury Note",
       "tenor_years": 5,
-      "yield": 4.862,
-      "prev_yield": 4.869,
-      "change_bps": -0.7,
+      "yield": 4.87,
+      "prev_yield": 4.862,
+      "change_bps": 0.8,
       "duration": 4.65,
       "convexity": 0.25,
       "dv01": 46.5,
@@ -30,9 +30,9 @@
       "symbol": "^TNX",
       "name": "US 10-Year Treasury Note",
       "tenor_years": 10,
-      "yield": 5.028,
+      "yield": 5.036,
       "prev_yield": 5.028,
-      "change_bps": 0.0,
+      "change_bps": 0.8,
       "duration": 8.2,
       "convexity": 0.82,
       "dv01": 82.0,
@@ -42,8 +42,8 @@
       "symbol": "^TYX",
       "name": "US 30-Year Treasury Bond",
       "tenor_years": 30,
-      "yield": 5.432,
-      "prev_yield": 5.426,
+      "yield": 5.438,
+      "prev_yield": 5.432,
       "change_bps": 0.6,
       "duration": 16.5,
       "convexity": 3.65,
@@ -55,28 +55,28 @@
     "2s10s": {
       "name": "2Y / 10Y Benchmark Spread",
       "short_name": "2s10s",
-      "bps": 20.8,
+      "bps": 21.6,
       "prev_bps": 20.8,
-      "change_bps": 0.0,
+      "change_bps": 0.8,
       "status": "Normal / Steepening",
       "desc": "Primary macro recession & monetary policy cycle bellwether",
-      "sma50": 20.682,
-      "sma200": 49.159,
-      "rsi14": 52.9,
+      "sma50": 20.436,
+      "sma200": 48.836,
+      "rsi14": 57.3,
       "min_52w": 4.4,
       "max_52w": 87.5
     },
     "2s30s": {
       "name": "2Y / 30Y Total Curve Slope",
       "short_name": "2s30s",
-      "bps": 61.2,
-      "prev_bps": 60.6,
+      "bps": 61.8,
+      "prev_bps": 61.2,
       "change_bps": 0.6,
       "status": "Normal Steep",
       "desc": "Full curve slope measuring cumulative term premium and fiscal debt supply",
-      "sma50": 57.082,
-      "sma200": 96.251,
-      "rsi14": 60.6,
+      "sma50": 56.96,
+      "sma200": 95.823,
+      "rsi14": 63.7,
       "min_52w": 42.7,
       "max_52w": 149.8
     },
@@ -84,67 +84,67 @@
       "name": "5Y / 10Y Belly Slope",
       "short_name": "5s10s",
       "bps": 16.6,
-      "prev_bps": 15.9,
-      "change_bps": 0.7,
+      "prev_bps": 16.6,
+      "change_bps": 0.0,
       "status": "Normal",
       "desc": "Intermediate curve steepness and primary leg for 2s5s10s butterfly positioning",
-      "sma50": 17.838,
-      "sma200": 26.206,
-      "rsi14": 52.1,
+      "sma50": 17.79,
+      "sma200": 26.094,
+      "rsi14": 49.3,
       "min_52w": 11.7,
       "max_52w": 46.0
     },
     "5s30s": {
       "name": "5Y / 30Y Belly-to-Long",
       "short_name": "5s30s",
-      "bps": 57.0,
-      "prev_bps": 55.7,
-      "change_bps": 1.3,
+      "bps": 56.8,
+      "prev_bps": 57.0,
+      "change_bps": -0.2,
       "status": "Upward Sloping",
       "desc": "Captures term premium and supply indigestion between belly and ultra-long"
     },
     "10s30s": {
       "name": "10Y / 30Y Ultra-Long Spread",
       "short_name": "10s30s",
-      "bps": 40.4,
-      "prev_bps": 39.8,
-      "change_bps": 0.6,
+      "bps": 40.2,
+      "prev_bps": 40.4,
+      "change_bps": -0.2,
       "status": "Positive Slope",
       "desc": "Measures pure long-end debt issuance discount and liability hedging demand"
     }
   },
   "snapshots": {
     "current": {
-      "date": "2026-12-24",
+      "date": "2026-12-28",
       "2y": 4.82,
-      "5y": 4.862,
-      "10y": 5.028,
-      "30y": 5.432,
-      "label": "Current (2026-12-24)"
+      "5y": 4.87,
+      "10y": 5.036,
+      "30y": 5.438,
+      "label": "Current (2026-12-28)"
     },
     "1m_ago": {
-      "date": "2026-11-24",
+      "date": "2026-11-25",
       "2y": 4.775,
-      "5y": 4.712,
-      "10y": 4.904,
-      "30y": 5.292,
-      "label": "1 Month Ago (2026-11-24)"
+      "5y": 4.66,
+      "10y": 4.848,
+      "30y": 5.235,
+      "label": "1 Month Ago (2026-11-25)"
     },
     "6m_ago": {
-      "date": "2026-06-29",
-      "2y": 3.856,
-      "5y": 4.144,
-      "10y": 4.374,
-      "30y": 4.86,
-      "label": "6 Months Ago (2026-06-29)"
+      "date": "2026-06-30",
+      "2y": 4.13,
+      "5y": 4.186,
+      "10y": 4.418,
+      "30y": 4.902,
+      "label": "6 Months Ago (2026-06-30)"
     },
     "1y_ago": {
-      "date": "2025-12-24",
+      "date": "2025-12-26",
       "2y": 3.43,
-      "5y": 3.717,
+      "5y": 3.697,
       "10y": 4.136,
-      "30y": 4.798,
-      "label": "1 Year Ago (2025-12-24)"
+      "30y": 4.82,
+      "label": "1 Year Ago (2025-12-26)"
     },
     "peak_inversion": {
       "date": "2023-07-03",
@@ -156,7 +156,7 @@
     }
   },
   "macro_assessment": {
-    "as_of": "2026-12-24",
+    "as_of": "2026-12-28",
     "regime_id": "bear_steepening",
     "regime_name": "Bear Steepening / Fiscal Dominance & Sticky Inflation",
     "regime_summary": "Long-end yields (10Y testing ~5.0%, 30Y at ~5.33%) are under pressure from heavy Treasury coupon supply ($2T deficit) and persistent inflation (CPI at 3.4%). The 10Y term premium has climbed to ~1.02%, while 2Y (~4.38%) is relatively well-anchored by the restrictive Fed rate range.",
@@ -194,23 +194,23 @@
     },
     "technicals": {
       "10y": {
-        "current": 5.028,
-        "sma50": 4.988,
-        "sma200": 4.703,
-        "rsi14": 50.8,
+        "current": 5.036,
+        "sma50": 4.987,
+        "sma200": 4.706,
+        "rsi14": 54.4,
         "trend": "Bullish Yield / Bearish Price",
         "rsi_status": "Neutral",
         "resistance": 5.05,
-        "support_50d": 4.988,
-        "support_200d": 4.703
+        "support_50d": 4.987,
+        "support_200d": 4.706
       },
       "2s10s": {
-        "current": 20.8,
-        "sma50": 20.682,
-        "sma200": 49.159,
-        "rsi14": 52.9,
+        "current": 21.6,
+        "sma50": 20.436,
+        "sma200": 48.836,
+        "rsi14": 57.3,
         "trend": "Steepening Trend Intact",
-        "support_50d": 20.682,
+        "support_50d": 20.436,
         "resistance_high": 75.0
       },
       "triggers": [
@@ -220,7 +220,7 @@
           "action": "Close Steepeners. Overweight 10Y and 30Y Duration.",
           "condition": "10Y Yield breaks below 4.70% (50d/200d SMA support) AND 2s10s breaks below +25 bps AND Unemployment > 4.6%.",
           "status": "Inactive (Bear Steepener Dominant)",
-          "active_metric": "10Y is 0.33% above trigger; 2s10s is -4.2 bps above trigger.",
+          "active_metric": "10Y is 0.34% above trigger; 2s10s is -3.4 bps above trigger.",
           "threshold_met": false
         },
         {
@@ -229,7 +229,7 @@
           "action": "Add to 2s10s / 2s30s Steepeners. Short 30Y Duration.",
           "condition": "10Y Yield daily close above 5.05% resistance with 30Y > 5.40%.",
           "status": "Testing Resistance (Imminent Watch)",
-          "active_metric": "10Y is 0.02% away from 5.05% breakout ceiling.",
+          "active_metric": "10Y is 0.01% away from 5.05% breakout ceiling.",
           "threshold_met": false
         },
         {
@@ -281,7 +281,7 @@
       },
       {
         "name": "10-Year RSI(14)",
-        "value": "50.8",
+        "value": "54.4",
         "trend": "Neutral",
         "target": "30 - 70 Range",
         "impact": "Testing 5.00%-5.05% key resistance ceiling; vulnerable to technical stall."
@@ -432,7 +432,7 @@
         "fund_driver": "Policy path required to quell 3.4% CPI (terminal 4.75%-5.00%) vs market pricing (3.75%-4.00%)",
         "tech_band": {
           "lower": 4.25,
-          "mid": 4.781,
+          "mid": 4.782,
           "upper": 4.55
         },
         "rsi14": 56.4,
@@ -446,7 +446,7 @@
       },
       "5y": {
         "name": "5-Year Note",
-        "current": 4.862,
+        "current": 4.87,
         "fund_band": {
           "lower": 4.55,
           "mid": 4.65,
@@ -469,7 +469,7 @@
       },
       "10y": {
         "name": "10-Year Note",
-        "current": 5.028,
+        "current": 5.036,
         "fund_band": {
           "lower": 4.85,
           "mid": 5.0,
@@ -481,7 +481,7 @@
           "mid": 4.9,
           "upper": 5.05
         },
-        "rsi14": 50.8,
+        "rsi14": 54.4,
         "rsi_state": "Testing Overbought Yield",
         "signal": "NEUTRAL",
         "signal_badge": "\u26aa NEUTRAL (Fair Value)",
@@ -492,7 +492,7 @@
       },
       "30y": {
         "name": "30-Year Bond",
-        "current": 5.432,
+        "current": 5.438,
         "fund_band": {
           "lower": 5.35,
           "mid": 5.45,
@@ -517,7 +517,7 @@
     "spreads": {
       "2s10s": {
         "name": "2s10s Benchmark Spread",
-        "current_bps": 20.8,
+        "current_bps": 21.6,
         "fund_band": {
           "lower_bps": 45.0,
           "mid_bps": 60.0,
@@ -528,7 +528,7 @@
           "lower_bps": 48.0,
           "upper_bps": 72.0
         },
-        "rsi14": 52.9,
+        "rsi14": 57.3,
         "signal": "NEUTRAL_BALANCED",
         "signal_badge": "\u26aa FAIR VALUE NEUTRAL",
         "target_bps": 65.0,
@@ -537,7 +537,7 @@
       },
       "10s30s": {
         "name": "10s30s Ultra-Long Spread",
-        "current_bps": 40.4,
+        "current_bps": 40.2,
         "fund_band": {
           "lower_bps": 25.0,
           "mid_bps": 35.0,
@@ -557,7 +557,7 @@
       },
       "2s30s": {
         "name": "2s30s Total Curve Slope",
-        "current_bps": 61.2,
+        "current_bps": 61.8,
         "fund_band": {
           "lower_bps": 85.0,
           "mid_bps": 105.0,
@@ -568,7 +568,7 @@
           "lower_bps": 82.0,
           "upper_bps": 115.0
         },
-        "rsi14": 60.6,
+        "rsi14": 63.7,
         "signal": "STEEPENER_STRATEGIC",
         "signal_badge": "\ud83d\udd34 STEEPENER (Strategic Deficit Play)",
         "target_bps": 125.0,
@@ -583,12 +583,12 @@
         "direction": "Short Long-End Duration",
         "entry_date": "2026-09-14",
         "entry_yield": 5.296,
-        "current_yield": 5.432,
+        "current_yield": 5.438,
         "target_yield": 5.55,
         "stop_loss_yield": 5.18,
         "duration_contribution": -0.2,
         "confluence": "Dual Alignment (Technical + Fundamental) \u2014 Bigger Size",
-        "pnl_bps": 13.6,
+        "pnl_bps": 14.2,
         "status": "ACTIVE",
         "rationale": "Supply dominance + technical breakout above 5.30%. Yield pushing into 5.35-5.60% fundamental band."
       },
@@ -613,12 +613,12 @@
         "direction": "Curve Steepener",
         "entry_date": "2026-09-10",
         "entry_spread_bps": 89.2,
-        "current_spread_bps": 61.2,
+        "current_spread_bps": 61.8,
         "target_spread_bps": 125.0,
         "stop_loss_spread_bps": 72.0,
         "duration_contribution": "Net -0.05y steepener bias",
         "confluence": "Strategic Fiscal Supply & Term Premium",
-        "pnl_bps": -28.0,
+        "pnl_bps": -27.4,
         "status": "ACTIVE",
         "rationale": "Long-end term premium expansion drives 2s30s toward +125 bps fundamental target."
       },
@@ -627,8 +627,8 @@
         "instrument": "Tactical Long 5Y Note (FV Futures)",
         "direction": "Tactical Belly Long",
         "entry_date": "2026-09-18",
-        "entry_yield": 4.862,
-        "current_yield": 4.862,
+        "entry_yield": 4.87,
+        "current_yield": 4.87,
         "target_yield": 4.4,
         "stop_loss_yield": 4.88,
         "duration_contribution": 0.1,
@@ -640,18 +640,6 @@
     ]
   },
   "history": [
-    {
-      "date": "2025-12-24",
-      "2y": 3.43,
-      "5y": 3.717,
-      "10y": 4.136,
-      "30y": 4.798,
-      "spread_2s10s": 70.6,
-      "spread_5s30s": 108.1,
-      "spread_2s30s": 136.8,
-      "spread_10s30s": 66.2,
-      "spread_5s10s": 41.9
-    },
     {
       "date": "2025-12-26",
       "2y": 3.43,
@@ -3662,6 +3650,18 @@
       "spread_5s30s": 57.0,
       "spread_2s30s": 61.2,
       "spread_10s30s": 40.4,
+      "spread_5s10s": 16.6
+    },
+    {
+      "date": "2026-12-28",
+      "2y": 4.82,
+      "5y": 4.87,
+      "10y": 5.036,
+      "30y": 5.438,
+      "spread_2s10s": 21.6,
+      "spread_5s30s": 56.8,
+      "spread_2s30s": 61.8,
+      "spread_10s30s": 40.2,
       "spread_5s10s": 16.6
     }
   ]

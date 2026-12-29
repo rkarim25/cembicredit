@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "id": "beyon",
+    "name": "Beyon B.S.C. (Batelco)",
+    "ticker": "BEYON",
+    "country": "Bahrain",
+    "region": "Middle East",
+    "sector": "TMT",
+    "type": "corp",
+    "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+    "tier": "B",
+    "benchmark_bond": "BHD 169.7m 2029 Bullet Refinancing Facility & BHD 75.4m Subsea Connectivity Loan",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Beyon_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Beyon_Credit_Model.xlsx",
+    "last_updated": "2026-12-29",
+    "model_type": "corporate",
+    "financials_currency": "BHD",
+    "provenance": "Built 29-Dec-26 from Beyon B.S.C. KPMG-Audited FY2024 & FY2025 Consolidated FS and Reviewed 9M 2026 Condensed Consolidated FS (03-Nov-26, BHD m); quotes await [BBG].",
+    "notion_id": "4451d0ad-68c6-81da-bca1-d5e2340ea00e"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "Beyon B.S.C. Audited FY2025 Consolidated FS (2024 Comparative, KPMG, BHD m)",
+      "revenue": 460.0,
+      "calculated_ebitda": 183.4,
+      "reported_ebitda": 183.4,
+      "ebitda": 183.4,
+      "da": 73.9,
+      "ebit": 109.5,
+      "net_profit": 84.9,
+      "cfo": 172.7,
+      "capex": 140.7,
+      "cash_interest": 18.9,
+      "tax_expense": 9.3,
+      "fcf": 32.0,
+      "cash": 144.1,
+      "gross_debt": 343.5,
+      "net_debt": 199.4,
+      "total_assets": 1256.0,
+      "equity": 621.8,
+      "observations": {
+        "notes": "Calculated EBITDA = operating profit (109.497) + D&A (73.949) = BD 183.446m. Gross debt BD 343.5m = loans & borrowings (286.07m) + lease liabilities (57.41m); cash & bank balances BD 144.06m (incl. ST deposits). FCF pre-M&A = CFO (172.69) - capex (140.69) = BD 32.00m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "BHD",
+      "source": "Beyon B.S.C. Audited FY2025 Consolidated FS (KPMG, signed 26-Feb-26, BHD m)",
+      "revenue": 496.6,
+      "calculated_ebitda": 188.1,
+      "reported_ebitda": 188.1,
+      "ebitda": 188.1,
+      "da": 77.9,
+      "ebit": 110.2,
+      "net_profit": 82.8,
+      "cfo": 173.3,
+      "capex": 131.4,
+      "cash_interest": 19.5,
+      "tax_expense": 11.8,
+      "fcf": 41.9,
+      "cash": 146.0,
+      "gross_debt": 387.0,
+      "net_debt": 241.0,
+      "total_assets": 1305.5,
+      "equity": 637.2,
+      "observations": {
+        "notes": "Calculated EBITDA = operating profit (110.222) + D&A (77.927) = BD 188.149m (37.9% margin). Gross debt BD 387.0m = loans & borrowings (327.73m) + lease liabilities (59.25m); cash & bank balances BD 146.00m (ex-leases net debt BD 181.7m / 0.97x). FCF = CFO (173.32) - capex (131.37) = BD 41.96m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "BHD",
+      "source": "Beyon B.S.C. KPMG-Reviewed 9M 2026 Interim Consolidated FS (03-Nov-26, BHD m)",
+      "revenue": 372.8,
+      "calculated_ebitda": 139.3,
+      "reported_ebitda": 139.3,
+      "ebitda": 139.3,
+      "da": 58.9,
+      "ebit": 80.3,
+      "net_profit": 58.4,
+      "cfo": 111.3,
+      "capex": 61.5,
+      "cash_interest": 15.3,
+      "tax_expense": 13.1,
+      "fcf": 49.8,
+      "cash": 127.1,
+      "gross_debt": 398.9,
+      "net_debt": 271.8,
+      "total_assets": 1288.9,
+      "equity": 623.9,
+      "observations": {
+        "notes": "Calculated EBITDA = operating profit (80.349) + D&A (58.938) = BD 139.287m (37.4% margin). Capex normalized sharply to BD 61.55m (vs BD 101.23m 9M25), lifting 9M26 FCF to BD 49.74m. Loans & borrowings BD 338.79m + leases BD 60.07m = BD 398.86m; ex-lease net debt BD 211.66m (~1.1x LTM)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "2029 Bullet Refinancing Facility (BHD 169.7m)",
+      "instrument_type": "Senior Unsecured Term Loan",
+      "currency": "BHD",
+      "amount_outstanding_usd_m": 450.1,
+      "coupon": "Floating + Margin",
+      "maturity": "2029-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Bahrain",
+      "notes": "BD 169.7m fully non-current bullet facility obtained in 2024 to refinance existing debt."
+    },
+    {
+      "tranche_name": "Regional Connectivity Subsea/Fiber Facility (BHD 75.4m limit)",
+      "instrument_type": "Senior Term Loan",
+      "currency": "BHD",
+      "amount_outstanding_usd_m": 153.8,
+      "coupon": "Floating + Margin",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Bahrain",
+      "notes": "BD 58.0m drawn at YE25 (BD 3.5m current). Supports regional cable/data-center buildout."
+    },
+    {
+      "tranche_name": "2026 Restructured Working Capital & Capex Facility (BHD 31.2m)",
+      "instrument_type": "Senior Term Loan",
+      "currency": "BHD",
+      "amount_outstanding_usd_m": 82.8,
+      "coupon": "Floating + Margin",
+      "maturity": "2030-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Bahrain",
+      "notes": "Restructured in 9M26 extending tenure so BD 0 is current (vs BD 4.5m at YE25)."
+    },
+    {
+      "tranche_name": "Subsidiary Capex, 2028-Maturity & Working Capital Facilities",
+      "instrument_type": "Term, Import & Overdraft Facilities + IFRS 16 Leases",
+      "currency": "BHD",
+      "amount_outstanding_usd_m": 371.3,
+      "coupon": "Floating + Margin",
+      "maturity": "2031-12-31",
+      "seniority": "Senior / Lease",
+      "governing_law": "Bahrain / International",
+      "notes": "Remaining BD 79.9m loans & borrowings (incl. BD 20.6m 2028+ capex loan, BD 17.4m 2031 license loan, import/overdrafts) + BD 60.1m IFRS 16 leases."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 26.7,
+    "2027": 15.0,
+    "2028": 35.0,
+    "2029": 185.0,
+    "2030_plus": 77.1
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 5.5,
+    "restructuring_framework": "Bahrain Commercial Companies Law",
+    "thesis": "Cash-generative Bahraini national telecom and regional fiber/digital operator (37.4% EBITDA margin, ~1.1x ex-lease net leverage, BD 127.1m cash + BD 72.6m financial investments) majority-owned by Bahrain sovereign wealth fund Mumtalakat."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Conservative net debt / EBITDA (~1.1x ex-lease, ~1.4x incl. leases at 9M26).",
+    "liquidity_covenant": "BD 127.1m cash & bank balances + BD 72.6m liquid investments vs BD 26.7m current debt at 30-Sep-26.",
+    "headroom": "Ample headroom; 9M26 facility restructuring pushed BD 31.2m loan maturities out of current liabilities."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Capex Normalization & Digital Vertical Growth Post-2025 Peak",
+      "management_target": "Moderate capex post-subsea/5G peak while expanding Beyon Cyber/Connect/Money",
+      "current_runrate": "9M26 capex fell 39% YoY to BD 61.5m (from BD 101.2m), lifting 9M26 FCF to BD 49.7m; rev +1.8% YoY",
+      "tracking_status": "Outperforming"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-29",
+    "verdict": {
+      "stance": "Constructive / Defensive GCC Telecom Carry",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Beyon (formerly Batelco) combines an entrenched Bahraini domestic telecom moat with fast-growing digital/connectivity arms and conservative ~1.1x ex-lease net leverage. 9M26 capex dropped 39% YoY to BD 61.5m, driving BD 49.7m FCF despite Bahrain's 15% Domestic Minimum Top-Up Tax, while a 2026 loan restructuring cleared near-term term maturities ahead of 2029."
+    },
+    "positives": [
+      "High-margin (37.4%-37.9% EBITDA) incumbent Bahraini telecom with diversified international operations (Sure, Umniah, Dhiraagu).",
+      "Sharp 9M26 FCF inflection to BD 49.7m as capex fell 39% YoY to BD 61.5m post-peak connectivity spend.",
+      "Sovereign backing (Mumtalakat majority ownership) and low ~1.1x ex-lease net leverage (BD 211.7m net debt; BD 127.1m cash)."
+    ],
+    "negatives": [
+      "High dividend payout ratio (BD 61.8m paid in 9M26, >100% of FCF) limits rapid gross debt paydown.",
+      "Bahrain 15% Domestic Minimum Top-Up Tax (DMTT effective 2025) raised effective tax cash outflows to BD 13.1m in 9M26.",
+      "Sovereign-linked ceiling (Bahrain B+/B2 fiscal overhang) and floating-rate bank debt concentration."
+    ],
+    "background": {
+      "operational_perimeter": "Bahrain incumbent fixed/mobile/broadband operator plus majority stakes in Dhiraagu (Maldives), Sure (Channel Islands/Isle of Man/South Atlantic), Umniah (Jordan), and Beyon Digital/Cyber/Connect.",
+      "ownership_and_parentage": "Listed on Bahrain Bourse (BEYON); majority-owned by Bahrain Mumtalakat Holding Company and SICO/GOSI."
+    },
+    "recent_drivers": [
+      "9M26 revenue grew 1.8% YoY to BD 372.8m with BD 139.3m EBITDA and BD 49.7m FCF (capex BD 61.5m vs BD 101.2m 9M25).",
+      "Executed loan restructuring in 9M26 extending BD 31.2m facility out of current maturities; BD 26.7m ST debt well covered by BD 127.1m cash."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY 2026 Audited Financial Statements & Final Dividend Declaration",
+        "impact": "Low/Medium \u2014 confirms full-year capex moderation and FCF coverage of dividend."
+      },
+      {
+        "date": "2029-12-31",
+        "event": "BD 169.7m ($450m) bullet term loan refinancing window",
+        "impact": "Medium \u2014 potential international USD Sukuk/Eurobond market debut."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Does Beyon plan to access international USD Sukuk/Eurobond markets ahead of the 2029 BD 169.7m bullet loan maturity?",
+        "relevance": "Determines potential CEMBI index inclusion and fixed/floating mix.",
+        "conviction_trigger": "Benchmark USD issuance extending maturity wall to 2031-34."
+      },
+      {
+        "question": "What is the sustainable FY27-28 capex intensity now that regional subsea connectivity investments are peaking?",
+        "relevance": "Sets recurring post-dividend FCF generation.",
+        "conviction_trigger": "Capex <16% of sales supports net leverage falling below 0.8x."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "FY 2026 Audited Consolidated Financial Statements",
+    "confirmation_status": "Estimated (Bahrain Bourse Annual Cycle)",
+    "ir_webcast_url": "https://beyon.com/financial-results/"
+  },
+  "historical_notes": [
+    {
+      "id": "beyon-20261229",
+      "date": "29-Dec-26",
+      "title": "Initial Dossier \u2014 Beyon B.S.C. (KPMG Audited FY24-25 & Reviewed 9M26)",
+      "source": "Beyon 9M 2026 Interim FS (03-Nov-26) & FY2025 FS",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev BD 496.6m, EBITDA BD 188.1m, FCF BD 41.9m; 9M26 rev BD 372.8m, EBITDA BD 139.3m, FCF BD 49.8m, borrowings BD 338.8m, cash BD 127.1m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 183.4,
+      "fcf": 32.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T07:50:15Z",
-  "verified_count": 376,
+  "generated_at": "2026-12-29T05:27:16Z",
+  "verified_count": 381,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -58,6 +58,18 @@
       "periods": [
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "acsa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "ACSA_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "FY26"
       ],
       "audit_passed": true
     },
@@ -805,6 +817,18 @@
       ],
       "audit_passed": true
     },
+    "barwa": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Barwa_Real_Estate_Credit_Model.xlsx",
+      "currency": "QAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "bazan": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -864,6 +888,18 @@
       ],
       "audit_passed": true
     },
+    "beyon": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Beyon_Credit_Model.xlsx",
+      "currency": "BHD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "bezeq": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -907,7 +943,8 @@
       "currency": "ZAR",
       "periods": [
         "2025A",
-        "FY26"
+        "FY26",
+        "H1_FY26"
       ],
       "audit_passed": true
     },
@@ -1911,6 +1948,19 @@
         "2024A",
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "freedom_holding": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Freedom_Holding_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "2026A",
+        "H1_FY27"
       ],
       "audit_passed": true
     },
@@ -3104,6 +3154,18 @@
       "periods": [
         "2025A",
         "9M26"
+      ],
+      "audit_passed": true
+    },
+    "net4gas": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "NET4GAS_Credit_Model.xlsx",
+      "currency": "CZK",
+      "periods": [
+        "2023A",
+        "2024A",
+        "2025A"
       ],
       "audit_passed": true
     },

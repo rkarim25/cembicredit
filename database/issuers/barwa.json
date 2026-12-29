@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "id": "barwa",
+    "name": "Barwa Real Estate Company Q.P.S.C.",
+    "ticker": "BRES",
+    "country": "Qatar",
+    "region": "Middle East",
+    "sector": "Real Estate",
+    "type": "corp",
+    "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+    "tier": "A",
+    "benchmark_bond": "USD 896m Islamic Finance Facilities (2027-31) & QAR 8.87bn Domestic Islamic Debt (2030-43)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Barwa_Real_Estate_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Barwa_Real_Estate_Credit_Model.xlsx",
+    "last_updated": "2026-12-29",
+    "model_type": "corporate",
+    "financials_currency": "QAR",
+    "provenance": "Built 29-Dec-26 from Barwa Annual Report 2025 (EY-audited IFRS) & EY-Reviewed 9M 2026 Interim FS (26-Oct-26) + Q3-26 Presentation (QAR m); quotes await [BBG].",
+    "notion_id": "4451d0ad-68c6-81ae-a631-c09d3dde0df2"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "Barwa Real Estate Annual Report 2025 (2024 Audited Comparative, EY, QAR m)",
+      "revenue": 1914.5,
+      "calculated_ebitda": 1101.2,
+      "reported_ebitda": 1101.2,
+      "ebitda": 1101.2,
+      "da": 17.2,
+      "ebit": 1084.0,
+      "net_profit": 1241.2,
+      "cfo": 3734.5,
+      "capex": 173.5,
+      "cash_interest": 603.8,
+      "tax_expense": 15.2,
+      "fcf": 3561.0,
+      "cash": 2734.0,
+      "gross_debt": 13263.8,
+      "net_debt": 10529.8,
+      "total_assets": 37166.9,
+      "equity": 22485.3,
+      "observations": {
+        "notes": "Revenue = rental (1,441.2) + consultancy/services (382.1) + property sale (91.2) = QAR 1,914.5m. Cash EBITDA ex-QAR 825.6m FV IP gain = QAR 1,101.2m (operating profit pre-FV & D&A 1,909.7 - 825.6 + D&A 17.2). FY24 CFO boosted by QAR 2.91bn receivables collection. Capex = additions to IP (161.6) + PPE (11.9). Gross debt = Islamic finance (13,060.2) + leases (203.6); total cash & bank balances QAR 2,734.0m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "QAR",
+      "source": "Barwa Real Estate Annual Report 2025 (EY-audited IFRS, signed 09-Feb-26, QAR m)",
+      "revenue": 1858.2,
+      "calculated_ebitda": 1175.5,
+      "reported_ebitda": 1175.5,
+      "ebitda": 1175.5,
+      "da": 11.3,
+      "ebit": 1164.3,
+      "net_profit": 1240.4,
+      "cfo": 757.0,
+      "capex": 147.4,
+      "cash_interest": 498.8,
+      "tax_expense": 8.9,
+      "fcf": 609.6,
+      "cash": 1767.8,
+      "gross_debt": 13210.0,
+      "net_debt": 11442.2,
+      "total_assets": 37464.3,
+      "equity": 23029.3,
+      "observations": {
+        "notes": "Revenue = rental (1,482.4) + consultancy (367.1) + property sale (8.6) = QAR 1,858.2m. Cash EBITDA ex-QAR 646.2m FV IP gain = QAR 1,175.5m (incl. QAR 11.3m D&A in OpEx/P&L). Capex = IP (137.7) + PPE (9.7). Gross debt = Islamic finance (12,989.1) + leases (220.9); cash & bank balances QAR 1,767.8m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "QAR",
+      "source": "Barwa Real Estate EY-Reviewed 9M 2026 Interim FS (26-Oct-26) & Q3-26 Presentation (QAR m)",
+      "revenue": 1567.0,
+      "calculated_ebitda": 973.6,
+      "reported_ebitda": 926.0,
+      "ebitda": 926.0,
+      "da": 9.2,
+      "ebit": 964.4,
+      "net_profit": 592.6,
+      "cfo": 831.6,
+      "capex": 59.7,
+      "cash_interest": 402.2,
+      "tax_expense": 9.9,
+      "fcf": 771.9,
+      "cash": 1461.8,
+      "gross_debt": 13134.6,
+      "net_debt": 11672.8,
+      "total_assets": 37299.4,
+      "equity": 22850.2,
+      "observations": {
+        "notes": "Revenue = rental (1,200.2) + consultancy (221.5) + property sale (145.4) = QAR 1,567.0m (+13.6% YoY). Operating profit pre-FV IP (-QAR 12.4m) = QAR 964.4m; + D&A QAR 9.2m = QAR 973.6m (presentation EBITDA QAR 926m ex-other income). Capex = IP (54.9) + PPE (4.9) = QAR 59.7m -> strong QAR 771.9m 9M26 FCF. Gross debt = Islamic finance (12,919.3) + leases (215.3); liquidity QAR 3.15bn (cash+securities+undrawn)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "QAR Islamic Finance Facilities (2030-2043, QMRL +/- Margin)",
+      "instrument_type": "Long-Term Domestic Islamic Murabaha/Ijara",
+      "currency": "QAR",
+      "amount_outstanding_usd_m": 2436.2,
+      "coupon": "QMRL +/- Margin (Floating)",
+      "maturity": "2043-12-31",
+      "seniority": "Senior Unsecured / Project Secured",
+      "governing_law": "Qatari",
+      "notes": "QAR 8,867.7m face at YE25 maturing 2030-2043 (68% of Barwa's Islamic finance book)."
+    },
+    {
+      "tranche_name": "USD 896m Syndicated Islamic Finance Facilities (2027-2031, SOFR + Margin)",
+      "instrument_type": "USD Islamic Term Financing",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 898.5,
+      "coupon": "SOFR + Margin",
+      "maturity": "2031-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Qatari / English",
+      "notes": "QAR 3,270.7m ($896m) maturing 2027-2031."
+    },
+    {
+      "tranche_name": "KWD 77m Fixed-Rate Islamic Facility (2026-2027)",
+      "instrument_type": "KWD Fixed Islamic Facility",
+      "currency": "KWD",
+      "amount_outstanding_usd_m": 250.7,
+      "coupon": "Fixed",
+      "maturity": "2027-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "GCC / Qatari",
+      "notes": "QAR 912.5m (KWD 77m) maturing 2026-2027. Note QAR 1,954m across 2 facilities carries project asset pledges; remainder unsecured."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 1330.3,
+    "2027": 1200.0,
+    "2028": 1500.0,
+    "2029": 1500.0,
+    "2030_plus": 7389.0
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 10.0,
+    "restructuring_framework": "Qatar Commercial Law / QCB Islamic Banking Framework",
+    "thesis": "Hard asset backing of QAR 32.0bn investment properties (85.8% of total assets, ~84% recurring rental revenue, 96% rental operating profit) against QAR 11.7bn net debt (36% net LTV, 51% net debt/equity) with 45% Qatari Diar (QIA) sovereign parentage."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Biannual bank covenants (Jun-30 & Dec-31): Finance cost leverage ratio and Debt-to-Equity (actual Net Debt/Equity 51%; Net LTV ~36.5%).",
+    "liquidity_covenant": "QAR 3.15bn total liquidity (QAR 1.46bn cash & bank + liquid assets/undrawn lines) at 30-Sep-26.",
+    "headroom": "Full compliance reported across all Islamic finance covenants at 30-Sep-26."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Recurring Rental Base & Organic Deleveraging",
+      "management_target": "Sustain >80% recurring rental revenue mix and fund Madinatna/Barwa Hills capex from internal cash flow",
+      "current_runrate": "9M26 rental rev QAR 1,200m (+10% YoY, 84% of op rev), 9M26 FCF QAR 771.9m vs QAR 59.7m capex",
+      "tracking_status": "Outperforming"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-29",
+    "verdict": {
+      "stance": "Neutral / High-Asset-Cover GCC Landlord",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Barwa is Qatar's largest listed real estate landlord (QAR 37.3bn assets, 45% Qatari Diar/QIA-owned) generating QAR 974m cash EBITDA in 9M26 (+20% YoY) and QAR 772m FCF as development capex moderated to QAR 60m. While gross debt/EBITDA remains elevated (~9.8x LTM, typical of GCC PPP/investment property portfolios), 36.5% net LTV against QAR 32.0bn yielding assets and long-dated QAR/USD facilities (to 2043) anchor credit stability."
+    },
+    "positives": [
+      "45% owned by Qatari Diar (Qatar Investment Authority sovereign arm), anchoring government/PPP long-term lease contracts (Madinatna, schools).",
+      "QAR 32.0bn investment property portfolio provides 2.7x asset cover over QAR 11.7bn net debt (36.5% net LTV, 51% Net Debt/Equity).",
+      "9M26 recurring rental income jumped 10.0% YoY to QAR 1,200.2m while capex dropped to QAR 59.7m, yielding QAR 771.9m FCF."
+    ],
+    "negatives": [
+      "High earnings leverage (~9.8x net debt / cash EBITDA) and modest interest coverage (~2.3x EBITDA / cash finance costs).",
+      "Qatar commercial/retail oversupply pressures non-PPP rental yields and requires ongoing maintenance/refurbishment.",
+      "9M26 cash dividends (QAR 515.2m) plus finance costs paid (QAR 402.2m) consume majority of operating cash flow."
+    ],
+    "background": {
+      "operational_perimeter": "5.6m sqm built-up area under operations in Qatar (69,395 residential & labour rooms, 438k sqm retail/office, 502k sqm logistics/warehouses) plus 1.79m sqm domestic land bank.",
+      "ownership_and_parentage": "Listed on Qatar Exchange (BRES); 45% owned by Qatari Diar Real Estate Investment Co. (Qatar Investment Authority)."
+    },
+    "recent_drivers": [
+      "9M26 operating revenue grew 13.6% YoY to QAR 1,567m with cash EBITDA up 20% YoY to QAR 974m and FCF at QAR 772m.",
+      "Net debt stabilized at QAR 11.67bn (QAR 3.15bn total liquidity) while Barwa Hills (Feb-27) & Madinatna School (Jul-27) approach completion."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-10",
+        "event": "FY 2026 Audited Annual Report & Barwa Hills handover",
+        "impact": "Medium \u2014 confirms year-end investment property valuations and cash debt paydown."
+      },
+      {
+        "date": "2027-07-31",
+        "event": "Madinatna School PPP completion & 2027 KWD/USD facility maturities",
+        "impact": "Medium \u2014 converts construction WIP into recurring government PPP cash flow."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What portion of the USD 896m and KWD 77m Islamic facilities matures in 2027, and will Barwa refinance via syndicated bank lines or debut USD Sukuk?",
+        "relevance": "Shapes 2027 debt service and hard-currency liquidity.",
+        "conviction_trigger": "5-year+ refinancing at tighter SOFR spreads."
+      },
+      {
+        "question": "What is the expected FY27 capex envelope once Barwa Hills (Feb-27) and Madinatna School (Jul-27) complete?",
+        "relevance": "Determines post-dividend deleveraging pace.",
+        "conviction_trigger": "Sustained capex <QAR 250m enables QAR 500m+/yr net debt reduction."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-10",
+    "period_reporting": "FY 2026 Audited Financial Statements",
+    "confirmation_status": "Estimated (QE Annual Cycle)",
+    "ir_webcast_url": "https://www.barwa.com.qa/en/investor-relations/financial-statements"
+  },
+  "historical_notes": [
+    {
+      "id": "barwa-20261229",
+      "date": "29-Dec-26",
+      "title": "Initial Dossier \u2014 Barwa Real Estate (EY Audited FY24-25 & Reviewed 9M26)",
+      "source": "Barwa AR 2025 & 9M 2026 Interim FS (26-Oct-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev QAR 1,858.2m, Cash EBITDA QAR 1,175.5m, FCF QAR 609.6m; 9M26 rev QAR 1,567.0m, Cash EBITDA QAR 973.6m, FCF QAR 771.9m, Islamic debt QAR 12,919.3m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1101.2,
+      "fcf": 3561.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

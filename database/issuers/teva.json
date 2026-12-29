@@ -16,7 +16,7 @@
     "model_file": "Teva_Pharmaceutical_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8119-9b78-c7144efee57d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Teva_Pharmaceutical_Credit_Model.xlsx",
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-29",
     "model_type": "corp",
     "fcf_2024a": 2068.0,
     "net_leverage_2024a": 3.11,
@@ -101,7 +101,7 @@
       "period": "9M26",
       "is_audited": false,
       "currency": "USD",
-      "source": "Teva Pharmaceutical Industries Ltd Q3 2026 Form 10-Q (03-Nov-26)",
+      "source": "Teva Pharmaceutical Form 10-Q Q3 2026 (9M ended 30-Sep-26, filed 03-Nov-26, USD m)",
       "revenue": 12519.0,
       "net_profit": 27.0,
       "cfo": 612.0,
@@ -109,7 +109,18 @@
       "change_in_working_capital": -1523.0,
       "cash": 4085.0,
       "gross_debt": 16718.0,
-      "net_debt": 12633.0
+      "net_debt": 12633.0,
+      "gross_profit": 6565.0,
+      "ebit": 1135.0,
+      "da": 725.0,
+      "calculated_ebitda": 1860.0,
+      "ebitda": 1860.0,
+      "fcf": 1211.0,
+      "total_assets": 40042.0,
+      "equity": 7984.0,
+      "observations": {
+        "notes": "GAAP EBIT $1,135m + D&A $725m = $1,860m unadjusted (GAAP hit by $785m Emalex IPR&D, $492m impairments, $504m legal). Mgmt FCF includes $992m securitized AR collections in CFI ($612m CFO + $992m - $393m capex = $1,211m). Cash $4,085m vs gross debt $16,718m ($4,038m ST + $12,680m LT)."
+      }
     }
   ],
   "capital_structure_tranches": [
@@ -255,6 +266,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "teva-20261229",
+      "date": "29-Dec-26",
+      "title": "SEC Form 10-Q 9M26 Balance Sheet & FCF Deepening",
+      "source": "Teva Form 10-Q (03-Nov-26, USD m)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Updated 9M26 GAAP EBIT $1,135m, D&A $725m, CFO $612m (+$992m securitized AR), capex $393m, FCF $1,211m, cash $4,085m, gross debt $16,718m, net debt $12,633m."
+    },
     {
       "date": "2026-11-21",
       "title": "Coverage Initiated: Q3 2026 Results & IG Upgrade (Baa3 / BBB- / BBB-)",
@@ -666,6 +685,19 @@
       "date": "2026-12-28",
       "period_name": "2026-12-28",
       "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "Baa3 / BBB- / BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.11,
+      "ebitda": 4600.0,
+      "fcf": 2068.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
       "rating": "Baa3 / BBB- / BBB-",
       "price": null,
       "ytm": null,

@@ -16,7 +16,7 @@
     "model_file": "CEZ_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEZ_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-29",
     "cognitive_credit_id": "cez",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/cez/description",
     "model_type": "corp",
@@ -31,39 +31,57 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "CZK",
-      "source": "\u010cEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
-      "revenue": 333000.0,
-      "ebitda": 137000.0,
+      "source": "CEZ Group Audited Consolidated Annual Financial Report 2025 (IFRS-EU, CZK m)",
+      "revenue": 333388.0,
+      "ebitda": 136639.0,
       "reported_ebitda": 137000.0,
       "ebitda_margin_pct": 41.1,
       "observations": {
-        "notes": "FY25 revenue CZK 333.0bn (-3.3% YoY), EBITDA CZK 137.0bn. FY25 OCF CZK 124.4bn, capex CZK 56.8bn -> FCF CZK 67.6bn (CEZ Group IR)."
+        "notes": "Rebuilt from audited FY25 IFRS FS: Calc EBITDA = EBIT (80,145) + D&A (56,494) = CZK 136,639m. CFO CZK 64,193m (post CZK 47,482m windfall/income taxes paid & CZK 7,531m total cash interest paid), capex additions CZK 62,716m -> FCF CZK 1,477m. Gross debt CZK 248,698m (LT 205,978 + ST loans 10,298 + cur LT 32,422)."
       },
-      "calculated_ebitda": 137000.0,
-      "cfo": 124400.0,
-      "capex": 56800.0,
-      "fcf": 67600.0
+      "calculated_ebitda": 136639.0,
+      "cfo": 64193.0,
+      "capex": 62716.0,
+      "fcf": 1477.0,
+      "ebit": 80145.0,
+      "da": 56494.0,
+      "net_profit": 27398.0,
+      "cash_interest": 7531.0,
+      "tax_expense": 47482.0,
+      "cash": 17208.0,
+      "gross_debt": 248698.0,
+      "net_debt": 231490.0,
+      "total_assets": 864614.0,
+      "equity": 249945.0
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "CZK",
-      "source": "CEZ Group 9M 2026 Financial Report (CZK m), deepened 24-Dec-26",
-      "revenue": 238500.0,
-      "ebitda": 86100.0,
+      "source": "CEZ Group Interim Consolidated FS as of 30-Sep-26 (IFRS-EU, CZK m)",
+      "revenue": 238514.0,
+      "ebitda": 85785.0,
       "reported_ebitda": 86100.0,
       "ebitda_margin_pct": 36.1,
-      "net_profit": 26600.0,
-      "net_debt": 236000.0,
+      "net_profit": 26597.0,
+      "net_debt": 244213.0,
       "net_leverage": 2.0,
       "observations": {
-        "notes": "9M26: Rev CZK 238.5bn, EBITDA CZK 86.1bn (-17% YoY), OCF CZK 91.2bn (+41% YoY post windfall tax expiry), Capex CZK 46.0bn (+19% YoY), FCF (OCF-Capex) CZK 45.2bn; H1/9M net debt CZK 199.9bn-236.0bn."
+        "notes": "9M26 CFO jumped +41% YoY to CZK 91,249m as windfall tax expiry cut tax paid to CZK 14,768m (vs 39,105m 9M25); total cash interest paid CZK 6,221m; capex additions CZK 51,467m -> FCF CZK 39,782m. Gross debt CZK 292,283m (LT 214,022 + ST loans 22,438 + cur LT 55,823)."
       },
-      "calculated_ebitda": 86100.0,
+      "calculated_ebitda": 85785.0,
       "ocf": 91200.0,
-      "cfo": 91200.0,
-      "capex": 46000.0,
-      "fcf": 45200.0
+      "cfo": 91249.0,
+      "capex": 51467.0,
+      "fcf": 39782.0,
+      "ebit": 45995.0,
+      "da": 39790.0,
+      "cash_interest": 6221.0,
+      "tax_expense": 14768.0,
+      "cash": 48070.0,
+      "gross_debt": 292283.0,
+      "total_assets": 1012227.0,
+      "equity": 231874.0
     }
   ],
   "supplementary_data": {
@@ -1356,6 +1374,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A- / A3",
+      "price": 99.8,
+      "ytm": 4.95,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1510,6 +1541,14 @@
     ]
   },
   "historical_notes": [
+    {
+      "id": "cez-20261229",
+      "date": "29-Dec-26",
+      "title": "Primary IFRS Cash Flow & Balance Sheet Deepening (FY25 AFR & 9M26 Interim FS)",
+      "source": "CEZ FY25 AFR & Q3-26 Interim FS (CZK m)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Verified FY25 CFO CZK 64,193m, capex CZK 62,716m, tax paid CZK 47,482m, cash interest CZK 7,531m; 9M26 CFO CZK 91,249m (+41% YoY), capex CZK 51,467m, FCF CZK 39,782m post-windfall tax expiry."
+    },
     {
       "date": "2026-12-24",
       "title": "Peer Deepening \u2014 9M26 OCF (CZK 91.2bn) & Capex (CZK 46.0bn)",

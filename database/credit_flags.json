@@ -1,10 +1,10 @@
 {
-  "generated_at": "28-Dec-26",
+  "generated_at": "29-Dec-26",
   "summary": {
-    "improving": 189,
-    "deteriorating": 98,
+    "improving": 192,
+    "deteriorating": 99,
     "watch": 42,
-    "total_flagged": 329
+    "total_flagged": 333
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-26)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,7 +380,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-26)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1442,7 +1442,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1454,7 +1454,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-24)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -2533,6 +2533,60 @@
         }
       ]
     },
+    "acsa": {
+      "id": "acsa",
+      "name": "Airports Company South Africa SOC Ltd (ACSA)",
+      "ticker": "BIACSA",
+      "sector": "Infrastructure",
+      "region": "CEEMEA",
+      "country": "South Africa",
+      "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-816e-a3d4-cb4742882caf",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 2450.9,
+          "period": "2025A",
+          "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (ended 31-Mar-25, ZAR m)",
+          "explanation": "Generated ZAR 2,450.9m of positive free cash flow in 2025A (84% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "FY26",
+          "source": "Issuer Credit Rating (2026-12-29)",
+          "explanation": "Agency rating (Ba2 Positive / zaAA+ (Moody's, FY26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-12-29)",
+          "explanation": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driv"
+        }
+      ]
+    },
     "adnoc_gas": {
       "id": "adnoc_gas",
       "name": "ADNOC Gas plc",
@@ -2746,6 +2800,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-21)",
           "explanation": "Cyprus' largest bank holds EUR 23.48bn predominantly retail deposits (49% net LDR, >300% LCR) and slashed NPEs to 1.0% (144% coverage), generating EUR 383m 9M26 NPAT (18.9% ROTE) and 341 bps organic capital generation. With 20.6% CET1, 25.2% CAR, and 33.7% MRE"
+        }
+      ]
+    },
+    "bidvest": {
+      "id": "bidvest",
+      "name": "The Bidvest Group Limited",
+      "ticker": "BVT",
+      "sector": "Industrials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 6630.3,
+          "period": "2025A",
+          "source": "The Bidvest Group FY2025 Audited Comparative (1HFY26 Condensed Results Booklet, ZAR m)",
+          "explanation": "Generated ZAR 6,630.3m of positive free cash flow in 2025A (44% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "FY26",
+          "source": "Issuer Credit Rating (2026-12-29)",
+          "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-11-29)",
+          "explanation": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/Eu"
         }
       ]
     },
@@ -5557,48 +5665,6 @@
         }
       ]
     },
-    "bidvest": {
-      "id": "bidvest",
-      "name": "The Bidvest Group Limited",
-      "ticker": "BVT",
-      "sector": "Industrials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "FY26",
-          "source": "Issuer Credit Rating (2026-11-29)",
-          "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "FY26",
-          "source": "Desk Credit View (2026-11-29)",
-          "explanation": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/Eu"
-        }
-      ]
-    },
     "boa_bmce": {
       "id": "boa_bmce",
       "name": "BANK OF AFRICA — BMCE Group",
@@ -6592,6 +6658,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-13)",
           "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
+        }
+      ]
+    },
+    "net4gas": {
+      "id": "net4gas",
+      "name": "NET4GAS, s.r.o.",
+      "ticker": "NETGAS",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Czech Republic",
+      "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-81bd-8fd4-ca5aa08489ba",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (CZK M)",
+          "metric_value": 3421.0,
+          "period": "2025A",
+          "source": "NET4GAS Group Consolidated Annual Report 2025 (IFRS-EU, signed 27-Mar-26, CZK m)",
+          "explanation": "Generated CZK 3,421.0m of positive free cash flow in 2025A (73% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-29)",
+          "explanation": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO ČEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-203"
         }
       ]
     },
@@ -8532,10 +8640,10 @@
           "severity": "medium",
           "title": "Strong Free Cash Flow Conversion",
           "metric_label": "FCF (CZK M)",
-          "metric_value": 67600.0,
+          "metric_value": 1477.0,
           "period": "2025A",
-          "source": "ČEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
-          "explanation": "Generated CZK 67,600.0m of positive free cash flow in 2025A (49% of EBITDA), supporting organic deleveraging and bondholder carry."
+          "source": "CEZ Group Audited Consolidated Annual Financial Report 2025 (IFRS-EU, CZK m)",
+          "explanation": "Generated CZK 1,477.0m of positive free cash flow in 2025A (1% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -9109,6 +9217,36 @@
         }
       ]
     },
+    "barwa": {
+      "id": "barwa",
+      "name": "Barwa Real Estate Company Q.P.S.C.",
+      "ticker": "BRES",
+      "sector": "Real Estate",
+      "region": "Middle East",
+      "country": "Qatar",
+      "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-81ae-a631-c09d3dde0df2",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (QAR M)",
+          "metric_value": 609.6,
+          "period": "2025A",
+          "source": "Barwa Real Estate Annual Report 2025 (EY-audited IFRS, signed 09-Feb-26, QAR m)",
+          "explanation": "Generated QAR 609.6m of positive free cash flow in 2025A (52% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
     "bazan": {
       "id": "bazan",
       "name": "Bazan Group (Oil Refineries Ltd.)",
@@ -9580,6 +9718,36 @@
           "period": "H126",
           "source": "Fibabanka H1 2026 Consolidated BRSA Financial Report (fibabanka.com.tr)",
           "explanation": "Strong H126 total car (%) of 18.17% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    "freedom_holding": {
+      "id": "freedom_holding",
+      "name": "Freedom Holding Corp.",
+      "ticker": "FRHC",
+      "sector": "Diversified Financials",
+      "region": "CEEMEA",
+      "country": "Kazakhstan",
+      "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-816e-ba8c-c3f9064a4dce",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -36.9,
+          "period": "2026A",
+          "source": "Freedom Holding Corp. Form 10-K FY2026 (ended 31-Mar-26, filed 01-Jun-26, USD m)",
+          "explanation": "Reported 2026A free cash flow was -USD 36.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },
@@ -13822,7 +13990,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -13858,7 +14026,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-26)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -14044,7 +14212,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14080,7 +14248,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-26)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -15142,7 +15310,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-29)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -15154,7 +15322,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-24)",
+          "source": "Desk Credit View (2026-12-29)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -16234,6 +16402,60 @@
       ]
     },
     {
+      "id": "acsa",
+      "name": "Airports Company South Africa SOC Ltd (ACSA)",
+      "ticker": "BIACSA",
+      "sector": "Infrastructure",
+      "region": "CEEMEA",
+      "country": "South Africa",
+      "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-816e-a3d4-cb4742882caf",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 2450.9,
+          "period": "2025A",
+          "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (ended 31-Mar-25, ZAR m)",
+          "explanation": "Generated ZAR 2,450.9m of positive free cash flow in 2025A (84% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "FY26",
+          "source": "Issuer Credit Rating (2026-12-29)",
+          "explanation": "Agency rating (Ba2 Positive / zaAA+ (Moody's, FY26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-12-29)",
+          "explanation": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driv"
+        }
+      ]
+    },
+    {
       "id": "adnoc_gas",
       "name": "ADNOC Gas plc",
       "ticker": "ADNOCGAS",
@@ -16446,6 +16668,60 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-21)",
           "explanation": "Cyprus' largest bank holds EUR 23.48bn predominantly retail deposits (49% net LDR, >300% LCR) and slashed NPEs to 1.0% (144% coverage), generating EUR 383m 9M26 NPAT (18.9% ROTE) and 341 bps organic capital generation. With 20.6% CET1, 25.2% CAR, and 33.7% MRE"
+        }
+      ]
+    },
+    {
+      "id": "bidvest",
+      "name": "The Bidvest Group Limited",
+      "ticker": "BVT",
+      "sector": "Industrials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 6630.3,
+          "period": "2025A",
+          "source": "The Bidvest Group FY2025 Audited Comparative (1HFY26 Condensed Results Booklet, ZAR m)",
+          "explanation": "Generated ZAR 6,630.3m of positive free cash flow in 2025A (44% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "FY26",
+          "source": "Issuer Credit Rating (2026-12-29)",
+          "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "FY26",
+          "source": "Desk Credit View (2026-11-29)",
+          "explanation": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/Eu"
         }
       ]
     },
@@ -19258,48 +19534,6 @@
       ]
     },
     {
-      "id": "bidvest",
-      "name": "The Bidvest Group Limited",
-      "ticker": "BVT",
-      "sector": "Industrials",
-      "region": "Africa",
-      "country": "South Africa",
-      "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
-      "spread_bp": null,
-      "ytm": null,
-      "price": null,
-      "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
-      "direction": "improving",
-      "recommendation": "Overweight / Opportunistic",
-      "score": 25,
-      "flags": [
-        {
-          "code": "outlook_positive",
-          "category": "rating_outlook",
-          "direction": "improving",
-          "severity": "medium",
-          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
-          "metric_label": "Rating Outlook",
-          "metric_value": "Positive Outlook",
-          "period": "FY26",
-          "source": "Issuer Credit Rating (2026-11-29)",
-          "explanation": "Agency rating (BB Stable (Fitch) / Ba2 Positive (Moody's)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
-        },
-        {
-          "code": "stance_overweight",
-          "category": "desk_stance",
-          "direction": "improving",
-          "severity": "low",
-          "title": "Desk Stance: Overweight Fundamental Conviction",
-          "metric_label": "Desk Verdict",
-          "metric_value": "Overweight",
-          "period": "FY26",
-          "source": "Desk Credit View (2026-11-29)",
-          "explanation": "Bidvest delivered exceptional FY26 (ended Jun-26) cash generation with ZAR 17.2bn operating cash flow (+17% YoY), ZAR 14.9bn EBITDA, and net leverage dropping 30 bps to 1.9x. Rated 'BB' Stable by Fitch and 'Ba2' Positive by Moody's, Bidvest pairs growing UK/Eu"
-        }
-      ]
-    },
-    {
       "id": "boa_bmce",
       "name": "BANK OF AFRICA — BMCE Group",
       "ticker": "BOA",
@@ -20292,6 +20526,48 @@
           "period": "9M26",
           "source": "Desk Credit View (2026-12-13)",
           "explanation": "Bank Millennium's 9M26 net profit jumped +30% YoY to PLN 1,109m as legacy CHF mortgage legal provisions collapsed 56–63% YoY. Combined with PLN 1.5bn AT1 (Jan-26) and EUR 500m Tier 2 (May-26), TCR stands at 20.6% with a conservative 58% LDR — strong fundamenta"
+        }
+      ]
+    },
+    {
+      "id": "net4gas",
+      "name": "NET4GAS, s.r.o.",
+      "ticker": "NETGAS",
+      "sector": "Utilities",
+      "region": "CEEMEA",
+      "country": "Czech Republic",
+      "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-81bd-8fd4-ca5aa08489ba",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (CZK M)",
+          "metric_value": 3421.0,
+          "period": "2025A",
+          "source": "NET4GAS Group Consolidated Annual Report 2025 (IFRS-EU, signed 27-Mar-26, CZK m)",
+          "explanation": "Generated CZK 3,421.0m of positive free cash flow in 2025A (73% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "2025A",
+          "source": "Desk Credit View (2026-12-29)",
+          "explanation": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO ČEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-203"
         }
       ]
     },
@@ -22232,10 +22508,10 @@
           "severity": "medium",
           "title": "Strong Free Cash Flow Conversion",
           "metric_label": "FCF (CZK M)",
-          "metric_value": 67600.0,
+          "metric_value": 1477.0,
           "period": "2025A",
-          "source": "ČEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
-          "explanation": "Generated CZK 67,600.0m of positive free cash flow in 2025A (49% of EBITDA), supporting organic deleveraging and bondholder carry."
+          "source": "CEZ Group Audited Consolidated Annual Financial Report 2025 (IFRS-EU, CZK m)",
+          "explanation": "Generated CZK 1,477.0m of positive free cash flow in 2025A (1% of EBITDA), supporting organic deleveraging and bondholder carry."
         }
       ]
     },
@@ -22810,6 +23086,36 @@
       ]
     },
     {
+      "id": "barwa",
+      "name": "Barwa Real Estate Company Q.P.S.C.",
+      "ticker": "BRES",
+      "sector": "Real Estate",
+      "region": "Middle East",
+      "country": "Qatar",
+      "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-81ae-a631-c09d3dde0df2",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 15,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (QAR M)",
+          "metric_value": 609.6,
+          "period": "2025A",
+          "source": "Barwa Real Estate Annual Report 2025 (EY-audited IFRS, signed 09-Feb-26, QAR m)",
+          "explanation": "Generated QAR 609.6m of positive free cash flow in 2025A (52% of EBITDA), supporting organic deleveraging and bondholder carry."
+        }
+      ]
+    },
+    {
       "id": "bazan",
       "name": "Bazan Group (Oil Refineries Ltd.)",
       "ticker": "ORL",
@@ -23280,6 +23586,36 @@
           "period": "H126",
           "source": "Fibabanka H1 2026 Consolidated BRSA Financial Report (fibabanka.com.tr)",
           "explanation": "Strong H126 total car (%) of 18.17% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        }
+      ]
+    },
+    {
+      "id": "freedom_holding",
+      "name": "Freedom Holding Corp.",
+      "ticker": "FRHC",
+      "sector": "Diversified Financials",
+      "region": "CEEMEA",
+      "country": "Kazakhstan",
+      "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4451d0ad-68c6-816e-ba8c-c3f9064a4dce",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -15,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -36.9,
+          "period": "2026A",
+          "source": "Freedom Holding Corp. Form 10-K FY2026 (ended 31-Mar-26, filed 01-Jun-26, USD m)",
+          "explanation": "Reported 2026A free cash flow was -USD 36.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
         }
       ]
     },

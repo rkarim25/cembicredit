@@ -1,0 +1,245 @@
+{
+  "metadata": {
+    "id": "acsa",
+    "name": "Airports Company South Africa SOC Ltd (ACSA)",
+    "ticker": "BIACSA",
+    "country": "South Africa",
+    "region": "CEEMEA",
+    "sector": "Infrastructure",
+    "type": "corp",
+    "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+    "tier": "BB",
+    "benchmark_bond": "AIRL01 (CPI+3.64% Apr-28), AIR04U (11.59% Oct-29), AIR05 (10.0% May-30), AIRF04 (Dec-32)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "ACSA_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ACSA_Credit_Model.xlsx",
+    "last_updated": "2026-12-29",
+    "model_type": "corporate",
+    "financials_currency": "ZAR",
+    "provenance": "Built 29-Dec-26 from AGSA-Audited FY2024 & FY2025 Annual Financial Statements (year ended 31-Mar-25) & JSE SENS / IR FY2026 Audited Results (year ended 31-Mar-26, ZAR m); quotes await [BBG].",
+    "notion_id": "4451d0ad-68c6-816e-a3d4-cb4742882caf"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (FY2024 Restated Comparative, ended 31-Mar-24, ZAR m)",
+      "revenue": 7016.0,
+      "calculated_ebitda": 2798.9,
+      "reported_ebitda": 2798.9,
+      "ebitda": 2798.9,
+      "da": 1166.7,
+      "ebit": 1632.2,
+      "net_profit": 472.2,
+      "cfo": 3347.3,
+      "capex": 468.6,
+      "cash_interest": 612.2,
+      "tax_expense": 370.5,
+      "fcf": 2878.7,
+      "cash": 2850.2,
+      "gross_debt": 8982.1,
+      "net_debt": 6131.9,
+      "total_assets": 31617.7,
+      "equity": 18856.4,
+      "observations": {
+        "notes": "FY ended 31-Mar-24 (restated). Reported EBITDA R2,798.9m (excl. R243.3m investment property FV gain). Capex = PPE (400.5) + IP (0.5) + intangibles (67.6) = R468.6m. Gross debt R8,982.1m incl. R2,988.7m redeemable prefs; FCF = CFO (3,347.3) - capex (468.6) = R2,878.7m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (ended 31-Mar-25, ZAR m)",
+      "revenue": 7892.1,
+      "calculated_ebitda": 2906.3,
+      "reported_ebitda": 2906.3,
+      "ebitda": 2906.3,
+      "da": 1280.1,
+      "ebit": 1626.2,
+      "net_profit": 1125.4,
+      "cfo": 3305.1,
+      "capex": 854.2,
+      "cash_interest": 1216.9,
+      "tax_expense": 189.1,
+      "fcf": 2450.9,
+      "cash": 2672.6,
+      "gross_debt": 7559.4,
+      "net_debt": 4886.8,
+      "total_assets": 32018.7,
+      "equity": 19929.5,
+      "observations": {
+        "notes": "FY ended 31-Mar-25. Reported EBITDA R2,906.3m (36.8% margin, excl. R327.1m IP FV gain). Capex = PPE (809.7) + IP (0.7) + intangibles (43.7) = R854.2m. Cash interest paid R1,216.9m includes R551m catch-up redemption/dividend on redeemable prefs. Gross borrowings R7,559.4m (bonds R4,378.7m + DFI loans R741.5m + redeemable prefs R2,437.8m + R1.5m other)."
+      }
+    },
+    {
+      "period": "FY26",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "ACSA FY2026 Audited Results (year ended 31-Mar-26, JSE SENS / IR, Sep-26, ZAR m)",
+      "revenue": 8808.0,
+      "calculated_ebitda": 2840.0,
+      "reported_ebitda": 2840.0,
+      "ebitda": 2840.0,
+      "net_profit": 1200.0,
+      "capex": 2580.0,
+      "cash": 6400.0,
+      "gross_debt": 7500.0,
+      "net_debt": 1100.0,
+      "observations": {
+        "notes": "FY ended 31-Mar-26: Revenue +11.6% YoY to R8.81bn (41m+ passengers, +8.6% YoY), PBT R1.99bn (+10.1%), PAT R1.20bn (+5.3%), EBITDA R2.84bn (-1.6% on +33.9% staff cost & R190.5m impairment), finance costs R618.3m. Gross borrowings R7.5bn vs R6.4bn cash & short-term investments -> R1.1bn net debt (6% gearing, 0.4x net leverage)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "ACSA Domestic DMTN Bonds (AIRL01 Apr-28, AIR04U Oct-29, AIR05 May-30, AIRF02/03/04)",
+      "instrument_type": "JSE Listed Senior Unsecured Bonds",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 257.6,
+      "coupon": "CPI+3.64% / 10%-11.59% / 3m JIBAR+2.55%-3.30%",
+      "maturity": "2032-12-31",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African",
+      "notes": "FY25 carrying R4,378.7m across 6 active lines: AIRL01 (R1,932m Apr-28), AIR05 (R846m May-30), AIR04U (R525m Oct-29), AIRF04 (R504m Dec-32), AIRF02 (R360m Nov-27), AIRF03 (R212m Nov-29)."
+    },
+    {
+      "tranche_name": "8.20% Cumulative Redeemable Preference Shares due Mar 2031",
+      "instrument_type": "Mandatorily Redeemable Preference Shares (Debt-Accounted)",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 143.4,
+      "coupon": "8.200% Fixed (Compounded Quarterly)",
+      "maturity": "2031-03-31",
+      "seniority": "Subordinated Debt-Accounted Preference Shares",
+      "governing_law": "South African",
+      "notes": "R2,324.75m par + R113.0m accrued dividend = R2,437.8m carrying at 31-Mar-25 (down from R2,988.7m in FY24 after R551m catch-up payment)."
+    },
+    {
+      "tranche_name": "DFI Loans (AFD 10.55% Jan-26 & DBSA 8.774% Nov-27)",
+      "instrument_type": "Senior Unsecured DFI Loans",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 43.6,
+      "coupon": "10.55% / 8.774% Fixed",
+      "maturity": "2027-11-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South African",
+      "notes": "FY25 carrying R741.5m (DBSA R542.3m Nov-27 + AFD R199.2m matured Jan-26)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 826.4,
+    "2027": 948.0,
+    "2028": 1931.8,
+    "2029": 737.3,
+    "2030_plus": 3115.9
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 6.5,
+    "restructuring_framework": "South African Companies Act / PFMA Schedule 2 SOE",
+    "thesis": "Monopoly owner of South Africa's 9 principal airports (74.6% state-owned, R24.8bn PPE/IP hard asset base) with FY26 cash & ST investments of R6.4bn vs R7.5bn gross borrowings (0.4x net leverage, 6% gearing) and R2.4bn junior preference share cushion beneath senior DMTN bonds."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Moody's Ba2 Positive (BCA ba2); FY26 gearing 6%, FFO/debt high-20s%, net debt ~R1.1bn (0.4x EBITDA).",
+    "tariff_framework": "Regulated 5-year Economic Regulating Committee (ERC) Permission; +6.2% tariff hike implemented Apr-2026.",
+    "headroom": "Substantial liquidity (R6.4bn cash & ST investments) covers 5+ years of scheduled debt service ahead of ZAR 21.7bn FY24-28 capex ramp."
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "ZAR 21.7bn FY24-28 Multi-Year Airport Infrastructure Capex & Liquidity",
+      "management_target": "Deliver R21.7bn 5-year capex programme while keeping gearing <35% and strong Moody's/S&P headroom",
+      "current_runrate": "FY26 gearing fell to 6% (R6.4bn cash vs R7.5bn debt); FY26 capex stepped up to R2.58bn (Moody's Positive outlook)",
+      "tracking_status": "On Track"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-29",
+    "verdict": {
+      "stance": "Overweight / High-Grade SA SOE Proxy",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driving Moody's Positive outlook (Ba2). Upcoming R21.7bn capex execution is well buffered by internal cash flow and R2.4bn junior preference shares."
+    },
+    "positives": [
+      "Regulated national airport monopoly (74.6% South African government-owned) handling >41m passengers (+8.6% YoY in FY26).",
+      "Fortress balance sheet: FY26 gross debt fell to R7.5bn vs R6.4bn cash/investments (6% gearing, 0.4x net leverage).",
+      "Senior DMTN bondholders sit ahead of R2.44bn cumulative redeemable preference shares (due Mar-31).",
+      "Moody's Positive outlook on Ba2 IDR supported by Apr-26 +6.2% tariff hike and high-20s% FFO/debt."
+    ],
+    "negatives": [
+      "Massive ZAR 21.7bn 2024-2028 capex pipeline requires significant procurement execution ramp-up (FY26 spend R2.58bn).",
+      "Cost inflation (+33.9% FY26 staff costs & R190.5m impairment) trimmed FY26 EBITDA margin from 36.8% to 32.2%.",
+      "AGSA audit noted R333m irregular procurement expenditure in FY25 under PFMA rules; sovereign rating cap (Ba2)."
+    ],
+    "background": {
+      "operational_perimeter": "Owns and operates 9 South African airports including OR Tambo International (Johannesburg), Cape Town International, and King Shaka International (Durban).",
+      "ownership_and_parentage": "74.6% Government of South Africa (Department of Transport); 20.0% Public Investment Corporation (PIC); 5.4% empowerment/other."
+    },
+    "recent_drivers": [
+      "FY26 (Mar-26) revenue rose 11.6% YoY to R8.81bn and PAT rose 5.3% to R1.20bn; cash & ST investments built to R6.4bn vs R7.5bn borrowings.",
+      "Moody's shifted Ba2 outlook to Positive on traffic recovery and April 2026 +6.2% tariff uplift."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-31",
+        "event": "H1 FY27 Interim Results (6M ended 30-Sep-26) & Capex Acceleration Check",
+        "impact": "Medium \u2014 tracks FY27 passenger growth and tariff pass-through."
+      },
+      {
+        "date": "2027-11-30",
+        "event": "AIRF02 (R356m) & DBSA (R542m) maturities + potential JIBAR-to-ZARONIA transition",
+        "impact": "Low \u2014 easily covered by R6.4bn cash buffer."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How will the R21.7bn 2024-2028 capex ramp be phased across FY27-FY29, and how much new DMTN debt issuance is planned?",
+        "relevance": "Determines whether net leverage rises from 0.4x toward 2.0x.",
+        "conviction_trigger": "Capex funded >60% via internal cash preserves Ba1 upgrade path."
+      },
+      {
+        "question": "What is the remediation plan for the FY25 R333m PFMA irregular procurement findings and staff cost inflation?",
+        "relevance": "Key governance and margin discipline check.",
+        "conviction_trigger": "Clean AGSA audit and EBITDA margin recovery >35%."
+      }
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-01-31",
+    "period_reporting": "H1 FY2027 Interim Results (6M ended 30-Sep-26)",
+    "confirmation_status": "Estimated (JSE SENS Cycle)",
+    "ir_webcast_url": "https://www.airports.co.za/business/investor-relations/financial-information"
+  },
+  "historical_notes": [
+    {
+      "id": "acsa-20261229",
+      "date": "29-Dec-26",
+      "title": "Initial Dossier \u2014 ACSA (AGSA Audited FY24-25 & FY26 Results)",
+      "source": "ACSA FY2025 AFS & FY2026 JSE SENS / IR Results",
+      "status": "Archived / Previous Note Run",
+      "summary": "FY25 rev R7,892m, EBITDA R2,906m, FCF R2,451m; FY26 rev R8,808m, EBITDA R2,840m, PAT R1,200m, gross debt R7.5bn vs cash R6.4bn (6% gearing)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 2798.9,
+      "fcf": 2878.7,
+      "guidance_status": "On Track"
+    }
+  ]
+}

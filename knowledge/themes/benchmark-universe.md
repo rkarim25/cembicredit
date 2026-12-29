@@ -32,7 +32,7 @@ State-owned issuers with explicit or implicit support sit in EMBI by index rule 
 
 ## CEMBI Broad Diversified, CEEMEA
 
-The corporate universe lives in `database/issuers/*.json` (380 issuers today: 234 corporates, 146 banks; 376 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
+The corporate universe lives in `database/issuers/*.json` (385 issuers today: 239 corporates, 146 banks; 381 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
 
 | CEEMEA country | Where CEMBI weight sits | Issuers covered (examples) |
 |---|---|---|
@@ -97,3 +97,10 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - **Ukraine**: Added Interpipe Holdings PLC (`interpipe`, Metals & Mining, H125 EBITDA $160.9m / net cash $12.8m pre-May-26 full redemption of $300m 8.375% Eurobond) and JSC Ukreximbank (`ukreximbank`, Banks, FY25 net profit UAH 6.96bn / 1Q26 CAR 17.5% / Stage 3 NPL down to 23.6% / `XS2010039209` Nov-29 Sub LPN).
 - **Kazakhstan**: Added Nostrum Oil & Gas PLC (`nostrum`, Energy, Distressed Wind-Down post Oct-26 Zhaikmunai sale & $240m SSN par payoff leaving ~$100m 1%/13% SUN stub `USN64884AE41`).
 - **Saudi Arabia (Supranational)**: Added Islamic Development Bank (`isdb`, Banks/MDB, `Aaa/AAA/AAA`, FY25 assets $42.37bn / equity $18.07bn / S&P RAC 64.0% / 95.5% sovereign-guaranteed portfolio).
+
+## 29-Dec-26 Universe Expansion (+5 CEEMEA Issuers -> 385 Issuers Total)
+- **Czech Republic**: Added NET4GAS, s.r.o. (`net4gas`, Utilities, Fitch `BBB+` / Sr Unsecured `A-`, audited FY25 rev CZK 6,457m / FCF +CZK 3,421m / borrowings slashed ~30% to CZK 23.8bn ahead of RP6 single revenue cap).
+- **Kazakhstan**: Added Freedom Holding Corp. (`freedom_holding`, Diversified Financials, SEC 10-K/10-Q H1 FY27 rev $1,642.6m / assets $16.61bn / equity $2.02bn / $1.40bn Freedom SPC bonds).
+- **Bahrain**: Added Beyon B.S.C. (`beyon`, TMT, KPMG-audited FY25 & reviewed 9M26 rev BD 372.8m / EBITDA BD 139.3m / FCF +BD 49.8m / ex-lease net debt ~1.1x).
+- **Qatar**: Added Barwa Real Estate Company Q.P.S.C. (`barwa`, Real Estate, EY-reviewed 9M26 rev QAR 1,567m / Cash EBITDA QAR 974m / FCF +QAR 772m / QAR 12.92bn Islamic debt vs QAR 32.0bn IP).
+- **South Africa**: Added Airports Company South Africa SOC Ltd (`acsa`, Infrastructure, Moody's `Ba2 Positive`, AGSA FY25 & FY26 rev R8.81bn / EBITDA R2.84bn / R7.5bn debt vs R6.4bn cash = 0.4x net leverage).

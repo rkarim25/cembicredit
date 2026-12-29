@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -157,7 +157,7 @@
     "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-29",
     "verdict": {
       "stance": "Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27",
       "target_price": null,
@@ -240,6 +240,14 @@
     "source": "airBaltic IR / SDNY Bankruptcy Docket"
   },
   "historical_notes": [
+    {
+      "id": "airbaltic-20261229",
+      "date": "29-Dec-26",
+      "title": "Confirmed Receipt of EUR 125m Tranche 2 State-Guaranteed DIP",
+      "source": "airBaltic Release / LSM.lv (late Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Confirmed receipt of EUR 125m Tranche 2 DIP under SDNY Ch.11 final order & Latvian state guarantee; all flights and ticketing continue normally."
+    },
     {
       "id": "airbaltic-20261228",
       "date": "28-Dec-26",
@@ -493,6 +501,19 @@
       "date": "2026-12-28",
       "period_name": "2026-12-28",
       "timestamp": "2026-12-28T05:26:53.356036",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

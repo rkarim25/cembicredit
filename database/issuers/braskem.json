@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-29",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -2058,10 +2058,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-29",
+      "period_name": "2026-12-29",
+      "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-29",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -2087,6 +2100,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "Late-Dec 2026: Brazil's Executive Management Committee (Gecex) approved full antidumping duties on US/Canadian PE imports through Apr-2031 and extended PP duties on South Africa/India through Dec-2031, supporting domestic resin spreads alongside Borealis supply renewal amid $10.9bn RJ stay.",
       "25\u201326 Dec 26 Carlos Slim 3.2% Equity Stake: Control Empresarial disclosed ~3.2% Braskem stake (~11.2m shares) as S\u00e3o Paulo 2nd Bankruptcy Court's 30-day extrajudicial restructuring adhesion window progresses.",
       "22-Dec-26 Cama\u00e7ari DCPD Product Launch & S\u00e3o Paulo 30-Day Adhesion Window: Launched enhanced dicyclopentadiene (DCPD) specialty resin grade in Cama\u00e7ari alongside S\u00e3o Paulo 2nd Bankruptcy Court's 30-day window to formalize creditor adhesions and file its definitive extrajudicial restructuring plan (lawsuit stay maintained through Jun-27).",
       "18-Dec-26 S\u00e3o Paulo Extrajudicial Restructuring Order: 2nd Bankruptcy Court granted 30-day window for creditors to formalize adhesions and file definitive plan while extending restructuring stay until 20-Jun-27; separately launched 20 ktpa Bahia specialty DCPD line.",
@@ -2168,6 +2182,14 @@
     }
   ],
   "historical_notes": [
+    {
+      "id": "braskem-20261229",
+      "date": "29-Dec-26",
+      "title": "Brazil Gecex Antidumping Duties Approved Through 2031",
+      "source": "Braskem Market Filing / Nasdaq / ADVFN (late Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Brazil Gecex approved PE antidumping duties on US/Canada through Apr-31 and extended PP duties on SA/India through Dec-31; Borealis supply contract renewed."
+    },
     {
       "id": "braskem-20261228",
       "date": "28-Dec-26",

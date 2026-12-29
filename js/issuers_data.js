@@ -321,6 +321,19 @@ const MASTER_ISSUERS = [
         "ebitda": 231055.0,
         "fcf": 102223.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 231055.0,
+        "fcf": 102223.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -894,6 +907,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -1364,6 +1390,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -1977,6 +2016,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba2 / BB- / AAA(zaf)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba2 / BB- / AAA(zaf)",
         "price": null,
         "ytm": null,
@@ -2673,6 +2725,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B (Fitch) / AA-(nga)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -2741,6 +2806,253 @@ const MASTER_ISSUERS = [
     "supplementary_data": {
       "debt_maturities_quality": "legacy_unverified_needs_prospectus"
     }
+  },
+  {
+    "metadata": {
+      "id": "acsa",
+      "name": "Airports Company South Africa SOC Ltd (ACSA)",
+      "ticker": "BIACSA",
+      "country": "South Africa",
+      "region": "CEEMEA",
+      "sector": "Infrastructure",
+      "type": "corp",
+      "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+      "tier": "BB",
+      "benchmark_bond": "AIRL01 (CPI+3.64% Apr-28), AIR04U (11.59% Oct-29), AIR05 (10.0% May-30), AIRF04 (Dec-32)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "ACSA_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/ACSA_Credit_Model.xlsx",
+      "last_updated": "2026-12-29",
+      "model_type": "corporate",
+      "financials_currency": "ZAR",
+      "provenance": "Built 29-Dec-26 from AGSA-Audited FY2024 & FY2025 Annual Financial Statements (year ended 31-Mar-25) & JSE SENS / IR FY2026 Audited Results (year ended 31-Mar-26, ZAR m); quotes await [BBG].",
+      "notion_id": "4451d0ad-68c6-816e-a3d4-cb4742882caf",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "ZAR",
+        "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (FY2024 Restated Comparative, ended 31-Mar-24, ZAR m)",
+        "revenue": 7016.0,
+        "calculated_ebitda": 2798.9,
+        "reported_ebitda": 2798.9,
+        "ebitda": 2798.9,
+        "da": 1166.7,
+        "ebit": 1632.2,
+        "net_profit": 472.2,
+        "cfo": 3347.3,
+        "capex": 468.6,
+        "cash_interest": 612.2,
+        "tax_expense": 370.5,
+        "fcf": 2878.7,
+        "cash": 2850.2,
+        "gross_debt": 8982.1,
+        "net_debt": 6131.9,
+        "total_assets": 31617.7,
+        "equity": 18856.4,
+        "observations": {
+          "notes": "FY ended 31-Mar-24 (restated). Reported EBITDA R2,798.9m (excl. R243.3m investment property FV gain). Capex = PPE (400.5) + IP (0.5) + intangibles (67.6) = R468.6m. Gross debt R8,982.1m incl. R2,988.7m redeemable prefs; FCF = CFO (3,347.3) - capex (468.6) = R2,878.7m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "ZAR",
+        "source": "ACSA AGSA-Audited FY2025 Annual Financial Statements (ended 31-Mar-25, ZAR m)",
+        "revenue": 7892.1,
+        "calculated_ebitda": 2906.3,
+        "reported_ebitda": 2906.3,
+        "ebitda": 2906.3,
+        "da": 1280.1,
+        "ebit": 1626.2,
+        "net_profit": 1125.4,
+        "cfo": 3305.1,
+        "capex": 854.2,
+        "cash_interest": 1216.9,
+        "tax_expense": 189.1,
+        "fcf": 2450.9,
+        "cash": 2672.6,
+        "gross_debt": 7559.4,
+        "net_debt": 4886.8,
+        "total_assets": 32018.7,
+        "equity": 19929.5,
+        "observations": {
+          "notes": "FY ended 31-Mar-25. Reported EBITDA R2,906.3m (36.8% margin, excl. R327.1m IP FV gain). Capex = PPE (809.7) + IP (0.7) + intangibles (43.7) = R854.2m. Cash interest paid R1,216.9m includes R551m catch-up redemption/dividend on redeemable prefs. Gross borrowings R7,559.4m (bonds R4,378.7m + DFI loans R741.5m + redeemable prefs R2,437.8m + R1.5m other)."
+        }
+      },
+      {
+        "period": "FY26",
+        "is_audited": true,
+        "currency": "ZAR",
+        "source": "ACSA FY2026 Audited Results (year ended 31-Mar-26, JSE SENS / IR, Sep-26, ZAR m)",
+        "revenue": 8808.0,
+        "calculated_ebitda": 2840.0,
+        "reported_ebitda": 2840.0,
+        "ebitda": 2840.0,
+        "net_profit": 1200.0,
+        "capex": 2580.0,
+        "cash": 6400.0,
+        "gross_debt": 7500.0,
+        "net_debt": 1100.0,
+        "observations": {
+          "notes": "FY ended 31-Mar-26: Revenue +11.6% YoY to R8.81bn (41m+ passengers, +8.6% YoY), PBT R1.99bn (+10.1%), PAT R1.20bn (+5.3%), EBITDA R2.84bn (-1.6% on +33.9% staff cost & R190.5m impairment), finance costs R618.3m. Gross borrowings R7.5bn vs R6.4bn cash & short-term investments -> R1.1bn net debt (6% gearing, 0.4x net leverage)."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "ACSA Domestic DMTN Bonds (AIRL01 Apr-28, AIR04U Oct-29, AIR05 May-30, AIRF02/03/04)",
+        "instrument_type": "JSE Listed Senior Unsecured Bonds",
+        "currency": "ZAR",
+        "amount_outstanding_usd_m": 257.6,
+        "coupon": "CPI+3.64% / 10%-11.59% / 3m JIBAR+2.55%-3.30%",
+        "maturity": "2032-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "South African",
+        "notes": "FY25 carrying R4,378.7m across 6 active lines: AIRL01 (R1,932m Apr-28), AIR05 (R846m May-30), AIR04U (R525m Oct-29), AIRF04 (R504m Dec-32), AIRF02 (R360m Nov-27), AIRF03 (R212m Nov-29)."
+      },
+      {
+        "tranche_name": "8.20% Cumulative Redeemable Preference Shares due Mar 2031",
+        "instrument_type": "Mandatorily Redeemable Preference Shares (Debt-Accounted)",
+        "currency": "ZAR",
+        "amount_outstanding_usd_m": 143.4,
+        "coupon": "8.200% Fixed (Compounded Quarterly)",
+        "maturity": "2031-03-31",
+        "seniority": "Subordinated Debt-Accounted Preference Shares",
+        "governing_law": "South African",
+        "notes": "R2,324.75m par + R113.0m accrued dividend = R2,437.8m carrying at 31-Mar-25 (down from R2,988.7m in FY24 after R551m catch-up payment)."
+      },
+      {
+        "tranche_name": "DFI Loans (AFD 10.55% Jan-26 & DBSA 8.774% Nov-27)",
+        "instrument_type": "Senior Unsecured DFI Loans",
+        "currency": "ZAR",
+        "amount_outstanding_usd_m": 43.6,
+        "coupon": "10.55% / 8.774% Fixed",
+        "maturity": "2027-11-30",
+        "seniority": "Senior Unsecured",
+        "governing_law": "South African",
+        "notes": "FY25 carrying R741.5m (DBSA R542.3m Nov-27 + AFD R199.2m matured Jan-26)."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 826.4,
+      "2027": 948.0,
+      "2028": 1931.8,
+      "2029": 737.3,
+      "2030_plus": 3115.9
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 6.5,
+      "restructuring_framework": "South African Companies Act / PFMA Schedule 2 SOE",
+      "thesis": "Monopoly owner of South Africa's 9 principal airports (74.6% state-owned, R24.8bn PPE/IP hard asset base) with FY26 cash & ST investments of R6.4bn vs R7.5bn gross borrowings (0.4x net leverage, 6% gearing) and R2.4bn junior preference share cushion beneath senior DMTN bonds."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Moody's Ba2 Positive (BCA ba2); FY26 gearing 6%, FFO/debt high-20s%, net debt ~R1.1bn (0.4x EBITDA).",
+      "tariff_framework": "Regulated 5-year Economic Regulating Committee (ERC) Permission; +6.2% tariff hike implemented Apr-2026.",
+      "headroom": "Substantial liquidity (R6.4bn cash & ST investments) covers 5+ years of scheduled debt service ahead of ZAR 21.7bn FY24-28 capex ramp."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "ZAR 21.7bn FY24-28 Multi-Year Airport Infrastructure Capex & Liquidity",
+        "management_target": "Deliver R21.7bn 5-year capex programme while keeping gearing <35% and strong Moody's/S&P headroom",
+        "current_runrate": "FY26 gearing fell to 6% (R6.4bn cash vs R7.5bn debt); FY26 capex stepped up to R2.58bn (Moody's Positive outlook)",
+        "tracking_status": "On Track"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-29",
+      "verdict": {
+        "stance": "Overweight / High-Grade SA SOE Proxy",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driving Moody's Positive outlook (Ba2). Upcoming R21.7bn capex execution is well buffered by internal cash flow and R2.4bn junior preference shares."
+      },
+      "positives": [
+        "Regulated national airport monopoly (74.6% South African government-owned) handling >41m passengers (+8.6% YoY in FY26).",
+        "Fortress balance sheet: FY26 gross debt fell to R7.5bn vs R6.4bn cash/investments (6% gearing, 0.4x net leverage).",
+        "Senior DMTN bondholders sit ahead of R2.44bn cumulative redeemable preference shares (due Mar-31).",
+        "Moody's Positive outlook on Ba2 IDR supported by Apr-26 +6.2% tariff hike and high-20s% FFO/debt."
+      ],
+      "negatives": [
+        "Massive ZAR 21.7bn 2024-2028 capex pipeline requires significant procurement execution ramp-up (FY26 spend R2.58bn).",
+        "Cost inflation (+33.9% FY26 staff costs & R190.5m impairment) trimmed FY26 EBITDA margin from 36.8% to 32.2%.",
+        "AGSA audit noted R333m irregular procurement expenditure in FY25 under PFMA rules; sovereign rating cap (Ba2)."
+      ],
+      "background": {
+        "operational_perimeter": "Owns and operates 9 South African airports including OR Tambo International (Johannesburg), Cape Town International, and King Shaka International (Durban).",
+        "ownership_and_parentage": "74.6% Government of South Africa (Department of Transport); 20.0% Public Investment Corporation (PIC); 5.4% empowerment/other."
+      },
+      "recent_drivers": [
+        "FY26 (Mar-26) revenue rose 11.6% YoY to R8.81bn and PAT rose 5.3% to R1.20bn; cash & ST investments built to R6.4bn vs R7.5bn borrowings.",
+        "Moody's shifted Ba2 outlook to Positive on traffic recovery and April 2026 +6.2% tariff uplift."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-01-31",
+          "event": "H1 FY27 Interim Results (6M ended 30-Sep-26) & Capex Acceleration Check",
+          "impact": "Medium — tracks FY27 passenger growth and tariff pass-through."
+        },
+        {
+          "date": "2027-11-30",
+          "event": "AIRF02 (R356m) & DBSA (R542m) maturities + potential JIBAR-to-ZARONIA transition",
+          "impact": "Low — easily covered by R6.4bn cash buffer."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "How will the R21.7bn 2024-2028 capex ramp be phased across FY27-FY29, and how much new DMTN debt issuance is planned?",
+          "relevance": "Determines whether net leverage rises from 0.4x toward 2.0x.",
+          "conviction_trigger": "Capex funded >60% via internal cash preserves Ba1 upgrade path."
+        },
+        {
+          "question": "What is the remediation plan for the FY25 R333m PFMA irregular procurement findings and staff cost inflation?",
+          "relevance": "Key governance and margin discipline check.",
+          "conviction_trigger": "Clean AGSA audit and EBITDA margin recovery >35%."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-01-31",
+      "period_reporting": "H1 FY2027 Interim Results (6M ended 30-Sep-26)",
+      "confirmation_status": "Estimated (JSE SENS Cycle)",
+      "ir_webcast_url": "https://www.airports.co.za/business/investor-relations/financial-information"
+    },
+    "historical_notes": [
+      {
+        "id": "acsa-20261229",
+        "date": "29-Dec-26",
+        "title": "Initial Dossier — ACSA (AGSA Audited FY24-25 & FY26 Results)",
+        "source": "ACSA FY2025 AFS & FY2026 JSE SENS / IR Results",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev R7,892m, EBITDA R2,906m, FCF R2,451m; FY26 rev R8,808m, EBITDA R2,840m, PAT R1,200m, gross debt R7.5bn vs cash R6.4bn (6% gearing)."
+      }
+    ],
+    "market_history": [
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2798.9,
+        "fcf": 2878.7,
+        "guidance_status": "On Track"
+      }
+    ]
   },
   {
     "metadata": {
@@ -4097,6 +4409,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa2 / BBB",
+        "price": 96.5,
+        "ytm": 6.45,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -4844,6 +5169,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA- (Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.6,
+        "ebitda": 4509.3,
+        "fcf": -296.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA- (Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -6279,6 +6617,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 / A",
+        "price": 99.8,
+        "ytm": 5.05,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -6878,6 +7229,19 @@ const MASTER_ISSUERS = [
         "ebitda": 3036.8,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.73,
+        "ebitda": 3036.8,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -7418,6 +7782,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -8800,6 +9177,19 @@ const MASTER_ISSUERS = [
         "ebitda": 7360.0,
         "fcf": 1432.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+        "price": 98.0,
+        "ytm": 9.25,
+        "spread_bp": 485,
+        "net_leverage": 1.72,
+        "ebitda": 7360.0,
+        "fcf": 1432.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -9510,6 +9900,19 @@ const MASTER_ISSUERS = [
         "ebitda": 3860.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA- (Implied ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.7,
+        "ebitda": 3860.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -10050,6 +10453,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -10607,6 +11023,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8650.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
         "price": null,
         "ytm": null,
@@ -11176,6 +11605,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -11813,6 +12255,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": 30114.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 30114.5,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -12377,6 +12832,19 @@ const MASTER_ISSUERS = [
         "ebitda": 47726.0,
         "fcf": -20424.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.92,
+        "ebitda": 47726.0,
+        "fcf": -20424.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -12928,6 +13396,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A3 (Moody's) / AAA (China Chengxin)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A3 (Moody's) / AAA (China Chengxin)",
         "price": null,
         "ytm": null,
@@ -13555,6 +14036,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 (Moody's) / BBB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 (Moody's) / BBB (Fitch)",
         "price": null,
         "ytm": null,
@@ -15138,6 +15632,19 @@ const MASTER_ISSUERS = [
         "ebitda": 79.5,
         "fcf": -33.9,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- Positive (Fitch, Oct-26) / B3",
+        "price": 103.24,
+        "ytm": 9.26,
+        "spread_bp": 452,
+        "net_leverage": 6.08,
+        "ebitda": 79.5,
+        "fcf": -33.9,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -15809,6 +16316,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -16230,6 +16750,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's Nov-26)",
         "price": null,
         "ytm": null,
@@ -16753,6 +17286,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -17193,6 +17739,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (S&P, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "annotations": [
@@ -17440,7 +17999,7 @@ const MASTER_ISSUERS = [
       "model_file": "airBaltic_Credit_Model.xlsx",
       "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -17583,7 +18142,7 @@ const MASTER_ISSUERS = [
       "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
     },
     "credit_view": {
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-29",
       "verdict": {
         "stance": "Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27",
         "target_price": null,
@@ -17666,6 +18225,14 @@ const MASTER_ISSUERS = [
       "source": "airBaltic IR / SDNY Bankruptcy Docket"
     },
     "historical_notes": [
+      {
+        "id": "airbaltic-20261229",
+        "date": "29-Dec-26",
+        "title": "Confirmed Receipt of EUR 125m Tranche 2 State-Guaranteed DIP",
+        "source": "airBaltic Release / LSM.lv (late Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Confirmed receipt of EUR 125m Tranche 2 DIP under SDNY Ch.11 final order & Latvian state guarantee; all flights and ticketing continue normally."
+      },
       {
         "id": "airbaltic-20261228",
         "date": "28-Dec-26",
@@ -17919,6 +18486,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 8.08,
+        "ebitda": 158.3,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
         "price": null,
         "ytm": null,
@@ -18440,6 +19020,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -18764,6 +19357,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -20127,6 +20733,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": 100.2,
+        "ytm": 6.45,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -20720,6 +21339,19 @@ const MASTER_ISSUERS = [
         "ebitda": 87.8,
         "fcf": 53.2,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.72,
+        "ebitda": 87.8,
+        "fcf": 53.2,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -21257,6 +21889,19 @@ const MASTER_ISSUERS = [
         "ebitda": 939.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.17,
+        "ebitda": 939.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -21748,6 +22393,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
         "price": null,
         "ytm": null,
@@ -23169,6 +23827,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- / Baa2",
+        "price": 100.1,
+        "ytm": 5.25,
+        "spread_bp": 105,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -23915,6 +24586,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -24428,6 +25112,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -24849,6 +25546,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB / Ba2 Corporate HY Benchmark",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.2,
+        "ebitda": 1545.5,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB / Ba2 Corporate HY Benchmark",
         "price": null,
         "ytm": null,
@@ -25366,6 +26076,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -25727,6 +26450,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
         "price": null,
         "ytm": null,
@@ -26262,6 +26998,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
         "price": null,
         "ytm": null,
@@ -26871,6 +27620,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Lagging"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Negative (Fitch, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.6,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
       }
     ],
     "recovery_analysis": {
@@ -27454,6 +28216,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (Fitch) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -28178,6 +28953,19 @@ const MASTER_ISSUERS = [
         "ebitda": 2747.0,
         "fcf": 752.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.21,
+        "ebitda": 2747.0,
+        "fcf": 752.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -28674,6 +29462,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -29995,6 +30796,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ / B1",
+        "price": 99.66,
+        "ytm": 8.13,
+        "spread_bp": 329,
+        "net_leverage": 5.3,
+        "ebitda": 584.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ / B1",
         "price": 99.66,
         "ytm": 8.13,
@@ -32094,6 +32908,19 @@ const MASTER_ISSUERS = [
         "ebitda": 212.5,
         "fcf": -52.2,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+        "price": 89.0,
+        "ytm": 12.15,
+        "spread_bp": 780,
+        "net_leverage": 3.47,
+        "ebitda": 212.5,
+        "fcf": -52.2,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -33019,6 +33846,19 @@ const MASTER_ISSUERS = [
         "ebitda": 26000.0,
         "fcf": -11400.0,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 26000.0,
+        "fcf": -11400.0,
+        "guidance_status": "Under Watch"
       }
     ],
     "recovery_analysis": {
@@ -33614,6 +34454,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "covenant_analysis": {
@@ -34030,6 +34883,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
         "price": null,
         "ytm": null,
@@ -34459,6 +35325,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -36293,6 +37172,19 @@ const MASTER_ISSUERS = [
         "ebitda": 322.9,
         "fcf": -189.2,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- (S&P) / BB (Fitch)",
+        "price": 87.0,
+        "ytm": 16.0,
+        "spread_bp": 1120,
+        "net_leverage": 4.69,
+        "ebitda": 322.9,
+        "fcf": -189.2,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "supplementary_data": {
@@ -37010,6 +37902,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -37532,6 +38437,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.51,
+        "ebitda": 468.3,
+        "fcf": -832.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -38066,6 +38984,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ Stable (S&P / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.25,
+        "ebitda": 629.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ Stable (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -39385,6 +40316,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4940.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (Fitch, 2026)",
+        "price": 96.5,
+        "ytm": 8.95,
+        "spread_bp": 455,
+        "net_leverage": 4.2,
+        "ebitda": 4940.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -40032,6 +40976,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
         "price": null,
         "ytm": null,
@@ -41361,6 +42318,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4099.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / Ba3",
+        "price": 98.5,
+        "ytm": 8.45,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": 4099.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -42079,6 +43049,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "covenant_analysis": {
@@ -42651,6 +43634,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "covenant_analysis": {
@@ -43123,6 +44119,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -43624,6 +44633,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -44111,6 +45133,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -44632,6 +45667,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
         "price": null,
         "ytm": null,
@@ -45194,6 +46242,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -45661,6 +46722,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -46113,6 +47187,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -46666,6 +47753,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -48144,6 +49244,19 @@ const MASTER_ISSUERS = [
         "ebitda": 385.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (Fitch, 2026) / B+",
+        "price": 101.8,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": 385.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "commodity_drivers": {
@@ -48316,6 +49429,260 @@ const MASTER_ISSUERS = [
         "source": "Fitch Ratings",
         "status": "Current Research Run",
         "summary": "Affirmed at B Stable (equalized with Bahrain); tracking BMP utilization and Oct-27 refinancing."
+      }
+    ]
+  },
+  {
+    "metadata": {
+      "id": "barwa",
+      "name": "Barwa Real Estate Company Q.P.S.C.",
+      "ticker": "BRES",
+      "country": "Qatar",
+      "region": "Middle East",
+      "sector": "Real Estate",
+      "type": "corp",
+      "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+      "tier": "A",
+      "benchmark_bond": "USD 896m Islamic Finance Facilities (2027-31) & QAR 8.87bn Domestic Islamic Debt (2030-43)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Barwa_Real_Estate_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Barwa_Real_Estate_Credit_Model.xlsx",
+      "last_updated": "2026-12-29",
+      "model_type": "corporate",
+      "financials_currency": "QAR",
+      "provenance": "Built 29-Dec-26 from Barwa Annual Report 2025 (EY-audited IFRS) & EY-Reviewed 9M 2026 Interim FS (26-Oct-26) + Q3-26 Presentation (QAR m); quotes await [BBG].",
+      "notion_id": "4451d0ad-68c6-81ae-a631-c09d3dde0df2",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "QAR",
+        "source": "Barwa Real Estate Annual Report 2025 (2024 Audited Comparative, EY, QAR m)",
+        "revenue": 1914.5,
+        "calculated_ebitda": 1101.2,
+        "reported_ebitda": 1101.2,
+        "ebitda": 1101.2,
+        "da": 17.2,
+        "ebit": 1084.0,
+        "net_profit": 1241.2,
+        "cfo": 3734.5,
+        "capex": 173.5,
+        "cash_interest": 603.8,
+        "tax_expense": 15.2,
+        "fcf": 3561.0,
+        "cash": 2734.0,
+        "gross_debt": 13263.8,
+        "net_debt": 10529.8,
+        "total_assets": 37166.9,
+        "equity": 22485.3,
+        "observations": {
+          "notes": "Revenue = rental (1,441.2) + consultancy/services (382.1) + property sale (91.2) = QAR 1,914.5m. Cash EBITDA ex-QAR 825.6m FV IP gain = QAR 1,101.2m (operating profit pre-FV & D&A 1,909.7 - 825.6 + D&A 17.2). FY24 CFO boosted by QAR 2.91bn receivables collection. Capex = additions to IP (161.6) + PPE (11.9). Gross debt = Islamic finance (13,060.2) + leases (203.6); total cash & bank balances QAR 2,734.0m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "QAR",
+        "source": "Barwa Real Estate Annual Report 2025 (EY-audited IFRS, signed 09-Feb-26, QAR m)",
+        "revenue": 1858.2,
+        "calculated_ebitda": 1175.5,
+        "reported_ebitda": 1175.5,
+        "ebitda": 1175.5,
+        "da": 11.3,
+        "ebit": 1164.3,
+        "net_profit": 1240.4,
+        "cfo": 757.0,
+        "capex": 147.4,
+        "cash_interest": 498.8,
+        "tax_expense": 8.9,
+        "fcf": 609.6,
+        "cash": 1767.8,
+        "gross_debt": 13210.0,
+        "net_debt": 11442.2,
+        "total_assets": 37464.3,
+        "equity": 23029.3,
+        "observations": {
+          "notes": "Revenue = rental (1,482.4) + consultancy (367.1) + property sale (8.6) = QAR 1,858.2m. Cash EBITDA ex-QAR 646.2m FV IP gain = QAR 1,175.5m (incl. QAR 11.3m D&A in OpEx/P&L). Capex = IP (137.7) + PPE (9.7). Gross debt = Islamic finance (12,989.1) + leases (220.9); cash & bank balances QAR 1,767.8m."
+        }
+      },
+      {
+        "period": "9M26",
+        "is_audited": false,
+        "currency": "QAR",
+        "source": "Barwa Real Estate EY-Reviewed 9M 2026 Interim FS (26-Oct-26) & Q3-26 Presentation (QAR m)",
+        "revenue": 1567.0,
+        "calculated_ebitda": 973.6,
+        "reported_ebitda": 926.0,
+        "ebitda": 926.0,
+        "da": 9.2,
+        "ebit": 964.4,
+        "net_profit": 592.6,
+        "cfo": 831.6,
+        "capex": 59.7,
+        "cash_interest": 402.2,
+        "tax_expense": 9.9,
+        "fcf": 771.9,
+        "cash": 1461.8,
+        "gross_debt": 13134.6,
+        "net_debt": 11672.8,
+        "total_assets": 37299.4,
+        "equity": 22850.2,
+        "observations": {
+          "notes": "Revenue = rental (1,200.2) + consultancy (221.5) + property sale (145.4) = QAR 1,567.0m (+13.6% YoY). Operating profit pre-FV IP (-QAR 12.4m) = QAR 964.4m; + D&A QAR 9.2m = QAR 973.6m (presentation EBITDA QAR 926m ex-other income). Capex = IP (54.9) + PPE (4.9) = QAR 59.7m -> strong QAR 771.9m 9M26 FCF. Gross debt = Islamic finance (12,919.3) + leases (215.3); liquidity QAR 3.15bn (cash+securities+undrawn)."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "QAR Islamic Finance Facilities (2030-2043, QMRL +/- Margin)",
+        "instrument_type": "Long-Term Domestic Islamic Murabaha/Ijara",
+        "currency": "QAR",
+        "amount_outstanding_usd_m": 2436.2,
+        "coupon": "QMRL +/- Margin (Floating)",
+        "maturity": "2043-12-31",
+        "seniority": "Senior Unsecured / Project Secured",
+        "governing_law": "Qatari",
+        "notes": "QAR 8,867.7m face at YE25 maturing 2030-2043 (68% of Barwa's Islamic finance book)."
+      },
+      {
+        "tranche_name": "USD 896m Syndicated Islamic Finance Facilities (2027-2031, SOFR + Margin)",
+        "instrument_type": "USD Islamic Term Financing",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 898.5,
+        "coupon": "SOFR + Margin",
+        "maturity": "2031-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Qatari / English",
+        "notes": "QAR 3,270.7m ($896m) maturing 2027-2031."
+      },
+      {
+        "tranche_name": "KWD 77m Fixed-Rate Islamic Facility (2026-2027)",
+        "instrument_type": "KWD Fixed Islamic Facility",
+        "currency": "KWD",
+        "amount_outstanding_usd_m": 250.7,
+        "coupon": "Fixed",
+        "maturity": "2027-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "GCC / Qatari",
+        "notes": "QAR 912.5m (KWD 77m) maturing 2026-2027. Note QAR 1,954m across 2 facilities carries project asset pledges; remainder unsecured."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 1330.3,
+      "2027": 1200.0,
+      "2028": 1500.0,
+      "2029": 1500.0,
+      "2030_plus": 7389.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 10.0,
+      "restructuring_framework": "Qatar Commercial Law / QCB Islamic Banking Framework",
+      "thesis": "Hard asset backing of QAR 32.0bn investment properties (85.8% of total assets, ~84% recurring rental revenue, 96% rental operating profit) against QAR 11.7bn net debt (36% net LTV, 51% net debt/equity) with 45% Qatari Diar (QIA) sovereign parentage."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Biannual bank covenants (Jun-30 & Dec-31): Finance cost leverage ratio and Debt-to-Equity (actual Net Debt/Equity 51%; Net LTV ~36.5%).",
+      "liquidity_covenant": "QAR 3.15bn total liquidity (QAR 1.46bn cash & bank + liquid assets/undrawn lines) at 30-Sep-26.",
+      "headroom": "Full compliance reported across all Islamic finance covenants at 30-Sep-26."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Recurring Rental Base & Organic Deleveraging",
+        "management_target": "Sustain >80% recurring rental revenue mix and fund Madinatna/Barwa Hills capex from internal cash flow",
+        "current_runrate": "9M26 rental rev QAR 1,200m (+10% YoY, 84% of op rev), 9M26 FCF QAR 771.9m vs QAR 59.7m capex",
+        "tracking_status": "Outperforming"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-29",
+      "verdict": {
+        "stance": "Neutral / High-Asset-Cover GCC Landlord",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Barwa is Qatar's largest listed real estate landlord (QAR 37.3bn assets, 45% Qatari Diar/QIA-owned) generating QAR 974m cash EBITDA in 9M26 (+20% YoY) and QAR 772m FCF as development capex moderated to QAR 60m. While gross debt/EBITDA remains elevated (~9.8x LTM, typical of GCC PPP/investment property portfolios), 36.5% net LTV against QAR 32.0bn yielding assets and long-dated QAR/USD facilities (to 2043) anchor credit stability."
+      },
+      "positives": [
+        "45% owned by Qatari Diar (Qatar Investment Authority sovereign arm), anchoring government/PPP long-term lease contracts (Madinatna, schools).",
+        "QAR 32.0bn investment property portfolio provides 2.7x asset cover over QAR 11.7bn net debt (36.5% net LTV, 51% Net Debt/Equity).",
+        "9M26 recurring rental income jumped 10.0% YoY to QAR 1,200.2m while capex dropped to QAR 59.7m, yielding QAR 771.9m FCF."
+      ],
+      "negatives": [
+        "High earnings leverage (~9.8x net debt / cash EBITDA) and modest interest coverage (~2.3x EBITDA / cash finance costs).",
+        "Qatar commercial/retail oversupply pressures non-PPP rental yields and requires ongoing maintenance/refurbishment.",
+        "9M26 cash dividends (QAR 515.2m) plus finance costs paid (QAR 402.2m) consume majority of operating cash flow."
+      ],
+      "background": {
+        "operational_perimeter": "5.6m sqm built-up area under operations in Qatar (69,395 residential & labour rooms, 438k sqm retail/office, 502k sqm logistics/warehouses) plus 1.79m sqm domestic land bank.",
+        "ownership_and_parentage": "Listed on Qatar Exchange (BRES); 45% owned by Qatari Diar Real Estate Investment Co. (Qatar Investment Authority)."
+      },
+      "recent_drivers": [
+        "9M26 operating revenue grew 13.6% YoY to QAR 1,567m with cash EBITDA up 20% YoY to QAR 974m and FCF at QAR 772m.",
+        "Net debt stabilized at QAR 11.67bn (QAR 3.15bn total liquidity) while Barwa Hills (Feb-27) & Madinatna School (Jul-27) approach completion."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-02-10",
+          "event": "FY 2026 Audited Annual Report & Barwa Hills handover",
+          "impact": "Medium — confirms year-end investment property valuations and cash debt paydown."
+        },
+        {
+          "date": "2027-07-31",
+          "event": "Madinatna School PPP completion & 2027 KWD/USD facility maturities",
+          "impact": "Medium — converts construction WIP into recurring government PPP cash flow."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "What portion of the USD 896m and KWD 77m Islamic facilities matures in 2027, and will Barwa refinance via syndicated bank lines or debut USD Sukuk?",
+          "relevance": "Shapes 2027 debt service and hard-currency liquidity.",
+          "conviction_trigger": "5-year+ refinancing at tighter SOFR spreads."
+        },
+        {
+          "question": "What is the expected FY27 capex envelope once Barwa Hills (Feb-27) and Madinatna School (Jul-27) complete?",
+          "relevance": "Determines post-dividend deleveraging pace.",
+          "conviction_trigger": "Sustained capex <QAR 250m enables QAR 500m+/yr net debt reduction."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-02-10",
+      "period_reporting": "FY 2026 Audited Financial Statements",
+      "confirmation_status": "Estimated (QE Annual Cycle)",
+      "ir_webcast_url": "https://www.barwa.com.qa/en/investor-relations/financial-statements"
+    },
+    "historical_notes": [
+      {
+        "id": "barwa-20261229",
+        "date": "29-Dec-26",
+        "title": "Initial Dossier — Barwa Real Estate (EY Audited FY24-25 & Reviewed 9M26)",
+        "source": "Barwa AR 2025 & 9M 2026 Interim FS (26-Oct-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev QAR 1,858.2m, Cash EBITDA QAR 1,175.5m, FCF QAR 609.6m; 9M26 rev QAR 1,567.0m, Cash EBITDA QAR 973.6m, FCF QAR 771.9m, Islamic debt QAR 12,919.3m."
+      }
+    ],
+    "market_history": [
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1101.2,
+        "fcf": 3561.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -48597,6 +49964,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "ilA+ Negative (S&P Maalot)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 396.0,
+        "fcf": 254.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "ilA+ Negative (S&P Maalot)",
         "price": null,
         "ytm": null,
@@ -49105,6 +50485,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -49675,6 +51068,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -50179,6 +51585,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -50670,11 +52089,289 @@ const MASTER_ISSUERS = [
         "ebitda": 710.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.1,
+        "ebitda": 710.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
       "debt_maturities_quality": "legacy_unverified_needs_prospectus"
     }
+  },
+  {
+    "metadata": {
+      "id": "beyon",
+      "name": "Beyon B.S.C. (Batelco)",
+      "ticker": "BEYON",
+      "country": "Bahrain",
+      "region": "Middle East",
+      "sector": "TMT",
+      "type": "corp",
+      "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+      "tier": "B",
+      "benchmark_bond": "BHD 169.7m 2029 Bullet Refinancing Facility & BHD 75.4m Subsea Connectivity Loan",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Beyon_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Beyon_Credit_Model.xlsx",
+      "last_updated": "2026-12-29",
+      "model_type": "corporate",
+      "financials_currency": "BHD",
+      "provenance": "Built 29-Dec-26 from Beyon B.S.C. KPMG-Audited FY2024 & FY2025 Consolidated FS and Reviewed 9M 2026 Condensed Consolidated FS (03-Nov-26, BHD m); quotes await [BBG].",
+      "notion_id": "4451d0ad-68c6-81da-bca1-d5e2340ea00e",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "BHD",
+        "source": "Beyon B.S.C. Audited FY2025 Consolidated FS (2024 Comparative, KPMG, BHD m)",
+        "revenue": 460.0,
+        "calculated_ebitda": 183.4,
+        "reported_ebitda": 183.4,
+        "ebitda": 183.4,
+        "da": 73.9,
+        "ebit": 109.5,
+        "net_profit": 84.9,
+        "cfo": 172.7,
+        "capex": 140.7,
+        "cash_interest": 18.9,
+        "tax_expense": 9.3,
+        "fcf": 32.0,
+        "cash": 144.1,
+        "gross_debt": 343.5,
+        "net_debt": 199.4,
+        "total_assets": 1256.0,
+        "equity": 621.8,
+        "observations": {
+          "notes": "Calculated EBITDA = operating profit (109.497) + D&A (73.949) = BD 183.446m. Gross debt BD 343.5m = loans & borrowings (286.07m) + lease liabilities (57.41m); cash & bank balances BD 144.06m (incl. ST deposits). FCF pre-M&A = CFO (172.69) - capex (140.69) = BD 32.00m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "BHD",
+        "source": "Beyon B.S.C. Audited FY2025 Consolidated FS (KPMG, signed 26-Feb-26, BHD m)",
+        "revenue": 496.6,
+        "calculated_ebitda": 188.1,
+        "reported_ebitda": 188.1,
+        "ebitda": 188.1,
+        "da": 77.9,
+        "ebit": 110.2,
+        "net_profit": 82.8,
+        "cfo": 173.3,
+        "capex": 131.4,
+        "cash_interest": 19.5,
+        "tax_expense": 11.8,
+        "fcf": 41.9,
+        "cash": 146.0,
+        "gross_debt": 387.0,
+        "net_debt": 241.0,
+        "total_assets": 1305.5,
+        "equity": 637.2,
+        "observations": {
+          "notes": "Calculated EBITDA = operating profit (110.222) + D&A (77.927) = BD 188.149m (37.9% margin). Gross debt BD 387.0m = loans & borrowings (327.73m) + lease liabilities (59.25m); cash & bank balances BD 146.00m (ex-leases net debt BD 181.7m / 0.97x). FCF = CFO (173.32) - capex (131.37) = BD 41.96m."
+        }
+      },
+      {
+        "period": "9M26",
+        "is_audited": false,
+        "currency": "BHD",
+        "source": "Beyon B.S.C. KPMG-Reviewed 9M 2026 Interim Consolidated FS (03-Nov-26, BHD m)",
+        "revenue": 372.8,
+        "calculated_ebitda": 139.3,
+        "reported_ebitda": 139.3,
+        "ebitda": 139.3,
+        "da": 58.9,
+        "ebit": 80.3,
+        "net_profit": 58.4,
+        "cfo": 111.3,
+        "capex": 61.5,
+        "cash_interest": 15.3,
+        "tax_expense": 13.1,
+        "fcf": 49.8,
+        "cash": 127.1,
+        "gross_debt": 398.9,
+        "net_debt": 271.8,
+        "total_assets": 1288.9,
+        "equity": 623.9,
+        "observations": {
+          "notes": "Calculated EBITDA = operating profit (80.349) + D&A (58.938) = BD 139.287m (37.4% margin). Capex normalized sharply to BD 61.55m (vs BD 101.23m 9M25), lifting 9M26 FCF to BD 49.74m. Loans & borrowings BD 338.79m + leases BD 60.07m = BD 398.86m; ex-lease net debt BD 211.66m (~1.1x LTM)."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "2029 Bullet Refinancing Facility (BHD 169.7m)",
+        "instrument_type": "Senior Unsecured Term Loan",
+        "currency": "BHD",
+        "amount_outstanding_usd_m": 450.1,
+        "coupon": "Floating + Margin",
+        "maturity": "2029-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Bahrain",
+        "notes": "BD 169.7m fully non-current bullet facility obtained in 2024 to refinance existing debt."
+      },
+      {
+        "tranche_name": "Regional Connectivity Subsea/Fiber Facility (BHD 75.4m limit)",
+        "instrument_type": "Senior Term Loan",
+        "currency": "BHD",
+        "amount_outstanding_usd_m": 153.8,
+        "coupon": "Floating + Margin",
+        "maturity": "2031-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Bahrain",
+        "notes": "BD 58.0m drawn at YE25 (BD 3.5m current). Supports regional cable/data-center buildout."
+      },
+      {
+        "tranche_name": "2026 Restructured Working Capital & Capex Facility (BHD 31.2m)",
+        "instrument_type": "Senior Term Loan",
+        "currency": "BHD",
+        "amount_outstanding_usd_m": 82.8,
+        "coupon": "Floating + Margin",
+        "maturity": "2030-12-31",
+        "seniority": "Senior Unsecured",
+        "governing_law": "Bahrain",
+        "notes": "Restructured in 9M26 extending tenure so BD 0 is current (vs BD 4.5m at YE25)."
+      },
+      {
+        "tranche_name": "Subsidiary Capex, 2028-Maturity & Working Capital Facilities",
+        "instrument_type": "Term, Import & Overdraft Facilities + IFRS 16 Leases",
+        "currency": "BHD",
+        "amount_outstanding_usd_m": 371.3,
+        "coupon": "Floating + Margin",
+        "maturity": "2031-12-31",
+        "seniority": "Senior / Lease",
+        "governing_law": "Bahrain / International",
+        "notes": "Remaining BD 79.9m loans & borrowings (incl. BD 20.6m 2028+ capex loan, BD 17.4m 2031 license loan, import/overdrafts) + BD 60.1m IFRS 16 leases."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 26.7,
+      "2027": 15.0,
+      "2028": 35.0,
+      "2029": 185.0,
+      "2030_plus": 77.1
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 95.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 95.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 5.5,
+      "restructuring_framework": "Bahrain Commercial Companies Law",
+      "thesis": "Cash-generative Bahraini national telecom and regional fiber/digital operator (37.4% EBITDA margin, ~1.1x ex-lease net leverage, BD 127.1m cash + BD 72.6m financial investments) majority-owned by Bahrain sovereign wealth fund Mumtalakat."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Conservative net debt / EBITDA (~1.1x ex-lease, ~1.4x incl. leases at 9M26).",
+      "liquidity_covenant": "BD 127.1m cash & bank balances + BD 72.6m liquid investments vs BD 26.7m current debt at 30-Sep-26.",
+      "headroom": "Ample headroom; 9M26 facility restructuring pushed BD 31.2m loan maturities out of current liabilities."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Capex Normalization & Digital Vertical Growth Post-2025 Peak",
+        "management_target": "Moderate capex post-subsea/5G peak while expanding Beyon Cyber/Connect/Money",
+        "current_runrate": "9M26 capex fell 39% YoY to BD 61.5m (from BD 101.2m), lifting 9M26 FCF to BD 49.7m; rev +1.8% YoY",
+        "tracking_status": "Outperforming"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-29",
+      "verdict": {
+        "stance": "Constructive / Defensive GCC Telecom Carry",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Beyon (formerly Batelco) combines an entrenched Bahraini domestic telecom moat with fast-growing digital/connectivity arms and conservative ~1.1x ex-lease net leverage. 9M26 capex dropped 39% YoY to BD 61.5m, driving BD 49.7m FCF despite Bahrain's 15% Domestic Minimum Top-Up Tax, while a 2026 loan restructuring cleared near-term term maturities ahead of 2029."
+      },
+      "positives": [
+        "High-margin (37.4%-37.9% EBITDA) incumbent Bahraini telecom with diversified international operations (Sure, Umniah, Dhiraagu).",
+        "Sharp 9M26 FCF inflection to BD 49.7m as capex fell 39% YoY to BD 61.5m post-peak connectivity spend.",
+        "Sovereign backing (Mumtalakat majority ownership) and low ~1.1x ex-lease net leverage (BD 211.7m net debt; BD 127.1m cash)."
+      ],
+      "negatives": [
+        "High dividend payout ratio (BD 61.8m paid in 9M26, >100% of FCF) limits rapid gross debt paydown.",
+        "Bahrain 15% Domestic Minimum Top-Up Tax (DMTT effective 2025) raised effective tax cash outflows to BD 13.1m in 9M26.",
+        "Sovereign-linked ceiling (Bahrain B+/B2 fiscal overhang) and floating-rate bank debt concentration."
+      ],
+      "background": {
+        "operational_perimeter": "Bahrain incumbent fixed/mobile/broadband operator plus majority stakes in Dhiraagu (Maldives), Sure (Channel Islands/Isle of Man/South Atlantic), Umniah (Jordan), and Beyon Digital/Cyber/Connect.",
+        "ownership_and_parentage": "Listed on Bahrain Bourse (BEYON); majority-owned by Bahrain Mumtalakat Holding Company and SICO/GOSI."
+      },
+      "recent_drivers": [
+        "9M26 revenue grew 1.8% YoY to BD 372.8m with BD 139.3m EBITDA and BD 49.7m FCF (capex BD 61.5m vs BD 101.2m 9M25).",
+        "Executed loan restructuring in 9M26 extending BD 31.2m facility out of current maturities; BD 26.7m ST debt well covered by BD 127.1m cash."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-02-26",
+          "event": "FY 2026 Audited Financial Statements & Final Dividend Declaration",
+          "impact": "Low/Medium — confirms full-year capex moderation and FCF coverage of dividend."
+        },
+        {
+          "date": "2029-12-31",
+          "event": "BD 169.7m ($450m) bullet term loan refinancing window",
+          "impact": "Medium — potential international USD Sukuk/Eurobond market debut."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "Does Beyon plan to access international USD Sukuk/Eurobond markets ahead of the 2029 BD 169.7m bullet loan maturity?",
+          "relevance": "Determines potential CEMBI index inclusion and fixed/floating mix.",
+          "conviction_trigger": "Benchmark USD issuance extending maturity wall to 2031-34."
+        },
+        {
+          "question": "What is the sustainable FY27-28 capex intensity now that regional subsea connectivity investments are peaking?",
+          "relevance": "Sets recurring post-dividend FCF generation.",
+          "conviction_trigger": "Capex <16% of sales supports net leverage falling below 0.8x."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-02-26",
+      "period_reporting": "FY 2026 Audited Consolidated Financial Statements",
+      "confirmation_status": "Estimated (Bahrain Bourse Annual Cycle)",
+      "ir_webcast_url": "https://beyon.com/financial-results/"
+    },
+    "historical_notes": [
+      {
+        "id": "beyon-20261229",
+        "date": "29-Dec-26",
+        "title": "Initial Dossier — Beyon B.S.C. (KPMG Audited FY24-25 & Reviewed 9M26)",
+        "source": "Beyon 9M 2026 Interim FS (03-Nov-26) & FY2025 FS",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev BD 496.6m, EBITDA BD 188.1m, FCF BD 41.9m; 9M26 rev BD 372.8m, EBITDA BD 139.3m, FCF BD 49.8m, borrowings BD 338.8m, cash BD 127.1m."
+      }
+    ],
+    "market_history": [
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 183.4,
+        "fcf": 32.0,
+        "guidance_status": "On Track"
+      }
+    ]
   },
   {
     "metadata": {
@@ -50895,6 +52592,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 3494.0,
+        "fcf": 1271.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
         "price": null,
         "ytm": null,
@@ -51509,6 +53219,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB / Ba2",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "debt_maturities": {
@@ -52064,6 +53787,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -52085,7 +53821,7 @@ const MASTER_ISSUERS = [
       "model_file": "Bidvest_Credit_Model.xlsx",
       "notion_id": "4271d0ad-68c6-81ac-b189-e66167f9e37c",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bidvest_Credit_Model.xlsx",
-      "last_updated": "2026-11-29",
+      "last_updated": "2026-12-29",
       "model_type": "Corporate Credit Model (9-Tab)",
       "financials_currency": "ZAR",
       "provenance": "Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports, read 2026-11-29; quotes await [BBG]",
@@ -52097,17 +53833,30 @@ const MASTER_ISSUERS = [
         "period": "2025A",
         "is_audited": true,
         "currency": "ZAR",
-        "source": "Bidvest FY25 JSE Annual Report (Jun-25)",
-        "revenue": 126610.0,
-        "calculated_ebitda": 13900.0,
+        "source": "The Bidvest Group FY2025 Audited Comparative (1HFY26 Condensed Results Booklet, ZAR m)",
+        "revenue": 126605.4,
+        "calculated_ebitda": 15109.8,
         "reported_ebitda": 13900.0,
-        "ebitda": 13900.0,
+        "ebitda": 15109.8,
         "ebitda_margin_pct": 11.0,
-        "cfo": 14700.0,
-        "net_debt": 30580.0,
+        "cfo": 9772.7,
+        "net_debt": 32894.2,
         "net_leverage": 2.2,
         "interest_coverage": 5.5,
-        "observations": "FY25 (ended Jun-25) revenue ZAR 126.61bn; EBITDA ZAR 13.9bn; CFO ZAR 14.7bn; net debt/EBITDA 2.2x."
+        "observations": {
+          "notes": "Audited FY25 (ended 30-Jun-25): Cash generated by operations R14,733.2m less net finance charges paid (R2,473.4m) less tax paid (R2,487.2m) = CFO post-tax/int R9,772.7m; capex = PPE additions (2,928.8) + intangibles (213.6) = R3,142.4m -> FCF R6,630.3m. Borrowings R39,087.8m (LT 33,751.7 + ST 5,336.1) vs R6,193.6m continuing cash."
+        },
+        "ebit": 10730.6,
+        "da": 4379.2,
+        "net_profit": 6440.6,
+        "capex": 3142.4,
+        "cash_interest": 2473.4,
+        "tax_expense": 2487.2,
+        "fcf": 6630.3,
+        "cash": 6193.6,
+        "gross_debt": 39087.8,
+        "total_assets": 124590.2,
+        "equity": 41414.6
       },
       {
         "period": "FY26",
@@ -52125,6 +53874,32 @@ const MASTER_ISSUERS = [
         "net_leverage": 1.9,
         "interest_coverage": 6.2,
         "observations": "FY26 (ended Jun-26) revenue ZAR 130.32bn; trading profit +8.4% to ZAR 13.1bn; LTM EBITDA ZAR 14.9bn; CFO surged to ZAR 17.2bn; total debt ZAR 41.78bn; net debt/EBITDA dropped to 1.9x."
+      },
+      {
+        "period": "H1_FY26",
+        "is_audited": false,
+        "currency": "ZAR",
+        "source": "The Bidvest Group 1HFY26 Condensed Results (6M ended 31-Dec-25, ZAR m)",
+        "revenue": 66747.9,
+        "gross_profit": 18744.1,
+        "ebit": 6104.1,
+        "da": 2276.8,
+        "calculated_ebitda": 8380.9,
+        "ebitda": 8380.9,
+        "net_profit": 3651.7,
+        "cfo": 3872.9,
+        "capex": 1351.0,
+        "cash_interest": 1277.1,
+        "tax_expense": 927.4,
+        "fcf": 2521.9,
+        "cash": 4974.5,
+        "gross_debt": 38398.9,
+        "net_debt": 33424.4,
+        "total_assets": 121752.7,
+        "equity": 42673.7,
+        "observations": {
+          "notes": "1HFY26 (6M to 31-Dec-25): Cash generated by operations R6,077.3m (+35.5% YoY) less net finance charges (R1,277.1m) less tax (R927.4m) = R3,872.9m post-tax/int CFO; capex R1,351.0m (PPE 1,317.7 + intangibles 33.3) -> FCF R2,521.9m (mgmt free cash R3.8bn pre-dividends/leases). Raised $500m 7Y bond Sep-25 & tendered $292m of 2026 notes; covenant net leverage 2.2x, ICR 6.4x."
+        }
       }
     ],
     "capital_structure_tranches": [
@@ -52295,6 +54070,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "bidvest-20261229",
+        "date": "29-Dec-26",
+        "title": "Primary IFRS Cash Flow Deepening (FY25 Audited & 1HFY26 Booklet)",
+        "source": "Bidvest 1HFY26 Results Booklet (02-Mar-26, ZAR m)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Added exact FY25 & 1HFY26 CFO/capex/cash interest/tax/debt bridge; Sep-25 $500m 7Y bond & $292m 2026 tender extended debt profile at 2.2x covenant net leverage."
+      },
       {
         "date": "2026-11-29",
         "title": "Initial Filings Build (Bidvest FY25 & FY26 (Ended 30-Jun-26) Audited Annual Reports)",
@@ -52593,6 +54376,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
         "price": null,
         "ytm": null,
@@ -53965,6 +55761,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / B",
+        "price": 101.5,
+        "ytm": 8.85,
+        "spread_bp": 480,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -54617,6 +56426,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -55163,6 +56985,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "covenant_analysis": {
@@ -55648,6 +57483,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -56191,6 +58039,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.23,
+        "ebitda": 2200.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -56801,6 +58662,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A Stable (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -56877,7 +58751,7 @@ const MASTER_ISSUERS = [
       "model_file": "Braskem_Credit_Model.xlsx",
       "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "cognitive_credit_id": "braskem",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
       "model_type": "corp",
@@ -58921,10 +60795,23 @@ const MASTER_ISSUERS = [
         "ebitda": 5759.0,
         "fcf": -2330.0,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+        "price": 51.8,
+        "ytm": 19.8,
+        "spread_bp": 1580,
+        "net_leverage": 10.2,
+        "ebitda": 5759.0,
+        "fcf": -2330.0,
+        "guidance_status": "Under Watch"
       }
     ],
     "credit_view": {
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-29",
       "verdict": {
         "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
         "target_price": null,
@@ -58950,6 +60837,7 @@ const MASTER_ISSUERS = [
         "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
       },
       "recent_drivers": [
+        "Late-Dec 2026: Brazil's Executive Management Committee (Gecex) approved full antidumping duties on US/Canadian PE imports through Apr-2031 and extended PP duties on South Africa/India through Dec-2031, supporting domestic resin spreads alongside Borealis supply renewal amid $10.9bn RJ stay.",
         "25–26 Dec 26 Carlos Slim 3.2% Equity Stake: Control Empresarial disclosed ~3.2% Braskem stake (~11.2m shares) as São Paulo 2nd Bankruptcy Court's 30-day extrajudicial restructuring adhesion window progresses.",
         "22-Dec-26 Camaçari DCPD Product Launch & São Paulo 30-Day Adhesion Window: Launched enhanced dicyclopentadiene (DCPD) specialty resin grade in Camaçari alongside São Paulo 2nd Bankruptcy Court's 30-day window to formalize creditor adhesions and file its definitive extrajudicial restructuring plan (lawsuit stay maintained through Jun-27).",
         "18-Dec-26 São Paulo Extrajudicial Restructuring Order: 2nd Bankruptcy Court granted 30-day window for creditors to formalize adhesions and file definitive plan while extending restructuring stay until 20-Jun-27; separately launched 20 ktpa Bahia specialty DCPD line.",
@@ -59031,6 +60919,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "braskem-20261229",
+        "date": "29-Dec-26",
+        "title": "Brazil Gecex Antidumping Duties Approved Through 2031",
+        "source": "Braskem Market Filing / Nasdaq / ADVFN (late Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Brazil Gecex approved PE antidumping duties on US/Canada through Apr-31 and extended PP duties on SA/India through Dec-31; Borealis supply contract renewed."
+      },
       {
         "id": "braskem-20261228",
         "date": "28-Dec-26",
@@ -59575,6 +61471,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
         "price": null,
         "ytm": null,
@@ -60130,6 +62039,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- (S&P/Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- (S&P/Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -60748,6 +62670,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A+ (Fitch) / BBB+ (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -61188,6 +63123,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.3,
+        "ebitda": 514.0,
+        "fcf": -26.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
         "price": null,
         "ytm": null,
@@ -61705,6 +63653,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -62256,6 +64217,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -63656,6 +65630,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- / BBB",
+        "price": 97.2,
+        "ytm": 5.35,
+        "spread_bp": 130,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -64246,6 +66233,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -64778,6 +66778,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1399.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (Fitch, 2026) / Ba3",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1399.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -65277,6 +67290,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A+ / A1 (Erste Group Core Subsidiary)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -65301,7 +67327,7 @@ const MASTER_ISSUERS = [
       "model_file": "CEZ_Group_Credit_Model.xlsx",
       "notion_id": "3e01d0ad-68c6-81b1-a1f6-f74b7c94e35e",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/CEZ_Group_Credit_Model.xlsx",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-29",
       "cognitive_credit_id": "cez",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/cez/description",
       "model_type": "corp",
@@ -65318,39 +67344,57 @@ const MASTER_ISSUERS = [
         "period": "2025A",
         "is_audited": true,
         "currency": "CZK",
-        "source": "ČEZ Group FY2025 Audited Consolidated Financial Statements (IR), read 25-Nov-26",
-        "revenue": 333000.0,
-        "ebitda": 137000.0,
+        "source": "CEZ Group Audited Consolidated Annual Financial Report 2025 (IFRS-EU, CZK m)",
+        "revenue": 333388.0,
+        "ebitda": 136639.0,
         "reported_ebitda": 137000.0,
         "ebitda_margin_pct": 41.1,
         "observations": {
-          "notes": "FY25 revenue CZK 333.0bn (-3.3% YoY), EBITDA CZK 137.0bn. FY25 OCF CZK 124.4bn, capex CZK 56.8bn -> FCF CZK 67.6bn (CEZ Group IR)."
+          "notes": "Rebuilt from audited FY25 IFRS FS: Calc EBITDA = EBIT (80,145) + D&A (56,494) = CZK 136,639m. CFO CZK 64,193m (post CZK 47,482m windfall/income taxes paid & CZK 7,531m total cash interest paid), capex additions CZK 62,716m -> FCF CZK 1,477m. Gross debt CZK 248,698m (LT 205,978 + ST loans 10,298 + cur LT 32,422)."
         },
-        "calculated_ebitda": 137000.0,
-        "cfo": 124400.0,
-        "capex": 56800.0,
-        "fcf": 67600.0
+        "calculated_ebitda": 136639.0,
+        "cfo": 64193.0,
+        "capex": 62716.0,
+        "fcf": 1477.0,
+        "ebit": 80145.0,
+        "da": 56494.0,
+        "net_profit": 27398.0,
+        "cash_interest": 7531.0,
+        "tax_expense": 47482.0,
+        "cash": 17208.0,
+        "gross_debt": 248698.0,
+        "net_debt": 231490.0,
+        "total_assets": 864614.0,
+        "equity": 249945.0
       },
       {
         "period": "9M26",
         "is_audited": false,
         "currency": "CZK",
-        "source": "CEZ Group 9M 2026 Financial Report (CZK m), deepened 24-Dec-26",
-        "revenue": 238500.0,
-        "ebitda": 86100.0,
+        "source": "CEZ Group Interim Consolidated FS as of 30-Sep-26 (IFRS-EU, CZK m)",
+        "revenue": 238514.0,
+        "ebitda": 85785.0,
         "reported_ebitda": 86100.0,
         "ebitda_margin_pct": 36.1,
-        "net_profit": 26600.0,
-        "net_debt": 236000.0,
+        "net_profit": 26597.0,
+        "net_debt": 244213.0,
         "net_leverage": 2.0,
         "observations": {
-          "notes": "9M26: Rev CZK 238.5bn, EBITDA CZK 86.1bn (-17% YoY), OCF CZK 91.2bn (+41% YoY post windfall tax expiry), Capex CZK 46.0bn (+19% YoY), FCF (OCF-Capex) CZK 45.2bn; H1/9M net debt CZK 199.9bn-236.0bn."
+          "notes": "9M26 CFO jumped +41% YoY to CZK 91,249m as windfall tax expiry cut tax paid to CZK 14,768m (vs 39,105m 9M25); total cash interest paid CZK 6,221m; capex additions CZK 51,467m -> FCF CZK 39,782m. Gross debt CZK 292,283m (LT 214,022 + ST loans 22,438 + cur LT 55,823)."
         },
-        "calculated_ebitda": 86100.0,
+        "calculated_ebitda": 85785.0,
         "ocf": 91200.0,
-        "cfo": 91200.0,
-        "capex": 46000.0,
-        "fcf": 45200.0
+        "cfo": 91249.0,
+        "capex": 51467.0,
+        "fcf": 39782.0,
+        "ebit": 45995.0,
+        "da": 39790.0,
+        "cash_interest": 6221.0,
+        "tax_expense": 14768.0,
+        "cash": 48070.0,
+        "gross_debt": 292283.0,
+        "total_assets": 1012227.0,
+        "equity": 231874.0
       }
     ],
     "supplementary_data": {
@@ -66643,6 +68687,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- / A3",
+        "price": 99.8,
+        "ytm": 4.95,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -66797,6 +68854,14 @@ const MASTER_ISSUERS = [
       ]
     },
     "historical_notes": [
+      {
+        "id": "cez-20261229",
+        "date": "29-Dec-26",
+        "title": "Primary IFRS Cash Flow & Balance Sheet Deepening (FY25 AFR & 9M26 Interim FS)",
+        "source": "CEZ FY25 AFR & Q3-26 Interim FS (CZK m)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Verified FY25 CFO CZK 64,193m, capex CZK 62,716m, tax paid CZK 47,482m, cash interest CZK 7,531m; 9M26 CFO CZK 91,249m (+41% YoY), capex CZK 51,467m, FCF CZK 39,782m post-windfall tax expiry."
+      },
       {
         "date": "2026-12-24",
         "title": "Peer Deepening — 9M26 OCF (CZK 91.2bn) & Capex (CZK 46.0bn)",
@@ -67363,6 +69428,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -68558,6 +70636,19 @@ const MASTER_ISSUERS = [
         "ebitda": 212.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ Stable (Fitch, May-26)",
+        "price": 105.0,
+        "ytm": 8.6,
+        "spread_bp": 391,
+        "net_leverage": null,
+        "ebitda": 212.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "commodity_drivers": {
@@ -69132,6 +71223,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -69632,6 +71736,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 (Moody's) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -70050,6 +72167,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -70559,6 +72689,19 @@ const MASTER_ISSUERS = [
         "ebitda": 560.0,
         "fcf": -1019.7,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 9.1,
+        "ebitda": 560.0,
+        "fcf": -1019.7,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -71006,6 +73149,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.81,
+        "ebitda": 3300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -71576,6 +73732,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.77,
+        "ebitda": 1272.7,
+        "fcf": -164.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -72997,6 +75166,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
+        "price": 101.0,
+        "ytm": 7.25,
+        "spread_bp": 320,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -74317,6 +76499,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated / Sovereign-Capped (Nigeria B / B3 / B)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated / Sovereign-Capped (Nigeria B / B3 / B)",
         "price": null,
         "ytm": null,
@@ -75844,6 +78039,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
         "price": null,
         "ytm": null,
@@ -77436,6 +79644,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / Ba3 / B+",
+        "price": 99.5,
+        "ytm": 8.15,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -78192,6 +80413,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ],
     "management_guidance_tracker": [
@@ -78811,6 +81045,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -79306,6 +81553,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (Fitch, VR bb-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (Fitch, VR bb-)",
         "price": null,
         "ytm": null,
@@ -79896,6 +82156,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
         "price": null,
         "ytm": null,
@@ -81318,6 +83591,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A3 / A",
+        "price": 99.7,
+        "ytm": 5.1,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -82007,6 +84293,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -82626,6 +84925,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -83072,6 +85384,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.3,
+        "ebitda": 333.3,
+        "fcf": 58.8,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
         "price": null,
         "ytm": null,
@@ -83608,6 +85933,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A (Fitch) / A3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A (Fitch) / A3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -85041,6 +87379,19 @@ const MASTER_ISSUERS = [
         "ebitda": 5450.0,
         "fcf": 3309.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+        "price": 98,
+        "ytm": 5.35,
+        "spread_bp": 120,
+        "net_leverage": 4.1,
+        "ebitda": 5450.0,
+        "fcf": 3309.0,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -85228,7 +87579,7 @@ const MASTER_ISSUERS = [
       "model_file": "DTEK_Credit_Model.xlsx",
       "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "cognitive_credit_id": "dtek",
       "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
       "model_type": "corp",
@@ -86610,6 +88961,19 @@ const MASTER_ISSUERS = [
         "ebitda": 520.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+        "price": 68.5,
+        "ytm": 18.5,
+        "spread_bp": 1410,
+        "net_leverage": null,
+        "ebitda": 520.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -86740,7 +89104,7 @@ const MASTER_ISSUERS = [
           "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for DTEK Energy."
         }
       ],
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-29",
       "management_questions": [
         {
           "question": "Clarify cash sweep / NBU FX transfer permissions and refinancing plan for DTEK Renewables €281m Nov-2027 green bond.",
@@ -86761,6 +89125,14 @@ const MASTER_ISSUERS = [
       ]
     },
     "historical_notes": [
+      {
+        "id": "dtek-20261229",
+        "date": "29-Dec-26",
+        "title": "Late-Dec Winter Grid Strikes & 28-Dec Supreme Court Energy Billing Ruling",
+        "source": "Ukrainska Pravda / Sud.ua (28-Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Managed emergency winter blackouts in Dnipropetrovsk/Dnipro following late-Dec grid strikes; 28-Dec Supreme Court ruling addressed Donetsk enterprise billing disputes."
+      },
       {
         "id": "dtek-20261228",
         "date": "28-Dec-26",
@@ -87385,6 +89757,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -87917,6 +90302,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
         "price": null,
         "ytm": null,
@@ -88469,6 +90867,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B- Stable (S&P, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B- Stable (S&P, Nov-26)",
         "price": null,
         "ytm": null,
@@ -89089,6 +91500,19 @@ const MASTER_ISSUERS = [
         "ebitda": 8500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- (S&P) / BBB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.95,
+        "ebitda": 8500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -89457,6 +91881,19 @@ const MASTER_ISSUERS = [
         "ebitda": 132.61,
         "fcf": 12.25,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 132.61,
+        "fcf": 12.25,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -89478,7 +91915,7 @@ const MASTER_ISSUERS = [
       "model_file": "Eesti_Energia_Credit_Model.xlsx",
       "notion_id": "4381d0ad-68c6-815a-9f76-ee8d8e2a0cda",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Eesti_Energia_Credit_Model.xlsx",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "financials_currency": "EUR",
       "provenance": "financials built 16-Dec-26 from Eesti Energia Q3 2026 Interim Report, Annual Report 2025 Disclosures, Moody's Apr-26 & Fitch Credit Opinions (EUR m); quotes await [BBG]",
@@ -89537,7 +91974,7 @@ const MASTER_ISSUERS = [
         "period": "9M26",
         "is_audited": false,
         "currency": "EUR",
-        "source": "Eesti Energia Q3 2026 Unaudited Interim Report (EUR m)",
+        "source": "Eesti Energia Q3 2026 Interim Report (9M ended 30-Sep-26, EUR m)",
         "revenue": 1328.6,
         "ebitda": 235.0,
         "reported_ebitda": 235.0,
@@ -89936,6 +92373,19 @@ const MASTER_ISSUERS = [
         "ebitda": 398.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.02,
+        "ebitda": 398.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -90268,6 +92718,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 15.81,
+        "ebitda": 690.6,
+        "fcf": 222.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -90801,6 +93264,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": 319.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 319.5,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -91205,6 +93681,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1450.9,
         "fcf": -550.7,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.08,
+        "ebitda": 1450.9,
+        "fcf": -550.7,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -91542,6 +94031,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.3,
+        "ebitda": 92.8,
+        "fcf": 10.1,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -92905,6 +95407,19 @@ const MASTER_ISSUERS = [
         "ebitda": 5217.8,
         "fcf": 6316.1,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ / Baa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.51,
+        "ebitda": 5217.8,
+        "fcf": 6316.1,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -93552,6 +96067,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -94059,6 +96587,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "NR (Dubai State-Owned)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "NR (Dubai State-Owned)",
         "price": null,
         "ytm": null,
@@ -94583,6 +97124,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A+ Stable (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -95945,6 +98499,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Local",
+        "price": 97.5,
+        "ytm": 10.5,
+        "spread_bp": 610,
+        "net_leverage": null,
+        "ebitda": 9363.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Local",
         "price": 97.5,
         "ytm": 10.5,
@@ -97430,6 +99997,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A2 / A+",
+        "price": 100.25,
+        "ytm": 4.9,
+        "spread_bp": 70,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -98137,6 +100717,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1330.0,
         "fcf": 313.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / Ba3 (S&P / Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 1330.0,
+        "fcf": 313.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -98639,6 +101232,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.46,
+        "ebitda": 6806.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
         "price": null,
         "ytm": null,
@@ -99167,6 +101773,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.1,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
         "price": null,
         "ytm": null,
@@ -99732,6 +102351,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1160.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1160.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -100246,6 +102878,19 @@ const MASTER_ISSUERS = [
         "ebitda": 355.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 355.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -100739,6 +103384,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
         "price": null,
         "ytm": null,
@@ -101336,6 +103994,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1379.0,
         "fcf": 782.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB (S&P) / BBB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.3,
+        "ebitda": 1379.0,
+        "fcf": 782.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -101910,6 +104581,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.9,
+        "ebitda": 1005.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -103331,6 +106015,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1270.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+        "price": 98.2,
+        "ytm": 5.55,
+        "spread_bp": 150,
+        "net_leverage": 2.66,
+        "ebitda": 1270.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -104033,6 +106730,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -105451,6 +108161,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- / B1",
+        "price": 98.5,
+        "ytm": 7.95,
+        "spread_bp": 355,
+        "net_leverage": null,
+        "ebitda": 646.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- / B1",
         "price": 98.5,
         "ytm": 7.95,
@@ -107023,6 +109746,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
+        "price": 99.0,
+        "ytm": 8.5,
+        "spread_bp": 445,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -107747,6 +110483,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -108197,6 +110946,19 @@ const MASTER_ISSUERS = [
         "ebitda": 316.11,
         "fcf": 303.34,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.58,
+        "ebitda": 316.11,
+        "fcf": 303.34,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -108617,6 +111379,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
         "price": null,
         "ytm": null,
@@ -109945,6 +112720,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa3 / AA-",
+        "price": 100.5,
+        "ytm": 4.85,
+        "spread_bp": 65,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -110399,6 +113187,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -110420,7 +113221,7 @@ const MASTER_ISSUERS = [
       "model_file": "Ferrexpo_Credit_Model.xlsx",
       "notion_id": "4411d0ad-68c6-81f8-8dc8-dfed1a1c9f9a",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ferrexpo_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "Built 25-Dec-26 from Ferrexpo plc Audited FY24-FY25 Annual Results & MHA-Reviewed H1 2026 Interim Results PDFs + Q3-26 Production Report (USD m); quotes await [BBG].",
@@ -110574,7 +113375,7 @@ const MASTER_ISSUERS = [
       "thesis": "Useful Ukraine iron-ore benchmark peer to Metinvest with zero financial debt ($9.0m leases vs $30.4m Jun-26 cash + $100m Sep-26 equity raise), though operational cash flow is severely impaired by wartime power strikes and $82.7m withheld Ukrainian VAT refunds."
     },
     "credit_view": {
-      "last_updated": "2026-12-26",
+      "last_updated": "2026-12-29",
       "verdict": {
         "stance": "Neutral / Debt-Free Ukraine Iron Ore Peer to Metinvest (Liquidity Bridged by $100m Sep-26 Equity Raise)",
         "target_price": null,
@@ -110651,6 +113452,14 @@ const MASTER_ISSUERS = [
       "source": "Ferrexpo plc LSE Reporting Calendar"
     },
     "historical_notes": [
+      {
+        "id": "ferrexpo-20261229",
+        "date": "29-Dec-26",
+        "title": "FPM Currency-Control Tax Penalty Reduced to UAH 676.5m (~$15m) Under Judicial Appeal",
+        "source": "Ferrexpo RNS / LSE (late Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Tax authorities reduced FPM currency-control compliance penalty to UAH 676.5m (~$15m), which Ferrexpo continues to challenge in court."
+      },
       {
         "id": "ferrexpo-20261228",
         "date": "28-Dec-26",
@@ -110754,6 +113563,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.45,
+        "ebitda": 69.3,
+        "fcf": -9.8,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
         "price": null,
         "ytm": null,
@@ -111066,6 +113888,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.62,
+        "ebitda": 648.0,
+        "fcf": 249.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -111510,6 +114345,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B- / CCC+ AT1 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B- / CCC+ AT1 (Fitch)",
         "price": null,
         "ytm": null,
@@ -112023,6 +114871,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
         "price": null,
         "ytm": null,
@@ -112604,6 +115465,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
         "price": null,
         "ytm": null,
@@ -113229,6 +116103,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (Fitch) / B (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -113736,6 +116623,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.83,
+        "ebitda": 1443.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
         "price": null,
         "ytm": null,
@@ -115082,6 +117982,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 / BB-",
+        "price": 98.8,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -115772,6 +118685,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (Fitch, 2026)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.5,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -116366,11 +119292,331 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
       "debt_maturities_quality": "legacy_unverified_needs_prospectus"
     }
+  },
+  {
+    "metadata": {
+      "id": "freedom_holding",
+      "name": "Freedom Holding Corp.",
+      "ticker": "FRHC",
+      "country": "Kazakhstan",
+      "region": "CEEMEA",
+      "sector": "Diversified Financials",
+      "type": "corp",
+      "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+      "tier": "B",
+      "benchmark_bond": "Freedom SPC $400m 9.0% Mar-2029 & $270m 9.5% Oct-2028 USD Bonds",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "Freedom_Holding_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Freedom_Holding_Credit_Model.xlsx",
+      "last_updated": "2026-12-29",
+      "model_type": "corporate",
+      "financials_currency": "USD",
+      "provenance": "Built 29-Dec-26 from SEC EDGAR CIK 0000924805 Form 10-K (FY24-FY26, ended 31-Mar-26) & Form 10-Q (H1 FY27, ended 30-Sep-26, filed 16-Nov-26, USD m); quotes await [BBG].",
+      "notion_id": "4451d0ad-68c6-816e-ba8c-c3f9064a4dce",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Freedom Holding Corp. Form 10-K FY2026 (FY2024 Recasted Comparative, ended 31-Mar-24, USD m)",
+        "revenue": 1647.3,
+        "calculated_ebitda": 954.7,
+        "reported_ebitda": 954.7,
+        "ebitda": 954.7,
+        "da": 14.6,
+        "ebit": 940.0,
+        "net_profit": 378.5,
+        "cfo": -1064.4,
+        "capex": 43.8,
+        "cash_interest": 474.7,
+        "tax_expense": 30.3,
+        "fcf": -1108.2,
+        "cash": 545.1,
+        "equity": 1178.7,
+        "observations": {
+          "notes": "FY ended 31-Mar-24 (recasted). Financial conglomerate: pre-tax income $438.9m + interest expense $501.1m + D&A $14.6m = $954.7m pre-interest EBITDA proxy. Cash excludes $462.6m restricted cash."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Freedom Holding Corp. Form 10-K FY2026 (FY2025 Recasted Comparative, ended 31-Mar-25, USD m)",
+        "revenue": 2004.2,
+        "calculated_ebitda": 657.6,
+        "reported_ebitda": 657.6,
+        "ebitda": 657.6,
+        "da": 17.2,
+        "ebit": 640.5,
+        "net_profit": 76.2,
+        "cfo": 1681.1,
+        "capex": 95.3,
+        "cash_interest": 512.0,
+        "tax_expense": 53.9,
+        "fcf": 1585.8,
+        "cash": 837.3,
+        "equity": 1394.8,
+        "observations": {
+          "notes": "FY ended 31-Mar-25. Pre-tax $104.6m + interest exp $535.9m + D&A $17.2m = $657.6m. Cash excludes $807.5m restricted cash."
+        }
+      },
+      {
+        "period": "2026A",
+        "is_audited": true,
+        "currency": "USD",
+        "source": "Freedom Holding Corp. Form 10-K FY2026 (ended 31-Mar-26, filed 01-Jun-26, USD m)",
+        "revenue": 2191.3,
+        "calculated_ebitda": 749.6,
+        "reported_ebitda": 749.6,
+        "ebitda": 749.6,
+        "da": 34.6,
+        "ebit": 715.0,
+        "net_profit": 153.3,
+        "cfo": 185.2,
+        "capex": 222.1,
+        "cash_interest": 453.0,
+        "tax_expense": 81.3,
+        "fcf": -36.9,
+        "cash": 966.1,
+        "gross_debt": 2286.0,
+        "net_debt": 1319.9,
+        "total_assets": 13155.2,
+        "equity": 1489.3,
+        "observations": {
+          "notes": "FY ended 31-Mar-26. Pre-tax $226.0m + interest exp $489.0m + D&A $34.6m = $749.6m. Gross funding debt $2,286.0m = $1,261.1m debt securities issued + $1,024.9m repo obligations (excl. $7,104.0m customer deposits/liabilities); cash $966.1m (excl. $1,246.3m restricted cash)."
+        }
+      },
+      {
+        "period": "H1_FY27",
+        "is_audited": false,
+        "currency": "USD",
+        "source": "Freedom Holding Corp. Form 10-Q Q2 FY2027 (6M ended 30-Sep-26, filed 16-Nov-26, USD m)",
+        "revenue": 1642.6,
+        "calculated_ebitda": 484.4,
+        "reported_ebitda": 484.4,
+        "ebitda": 484.4,
+        "da": 21.6,
+        "ebit": 462.8,
+        "net_profit": 78.2,
+        "cfo": -7.6,
+        "capex": 257.6,
+        "cash_interest": 360.7,
+        "tax_expense": 36.6,
+        "fcf": -265.2,
+        "cash": 1097.8,
+        "gross_debt": 2683.0,
+        "net_debt": 1585.2,
+        "total_assets": 16611.5,
+        "equity": 2015.5,
+        "observations": {
+          "notes": "6M ended 30-Sep-26 (Q2 FY27 rev jumped +81% YoY to $910.1m). Pre-tax ~$77.9m + interest exp $384.9m + D&A $21.6m = $484.4m. Gross funding debt $2,683.0m = $1,403.8m Freedom SPC debt securities + $1,198.6m repo + $80.6m finance lease (excl. $9,007.2m customer liabilities); cash $1,097.8m (excl. $2,064.5m restricted cash) + $5,193.7m investment securities."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "Freedom SPC Bonds due March 2029 (9.0% USD)",
+        "instrument_type": "AIX / Senior Unsecured Bond",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 400.0,
+        "coupon": "9.000% Quarterly",
+        "maturity": "2029-03-31",
+        "seniority": "Senior Unsecured (Parent Guaranteed)",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "Carrying value $399.95m at 30-Sep-26 (vs $186.50m at 31-Mar-26)."
+      },
+      {
+        "tranche_name": "Freedom SPC Bonds due October 2028 (9.5% USD)",
+        "instrument_type": "AIX / Senior Unsecured Bond",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 269.5,
+        "coupon": "9.500% Quarterly",
+        "maturity": "2028-10-31",
+        "seniority": "Senior Unsecured (Parent Guaranteed)",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "Carrying value $269.53m at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Freedom SPC Bonds due December 2028 (12%/10.39% Step-Down USD)",
+        "instrument_type": "AIX / Senior Unsecured Bond",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 195.9,
+        "coupon": "10.39% Monthly (yr 3-5)",
+        "maturity": "2028-12-31",
+        "seniority": "Senior Unsecured (Parent Guaranteed)",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "Carrying value $195.89m at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Freedom SPC Bonds due May 2027 (10.0% USD / 8.0% EUR / 9.0% CNY)",
+        "instrument_type": "Multi-Currency AIX Bonds",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 325.8,
+        "coupon": "10.0% USD / 8.0% EUR / 9.0% CNY",
+        "maturity": "2027-05-31",
+        "seniority": "Senior Unsecured (Parent Guaranteed)",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "Combined May-27 tranches: $193.66m USD + $100.04m EUR + $32.07m CNY at 30-Sep-26."
+      },
+      {
+        "tranche_name": "Freedom SPC Bonds due September 2029 (8.5% USD)",
+        "instrument_type": "AIX / Senior Unsecured Bond",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 135.3,
+        "coupon": "8.500% Quarterly",
+        "maturity": "2029-09-30",
+        "seniority": "Senior Unsecured (Parent Guaranteed)",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "Issued Sep-26 ($135.28m carrying value at 30-Sep-26) to replace matured Sep-26 10.5% bonds ($199.3m repaid)."
+      },
+      {
+        "tranche_name": "Freedom SPC Bonds due October 2026 (5.5% USD) & Repo Funding",
+        "instrument_type": "Short-Term Notes & Securities Repo",
+        "currency": "USD",
+        "amount_outstanding_usd_m": 1263.7,
+        "coupon": "5.500% / Repo",
+        "maturity": "2026-10-31",
+        "seniority": "Secured Repo / Senior Unsecured",
+        "governing_law": "AIFC / Kazakh",
+        "notes": "$65.19m Oct-26 bond (matured Oct-26) + $1,198.56m securities repurchase agreement obligations at 30-Sep-26."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 65.2,
+      "2027": 325.8,
+      "2028": 465.4,
+      "2029": 535.2,
+      "2030_plus": 0.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 70.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 70.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 4.0,
+      "restructuring_framework": "US Chapter 11 (Nevada Parent) / AIFC & Kazakh Bank Resolution",
+      "thesis": "Rapidly scaling Kazakh financial ecosystem ($16.6bn assets, $2.02bn equity, $1.10bn unrestricted cash + $5.19bn investment securities vs $1.40bn Freedom SPC bonds) offset by high structural subordination (Freedom Bank KZ / insurance regulated subs), aggressive asset growth (+26% in 6M), and 2027-2029 retail bond maturity wall ($1.33bn)."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "Private placement covenants: Corporate Debt / Equity <= 3.5x; Liquid Assets / Corporate Debt >= 1.1x (late-26 10-Q).",
+      "regulatory_capital": "Freedom Bank KZ & insurance subsidiaries subject to ARDFM Kazakhstan CAR and solvency ratios; Turkey bank acquired in H1 FY27.",
+      "headroom": "Compliant post-$300m private placement equity raise in H1 FY27 lifting shareholders' equity to $2.02bn."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "Ecosystem Scaling & Bond Refinancing Ladder (2026-2029)",
+        "management_target": "Maintain >1.1x liquid assets/corporate debt while scaling Freedom Bank KZ, insurance, and Turkish banking",
+        "current_runrate": "H1 FY27 rev $1,642.6m (+60% YoY), assets $16.61bn, equity $2.02bn; repaid $200m Sep-26 bonds & issued $343m new 2029s",
+        "tracking_status": "On Track"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-29",
+      "verdict": {
+        "stance": "Neutral / High-Coupon Carry with Governance Watch",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "Freedom Holding Corp. posted 60% YoY top-line expansion in H1 FY27 ($1.64bn rev, $16.6bn assets) and raised $300m equity lifting shareholders' equity to $2.02bn. While liquid investment securities ($5.19bn) and cash ($1.10bn) provide solid asset cover against $1.40bn of 8.5%-10.4% AIX bonds, rapid credit/insurance/Turkey M&A expansion, $1.20bn repo reliance, and HoldCo structural subordination cap credit upside."
+      },
+      "positives": [
+        "SEC-reporting Nasdaq issuer with audited Form 10-K financials; equity expanded 35% in 6M to $2.02bn via $300m private placement and retained earnings.",
+        "Strong unrestricted cash ($1.10bn) and liquid investment securities ($5.19bn) relative to $1.40bn Freedom SPC bond stack.",
+        "Diversified ecosystem across brokerage, Freedom Bank KZ, insurance ($379m H1 FY27 net insurance rev), and telecom/lifestyle."
+      ],
+      "negatives": [
+        "High funding costs (8.5%-10.4% USD bonds; $360.7m H1 FY27 cash interest paid) and concentrated $1.33bn 2027-2029 retail bond maturity wall.",
+        "Structural subordination: HoldCo/SPC creditors sit behind $9.01bn customer liabilities, $1.20bn secured repos, and $1.08bn insurance reserves.",
+        "Rapid M&A & geographic expansion (including Freedom Bank Turkey acquisition in H1 FY27) elevates operational and regulatory risk."
+      ],
+      "background": {
+        "operational_perimeter": "Kazakhstan-anchored integrated financial services group operating Freedom Broker, Freedom Bank KZ, Freedom Insurance/Life, and Freedom Telecom across Central Asia, Europe, and Turkey.",
+        "ownership_and_parentage": "Nevada-incorporated Nasdaq-listed (FRHC), majority-owned by founder Timur Turlov."
+      },
+      "recent_drivers": [
+        "Q2 FY27 (Sep-26) revenue surged 81% YoY to $910.1m (H1 FY27 $1,642.6m) while assets expanded from $13.16bn to $16.61bn.",
+        "Completed Freedom Bank TR acquisition, repaid $200m Sep-26 bonds, issued $135.3m 8.5% Sep-29 & tap of 9.0% Mar-29 bonds, and raised $300m equity."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-02-09",
+          "event": "Q3 FY2027 Form 10-Q filing (period ended 31-Dec-26)",
+          "impact": "Medium — verifies Oct-26 $65.2m bond payoff and Turkish bank integration."
+        },
+        {
+          "date": "2027-05-31",
+          "event": "$325.8m Freedom SPC multi-currency bond maturities (USD/EUR/CNY)",
+          "impact": "High — tests AIX retail/institutional rollover appetite."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "How is the May-2027 $325.8m multi-currency Freedom SPC maturity wall being pre-funded between internal liquidity and new 2030+ issuances?",
+          "relevance": "Key near-term refinancing test.",
+          "conviction_trigger": "Early refinancing below 8.5% coupon compresses funding costs."
+        },
+        {
+          "question": "What are the standalone regulatory capital (CAR/K2) and NPL metrics at Freedom Bank KZ and newly acquired Freedom Bank Turkey?",
+          "relevance": "Determines dividend upstreaming capacity to HoldCo.",
+          "conviction_trigger": "CAR >14% and controlled credit losses."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-02-09",
+      "period_reporting": "Q3 FY2027 Form 10-Q (ended 31-Dec-26)",
+      "confirmation_status": "Estimated (SEC 10-Q Cycle)",
+      "ir_webcast_url": "https://ir.freedomholdingcorp.com/sec-filings"
+    },
+    "historical_notes": [
+      {
+        "id": "frhc-20261229",
+        "date": "29-Dec-26",
+        "title": "Initial Dossier — Freedom Holding Corp. (SEC 10-K FY24-26 & 10-Q H1 FY27)",
+        "source": "SEC EDGAR Form 10-K / Form 10-Q (16-Nov-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "H1 FY27 rev $1,642.6m, NI $78.2m, assets $16.61bn, equity $2.02bn, unrestricted cash $1.10bn vs $1.40bn Freedom SPC bonds."
+      }
+    ],
+    "market_history": [
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 954.7,
+        "fcf": -1108.2,
+        "guidance_status": "On Track"
+      }
+    ]
   },
   {
     "metadata": {
@@ -116703,6 +119949,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 8.0,
+        "ebitda": 814.3,
+        "fcf": 631.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -118047,6 +121306,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- / B1",
+        "price": 99.8,
+        "ytm": 6.55,
+        "spread_bp": 195,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- / B1",
         "price": 99.8,
         "ytm": 6.55,
@@ -119539,6 +122811,19 @@ const MASTER_ISSUERS = [
         "ebitda": 10260.0,
         "fcf": -447.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+        "price": 98.2,
+        "ytm": 9.1,
+        "spread_bp": 470,
+        "net_leverage": 2.38,
+        "ebitda": 10260.0,
+        "fcf": -447.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -120028,6 +123313,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.0,
+        "ebitda": 1.1,
+        "fcf": 19.6,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -120621,6 +123919,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (S&P, Jun-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 315.6,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (S&P, Jun-26)",
         "price": null,
         "ytm": null,
@@ -121255,6 +124566,19 @@ const MASTER_ISSUERS = [
         "ebitda": 221.1,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 221.1,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -121723,6 +125047,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -122111,6 +125448,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.16,
+        "ebitda": 182.88,
+        "fcf": -6.84,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -122600,6 +125950,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- Stable (Fitch, VR bbb-) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -122936,6 +126299,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -123439,6 +126815,19 @@ const MASTER_ISSUERS = [
         "ebitda": 126.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch) / BB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 126.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -123462,7 +126851,7 @@ const MASTER_ISSUERS = [
       "spread_bp": 420,
       "model_file": "Golar_LNG_Credit_Model.xlsx",
       "notion_id": "3e31d0ad-68c6-8104-ab60-c609ed22a0d9",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-29",
       "fcf_2024a": -80.0,
       "net_leverage_2024a": null,
       "ebitda_backlog_usd_b": 17.0,
@@ -123637,7 +127026,7 @@ const MASTER_ISSUERS = [
         "period": "9M26",
         "is_audited": false,
         "currency": "USD",
-        "source": "Golar LNG Ltd Q3/9M 2026 Form 6-K & XBRL (19-Nov-26)",
+        "source": "Golar LNG Form 6-K Q3 2026 Interim FS (9M ended 30-Sep-26, USD m)",
         "cfo": 231.1,
         "net_profit": 144.5,
         "cash": 672.3,
@@ -124504,6 +127893,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ (S&P)",
+        "price": 99.5,
+        "ytm": 7.85,
+        "spread_bp": 420,
+        "net_leverage": null,
+        "ebitda": 240.5,
+        "fcf": -80.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ (S&P)",
         "price": 99.5,
         "ytm": 7.85,
@@ -126197,6 +129599,19 @@ const MASTER_ISSUERS = [
         "ebitda": 2847.4,
         "fcf": 802.8,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- / Baa3",
+        "price": 100.2,
+        "ytm": 6.05,
+        "spread_bp": 200,
+        "net_leverage": null,
+        "ebitda": 2847.4,
+        "fcf": 802.8,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -126870,6 +130285,19 @@ const MASTER_ISSUERS = [
         "ebitda": 765.4,
         "fcf": 46.8,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 15.72,
+        "ebitda": 765.4,
+        "fcf": 46.8,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -127386,6 +130814,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -127865,6 +131306,19 @@ const MASTER_ISSUERS = [
         "ebitda": 108.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 14.22,
+        "ebitda": 108.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -128277,6 +131731,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
         "price": null,
         "ytm": null,
@@ -128762,6 +132229,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A Stable (Fitch) / A3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A Stable (Fitch) / A3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -130118,6 +133598,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B / B3",
+        "price": 98.1,
+        "ytm": 7.35,
+        "spread_bp": 275,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B / B3",
         "price": 98.1,
         "ytm": 7.35,
@@ -131637,6 +135130,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa1 / BBB-",
+        "price": 99.0,
+        "ytm": 6.2,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -132424,6 +135930,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -133019,6 +136538,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.18,
+        "ebitda": 16318.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -134433,6 +137965,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B / B2",
+        "price": 94.25,
+        "ytm": 8.75,
+        "spread_bp": 440,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -134903,6 +138448,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.4,
+        "ebitda": 704.5,
+        "fcf": 725.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -136274,6 +139832,19 @@ const MASTER_ISSUERS = [
         "ebitda": 5503.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- (Fitch / Sovereign Floor)",
+        "price": 99.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": -0.85,
+        "ebitda": 5503.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -136864,6 +140435,19 @@ const MASTER_ISSUERS = [
         "ebitda": 824.0,
         "fcf": 245.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.36,
+        "ebitda": 824.0,
+        "fcf": 245.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -137434,6 +141018,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -138066,6 +141663,19 @@ const MASTER_ISSUERS = [
         "ebitda": 5500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.36,
+        "ebitda": 5500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -138579,6 +142189,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.05,
+        "ebitda": 532.7,
+        "fcf": -166.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -139967,6 +143590,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / B2",
+        "price": 91.5,
+        "ytm": 10.25,
+        "spread_bp": 590,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -140641,6 +144277,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B / B- (Capped by Kenya Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -141179,6 +144828,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB / Ba2 (Implied, Net Cash)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB / Ba2 (Implied, Net Cash)",
         "price": null,
         "ytm": null,
@@ -141826,6 +145488,19 @@ const MASTER_ISSUERS = [
         "ebitda": 3600.0,
         "fcf": 900.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (Fitch) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.9,
+        "ebitda": 3600.0,
+        "fcf": 900.0,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -142034,6 +145709,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC+ (S&P) / CCC- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 284.0,
+        "fcf": 113.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC+ (S&P) / CCC- (Fitch)",
         "price": null,
         "ytm": null,
@@ -142535,6 +146223,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
         "price": null,
         "ytm": null,
@@ -143077,6 +146778,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -144485,6 +148199,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 225,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -144890,6 +148617,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
         "price": null,
         "ytm": null,
@@ -146211,6 +149951,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch & S&P, 2026)",
+        "price": 98.5,
+        "ytm": 9.1,
+        "spread_bp": 505,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -146877,6 +150630,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -147466,6 +151232,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1311123.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- (Fitch) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -148082,6 +151861,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -148592,6 +152384,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -149121,6 +152926,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B3 / B- (Capped by Kenya Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B3 / B- (Capped by Kenya Sovereign)",
         "price": null,
         "ytm": null,
@@ -149662,6 +153480,19 @@ const MASTER_ISSUERS = [
         "ebitda": 115000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 115000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -150126,6 +153957,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC- (Fitch)",
         "price": null,
         "ytm": null,
@@ -151485,6 +155329,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A2 / A",
+        "price": 99.2,
+        "ytm": 5.2,
+        "spread_bp": 115,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -152137,6 +155994,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -152547,6 +156417,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -153123,6 +157006,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 709.6,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
         "price": null,
         "ytm": null,
@@ -154616,6 +158512,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
+        "price": 88.5,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": 0.58,
+        "ebitda": 2001000.0,
+        "fcf": 1199100.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
         "price": 88.5,
         "ytm": 6.75,
@@ -156172,6 +160081,19 @@ const MASTER_ISSUERS = [
         "ebitda": 158900.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB / BB+",
+        "price": 98.5,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": 4.24,
+        "ebitda": 158900.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -156851,6 +160773,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A1 Stable (Moody's) / A Stable (Fitch/S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A1 Stable (Moody's) / A Stable (Fitch/S&P)",
         "price": null,
         "ytm": null,
@@ -158255,6 +162190,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": 103.2,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- / B3",
+        "price": 89.5,
+        "ytm": 10.45,
+        "spread_bp": 610,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 103.2,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -158804,6 +162752,19 @@ const MASTER_ISSUERS = [
         "ebitda": 2374.0,
         "fcf": -542.3,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba1 Stable (Moody's, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.71,
+        "ebitda": 2374.0,
+        "fcf": -542.3,
+        "guidance_status": "On Track"
       }
     ],
     "management_questions": [
@@ -159230,6 +163191,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- Stable (Fitch) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- Stable (Fitch) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -159759,6 +163733,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ Positive (Fitch) / Ba3",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -160180,6 +164167,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.12,
+        "ebitda": 588.4,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -160843,6 +164843,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -161444,6 +165457,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -161887,6 +165913,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
         "price": null,
         "ytm": null,
@@ -163186,6 +167225,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ Stable (Fitch, 2026)",
+        "price": 98.8,
+        "ytm": 8.25,
+        "spread_bp": 385,
+        "net_leverage": 2.2,
+        "ebitda": 3176.5,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ Stable (Fitch, 2026)",
         "price": 98.8,
         "ytm": 8.25,
@@ -164532,6 +168584,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+        "price": 98.5,
+        "ytm": 7.85,
+        "spread_bp": 345,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
         "price": 98.5,
         "ytm": 7.85,
@@ -165937,6 +170002,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
+        "price": 98.2,
+        "ytm": 8.75,
+        "spread_bp": 435,
+        "net_leverage": 2.13,
+        "ebitda": 149.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
         "price": 98.2,
         "ytm": 8.75,
@@ -167473,6 +171551,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- Stable (Fitch, May-26) / Caa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -168072,6 +172163,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
         "price": null,
         "ytm": null,
@@ -168728,6 +172832,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 / BBB+",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.8,
+        "ebitda": 2477.3,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 / BBB+",
         "price": null,
         "ytm": null,
@@ -170184,6 +174301,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB / BBB",
+        "price": 98.0,
+        "ytm": 5.65,
+        "spread_bp": 160,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -170908,6 +175038,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1210.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1210.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -171603,6 +175746,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -172201,6 +176357,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -172608,6 +176777,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.29,
+        "ebitda": 335.4,
+        "fcf": 216.5,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -173142,6 +177324,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
         "price": null,
         "ytm": null,
@@ -173720,6 +177915,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -174185,6 +178393,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
         "price": null,
         "ytm": null,
@@ -174740,6 +178961,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.0,
+        "ebitda": 276.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Positive (Fitch) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -176299,6 +180533,19 @@ const MASTER_ISSUERS = [
         "ebitda": 957.0,
         "fcf": 252.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "CCC+ (S&P) / CCC- (Fitch)",
+        "price": 93.27,
+        "ytm": 14.98,
+        "spread_bp": 1022,
+        "net_leverage": 1.1,
+        "ebitda": 957.0,
+        "fcf": 252.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -177031,6 +181278,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -178381,6 +182641,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "CCC (Fitch, 2026) / Caa2",
+        "price": 82.5,
+        "ytm": 13.1,
+        "spread_bp": 875,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -179022,6 +183295,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -179479,6 +183765,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -180046,6 +184345,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -181516,6 +185828,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB-",
+        "price": 98.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": 0.74,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -182107,6 +186432,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.65,
+        "ebitda": 1049.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -183507,6 +187845,19 @@ const MASTER_ISSUERS = [
         "ebitda": 60095.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+        "price": 99.4,
+        "ytm": 6.9,
+        "spread_bp": 285,
+        "net_leverage": 0.7,
+        "ebitda": 60095.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -184321,6 +188672,19 @@ const MASTER_ISSUERS = [
         "ebitda": 11290.0,
         "fcf": 13172.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 11290.0,
+        "fcf": 13172.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -184948,6 +189312,19 @@ const MASTER_ISSUERS = [
         "ebitda": 374.4,
         "fcf": 207.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 374.4,
+        "fcf": 207.4,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -185512,6 +189889,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 825000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -186222,6 +190612,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Restructured (Jul-26) / CCC",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -186885,6 +191288,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -187382,6 +191798,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.32,
+        "ebitda": 193.951,
+        "fcf": -14.592,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -188009,6 +192438,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4561.0,
         "fcf": 1788.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 4561.0,
+        "fcf": 1788.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -188597,6 +193039,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -189013,6 +193468,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (S&P Oct-25 / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -189394,6 +193862,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -189981,6 +194462,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -190552,6 +195046,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -191141,6 +195648,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
         "price": null,
         "ytm": null,
@@ -191775,6 +196295,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -192355,6 +196888,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -192369,6 +196915,284 @@ const MASTER_ISSUERS = [
     "supplementary_data": {
       "debt_maturities_quality": "legacy_unverified_needs_prospectus"
     }
+  },
+  {
+    "metadata": {
+      "id": "net4gas",
+      "name": "NET4GAS, s.r.o.",
+      "ticker": "NETGAS",
+      "country": "Czech Republic",
+      "region": "CEEMEA",
+      "sector": "Utilities",
+      "type": "corp",
+      "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+      "tier": "BBB",
+      "benchmark_bond": "CZK 6.90bn 2.745% Jan-2031 (CZ0003529794) & CZK 4.098bn 6M PRIBOR+95bps Jan-2028 (CZ0003529786)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "model_file": "NET4GAS_Credit_Model.xlsx",
+      "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/NET4GAS_Credit_Model.xlsx",
+      "last_updated": "2026-12-29",
+      "model_type": "corporate",
+      "financials_currency": "CZK",
+      "provenance": "Built 29-Dec-26 from NET4GAS Group Consolidated Annual Reports FY2024 & FY2025 (Deloitte-audited IFRS-EU, CZK m); quotes await [BBG].",
+      "notion_id": "4451d0ad-68c6-81bd-8fd4-ca5aa08489ba",
+      "model_verified": true,
+      "model_provenance": "Filings-Full"
+    },
+    "financials_multi_year": [
+      {
+        "period": "2023A",
+        "is_audited": true,
+        "currency": "CZK",
+        "source": "NET4GAS Group Consolidated Annual Report 2024 (2023 Comparative, IFRS-EU, CZK m)",
+        "revenue": 3005.0,
+        "calculated_ebitda": 1972.0,
+        "reported_ebitda": 1972.0,
+        "ebitda": 1972.0,
+        "da": 2543.0,
+        "ebit": -571.0,
+        "net_profit": -1706.0,
+        "cfo": 328.0,
+        "capex": 1030.0,
+        "cash_interest": 2013.0,
+        "tax_expense": 0.0,
+        "fcf": -702.0,
+        "cash": 4453.0,
+        "gross_debt": 34069.0,
+        "net_debt": 29616.0,
+        "total_assets": 61877.0,
+        "equity": 18232.0,
+        "observations": {
+          "notes": "Post-Gazprom arbitration shock trough year (transit collapse). Calculated EBITDA = EBIT (-571) + D&A (2,543) = CZK 1,972m. Gross debt CZK 34,069m = borrowings (33,240 LT + 584 ST) + leases (209 LT + 36 ST); excludes CZK 4,500m short-term deposits in other financial assets. Tax refund CZK 8m."
+        }
+      },
+      {
+        "period": "2024A",
+        "is_audited": true,
+        "currency": "CZK",
+        "source": "NET4GAS Group Consolidated Annual Report 2025 (2024 Comparative, IFRS-EU, CZK m)",
+        "revenue": 5133.0,
+        "calculated_ebitda": 4060.0,
+        "reported_ebitda": 4060.0,
+        "ebitda": 4060.0,
+        "da": 2494.0,
+        "ebit": 1566.0,
+        "net_profit": 9.0,
+        "cfo": 3035.0,
+        "capex": 650.0,
+        "cash_interest": 1825.0,
+        "tax_expense": 54.0,
+        "fcf": 2385.0,
+        "cash": 3731.0,
+        "gross_debt": 34058.0,
+        "net_debt": 30327.0,
+        "total_assets": 62124.0,
+        "equity": 18122.0,
+        "observations": {
+          "notes": "Domestic ERO tariff step-up under state ownership (CEPS acquired 100% in Dec-23). Calculated EBITDA = EBIT (1,566) + D&A (2,494) = CZK 4,060m. Cash & deposits totaled CZK 11,320m (CZK 3,731m cash + CZK 7,589m term deposits in other financial assets); borrowings CZK 33,827m + leases CZK 231m = CZK 34,058m."
+        }
+      },
+      {
+        "period": "2025A",
+        "is_audited": true,
+        "currency": "CZK",
+        "source": "NET4GAS Group Consolidated Annual Report 2025 (IFRS-EU, signed 27-Mar-26, CZK m)",
+        "revenue": 6457.0,
+        "calculated_ebitda": 5542.0,
+        "reported_ebitda": 4682.0,
+        "ebitda": 4682.0,
+        "da": 2443.0,
+        "ebit": 3099.0,
+        "net_profit": 2056.0,
+        "cfo": 4213.0,
+        "capex": 792.0,
+        "cash_interest": 1239.0,
+        "tax_expense": 36.0,
+        "fcf": 3421.0,
+        "cash": 1717.0,
+        "gross_debt": 24026.0,
+        "net_debt": 22309.0,
+        "total_assets": 53752.0,
+        "equity": 20040.0,
+        "observations": {
+          "notes": "International gas transit rebounded to ~13 TWh (vs 2.2 TWh in FY24). Operating profit CZK 3,099m includes CZK 860m net derivative FV gain & -CZK 398m FX; pre-derivative/FX cash EBITDA ~CZK 4,682m (vs EBIT+D&A CZK 5,542m). Slashed borrowings by CZK 9,717m in May/Jul-25 (CZK 7,074m bank loan + CZK 2,643m Bond #5). Cash CZK 1,717m plus CZK 3,300m short-term deposits (CZK 5,017m total liquidity) vs CZK 23,832m borrowings + CZK 194m leases."
+        }
+      }
+    ],
+    "capital_structure_tranches": [
+      {
+        "tranche_name": "EUR 160m 3.50% Notes due Jul 2026 (XS1090449627 — Matured 28-Jul-26)",
+        "instrument_type": "EUR Senior Unsecured Eurobond (Irish SE)",
+        "currency": "EUR",
+        "amount_outstanding_usd_m": 188.0,
+        "coupon": "3.500% Fixed",
+        "maturity": "2026-07-28",
+        "seniority": "Senior Unsecured (Pari Passu)",
+        "governing_law": "English / Irish SE Listed",
+        "notes": "FY25 carrying value CZK 3,932m (current). Matured 28-Jul-26; backed by CZK 5.02bn cash/deposits & undrawn CZK 4.0bn 2032 bank line."
+      },
+      {
+        "tranche_name": "EUR 50m 2.80% Private Placement due Jul 2026 (XS1172113638 — Matured 28-Jul-26)",
+        "instrument_type": "EUR Senior Unsecured Private Placement",
+        "currency": "EUR",
+        "amount_outstanding_usd_m": 59.0,
+        "coupon": "2.800% Fixed",
+        "maturity": "2026-07-28",
+        "seniority": "Senior Unsecured (Pari Passu)",
+        "governing_law": "English",
+        "notes": "FY25 carrying value CZK 1,226m (current). Matured 28-Jul-26."
+      },
+      {
+        "tranche_name": "CZK 4,098m Floating Rate Notes due Jan 2028 (CZ0003529786)",
+        "instrument_type": "CZK Senior Unsecured Bond (Prague SE)",
+        "currency": "CZK",
+        "amount_outstanding_usd_m": 198.0,
+        "coupon": "6M PRIBOR + 95bps",
+        "maturity": "2028-01-28",
+        "seniority": "Senior Unsecured (Pari Passu)",
+        "governing_law": "Czech",
+        "notes": "FY25 carrying value CZK 4,171m (CZK 4,092m LT + CZK 79m accrued)."
+      },
+      {
+        "tranche_name": "CZK 6,900m 2.745% Fixed Notes due Jan 2031 (CZ0003529794)",
+        "instrument_type": "CZK Senior Unsecured Bond (Prague SE)",
+        "currency": "CZK",
+        "amount_outstanding_usd_m": 336.0,
+        "coupon": "2.745% Fixed",
+        "maturity": "2031-01-28",
+        "seniority": "Senior Unsecured (Pari Passu)",
+        "governing_law": "Czech",
+        "notes": "FY25 carrying value CZK 7,055m (CZK 6,881m LT + CZK 174m accrued)."
+      },
+      {
+        "tranche_name": "Syndicated Bank Term Loan due Jul 2028 (5-Bank Consortium)",
+        "instrument_type": "Senior Unsecured Bank Term Loan",
+        "currency": "CZK",
+        "amount_outstanding_usd_m": 355.0,
+        "coupon": "Floating PRIBOR + Margin",
+        "maturity": "2028-07-31",
+        "seniority": "Senior Unsecured (Pari Passu)",
+        "governing_law": "Czech",
+        "notes": "FY25 carrying value CZK 7,448m (CZK 7,383m LT + CZK 65m current). Plus undrawn CZK 4,000m refinancing facility committed Apr-25 due Apr-32."
+      }
+    ],
+    "debt_maturities": {
+      "2026": 5476.0,
+      "2027": 0.0,
+      "2028": 11475.0,
+      "2029": 0.0,
+      "2030_plus": 6881.0
+    },
+    "recovery_analysis": {
+      "distressed_floor_px": 100.0,
+      "base_case_px": 100.0,
+      "recovery_floor_pct": 100.0,
+      "recovery_base_pct": 100.0,
+      "implied_stress_ev_multiple": 7.0,
+      "restructuring_framework": "Czech Insolvency Act / EU Regulated TSO Framework",
+      "thesis": "100% Czech Republic-owned (via ČEPS) regulated gas transmission monopoly holding CZK 47.9bn PPE / RAB against CZK 19.0bn net debt (incl. CZK 3.3bn term deposits) after ~30% FY25 deleveraging and transition to pure single revenue-cap RP6 (2026-2030)."
+    },
+    "covenant_analysis": {
+      "leverage_covenant": "No quantitative financial maintenance covenants on drawn bank facilities; Fitch BBB+ / Sr Unsecured A- (late-25).",
+      "negative_pledge": "Negative pledge, change-of-control put, and licence-loss redemption across bonds and bank loans.",
+      "liquidity_covenant": "CZK 5,017m cash & term deposits + CZK 4,000m undrawn committed 2032 bank facility as of 31-Dec-25.",
+      "headroom": "Ample headroom; Jul-26 EUR 210m maturities fully pre-funded via cash/deposits and committed CZK 4.0bn 2032 line."
+    },
+    "management_guidance_tracker": [
+      {
+        "guidance_metric": "RP6 (2026-2030) Pure Regulated Domestic Revenue Cap & Deleveraging",
+        "management_target": "Transition to ~CZK 5.7bn avg. allowed domestic revenue under ERO RP6 and reduce debt by ~30%",
+        "current_runrate": "FY25 debt reduced CZK 9.7bn (-30% YoY) to CZK 23.8bn; FCF +CZK 3,421m; Jul-26 EUR 210m covered by liquidity",
+        "tracking_status": "Outperforming"
+      }
+    ],
+    "credit_view": {
+      "last_updated": "2026-12-29",
+      "verdict": {
+        "stance": "Overweight / Core IG Regulated Utility",
+        "target_price": null,
+        "current_price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "summary": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO ČEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-2030) single revenue-cap (~CZK 5.7bn/yr) insulates cash flows from transit volatility, supporting Fitch's BBB+ / A- senior unsecured rating."
+      },
+      "positives": [
+        "100% sovereign-linked Czech gas transmission monopoly (wholly owned by state electricity TSO ČEPS, a.s. since Dec-23).",
+        "ERO 6th Regulatory Period (2026-2030) shifts 100% to a single domestic revenue-cap (~CZK 5.7bn/yr), eliminating international transit volume risk.",
+        "Aggressive CZK 9.7bn FY25 debt reduction (+CZK 3.42bn FCF) and CZK 9.02bn total liquidity/undrawn 2032 bank line pre-funded Jul-26 EUR 210m maturities.",
+        "Conservative capex profile (CZK 792m in FY25 vs CZK 2.44bn D&A) drives structurally high cash conversion."
+      ],
+      "negatives": [
+        "2028 refinancing wall of CZK 11.48bn (CZK 7.38bn bank loan + CZK 4.09bn FRN) requires proactive refinancing or 2032 facility utilisation.",
+        "Long-term European gas decarbonisation lowers long-horizon RAB growth despite near-term hydrogen/biomethane readiness.",
+        "Zero quantitative maintenance covenants in bank debt places reliance on negative pledge and state parent oversight."
+      ],
+      "background": {
+        "operational_perimeter": "Sole natural gas transmission system operator (TSO) in the Czech Republic operating ~4,000 km high-pressure pipelines plus BRAWA subsidiary.",
+        "ownership_and_parentage": "100% owned by state-owned Czech electricity TSO ČEPS, a.s. (Republic of Czechia, Aa3/AA-)."
+      },
+      "recent_drivers": [
+        "FY25 revenue rose 25.8% YoY to CZK 6,457m (transit 13 TWh vs 2.2 TWh in FY24) and net profit surged to CZK 2,056m (vs CZK 9m FY24).",
+        "Repaid CZK 7,074m bank loan (May-25) and CZK 2,643m bond (Jul-25), lifting Fitch IDR to BBB+ and Senior Unsecured to A-."
+      ],
+      "catalysts": [
+        {
+          "date": "2027-04-30",
+          "event": "FY2026 Audited Consolidated Annual Report (first full year under RP6)",
+          "impact": "Medium — confirms RP6 regulated cash flow floor and post-Jul-26 EUR redemption net debt."
+        },
+        {
+          "date": "2028-01-28",
+          "event": "CZK 4,098m FRN maturity (CZ0003529786) & Jul-28 bank loan refinancing",
+          "impact": "Medium — expected smooth refinancing via CZK 4bn 2032 facility and FCF."
+        }
+      ],
+      "management_questions": [
+        {
+          "question": "Was the CZK 4.0bn April 2032 bank facility drawn to retire the 28-Jul-26 EUR 210m Eurobonds, or were internal cash/term deposits used?",
+          "relevance": "Sets post-July 2026 gross debt and cash interest run-rate.",
+          "conviction_trigger": "Full retirement from internal cash/deposits keeps gross debt below CZK 19bn."
+        },
+        {
+          "question": "What is the approved ERO RP6 annual allowed revenue trajectory for 2027-2030 after the FY25 transit surplus?",
+          "relevance": "Confirms regulatory clawback/correction factor timing.",
+          "conviction_trigger": "Predictable CZK 5.5bn+ allowed revenue anchors <4.5x FFO net leverage."
+        }
+      ]
+    },
+    "next_earnings_release": {
+      "scheduled_date": "2027-04-28",
+      "period_reporting": "FY 2026 Consolidated Annual Report",
+      "confirmation_status": "Estimated (Annual April Cycle)",
+      "ir_webcast_url": "https://www.net4gas.cz/en/investors/financial-reports"
+    },
+    "historical_notes": [
+      {
+        "id": "net4gas-20261229",
+        "date": "29-Dec-26",
+        "title": "Initial Dossier — NET4GAS Group (Audited FY23-FY25 IFRS-EU)",
+        "source": "NET4GAS Group FY2025 Annual Report (27-Mar-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "FY25 rev CZK 6,457m, EBIT CZK 3,099m, CFO CZK 4,213m, FCF CZK 3,421m, gross borrowings CZK 23,832m (-29.5% YoY), cash+deposits CZK 5,017m."
+      }
+    ],
+    "market_history": [
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 4060.0,
+        "fcf": 2385.0,
+        "guidance_status": "On Track"
+      }
+    ]
   },
   {
     "metadata": {
@@ -192801,6 +197625,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 463.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -193360,6 +198197,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "covenant_analysis": {
@@ -193823,6 +198673,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "AA(ZA) Stable (GCR Ratings)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -194042,6 +198905,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 48.9,
+        "fcf": 0.5,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
         "price": null,
         "ytm": null,
@@ -194398,6 +199274,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
         "price": null,
         "ytm": null,
@@ -195776,6 +200665,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+)",
+        "price": 99.5,
+        "ytm": 6.45,
+        "spread_bp": 155,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -196511,6 +201413,19 @@ const MASTER_ISSUERS = [
         "ebitda": 143.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.26,
+        "ebitda": 143.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -197078,6 +201993,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1041.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1041.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -197510,6 +202438,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.68,
+        "ebitda": 385.5,
+        "fcf": -635.4,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -198050,6 +202991,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
         "price": null,
         "ytm": null,
@@ -199432,6 +204386,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
+        "price": 97.8,
+        "ytm": 5,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
         "price": 97.8,
         "ytm": 5,
@@ -200980,6 +205947,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1100.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P / Fitch)",
+        "price": 99.5,
+        "ytm": 5.9,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": 1100.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -201450,6 +206430,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.26,
+        "ebitda": 81.8,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
         "price": null,
         "ytm": null,
@@ -202830,6 +207823,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": 4270.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ / A3",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 4270.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -203024,7 +208030,7 @@ const MASTER_ISSUERS = [
       "model_file": "Ormat_Credit_Model.xlsx",
       "notion_id": "4421d0ad-68c6-812f-9d64-ea64927a9a9f",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ormat_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "financials_currency": "USD",
       "provenance": "SEC EDGAR Form 10-K (FY24/FY25 XBRL CIK0001296445) & Form 10-Q Q3/9M 2026 (ora-20260930.htm, 05-Nov-26)",
@@ -203103,7 +208109,7 @@ const MASTER_ISSUERS = [
         "period": "9M26",
         "is_audited": false,
         "currency": "USD",
-        "source": "Ormat Technologies Inc. SEC Form 10-Q Q3/9M 2026 (ora-20260930.htm, filed 05-Nov-26), read 26-Dec-26",
+        "source": "Ormat Technologies Form 10-Q Q3 2026 (9M ended 30-Sep-26, USD m)",
         "revenue": 937.8,
         "gross_profit": 266.4,
         "ebit": 159.7,
@@ -203112,7 +208118,7 @@ const MASTER_ISSUERS = [
         "reported_ebitda": 398.1,
         "ebitda": 398.1,
         "ebitda_margin_pct": 42.5,
-        "net_profit": 103.1,
+        "net_profit": 100.5,
         "cfo": 228.9,
         "capex": 424.5,
         "cash_interest": null,
@@ -203337,6 +208343,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.18,
+        "ebitda": 435.4,
+        "fcf": -76.8,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -204018,6 +209037,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
         "price": null,
         "ytm": null,
@@ -205108,6 +210140,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.05,
+        "ebitda": 521.0,
+        "fcf": 508.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
         "price": null,
         "ytm": null,
@@ -206504,6 +211549,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+        "price": 103.5,
+        "ytm": 7.65,
+        "spread_bp": 360,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -207232,6 +212290,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- (S&P) / BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -207619,6 +212690,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
         "price": null,
         "ytm": null,
@@ -208173,6 +213257,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC (Fitch, Affirmed Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": -1242.5,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC (Fitch, Affirmed Sep-26)",
         "price": null,
         "ytm": null,
@@ -208780,6 +213877,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Lagging"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- Stable (S&P Dec-26 post-restructuring, up from SD)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
       }
     ],
     "recovery_analysis": {
@@ -209250,6 +214360,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- Stable/Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.39,
+        "ebitda": 308.0,
+        "fcf": 136.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- Stable/Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -210615,6 +215738,19 @@ const MASTER_ISSUERS = [
         "ebitda": 10878.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB Stable (Fitch, Sep-26) / Baa1 Stable (Moody's, Jul-26)",
+        "price": 99.2,
+        "ytm": 5.3,
+        "spread_bp": 125,
+        "net_leverage": 0.34,
+        "ebitda": 10878.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -211376,6 +216512,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": -122306.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": -122306.0,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -212005,6 +217154,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 (Moody's) / A- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 (Moody's) / A- (S&P)",
         "price": null,
         "ytm": null,
@@ -212656,6 +217818,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB (S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -213156,6 +218331,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.0,
+        "ebitda": 4801.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -213767,6 +218955,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -215185,6 +220386,19 @@ const MASTER_ISSUERS = [
         "ebitda": 43211.0,
         "fcf": -229597.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+        "price": 97.2,
+        "ytm": 5.95,
+        "spread_bp": 190,
+        "net_leverage": 0.0,
+        "ebitda": 43211.0,
+        "fcf": -229597.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -215929,6 +221143,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 (Moody's) / A (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -216371,6 +221598,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (S&P & AM Best)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.13,
+        "ebitda": 513.7,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (S&P & AM Best)",
         "price": null,
         "ytm": null,
@@ -216874,6 +222114,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -218243,6 +223496,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa3 / A+",
+        "price": 99.5,
+        "ytm": 5.0,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -218913,6 +224179,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "covenant_analysis": {
@@ -219309,6 +224588,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 Stable (Moody's SNP/Issuer)",
         "price": null,
         "ytm": null,
@@ -220630,6 +225922,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 / A-",
+        "price": 100.8,
+        "ytm": 4.75,
+        "spread_bp": 55,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -221330,6 +226635,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -221691,6 +227009,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.68,
+        "ebitda": 247.8,
+        "fcf": 109.5,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
         "price": null,
         "ytm": null,
@@ -222228,6 +227559,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Ba2 Stable (Moody's) / Aa2.za",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Ba2 Stable (Moody's) / Aa2.za",
         "price": null,
         "ytm": null,
@@ -223544,6 +228888,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 / A",
+        "price": 99.6,
+        "ytm": 5.15,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 / A",
         "price": 99.6,
         "ytm": 5.15,
@@ -225095,6 +230452,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4243.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch)",
+        "price": 98.5,
+        "ytm": 5.75,
+        "spread_bp": 170,
+        "net_leverage": null,
+        "ebitda": 4243.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -225772,6 +231142,19 @@ const MASTER_ISSUERS = [
         "ebitda": 17900.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B+ Stable (Fitch RR4 / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 4.4,
+        "ebitda": 17900.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -226299,6 +231682,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -227710,6 +233106,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 / A+",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -228194,6 +233603,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
         "price": null,
         "ytm": null,
@@ -228737,6 +234159,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -230027,6 +235462,19 @@ const MASTER_ISSUERS = [
         "ebitda": 78.0,
         "fcf": -96.76,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.15,
+        "ebitda": 78.0,
+        "fcf": -96.76,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -230690,6 +236138,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 4905000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -231304,6 +236765,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4905000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 4905000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -231766,6 +237240,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
         "price": null,
         "ytm": null,
@@ -232432,6 +237919,19 @@ const MASTER_ISSUERS = [
         "ebitda": 684.0,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Neg (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.08,
+        "ebitda": 684.0,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ],
     "annotations": [
@@ -233016,6 +238516,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B- Stable (Fitch / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B- Stable (Fitch / S&P)",
         "price": null,
         "ytm": null,
@@ -234440,6 +239953,19 @@ const MASTER_ISSUERS = [
         "ebitda": 60012.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+        "price": 98.4,
+        "ytm": 7.85,
+        "spread_bp": 365,
+        "net_leverage": 1.23,
+        "ebitda": 60012.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -235249,6 +240775,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Aa3 (Moody's) / A+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.2,
+        "ebitda": 232600.0,
+        "fcf": 85300.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Aa3 (Moody's) / A+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -236694,6 +242233,19 @@ const MASTER_ISSUERS = [
         "ebitda": 37700.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 / A",
+        "price": 99.2,
+        "ytm": 5.15,
+        "spread_bp": 110,
+        "net_leverage": null,
+        "ebitda": 37700.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -237483,6 +243035,19 @@ const MASTER_ISSUERS = [
         "ebitda": 539.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B / B2 / B",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.66,
+        "ebitda": 539.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "annotations": [
@@ -238054,6 +243619,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -238604,6 +244182,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
         "price": null,
         "ytm": null,
@@ -239333,6 +244924,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1950.0,
         "fcf": -610.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba3 (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1950.0,
+        "fcf": -610.0,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "recovery_analysis": {
@@ -239997,6 +245601,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.11,
+        "ebitda": 370.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -241347,6 +246964,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 245,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -241860,6 +247490,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
         "price": null,
         "ytm": null,
@@ -243154,6 +248797,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A1 / A-",
+        "price": 100.1,
+        "ytm": 4.95,
+        "spread_bp": 75,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A1 / A-",
         "price": 100.1,
         "ytm": 4.95,
@@ -244684,6 +250340,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
+        "price": 102.0,
+        "ytm": 7.95,
+        "spread_bp": 390,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -245417,6 +251086,19 @@ const MASTER_ISSUERS = [
         "ebitda": 8700.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8700.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -246003,6 +251685,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -247358,6 +253053,19 @@ const MASTER_ISSUERS = [
         "ebitda": 3400.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- / B3 (Angola Sovereign Cap)",
+        "price": 97.2,
+        "ytm": 9.15,
+        "spread_bp": 475,
+        "net_leverage": null,
+        "ebitda": 3400.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -247885,6 +253593,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A (Fitch) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A (Fitch) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -248472,6 +254193,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
         "price": null,
         "ytm": null,
@@ -249910,6 +255644,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
+        "price": 98.0,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
         "price": 98.0,
         "ytm": 6.85,
@@ -251453,6 +257200,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1 / A+",
+        "price": 97.5,
+        "ytm": 4.85,
+        "spread_bp": 80,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -251917,6 +257677,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 11.48,
+        "ebitda": 196.77,
+        "fcf": 103.4,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A- Stable (S&P) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -252542,6 +258315,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1252.0,
         "fcf": 970.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.67,
+        "ebitda": 1252.0,
+        "fcf": 970.0,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -253043,6 +258829,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -253440,6 +259239,19 @@ const MASTER_ISSUERS = [
         "ebitda": 211.67,
         "fcf": 53.36,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A1.il Stable (Midroog)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.93,
+        "ebitda": 211.67,
+        "fcf": 53.36,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -253741,6 +259553,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2958.7,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -255101,6 +260926,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Aa3 / AA-",
+        "price": 98.5,
+        "ytm": 4.9,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -255805,6 +261643,19 @@ const MASTER_ISSUERS = [
         "ebitda": 6470.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.7,
+        "ebitda": 6470.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -256378,6 +262229,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.52,
+        "ebitda": 489.4,
+        "fcf": 154.4,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
         "price": null,
         "ytm": null,
@@ -256982,6 +262846,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB (Fitch)",
         "price": null,
         "ytm": null,
@@ -257631,6 +263508,19 @@ const MASTER_ISSUERS = [
         "ebitda": 4925401.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.73,
+        "ebitda": 4925401.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -258218,6 +264108,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "covenant_analysis": {
@@ -258617,6 +264520,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Positive (Fitch) / VR bb-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Positive (Fitch) / VR bb-",
         "price": null,
         "ytm": null,
@@ -259036,6 +264952,19 @@ const MASTER_ISSUERS = [
         "ebitda": 32953.1,
         "fcf": -13612.1,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B- Stable (Fitch) / B- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.22,
+        "ebitda": 32953.1,
+        "fcf": -13612.1,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -259446,6 +265375,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 510.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -259918,6 +265860,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Positive (S&P) / zaAAA",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "next_earnings_release": {
@@ -259944,7 +265899,7 @@ const MASTER_ISSUERS = [
       "model_file": "Teva_Pharmaceutical_Credit_Model.xlsx",
       "notion_id": "4261d0ad-68c6-8119-9b78-c7144efee57d",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Teva_Pharmaceutical_Credit_Model.xlsx",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "fcf_2024a": 2068.0,
       "net_leverage_2024a": 3.11,
@@ -260031,7 +265986,7 @@ const MASTER_ISSUERS = [
         "period": "9M26",
         "is_audited": false,
         "currency": "USD",
-        "source": "Teva Pharmaceutical Industries Ltd Q3 2026 Form 10-Q (03-Nov-26)",
+        "source": "Teva Pharmaceutical Form 10-Q Q3 2026 (9M ended 30-Sep-26, filed 03-Nov-26, USD m)",
         "revenue": 12519.0,
         "net_profit": 27.0,
         "cfo": 612.0,
@@ -260039,7 +265994,18 @@ const MASTER_ISSUERS = [
         "change_in_working_capital": -1523.0,
         "cash": 4085.0,
         "gross_debt": 16718.0,
-        "net_debt": 12633.0
+        "net_debt": 12633.0,
+        "gross_profit": 6565.0,
+        "ebit": 1135.0,
+        "da": 725.0,
+        "calculated_ebitda": 1860.0,
+        "ebitda": 1860.0,
+        "fcf": 1211.0,
+        "total_assets": 40042.0,
+        "equity": 7984.0,
+        "observations": {
+          "notes": "GAAP EBIT $1,135m + D&A $725m = $1,860m unadjusted (GAAP hit by $785m Emalex IPR&D, $492m impairments, $504m legal). Mgmt FCF includes $992m securitized AR collections in CFI ($612m CFO + $992m - $393m capex = $1,211m). Cash $4,085m vs gross debt $16,718m ($4,038m ST + $12,680m LT)."
+        }
       }
     ],
     "capital_structure_tranches": [
@@ -260185,6 +266151,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "teva-20261229",
+        "date": "29-Dec-26",
+        "title": "SEC Form 10-Q 9M26 Balance Sheet & FCF Deepening",
+        "source": "Teva Form 10-Q (03-Nov-26, USD m)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Updated 9M26 GAAP EBIT $1,135m, D&A $725m, CFO $612m (+$992m securitized AR), capex $393m, FCF $1,211m, cash $4,085m, gross debt $16,718m, net debt $12,633m."
+      },
       {
         "date": "2026-11-21",
         "title": "Coverage Initiated: Q3 2026 Results & IG Upgrade (Baa3 / BBB- / BBB-)",
@@ -260596,6 +266570,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Baa3 / BBB- / BBB-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.11,
+        "ebitda": 4600.0,
+        "fcf": 2068.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Baa3 / BBB- / BBB-",
         "price": null,
         "ytm": null,
@@ -262057,6 +268044,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
+        "price": 98.0,
+        "ytm": 9.85,
+        "spread_bp": 550,
+        "net_leverage": null,
+        "ebitda": 177.6,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
         "price": 98.0,
         "ytm": 9.85,
@@ -263612,6 +269612,19 @@ const MASTER_ISSUERS = [
         "ebitda": 5700.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / BB-",
+        "price": 99.2,
+        "ytm": 7.45,
+        "spread_bp": 340,
+        "net_leverage": 1.1,
+        "ebitda": 5700.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -264352,6 +270365,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -265005,6 +271031,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- (Fitch) / B1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -265075,7 +271114,7 @@ const MASTER_ISSUERS = [
       "model_file": "Turk_Telekom_Credit_Model.xlsx",
       "notion_id": "3e01d0ad-68c6-81b8-a403-f39bd0b0ad41",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Turk_Telekom_Credit_Model.xlsx",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "fcf_2024a": 127.3,
       "net_leverage_2024a": 1.45,
@@ -265106,7 +271145,7 @@ const MASTER_ISSUERS = [
         "period": "9M26",
         "is_audited": false,
         "currency": "TRY",
-        "source": "Türk Telekom Group Q3/9M 2026 Earnings Release (pp.6-7,12) & CMB Interim FS 30-Sep-26 (KAP/IR, 04-Nov-26)",
+        "source": "Türk Telekomünikasyon 9M 2026 Interim Condensed Consolidated FS (IAS 29, 30-Sep-26 CMB, TRY m)",
         "revenue": 236510.0,
         "ebitda": 99086.0,
         "reported_ebitda": 99086.0,
@@ -266427,6 +272466,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB / BB-",
+        "price": 99.8,
+        "ytm": 7.15,
+        "spread_bp": 310,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB / BB-",
         "price": 99.8,
         "ytm": 7.15,
@@ -268364,6 +274416,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC+ / Caa2 (Post-Restructuring)",
+        "price": 97.0,
+        "ytm": 16.5,
+        "spread_bp": 1180,
+        "net_leverage": 1.41,
+        "ebitda": 1008.1,
+        "fcf": 141.8,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC+ / Caa2 (Post-Restructuring)",
         "price": 97.0,
         "ytm": 16.5,
@@ -270620,6 +276685,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB / BB-",
+        "price": 99.5,
+        "ytm": 7.2,
+        "spread_bp": 315,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "commodity_drivers": {
@@ -272159,6 +278237,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- Stable (Fitch, 2026) / B1",
+        "price": 99.8,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -273681,6 +279772,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB / BB-",
+        "price": 96.8,
+        "ytm": 6.95,
+        "spread_bp": 290,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -274387,6 +280491,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -275862,6 +281979,19 @@ const MASTER_ISSUERS = [
         "ebitda": 420.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "RD / D (Selective Default, 2026)",
+        "price": 64.0,
+        "ytm": 19.25,
+        "spread_bp": 1485,
+        "net_leverage": null,
+        "ebitda": 420.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "broker_snapshots": [
@@ -276589,6 +282719,19 @@ const MASTER_ISSUERS = [
         "ebitda": -500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": -500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -276838,6 +282981,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC / VR ccc (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC / VR ccc (Fitch)",
         "price": null,
         "ytm": null,
@@ -277368,6 +283524,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / BB Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / BB Negative (S&P)",
         "price": null,
         "ytm": null,
@@ -277924,6 +284093,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -278422,6 +284604,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -279052,6 +285247,19 @@ const MASTER_ISSUERS = [
         "ebitda": 1300.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.57,
+        "ebitda": 1300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -279582,6 +285790,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -280941,6 +287162,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / B1",
+        "price": 99.2,
+        "ytm": 6.95,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -281431,6 +287665,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -281858,6 +288105,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 61.42,
+        "ebitda": 1254.5,
+        "fcf": -13774.6,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
         "price": null,
         "ytm": null,
@@ -282378,6 +288638,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -282402,7 +288675,7 @@ const MASTER_ISSUERS = [
       "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
       "notion_id": "4251d0ad68c681d88145cf1973929efb",
       "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-      "last_updated": "2026-12-28",
+      "last_updated": "2026-12-29",
       "model_type": "corp",
       "financials_currency": "UAH",
       "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]",
@@ -282489,7 +288762,7 @@ const MASTER_ISSUERS = [
       "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
     },
     "credit_view": {
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-29",
       "verdict": {
         "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
         "target_price": null,
@@ -282514,6 +288787,7 @@ const MASTER_ISSUERS = [
         "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
       },
       "recent_drivers": [
+        "29-Dec-26 update: 2 days ahead of 31-Dec-26 early par redemption of remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) via $350m US DFC facility & $280m RBI deposit clearance; announced Jan 1, 2027 IoT business tariff adjustments to offset diesel/power blackout expenses while 5G test base hit 2m nationwide.",
         "23-Dec-26 Tariff Adjustments & 31-Dec Par Call Countdown: Implemented Flexx TOP pricing adjustments for new subscribers (effective 23-Dec-26) to offset diesel/battery grid backup costs ahead of the 31-Dec-26 early par redemption of $273.66m Feb-27 notes via $350m US DFC financing.",
         "19-Dec-26 Par Call & 9M26 Operational Update: 12 days remaining until the 31-Dec-26 par redemption call step-down on the ~$300m 9.625% Feb-27 Eurobond; 9M26 revenue +13% YoY to UAH 22.88bn, OIBDA UAH 11.21bn (49.0%), NPAT +20% to UAH 3.03bn, capex UAH 5.51bn.",
         "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing."
@@ -282603,6 +288877,14 @@ const MASTER_ISSUERS = [
       }
     ],
     "historical_notes": [
+      {
+        "id": "vodafone-ukraine-20261229",
+        "date": "29-Dec-26",
+        "title": "31-Dec-26 Eurobond Par Redemption Countdown & Jan-27 Tariff Update",
+        "source": "Vodafone Ukraine / Caucasus Business Journal / Mediasat (Dec-26)",
+        "status": "Archived / Previous Note Run",
+        "summary": "Full $273.66m early par call set for 31-Dec-26 via $350m US DFC loan; Jan 1, 2027 IoT tariff uplift offsets generator fuel costs; 5G test users topped 2m."
+      },
       {
         "id": "vfu-20261228",
         "date": "28-Dec-26",
@@ -282992,6 +289274,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CCC / CCC+ (S&P / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 12220.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CCC / CCC+ (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -283570,6 +289865,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "A- / A (Kuwaiti CBK-Regulated Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "supplementary_data": {
@@ -284127,6 +290435,19 @@ const MASTER_ISSUERS = [
         "ebitda": 500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / B+ (Fitch / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "recovery_analysis": {
@@ -284616,6 +290937,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
         "price": null,
         "ytm": null,
@@ -285983,6 +292317,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- / B1",
+        "price": 99.4,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ],
     "broker_snapshots": [
@@ -286707,6 +293054,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "management_guidance_tracker": [
@@ -287096,6 +293456,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 3669.8,
+        "fcf": 3538.6,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
         "price": null,
         "ytm": null,
@@ -287695,6 +294068,19 @@ const MASTER_ISSUERS = [
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ],
     "historical_notes": [
@@ -288137,6 +294523,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "BB- (Fitch, supported) / Moody's Rated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "BB- (Fitch, supported) / Moody's Rated",
         "price": null,
         "ytm": null,
@@ -290229,6 +296628,19 @@ const MASTER_ISSUERS = [
         "ebitda": 15958.0,
         "fcf": -4991.7,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
+        "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+        "price": 63.5,
+        "ytm": 27.2,
+        "spread_bp": 2250,
+        "net_leverage": 3.62,
+        "ebitda": 15958.0,
+        "fcf": -4991.7,
+        "guidance_status": "Under Watch"
       }
     ],
     "broker_snapshots": [
@@ -291187,6 +297599,19 @@ const MASTER_ISSUERS = [
         "date": "2026-12-28",
         "period_name": "2026-12-28",
         "timestamp": "2026-12-28T05:26:53.356036",
+        "rating": "A Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.58,
+        "ebitda": 397.86,
+        "fcf": 54.45,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2026-12-29",
+        "period_name": "2026-12-29",
+        "timestamp": "2026-12-29T05:18:05.813765",
         "rating": "A Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -297491,5 +303916,5 @@ const MASTER_ANNOTATIONS = [
     "note": "FY25 rev EUR 2,274.1m, EBITDA EUR 435.6m, OCF EUR 367.3m, Capex EUR 274.4m, FCF +EUR 92.9m; Net Debt EUR 856.2m (1.97x) with EUR 288.8m cash + EUR 297.1m undrawn."
   }
 ];
-const SITE_BUILD_META = {"updated": "28-Dec-26", "issuer_count": 380, "verified_model_count": 376};
+const SITE_BUILD_META = {"updated": "29-Dec-26", "issuer_count": 385, "verified_model_count": 381};
 window.CEMBI_DATA = { issuers: MASTER_ISSUERS, annotations: MASTER_ANNOTATIONS, meta: SITE_BUILD_META };
