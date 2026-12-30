@@ -18,6 +18,15 @@
     "path": "reports/south-africa-sovereign-credit.md"
   },
   {
+    "topic": "Tullow Oil",
+    "slug": "tullow-oil",
+    "updated": "30-Dec-26",
+    "status": "Draft",
+    "open_items": 7,
+    "run": "2026-12-30_1000_tullow-oil",
+    "path": "reports/tullow-oil.md"
+  },
+  {
     "topic": "China and EM: growth, commodity demand and China as a creditor",
     "slug": "china-and-em-growth-commodity-demand-and-china-as-a-creditor",
     "updated": "29-Dec-26",
@@ -556,15 +565,6 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
-  },
-  {
-    "topic": "Tullow Oil",
-    "slug": "tullow-oil",
-    "updated": "05-Nov-26",
-    "status": "Draft",
-    "open_items": 9,
-    "run": "2026-11-05_0800_tullow-oil",
-    "path": "reports/tullow-oil.md"
   },
   {
     "topic": "Turkey sovereign credit",
