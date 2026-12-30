@@ -180,7 +180,16 @@
       }
     ]
   },
-  "annotations": [],
+  "annotations": [
+    {
+      "issuer_id": "telekom_srbija",
+      "issuer_name": "Telekom Srbija a.d.",
+      "sector": "Telecoms",
+      "topic": "2025A Primary Credit Baseline",
+      "source": "Telekom Srbija FY2025 Results & Multi-Tranche EUR/USD Bond Refinancing Release, read 12-Dec-26",
+      "note": "FY25 record revenue EUR 2.3bn (+28.1% YoY) and adj EBITDA EUR 1.3bn (+51.3% YoY) post-M&A consolidation; issued EUR 1.95bn eq multi-tranche EUR/USD senior notes to refinance debt without adding net leverage."
+    }
+  ],
   "historical_notes": [
     {
       "date": "2026-12-13",
@@ -424,11 +433,27 @@
       "ebitda": 510.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 510.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-28",
     "period": "FY 2026 Audited",
-    "source": "Telekom Srbija Eurobond Reporting Cycle"
+    "source": "Telekom Srbija Eurobond Reporting Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
   }
 }

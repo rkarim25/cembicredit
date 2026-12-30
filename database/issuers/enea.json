@@ -460,11 +460,37 @@
       "ebitda": 6806.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.46,
+      "ebitda": 6806.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-24",
     "period": "FY 2026 Audited",
-    "source": "Enea S.A. WSE Reporting Cycle"
-  }
+    "source": "Enea S.A. WSE Reporting Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "enea",
+      "issuer_name": "Enea S.A.",
+      "sector": "Utilities",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "Enea Group 9M/3Q 2026 Consolidated Interim Report (WSE, Nov-26), read 06-Dec-26",
+      "note": "9M26 revenue PLN 18,896m, EBITDA PLN 3,891m (Distribution PLN 2,218m, Generation PLN 1,126m, Mining PLN 189m, RES PLN 181m), capex PLN 5,472m, Net Debt/LTM EBITDA 0.57x."
+    }
+  ]
 }

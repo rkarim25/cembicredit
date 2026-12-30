@@ -1,0 +1,274 @@
+{
+  "metadata": {
+    "id": "exxaro",
+    "name": "Exxaro Resources Limited",
+    "ticker": "EXX",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+    "tier": "BB / Crossover Resources",
+    "benchmark_bond": "EXX ZAR 4.5bn Unsecured Term Facilities (JIBAR+195-210bps due Nov-30) & ZAR 7.7bn Energy PF Stack",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Exxaro_Resources_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Exxaro_Resources_Credit_Model.xlsx",
+    "last_updated": "2026-12-30",
+    "model_type": "corporate",
+    "financials_currency": "ZAR",
+    "provenance": "Built 30-Dec-26 from Exxaro FY2025 Audited Group AFS (18-Aug-26 comparatives) & Unaudited Reviewed 1H26 Interim Results Booklet (20-Aug-26), JSE, ZAR m.",
+    "fcf_2024a": 5950.0,
+    "net_leverage_2024a": -1.15,
+    "notion_id": "4461d0ad-68c6-8117-b251-f9c231a0fb2b"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Exxaro Resources FY2025 Audited Group AFS Comparative (Note 4.1 & 6.1.3, ZAR m)",
+      "revenue": 40725.0,
+      "calculated_ebitda": 10380.0,
+      "reported_ebitda": 10380.0,
+      "ebitda": 10380.0,
+      "da": 2773.0,
+      "ebit": 7607.0,
+      "net_profit": 10070.0,
+      "cfo": 8425.0,
+      "operating_cash_flow": 8425.0,
+      "capex": 2475.0,
+      "cash_interest": 1095.0,
+      "tax_expense": 2632.0,
+      "fcf": 5950.0,
+      "cash": 20630.0,
+      "gross_debt": 8650.0,
+      "total_debt": 8650.0,
+      "net_debt": -11980.0,
+      "net_leverage": -1.15,
+      "total_assets": 94716.0,
+      "equity": 68550.0,
+      "total_equity": 68550.0,
+      "observations": {
+        "notes": "FY24 rev R40.73bn, EBIT R7,607m + D&A R2,773m (Note 6.1.3) = EBITDA R10,380m (25.5%), plus R4,270m SIOC/equity-accounted income (R3,871m cash dividends received). Cash R20,630m vs borrowings R8,220m + leases R430m = R11,980m net cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Exxaro Resources FY2025 Audited Group AFS (ZAR m)",
+      "revenue": 41771.0,
+      "calculated_ebitda": 10003.0,
+      "reported_ebitda": 10003.0,
+      "ebitda": 10003.0,
+      "da": 2888.0,
+      "ebit": 7115.0,
+      "net_profit": 9860.0,
+      "cfo": 8380.0,
+      "operating_cash_flow": 8380.0,
+      "capex": 5132.0,
+      "cash_interest": 1059.0,
+      "tax_expense": 2281.0,
+      "fcf": 3248.0,
+      "cash": 23690.0,
+      "gross_debt": 12976.0,
+      "total_debt": 12976.0,
+      "net_debt": -10714.0,
+      "net_leverage": -1.07,
+      "total_assets": 103210.0,
+      "equity": 71250.0,
+      "total_equity": 71250.0,
+      "observations": {
+        "notes": "FY25 rev R41.77bn, EBIT R7,115m + D&A R2,888m = EBITDA R10,003m (24.0%), SIOC equity income R4,488m (R3,367m cash dividends). Refinanced corporate facilities Nov-25 (R4.5bn term loans + R5.5bn RCF due Nov-30) and drew Karreebosch wind PF; YE25 net cash R10,714m (ex-energy net cash R16bn+)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Exxaro Resources Reviewed 1H26 Interim Results Booklet (20-Aug-26, ZAR m)",
+      "revenue": 22128.0,
+      "calculated_ebitda": 5583.0,
+      "reported_ebitda": 5600.0,
+      "ebitda": 5583.0,
+      "da": 1552.0,
+      "ebit": 4031.0,
+      "net_profit": 4284.0,
+      "cfo": 5201.0,
+      "operating_cash_flow": 5201.0,
+      "capex": 2390.0,
+      "cash_interest": 725.0,
+      "tax_expense": 795.0,
+      "fcf": 2811.0,
+      "cash": 12022.0,
+      "gross_debt": 13433.0,
+      "total_debt": 13433.0,
+      "net_debt": 1411.0,
+      "net_leverage": null,
+      "total_assets": 105061.0,
+      "equity": 71322.0,
+      "total_equity": 71322.0,
+      "observations": {
+        "notes": "1H26 rev R22,128m, EBITDA R5,583m (headline R5.60bn, 25.2% margin), CFO R5,201m, FCF R2,811m. Funded ~R10.3bn strategic manganese acquisition in 1H26, moving consolidated position from R10.7bn net cash to modest R1,411m consolidated net debt (0.13x annualized EBITDA), while ex-energy corporate perimeter retained R6.4bn net cash!"
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Exxaro Corporate Unsecured Bullet & Amortising Term Loans (JIBAR+195-210bps, due Nov-2030)",
+      "instrument_type": "Senior Unsecured Bank Term Loans",
+      "currency": "ZAR",
+      "amount_issued_m": 4500.0,
+      "amount_outstanding_m": 4344.0,
+      "coupon": "3M JIBAR + 195-210bps",
+      "maturity_date": "2030-11-28",
+      "seniority": "Senior Unsecured Corporate"
+    },
+    {
+      "instrument": "Cennergi Non-Recourse Wind/Solar SPV Project Finance (Amakhala, Tsitsikamma, LSP, Karreebosch)",
+      "instrument_type": "Ring-Fenced Project Finance",
+      "currency": "ZAR",
+      "amount_outstanding_m": 8332.0,
+      "coupon": "3M JIBAR + 180-681bps / 9.46% Fixed",
+      "maturity_date": "2030-2042",
+      "seniority": "Non-Recourse SPV Asset-Secured"
+    },
+    {
+      "instrument": "IFRS 16 Lease Liabilities",
+      "instrument_type": "Lease Liabilities",
+      "currency": "ZAR",
+      "amount_outstanding_m": 757.0,
+      "coupon": "Implied",
+      "maturity_date": "2026-2035",
+      "seniority": "Lease Obligation"
+    }
+  ],
+  "debt_maturities": {
+    "2026_12m_or_less": 1042.0,
+    "2027": 954.0,
+    "2028": 1080.0,
+    "2029": 1207.0,
+    "2030": 3844.0,
+    "2031_plus": 4174.0,
+    "total_incl_leases_zar_m": 13433.0,
+    "source": "Exxaro FY25 AFS Note 12.1.3-12.1.5 & 1H26 Interim Results Booklet (ZAR m)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.5,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.5,
+    "implied_stress_ev_multiple": "Conservative ~0.1x Consolidated Net Leverage (Ex-Energy Net Cash R6.4bn)",
+    "restructuring_framework": "South Africa Companies Act / LMA Bank Facility",
+    "thesis": "Cash-rich South African diversified resources & renewables group anchored by low-cost Grootegeluk thermal/metallurgical coal, 20.6% SIOC iron-ore stake (~R3.4bn/yr cash dividends), newly acquired manganese assets, and R8.3bn ring-fenced Cennergi project finance."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "2025 Corporate Facility (Note 12.1.4): Consolidated Net Debt / EBITDA < 3.0x (Actual YE25: -1.07x net cash; 1H26 ~0.13x consolidated).",
+    "interest_coverage": "Consolidated EBITDA / Net Interest Expense >= 4.0x (Actual FY25/1H26: Net interest income / >10x gross interest).",
+    "headroom": "Massive covenant headroom; R5.5bn corporate RCF completely undrawn due Nov-2030 alongside R12.0bn consolidated cash."
+  },
+  "rcf_facility_liquidity": {
+    "facility": "ZAR 5,500m Unsecured Corporate Revolving Credit Facility (Nov-25 refi, due Nov-2030) + ZAR 1,987m Energy PF Undrawn",
+    "undrawn_committed_facilities": "ZAR 5,500m corporate RCF (100% undrawn at 1M JIBAR + 230bps) + ZAR 1,987m SPV lines",
+    "cash_and_equivalents_zar_m": 12022.0,
+    "maturity": "2030-11-28",
+    "notes": "Corporate debt completely separated from R8.3bn non-recourse Cennergi wind/solar project finance; JIBAR-to-ZARONIA transition ready per Note 16.3."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Coal Export & Domestic Sales / Transnet Recovery",
+      "guidance": "Stabilize Grootegeluk railings (~50-55Mtpa Transnet capacity recovery)",
+      "actual_1h26": "1H26 EBITDA R5.6bn (25.2% margin), CFO R5.2bn",
+      "status": "On Track"
+    },
+    {
+      "metric": "Energy & Critical Minerals Transition",
+      "guidance": "Commission Karreebosch wind + integrate R10.3bn manganese deal",
+      "actual_1h26": "Manganese acquisition closed; R6.4bn ex-energy net cash preserved",
+      "status": "Achieved"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-30",
+    "verdict": {
+      "stance": "Overweight / High-Grade SA Diversified Resources",
+      "summary": "Exxaro maintains one of the strongest balance sheets in South African mining even after funding its ~R10.3bn manganese acquisition in 1H26: consolidated cash stood at R12.0bn against R13.4bn total debt (R4.3bn corporate debt vs R8.3bn non-recourse Cennergi project finance, leaving the corporate perimeter R6.4bn net cash). Supported by Grootegeluk's captive Eskom/export base, >R3.4bn annual SIOC iron-ore dividends, and a R5.5bn undrawn 2030 RCF, credit downside is minimal."
+    },
+    "positives": [
+      "Conservative consolidated leverage (~0.13x annualized Net Debt/EBITDA post-R10.3bn M&A; R6.4bn ex-energy net cash) with R5.5bn undrawn corporate RCF to Nov-2030.",
+      "High-margin asset portfolio combining captive Grootegeluk coal off-take, newly acquired manganese diversification, 20.6% SIOC equity dividends (R3.37bn in FY25), and Cennergi renewables.",
+      "All R8.33bn renewable energy debt is strictly non-recourse project finance at SPV level (Amakhala, Tsitsikamma, LSP, Karreebosch)."
+    ],
+    "negatives": [
+      "Transnet Freight Rail corridor reliability still caps thermal coal export volume upside vs Richards Bay nameplate allocations.",
+      "Thermal coal export and iron ore (SIOC dividend) cyclical exposure to API4/Seaborne pricing and ZAR/USD FX.",
+      "Execution & capex integration risk on newly acquired manganese mines and construction-phase energy SPVs (Karreebosch/LSP)."
+    ],
+    "background": "JSE-listed South African diversified mining and renewable energy group (Cennergi), holding Tier-1 Waterberg/Mpumalanga coal operations, 20.6% of Sishen Iron Ore Company (SIOC), and newly closed manganese operations.",
+    "recent_drivers": [
+      "1H26 interim results (20-Aug-26): rev R22,128m, EBITDA R5,583m (headline R5.6bn, 25.2% margin), CFO R5,201m, FCF R2,811m.",
+      "Completed ~R10.3bn manganese diversification acquisition in 1H26 while preserving R12,022m consolidated cash (ex-energy net cash R6.4bn) and R5.5bn undrawn Nov-2030 RCF.",
+      "South Africa sovereign upgrade backdrop (S&P BB+ / BB+ threshold Nov-26, Moody's Ba2 Positive) reduces domestic SOE/freight discount."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-18",
+        "event": "FY2026 Audited Full-Year Results & Final Dividend / Capital Return Decision (Estimated)",
+        "impact": "Positive \u2014 reflects maiden half-year contribution from manganese and Karreebosch ramp."
+      },
+      {
+        "date": "2027-Q1",
+        "event": "DMTN Bond Shelf Issuance Assessment vs R5.5bn Undrawn Corporate RCF",
+        "impact": "Neutral \u2014 zero pressing refi need with Nov-2030 corporate maturities."
+      }
+    ],
+    "management_questions": [
+      "What EBITDA and capex run-rate does the newly integrated manganese business add over FY27-28?",
+      "Under the Nov-2030 corporate facility agreement, how has management set net cash / dividend distribution floors post-M&A?",
+      "What Transnet North Corridor weekly rail volume run-rate is budgeted in FY27 vs 1H26 actuals?",
+      "When do LSP and Karreebosch renewable SPVs reach COD and convert non-recourse facilities into cash-distributing assets?"
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Mid-Mar JSE Audit Cycle)",
+    "ir_webcast_url": "https://www.exxaro.com/investor-centre/"
+  },
+  "annotations": [
+    {
+      "issuer_id": "exxaro",
+      "issuer_name": "Exxaro Resources Limited",
+      "sector": "Materials",
+      "topic": "1H26 Post-Manganese Balance Sheet: R6.4bn Ex-Energy Net Cash & R5.5bn Nov-30 RCF",
+      "source": "Exxaro FY25 AFS & 1H26 Booklet (Aug-26)",
+      "note": "Consolidated 1H26 revenue R22,128m, EBITDA R5,583m, CFO R5,201m, FCF R2,811m; post-R10.3bn manganese deal consolidated net debt only R1,411m (R12,022m cash vs R4,344m corp + R8,332m non-recourse energy PF + R757m leases)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-30",
+      "title": "Initial Issuer Build \u2014 FY24/FY25 Audited AFS & 1H26 Reviewed Booklet",
+      "source": "Exxaro JSE Filings",
+      "status": "Active Baseline",
+      "summary": "Captured full 2024A-1H26 financials, R8.3bn SPV vs R4.3bn corporate debt ring-fence, and Note 12.1.4 covenant matrix."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.15,
+      "ebitda": 10380.0,
+      "fcf": 5950.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

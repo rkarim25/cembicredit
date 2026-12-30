@@ -124,7 +124,10 @@
   "next_earnings_release": {
     "expected_date": "2027-02-04",
     "period": "FY 2026 Audited",
-    "source": "Bank Albilad Tadawul Cycle"
+    "source": "Bank Albilad Tadawul Cycle",
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Audited FY Bank Reporting Cycle)"
   },
   "management_questions": [
     {
@@ -432,6 +435,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
       "price": null,
       "ytm": null,

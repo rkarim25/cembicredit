@@ -16,7 +16,7 @@
     "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sibanye_Stillwater_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-30",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Deepened 25-Dec-26 with SEC 20-F XBRL FY24 cash flows (CIK 0001786909) & 23-Dec-26 SENS confirming 100% ($500m) 2028 CB share conversion; quotes await [BBG].",
@@ -135,7 +135,7 @@
     "source": "Nov-26 early redemption accelerates $500m 2028 CB elimination (equity conversion/cash) by Dec-26, leaving 2029 & 2031 senior notes."
   },
   "credit_view": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Overweight / Rapid Deleveraging via $500m CB Early Redemption & Precious Metals Surge",
       "target_price": null,
@@ -160,12 +160,18 @@
       "ownership_governance": "JSE & NYSE listed (SSW / SBSW)."
     },
     "recent_drivers": [
+      "Late-Dec-26 PGM/Gold Cash Recovery & Balance Sheet Focus: 2026 bullion rally and PGM operational restructuring stabilized US/SA EBITDA cushion ahead of FY26 annual reporting.",
       "100% $500m Convertible Conversion Completed (23-Dec-26 SENS): All $500m 4.25% 2028 convertible bonds (XS2725834043) converted into 398,946,762 ordinary shares ahead of 21-Dec-26 redemption \u2014 cutting gross debt by $500m with $0 cash outflow.",
       "DRDGOLD Kloof 2 & Cooke 4 South Tailings Sale (21-Dec-26): Agreed R818m (~$46m) sale lifting stake in DRDGOLD to 51.21%, following $220m Mimosa disposal to Implats.",
       "Strong Operational Backdrop: Q3-26 Adj. EBITDA R10.8bn ($662m, +9% YoY) on precious metals rally.",
       "21-Dec-26 DRDGOLD Asset Sale & $500m CB Redemption: Agreed to sell Kloof 2 plant & Cooke 4 South tailings (435 koz gold resource) to DRDGOLD for ~ZAR 818m ($46m) in ~21.1m new shares (lifting stake 50.02% -> 51.21%, H1-27 close) alongside executing optional redemption on its $500m 4.25% 2028 CBs."
     ],
     "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Audited Results & 45X/SA PGM Restructuring Margin Update",
+        "impact": "Positive \u2014 tests gold/PGM cash conversion and net leverage compression below 1.2x."
+      },
       {
         "date": "2026-12-21",
         "event": "$500m Convertible Optional Redemption Settlement",
@@ -229,6 +235,14 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "sibanye",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials",
+      "topic": "End-Dec 2026 Gold Tail-Wind & SA/US PGM Turnaround Checkpoint",
+      "source": "Desk News & Regulatory Monitor (30-Dec-26)",
+      "note": "Strong gold realizations offset Stillwater transition costs ahead of Feb-27 FY26 earnings and net debt update."
+    },
     {
       "issuer_id": "sibanye",
       "issuer_name": "Sibanye-Stillwater",
@@ -673,6 +687,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": -610.0,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "Ba3 (Moody's) / BB- (S&P)",
       "price": null,
       "ytm": null,

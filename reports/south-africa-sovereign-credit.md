@@ -1,125 +1,208 @@
 ---
 topic: South Africa sovereign credit
 slug: south-africa-sovereign-credit
-updated: 04-Nov-26
-run: 2026-11-04_1000_south-africa-sovereign-credit
+updated: 30-Dec-26
+run: 2026-12-30_0502_south-africa-sovereign-credit
 status: Draft
 open_items: 11
 ---
 
 # South Africa sovereign credit
 
-_Updated 04-Nov-26 · run 2026-11-04_1000_south-africa-sovereign-credit_
+_Updated 30-Dec-26 · run 2026-12-30_0502_south-africa-sovereign-credit_
 
 ## Open items
-1. [REZA] Paste the Treasury MTBPS tables or a Bloomberg summary: debt peak and year (78.4% FY25/26 per press), FY26/27 deficit (3.9%), primary surplus (1.7% per IOL, 1.9% in the BofA preview), and the r and g assumptions. One position cited a 4.3% deficit snippet and 78.9% as the peak; neither is reconciled.
-2. [REZA] Paste the Moody's, S&P and Fitch wording after the MTBPS, including any stated conditions for Ba1 or BB+. Business Day, 27-Oct-26, quotes Moody's calling the MTBPS "credit positive"; the full text is not read.
-3. [REZA] Bloomberg 20-Oct-26 "BofA, BNP see South Africa rating upgrade after budget": what probabilities and timing did they give?
-4. [BBG: SARB / MPC calendar 2026] Confirm the November MPC date (19-Nov-26 reported, not confirmed) and whether the September hike was announced on 23-Sep-26 (an EWN item of that date previews the announcement).
-5. [BBG: SAGB 8.875 02/28/2035 / YLD_YTM_MID and 1-month change] Yield move since the MTBPS.
-6. [BBG: SOAF 5.875 04/20/2032 and SOAF 7.30 04/20/2052 / YAS Z-spread vs EMBI GD BB sub-index] Does the spread price a one-notch upgrade?
-7. [BBG: SOAF CDS USD SR 5Y / PX_LAST vs 3-month range] Does CDS price the 27-Nov-26 reviews?
-8. [BBG: SARB / SDDS international reserves template] Which definition gives the $63.5B headline (Sep-26) against $75.5B gross incl. gold? What caused contingent drains of $4.58B in Aug-26?
-9. [BBG: USDZAR 1y implied vol and forward points] Is the rand pricing oil or rating risk?
-10. [BBG: SAGB 10y / non-resident holdings] Has the foreign holder share moved since the Fitch upgrade?
-11. [MANAGEMENT] National Treasury: will the 2027 fiscal anchor set a numerical debt ceiling, when is the bill tabled, what GFECRA drawdown is assumed, and what is FY26/27 interest-to-revenue (21% in FY25/26)?
+1. [REZA] What did Fitch publish on or after 11-Dec-26: rating, outlook, and does it still forecast debt rising from FY28?
+2. [REZA] Can you paste the upside and downside scenario paragraphs from S&P's 27-Nov-26 report (the S&P page refused access)?
+3. [REZA] What did Moody's 27-Nov-26 periodic review say on the conditions for Ba1?
+4. [REZA] Has Bloomberg reported a DA decision on staying in the Government of National Unity (GNU) since 25-Dec-26?
+5. [BBG: SOAF 5.875 04/20/2032 and SOAF 7.30 04/20/2052 / YAS Z-spread, 26-Nov-26 and now, vs EMBI GD BB sub-index] Is a Moody's upgrade already priced?
+6. [BBG: SOAF CDS USD SR 5Y / PX_LAST and 3-month range] Has CDS widened with the rand since 140.5bp on 10-Dec-26?
+7. [BBG: SAGB 8.875 02/28/2035 / YLD_YTM_MID and 1-month change] Does the benchmark confirm a 10-year yield near 8.7%?
+8. [BBG: ZAR FRA 1x4, USDZAR 1y implied vol and forward points / PX_LAST] How much of a 28-Jan-27 hike and of political risk is priced?
+9. [MANAGEMENT] National Treasury: how much of the $15.5bn medium-term foreign funding will be Eurobonds, and could any be issued before Apr-27?
+10. [MANAGEMENT] National Treasury: will the fiscal anchor bill contain a numerical debt or primary balance target, and when will it be tabled?
+11. [MANAGEMENT] National Treasury: what effective interest rate, nominal GDP growth and GFECRA (reserve revaluation account) transfers underlie the rebased debt path?
 
 ## View
-- Constructive, with upgrade risk skewed to the upside. Moody's (Ba2) and S&P (BB FC / BB+ LC) are on Positive; Fitch upgraded to BB (Stable) on 05-Jun-26.
-- Moody's and S&P are scheduled to review on 27-Nov-26 and Fitch on 11-Dec-26 (Business Day, 27-Oct-26; BusinessTech, Oct-26, Medium).
-- Sell-side is split on the first mover. BofA sees Moody's (to Ba1) as most likely and an S&P move to BB+ as a closer call. Morgan Stanley expects S&P in November and Moody's in early 2027. I do not call a winner.
-- Fitch is unlikely to move on 11-Dec-26 after a Stable outlook set in June (inference, Medium).
-- The fiscal path is on track but not improving. Per press, the MTBPS (21-Oct-26) shows a FY26/27 deficit of 3.9%, debt of 78.2% and a primary surplus of about 1.7% of GDP. The revenue overrun was largely spent.
-- Biggest risk: growth and oil. 2026 growth is cut to 1.2%, Q2-26 GDP was -0.2% q/q, and Brent is above USD 110 (knowledge base, 30-Oct-26). SARB hiked to 7.25% in Sep-26.
-- The external position is not a rating constraint: gross reserves $75.5B (Sep-26) and a current account of about -1.6% of GDP.
-- Not assessable: market pricing. No bond, CDS or EMBI levels are sourced.
-- Confidence: Medium. Fiscal figures rest on press summaries, not Treasury tables.
+- Constructive on hard-currency fundamentals, but S&P's upgrade has removed one of the two expected catalysts. S&P moved to BB+ foreign currency and BBB- local currency, Stable, on 27-Nov-26.
+- Moody's (Ba2, Positive) is the next catalyst. An upgrade to Ba1 in 2027 is the base case (Medium). Fitch was last confirmed at BB, Stable.
+- Debt is stabilising rather than falling quickly. The IMF has gross debt at about 74–75% of GDP through 2029, against S&P's and the Treasury's declining paths.
+- The external position does not constrain the rating: the current account was near balance in Q3-26 and gross reserves were $72.6bn at end-Nov-26.
+- Near-term pressure is from inflation and the currency: CPI 5.4%, a 4–3 SARB hold, and the rand near 17.87 on 29-Dec-26.
+- The biggest risk is politics. The DA is reconsidering its place in the GNU, and the ANC elects a new leader in Dec-27.
+- No relative value call: bond-level spreads are not sourced.
+- Confidence: Medium on the credit direction, Low on whether the price reflects it.
 
 ## What changed
-- This run re-searched ratings, review dates and the SARB calendar. No new primary evidence was found.
-- Added the Business Day (27-Oct-26) and Times Live (27-Oct-26) reports: Moody's called the MTBPS credit positive, and an upgrade within about a year is possible.
-- Confirmed review dates: Moody's and S&P on 27-Nov-26, Fitch on 11-Dec-26. The agencies' own calendars remain unread.
-- Treasury's reported view is that agencies could upgrade in 12–18 months (position, Business Day 27-Oct-26). This is not read against the primary page.
-- Added the 20-Oct-26 BofA/BNP upgrade call as a [REZA] item.
-- Open items stay at 11. Item 8 (reserve definitions) is kept, and the oil-and-rand pricing question is new.
-- A search summary giving a 6.25% repo rate for Nov-26 is inconsistent with the 7.25% from the Sep-26 hike and was discarded.
+- **Ratings:** S&P upgraded to BB+ / BBB-, Stable. Moody's did not move. The Fitch 11-Dec-26 outcome was not found.
+- **Fiscal:** GDP rebasing cut the FY25/26 debt peak from 78.4% to 74.6% of GDP, with the debt stock unchanged.
+- **IMF:** the 24-Nov-26 Article IV statement is less optimistic than the Treasury on growth and primary surpluses.
+- **Monetary:** SARB held at 7.25% by 4–3. CPI rose to 5.4% in Nov-26.
+- **External:** the -1.6% of GDP current account figure is superseded by about 0.0% in Q3-26.
+- **Politics:** risk is higher after the local elections excluded the DA from three Gauteng metros.
+- **Closed:** MTBPS (medium-term budget) tables, BofA/BNP call, November MPC date and outcome, non-resident bond share.
+- **Retired:** the $63.5bn reserve figure and its 5.8 months of import cover match neither the SARB nor the IMF series. The Aug-26 contingent drain had reverted to $1.77bn by Oct-26 and is dropped as an open item.
 
 ## Analysis
 
-### Ratings and calendar
-- Fitch: upgraded to BB from BB-, Stable, on 05-Jun-26, the first upgrade since 2005 (Africanews, 06-Jun-26; Daily Maverick, 07-Jun-26; National Treasury statement; Medium-High).
-- S&P: upgraded to BB in Nov-25 with a Positive outlook, and affirmed BB FC / BB+ LC Positive on 29-May-26 (IOL, 30-May-26; Treasury statement; Medium-High).
-- Moody's: Ba2, outlook raised to Positive in May-26 (Business Day, 23-May-26, Medium-High). On 14-Oct-26 it said an upgrade was possible, and noted it upgrades about 60% of positive-outlook sovereigns (Engineering News, 14-Oct-26, Medium).
-- Reviews: Moody's and S&P on 27-Nov-26, Fitch on 11-Dec-26 (Business Day, 27-Oct-26; BusinessTech, Oct-26, Medium).
-- Sell-side: BofA says Moody's is most likely to act, with S&P a closer call. Morgan Stanley expects S&P in Nov-26 and Moody's in early 2027 (Engineering News, 20-Oct-26, Medium). Four of 11 surveyed economists expect an upgrade by year-end (Times Live, 17-Oct-26, Medium).
-- All three agencies rate South Africa two notches below investment grade. A one-notch move by Moody's or S&P would leave it one notch below.
+### Ratings
+| Agency | Foreign currency | Outlook | Last confirmed |
+|---|---|---|---|
+| S&P | BB+ (LC BBB-) | Stable | Upgrade, 27-Nov-26 |
+| Moody's | Ba2 | Positive | Periodic review, 27-Nov-26 |
+| Fitch | BB | Stable | Upgrade, 05-Jun-26 |
+
+- S&P projects debt falling from 76.2% of GDP in FY25/26 to 72.3% in FY29/30, and the deficit from 4.1% to 2.7% (Government statement, 28-Nov-26, High). The 76.2% is not reconciled with the Treasury's 74.6%.
+- S&P's local-currency rating is now investment grade. Its foreign-currency rating is one notch below; Moody's and Fitch are two below (High).
+- A further S&P move within 12 months is unlikely given the Stable outlook (inference, Medium).
+- Moody's signalled in May-26 that it could consider an upgrade within 12 to 18 months, implying a window to about Nov-27 (Government statement, 28-Nov-26; window derived, Medium).
+- Moody's local subsidiary gave up its South African registration in Apr-26. The global sovereign rating is unaffected (IOL, 18-Nov-26 and related press via search summary, Medium).
+- Fitch in June cited debt of about 80% of GDP including local government (BB median 53%) and interest/revenue of 19% in 2027 (median 11%). It required a sustained fall in debt or better growth prospects for an upgrade (Fitch, 05-Jun-26, High). It predates the rebasing.
+- A pre-review report expected no change on 11-Dec-26 (SABC, 10-Dec-26, Low). Three searches in this run found no outcome.
 
 ### Fiscal
-- MTBPS (21-Oct-26, press summaries): debt 78.4% of GDP in FY25/26, 78.2% in FY26/27 and 76.6% in FY29/30. Deficit 3.9% in FY26/27, narrowing to 2.5% in FY29/30. Primary surplus 1.7% in FY26/27 (IOL, EWN, 21-Oct-26, Medium).
-- The revenue overrun of R50–70bn (Times Live, 17-Oct-26) was largely offset by higher spending. Non-interest spending was raised by R45bn against R38.1bn of planned savings, and debt service by R9bn (IOL, 21-Oct-26, Medium).
-- A fuel levy relief costs about R10bn (IOL, 21-Oct-26, Medium). The overrun is mining-driven and cyclical (Medium).
-- Debt service was R420.6bn in FY25/26, 21% of revenue, above the framework's 20% warning level (Times Live, 17-Oct-26, Medium).
-- Moody's puts the debt-stabilising primary surplus at about 1.5% of GDP, against its 1.8% forecast for 2027 (Bloomberg via press, Oct-26, Medium). I did not compute pb* independently.
-- A principles-based fiscal anchor is to be legislated in 2027. No numerical ceiling has been seen (EWN, 21-Oct-26, Medium).
-- The IMF Article IV (10-Feb-26) put debt at 77% of GDP at end-Mar-25 and found the expenditure ceiling insufficient to stop debt rising (IMF, High).
-- Contingent liabilities (Eskom, Transnet, SANRAL) and the maturity profile were not researched.
+MTBPS, 21-Oct-26, before rebasing (Tables 3.7 and 3.8, copy hosted by tralac; Medium-High):
 
-### Monetary
-- SARB raised the repo rate 25bp to 7.25% unanimously in Sep-26, after a 4–2 hold on 23-Jul-26 in which two members voted for a hike (EWN, 23-Jul-26; Briefly, 24-Sep-26; Medium-High).
-- CPI was 4.5% y/y in Sep-26 against a 3.0% target adopted 12-Nov-25. SARB projects CPI above 5% in late 2026 and early 2027 (SAnews, Oct-26; press on the SARB statement, Medium).
-- The ex-ante real rate is about 2.9% (derived using a BER expectation that is not independently sourced). The next MPC date is unconfirmed.
+| | FY25/26 | FY26/27 | FY27/28 | FY28/29 | FY29/30 |
+|---|---:|---:|---:|---:|---:|
+| Gross debt, % GDP | 78.4 | 78.2 | 77.9 | 77.5 | 76.6 |
+| Net debt, % GDP | 75.6 | 76.4 | 76.3 | 76.3 | 75.6 |
+| Debt service, R bn | 417.9 | 441.5 | 462.5 | 480.6 | 509.3 |
+| Gross borrowing, R bn | 551.2 | 434.2 | 473.1 | 455.7 | 586.2 |
+| Redemptions, R bn | 159.2 | 167.6 | 200.3 | 197.2 | 352.6 |
+
+- **Rebasing:** nominal GDP rose 5.1% (R393bn). The FY26/27 primary surplus is now 1.6% of GDP (from 1.7%), rising to 2.8% in FY29/30. The main budget deficit is 3.5% (from 3.7%). Debt falls below 70% in FY32/33 (Treasury, 05-Nov-26, High). Revenue, spending and debt estimates did not change.
+- **IMF:** on a consolidated, calendar-year basis, gross debt is 74.6% (2025), 74.1% (2026), 74.0% (2027) and 74.9% (2029). The primary balance is 1.1% in 2026 and 1.7% in 2027 (IMF, 24-Nov-26, High).
+- **Stabilising surplus:** IMF staff judge a primary surplus rising from 1.4% (FY26) to 1.8% sufficient to stabilise debt near 75%. The authorities target 3% by FY29 (IMF, 24-Nov-26, High).
+- **Interest:** debt service is 20.7% of revised FY26/27 main budget revenue of R2,136bn (derived from MTBPS and SARB Bulletin, Medium). This is above the 20% warning level in the sovereign framework.
+- **Debt structure:** foreign loans are 9.7% of gross debt in FY26/27, rising to 11.1% in FY29/30 (derived from MTBPS, Medium). Fitch cites average maturity above 10 years.
+- **Redemptions:** they rise to R352.6bn in FY29/30 (MTBPS, Medium-High).
+- **Fiscal anchor:** the draft framework creates duties to disclose, assess and explain, with no numerical ceiling (MTBPS p.19, High). The IMF recommends explicit debt targets, expenditure ceilings and correction mechanisms.
+
+### Contingent liabilities
+- Guarantees were R960.6bn in Jun-26 against R982.4bn in Mar-26. The Treasury rates the risk medium, concentrated in Transnet and Eskom (MTBPS, Medium-High).
+- Municipal arrears to Eskom were R128.3bn at 30-Sep-26, against R105bn a year earlier (EWN, 16-Dec-26, Medium).
+- Transnet's half-year loss widened to R3.2bn from R1.8bn (Rio Times, 22-Dec-26, Low; accounts not read).
+
+### Monetary and banks
+- SARB held at 7.25% on 19-Nov-26; three of seven members voted for +25bp. The Governor described inflation risks as to the upside (EWN, 19-Nov-26, High).
+- CPI was 5.4% y/y in Nov-26 (5.2% in Oct-26) and core 4.3%. Fuel was up 45.2% y/y (Stats SA, 15-Dec-26, High). The target is 3%.
+- The real policy rate is about 1.9% against headline CPI, and about 2.9% against the BER 2027 expectation of 4.3% (derived, Medium).
+- The next decision is 28-Jan-27 (SARB schedule via search summary, Medium). A 25bp hike is a live risk (Nedbank, 23-Nov-26, Medium).
+- IMF staff describe banks as sound, liquid and well capitalised (24-Nov-26, High). The latest stored ratios are CAR 16.06% and NPL 4.51% (IMF FSI, 2025-Q2).
 
 ### Growth
-- The MTBPS cut 2026 growth to 1.2% from 1.6%, and forecasts 1.6% for 2027 (IOL, 21-Oct-26, Medium). The IMF WEO in the repo has 1.0% for 2026E.
-- Q2-26 GDP was -0.2% q/q after +0.4% in Q1, with mining -3.0% q/q (CareEdge, 28-Sep-26, Medium).
+- GDP rose 0.4% q/q in Q3-26 after -0.1% in Q2. Mining fell 5.9%, inventories were drawn down, and fixed investment rose 0.3% (CareEdge, 22-Dec-26, Medium).
+
+| Real GDP forecast, % | 2026 | 2027 |
+|---|---:|---:|
+| National Treasury (21-Oct-26) | 1.2 | 1.6 |
+| S&P (27-Nov-26) | 1.3 | 1.4 |
+| IMF (24-Nov-26) | 1.0 | 1.3 |
+
+- Growth averaged below 1% over the past decade (IMF, 24-Nov-26, High). This is the main limit on debt reduction.
 
 ### External
-- Gross reserves incl. gold were $75.48B in Sep-26 (+8.2% over 12 months). Net of one-year drains they were $72.8B, and ex-gold $58.6B (IMF, High).
-- The SARB headline of $63.5B with 5.8 months of import cover is not reconciled to the IMF series.
-- The current account was -$1.32B over the last four quarters (IMF BOP, High), about -1.6% of GDP (SARB, Medium).
-- The BIS real broad REER was 113.91 in Sep-26, a z-score of +1.04, so the rand is not cheap (BIS, High).
+- The current account deficit was R1.5bn (about 0.0% of GDP) in Q3-26, against a revised 2.6% in Q2 (SARB via EWN, 03-Dec-26, High). Lower imports drove part of the improvement while exports also fell.
+- The IMF projects deficits of 0.7% of GDP in 2026 and 0.9% in 2027 (24-Nov-26, High).
+- Gross reserves incl. gold were $72.6bn at end-Nov-26 (end-Sep: $75.4bn). The international liquidity position was $69.9bn (SARB Quarterly Bulletin, Dec-26, High).
+- Reserves ex gold were $57.99bn in Nov-26 against $58.53bn in Sep-26, so most of the fall was in gold (IMF, High).
+- External debt was $206.7bn (42.0% of GDP) at end-Jun-26, of which $100.2bn was in foreign currency (SARB, Medium-High).
+- FY26/27 foreign-currency needs were met with multilateral lending. About $15.5bn of foreign funding is planned over the medium term; the Eurobond share is not known (MTBPS p.26, Medium-High).
 
-### Banks, politics, market
-- Banks 2025-Q2: CAR 16.06%, NPL 4.51% (IMF FSI, 15 months old, Medium).
-- The GNU (ANC, DA, IFP) has held since the May 2024 elections. The 2027 anchor legislation will test its cohesion (Medium). No IMF programme exists.
-- Eurobond ISINs, sizes, CAC terms, index weights and all market levels are unsourced.
+### Politics
+- In the November local elections the ANC won about 30.8% and the DA 24.7% (Daily Maverick, 29-Nov-26, Medium).
+- The DA was excluded from the Johannesburg, Tshwane and Ekurhuleni coalitions. Its leader said it would decide on the GNU after Christmas (IOL, 29-Nov-26, Medium). No decision was found.
+- The DA leader called a June 2027 motion to dissolve parliament a "near certainty". The ANC elects Ramaphosa's successor in Dec-27 (Business Day, 15-Dec-26, Medium).
+- The Western Cape High Court set aside the Phala Phala panel report in late Nov-26. An appeal is before the Constitutional Court and the impeachment committee is expected to resume preparation (Explain, 27-Nov-26; EWN, 28-Dec-26, Medium).
+- A DA exit is not the base case (Low-Medium). It is the clearest threat to the Moody's upgrade and to spreads.
+
+### Market
+- The rand reached about 17.87 per dollar on 29-Dec-26. Press cites a strong dollar, expected Fed hikes and falling gold (Cape Argus; Rio Times, 29-Dec-26; level Medium, attribution Low).
+- Spot gold was $3,590.77 on 28-Dec-26 (CNBC, Medium). Brent was about $91 on 29-Dec-26 (press and Trading Economics, Medium).
+- The 10-year local yield was about 8.70% on 29-Dec-26 (Trading Economics, Medium-Low).
+- The Cbonds sovereign dollar T-spread index was about 246bp on 25-Nov-26 and 213bp on 18-Dec-26 (search summary; page not accessible, Low).
+- Five-year CDS was 140.5bp on 10-Dec-26 (Makele Eurobond commentary, 11-Dec-26, Low).
+- Non-residents held 25.2% of domestic government bonds in Oct-26, against 24.4% in Mar-26 (SARB, Medium-High).
+
+### Data gaps
+- Fitch's December outcome, full S&P and Moody's texts, bond-level pricing, Eurobond ISINs and CAC terms, and index weights are not sourced.
+- The sovereign model needs updating for rebased GDP, the MTBPS tables and the S&P action.
+- The brief's note on the `acsa` issuer model concerns a corporate and does not apply here.
 
 ## Where the models disagreed
-1. **First mover among the agencies:** BofA says Moody's. Morgan Stanley says S&P in November. Both are tier 3 and conflict, so no winner is picked (rule 2).
-2. **Fitch outlook:** one search summary said Fitch BB- and Moody's Stable. The position discounted it against Treasury and press reports of the 05-Jun-26 upgrade. Resolved by tier 2 primary evidence. The claim that all three are on Positive is wrong for Fitch, which is Stable.
-3. **FY26/27 deficit and debt peak:** the position noted a 4.3% snippet and 78.9%. These are older or unsourced and are superseded by the post-MTBPS 3.9% and 78.4%. They remain flagged as press-sourced (recency rule).
-4. **Reserves:** the $63.5B headline against $75.5B gross is unresolved and kept as an open item.
+Only the Claude position was supplied, with no Gemini position or rebuttals. There was therefore no model-to-model debate, and the judge is the same model family. The points below are where this document departs from the position.
+
+1. **Debt-stabilising primary surplus:** the position derived about 2.1% of GDP for FY26/27; the IMF implies 1.8% or less, and Moody's was reported at about 1.5%. The 2.1% is not adopted because it rests on a nominal growth rate inferred from rounded ratios. Rule: primary source over inference.
+2. **Oil:** the position had Brent at about $86; press on 29-Dec-26 shows about $91. The newer, specific figure is used. Rule: recency.
+3. **Moody's withdrawal:** the position left its effect on the sovereign rating unknown. Search results show it concerns the local subsidiary only. Closed on the more specific evidence.
+4. **IMF comparison:** the position compared the IMF's and Treasury's primary surpluses. The IMF's annual table (calendar year, 1.1% in 2026) differs from its text (FY26, 1.4%), so both bases are now stated.
 
 ## Management questions
-1. Will the fiscal anchor set a numerical debt ceiling, and when will the bill be tabled?
-2. How much of the revenue overrun is judged permanent, and why was it spent rather than used for deficit reduction?
-3. What GFECRA drawdown and which r and g assumptions underlie the debt peak?
-4. How much Eskom and Transnet support and which guarantees are in the medium-term framework?
-5. What are the gross borrowing and foreign-currency issuance plans for FY26/27 and FY27/28?
-6. SARB: what drove the $4.58B contingent drains in Aug-26, and how is the net forward book managed?
+1. National Treasury: what spending or revenue measures take the primary surplus from 1.6% to 2.8% by FY29/30, and what is assumed for the public wage round?
+2. National Treasury: will the fiscal anchor bill include a numerical debt or primary balance target, and when will it be tabled?
+3. National Treasury: how much of the $15.5bn foreign funding is planned as Eurobonds, and when?
+4. National Treasury: what Transnet, Eskom unbundling and municipal arrears support sits outside the MTBPS baseline?
+5. National Treasury: how much of the revenue overrun is treated as permanent rather than commodity-driven?
+6. SARB: what would make the oil shock's second-round effects large enough to require further hikes?
 
 ## Knowledge base updates
-- [Calendar] 27-Nov-26: Moody's and S&P scheduled reviews of South Africa (Business Day, 27-Oct-26; BusinessTech, Oct-26)
-- [Calendar] 11-Dec-26: Fitch scheduled review of South Africa (BusinessTech, Oct-26)
-- [Calendar] 19-Nov-26: SARB MPC announcement reported; not confirmed against the SARB calendar (search summary, Oct-26)
-- [Snapshot] Moody's called the 21-Oct-26 MTBPS credit positive and said an upgrade is possible within about a year (Business Day, 27-Oct-26)
-- [Snapshot] BofA sees Moody's as most likely to upgrade, to Ba1, with S&P to BB+ a closer call; Morgan Stanley expects S&P to move in Nov-26 and Moody's in early 2027 (Engineering News, 20-Oct-26)
-- [Snapshot] Fitch upgraded South Africa to BB from BB-, Stable, on 05-Jun-26, the first upgrade since 2005 (Africanews, 06-Jun-26; National Treasury statement)
-- [Monetary] SARB held at 7.00% on 23-Jul-26 with a 4–2 vote, two for a hike (EWN, 23-Jul-26)
+- [Snapshot] S&P raised South Africa to BB+ foreign currency and BBB- local currency, outlook Stable, on 27-Nov-26 (National Treasury statement, 28-Nov-26)
+- [Snapshot] Moody's Ba2 Positive maintained after a periodic review published 27-Nov-26; May-26 signal was a possible upgrade within 12 to 18 months (National Treasury statement, 28-Nov-26; Business Day, 09-Dec-26)
+- [Fiscal] Rebasing raised nominal GDP 5.1% (R393bn); gross debt peak restated to 74.6% of GDP in FY25/26 from 78.4%; FY26/27 primary surplus 1.6%, main budget deficit 3.5% (National Treasury, 05-Nov-26)
+- [Fiscal] Government guarantee portfolio R960.6bn in Jun-26 (MTBPS, 21-Oct-26)
+- [Fiscal] Municipal arrears to Eskom R128.3bn at 30-Sep-26 (EWN, 16-Dec-26)
+- [IMF] Article IV mission: GDP 1.0% (2026), 1.3% (2027); consolidated gross debt 74.1% (2026), 74.9% (2029); primary balance 1.1% (2026), calendar years; no IMF programme referenced (IMF, 24-Nov-26)
+- [IMF] Staff recommend explicit numerical debt targets and a long-term debt target of 60% of GDP (IMF, 24-Nov-26)
+- [External] Current account deficit R1.5bn (0.0% of GDP) in Q3-26; Q2 revised to 2.6% (SARB via EWN, 03-Dec-26)
+- [External] Gross reserves incl. gold $72.6bn and international liquidity position $69.9bn at end-Nov-26 (SARB Quarterly Bulletin, Dec-26). Retire the earlier $63.5bn and 5.8 months figures
+- [External] External debt $206.7bn, 42.0% of GDP, at end-Jun-26 (SARB Quarterly Bulletin, Dec-26)
+- [Monetary] SARB held at 7.25% on 19-Nov-26, 4–3, three for +25bp (EWN, 19-Nov-26)
+- [Monetary] CPI 5.4% y/y and core 4.3% in Nov-26 (Stats SA, 15-Dec-26)
+- [Growth] GDP +0.4% q/q in Q3-26 after -0.1% in Q2 (CareEdge on Stats SA data, 22-Dec-26)
+- [Politics] DA excluded from Johannesburg, Tshwane and Ekurhuleni coalitions; GNU decision deferred until after Christmas (IOL, 29-Nov-26)
+- [Market] Non-residents held 25.2% of domestic government bonds in Oct-26 (SARB Quarterly Bulletin, Dec-26)
+- [Calendar] 28-Jan-27: SARB MPC decision (SARB schedule, read via search summary, 30-Dec-26)
+- [Calendar] 11-Mar-27: SARB Q4-26 current account release (search summary of SARB data, 30-Dec-26)
+- [Calendar] Dec-27: ANC elective conference (Business Day, 15-Dec-26)
 
 ## Sources
-- Business Day, "Moody's could upgrade SA credit rating within a year", 27-Oct-26, https://www.businessday.co.za/economy/2026-10-27-moodys-could-upgrade-sa-credit-rating-within-a-year/ (tier 3; surfaced in search, not read in full)
-- Times Live, "Moody's is impressed: will SA get an upgrade within a year", 27-Oct-26, https://www.timeslive.co.za/news/south-africa/2026-10-27-moodys-is-impressed-will-sa-get-an-upgrade-within-a-year/ (tier 3)
-- Engineering News, "BofA, BNP see South Africa rating upgrade after budget", 20-Oct-26, https://engineeringnews.co.za/article/bofa-bnp-see-south-africa-rating-upgrade-after-budget-2026-10-20 (tier 3)
-- Africanews, "Fitch lifts South Africa rating in first upgrade in two decades", 06-Jun-26, https://www.africanews.com/2026/06/06/fitch-lifts-south-africa-rating-in-first-upgrade-in-two-decades/ (tier 3)
-- Daily Maverick, 07-Jun-26, https://www.dailymaverick.co.za/article/2026-06-07-fitch-lifts-sas-credit-rating-citing-prudent-fiscal-management/ (tier 3)
-- BusinessTech, "South Africa lined up for great news next month", Oct-26, https://businesstech.co.za/news/?p=880466 (tier 3)
-- Business Day, "Moody's lifts South Africa's outlook to positive", 23-May-26, https://www.businessday.co.za/economy/2026-05-23-moodys-lifts-south-africas-outlook-to-positive-as-debt-pressures-ease/ (tier 3)
-- EWN, "SARB keeps interest rates unchanged, surprising markets and analysts", 23-Jul-26, https://www.ewn.co.za/2026/07/23/sarb-keeps-interest-rates-unchanged-surprising-markets-and-analysts (tier 3)
-- EWN, MTBPS coverage, 21-Oct-26, https://www.ewn.co.za/2026/10/21/godongwana-makes-big-announcements-on-fuel-relief-oversight-of-municipalities-fiscal-anchor (tier 3; press summary)
-- IOL, MTBPS and S&P coverage, 30-May-26 and 21-Oct-26 (tier 3; via the knowledge base, not re-fetched)
-- National Treasury statements on S&P (29-May-26) and Fitch (05-Jun-26), https://www.gov.za/news/media-statements/governments-response-rating-action-fitch-ratings-fitch (tier 2; not read in full)
-- IMF Article IV press release 26/039, 10-Feb-26 (tier 2)
-- Official data record `database/sovereigns/south-africa.json` (BIS, IMF IL, BOP, FSI, WEO, SARB), as of 26-Oct-26 (tier 2)
-- Knowledge page `knowledge/sovereigns/south-africa.md`, previous truth document of 26-Oct-26 and the claude position paper of this run (tier 2/4)
-- Searched, nothing usable found: the SARB November 2026 MPC date; agency primary releases after the MTBPS.
+"Position" means cited by the position paper and not re-opened by the judge.
+
+**Tier 2 (primary)**
+- [National Treasury statement on S&P, 28-Nov-26](https://www.gov.za/news/media-statements/government%E2%80%99s-response-rating-action-sp-global-ratings-28-nov-2026)
+- [IMF Article IV concluding statement, 24-Nov-26](https://www.treasury.gov.za/PressReleases/South%20Africa%20-%20Staff%20Concluding%20Statement%20of%20the%202026%20Article%20IV%20Mission.pdf)
+- [Treasury on GDP revisions, 05-Nov-26](https://www.treasury.gov.za/PressReleases/2026110501%20Media%20Statement-%20Revisions%20to%20Official%20GDP%20Improve%20Key%20Fiscal%20Metrics.pdf) (read via search summary)
+- [MTBPS, 21-Oct-26](https://www.tralac.org/documents/resources/by-country/south-africa/8073-medium-term-budget-policy-statement-the-treasury-21-october-2026/file.html) (position)
+- [SARB Quarterly Bulletin, Dec-26](https://www.resbank.co.za/content/dam/sarb/publications/quarterly-bulletins/quarterly-bulletin-publications/2026/december/1-full-bulletin.pdf) (position; reserves confirmed by search)
+- [Stats SA CPI release, Nov-26](https://www.statssa.gov.za/publications/P0141/P0141November2026.pdf) (read via search summary)
+- [Fitch credit opinion, 05-Jun-26](https://investor.treasury.gov.za/South%20Africa%E2%80%99s%20Sovereign%20Credit%20Ratings/Reports%20published%20by%20Rating%20Agencies/Fitch%20Ratings%20Credit%20Opinion%20-%205%20June%202026.pdf) (position)
+- Official data record `database/sovereigns/south-africa.json` (IMF, BIS, SARB), as of 04-Nov-26
+
+**Tier 3 (press and sell-side)**
+- [Reuters via Investing.com on S&P, 27-Nov-26](https://www.investing.com/news/economy-news/sp-lifts-south-africa-ratings-on-improving-fiscal-position-5053922)
+- [Business Day TV on Moody's, 09-Dec-26](https://www.businessday.co.za/bdtv/2026-12-09-watch-an-upgrade-from-moodys/)
+- [IOL on Moody's local registration, 18-Nov-26](https://iol.co.za/business/economy/2026-11-18-moodys-steps-back-from-south-africas-regulated-credit-rating-market/)
+- [SABC Fitch preview, 10-Dec-26](https://www.sabcnews.com/sabcnews/1187845-2/) (search summary)
+- [EWN on SARB, 19-Nov-26](https://www.ewn.co.za/2026/11/19/reserve-bank-keeps-rates-on-hold-but-warns-its-a-pause-for-now)
+- [Nedbank MPC note, 23-Nov-26](https://group.nedbank.co.za/content/dam/group/pdf/economic-insights/mpc-decision-november-2026.pdf) (position)
+- [BER expectations, Reuters via MarketScreener, Dec-26](https://www.marketscreener.com/news/south-africa-s-short-term-inflation-expectations-edge-up-in-fourth-quarter-survey-ce7850dede8bff24) (position)
+- [EWN on current account, 03-Dec-26](https://www.ewn.co.za/sas-current-account-deficit-narrows-sharply-to-r15bn-in-q3-as-trade-surplus-widens)
+- [CareEdge South Africa update, 22-Dec-26](https://www.careratings.com/uploads/insights/South_Africa_Economy_Update_-_December_2026.pdf)
+- [EWN on municipal arrears, 16-Dec-26](https://www.ewn.co.za/2026/12/16/sas-next-energy-crisis-municipal-debt-owed-to-eskom-balloons-to-r133-billion)
+- [Daily Maverick on the GNU, 29-Nov-26](https://www.dailymaverick.co.za/article/2026-11-29-gnus-future-in-the-balance-as-anc-da-relations-hit-the-rocks/) (position)
+- [IOL on the DA, 29-Nov-26](https://iol.co.za/news/politics/2026-11-29-hill-lewis-says-da-will-carefully-consider-its-future-in-gnu-after-gauteng-metro-coalition-losses/)
+- [Business Day on ANC conference, 15-Dec-26](https://www.businessday.co.za/politics/2026-12-15-anc-2027-conference-may-reshape-gnu/)
+- [Explain on the High Court ruling, 27-Nov-26](https://explain.co.za/2026/11/27/a-court-has-thrown-out-the-phala-phala-report-but-ramaphosa-isnt-out-of-the-woods-yet/)
+- [EWN on the impeachment committee, 28-Dec-26](https://www.ewn.co.za/2026/12/28/impeachment-committee-prepares-to-revisit-ramaphosas-phala-phala-scandal)
+- [Cape Argus on the rand, 29-Dec-26](https://capeargus.co.za/news/2026-12-29-rand-slides-past-r1780-to-the-dollar-as-falling-gold-and-us-rate-fears-bite/)
+- [CNBC on gold, 28-Dec-26](https://www.cnbc.com/2026/12/28/gold-price-today-metals-federal-reserve.html)
+- [Eastern Herald on Brent, 29-Dec-26](https://easternherald.com/market/oil-prices-today-december-29-2026/)
+- [Trading Economics, Brent](https://tradingeconomics.com/commodity/brent-crude-oil) and [10-year yield](https://tradingeconomics.com/south-africa/government-bond-yield), Dec-26
+
+**Tier 4 (low reliance)**
+- [Rio Times on the rand, 29-Dec-26](https://www.riotimesonline.com/rand-falls-to-17-87-per-dollar-gold-slides-fed-hike-fears)
+- [Rio Times on Transnet, 22-Dec-26](https://www.riotimesonline.com/south-africa-transnet-half-year-loss-widens-2026/) (position)
+- [Cbonds sovereign T-spread index](https://cbonds.com/indexes/Cbonds-South-Africa-Sovereign-Eurobond-T-spread-In/), Nov–Dec-26 (search summary; page refused access)
+- [Makele weekly Eurobond commentary, 11-Dec-26](https://zurielmakeleeurobonds.substack.com/p/weekly-eurobond-commentary-ea0)

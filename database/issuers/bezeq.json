@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Bezeq_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bezeq_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "ILS",
     "provenance": "Built 28-Dec-26 from Bezeq Audited FY2025 Consolidated FS (09-Mar-26) & Reviewed Q3/9M 2026 Results (11-Nov-26, ILS m); quotes await [BBG].",
@@ -152,7 +152,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral (High-Grade Domestic Anchor)",
       "target_price": null,
@@ -176,10 +176,16 @@
       "ownership_and_parentage": "TASE-listed (BEZQ); widely held following historic B Communications stake sell-down."
     },
     "recent_drivers": [
+      "9M26 results: rev ILS 6,505m, EBITDA ILS 2,920m (44.9% margin), FCF ILS 859m after ILS 1,239m fibre capex, reducing net debt to ILS 5,540m (~1.6x).",
       "Q3-26 Comp EBITDA surpassed ILS 1.01bn (+8.0% YoY) and Comp Net Profit jumped +44% to ILS 372m.",
       "Issued >ILS 1.2bn domestic debentures in Dec-26 to pre-fund 2027 maturities and bolster liquidity."
     ],
     "catalysts": [
+      {
+        "date": "2027-03-10",
+        "event": "FY2026 Audited TASE Results & 2027 Post-Fibre-Peak FCF / Dividend Payout Guidance (Estimated)",
+        "impact": "Positive \u2014 fibre rollout capex intensity tapering toward maintenance levels."
+      },
       {
         "date": "2027-03-10",
         "event": "FY 2026 Audited Results & FY27 Capex/FCF Guidance",
@@ -191,7 +197,9 @@
         "question": "What is the sustainable post-fiber maintenance capex run-rate in 2027-2028 and target dividend payout ratio?",
         "relevance": "Determines deleveraging pace vs shareholder distributions.",
         "conviction_trigger": "Capex <16% of revenue keeps net leverage <=1.5x."
-      }
+      },
+      "Following Dec-26 ILS 1.2bn+ domestic debenture tap, is YE26 net debt/EBITDA targeted to step below 1.5x as fibre build passes 90% household coverage?",
+      "How quickly can legacy Pelephone/yes capex & wholesale ARPU trends translate into ILS >1.2bn annual FCF from FY27?"
     ]
   },
   "next_earnings_release": {
@@ -236,6 +244,34 @@
       "ebitda": 3494.0,
       "fcf": 1271.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 3494.0,
+      "fcf": 1271.0,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "TASE Domestic Unsecured Debenture Programme + ILS 1.45bn+ Cash (Sep-26) & Dec-26 ILS 1.2bn+ Bond Tap",
+    "cash_and_liquid_assets_ils_m": 1450.0,
+    "notes": "Deed-of-trust financial flexibility anchored by ilAA / Aa2.il domestic ratings, Net Debt / EBITDA ~1.6x at Q3-26, and institutional Israeli bond market access (Dec-26 ILS 1.2bn+ tap)."
+  },
+  "annotations": [
+    {
+      "issuer_id": "bezeq",
+      "issuer_name": "Bezeq The Israel Telecommunication Corp.",
+      "sector": "TMT",
+      "topic": "Q3-26 1.6x Net Leverage & Dec-26 ILS 1.2bn+ Institutional Bond Tap",
+      "source": "Bezeq TASE 9M26 Report & Dec-26 Debenture Issuance",
+      "note": "9M26 rev ILS 6,505m, EBITDA ILS 2,920m, FCF ILS 859m, cash ILS 1,450m vs net debt ILS 5,540m (1.6x); Dec-26 tap pre-funds 2027-28 maturities."
     }
   ]
 }

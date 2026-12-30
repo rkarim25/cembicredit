@@ -191,7 +191,16 @@
       }
     ]
   },
-  "annotations": [],
+  "annotations": [
+    {
+      "issuer_id": "allwyn",
+      "issuer_name": "Allwyn International a.s.",
+      "sector": "Consumer & Gaming",
+      "topic": "Q326 Primary Credit Baseline",
+      "source": "Allwyn International Q3 2026 Results Release (IR, Nov-26), read 12-Dec-26",
+      "note": "Q326 capex EUR 51m (-29% YoY post-UK tech rollout); net debt EUR 6,658m (3.5x LTM Adj EBITDA)."
+    }
+  ],
   "historical_notes": [
     {
       "date": "2026-12-13",
@@ -435,11 +444,27 @@
       "ebitda": 1545.5,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB / Ba2 Corporate HY Benchmark",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.2,
+      "ebitda": 1545.5,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-25",
     "period": "FY 2026 Audited",
-    "source": "Allwyn International IR Cycle"
+    "source": "Allwyn International IR Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
   }
 }

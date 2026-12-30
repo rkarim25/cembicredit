@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -157,7 +157,7 @@
     "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27",
       "target_price": null,
@@ -179,6 +179,7 @@
     ],
     "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
     "recent_drivers": [
+      "Dec-17-26 SDNY DIP & Fleet Milestone: SDNY entered Final DIP Order approving EUR 125m Tranche 2 (completing EUR 350m Chapter 11 DIP financing) and approved additional Airbus A220-300 lease rejections reducing ongoing fleet lease burn.",
       "23-Dec-26 received EUR 125m Tranche 2 DIP bringing drawn total to EUR 300m of EUR 350m; Ch.11 exit targeted mid-2027.",
       "17\u201322 Dec 26 SDNY Final Order & EUR 125m Tranche 2 Draw (EUR 300m/350m): Judge Beckerman entered Final DIP Order unlocking second EUR 125m winter draw (~EUR 300m of EUR 350m DIP envelope) ahead of 13-Mar-27 investment & 12-May-27 plan deadlines; Fitch withdrew ratings.",
       "17\u201322 Dec 26 SDNY Final \u20ac175m DIP Order & Fitch Withdrawal: Judge Beckerman approved Final Order for \u20ac175m Latvian state-backed superpriority DIP facility (unlocking second \u20ac125m draw for winter liquidity), airBaltic announced Vilnius-D\u00fcsseldorf exit, and Fitch withdrew LT ratings on lack of Ch.11 participation.",
@@ -189,6 +190,11 @@
       "14-Sep-26 Chapter 11 Filing (SDNY 26-12188): Entered Ch.11 w/ EUR 350m SVP/Barclays/Oaktree DIP facility; resizing fleet from 54 to 36 A220s targeting Jun-27 exit."
     ],
     "catalysts": [
+      {
+        "date": "2027-Q1",
+        "event": "Chapter 11 Binding Strategic Investor / Plan of Reorganization Milestone Under EUR 350m DIP",
+        "impact": "Watch \u2014 EUR 125m Tranche 2 DIP bridges winter liquidity while lessor rejection shrinks fleet cost."
+      },
       {
         "date": "2027-03-13",
         "event": "SDNY Ch.11 Extended Binding Investment Agreement Deadline",
@@ -237,7 +243,10 @@
   "next_earnings_release": {
     "expected_date": "2027-03-31",
     "period": "FY 2026 Results / Ch.11 Disclosure",
-    "source": "airBaltic IR / SDNY Bankruptcy Docket"
+    "source": "airBaltic IR / SDNY Bankruptcy Docket",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
   },
   "historical_notes": [
     {
@@ -314,6 +323,14 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "airbaltic",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation",
+      "topic": "SDNY Final DIP Order (EUR 125m Tranche 2) & Dec-26 A220 Lease Rejections",
+      "source": "Desk News & Regulatory Monitor (30-Dec-26)",
+      "note": "SDNY approved EUR 125m Tranche 2 DIP (Dec 17) completing EUR 350m liquidity package alongside court-approved A220 lease rejections."
+    },
     {
       "issuer_id": "airbaltic",
       "issuer_name": "airBaltic (Air Baltic Corporation AS)",
@@ -514,6 +531,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

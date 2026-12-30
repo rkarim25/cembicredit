@@ -220,7 +220,10 @@
   "next_earnings_release": {
     "expected_date": "2027-10-31",
     "period": "FY 2027 Audited (31-Jul-27)",
-    "source": "SPP \u2013 distrib\u00facia Annual Report Cadence"
+    "source": "SPP \u2013 distrib\u00facia Annual Report Cadence",
+    "scheduled_date": "2027-03-31",
+    "period_reporting": "H1 FY2027",
+    "confirmation_status": "Estimated (Slovak Gas Jul-YE Semi-Annual Cycle)"
   },
   "management_questions": [
     {
@@ -353,6 +356,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A (Fitch) / Baa1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A (Fitch) / Baa1 (Moody's)",
       "price": null,
       "ytm": null,

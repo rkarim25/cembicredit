@@ -16,7 +16,7 @@
     "model_file": "Metinvest_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "cognitive_credit_id": "metinvest",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
     "model_type": "corp",
@@ -231,6 +231,14 @@
     "thesis": "Resilient wartime payer that redeemed $428m April-26 notes in full from internal cash (>$1bn bonds settled since 2022 without restructuring), prompting S&P upgrade to CCC+. However, Aug-Sep 26 strikes idled the Zaporizhstal JV and triggered force majeure. End-June cash ($191m) sits below the $322-332m Oct-27 maturity; market prices 2027s (~87c) and 2029s (~77c) for a potential 2-3yr extension. Structural recovery anchored by Ukraine materials asset perimeter and METINV 7.65% 2027 ($322-332m) seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "metinvest",
+      "issuer_name": "Metinvest",
+      "sector": "Materials",
+      "topic": "End-Dec 2026 Logistics Adjustment & European Mill EBITDA Buffer",
+      "source": "Desk News & Regulatory Monitor (30-Dec-26)",
+      "note": "Post-Pokrovske imported coal procurement maintains Kametsteel/Zaporizhstal run-rates supporting offshore Eurobond servicing."
+    },
     {
       "issuer_id": "metinvest",
       "section": "Credit News Update",
@@ -1486,6 +1494,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1744,7 +1765,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Stressed Hold / 2027 Extension Watch",
       "target_price": null,
@@ -1769,12 +1790,18 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
+      "Late-Dec-26 Operations Check: Pokrovske coking coal/Zaporizhstal import-coal logistics adjustment and European Kametsteel/Italian rerolling spreads remain key EBITDA cushions ahead of YE26 cash disclosure.",
       "Dec 22\u201323 CEO EU Trade & CBAM Warning: CEO Yuriy Ryzhenkov warned EU import quotas and CBAM carbon border charges threaten the survival of Ukrainian steel exports amid wartime power outages.",
       "FY26 Revenue Contraction & Liberty Galati Watch: Management flagged depressed FY26 revenue run-rate (~$3.5bn) and ongoing power deficit constraints.",
       "22-Dec-26 EU Trade Quotas & Wartime Power Bottlenecks: CEO Yuriy Ryzhenkov highlighted that EU trade restrictions, import quotas, and persistent wartime electricity outages have driven steeper operational and revenue headwinds (~50% contraction vs pre-war) than direct physical plant damage.",
       "18\u201319 Dec 26 Wartime Revenue Compression & Workforce Retention: Management highlighted ~50% wartime revenue contraction vs pre-war baseline and elevated Kryvyi Rih iron-ore pellet workforce retention costs ahead of H226 European steel/pellet pricing tests."
     ],
     "catalysts": [
+      {
+        "date": "2027-03-15",
+        "event": "FY2026 Audited Annual Results & 2027 Bond Maturity Refinancing Strategy",
+        "impact": "Watch \u2014 evaluates EU vs offshore cash accumulation ahead of 2027 notes."
+      },
       {
         "date": "Q4 2026 - H1 2027",
         "event": "Zaporizhstal Restart Update & 2027 Refinancing / A&E Launch",

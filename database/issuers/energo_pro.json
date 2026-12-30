@@ -464,11 +464,27 @@
       "ebitda": 355.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 355.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-28",
     "period": "FY 2026 Audited",
-    "source": "Energo-Pro Eurobond Reporting Cycle"
+    "source": "Energo-Pro Eurobond Reporting Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
   }
 }

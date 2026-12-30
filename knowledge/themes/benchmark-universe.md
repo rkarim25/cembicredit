@@ -32,7 +32,7 @@ State-owned issuers with explicit or implicit support sit in EMBI by index rule 
 
 ## CEMBI Broad Diversified, CEEMEA
 
-The corporate universe lives in `database/issuers/*.json` (385 issuers today: 239 corporates, 146 banks; 381 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
+The corporate universe lives in `database/issuers/*.json` (390 issuers today: 243 corporates, 147 banks; 386 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
 
 | CEEMEA country | Where CEMBI weight sits | Issuers covered (examples) |
 |---|---|---|
@@ -104,3 +104,9 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - **Bahrain**: Added Beyon B.S.C. (`beyon`, TMT, KPMG-audited FY25 & reviewed 9M26 rev BD 372.8m / EBITDA BD 139.3m / FCF +BD 49.8m / ex-lease net debt ~1.1x).
 - **Qatar**: Added Barwa Real Estate Company Q.P.S.C. (`barwa`, Real Estate, EY-reviewed 9M26 rev QAR 1,567m / Cash EBITDA QAR 974m / FCF +QAR 772m / QAR 12.92bn Islamic debt vs QAR 32.0bn IP).
 - **South Africa**: Added Airports Company South Africa SOC Ltd (`acsa`, Infrastructure, Moody's `Ba2 Positive`, AGSA FY25 & FY26 rev R8.81bn / EBITDA R2.84bn / R7.5bn debt vs R6.4bn cash = 0.4x net leverage).
+
+## 30-Dec-26 Universe Expansion (+5 CEEMEA Issuers -> 390 Issuers Total)
+- **Nigeria**: Added MTN Nigeria Communications Plc (`mtn_nigeria`, TMT, KPMG-audited FY24/25 & 9M26 rev N4,613.3bn / EBITDA N2,624.5bn [56.9%] / FCF +N1,203.6bn / N47.7bn ex-lease net cash & 100% NGN fixed borrowings) and Dangote Cement Plc (`dangote_cement`, Materials, KPMG-audited FY24/25 & reviewed 9M26 rev N3,774.2bn / EBITDA N1,766.3bn [46.8%] / FCF +N1,434.8bn / swung to N51.1bn ex-lease net cash).
+- **UAE**: Added Emirates Development Bank P.J.S.C. (`edb_uae`, Banks/DFI, 100% UAE Federal Gov owned, Fitch `AA-` Stable Dec-26 / S&P `AA`, KPMG-audited FY24/25 & reviewed 9M26 loans AED 8.78bn [+40.1% YTD] / Stage 3 NPL 1.43% / Equity AED 7.02bn [41.1%] / $5.0bn upsized EMTN shelf).
+- **South Africa**: Added Exxaro Resources Limited (`exxaro`, Materials, audited FY24/25 AFS & reviewed 1H26 rev R22,128m / EBITDA R5,583m / CFO R5,201m / FCF R2,811m / R6.4bn ex-energy net cash post-R10.3bn manganese acquisition + R5.5bn undrawn Nov-2030 corporate RCF).
+- **Hungary**: Added Gedeon Richter Plc (`gedeon_richter`, Healthcare, FY24/25 & Q3/9M26 rev HUF 695.9bn [+11.7% CER] / Clean EBIT +25% CER / Calc EBITDA HUF 262.1bn / CFO HUF 230.5bn / record pre-M&A FCF HUF 223.4bn / HUF 296.2bn net cash).

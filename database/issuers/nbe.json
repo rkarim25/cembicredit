@@ -175,7 +175,16 @@
       }
     ]
   },
-  "annotations": [],
+  "annotations": [
+    {
+      "issuer_id": "nbe",
+      "issuer_name": "National Bank of Egypt (NBE)",
+      "sector": "Banks",
+      "topic": "H126 Primary Credit Baseline",
+      "source": "National Bank of Egypt Mid-2026 (Aug-26) Balance Sheet Disclosure, read 12-Dec-26",
+      "note": "Aug-26 balance sheet expansion: assets EGP 10.6trn, total loans EGP 5.8trn (corporate >EGP 5trn), deposits EGP 6.4trn."
+    }
+  ],
   "historical_notes": [
     {
       "date": "2026-12-13",
@@ -419,11 +428,27 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "B Stable (S&P Oct-25 / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-31",
     "period": "FY 2026 Audited (Est.)",
-    "source": "National Bank of Egypt CBE Cycle"
+    "source": "National Bank of Egypt CBE Cycle",
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited Financial Cycle)"
   }
 }

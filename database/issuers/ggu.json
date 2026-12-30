@@ -248,7 +248,10 @@
   "next_earnings_release": {
     "expected_date": "2027-04-22",
     "period": "FY 2026 Audited IFRS",
-    "source": "GGU Financial Results Release Cadence"
+    "source": "GGU Financial Results Release Cadence",
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited Financial Reporting Cycle)"
   },
   "management_questions": [
     {
@@ -394,6 +397,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.16,
+      "ebitda": 182.88,
+      "fcf": -6.84,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
       "price": null,
       "ytm": null,

@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Ukreximbank_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ukreximbank_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "model_type": "bank",
     "financials_currency": "UAH",
     "provenance": "Built 28-Dec-26 from NBU / Ukraine Ministry of Finance FY2024 & FY2025 Bank Disclosures, Fitch Ratings VR Upgrade Report, and Dragon Capital Q1 2026 Banking Monitor (UAH m); quotes await [BBG].",
@@ -109,7 +109,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral (Sovereign-Proxy State Bank)",
       "target_price": null,
@@ -133,10 +133,16 @@
       "ownership_and_parentage": "100% Government of Ukraine (Cabinet of Ministers)."
     },
     "recent_drivers": [
+      "1Q26 NBU regulatory update: CAR restored to 17.5% (Fitch CET1 14.5%) and impaired loans (Stage 3/POCI) cut from 36.4% (YE24) to 23.6% (YE25) via write-offs and workouts.",
       "1Q26 net profit UAH 1.2bn ($28m) and CAR rose to 17.5% (+5.6pp YoY) on 4.2% NIM.",
       "23-Dec-26 IMF completed 2nd/3rd EFF reviews unlocking $1.6bn for Ukraine."
     ],
     "catalysts": [
+      {
+        "date": "2027-Q1",
+        "event": "FY2026 NBU Audited Capital Adequacy & Stage 3 Workout Update",
+        "impact": "Positive / Watch \u2014 tests sovereign OVDP yield rollover and wartime borrower recovery."
+      },
       {
         "date": "Q1/Q2-2027",
         "event": "FY26 Audited IFRS FS & NBU Monetary Policy Path post-Governor change",
@@ -148,7 +154,9 @@
         "question": "What is the current cash/sovereign-bond recovery schedule on the remaining 23.6% Stage 3 loan book under 2026 winter grid attacks?",
         "relevance": "Tests whether 2027 provisioning remains benign.",
         "conviction_trigger": "NPLs <20% and CAR >17% preserve Tier 2 coupon service."
-      }
+      },
+      "What share of 1Q26 regulatory CAR (17.5%) vs CET1 (14.5%) relies on sovereign OVDP zero-risk-weight holdings and wartime forbearance rules?",
+      "How quickly can Stage 3/POCI loans be worked down further below 20% in FY27 without new state recapitalization?"
     ]
   },
   "next_earnings_release": {
@@ -193,6 +201,33 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CCC / VR ccc (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "NBU Standing Refinancing / Liquidity Window & Sovereign Deposit Base (~UAH 280bn Assets, CAR 17.5%)",
+    "notes": "State-owned 100% by Ukraine Cabinet of Ministers; liquidity anchored by sticky public-sector/corporate deposits, NBU refinancing access, and zero near-term Eurobond maturities."
+  },
+  "annotations": [
+    {
+      "issuer_id": "ukreximbank",
+      "issuer_name": "JSC Ukreximbank (State Export-Import Bank of Ukraine)",
+      "sector": "Banks",
+      "topic": "1Q26 CAR 17.5% / CET1 14.5% & Stage 3 Cut from 36.4% to 23.6%",
+      "source": "Ukreximbank 1Q26 NBU Disclosures & Fitch Review",
+      "note": "100% Ukraine State bank: CAR 17.5%, CET1 14.5%, NI UAH 1.2bn (1Q26), assets ~UAH 280bn; impaired ratio reduced to 23.6%."
     }
   ]
 }

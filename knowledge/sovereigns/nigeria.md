@@ -4,24 +4,24 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 14.63 % | Sep-26 | NBS via Legit.ng, Tekedia, VON |
-| Policy rate | 23 % | Sep-26 | CBN 307th MPC communiqué |
-| Real policy rate | 8.37 % | derived |  |
-| Gross reserves | 55.07 USD bn | 09-Oct-26 | CBN via Nairametrics corrigendum |
+| CPI y/y | 13.92 % | Nov-26 | NBS via press |
+| Policy rate | 23 % | Nov-26 | CBN Monetary Policy Communiqué 165 |
+| Real policy rate | 9.08 % | derived |  |
+| Gross reserves | 50.94 USD bn | 23-Dec-26 | Nairametrics citing CBN, 28-Dec-26 |
 | Reserves, 12m change | 24.6 % | derived | gross reserves incl. gold, 2025-10 to 2026-10 (IMF Internati |
-| Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics |
+| Import cover | 10.26 months | 17-Nov-26 (goods and services imports) | CBN Monetary Policy Communiqué 165, 24-Nov-26 |
 | Current account, last 4Q | 17.49 USD bn | 2025-Q3 to 2026-Q2 | IMF BOP |
 | Current account | 6.4 % GDP | 2026F | Fitch via Nairametrics |
 | REER z-score (10y) | -0.27 sd | derived | latest 2026-11 vs trailing 120-month mean (IMF CPI-based REE |
 | Terms of trade, 12m change | 1.5 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
-| Government debt | 32.3 % GDP | 30-Jun-26 | DMO Public Debt Stock |
-| Fiscal balance | -4.4 % GDP | 2026E | IMF WEO |
+| Government debt | 35.5 % GDP | Jun-26 | Federal Ministry of Finance, 07-Dec-26 |
+| Fiscal balance | -5.64 % GDP | 2026E (revised budget framework) | Federal Ministry of Finance, Nigeria Economic Update |
 | External debt | 14.4 % GDP | Jun-26 | DMO Nigeria Public Debt Stock as at 30-Jun-26; IMF WEO (comp |
-| Real GDP growth | 4.1 % | 2026E | IMF WEO |
+| Real GDP growth | 4.99 % | Q3-26 | NBS via Federal Ministry of Finance |
 | Nominal GDP | 377.4 USD bn | 2026E | IMF WEO |
 | Bank NPL ratio | 10.82 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 13.15 % | 2026-Q2 | IMF FSI |

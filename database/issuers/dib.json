@@ -16,7 +16,7 @@
     "model_file": "Dubai_Islamic_Bank_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dubai_Islamic_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-07",
+    "last_updated": "2026-12-30",
     "model_type": "bank",
     "provenance": "financials rebuilt 25-Nov-26 from DIB FY2025 Audited & 9M 2026 Interim Financial Statements (DFM / IR, Nov-26)",
     "financials_currency": "AED"
@@ -85,6 +85,14 @@
     "thesis": "World's first Islamic bank; monopoly retail mortgage and auto financing franchise in Dubai."
   },
   "annotations": [
+    {
+      "issuer_id": "dib",
+      "issuer_name": "Dubai Islamic Bank",
+      "sector": "Banks",
+      "topic": "ENBD to Take ~51.4% Controlling Stake in Enlarged DIB (Dec 23 SPA)",
+      "source": "Desk News & Regulatory Monitor (30-Dec-26)",
+      "note": "Post-Nov-26 Emirates Islamic integration, ENBD buying ICD's ~18.9% direct DIB stake (~$4.8bn all-share swap) lifts ENBD control to ~51.4%, tightening Dubai GRE alignment."
+    },
     {
       "issuer_id": "dib",
       "sector": "Banks",
@@ -1355,6 +1363,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "A3 / A",
+      "price": 99.7,
+      "ytm": 5.1,
+      "spread_bp": 90,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1467,11 +1488,17 @@
       "ownership_governance": "27.97% Investment Corporation of Dubai (ICD); DFM-listed (DIB)."
     },
     "recent_drivers": [
+      "Dec-23-26 Strategic Parentage Shift: ICD signed SPA to transfer its ~18.9% direct stake in DIB (~2.02bn shares) to Emirates NBD in a ~$4.8bn share swap; following DIB's Nov-26 100% all-share acquisition of Emirates Islamic, ENBD will hold ~51.4% controlling majority of DIB (pending CBUAE/CMA approvals).",
       "9M26 (Nov-26): CET1 +110bps YTD to 13.4%, NPF/NPL cut to 2.4% (from 3.36%), NPAT AED 5.61bn.",
       "Q3/9M 2026 Results: 9M total income AED 18.58bn (+7% YoY), 9M NP AED 5.61bn (Q3 AED 1.87bn, -4%), Assets AED 427.0bn, CAR 16.5%.",
       "9M26 assets AED 427bn (+3% YTD), gross revenue AED 18.6bn (+7%), net operating rev AED 9.9bn, NPAT AED 5.608bn (PBT AED 6.6bn), CET1 up ~110bps YTD to 13.4%, CAR 16.5%, NPF/NPL compressed sharply to 2.4% (from 3.36% YE25)."
     ],
     "catalysts": [
+      {
+        "date": "2027-H1",
+        "event": "CBUAE / CMA Approval & Close of ENBD ~51.4% Controlling Stake + Emirates Islamic Integration",
+        "impact": "Positive \u2014 upgrades DIB institutional/sovereign-GRE backing under Dubai Inc.'s premier banking flagship."
+      },
       {
         "date": "Feb 2027",
         "event": "FY2026 Audited Results & NPL Ratio Update",
@@ -1483,7 +1510,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Dubai Islamic Bank."
       }
     ],
-    "last_updated": "2026-11-25",
+    "last_updated": "2026-12-30",
     "management_questions": [
       {
         "question": "Update on 3Q26 NPL ratio and coverage vs FY25 and international subsidiary ROE.",

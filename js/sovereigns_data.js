@@ -115088,9 +115088,9 @@ window.SOVEREIGNS = [
   "region": "Sub-Saharan Africa",
   "group": "Sub-Saharan Africa",
   "ceemea": true,
-  "asof": "04-Nov-26",
+  "asof": "30-Dec-26",
   "fx_regime": "float",
-  "commodity": "Mining exports drive the cyclical revenue overrun; the oil price is the main external risk (Brent above USD 110)",
+  "commodity": "Gold and mining exposure on the export side and imported oil and fuel; gold and Brent prices matter",
   "ratings": {
    "fitch": {
     "rating": "BB",
@@ -115098,71 +115098,73 @@ window.SOVEREIGNS = [
     "date": "05-Jun-26"
    },
    "sp": {
-    "rating": "BB (FC) / BB+ (LC)",
-    "outlook": "Positive",
-    "date": "29-May-26"
+    "rating": "BB+",
+    "outlook": "Stable",
+    "date": "27-Nov-26"
    },
    "moodys": {
     "rating": "Ba2",
     "outlook": "Positive",
-    "date": "May-26"
+    "date": "27-Nov-26"
    }
   },
   "imf": {
-   "programme": "None",
+   "programme": "None referenced (Article IV surveillance)",
    "size_usd_bn": null,
    "approved": null,
    "next_review": null,
    "risk_of_debt_distress": null,
-   "source": "IMF Article IV press release 26/039; adjudicated document (no IMF programme)",
-   "asof": "10-Feb-26"
+   "source": "IMF Article IV concluding statement",
+   "asof": "24-Nov-26"
   },
   "politics": {
    "next_election": null,
-   "note": "GNU (ANC, DA, IFP) in place since the May 2024 elections; the 2027 fiscal anchor legislation will test its cohesion. Agency reviews: Moody's and S&P 27-Nov-26, Fitch 11-Dec-26.",
-   "source": "Adjudicated document; Business Day, 27-Oct-26; BusinessTech, Oct-26",
-   "asof": "04-Nov-26"
+   "note": "ANC elects a new leader in Dec-27; DA is reconsidering its place in the Government of National Unity after exclusion from three Gauteng metro coalitions, with no decision found",
+   "source": "Business Day, 15-Dec-26; IOL, 29-Nov-26",
+   "asof": "15-Dec-26"
   },
   "ind": {
-   "cpi_latest_yoy_pct": 4.5,
+   "cpi_latest_yoy_pct": 5.4,
    "policy_rate_pct": 7.25,
-   "current_account_pct_gdp": -1.6,
-   "gross_reserves_usd_bn": 75.48,
+   "current_account_pct_gdp": 0.0,
+   "gross_reserves_usd_bn": 72.6,
    "import_cover_months": 5.8,
-   "fiscal_balance_pct_gdp": -3.9,
+   "fiscal_balance_pct_gdp": -3.5,
    "fdi_net_pct_gdp": -0.506,
-   "real_gdp_growth_pct": 1.2,
-   "gov_debt_pct_gdp": 78.2,
+   "real_gdp_growth_pct": 1.0,
+   "gov_debt_pct_gdp": 74.1,
    "nominal_gdp_usd_bn": 480.0,
-   "inflation_expectation_12m_pct": 4.35,
-   "interest_pct_revenue": 21.0,
+   "inflation_expectation_12m_pct": 4.3,
+   "interest_pct_revenue": 20.7,
    "current_account_4q_usd_bn": -0.83,
    "reserves_net_of_drains_usd_bn": 71.766,
-   "net_reserves_usd_bn": 72.8,
-   "primary_balance_pct_gdp": 1.7,
-   "ex_ante_real_rate_pct": 2.9,
+   "net_reserves_usd_bn": 69.9,
+   "primary_balance_pct_gdp": 1.6,
+   "external_debt_pct_gdp": 42.0,
+   "ex_ante_real_rate_pct": 2.95,
    "reer_z_10y": 0.62,
    "reer_latest": 111.19,
    "reserves_12m_pct": 0.8,
    "ctot_12m_pct": -0.3
   },
   "src": {
-   "cpi_latest_yoy_pct": "SAnews / press on the SARB statement 30-Sep-26",
-   "policy_rate_pct": "SARB repo rate, 25bp hike (Briefly) 24-Sep-26",
-   "current_account_pct_gdp": "SARB (approximate figure, as cited in the adjudicated document) 26-Oct-26",
-   "gross_reserves_usd_bn": "IMF 26-Oct-26 | gross incl. gold",
+   "cpi_latest_yoy_pct": "Stats SA CPI release 15-Dec-26",
+   "policy_rate_pct": "SARB MPC decision (EWN) 19-Nov-26",
+   "current_account_pct_gdp": "SARB (via EWN) 03-Dec-26",
+   "gross_reserves_usd_bn": "SARB Quarterly Bulletin, Dec-26 30-Nov-26 | gross incl. gold",
    "import_cover_months": "SARB (tied to the $63.5B headline reserve definition) 08-Oct-26",
-   "fiscal_balance_pct_gdp": "National Treasury MTBPS via IOL, EWN (press summaries) 21-Oct-26",
+   "fiscal_balance_pct_gdp": "National Treasury statement on GDP revisions 05-Nov-26",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "real_gdp_growth_pct": "National Treasury MTBPS via IOL (press summary) 21-Oct-26",
-   "gov_debt_pct_gdp": "National Treasury MTBPS via IOL, EWN (press summaries) 21-Oct-26 | MTBPS headline, press-reported; 78.4% in FY25/26 (peak per press), 76.6% in FY29/30",
+   "real_gdp_growth_pct": "IMF Article IV concluding statement 24-Nov-26",
+   "gov_debt_pct_gdp": "IMF Article IV concluding statement 24-Nov-26 | IMF consolidated government gross debt, calendar year",
    "nominal_gdp_usd_bn": "IMF WEO 08-Oct-26",
-   "inflation_expectation_12m_pct": "BER survey (as cited in the adjudicated document; not independently sourced) 16-Oct-26",
-   "interest_pct_revenue": "Times Live (debt service R420.6bn) 17-Oct-26",
+   "inflation_expectation_12m_pct": "BER survey (Reuters via MarketScreener) Dec-26",
+   "interest_pct_revenue": "Derived: debt-service cost / revised main budget revenue (MTBPS; SARB Quarterly Bulletin) 21-Oct-26",
    "current_account_4q_usd_bn": "IMF BOP 28-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 28-Dec-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
-   "net_reserves_usd_bn": "IMF 26-Oct-26 | gross incl. gold, net of one-year drains (ex-gold: 58.6)",
-   "primary_balance_pct_gdp": "National Treasury MTBPS via IOL, EWN (press summaries); a BofA preview gave 1.9 21-Oct-26",
+   "net_reserves_usd_bn": "SARB Quarterly Bulletin, Dec-26 30-Nov-26 | SARB international liquidity position",
+   "primary_balance_pct_gdp": "National Treasury statement on GDP revisions 05-Nov-26",
+   "external_debt_pct_gdp": "SARB Quarterly Bulletin, Dec-26 30-Jun-26 | total external debt ($206.7bn, of which $100.2bn in foreign currency)",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-11 vs trailing 120-month mean (BIS real broad EER))",
    "reer_latest": "derived from the inputs above ()",
@@ -115170,7 +115172,7 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived from the inputs above (commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights))"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 2.9,
+   "ex_ante_real_rate_pct": 2.95,
    "reer_z_10y": 0.62,
    "reer_z_10y_note": "latest 2026-11 vs trailing 120-month mean (BIS real broad EER)",
    "reer_latest": 111.19,
@@ -115183,34 +115185,40 @@ window.SOVEREIGNS = [
    "fiscal_balance_pct_gdp": {
     "FY25/26E": -4.5,
     "FY26/27F": -3.8,
-    "2026E": -3.9,
+    "2026E": -3.5,
     "2027F": -3.8,
     "2025": -4.5,
     "2028F": -3.1,
     "2029F": -2.5
    },
    "real_gdp_growth_pct": {
-    "2026E": 1.2,
+    "2026E": 1.0,
     "2026F": 1.2,
-    "2027F": 1.6
+    "2027F": 1.3
    },
    "nominal_gdp_usd_bn": {
     "2026E": 480.0
    },
    "primary_balance_pct_gdp": {
     "2025": 0.9,
-    "2026E": 1.7,
-    "2027F": 1.9,
+    "2026E": 1.1,
+    "2027F": 1.7,
     "2028F": 2.3
    },
    "gov_debt_pct_gdp": {
     "2028F": 76.5,
-    "2025": 78.4,
-    "2026E": 78.2,
-    "2029F": 76.6
+    "2025": 74.6,
+    "2026E": 74.1,
+    "2029F": 74.9,
+    "2027F": 74.0
    },
    "interest_pct_revenue": {
-    "2025": 21.0
+    "2025": 21.0,
+    "2026E": 20.7
+   },
+   "current_account_pct_gdp": {
+    "2026E": -0.7,
+    "2027F": -0.9
    }
   },
   "hist": {
@@ -118455,22 +118463,23 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Sep-26",
-   "policy_rate_pct": "Sep-26",
-   "current_account_pct_gdp": "last four quarters",
-   "gross_reserves_usd_bn": "Sep-26",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Nov-26",
+   "current_account_pct_gdp": "Q3-26",
+   "gross_reserves_usd_bn": "Nov-26",
    "import_cover_months": "Sep-26",
-   "fiscal_balance_pct_gdp": "FY26/27",
+   "fiscal_balance_pct_gdp": "FY26/27E (main budget, rebased GDP)",
    "fdi_net_pct_gdp": "2025",
    "real_gdp_growth_pct": "2026E",
-   "gov_debt_pct_gdp": "FY26/27",
+   "gov_debt_pct_gdp": "2026E",
    "nominal_gdp_usd_bn": "2026E",
-   "inflation_expectation_12m_pct": "12m ahead",
-   "interest_pct_revenue": "FY25/26",
+   "inflation_expectation_12m_pct": "2027 expectation",
+   "interest_pct_revenue": "FY26/27E",
    "current_account_4q_usd_bn": "2025-Q4 to 2026-Q3",
    "reserves_net_of_drains_usd_bn": "2026-10",
-   "net_reserves_usd_bn": "Sep-26",
-   "primary_balance_pct_gdp": "FY26/27",
+   "net_reserves_usd_bn": "Nov-26",
+   "primary_balance_pct_gdp": "FY26/27E (main budget, rebased GDP)",
+   "external_debt_pct_gdp": "Q2-26",
    "ex_ante_real_rate_pct": "derived",
    "reer_z_10y": "derived",
    "reer_latest": "derived",
@@ -118479,7 +118488,7 @@ window.SOVEREIGNS = [
   },
   "report": {
    "open_items": "11",
-   "updated": "04-Nov-26",
+   "updated": "30-Dec-26",
    "status": "Draft"
   }
  },

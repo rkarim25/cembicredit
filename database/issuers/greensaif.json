@@ -489,12 +489,28 @@
       "ebitda": 765.4,
       "fcf": 46.8,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.72,
+      "ebitda": 765.4,
+      "fcf": 46.8,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-15",
     "period": "FY 2026 Audited",
-    "source": "GreenSaif LSE Annual FS Cycle"
+    "source": "GreenSaif LSE Annual FS Cycle",
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Corporate FY Audit Cycle)"
   },
   "annotations": [
     {

@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Bazan_Group_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Bazan_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "USD",
     "provenance": "Built 28-Dec-26 from Bazan Ltd. EY-Reviewed Q3/9M 2026 Interim Financial Report (24-Nov-26) and EY-Audited FY2025 Consolidated FS & Presentations (USD m); quotes await [BBG].",
@@ -199,7 +199,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral / Constructive Crossover",
       "target_price": null,
@@ -225,6 +225,7 @@
       "ownership_and_parentage": "Listed on TASE (ORL); controlled by Israel Petrochemical Enterprises Ltd."
     },
     "recent_drivers": [
+      "9M26 results: rev $7,752m, EBITDA $964m, CFO $352m, FCF $208m (after $144m capex), pushing cash to $740m vs $1,383m gross debt (net debt $690m, 0.4x LTM).",
       "Q3 2026 Adjusted EBITDA hit $500m ($32.5/bbl refining margin) lifting 9M26 Adj. EBITDA to $971m and net profit to $609m.",
       "Issued Series Q 4.50% NIS debentures ($138m net) in Jun-26 and raised $130m 2032-34 bank loans; paid $155m YTD dividends."
     ],
@@ -241,6 +242,7 @@
       }
     ],
     "management_questions": [
+      "With Net Debt/EBITDA down to 0.4x and $1.13bn liquidity at Sep-26, what normalization assumptions underlie HaifaBay/Bazan refining crack margin guidance into FY27?",
       {
         "question": "What is the expected Q4-26 CCR turnaround capex and throughput impact, and how much of the remaining insurance claim is still unrecognised?",
         "relevance": "Bridges Q4 cash flow and full-year 2026 FCF.",
@@ -295,6 +297,35 @@
       "ebitda": 396.0,
       "fcf": 254.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 396.0,
+      "fcf": 254.0,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "Syndicated Bank Credit Facilities & $1,130.7m Liquidity Cushion ($740m Cash + $390.7m Unused Binding Facilities)",
+    "cash_and_liquid_assets_usd_m": 740.0,
+    "undrawn_committed_facilities": "$390.7m unused binding bank facilities at 30-Sep-26 (total available liquidity $1,130.7m vs >$75m covenant minimum).",
+    "notes": "Covenant headroom wide across all metrics at 30-Sep-26: Net Debt / Adj. EBITDA 0.4x (<5.0x limit), Equity/Assets 44.1% (>20%), DSCR 6.8x (>1.1x)."
+  },
+  "annotations": [
+    {
+      "issuer_id": "bazan",
+      "issuer_name": "Bazan Group (Oil Refineries Ltd.)",
+      "sector": "Energy",
+      "topic": "9M26 Deleveraging to 0.4x Net Leverage & $1.13bn Covenant Liquidity",
+      "source": "Bazan Group Q3/9M 2026 Report & Presentation (TASE)",
+      "note": "9M26 EBITDA $964m, FCF $208m, cash $740m + $390.7m unused binding facilities ($1,130.7m liquidity vs $75m covenant); net leverage 0.4x vs <5.0x ceiling."
     }
   ]
 }

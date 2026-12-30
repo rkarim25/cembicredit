@@ -449,11 +449,37 @@
       "ebitda": 4801.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "A- Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.0,
+      "ebitda": 4801.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-25",
     "period": "FY 2026 Audited",
-    "source": "PZU S.A. WSE Reporting Cycle"
-  }
+    "source": "PZU S.A. WSE Reporting Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "pzu",
+      "issuer_name": "PZU Group (Powszechny Zak\u0142ad Ubezpiecze\u0144 S.A.)",
+      "sector": "Financials",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "PZU Group 9M 2026 Consolidated Interim Report (WSE, Nov-26), read 06-Dec-26",
+      "note": "9M26 insurance revenue PLN 23.90bn (+3.3% YoY), PAT PLN 4,452m (-14.8% YoY on 30% bank tax & weather claims), Solvency II 241% (Group) / 250% (standalone)."
+    }
+  ]
 }

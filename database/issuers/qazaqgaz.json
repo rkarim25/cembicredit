@@ -1325,6 +1325,19 @@
       "ebitda": 43211.0,
       "fcf": -229597.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+      "price": 97.2,
+      "ytm": 5.95,
+      "spread_bp": 190,
+      "net_leverage": 0.0,
+      "ebitda": 43211.0,
+      "fcf": -229597.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [

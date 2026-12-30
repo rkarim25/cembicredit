@@ -435,11 +435,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-28",
     "period": "FY 2026 Audited",
-    "source": "Asakabank IFRS Annual Cycle"
-  }
+    "source": "Asakabank IFRS Annual Cycle",
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited Financial Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "asakabank",
+      "issuer_name": "JSC Asakabank",
+      "sector": "Banks",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "Asakabank 9M26 Results (Spot.uz) & CBU 01-Nov-26 Banking Statistics (UzDaily), read 06-Dec-26",
+      "note": "9M26 PAT jumped to UZS 229.4bn; CBU Nov-26 assets UZS 63.0trn (#5 in Uzbekistan), loans UZS 40.9trn, deposits UZS 21.5trn, equity UZS 9.68trn (post May-26 UZS 1.2trn injection), NPL 4.3%."
+    }
+  ]
 }

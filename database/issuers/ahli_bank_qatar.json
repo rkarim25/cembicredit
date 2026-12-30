@@ -435,11 +435,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "A2 Stable (Moody's Nov-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-01-27",
     "period": "FY 2026 Audited",
-    "source": "Ahli Bank Qatar QSE Cycle"
-  }
+    "source": "Ahli Bank Qatar QSE Cycle",
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Audited FY Bank Reporting Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "ahli_bank_qatar",
+      "issuer_name": "Ahli Bank Q.P.S.C.",
+      "sector": "Banks",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "Ahli Bank Q.P.S.C. 9M 2026 Interim Financial Results (QSE, Oct-26), read 07-Dec-26",
+      "note": "9M26 PAT QAR 677m (vs QAR 676m 9M25); priced $500m 6.125% 5Y senior RegS Eurobond due Nov-2031 (Moody's A2)."
+    }
+  ]
 }

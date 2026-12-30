@@ -1,5 +1,14 @@
 [
   {
+    "topic": "South Africa sovereign credit",
+    "slug": "south-africa-sovereign-credit",
+    "updated": "30-Dec-26",
+    "status": "Draft",
+    "open_items": 11,
+    "run": "2026-12-30_0502_south-africa-sovereign-credit",
+    "path": "reports/south-africa-sovereign-credit.md"
+  },
+  {
     "topic": "China and EM: growth, commodity demand and China as a creditor",
     "slug": "china-and-em-growth-commodity-demand-and-china-as-a-creditor",
     "updated": "29-Dec-26",
@@ -565,14 +574,5 @@
     "open_items": 12,
     "run": "2026-11-05_1000_turkey-sovereign-credit",
     "path": "reports/turkey-sovereign-credit.md"
-  },
-  {
-    "topic": "South Africa sovereign credit",
-    "slug": "south-africa-sovereign-credit",
-    "updated": "04-Nov-26",
-    "status": "Draft",
-    "open_items": 11,
-    "run": "2026-11-04_1000_south-africa-sovereign-credit",
-    "path": "reports/south-africa-sovereign-credit.md"
   }
 ]

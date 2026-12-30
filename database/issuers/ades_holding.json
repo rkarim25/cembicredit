@@ -449,11 +449,37 @@
       "ebitda": 3036.8,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.73,
+      "ebitda": 3036.8,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-04",
     "period": "FY 2026 Audited",
-    "source": "ADES Holding Tadawul Calendar"
-  }
+    "source": "ADES Holding Tadawul Calendar",
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Corporate FY Audit Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "ades_holding",
+      "issuer_name": "ADES Holding Company",
+      "sector": "Oil & Gas",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "ADES Holding Q3 & 9M 2026 Financial Results Release (Tadawul, Nov-26), read 07-Dec-26",
+      "note": "9M26 revenue SAR 6.77bn (+44% YoY), EBITDA SAR 3.20bn (+25.1% YoY, 46.8% margin), capex SAR 2,343.3m (SAR 540m maintenance + Saipem rigs), FCF SAR 1,218m, cash SAR 2,024m, net debt SAR 19,664.3m."
+    }
+  ]
 }

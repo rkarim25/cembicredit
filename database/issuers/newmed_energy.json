@@ -448,11 +448,37 @@
       "ebitda": null,
       "fcf": 463.3,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 463.3,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-23",
     "period": "FY 2026 Audited",
-    "source": "NewMed Energy TASE Cycle"
-  }
+    "source": "NewMed Energy TASE Cycle",
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (TASE Audited FY2026 Reporting Window)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "newmed_energy",
+      "issuer_name": "NewMed Energy LP",
+      "sector": "Energy",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "NewMed Energy LP 9M/3Q 2026 Interim Financial Statements (TASE, Nov-26), read 06-Dec-26",
+      "note": "9M26 sales rev $839.3m (Q3 record $382.2m), Q326 standalone EBITDA $260.6m, 9M26 PAT $279.9m (incl. Bulgaria dry-hole charge), CFO $372.2m; $80m Nov-26 distribution."
+    }
+  ]
 }

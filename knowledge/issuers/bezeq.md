@@ -4,7 +4,7 @@ _Page created 28-Dec-26 from `database/issuers/bezeq.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: ilAA / Aa2.il Stable (S&P Maalot / Midroog).
 

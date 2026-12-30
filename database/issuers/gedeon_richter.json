@@ -1,0 +1,271 @@
+{
+  "metadata": {
+    "id": "gedeon_richter",
+    "name": "Gedeon Richter Plc",
+    "ticker": "RICHTER",
+    "country": "Hungary",
+    "region": "CEE",
+    "sector": "Healthcare",
+    "type": "corp",
+    "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+    "tier": "BBB / IG-Quality Specialty Pharma",
+    "benchmark_bond": "Unencumbered Corporate Balance Sheet (HUF 1.2bn Bank Debt + HUF 19.1bn Leases vs HUF 316.5bn Cash)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Gedeon_Richter_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Gedeon_Richter_Credit_Model.xlsx",
+    "last_updated": "2026-12-30",
+    "model_type": "corporate",
+    "financials_currency": "HUF",
+    "provenance": "Built 30-Dec-26 from Gedeon Richter Plc Q4/FY2025 Earnings Report (27-Feb-26, FY24/25 consolidated IFRS) & Q3/9M 2026 Earnings Report (10-Nov-26) + WHC Strategy Update (Dec-26), HUF m.",
+    "fcf_2024a": 215651.0,
+    "net_leverage_2024a": -0.37,
+    "notion_id": "4461d0ad-68c6-81b4-8a4f-e7bff49f4bb0"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "Gedeon Richter Q4/FY 2025 Earnings Report Comparative (27-Feb-26, HUF m)",
+      "revenue": 857545.0,
+      "calculated_ebitda": 310678.0,
+      "reported_ebitda": 310678.0,
+      "ebitda": 310678.0,
+      "da": 49521.0,
+      "ebit": 261157.0,
+      "net_profit": 239524.0,
+      "cfo": 279369.0,
+      "operating_cash_flow": 279369.0,
+      "capex": 63718.0,
+      "cash_interest": 10888.0,
+      "tax_expense": 23565.0,
+      "change_in_working_capital": -22553.0,
+      "fcf": 215651.0,
+      "cash": 135627.0,
+      "gross_debt": 21743.0,
+      "total_debt": 21743.0,
+      "net_debt": -113884.0,
+      "net_leverage": -0.37,
+      "total_assets": 1602991.0,
+      "equity": 1307262.0,
+      "total_equity": 1307262.0,
+      "observations": {
+        "notes": "FY24 rev HUF 857.5bn (Vraylar royalty base HUF 236.6bn), EBIT HUF 261.2bn + D&A HUF 49.5bn = EBITDA HUF 310.7bn (36.2% margin), CFO HUF 279.4bn, Cash Capex HUF 63.7bn (PPE HUF 52.9bn + Intang HUF 10.8bn), net cash HUF 113.9bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "HUF",
+      "source": "Gedeon Richter Q3/9M 2026 Earnings Report FY25 Comparative BS/CF/P&L (10-Nov-26, HUF m)",
+      "revenue": 928962.0,
+      "calculated_ebitda": 353314.0,
+      "reported_ebitda": 353314.0,
+      "ebitda": 353314.0,
+      "da": 60463.0,
+      "ebit": 292851.0,
+      "net_profit": 232228.0,
+      "cfo": 276403.0,
+      "operating_cash_flow": 276403.0,
+      "capex": 66404.0,
+      "cash_interest": 9254.0,
+      "tax_expense": 35895.0,
+      "change_in_working_capital": -32199.0,
+      "fcf": 209999.0,
+      "cash": 211817.0,
+      "gross_debt": 21145.0,
+      "total_debt": 21145.0,
+      "net_debt": -190672.0,
+      "net_leverage": -0.54,
+      "total_assets": 1698220.0,
+      "equity": 1403384.0,
+      "total_equity": 1403384.0,
+      "observations": {
+        "notes": "FY25 rev HUF 929.0bn (+8.3% YoY; royalties HUF 259.7bn), EBIT HUF 292.9bn + D&A HUF 60.5bn = EBITDA HUF 353.3bn (38.0% margin). Net cash surged +67% to HUF 190.7bn (excl. HUF 44.0bn ST amortised financial assets)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "HUF",
+      "source": "Gedeon Richter Q3/9M 2026 Earnings Report (10-Nov-26, HUF m)",
+      "revenue": 695878.0,
+      "calculated_ebitda": 262125.0,
+      "reported_ebitda": 262125.0,
+      "ebitda": 262125.0,
+      "da": 45343.0,
+      "ebit": 216782.0,
+      "net_profit": 175147.0,
+      "cfo": 230527.0,
+      "operating_cash_flow": 230527.0,
+      "capex": 33309.0,
+      "cash_interest": 6135.0,
+      "tax_expense": 23579.0,
+      "change_in_working_capital": -9509.0,
+      "fcf": 197218.0,
+      "cash": 316450.0,
+      "gross_debt": 20225.0,
+      "total_debt": 20225.0,
+      "net_debt": -296225.0,
+      "net_leverage": null,
+      "total_assets": 1763212.0,
+      "equity": 1443680.0,
+      "total_equity": 1443680.0,
+      "observations": {
+        "notes": "9M26 CER pharma rev +11.7% (+2.6% reported to HUF 686.5bn / group HUF 695.9bn despite -9ppt HUF strength FX drag); Clean EBIT +25% CER to HUF 229.9bn. Record 9M26 Mgmt pre-M&A FCF of HUF 223.4bn (CFO + HUF 14.3bn int received - PPE Capex HUF 21.5bn; IFRS CFO less PPE+Intang capex = HUF 197.2bn). Net cash rose to HUF 296.2bn (~$800m+) even after HUF 120.0bn dividend payout!"
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "Bank Borrowings (Current & Non-Current)",
+      "instrument_type": "Bank Facilities",
+      "currency": "HUF",
+      "amount_outstanding_m": 1162.0,
+      "coupon": "Variable / Low",
+      "maturity_date": "2026-2030",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "IFRS 16 Lease Liabilities",
+      "instrument_type": "Lease Liabilities",
+      "currency": "HUF",
+      "amount_outstanding_m": 19063.0,
+      "coupon": "Implied",
+      "maturity_date": "2026-2034",
+      "seniority": "Lease Obligation"
+    },
+    {
+      "instrument": "Contingent Consideration / Acquisition Earn-Out Liabilities at FVTPL (Non-Debt)",
+      "instrument_type": "FVTPL Contingent Milestones",
+      "currency": "HUF",
+      "amount_outstanding_m": 66856.0,
+      "coupon": "Milestone-Linked",
+      "maturity_date": "Post-2026",
+      "seniority": "Contractual Earn-Out"
+    }
+  ],
+  "debt_maturities": {
+    "2026_st_borrowings": 202.0,
+    "2026_st_leases": 5363.0,
+    "2027_plus_lt_borrowings": 960.0,
+    "2027_plus_lt_leases": 13700.0,
+    "total_incl_leases_huf_m": 20225.0,
+    "source": "Gedeon Richter Q3/9M 2026 Condensed Consolidated BS (10-Nov-26, HUF m)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 102.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 102.0,
+    "implied_stress_ev_multiple": "Virtually Unlevered (HUF 296.2bn Net Cash / -0.8x Net Leverage)",
+    "restructuring_framework": "Hungary Act C / EU Insolvency",
+    "thesis": "Cash-rich CEE specialty pharma leader with >HUF 316bn cash against HUF 1.2bn bank debt (HUF 20.2bn incl. leases), generating >HUF 200bn annual FCF from high-margin Vraylar CNS royalties and global Women's Healthcare franchises."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Virtually debt-free: bank borrowings HUF 1.16bn + leases HUF 19.06bn vs HUF 316.45bn cash (net cash HUF 296.2bn at 30-Sep-26).",
+    "liquidity_covenant": "Cash covers gross debt + leases by >15x; earned HUF 8.1bn net interest income in 9M26.",
+    "headroom": "Unconstrained balance-sheet capacity for bolt-on WHC/biosimilar M&A or future EMTN debut."
+  },
+  "rcf_facility_liquidity": {
+    "facility": "Unencumbered Balance Sheet + Bank Working Capital & Hedging Lines",
+    "cash_and_liquid_assets_huf_m": 328722.0,
+    "notes": "HUF 316.5bn unrestricted cash + HUF 12.3bn short-term financial investments (FVOCI/amortised cost) fully self-fund dividends (HUF 120.0bn in 9M26), R&D (~10% sales), and biosimilar launches."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "2026 Pharma Revenues (CER)",
+      "guidance": "Upgraded at Q3-26 to >10% growth",
+      "actual_9m26": "+11.7% CER (+2.6% reported HUF 686.5bn)",
+      "status": "Ahead"
+    },
+    {
+      "metric": "2026 Pharma Clean EBIT (CER)",
+      "guidance": "Upgraded at Q3-26 to high-teens growth",
+      "actual_9m26": "+25.0% CER (HUF 229.9bn reported)",
+      "status": "Ahead"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-30",
+    "verdict": {
+      "stance": "Overweight / High-Grade Unlevered CEE Pharma",
+      "summary": "Gedeon Richter offers pristine investment-grade balance sheet quality: HUF 316.5bn cash against just HUF 1.2bn bank debt (HUF 20.2bn incl. IFRS 16 leases -> HUF 296.2bn net cash) at 30-Sep-26. Record 9M26 pre-M&A FCF of HUF 223.4bn (+12% YoY) allowed management to fund HUF 120.0bn dividends while upgrading FY26 CER revenue (>10%) and Clean EBIT (high-teens) guidance as Vraylar grew +18% CER and BIO broke even in Q3."
+    },
+    "positives": [
+      "Net cash HUF 296.2bn (~$800m+) at 30-Sep-26 with virtually zero financial debt (HUF 1.16bn) and positive net interest income (HUF 8.1bn in 9M26).",
+      "Double-upgraded 2026 CER guidance backed by Vraylar (+17% global AbbVie sales to $3.04bn in 9M26; HUF 188.7bn royalties), WHC (+11% CER; Ryeqo/Drovelis/FYLREVY NDA acceptance), and BIO break-even Clean EBIT in Q3-26.",
+      "Consistent >80% EBITDA-to-FCF conversion (9M26 IFRS FCF HUF 197.2bn / Mgmt FCF HUF 223.4bn)."
+    ],
+    "negatives": [
+      "High post-2029 patent cliff concentration on Vraylar/cariprazine royalties (~27% of pharma revenue, ~75% of EBIT) requiring successful R&D/WHC replacement ahead of 2030.",
+      "Structural FX translation headwind from strong HUF (-9ppt revenue drag, HUF 59.9bn 9M26 rev impact) and legacy Eastern European/CIS market exposure.",
+      "HUF 66.9bn off-debt FVTPL contingent consideration/milestone liabilities tied to WHC/biosimilar earn-outs."
+    ],
+    "background": "Budapest-headquartered international specialty pharmaceutical company leading in Women's Healthcare (global portfolio incl. Ryeqo, Drovelis, Evra, FYLREVY NDA), CNS (cariprazine / Vraylar / Reagila), Biotechnology biosimilars, and CEE General Medicines.",
+    "recent_drivers": [
+      "Dec-26 WHC Strategy Update & Q3/9M 2026 ER (10-Nov-26): Pharma rev HUF 686.5bn (+11.7% CER), Clean EBIT HUF 229.9bn (+25% CER), record pre-M&A FCF HUF 223.4bn.",
+      "U.S. FDA accepted NDA submission for FYLREVY (Estetrol E4 menopause therapy); tocilizumab biosimilar launched in Q3-26 driving BIO Q3 break-even.",
+      "Upgraded full-year 2026 guidance to >10% CER revenue and high-teens CER Clean EBIT growth."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Audited Preliminary Results & 2027 Vraylar Peak-Royalty Guidance (Estimated)",
+        "impact": "Positive \u2014 validates cash build past HUF 300bn net cash ahead of Vraylar LOE bridge."
+      },
+      {
+        "date": "2027-H2",
+        "event": "U.S. FDA PDUFA / Approval Decision for FYLREVY (Estetrol E4)",
+        "impact": "Positive \u2014 key post-2030 Women's Healthcare growth pillar."
+      }
+    ],
+    "management_questions": [
+      "With net cash reaching HUF 296.2bn (~$800m+), how will management balance bolt-on WHC/CNS M&A vs buybacks/dividends ahead of 2030 cariprazine LOE?",
+      "What peak net sales and margin accretion do management project for FYLREVY in the U.S. post-NDA acceptance?",
+      "Following BIO's Q3 Clean EBIT break-even on tocilizumab & teriparatide, when does Biotechnology turn sustainably free-cash-flow positive?"
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Late-Feb BSE Earnings Cycle; FY25 was 27-Feb-26)",
+    "ir_webcast_url": "https://www.gedeonrichter.com/en/investors/company-reports"
+  },
+  "annotations": [
+    {
+      "issuer_id": "gedeon_richter",
+      "issuer_name": "Gedeon Richter Plc",
+      "sector": "Healthcare",
+      "topic": "9M26 Record HUF 223.4bn FCF, Upgraded 2026 Guidance & HUF 296.2bn Net Cash",
+      "source": "Gedeon Richter Q3-26 ER (10-Nov-26)",
+      "note": "Group rev HUF 695.9bn, EBIT HUF 216.8bn, D&A HUF 45.3bn, Calc EBITDA HUF 262.1bn, CFO HUF 230.5bn, Cash HUF 316.5bn vs HUF 1.2bn bank debt + HUF 19.1bn leases."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-30",
+      "title": "Initial Issuer Build \u2014 Q4-25 & Q3-26 Primary Earnings Reports",
+      "source": "Gedeon Richter IR Reports (2025-2026)",
+      "status": "Active Baseline",
+      "summary": "Captured complete 2024A-9M26 P&L, Balance Sheet, Cash Flow, leases, and WHC/CNS/BIO strategic milestones."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.37,
+      "ebitda": 310678.0,
+      "fcf": 215651.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

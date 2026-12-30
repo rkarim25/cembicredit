@@ -16,10 +16,10 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-30",
     "model_type": "corp",
     "financials_currency": "UAH",
-    "provenance": "financials rebuilt 16-Dec-26 from Naftogaz FY2024-FY2025 Audited & Unaudited 9M 2026 Condensed Consolidated IFRS FS (UAH m); quotes await [BBG]",
+    "provenance": "Updated 30-Dec-26 from Naftogaz Unaudited 9M 2026 Condensed Consolidated Interim FS (incl. 31-Dec-25 BS comparative & Note 880000.15 borrowings, UAH m).",
     "fcf_2024a": null,
     "net_leverage_2024a": null
   },
@@ -44,24 +44,26 @@
       "period": "2025A",
       "is_audited": true,
       "currency": "UAH",
-      "source": "Naftogaz Group FY2025 Audited Consolidated FS & 9M 2026 Comparative BS/Note 880000.15 (UAH m)",
+      "source": "Naftogaz Unaudited 9M 2026 FS Comparative BS & Note 880000.15 (31-Dec-25, UAH m)",
       "revenue": 270910.0,
       "net_profit": 5830.0,
       "cash": 24856.0,
-      "gross_debt": 178041.0,
-      "net_debt": 153185.0,
+      "gross_debt": 182110.0,
+      "net_debt": 157254.0,
       "assets": 744675.0,
       "equity": 429442.0,
       "observations": {
-        "notes": "FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; YE25 bank & Eurobond debt UAH 178,041m (excl. UAH 4,069m leases), cash UAH 24,856m."
+        "notes": "FY25 rev UAH 270.91bn (+5.7% YoY), NI dropped to UAH 5.83bn after 229 Russian strikes on gas infrastructure; YE25 bank & Eurobond debt UAH 178,041m (excl. UAH 4,069m leases), cash UAH 24,856m. | YE25 BS/Note 880000.15: Cash UAH 24,856m vs Bank borrowings UAH 117,193m + Eurobonds UAH 60,848m + Leases UAH 4,069m = UAH 182,110m gross debt (Net Debt UAH 157,254m; Equity UAH 429,442m)."
       },
-      "total_assets": 744675.0
+      "total_assets": 744675.0,
+      "total_debt": 182110.0,
+      "total_equity": 429442.0
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "UAH",
-      "source": "Naftogaz Group Unaudited 9M 2026 Condensed Consolidated Interim IFRS FS (30-Sep-26, UAH m)",
+      "source": "Naftogaz Unaudited 9M 2026 Condensed Consolidated Interim FS (pp.3-6 & Note 880000.15, UAH m)",
       "revenue": 261988.0,
       "gross_profit": 46356.0,
       "ebit": 18649.0,
@@ -76,14 +78,17 @@
       "tax_expense": 7551.0,
       "fcf": 4806.0,
       "cash": 9998.0,
-      "gross_debt": 185585.0,
-      "net_debt": 175587.0,
+      "gross_debt": 190152.0,
+      "net_debt": 180154.0,
       "assets": 756429.0,
       "equity": 432548.0,
       "observations": {
-        "notes": "9M26 IFRS FS: rev UAH 261,988m (+36.3% YoY vs 9M25 UAH 192,170m), EBIT UAH 18,649m + D&A UAH 25,658m = Calc EBITDA UAH 44,307m (16.9% margin). OCF UAH 37,735m (vs -10,231m 9M25) covered capex UAH 32,929m (+UAH 4,806m OCF-Capex FCF). Debt UAH 185,585m (excl. UAH 4,567m leases) post Jul-26 Kondor Eurobond restructuring."
+        "notes": "9M26 CFO UAH 37,735m, Capex UAH 32,929m, FCF UAH 4,806m (Int paid UAH 11,448m, Tax paid UAH 7,551m); EBRD EUR 500m restructured to Jun-29 (+Canada guarantee) and Kondor Eurobonds extended to Jan-2032/Jan-2033 at 8.95% (+UAH 878m PIK). Incl. UAH 4,567m leases, gross debt UAH 190,152m vs UAH 9,998m cash (net debt UAH 180,154m)."
       },
-      "total_assets": 756429.0
+      "total_assets": 756429.0,
+      "operating_cash_flow": 37735.0,
+      "total_debt": 190152.0,
+      "total_equity": 432548.0
     }
   ],
   "capital_structure_tranches": [
@@ -132,7 +137,7 @@
     "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes",
       "target_price": null,
@@ -157,6 +162,7 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
+      "9M26 Note 880000.15 debt overhaul verified: EBRD EUR 500m (UAH 24.5bn) extended to 5-Jun-29 with Canada guarantee; Kondor Eurobonds (UAH 63.7bn) extended to Jan-2032/Jan-2033 at 8.95%; EBRD SCRF provided UAH 4.36bn gas grant alongside CFO UAH 37.7bn / FCF UAH 4.8bn.",
       "Swiss CHF 50m Winter Gas Guarantee Finalized (22\u201323 Dec-26): Switzerland's Federal Council finalized a multi-use CHF 50m guarantee via SERV supporting gas procurement from Swiss traders (Axpo Solutions AG), alongside INGO board liability cover.",
       "Sustained December Facility Strikes: 8 attacks in 5 days (18\u201320 Dec) across Kharkiv/Sumy/Ukrnafta facilities (>400 attacks cumulative in 2026).",
       "22-Dec-26 Board Liability Cover & CHF 50m Swiss Winter Gas Guarantee: Finalized management/board liability insurance contract with INGO, while Switzerland extended an up to CHF 50m multi-use guarantee backing winter gas imports (facilitating Axpo Solutions / Naftogaz deliveries) following mid-Dec Kharkiv/Sumy production strikes.",
@@ -221,6 +227,14 @@
     }
   ],
   "annotations": [
+    {
+      "issuer_id": "naftogaz",
+      "issuer_name": "Naftogaz of Ukraine",
+      "sector": "Energy",
+      "topic": "9M26 CFO UAH 37.7bn, FCF +UAH 4.8bn & Eurobond/EBRD Maturity Extensions",
+      "source": "Naftogaz 9M 2026 FS (pp.3-6, Note 880000.15)",
+      "note": "CFO UAH 37,735m - Capex UAH 32,929m = FCF UAH 4,806m (Int paid 11,448m, Tax paid 7,551m); gross debt UAH 190,152m vs UAH 9,998m cash; Eurobonds extended to 2032/2033 at 8.95%."
+    },
     {
       "issuer_id": "naftogaz",
       "sector": "Energy",
@@ -628,6 +642,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "Restructured (Jul-26) / CCC",
       "price": null,
       "ytm": null,

@@ -423,11 +423,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "AA(ZA) Stable (GCR Ratings)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-02-26",
     "period": "H1 FY27 Interim",
-    "source": "Northam Platinum JSE SENS Cycle"
-  }
+    "source": "Northam Platinum JSE SENS Cycle",
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "H1 FY2027",
+    "confirmation_status": "Estimated (Jun-YE JSE Interim Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "northam",
+      "issuer_name": "Northam Platinum Holdings Limited",
+      "sector": "Metals & Mining",
+      "topic": "FY26 Primary Credit Baseline",
+      "source": "Northam Platinum FY2026 Audited Annual Financial Statements (YE 30-Jun-26, JSE / northam.co.za), read 12-Dec-26",
+      "note": "FY26 (YE 30-Jun-26) revenue surged +64.1% to ZAR 53,998.6m, EBITDA surged +239.1% to ZAR 16,674.0m (30.9% margin), PAT ZAR 13,883.1m; shifted to ZAR 2,702.9m net cash (cash ZAR 13,669.4m vs gross debt ZAR 10,966.5m)."
+    }
+  ]
 }

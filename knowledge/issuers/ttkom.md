@@ -4,14 +4,14 @@ _Page created 08-Oct-26 from `database/issuers/ttkom.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 29-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
-- TTKOM 6.875% 2025: price 99.8, YTM 7.15%, spread 310bp (as of 2026-12-29).
+- TTKOM 6.875% 2025: price 99.8, YTM 7.15%, spread 310bp (as of 2026-12-30).
 - Rating as recorded: BB / BB-.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
-| 2025A | 242200.0 | 99400.0 |  |  |  |  |
+| 2025A | 242200.0 | 99400.0 |  | 72138.7 |  |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=ttkom) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/ttkom.json)

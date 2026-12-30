@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Interpipe_Holdings_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Interpipe_Holdings_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "USD",
     "provenance": "Built 28-Dec-26 from Interpipe Holdings PLC Audited FY2024 FS, Reviewed H1 2025 Interim IFRS FS, and May-26 S&P/Fitch Eurobond Redemption Disclosures (USD m); quotes await [BBG].",
@@ -122,7 +122,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral (Debt-Free Offshore / Sovereign-Capped)",
       "target_price": null,
@@ -146,10 +146,16 @@
       "ownership_and_parentage": "Interpipe Holdings PLC (Cyprus), controlled by Victor Pinchuk family trusts."
     },
     "recent_drivers": [
+      "2026 balance-sheet milestone: extinguished May-26 Eurobonds cleanly in cash, transitioning to unlevered offshore structure backed by ~$90m local working-capital lines.",
       "13-May-26 paid off final $111m of 8.375% 2026 Eurobonds from cash reserves; S&P upgraded to CCC+.",
       "FY25 shipments totaled 470kt pipes and 89kt railway products amid H2-25 EAF downtime."
     ],
     "catalysts": [
+      {
+        "date": "2027-Q1",
+        "event": "Audited FY2025 / H1-26 Primary Financial Statements & NBU Cross-Border FX Regime Review",
+        "impact": "Watch \u2014 clarifies EAF/Dnipro grid uptime and working-capital headroom."
+      },
       {
         "date": "Q1/Q2-2027",
         "event": "Publication of Audited FY25/FY26 IFRS FS & EU/US Trade Quota Renewals",
@@ -161,7 +167,9 @@
         "question": "What share of FY26 cash balances sits offshore vs onshore Ukraine and how much of the $90m bank facility has been signed?",
         "relevance": "Assesses liquidity buffer against winter grid strikes.",
         "conviction_trigger": "Committed undrawn lines >$75m and positive H2-26 FOCF."
-      }
+      },
+      "Following May-26 Eurobond payoff, what cash balance sits offshore outside Ukraine NBU capital controls vs onshore working capital?",
+      "How much of Dnipro/Nikopol EAF & pipe mill production ran on imported/captive electricity during late-2026 Russian grid strikes?"
     ]
   },
   "next_earnings_release": {
@@ -206,6 +214,35 @@
       "ebitda": 284.0,
       "fcf": 113.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 284.0,
+      "fcf": 113.0,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "~$90m Local Ukrainian Bank Liquidity Lines + $263.2m Offshore/Operating Cash Balance (Pre-May-26 Redemption)",
+    "cash_and_liquid_assets_usd_m": 263.2,
+    "undrawn_committed_facilities": "~$90m local bank liquidity lines arranged to buffer working capital post-May-26 Eurobond extinguishment.",
+    "notes": "Achieved zero net debt after redeeming 8.375% May-26 Eurobonds; binding credit constraint is NBU wartime FX capital-control repatriation rather than operational insolvency."
+  },
+  "annotations": [
+    {
+      "issuer_id": "interpipe",
+      "issuer_name": "Interpipe Holdings PLC",
+      "sector": "Metals & Mining",
+      "topic": "Zero Net Debt Post-May-26 Eurobond Payoff & ~$90m Local Lines",
+      "source": "Interpipe H1-25 IFRS & 2026 Redemption Disclosures",
+      "note": "H1-25 rev $572.3m, EBITDA $160.9m, FCF $86.7m, cash $263.2m vs $250.4m debt (-$12.8m net cash) prior to full May-26 Eurobond redemption."
     }
   ]
 }

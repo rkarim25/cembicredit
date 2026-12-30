@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Barwa_Real_Estate_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Barwa_Real_Estate_Credit_Model.xlsx",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "QAR",
     "provenance": "Built 29-Dec-26 from Barwa Annual Report 2025 (EY-audited IFRS) & EY-Reviewed 9M 2026 Interim FS (26-Oct-26) + Q3-26 Presentation (QAR m); quotes await [BBG].",
@@ -166,7 +166,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Neutral / High-Asset-Cover GCC Landlord",
       "target_price": null,
@@ -190,6 +190,7 @@
       "ownership_and_parentage": "Listed on Qatar Exchange (BRES); 45% owned by Qatari Diar Real Estate Investment Co. (Qatar Investment Authority)."
     },
     "recent_drivers": [
+      "9M26 interim FS (30-Sep-26): rev QAR 1,567.0m, EBITDA QAR 926.0m (59.1% margin), CFO QAR 831.6m vs Capex QAR 59.7m (FCF QAR 771.9m), compressing net debt to QAR 11,672.8m.",
       "9M26 operating revenue grew 13.6% YoY to QAR 1,567m with cash EBITDA up 20% YoY to QAR 974m and FCF at QAR 772m.",
       "Net debt stabilized at QAR 11.67bn (QAR 3.15bn total liquidity) while Barwa Hills (Feb-27) & Madinatna School (Jul-27) approach completion."
     ],
@@ -206,6 +207,7 @@
       }
     ],
     "management_questions": [
+      "Following QAR 772m 9M26 FCF generation, how does management plan to allocate surplus cash between early murabaha/ijara paydowns and domestic Qatar development JV commitments?",
       {
         "question": "What portion of the USD 896m and KWD 77m Islamic facilities matures in 2027, and will Barwa refinance via syndicated bank lines or debut USD Sukuk?",
         "relevance": "Shapes 2027 debt service and hard-currency liquidity.",
@@ -247,6 +249,35 @@
       "ebitda": 1101.2,
       "fcf": 3561.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1101.2,
+      "fcf": 3561.0,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "Qatari Diar-Linked Islamic Financing Lines & QAR 3.15bn Total Liquidity (Cash QAR 1.46bn + Undrawn Lines)",
+    "cash_and_liquid_assets_qar_m": 1461.8,
+    "undrawn_committed_facilities": "QAR 1.69bn unutilised Islamic revolving/term liquidity lines alongside QAR 1.46bn cash & bank balances (total QAR 3.15bn at 30-Sep-26).",
+    "notes": "Full compliance across Jun/Dec semi-annual Islamic finance covenants (Net Debt/Equity 51%, Net LTV ~36.5%) with low-cost rollover access."
+  },
+  "annotations": [
+    {
+      "issuer_id": "barwa",
+      "issuer_name": "Barwa Real Estate Company Q.P.S.C.",
+      "sector": "Real Estate",
+      "topic": "9M26 High-Margin Cash Conversion (QAR 771.9m FCF) & QAR 3.15bn Liquidity",
+      "source": "Barwa Real Estate 9M26 Interim FS (QSE)",
+      "note": "9M26 CFO QAR 831.6m - Capex QAR 59.7m = FCF QAR 771.9m (59% EBITDA margin); QAR 3.15bn total liquidity vs QAR 13.13bn gross Islamic debt (Net LTV ~36.5%)."
     }
   ]
 }

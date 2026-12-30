@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Beyon_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Beyon_Credit_Model.xlsx",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "BHD",
     "provenance": "Built 29-Dec-26 from Beyon B.S.C. KPMG-Audited FY2024 & FY2025 Consolidated FS and Reviewed 9M 2026 Condensed Consolidated FS (03-Nov-26, BHD m); quotes await [BBG].",
@@ -177,7 +177,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Constructive / Defensive GCC Telecom Carry",
       "target_price": null,
@@ -201,6 +201,7 @@
       "ownership_and_parentage": "Listed on Bahrain Bourse (BEYON); majority-owned by Bahrain Mumtalakat Holding Company and SICO/GOSI."
     },
     "recent_drivers": [
+      "9M26 interim FS (30-Sep-26): rev BHD 372.8m, EBITDA BHD 139.3m, CFO BHD 111.3m, FCF BHD 49.8m (post-BHD 61.5m capex), keeping net debt conservative at BHD 271.8m (~1.4x incl. leases).",
       "9M26 revenue grew 1.8% YoY to BD 372.8m with BD 139.3m EBITDA and BD 49.7m FCF (capex BD 61.5m vs BD 101.2m 9M25).",
       "Executed loan restructuring in 9M26 extending BD 31.2m facility out of current maturities; BD 26.7m ST debt well covered by BD 127.1m cash."
     ],
@@ -217,6 +218,7 @@
       }
     ],
     "management_questions": [
+      "Following 9M26 debt maturity extensions pushing BHD 31.2m out of short-term buckets, what is the target leverage ceiling for digital/international M&A (Beyon Solutions/Digital)?",
       {
         "question": "Does Beyon plan to access international USD Sukuk/Eurobond markets ahead of the 2029 BD 169.7m bullet loan maturity?",
         "relevance": "Determines potential CEMBI index inclusion and fixed/floating mix.",
@@ -258,6 +260,34 @@
       "ebitda": 183.4,
       "fcf": 32.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 183.4,
+      "fcf": 32.0,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "Restructured Corporate Bank Term & Revolving Lines + BHD 199.7m Cash & Liquid Investments (30-Sep-26)",
+    "cash_and_liquid_assets_bhd_m": 199.7,
+    "notes": "BHD 127.1m cash & bank balances + BHD 72.6m liquid treasury investments cover BHD 26.7m current debt >7x; 9M26 restructuring extended BHD 31.2m loans out of current liabilities."
+  },
+  "annotations": [
+    {
+      "issuer_id": "beyon",
+      "issuer_name": "Beyon B.S.C. (Batelco)",
+      "sector": "TMT",
+      "topic": "9M26 FCF BHD 49.8m, BHD 199.7m Liquidity & Maturity Extension",
+      "source": "Beyon B.S.C. 9M 2026 Condensed Interim FS (Bahrain Bourse)",
+      "note": "9M26 CFO BHD 111.3m, capex BHD 61.5m, FCF BHD 49.8m; BHD 127.1m cash + BHD 72.6m investments vs BHD 26.7m ST debt after BHD 31.2m loan extension."
     }
   ]
 }

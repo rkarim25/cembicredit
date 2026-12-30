@@ -447,11 +447,37 @@
       "ebitda": 1443.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.83,
+      "ebitda": 1443.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-02-18",
     "period": "FY 2026 Audited",
-    "source": "First Quantum TSX/IR Calendar"
-  }
+    "source": "First Quantum TSX/IR Calendar",
+    "scheduled_date": "2027-03-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited FY2026 Results Window)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "first_quantum",
+      "issuer_name": "First Quantum Minerals Ltd.",
+      "sector": "Metals & Mining",
+      "topic": "Q326 Primary Credit Baseline",
+      "source": "First Quantum Minerals Q3 2026 Financial Results Release (Oct/Nov-26), read 07-Dec-26",
+      "note": "Q326 standalone revenue surged to $2,086m and EBITDA to $844m (vs $400m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; net debt ~$5.3bn."
+    }
+  ]
 }

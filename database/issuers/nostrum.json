@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Nostrum_Oil_and_Gas_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Nostrum_Oil_and_Gas_Credit_Model.xlsx",
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "model_type": "corporate",
     "financials_currency": "USD",
     "provenance": "Built 28-Dec-26 from Nostrum Oil & Gas PLC RPGCC-Audited FY2025 Annual Report (28-Apr-26) & LSE RNS H1/9M 2026 Updates (06-Nov-26, USD m); quotes await [BBG].",
@@ -146,7 +146,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-28",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Distressed Hold / Wind-Down Residual",
       "target_price": null,
@@ -168,10 +168,16 @@
       "ownership_and_parentage": "LSE-listed (NOG); post-2023 restructuring major equity/note holders led by ICU Holdings and bondholder funds."
     },
     "recent_drivers": [
+      "Oct-26 asset disposal placed issuer into formal wind-down / non-going-concern accounting with zero ongoing upstream operating cash flow to service residual ~$606m net debt stack.",
       "Oct-26 closed Zhaikmunai LLP sale; redeemed $240m SSN at par and tendered $417.5m SUNs for $170m.",
       "06-Nov-26 9M26 RNS reported $115m 9M revenue and >$26m FCF prior to disposal close."
     ],
     "catalysts": [
+      {
+        "date": "2027-Q1",
+        "event": "HoldCo Cash Distribution Waterfall & Scheme / Liquidation Allocation Update",
+        "impact": "Watch \u2014 determines final cents-on-dollar cash sweep vs legal/escrow holdbacks."
+      },
       {
         "date": "H1-2027",
         "event": "Holdco wind-down cash distribution / final SUN stub settlement",
@@ -183,7 +189,9 @@
         "question": "What is the exact unrestricted cash balance at HoldCo post-Oct-26 SSN/SUN settlements and expected wind-down cost reserve?",
         "relevance": "Sets exact recovery ceiling for the ~$100m SUN stub.",
         "conviction_trigger": "Net cash >$50m post-reserves implies >50c stub recovery."
-      }
+      },
+      "What net unrestricted cash remains at HoldCo after Kazakhstan transfer taxes, abandonment escrows, and adviser/wind-down costs?",
+      "What is the record/payment schedule for final senior note cash distributions under the non-going-concern wind-down plan?"
     ]
   },
   "next_earnings_release": {
@@ -228,6 +236,34 @@
       "ebitda": 48.9,
       "fcf": 0.5,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 48.9,
+      "fcf": 0.5,
+      "guidance_status": "On Track"
+    }
+  ],
+  "rcf_facility_liquidity": {
+    "facility": "None (Non-Going-Concern Wind-Down; $154.4m H126 Cash Balance Net of Escrows/Decommissioning)",
+    "cash_and_liquid_assets_usd_m": 154.4,
+    "notes": "No external RCF following Oct-26 Kazakhstan Chinarevskoye asset disposal; 9M26 accounts prepared on non-going-concern liquidation basis."
+  },
+  "annotations": [
+    {
+      "issuer_id": "nostrum",
+      "issuer_name": "Nostrum Oil & Gas PLC",
+      "sector": "Energy",
+      "topic": "Post-Oct-26 Kazakhstan Asset Sale: Non-Going-Concern Liquidation Recovery",
+      "source": "Nostrum H1/9M 2026 Filings & RNS Disposal Disclosures",
+      "note": "Oct-26 sale leaves H126 cash $154.4m vs $606.1m net debt under non-going-concern liquidation basis; recovery driven purely by residual net cash distribution."
     }
   ]
 }

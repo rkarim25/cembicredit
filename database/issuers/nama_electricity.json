@@ -183,7 +183,10 @@
   "next_earnings_release": {
     "expected_date": "2027-03-31",
     "period": "FY 2026 Audited",
-    "source": "NEDC / MSX Annual Reporting Cycle"
+    "source": "NEDC / MSX Annual Reporting Cycle",
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Corporate FY Audit Cycle)"
   },
   "management_questions": [
     "1. With the $500m 5.20% Nov-27 Ijara Sukuk entering the 12-month window in late 2026 and current liabilities exceeding current assets by OMR 175m at YE25, when does NEDC plan its refinancing Sukuk?",
@@ -447,6 +450,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 5.32,
+      "ebitda": 193.951,
+      "fcf": -14.592,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
       "price": null,
       "ytm": null,

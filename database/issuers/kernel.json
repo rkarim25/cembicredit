@@ -422,11 +422,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CCC- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-02-26",
     "period": "H1 FY27 Interim",
-    "source": "Kernel Holding WSE Reporting Cycle"
-  }
+    "source": "Kernel Holding WSE Reporting Cycle",
+    "scheduled_date": "2027-02-27",
+    "period_reporting": "H1 FY2027",
+    "confirmation_status": "Estimated (Jun-YE WSE Semi-Annual Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "kernel",
+      "issuer_name": "Kernel Holding S.A.",
+      "sector": "Consumer & Agro",
+      "topic": "FY26 Primary Credit Baseline",
+      "source": "Kernel Holding S.A. FY2026 Audited Annual Report (YE 30-Jun-26, kernel.ua), read 12-Dec-26",
+      "note": "FY26 (YE 30-Jun-26) revenue $4,404m (+7% YoY), EBITDA $558m (+20% YoY, 12.7% margin), capex $139m (+ $338m Enselco acquisition), cash $357m, gross debt $1,093m (+44% YoY), net debt $736m (1.32x)."
+    }
+  ]
 }

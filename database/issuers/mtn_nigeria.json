@@ -1,0 +1,279 @@
+{
+  "metadata": {
+    "id": "mtn_nigeria",
+    "name": "MTN Nigeria Communications Plc",
+    "ticker": "MTNN",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "TMT",
+    "type": "corp",
+    "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+    "tier": "Single-B / High-Growth EM TMT",
+    "benchmark_bond": "MTNN Series I-III N305bn Senior Domestic Bonds (12.75%-14.50%, 2028-2032)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "MTN_Nigeria_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MTN_Nigeria_Credit_Model.xlsx",
+    "last_updated": "2026-12-30",
+    "model_type": "corporate",
+    "financials_currency": "NGN",
+    "provenance": "Built 30-Dec-26 from MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26) & Unaudited Q3/9M 2026 Interim FS and Earnings Release (29-Oct-26), NGX, NGN m.",
+    "fcf_2024a": 389848.0,
+    "net_leverage_2024a": 2.29,
+    "notion_id": "4461d0ad-68c6-81a1-89a0-fde3eb2f743d"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "MTN Nigeria FY2025 Audited Consolidated FS Comparative (KPMG, 25-Feb-26, NGN m)",
+      "revenue": 3358461.0,
+      "calculated_ebitda": 1313399.0,
+      "reported_ebitda": 1313399.0,
+      "ebitda": 1313399.0,
+      "da": 535155.0,
+      "ebit": 778244.0,
+      "net_profit": -400435.0,
+      "cfo": 868901.0,
+      "operating_cash_flow": 868901.0,
+      "capex": 479053.0,
+      "cash_interest": 443253.0,
+      "tax_expense": 126620.0,
+      "fcf": 389848.0,
+      "cash": 253377.0,
+      "gross_debt": 3256339.0,
+      "total_debt": 3256339.0,
+      "net_debt": 3002962.0,
+      "net_leverage": 2.29,
+      "total_assets": 4196991.0,
+      "equity": -458007.0,
+      "total_equity": -458007.0,
+      "observations": {
+        "notes": "FY24 net loss N400.4bn & negative equity -N458.0bn driven by N925.4bn FX loss on naira float. Debt split: N972.9bn borrowings + N2,283.4bn IFRS 16 tower leases (ex-lease net debt N719.5bn / 0.55x). Cash capex includes PPE N339.9bn + Intangibles N87.3bn + ROU prepayments N51.9bn."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26, NGN m)",
+      "revenue": 5202957.0,
+      "calculated_ebitda": 2743765.0,
+      "reported_ebitda": 2743765.0,
+      "ebitda": 2743765.0,
+      "da": 664254.0,
+      "ebit": 2079511.0,
+      "net_profit": 1112846.0,
+      "cfo": 2211923.0,
+      "operating_cash_flow": 2211923.0,
+      "capex": 1071524.0,
+      "cash_interest": 538038.0,
+      "tax_expense": 21546.0,
+      "fcf": 1140399.0,
+      "cash": 632501.0,
+      "gross_debt": 2913898.0,
+      "total_debt": 2913898.0,
+      "net_debt": 2281397.0,
+      "net_leverage": 0.83,
+      "total_assets": 5403489.0,
+      "equity": 548712.0,
+      "total_equity": 548712.0,
+      "observations": {
+        "notes": "50% telecom tariff adjustment + naira stabilization lifted EBITDA +108.9% YoY to N2,743.8bn (52.7% margin, Note 51.4), restoring equity to +N548.7bn & swinging ex-lease balance sheet to N104.8bn net cash (borrowings N527.7bn vs cash N632.5bn + N162.3bn current inv). Incl. N2,386.2bn leases, net leverage 0.83x."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "MTN Nigeria Q3/9M 2026 Unaudited Condensed FS & Earnings Release (29-Oct-26, NGN m)",
+      "revenue": 4613323.0,
+      "calculated_ebitda": 2624454.0,
+      "reported_ebitda": 2624454.0,
+      "ebitda": 2624454.0,
+      "da": 631949.0,
+      "ebit": 1992505.0,
+      "net_profit": 1165174.0,
+      "cfo": 2309663.0,
+      "operating_cash_flow": 2309663.0,
+      "capex": 1106085.0,
+      "cash_interest": 328655.0,
+      "tax_expense": 295364.0,
+      "fcf": 1203578.0,
+      "cash": 380992.0,
+      "gross_debt": 2792997.0,
+      "total_debt": 2792997.0,
+      "net_debt": 2412005.0,
+      "net_leverage": null,
+      "total_assets": 5974110.0,
+      "equity": 843907.0,
+      "total_equity": 843907.0,
+      "observations": {
+        "notes": "9M26 rev +23.6% YoY to N4,613.3bn; EBITDA N2,624.5bn (56.9% margin; Q3 58.7%); NI N1,165.2bn aided by N80.1bn FX gain as NGN firmed to 1,329/USD. Mgmt reported FCF N1,169.7bn (+57.5% YoY; capex ex-leases N864.8bn, 18.7% intensity). Paid N860.8bn FY25/26 dividends yet held N47.7bn ex-lease net cash (N381.0bn cash + N330.7bn curr inv vs N333.3bn fixed-rate 100%-NGN borrowings + N2,459.7bn leases)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "MTNN Series I-III Senior Unsecured Domestic Bonds (N110bn 13.0% 2028 / N90bn 12.75% 2031 / N105bn 14.5% Sep-32)",
+      "instrument_type": "Senior Unsecured Domestic Bonds",
+      "currency": "NGN",
+      "amount_issued_m": 305000.0,
+      "amount_outstanding_m": 259500.0,
+      "coupon": "12.75%-14.50% NGN Fixed",
+      "maturity_date": "2028-2032",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "Bank Term Facilities & BOI/Stanbic/Access (100% NGN Fixed-Rate post-Q3-26 FX paydown)",
+      "instrument_type": "Bank Term Loans",
+      "currency": "NGN",
+      "amount_outstanding_m": 73823.0,
+      "coupon": "NGN Fixed",
+      "maturity_date": "2026-2030",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "IFRS 16 Tower & Fibre Lease Liabilities (IHS / ATC)",
+      "instrument_type": "Lease Liabilities",
+      "currency": "NGN",
+      "amount_outstanding_m": 2459674.0,
+      "coupon": "Indexed / NGN+USD component",
+      "maturity_date": "2026-2034",
+      "seniority": "Operating Lease Obligation"
+    }
+  ],
+  "debt_maturities": {
+    "2026_st_borrowings": 72470.0,
+    "2026_st_leases": 350667.0,
+    "2027_plus_lt_borrowings": 260853.0,
+    "2027_plus_lt_leases": 2109007.0,
+    "total_borrowings_ngn_m": 333323.0,
+    "total_incl_leases_ngn_m": 2792997.0,
+    "source": "MTN Nigeria Unaudited Q3/9M 2026 Condensed FS BS Notes 28-29 (NGN m)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 85.0,
+    "base_case_px": 101.0,
+    "recovery_floor_pct": 85.0,
+    "recovery_base_pct": 101.0,
+    "implied_stress_ev_multiple": "IG Domestic / Par Coverage (0.0x Ex-Lease Net Leverage)",
+    "restructuring_framework": "Nigeria CAMA 2020 / SEC Bond Trust Deed",
+    "thesis": "Cash-generative market-leading Nigerian telco (~52% mobile share) with 0.0x ex-lease net debt (N47.7bn net cash at Sep-26), 100% NGN fixed-rate debt eliminating FX balance-sheet mismatches, and >56% EBITDA margins after NCC tariff restoration."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "CBN / SEC domestic bond trust deed covenants; ex-lease Net Debt / EBITDA < 0.0x (N47.7bn net cash at 30-Sep-26; 0.67x incl. IFRS 16 leases on LTM basis).",
+    "liquidity_covenant": "N381.0bn unrestricted cash + N330.7bn current treasury investments + N31.4bn restricted cash vs N72.5bn short-term borrowings.",
+    "headroom": "Ample headroom; eliminated USD LC/bank debt overhang completely by Q3-26, transitioning to net interest income position."
+  },
+  "rcf_facility_liquidity": {
+    "facility": "Undrawn Committed Bank & Overdraft Facilities (Note 35.1 FY25 AFS)",
+    "undrawn_committed_facilities": "NGN 195.0bn undrawn committed facilities at YE25 alongside N711.7bn unrestricted cash & current treasury investments (9M26).",
+    "cash_and_liquid_investments_ngn_m": 711741.0,
+    "maturity": "Revolving annual/multi-year Nigerian Tier-1 bank lines",
+    "notes": "Post-2025 balance-sheet repair and elimination of USD LC/bank facilities, all remaining N333.3bn gross borrowings at Sep-26 are 100% NGN fixed-rate; MoMo PSB structural separation advancing."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Capex Intensity (ex-leases)",
+      "guidance": "Mid-to-high teens % (~18-20%)",
+      "actual_9m26": "18.7% (N864.8bn)",
+      "status": "On Track"
+    },
+    {
+      "metric": "EBITDA Margin",
+      "guidance": ">=53-55% medium-term",
+      "actual_9m26": "56.9% (Q3 58.7%)",
+      "status": "Ahead"
+    },
+    {
+      "metric": "Debt Mix & Balance Sheet",
+      "guidance": "Maintain net cash ex-leases; 100% NGN debt",
+      "actual_9m26": "N47.7bn net cash; 100% NGN fixed",
+      "status": "Achieved"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-30",
+    "verdict": {
+      "stance": "Overweight / Core African TMT Compounder",
+      "summary": "MTN Nigeria completed a textbook post-devaluation turnaround: 2025 tariff hikes (+50%), tower contract renegotiations, and naira appreciation (to N1,329/USD by Sep-26) expanded EBITDA margin to 56.9% in 9M26, swung shareholders' equity from -N458bn (YE24) to +N844bn (Sep-26), and cut financial borrowings to N333.3bn (100% NGN fixed-rate, N47.7bn net cash ex-leases even after N860.8bn in dividend payouts)."
+    },
+    "positives": [
+      "Market-leading ~52% Nigerian mobile & data franchise: 9M26 data revenue surged +35.8% YoY to N2,684.4bn with total EBITDA margin reaching 56.9% (58.7% in Q3-26).",
+      "Fortress ex-lease liquidity & zero FX bank debt: N711.7bn cash + short-term T-bill/bond investments vs N333.3bn 100%-NGN fixed-rate borrowings at 30-Sep-26 (net cash N47.7bn).",
+      "Strong operating cash conversion: 9M26 CFO of N2,309.7bn funded N1,106.1bn network capex and N860.8bn dividends while growing net cash buffers."
+    ],
+    "negatives": [
+      "Large IFRS 16 lease burden of N2,459.7bn with residual FX/diesel indexation in IHS/ATC tower contracts creating sensitivity if NGN weakens materially.",
+      "Fintech (MoMo) revenue contracted -25.9% YoY in 9M26 during platform migration ahead of structural separation.",
+      "Elevated NGN domestic funding costs (12.75%-14.50% coupon bonds) and N95bn+ Q3 accelerated network capex require disciplined capital allocation."
+    ],
+    "background": "73%-owned subsidiary of MTN Group (South Africa) and Nigeria's largest telecom operator (~85m+ subscribers), operating voice, 4G/5G broadband, fibre, enterprise, and MoMo PSB fintech across Nigeria.",
+    "recent_drivers": [
+      "Q3/9M 2026 results (29-Oct-26): revenue N4,613.3bn (+23.6% YoY), EBITDA N2,624.5bn (+36.8% YoY, 56.9% margin), reported FCF N1,169.7bn (+57.5% YoY), Net Profit N1,165.2bn.",
+      "Eliminated remaining USD bank/LC facilities during 2026: 100% of N333.3bn financial borrowings are now NGN fixed-rate and interest income exceeded borrowing interest expense in 9M26.",
+      "FY25 final + FY26 interim dividends of N860.8bn paid without eroding ex-lease net cash (N47.7bn net cash; N104.8bn YE25) or N195bn undrawn bank facilities."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-26",
+        "event": "FY2026 Audited Full-Year Results & 2027 Capex/Dividend Guidance (Estimated)",
+        "impact": "Positive \u2014 validates Q4 margin sustainability above 57% and year-end net cash."
+      },
+      {
+        "date": "2027-H1",
+        "event": "MoMo Fintech Structural Separation & Regulatory Clearance",
+        "impact": "Neutral / Watch \u2014 unlocks digital valuation while testing airtime-credit normalization."
+      }
+    ],
+    "management_questions": [
+      "What proportion of IHS/ATC tower lease escalators remain USD/CPI-indexed vs NGN-capped through 2028-2030?",
+      "After paying N860.8bn in dividends in 9M26, what target cash buffer / dividend payout ratio governs FY27 distributions?",
+      "Will the Group seek long-tenor domestic sukuk/bond taps or rely strictly on internal CFO for FY27 5G/fibre capex (~18-20% intensity)?",
+      "What is the regulatory timeline and targeted active wallet run-rate for the separated fintech entity post-platform migration?"
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-26",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Late-Feb Annual Audit Cycle)",
+    "ir_webcast_url": "https://www.mtn.ng/investors/"
+  },
+  "annotations": [
+    {
+      "issuer_id": "mtn_nigeria",
+      "issuer_name": "MTN Nigeria Communications Plc",
+      "sector": "TMT",
+      "topic": "9M26 Turnaround: 56.9% EBITDA Margin, N47.7bn Net Cash & 100% NGN Debt",
+      "source": "MTN Nigeria Q3/9M 2026 FS & ER (29-Oct-26)",
+      "note": "Revenue N4,613.3bn (+23.6%), EBITDA N2,624.5bn (+36.8%), CFO N2,309.7bn, Cash+Curr Inv N711.7bn vs N333.3bn borrowings (ex-lease net cash N47.7bn) + N2,459.7bn IFRS 16 leases."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-30",
+      "title": "Initial Issuer Build \u2014 FY24/FY25 Audited & 9M26 Primary Filings",
+      "source": "MTN Nigeria NGX Filings (FY25 AFS & Q3-26 FS)",
+      "status": "Active Baseline",
+      "summary": "Captured full 2024A-9M26 P&L, CF waterfall, lease/bond tranches, and post-tariff recovery from -N458bn negative equity (YE24) to +N844bn (Sep-26)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.29,
+      "ebitda": 1313399.0,
+      "fcf": 389848.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

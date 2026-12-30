@@ -429,11 +429,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-03-26",
     "period": "FY 2026 Audited",
-    "source": "CSG N.V. Annual Reporting Cycle"
-  }
+    "source": "CSG N.V. Annual Reporting Cycle",
+    "scheduled_date": "2027-03-12",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "csg",
+      "issuer_name": "Czechoslovak Group (CSG N.V.)",
+      "sector": "Industrials & Defense",
+      "topic": "H126 Primary Credit Baseline",
+      "source": "CSG N.V. H1 2026 Half-Year Financial Report (30-Jun-26, AFM / csg.com), read 12-Dec-26",
+      "note": "H126 revenue EUR 3,251m (+17.2% YoY), Operating EBITDA EUR 862.6m (vs EUR 773.5m H125), Operating EBIT EUR 784m (24.1% margin), net debt EUR 2,914m (1.6x LTM), backlog ~EUR 46bn."
+    }
+  ]
 }

@@ -168,7 +168,10 @@
   "next_earnings_release": {
     "expected_date": "2027-02-24",
     "period": "FY 2026 Audited",
-    "source": "Alior Bank WSE Calendar"
+    "source": "Alior Bank WSE Calendar",
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/TR Bank Full-Year Audit Cycle)"
   },
   "management_questions": [
     {
@@ -463,6 +466,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
       "price": null,
       "ytm": null,

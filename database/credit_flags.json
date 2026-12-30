@@ -1,10 +1,10 @@
 {
-  "generated_at": "29-Dec-26",
+  "generated_at": "30-Dec-26",
   "summary": {
-    "improving": 192,
+    "improving": 196,
     "deteriorating": 99,
-    "watch": 42,
-    "total_flagged": 333
+    "watch": 43,
+    "total_flagged": 338
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -236,7 +236,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-24)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,7 +380,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -1225,6 +1225,72 @@
         }
       ]
     },
+    "dangote_cement": {
+      "id": "dangote_cement",
+      "name": "Dangote Cement Plc",
+      "ticker": "DANGCEM",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81c6-a030-cdb27cb225ce",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 65,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.16,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Net leverage improved by 1.16x from 1.52x (2024A) to 0.36x (2025A) in NGN reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (NGN M)",
+          "metric_value": 815399.0,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Generated NGN 815,399.0m of positive free cash flow in 2025A (41% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.36,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Conservative 2025A net leverage of 0.36x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Dangote Cement completed a remarkable two-year deleveraging cycle, swinging from N2,094bn net debt (YE24) to N26.4bn consolidated net cash incl. leases (N51.1bn ex-leases) at 30-Sep-26. Robust pricing power in Nigeria lifted 9M26 EBITDA to N1,766.3bn (46.8% ma"
+        }
+      ]
+    },
     "eesti_energia": {
       "id": "eesti_energia",
       "name": "Eesti Energia AS (Enefit)",
@@ -1442,7 +1508,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1454,7 +1520,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -2233,6 +2299,60 @@
         }
       ]
     },
+    "mtn_nigeria": {
+      "id": "mtn_nigeria",
+      "name": "MTN Nigeria Communications Plc",
+      "ticker": "MTNN",
+      "sector": "TMT",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81a1-89a0-fde3eb2f743d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 50,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.46,
+          "period": "2025A",
+          "source": "MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26, NGN m)",
+          "explanation": "Net leverage improved by 1.46x from 2.29x (2024A) to 0.83x (2025A) in NGN reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (NGN M)",
+          "metric_value": 1140399.0,
+          "period": "2025A",
+          "source": "MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26, NGN m)",
+          "explanation": "Generated NGN 1,140,399.0m of positive free cash flow in 2025A (42% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "MTN Nigeria completed a textbook post-devaluation turnaround: 2025 tariff hikes (+50%), tower contract renegotiations, and naira appreciation (to N1,329/USD by Sep-26) expanded EBITDA margin to 56.9% in 9M26, swung shareholders' equity from -N458bn (YE24) to +"
+        }
+      ]
+    },
     "halkbank": {
       "id": "halkbank",
       "name": "Halkbank",
@@ -2312,7 +2432,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-28)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wind-Down Residual) due to fundamental or liquidity headwinds."
         }
       ]
@@ -2570,7 +2690,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Agency rating (Ba2 Positive / zaAA+ (Moody's, FY26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -2582,7 +2702,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "FY26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driv"
         }
       ]
@@ -2899,6 +3019,60 @@
         }
       ]
     },
+    "exxaro": {
+      "id": "exxaro",
+      "name": "Exxaro Resources Limited",
+      "ticker": "EXX",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-8117-b251-f9c231a0fb2b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 3248.0,
+          "period": "2025A",
+          "source": "Exxaro Resources FY2025 Audited Group AFS (ZAR m)",
+          "explanation": "Generated ZAR 3,248.0m of positive free cash flow in 2025A (32% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.07,
+          "period": "2025A",
+          "source": "Exxaro Resources FY2025 Audited Group AFS (ZAR m)",
+          "explanation": "Conservative 2025A net leverage of -1.07x (net cash ZAR 10,714.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Exxaro maintains one of the strongest balance sheets in South African mining even after funding its ~R10.3bn manganese acquisition in 1H26: consolidated cash stood at R12.0bn against R13.4bn total debt (R4.3bn corporate debt vs R8.3bn non-recourse Cennergi pro"
+        }
+      ]
+    },
     "first_quantum": {
       "id": "first_quantum",
       "name": "First Quantum Minerals Ltd.",
@@ -2950,6 +3124,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
+        }
+      ]
+    },
+    "gedeon_richter": {
+      "id": "gedeon_richter",
+      "name": "Gedeon Richter Plc",
+      "ticker": "RICHTER",
+      "sector": "Healthcare",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81b4-8a4f-e7bff49f4bb0",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (HUF M)",
+          "metric_value": 209999.0,
+          "period": "2025A",
+          "source": "Gedeon Richter Q3/9M 2026 Earnings Report FY25 Comparative BS/CF/P&L (10-Nov-26, HUF m)",
+          "explanation": "Generated HUF 209,999.0m of positive free cash flow in 2025A (59% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.54,
+          "period": "2025A",
+          "source": "Gedeon Richter Q3/9M 2026 Earnings Report FY25 Comparative BS/CF/P&L (10-Nov-26, HUF m)",
+          "explanation": "Conservative 2025A net leverage of -0.54x (net cash HUF 190,672.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Gedeon Richter offers pristine investment-grade balance sheet quality: HUF 316.5bn cash against just HUF 1.2bn bank debt (HUF 20.2bn incl. IFRS 16 leases -> HUF 296.2bn net cash) at 30-Sep-26. Record 9M26 pre-M&A FCF of HUF 223.4bn (+12% YoY) allowed managemen"
         }
       ]
     },
@@ -3182,7 +3410,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H125",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         }
       ]
@@ -3728,7 +3956,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -6236,7 +6464,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-14)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
@@ -6698,7 +6926,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO ČEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-203"
         }
       ]
@@ -9272,7 +9500,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Agency rating (ilA+ Negative (S&P Maalot)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -13021,6 +13249,48 @@
         }
       ]
     },
+    "edb_uae": {
+      "id": "edb_uae",
+      "name": "Emirates Development Bank P.J.S.C. (EDB)",
+      "ticker": "EMDEVB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-8161-83a2-df99b7a3da28",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 42.0,
+          "period": "9M26",
+          "source": "EDB 9M 2026 Reviewed Condensed Interim FS (KPMG, 16-Nov-26, AED '000 -> AED m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 42.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -14.19,
+          "period": "9M26",
+          "source": "EDB 9M 2026 Reviewed Condensed Interim FS (KPMG, 16-Nov-26, AED '000 -> AED m)",
+          "explanation": "CET1 ratio declined by -14.19pp from 56.19% (2025A) to 42.00% (9M26)."
+        }
+      ]
+    },
     "fidelity_ng": {
       "id": "fidelity_ng",
       "name": "Fidelity Bank Plc",
@@ -13184,7 +13454,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -13990,7 +14260,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14026,7 +14296,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -14068,7 +14338,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14104,7 +14374,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Stressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-24)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Stressed Hold / 2027 Extension Watch) due to fundamental or liquidity headwinds."
         }
       ]
@@ -14212,7 +14482,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14248,7 +14518,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
         }
       ]
@@ -15094,6 +15364,72 @@
       ]
     },
     {
+      "id": "dangote_cement",
+      "name": "Dangote Cement Plc",
+      "ticker": "DANGCEM",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81c6-a030-cdb27cb225ce",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 65,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.16,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Net leverage improved by 1.16x from 1.52x (2024A) to 0.36x (2025A) in NGN reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (NGN M)",
+          "metric_value": 815399.0,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Generated NGN 815,399.0m of positive free cash flow in 2025A (41% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.36,
+          "period": "2025A",
+          "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+          "explanation": "Conservative 2025A net leverage of 0.36x provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Dangote Cement completed a remarkable two-year deleveraging cycle, swinging from N2,094bn net debt (YE24) to N26.4bn consolidated net cash incl. leases (N51.1bn ex-leases) at 30-Sep-26. Robust pricing power in Nigeria lifted 9M26 EBITDA to N1,766.3bn (46.8% ma"
+        }
+      ]
+    },
+    {
       "id": "eesti_energia",
       "name": "Eesti Energia AS (Enefit)",
       "ticker": "EESTEN",
@@ -15310,7 +15646,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -15322,7 +15658,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -16102,6 +16438,60 @@
       ]
     },
     {
+      "id": "mtn_nigeria",
+      "name": "MTN Nigeria Communications Plc",
+      "ticker": "MTNN",
+      "sector": "TMT",
+      "region": "Africa",
+      "country": "Nigeria",
+      "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81a1-89a0-fde3eb2f743d",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 50,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -1.46,
+          "period": "2025A",
+          "source": "MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26, NGN m)",
+          "explanation": "Net leverage improved by 1.46x from 2.29x (2024A) to 0.83x (2025A) in NGN reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (NGN M)",
+          "metric_value": 1140399.0,
+          "period": "2025A",
+          "source": "MTN Nigeria FY2025 Audited Consolidated FS (KPMG, 25-Feb-26, NGN m)",
+          "explanation": "Generated NGN 1,140,399.0m of positive free cash flow in 2025A (42% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "MTN Nigeria completed a textbook post-devaluation turnaround: 2025 tariff hikes (+50%), tower contract renegotiations, and naira appreciation (to N1,329/USD by Sep-26) expanded EBITDA margin to 56.9% in 9M26, swung shareholders' equity from -N458bn (YE24) to +"
+        }
+      ]
+    },
+    {
       "id": "halkbank",
       "name": "Halkbank",
       "ticker": "HALKB",
@@ -16180,7 +16570,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "H126",
-          "source": "Desk Credit View (2026-12-28)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wind-Down Residual) due to fundamental or liquidity headwinds."
         }
       ]
@@ -16438,7 +16828,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "FY26",
-          "source": "Issuer Credit Rating (2026-12-29)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Agency rating (Ba2 Positive / zaAA+ (Moody's, FY26)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -16450,7 +16840,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "FY26",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Unlike distressed SA SOEs (Eskom/Transnet), ACSA boasts near-net-cash credit metrics (FY26 R6.4bn cash & ST investments vs R7.5bn borrowings = 0.4x net leverage), monopoly ownership of OR Tambo/Cape Town/King Shaka airports, and a +6.2% Apr-26 tariff hike driv"
         }
       ]
@@ -16768,6 +17158,60 @@
       ]
     },
     {
+      "id": "exxaro",
+      "name": "Exxaro Resources Limited",
+      "ticker": "EXX",
+      "sector": "Materials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-8117-b251-f9c231a0fb2b",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ZAR M)",
+          "metric_value": 3248.0,
+          "period": "2025A",
+          "source": "Exxaro Resources FY2025 Audited Group AFS (ZAR m)",
+          "explanation": "Generated ZAR 3,248.0m of positive free cash flow in 2025A (32% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.07,
+          "period": "2025A",
+          "source": "Exxaro Resources FY2025 Audited Group AFS (ZAR m)",
+          "explanation": "Conservative 2025A net leverage of -1.07x (net cash ZAR 10,714.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "H126",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Exxaro maintains one of the strongest balance sheets in South African mining even after funding its ~R10.3bn manganese acquisition in 1H26: consolidated cash stood at R12.0bn against R13.4bn total debt (R4.3bn corporate debt vs R8.3bn non-recourse Cennergi pro"
+        }
+      ]
+    },
+    {
       "id": "first_quantum",
       "name": "First Quantum Minerals Ltd.",
       "ticker": "FMCN",
@@ -16818,6 +17262,60 @@
           "period": "Q326",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "Core Zambia copper producer (Kansanshi S3, Sentinel) with Cobre Panama optionality. Q326 EBITDA surged to $844m (from $400m in Q226) on S3 ramp, Cobre Panama stockpile processing, and stronger copper prices, comfortably covering the 3.75x H226 bank covenant."
+        }
+      ]
+    },
+    {
+      "id": "gedeon_richter",
+      "name": "Gedeon Richter Plc",
+      "ticker": "RICHTER",
+      "sector": "Healthcare",
+      "region": "CEE",
+      "country": "Hungary",
+      "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-81b4-8a4f-e7bff49f4bb0",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (HUF M)",
+          "metric_value": 209999.0,
+          "period": "2025A",
+          "source": "Gedeon Richter Q3/9M 2026 Earnings Report FY25 Comparative BS/CF/P&L (10-Nov-26, HUF m)",
+          "explanation": "Generated HUF 209,999.0m of positive free cash flow in 2025A (59% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -0.54,
+          "period": "2025A",
+          "source": "Gedeon Richter Q3/9M 2026 Earnings Report FY25 Comparative BS/CF/P&L (10-Nov-26, HUF m)",
+          "explanation": "Conservative 2025A net leverage of -0.54x (net cash HUF 190,672.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-30)",
+          "explanation": "Gedeon Richter offers pristine investment-grade balance sheet quality: HUF 316.5bn cash against just HUF 1.2bn bank debt (HUF 20.2bn incl. IFRS 16 leases -> HUF 296.2bn net cash) at 30-Sep-26. Record 9M26 pre-M&A FCF of HUF 223.4bn (+12% YoY) allowed managemen"
         }
       ]
     },
@@ -17050,7 +17548,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H125",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         }
       ]
@@ -17596,7 +18094,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -20104,7 +20602,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-14)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
@@ -20566,7 +21064,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-29)",
+          "source": "Desk Credit View (2026-12-30)",
           "explanation": "NET4GAS completed a dramatic balance-sheet turnaround in FY25 after Czech state TSO ČEPS's acquisition: revenue rose 25.8% to CZK 6.46bn, FCF hit CZK 3.42bn, and gross borrowings dropped 29.5% to CZK 23.83bn. Transition to ERO's 6th Regulatory Period (2026-203"
         }
       ]
@@ -23140,7 +23638,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-28)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Agency rating (ilA+ Negative (S&P Maalot)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -26890,6 +27388,48 @@
       ]
     },
     {
+      "id": "edb_uae",
+      "name": "Emirates Development Bank P.J.S.C. (EDB)",
+      "ticker": "EMDEVB",
+      "sector": "Banks",
+      "region": "Middle East",
+      "country": "UAE",
+      "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4461d0ad-68c6-8161-83a2-df99b7a3da28",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 5,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 42.0,
+          "period": "9M26",
+          "source": "EDB 9M 2026 Reviewed Condensed Interim FS (KPMG, 16-Nov-26, AED '000 -> AED m)",
+          "explanation": "Strong 9M26 cet1 ratio (%) of 42.00% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_capital_trend_yoy",
+          "category": "capital",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "CET1 Capital Ratio Erosion",
+          "metric_label": "CET1 Ratio YoY Change (pp)",
+          "metric_value": -14.19,
+          "period": "9M26",
+          "source": "EDB 9M 2026 Reviewed Condensed Interim FS (KPMG, 16-Nov-26, AED '000 -> AED m)",
+          "explanation": "CET1 ratio declined by -14.19pp from 56.19% (2025A) to 42.00% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "fidelity_ng",
       "name": "Fidelity Bank Plc",
       "ticker": "FIDELITY",
@@ -27052,7 +27592,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-30)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]

@@ -447,6 +447,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CEE ULCC Aviation (\u20ac3.0bn EMTN Programme; \u20ac500m Jan-26 Bond Repaid)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
@@ -454,5 +467,15 @@
     "period_reporting": "Q3 FY27 Trading Update (3M ended 31-Dec-26)",
     "confirmation_status": "Confirmed",
     "ir_webcast_url": "https://www.wizzair.com/en-gb/information-and-services/investor-relations/investor-relations"
-  }
+  },
+  "annotations": [
+    {
+      "issuer_id": "wizz_air",
+      "issuer_name": "Wizz Air Holdings Plc",
+      "sector": "Transportation",
+      "topic": "H1_FY27 Primary Credit Baseline",
+      "source": "Wizz Air Holdings Plc H1 FY27 Interim Results (6M ended 30-Sep-26, LSE RNS 12-Nov-26), read 07-Dec-26",
+      "note": "H1 FY27 revenue \u20ac3,801.8m (+13.8% YoY), EBITDA \u20ac922.4m (-6.0% YoY, 24.3% margin), EBIT \u20ac264.5m, PAT \u20ac108.1m, total cash \u20ac2,394.7m, net debt \u20ac5,157.3m (4.1x LTM EBITDA); fleet 276 aircraft."
+    }
+  ]
 }

@@ -255,7 +255,10 @@
   "next_earnings_release": {
     "expected_date": "2027-02-23",
     "period": "FY 2026 Audited Annual Financial Statements",
-    "source": "Valterra Platinum JSE / LSE Reporting Calendar"
+    "source": "Valterra Platinum JSE / LSE Reporting Calendar",
+    "scheduled_date": "2027-03-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited FY2026 Results Window)"
   },
   "historical_notes": [
     {
@@ -332,6 +335,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
       "price": null,
       "ytm": null,

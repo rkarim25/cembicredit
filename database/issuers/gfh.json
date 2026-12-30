@@ -227,7 +227,10 @@
   "next_earnings_release": {
     "expected_date": "2027-02-15",
     "period": "FY 2026 Audited",
-    "source": "GFH Bahrain Bourse / DFM Reporting Calendar"
+    "source": "GFH Bahrain Bourse / DFM Reporting Calendar",
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Audited FY Bank Reporting Cycle)"
   },
   "historical_notes": [
     {
@@ -395,6 +398,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
       "price": null,
       "ytm": null,

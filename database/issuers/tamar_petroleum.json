@@ -259,7 +259,10 @@
   "next_earnings_release": {
     "expected_date": "2027-03-31",
     "period": "FY 2026 Audited Annual Report",
-    "source": "Tamar Petroleum TASE / IR Filing Cadence"
+    "source": "Tamar Petroleum TASE / IR Filing Cadence",
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (TASE Audited FY2026 Reporting Window)"
   },
   "management_questions": [
     {
@@ -392,6 +395,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A1.il Stable (Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.93,
+      "ebitda": 211.67,
+      "fcf": 53.36,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A1.il Stable (Midroog)",
       "price": null,
       "ytm": null,

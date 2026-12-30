@@ -1,0 +1,237 @@
+{
+  "metadata": {
+    "id": "edb_uae",
+    "name": "Emirates Development Bank P.J.S.C. (EDB)",
+    "ticker": "EMDEVB",
+    "country": "UAE",
+    "region": "Middle East",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
+    "tier": "AA",
+    "benchmark_bond": "EMDEVB $5bn EMTN Programme ($750m Jun-26 matured; next benchmark awaited)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Emirates_Development_Bank_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emirates_Development_Bank_Credit_Model.xlsx",
+    "last_updated": "2026-12-30",
+    "model_type": "bank",
+    "financials_currency": "AED",
+    "provenance": "Built 30-Dec-26 from EDB FY2025 Audited Consolidated FS (KPMG, 30-Mar-26) & Unaudited 9M 2026 Reviewed Interim FS (KPMG, 16-Nov-26), AED m; Fitch AA- affirmation Dec-26.",
+    "fcf_2024a": null,
+    "net_leverage_2024a": null,
+    "notion_id": "4461d0ad-68c6-8161-83a2-df99b7a3da28"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "EDB FY2025 Audited FS Comparative (KPMG, 30-Mar-26, AED '000 -> AED m)",
+      "nii": 505.23,
+      "operating_income": 607.62,
+      "net_profit": 325.22,
+      "assets": 15980.89,
+      "total_assets": 15980.89,
+      "loans": 5256.79,
+      "deposits": 3114.15,
+      "equity": 6439.15,
+      "total_equity": 6439.15,
+      "cet1_pct": 67.45,
+      "car_pct": 68.55,
+      "npl_pct": 5.3,
+      "observations": {
+        "notes": "100% UAE Federal Gov DFI. Conventional NII AED 447.4m + Islamic financing income AED 57.8m = AED 505.2m; Operating income AED 607.6m; CET1 67.45% / CAR 68.55%."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "AED",
+      "source": "EDB FY2025 Audited FS (KPMG, 30-Mar-26, AED '000 -> AED m)",
+      "nii": 492.11,
+      "operating_income": 588.7,
+      "net_profit": 313.72,
+      "assets": 18152.58,
+      "total_assets": 18152.58,
+      "loans": 6267.42,
+      "deposits": 4567.27,
+      "equity": 6893.8,
+      "total_equity": 6893.8,
+      "cet1_pct": 56.19,
+      "car_pct": 57.25,
+      "npl_pct": 1.94,
+      "observations": {
+        "notes": "Industrial & SME policy lending expanded +19.2% YoY to AED 6.27bn; Stage 3 NPL plunged to 1.94% (AED 124.2m / AED 6,396.8m, 104.2% total ECL cover); CAR 57.25% / CET1 56.19%; term borrowings AED 5,594.3m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "AED",
+      "source": "EDB 9M 2026 Reviewed Condensed Interim FS (KPMG, 16-Nov-26, AED '000 -> AED m)",
+      "nii": 351.21,
+      "operating_income": 455.71,
+      "net_profit": 157.17,
+      "assets": 17085.42,
+      "total_assets": 17085.42,
+      "loans": 8781.13,
+      "deposits": 5221.75,
+      "equity": 7019.89,
+      "total_equity": 7019.89,
+      "cet1_pct": 42.0,
+      "car_pct": 43.0,
+      "npl_pct": 1.43,
+      "observations": {
+        "notes": "9M26 policy loan book surged +40.1% YTD to AED 8,781.1m while Stage 3 NPL compressed further to 1.43% (131.4% ECL cover); repaid $750m Jun-26 EMTN bond in cash from treasury (term borrowings down from AED 5.59bn to AED 3.09bn); EMTN shelf upsized to $5.0bn Jul-26; Fitch affirmed AA- Stable Dec-26 (est. ~42-43% CET1/CAR post-loan growth vs 56-57% YE25)."
+      }
+    }
+  ],
+  "supplementary_data": {
+    "stage3_ecl_coverage_pct": 131.4,
+    "federal_government_ownership_pct": 100.0,
+    "emtn_programme_limit_usd_m": 5000.0
+  },
+  "capital_structure_tranches": [
+    {
+      "instrument": "UAE Ministry of Finance Term Loan Facility (4.37% fixed, Jan-29)",
+      "instrument_type": "Sovereign Term Borrowing",
+      "currency": "AED",
+      "amount_outstanding_m": 2800.0,
+      "coupon": "4.37%",
+      "maturity_date": "2029-01-31",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "ADEX Credit Facility ($100m SOFR + 75bps, Jan-29)",
+      "instrument_type": "Bilateral Term Loan",
+      "currency": "USD",
+      "amount_issued_m": 100.0,
+      "amount_outstanding_m": 367.3,
+      "coupon": "SOFR + 75bps",
+      "maturity_date": "2029-01-31",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "Global EMTN Programme (Upsized from $3bn to $5bn Jul-26; $750m Jun-26 repaid)",
+      "instrument_type": "EMTN Shelf / Senior Notes",
+      "currency": "USD",
+      "amount_issued_m": 5000.0,
+      "amount_outstanding_m": 0.0,
+      "coupon": "Shelf Available",
+      "maturity_date": "Per Tranche",
+      "seniority": "Senior Unsecured"
+    }
+  ],
+  "debt_maturities": {
+    "2026_st_post_sep_loan": 918.25,
+    "2029_mof_and_adex": 3094.7,
+    "total_term_borrowings_aed_m": 3094.7,
+    "source": "EDB 9M26 Reviewed Interim FS Note 13 & Note 22 ($750m Jun-26 repaid; $250m 6M loan drawn Oct-26)"
+  },
+  "covenant_analysis": {
+    "capital_adequacy": "CBUAE Basel III CAR 57.25% / CET1 56.19% at YE25 (~4x UAE statutory minimum; Fitch 'AA-' IDR aligned directly with UAE Federal Sovereign; equity AED 7.02bn / 41.1% of assets at Sep-26).",
+    "asset_quality": "Stage 3 NPL ratio reduced to 1.43% at 30-Sep-26 (AED 127.7m / AED 8,949.0m) with 131.4% total ECL coverage.",
+    "headroom": "Extraordinary capitalization and federal sovereign backing; Fitch affirmed AA- Stable in Dec-26 citing upsized $5bn EMTN shelf and zero distress risk."
+  },
+  "rcf_facility_liquidity": {
+    "facility": "UAE Federal Sovereign Liquidity Support + $5.0bn EMTN Shelf + AED 800.9m Repo / AED 5.22bn Customer Deposits",
+    "liquid_assets_aed_m": 7900.0,
+    "notes": "Paid $750m Jun-26 Eurobond cleanly out of internal treasury liquidity and drew an interim $250m 6M facility post-Sep-26 while preparing benchmark issuance under the $5.0bn EMTN programme."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "UAE Mandate Deployment (30bn AED target)",
+      "guidance": "Deploy AED 30bn cumulative industrial/SME support",
+      "actual_9m26": "On-balance-sheet loans surged +40.1% YTD to AED 8.78bn",
+      "status": "Ahead"
+    },
+    {
+      "metric": "EMTN Funding Programme",
+      "guidance": "Upsize EMTN shelf to support 2026-28 loan book growth",
+      "actual_9m26": "Programme expanded from $3bn to $5bn in Jul-26 (post-$750m maturity)",
+      "status": "Achieved"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-30",
+    "verdict": {
+      "stance": "Overweight / Sovereign-Equalized UAE Policy DFI",
+      "summary": "Emirates Development Bank (100% UAE Federal Government owned, Fitch AA- Stable affirmed Dec-26 / S&P AA) pairs sovereign credit equalization with an extraordinarily thick equity cushion (AED 7.02bn, 41.1% of assets) and improving credit quality (Stage 3 NPLs fell from 1.94% YE25 to 1.43% Sep-26 despite +40% YTD policy loan expansion). Following full cash repayment of its $750m Jun-26 bond and upsizing its EMTN shelf to $5bn in Jul-26, EDB is poised for benchmark senior supply."
+    },
+    "positives": [
+      "100% UAE Federal Government ownership under Federal Law No. 7 of 2011; Fitch AA- Stable (Dec-26) and S&P AA ratings directly reflect sovereign propensity and capacity to support.",
+      "Sector-leading capital buffer: Equity-to-Assets 41.1% at Sep-26 (Basel III CAR 57.25% / CET1 56.19% YE25) absorbs rapid industrial & SME asset growth.",
+      "Sharp asset-quality improvement: Stage 3 NPL ratio fell to 1.43% at 30-Sep-26 (from 1.94% YE25 and ~5.3% YE24) with 131.4% total ECL coverage."
+    ],
+    "negatives": [
+      "Policy-mandated exposure to riskier UAE industrial, green-tech, and SME startups could pressure Stage 2/3 migration as the AED 8.78bn loan book seasons.",
+      "Lower RoAE (~3-4.6%) vs commercial UAE banks due to massive equity base and higher N9M-26 ECL provisions as loan book grew 40% YTD.",
+      "Wholesale refinancing cadence: retired $750m Jun-26 EMTN bond via liquidity & took interim $250m 6M loan, implying a likely return to USD benchmark supply in 2027."
+    ],
+    "background": "UAE Federal Government's dedicated development bank created to finance priority industrial, manufacturing, healthcare, renewables, food security, and Emirati housing sectors under Operation 300bn.",
+    "recent_drivers": [
+      "Dec-26: Fitch affirmed EDB at AA- Stable (Viability-unrelated sovereign support rating), noting improved asset quality & strategic federal role.",
+      "9M26 reviewed FS (16-Nov-26): loans grew +40.1% YTD to AED 8,781.1m, deposits +14.3% to AED 5,221.8m, Stage 3 NPL fell to 1.43%, NI AED 157.2m.",
+      "Jul-26: EMTN programme expanded from $3bn to $5bn following smooth Jun-26 redemption of $750m 1.639% notes; AED 2.8bn MoF + $100m ADEX term debt run to Jan-29."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-31",
+        "event": "Potential Inaugural / Benchmark Issuance off Upsized $5.0bn EMTN Programme",
+        "impact": "Neutral / Opportunity \u2014 primary spread entry point at AA- sovereign proxy curves."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Audited Consolidated Financial Statements & Basel III CAR Disclosure",
+        "impact": "Positive \u2014 validates Stage 3 & ECL trends after rapid 2026 loan deployment."
+      }
+    ],
+    "management_questions": [
+      "What target tenor and size are contemplated for EDB's next USD benchmark EMTN trade to term out the $250m 6M bridge drawn in Oct-26?",
+      "How much of the +AED 2.5bn YTD loan book expansion carries explicit UAE federal/credit-guarantee co-sharing vs unguaranteed SME risk?",
+      "Where do management expect steady-state RoAE and Basel III CET1 to settle as gross loans progress toward AED 12-15bn?"
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-31",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Late-Mar KPMG Audit Cycle)",
+    "ir_webcast_url": "https://www.edb.gov.ae/investor-relations/"
+  },
+  "annotations": [
+    {
+      "issuer_id": "edb_uae",
+      "issuer_name": "Emirates Development Bank P.J.S.C. (EDB)",
+      "sector": "Banks",
+      "topic": "9M26 +40% Loan Growth, 1.43% Stage 3 NPL & Fitch AA- Affirmation (Dec-26)",
+      "source": "EDB 9M26 Reviewed FS & Fitch Dec-26",
+      "note": "Loans AED 8.78bn (+40.1% YTD), Assets AED 17.09bn, Equity AED 7.02bn (41.1%), Stage 3 NPL 1.43% (131.4% ECL cover); $750m Jun-26 bond repaid in full, $5bn EMTN shelf active."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-30",
+      "title": "Initial Issuer Build \u2014 FY24/FY25 Audited & 9M26 Reviewed FS",
+      "source": "EDB Primary IFRS Filings (KPMG) & Fitch Dec-26",
+      "status": "Active Baseline",
+      "summary": "Captured full 2024A-9M26 balance sheet, P&L, Stage 3 NPL trajectory, CAR/CET1, and term funding stack."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

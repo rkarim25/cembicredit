@@ -16,7 +16,7 @@
     "model_file": "Turk_Telekom_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-81b8-a403-f39bd0b0ad41",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Turk_Telekom_Credit_Model.xlsx",
-    "last_updated": "2026-12-29",
+    "last_updated": "2026-12-30",
     "model_type": "corp",
     "fcf_2024a": 127.3,
     "net_leverage_2024a": 1.45,
@@ -39,17 +39,22 @@
       },
       "calculated_ebitda": 99400.0,
       "total_assets": 530410.7,
-      "equity": 264096.2
+      "equity": 264096.2,
+      "total_equity": 264096.2,
+      "cash": 83220.1,
+      "gross_debt": 155358.8,
+      "total_debt": 155358.8,
+      "net_debt": 72138.7
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "TRY",
-      "source": "T\u00fcrk Telekom\u00fcnikasyon 9M 2026 Interim Condensed Consolidated FS (IAS 29, 30-Sep-26 CMB, TRY m)",
-      "revenue": 236510.0,
+      "source": "Turk Telekom Q3/9M 2026 CMB IAS 29 Financial Statements (pp.3-10 & Note 7, TRY m)",
+      "revenue": 236510.4,
       "ebitda": 99086.0,
       "reported_ebitda": 99086.0,
-      "calculated_ebitda": 99086.0,
+      "calculated_ebitda": 96575.1,
       "ebitda_margin_pct": 41.9,
       "net_profit": 25785.4,
       "cfo": 53327.1,
@@ -59,15 +64,18 @@
       "tax_expense": 5764.1,
       "cash": 30417.6,
       "gross_debt": 153703.7,
-      "net_debt": 125400.0,
+      "net_debt": 123286.1,
       "net_leverage": null,
       "observations": {
         "notes": "9M26 consolidated IAS 29 rev TRY 236,510m (+10.0% YoY; ex-IFRIC 12 TRY 218,262m), EBITDA TRY 99,086m (+9.2%, 41.9% margin; 44.4% ex-IFRIC 12), NPAT TRY 25,785.4m, CFO TRY 53,327.1m, Cash Capex TRY 93,580.7m (PPE+intangibles incl. 5G/concession; ex-license/solar TRY 71,569m), FCF -TRY 40,253.6m (co. unlevered FCF -TRY 39.0bn incl. 5G/VAT, +TRY 12.0bn ex-5G/VAT). Cash TRY 30,417.6m, Gross Debt TRY 153,703.7m, Net Debt TRY 125,400m (reported 0.95x LTM EBITDA)."
       },
       "da": 52419.0,
-      "ebit": 46667.0,
+      "ebit": 44156.1,
       "total_assets": 695719.4,
-      "equity": 287008.0
+      "equity": 287008.0,
+      "operating_cash_flow": 53327.1,
+      "total_debt": 153703.7,
+      "total_equity": 287008.0
     },
     {
       "period": "Q326",
@@ -118,6 +126,14 @@
     "thesis": "T\u00fcrk Telekom accelerated Q326 revenue growth to +11.9% YoY (TRY 86.4bn; 9M >TRY 236.5bn) with a 42.9% Q3 EBITDA margin (TRY 37.0bn). Net debt rose to TRY 125.4bn on fixed-line concession renewal and 5G spectrum installments, keeping leverage comfortable at ~0.95-1.0x. Structural recovery anchored by Turkey technology asset perimeter and TTKOM 6.875% 2025 seniority."
   },
   "annotations": [
+    {
+      "issuer_id": "ttkom",
+      "issuer_name": "T\u00fcrk Telekom",
+      "sector": "TMT",
+      "topic": "9M26 CMB IAS 29 CF/Debt & Feb-26 24-Yr Concession Extension Payable",
+      "source": "TTKOM 30-Sep-26 CMB Interim FS",
+      "note": "9M26 Rev TRY 236.5bn, EBIT 44.2bn + D&A 52.4bn = Calc EBITDA 96.6bn (Adj 99.1bn), CFO 53.3bn vs Capex 93.6bn (FCF -40.3bn); Total Debt TRY 153.7bn (62.4bn bank + 55.3bn Eurobonds + 30.1bn Sukuk + 5.9bn leases) vs 30.4bn cash = Net Debt TRY 123.3bn alongside $2.5bn 10-yr ICTA concession fee payable."
+    },
     {
       "issuer_id": "ttkom",
       "sector": "Technology",
@@ -1379,6 +1395,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BB / BB-",
+      "price": 99.8,
+      "ytm": 7.15,
+      "spread_bp": 310,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "BB / BB-",
       "price": 99.8,
       "ytm": 7.15,

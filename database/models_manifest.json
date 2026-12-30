@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T05:27:16Z",
-  "verified_count": 381,
+  "generated_at": "2026-12-30T05:21:29Z",
+  "verified_count": 386,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -1274,6 +1274,18 @@
       ],
       "audit_passed": true
     },
+    "dangote_cement": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Dangote_Cement_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "dangote_fert": {
       "verified": false,
       "provenance": "Excluded-Insufficient",
@@ -1467,6 +1479,18 @@
       "provenance": "Filings-Full",
       "model_file": "Ecobank_Credit_Model.xlsx",
       "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "edb_uae": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Emirates_Development_Bank_Credit_Model.xlsx",
+      "currency": "AED",
       "periods": [
         "2024A",
         "2025A",
@@ -1809,6 +1833,18 @@
       ],
       "audit_passed": true
     },
+    "exxaro": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Exxaro_Resources_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "fab": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1996,6 +2032,18 @@
         "2024A",
         "2025A",
         "LTM_1H26"
+      ],
+      "audit_passed": true
+    },
+    "gedeon_richter": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Gedeon_Richter_Credit_Model.xlsx",
+      "currency": "HUF",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2977,6 +3025,18 @@
         "2024A",
         "2025A",
         "H126",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "mtn_nigeria": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "MTN_Nigeria_Credit_Model.xlsx",
+      "currency": "NGN",
+      "periods": [
+        "2024A",
+        "2025A",
         "9M26"
       ],
       "audit_passed": true

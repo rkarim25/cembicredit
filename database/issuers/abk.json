@@ -422,11 +422,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-02-11",
     "period": "FY 2026 Audited",
-    "source": "Al Ahli Bank of Kuwait Boursa Cycle"
-  }
+    "source": "Al Ahli Bank of Kuwait Boursa Cycle",
+    "scheduled_date": "2027-02-05",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Audited FY Bank Reporting Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "abk",
+      "issuer_name": "Al Ahli Bank of Kuwait K.S.C.P.",
+      "sector": "Banks",
+      "topic": "9M26 Primary Credit Baseline",
+      "source": "Al Ahli Bank of Kuwait Q3 & 9M 2026 Financial Results (Boursa Kuwait / eahli.com), read 12-Dec-26",
+      "note": "9M26 PAT KWD 54.2m (+16.2% YoY), assets KWD 7.52bn (+6.4% YoY), net loans KWD 5.03bn (+10.2% YTD), deposits KWD 4.30bn, CAR 17.25%, Tier 1 13.65%, CET1 11.94%, NPL 1.19% (355% coverage)."
+    }
+  ]
 }

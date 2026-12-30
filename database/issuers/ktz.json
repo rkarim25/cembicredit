@@ -167,7 +167,16 @@
       }
     ]
   },
-  "annotations": [],
+  "annotations": [
+    {
+      "issuer_id": "ktz",
+      "issuer_name": "Kazakhstan Temir Zholy (KTZ)",
+      "sector": "Infrastructure & Rail",
+      "topic": "2025A Primary Credit Baseline",
+      "source": "KTZ / Samruk-Kazyna FY2025 Audited Consolidated Financial Statements & HKEX/Fitch Disclosures, read 12-Dec-26",
+      "note": "FY25 revenue KZT 2,757.1bn (+27.4% YoY; ~$5.65bn incl. other income), adj EBITDA ~$1.79bn / 31.6% margin (~KZT 871.2bn), net debt KZT 3,349.4bn (49% FX debt; 51% state-related debt); rating agency net adj debt/EBITDA ~4.8x."
+    }
+  ],
   "historical_notes": [
     {
       "date": "2026-12-13",
@@ -411,11 +420,27 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BBB- Stable (Fitch) / BB (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-04-24",
     "period": "FY 2026 Audited",
-    "source": "KTZ KASE/AIX Annual Cycle"
+    "source": "KTZ KASE/AIX Annual Cycle",
+    "scheduled_date": "2027-03-20",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited Financial Reporting Cycle)"
   }
 }

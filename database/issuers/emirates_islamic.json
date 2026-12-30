@@ -16,7 +16,7 @@
     "model_file": "Emirates_Islamic_Credit_Model.xlsx",
     "notion_id": "4361d0ad-68c6-8175-b820-df8c33f99e6b",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emirates_Islamic_Credit_Model.xlsx",
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-30",
     "model_type": "bank",
     "financials_currency": "AED",
     "provenance": "financials built 14-Dec-26 from Emirates Islamic FY2024/FY2025 Audited & 9M 2026 Financial Releases (emiratesislamic.ae / ENBD); quotes await [BBG]",
@@ -171,7 +171,10 @@
   "next_earnings_release": {
     "expected_date": "2027-01-25",
     "period": "FY 2026 Audited",
-    "source": "Emirates Islamic DFM Cycle"
+    "source": "Emirates Islamic DFM Cycle",
+    "scheduled_date": "2027-03-15",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Annual Audited Financial Cycle)"
   },
   "management_questions": [
     {
@@ -191,7 +194,7 @@
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-14",
+    "last_updated": "2026-12-30",
     "verdict": {
       "stance": "Overweight / High-Grade Dubai Islamic Banking Proxy (A+ Fitch / A2 Moody's; 15.1% CET1)",
       "target_price": null,
@@ -215,11 +218,17 @@
       "ownership": "99.9% subsidiary of Emirates NBD Bank PJSC (Investment Corporation of Dubai)."
     },
     "recent_drivers": [
+      "Dec-23-26 Group Consolidation: ENBD agreed to acquire ICD's ~18.9% direct stake in DIB (~$4.8bn share swap), giving ENBD ~51.4% controlling stake in the combined DIB + Emirates Islamic group following DIB's Nov-26 100% acquisition of Emirates Islamic.",
       "9M26 assets reached AED 158.3bn (+8.6% YTD), financing AED 101.6bn (+14.4%), deposits AED 115.8bn (+13.4%).",
       "NPF improved to 2.4% (151.5% coverage) while CET1 strengthened +40bps YTD to 15.1% and CAR reached 16.2%.",
       "Active Sukuk issuance: $700m 4.54% Mar-31 (XS3185295071) and 6.126% Oct-31 (XS3515233016); Nov-26 2.082% Sukuk matured."
     ],
     "catalysts": [
+      {
+        "date": "2027-H1",
+        "event": "Operational Consolidation Under ~51.4%-ENBD-Controlled DIB Group",
+        "impact": "Positive \u2014 preserves full Dubai sovereign GRE support within scaled Islamic banking platform."
+      },
       {
         "date": "2027-01-25",
         "event": "FY2026 Audited Consolidated Earnings",
@@ -250,6 +259,14 @@
     ]
   },
   "annotations": [
+    {
+      "issuer_id": "emirates_islamic",
+      "issuer_name": "Emirates Islamic Bank PJSC",
+      "sector": "Banks",
+      "topic": "Parent DIB/ENBD ~51.4% Control Agreement via Dec-23 ICD Swap",
+      "source": "Desk News & Regulatory Monitor (30-Dec-26)",
+      "note": "Following Nov-26 all-share acquisition of Emirates Islamic by DIB, ENBD's Dec-23 purchase of ICD's DIB shares creates a unified Dubai Islamic banking champion."
+    },
     {
       "period": "9M26",
       "metric": "Asset Quality & Sukuk Curve",
@@ -466,6 +483,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A+ Stable (Fitch) / A2 (Moody's)",
       "price": null,
       "ytm": null,

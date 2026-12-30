@@ -257,7 +257,10 @@
   "next_earnings_release": {
     "expected_date": "2027-02-18",
     "period": "FY 2026 Preliminary Results",
-    "source": "Bank of Cyprus IR Financial Calendar"
+    "source": "Bank of Cyprus IR Financial Calendar",
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (CEE/TR Bank Full-Year Audit Cycle)"
   },
   "management_questions": [
     {
@@ -403,6 +406,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
       "price": null,
       "ytm": null,

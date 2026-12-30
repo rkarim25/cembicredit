@@ -248,7 +248,10 @@
   "next_earnings_release": {
     "expected_date": "2027-01-15",
     "period": "Q3 2026 Unaudited Financial Statements",
-    "source": "EIG Pearl Holdings Quarterly Reporting Schedule"
+    "source": "EIG Pearl Holdings Quarterly Reporting Schedule",
+    "scheduled_date": "2027-03-10",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (GCC Corporate FY Audit Cycle)"
   },
   "historical_notes": [
     {
@@ -338,6 +341,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 15.81,
+      "ebitda": 690.6,
+      "fcf": 222.7,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
       "price": null,
       "ytm": null,

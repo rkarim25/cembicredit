@@ -465,11 +465,37 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "BB Positive (S&P) / zaAAA",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
     "expected_date": "2027-06-08",
     "period": "FY 2027 Audited (Mar-YE)",
-    "source": "Telkom SA JSE SENS Cycle"
-  }
+    "source": "Telkom SA JSE SENS Cycle",
+    "scheduled_date": "2027-06-30",
+    "period_reporting": "FY2027",
+    "confirmation_status": "Estimated (SA Public/Telco Mar-YE Annual Cycle)"
+  },
+  "annotations": [
+    {
+      "issuer_id": "telkom_sa",
+      "issuer_name": "Telkom SA SOC Ltd",
+      "sector": "Telecommunications",
+      "topic": "H1_FY27 Primary Credit Baseline",
+      "source": "Telkom SA SOC Ltd H1 FY2027 Interim Results (6M ended 30-Sep-26, JSE, Nov-26), read 06-Dec-26",
+      "note": "H1 FY27 (ended 30-Sep-26): Rev R22,537m (+2.0% YoY), EBITDA R6,375m (+5.8% YoY, 28.3% margin), Capex ~R2,200m (9.9% intensity), FCF R998m (+37.8% YoY), Net Debt/EBITDA 0.6x."
+    }
+  ]
 }

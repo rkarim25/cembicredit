@@ -16,7 +16,7 @@
     "model_file": "MOL_Group_Credit_Model.xlsx",
     "notion_id": "3e01d0ad-68c6-8168-8d54-e9b5f3d2a820",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/MOL_Group_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2026-12-30",
     "model_type": "corp",
     "fcf_2024a": -22.2,
     "net_leverage_2024a": 1.1,
@@ -24,6 +24,17 @@
     "financials_currency": "USD"
   },
   "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "MOL Group FY2024/FY2025 Audited Consolidated Annual Reports (IR), read 12-Dec-26",
+      "revenue": 23230.0,
+      "net_leverage": 0.74,
+      "observations": {
+        "notes": "FY24 consolidated net sales revenue $23,230m; net debt/EBITDA 0.74x."
+      }
+    },
     {
       "period": "2025A",
       "is_audited": true,
@@ -58,18 +69,8 @@
       "capex": 982.0,
       "tax_expense": 356.0,
       "fcf": 1366.0,
-      "cash_interest": 106.6
-    },
-    {
-      "period": "2024A",
-      "is_audited": true,
-      "currency": "USD",
-      "source": "MOL Group FY2024/FY2025 Audited Consolidated Annual Reports (IR), read 12-Dec-26",
-      "revenue": 23230.0,
-      "net_leverage": 0.74,
-      "observations": {
-        "notes": "FY24 consolidated net sales revenue $23,230m; net debt/EBITDA 0.74x."
-      }
+      "cash_interest": 106.6,
+      "operating_cash_flow": 2748.0
     }
   ],
   "supplementary_data": {
@@ -1371,6 +1372,19 @@
       "date": "2026-12-29",
       "period_name": "2026-12-29",
       "timestamp": "2026-12-29T05:34:14.450782",
+      "rating": "BBB-",
+      "price": 98.0,
+      "ytm": 5.5,
+      "spread_bp": 145,
+      "net_leverage": 0.74,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
       "rating": "BBB-",
       "price": 98.0,
       "ytm": 5.5,

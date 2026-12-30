@@ -1,0 +1,282 @@
+{
+  "metadata": {
+    "id": "dangote_cement",
+    "name": "Dangote Cement Plc",
+    "ticker": "DANGCEM",
+    "country": "Nigeria",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
+    "tier": "Single-B / Core African Industrial Blue-Chip",
+    "benchmark_bond": "DANGCEM N190bn Senior Unsecured Domestic Bonds (11.85%-23.50%, 2027-2034)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Dangote_Cement_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Dangote_Cement_Credit_Model.xlsx",
+    "last_updated": "2026-12-30",
+    "model_type": "corporate",
+    "financials_currency": "NGN",
+    "provenance": "Built 30-Dec-26 from Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26) & Unaudited Q3/9M 2026 Interim Financial Statements (27-Oct-26), NGN m.",
+    "fcf_2024a": 56060.0,
+    "net_leverage_2024a": 1.52,
+    "notion_id": "4461d0ad-68c6-81c6-a030-cdb27cb225ce"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "Dangote Cement Plc FY2025 Annual Report Comparative (KPMG, 28-Feb-26, NGN m)",
+      "revenue": 3580550.0,
+      "calculated_ebitda": 1381001.0,
+      "reported_ebitda": 1381001.0,
+      "ebitda": 1381001.0,
+      "da": 228959.0,
+      "ebit": 1152042.0,
+      "net_profit": 503247.0,
+      "cfo": 821184.0,
+      "operating_cash_flow": 821184.0,
+      "capex": 423454.0,
+      "cash_interest": 341670.0,
+      "tax_expense": 174458.0,
+      "fcf": 56060.0,
+      "cash": 449831.0,
+      "gross_debt": 2543956.0,
+      "total_debt": 2543956.0,
+      "net_debt": 2094125.0,
+      "net_leverage": 1.52,
+      "total_assets": 6403238.0,
+      "equity": 2175245.0,
+      "total_equity": 2175245.0,
+      "observations": {
+        "notes": "FY24 rev N3,580.6bn, EBIT N1,152.0bn, Calc EBITDA N1,381.0bn (38.6% margin). Note Dangote reports Interest Paid (N341.7bn) under Financing CF; FCF = CFO N821.2bn - Cash Capex N423.5bn (PPE+Intang) - Interest Paid N341.7bn = N56.1bn. Debt: N2,511.8bn borrowings (incl N318.1bn OD) + N32.2bn leases."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "NGN",
+      "source": "Dangote Cement Plc FY2025 Audited Annual Report (KPMG, 28-Feb-26, NGN m)",
+      "revenue": 4306704.0,
+      "calculated_ebitda": 1980303.0,
+      "reported_ebitda": 1981100.0,
+      "ebitda": 1980303.0,
+      "da": 215026.0,
+      "ebit": 1765277.0,
+      "net_profit": 1014921.0,
+      "cfo": 1710762.0,
+      "operating_cash_flow": 1710762.0,
+      "capex": 497726.0,
+      "cash_interest": 397637.0,
+      "tax_expense": 159584.0,
+      "fcf": 815399.0,
+      "cash": 397569.0,
+      "gross_debt": 1111308.0,
+      "total_debt": 1111308.0,
+      "net_debt": 713739.0,
+      "net_leverage": 0.36,
+      "total_assets": 6040727.0,
+      "equity": 2620136.0,
+      "total_equity": 2620136.0,
+      "observations": {
+        "notes": "Breakout FY25 deleveraging: EBITDA +43.4% to N1,980.3bn (46.0% margin), NI >2x to N1,014.9bn. Net borrowings ex-leases plunged from N2,061.9bn to N682.9bn (N713.7bn incl leases, 0.36x) as LC/bank debt dropped >N1.4tn. FCF (CFO-Capex-IntPaid) = N815.4bn."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "NGN",
+      "source": "Dangote Cement Plc Unaudited Q3/9M 2026 Interim Financial Statements (27-Oct-26, NGN m)",
+      "revenue": 3774208.0,
+      "calculated_ebitda": 1766113.0,
+      "reported_ebitda": 1766330.0,
+      "ebitda": 1766113.0,
+      "da": 198368.0,
+      "ebit": 1567745.0,
+      "net_profit": 974794.0,
+      "cfo": 1826577.0,
+      "operating_cash_flow": 1826577.0,
+      "capex": 303163.0,
+      "cash_interest": 88607.0,
+      "tax_expense": 97737.0,
+      "fcf": 1434807.0,
+      "cash": 592668.0,
+      "gross_debt": 566286.0,
+      "total_debt": 566286.0,
+      "net_debt": -26382.0,
+      "net_leverage": null,
+      "total_assets": 6150424.0,
+      "equity": 2680644.0,
+      "total_equity": 2680644.0,
+      "observations": {
+        "notes": "9M26 EBITDA N1,766.3bn (46.8% margin), CFO N1,826.6bn & Financing Interest Paid plunged to N88.6bn -> FCF N1,434.8bn! Swung to net cash position: N592.7bn cash vs N477.8bn bank/bond debt + N63.8bn DIL related-party loan + N24.8bn leases = N26.4bn net cash incl. leases (N51.1bn ex-leases reported!)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "instrument": "DANGCEM Series Senior Unsecured Domestic Bonds (N190bn 11.85%-23.50%, 2027-2034)",
+      "instrument_type": "Senior Unsecured Domestic Bonds",
+      "currency": "NGN",
+      "amount_issued_m": 190000.0,
+      "amount_outstanding_m": 190000.0,
+      "coupon": "11.85%-23.50% Fixed",
+      "maturity_date": "2027-2034",
+      "seniority": "Senior Unsecured"
+    },
+    {
+      "instrument": "Unsecured & Secured Bank Term Loans / Overdrafts / Trade LC Facilities",
+      "instrument_type": "Bank Facilities",
+      "currency": "NGN",
+      "amount_outstanding_m": 287774.0,
+      "coupon": "Mixed NGN/Pan-Africa",
+      "maturity_date": "2026-2030",
+      "seniority": "Senior Unsecured / Partially Secured (N106.2bn)"
+    },
+    {
+      "instrument": "Related-Party Working Capital Loan from Dangote Industries Ltd (DIL)",
+      "instrument_type": "Intercompany Loan",
+      "currency": "NGN",
+      "amount_outstanding_m": 63759.0,
+      "coupon": "20.0%",
+      "maturity_date": "2026",
+      "seniority": "Subordinated / Unsecured"
+    },
+    {
+      "instrument": "IFRS 16 Lease Liabilities",
+      "instrument_type": "Lease Liabilities",
+      "currency": "NGN",
+      "amount_outstanding_m": 24753.0,
+      "coupon": "Implied",
+      "maturity_date": "2026-2034",
+      "seniority": "Lease Obligation"
+    }
+  ],
+  "debt_maturities": {
+    "2026_st_borrowings": 203235.0,
+    "2026_st_related_party": 63759.0,
+    "2026_st_leases": 2463.0,
+    "2027_plus_lt_borrowings": 274539.0,
+    "2027_plus_lt_leases": 22290.0,
+    "total_incl_leases_ngn_m": 566286.0,
+    "source": "Dangote Cement Unaudited Q3/9M 2026 Condensed FS BS & Note 24 (NGN m)"
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 102.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 102.0,
+    "implied_stress_ev_multiple": "Net Cash Industrial Monopoly (-0.01x LTM Net Leverage)",
+    "restructuring_framework": "Nigeria CAMA 2020 / Domestic Bond Programme",
+    "thesis": "Sub-Saharan Africa's dominant cement producer (~52Mtpa capacity, ~60% Nigeria market share) transitioned to net cash (N51.1bn ex-leases / N26.4bn incl. leases) in 9M26 on N1.43tn FCF after N2.0tn multi-year debt reduction."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Nigerian bond & bank covenants well inside thresholds: Net Debt / EBITDA 0.36x YE25 -> Net Cash -0.01x at Sep-26.",
+    "liquidity_covenant": "Cash N592.7bn covers entire N566.3bn consolidated debt + lease stack by 1.05x as at 30-Sep-26.",
+    "headroom": "Exceptional headroom; cash interest coverage >19x in 9M26 (EBITDA N1,766.3bn vs cash interest N88.6bn)."
+  },
+  "rcf_facility_liquidity": {
+    "facility": "Uncommitted / Revolving Nigerian Tier-1 Bank Overdraft, CP Programme & Trade Credit Lines",
+    "cash_and_equivalents_ngn_m": 592668.0,
+    "undrawn_committed_facilities": "Substantial Nigerian CP & bank trade-finance headroom alongside N592.7bn unrestricted cash covering 100% of gross debt.",
+    "maturity": "Short-term trade/CP lines + 2027-2034 bond stack",
+    "notes": "9M26 repaid ~N540bn+ of bank/related-party debt (DIL related party loan cut from N373.0bn to N63.8bn) from organic cash generation."
+  },
+  "management_guidance_tracker": [
+    {
+      "metric": "Pan-Africa Clinker / Capacity Expansion",
+      "guidance": "Scale Cote d'Ivoire 3.0Mt & Ethiopia/Senegal lines",
+      "actual_9m26": "Cash capex N303.2bn (gross additions N566.7bn)",
+      "status": "On Track"
+    },
+    {
+      "metric": "Gross Debt Reduction",
+      "guidance": "Pay down high-cost short-term & LC debt",
+      "actual_9m26": "Swung to N51.1bn ex-lease net cash (from N2.06tn net debt YE24)",
+      "status": "Ahead"
+    }
+  ],
+  "credit_view": {
+    "last_updated": "2026-12-30",
+    "verdict": {
+      "stance": "Overweight / Premier African Industrial Anchor",
+      "summary": "Dangote Cement completed a remarkable two-year deleveraging cycle, swinging from N2,094bn net debt (YE24) to N26.4bn consolidated net cash incl. leases (N51.1bn ex-leases) at 30-Sep-26. Robust pricing power in Nigeria lifted 9M26 EBITDA to N1,766.3bn (46.8% margin), slashing financing interest paid to N88.6bn and delivering N1,434.8bn FCF."
+    },
+    "positives": [
+      "Fortress net cash balance sheet: N592.7bn cash completely covers N541.5bn bank/bond/related-party borrowings + N24.8bn leases at 30-Sep-26.",
+      "Pricing power & Pan-African clinker integration (~52Mtpa): 9M26 EBITDA margin expanded to 46.8% (46.0% FY25 vs 38.6% FY24).",
+      "Interest bill collapsed from N397.6bn (FY25) to N88.6bn (9M26) as short-term LCs and DIL loans were paid down."
+    ],
+    "negatives": [
+      "Related-party working-capital governance history (N63.8bn residual 20% DIL loan at Sep-26, though down sharply from N373.0bn YE25) and heavy dividend payouts (N750bn+ FY25/26 cycle).",
+      "Unpaid capex supplier credits (N344bn FY25 additions difference) and Senegal/Cote d'Ivoire expansion spend (N566.7bn 9M26 additions) require monitoring.",
+      "Nigerian domestic demand cyclicality & regional FX/energy cost volatility across 10 African operating countries."
+    ],
+    "background": "Flagship industrial arm of Dangote Group (~85% Dangote Industries Ltd owned) operating 52Mtpa+ cement/clinker capacity across Nigeria (Obajana, Ibese, Gboko, Okpella) and 9 Pan-African markets.",
+    "recent_drivers": [
+      "Q3/9M 2026 interim results (27-Oct-26): rev N3,774.2bn, reported EBITDA N1,766.3bn (46.8% margin), Net Profit N974.8bn, CFO N1,826.6bn.",
+      "Net debt eliminated: swung to N51.1bn ex-lease net cash (N26.4bn net cash incl. N24.8bn leases) vs N682.9bn ex-lease net debt YE25 and N2,061.9bn YE24.",
+      "DIL related-party borrowing cut 83% YTD from N373.0bn to N63.8bn alongside steady repayment of expensive short-term facilities."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-28",
+        "event": "FY2026 Audited Annual Report & Dividend Declaration (Estimated)",
+        "impact": "Positive \u2014 confirms full-year net cash position and Cote d'Ivoire commissioning capex."
+      },
+      {
+        "date": "2027-H1",
+        "event": "Potential Domestic Bond / CP Refinancing or Eurobond Debut Evaluation",
+        "impact": "Neutral \u2014 zero pressing refi need with N592.7bn cash covering total debt >1.0x."
+      }
+    ],
+    "management_questions": [
+      "Following net cash inflection at Sep-26, what target gross leverage / dividend payout policy will apply once Pan-African expansion capex peaks?",
+      "How much of the N566.7bn 9M26 asset additions vs N303.2bn cash capex reflects vendor/EPC deferred payment obligations maturing in 2027?",
+      "Will the remaining N63.8bn DIL related-party facility be fully retired at year-end 2026?",
+      "What are the energy/gas supply mix improvements across Pan-Africa ex-Nigeria to sustain >=45% group EBITDA margins?"
+    ]
+  },
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-28",
+    "period_reporting": "FY2026",
+    "confirmation_status": "Estimated (Late-Feb Annual Audit Cycle)",
+    "ir_webcast_url": "https://www.dangotecement.com/investors/"
+  },
+  "annotations": [
+    {
+      "issuer_id": "dangote_cement",
+      "issuer_name": "Dangote Cement Plc",
+      "sector": "Materials",
+      "topic": "9M26 Net Cash Inflection & N1.43tn FCF Generation",
+      "source": "Dangote Cement Q3/9M 2026 FS (27-Oct-26)",
+      "note": "Gross borrowings (excl leases) cut from N2,511.8bn (YE24) -> N1,080.5bn (YE25) -> N541.5bn (Sep-26; N477.8bn bank/bond + N63.8bn DIL) against N592.7bn cash = N51.1bn ex-lease net cash (N26.4bn net cash incl N24.8bn leases)."
+    }
+  ],
+  "historical_notes": [
+    {
+      "date": "2026-12-30",
+      "title": "Initial Issuer Build \u2014 FY24/FY25 Audited & Q3/9M-26 Primary Filings",
+      "source": "Dangote Cement AR25 & Q3-26 FS",
+      "status": "Active Baseline",
+      "summary": "Captured full FY24-9M26 P&L, Financing-adjusted FCF waterfall, domestic bond stack, and multi-year deleveraging to net cash."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2026-12-30",
+      "period_name": "2026-12-30",
+      "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.52,
+      "ebitda": 1381001.0,
+      "fcf": 56060.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}
