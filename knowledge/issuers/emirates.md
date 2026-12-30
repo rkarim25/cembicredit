@@ -21,6 +21,9 @@ _USD m unless the record says otherwise; audited years only._
 - Model: `models/Emirates_Group_Credit_Model.xlsx`; Cognitive Credit: not covered or not downloaded.
 - Record last updated: 2026-11-28.
 - Colombia foreign-currency ratings: S&P BB- stable (08-Apr-26), Fitch BB stable (16-Dec-25), Moody's Baa3 stable (26-Jun-25) (SEC prospectus of the Republic of Colombia, 2026) [24-Dec-26]
+- Moody's revised Colombia's outlook to negative from stable and affirmed Baa3 on 17-Dec-26 (Portafolio and MarketScreener, Dec-26) [30-Dec-26]
+- Fitch affirmed Turkey at BB-, stable outlook, on 17-Jul-26 (Türkiye Today, Jul-26) [30-Dec-26]
+- Moody's raised Egypt to B3 from Caa1 with a positive outlook on 16-Oct-26 (secondary press, Oct-26) [30-Dec-26]
 
 ## 1. Business and jurisdiction
 ## 2. Financials and liquidity
@@ -28,12 +31,21 @@ _USD m unless the record says otherwise; audited years only._
 ## 4. Ownership, governance, sovereign links
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
+- UST par yields on 29-Dec-26: 2Y 4.85%, 5Y 4.89%, 10Y 5.07%, 30Y 5.46%; 10Y high since 16-Sep-26 was 5.31% on 05-Oct-26 (US Treasury, 29-Dec-26) [30-Dec-26]
+- Brent settled at USD 89.37 and WTI at USD 78.93 on 29-Dec-26 (Nation Thailand, 29-Dec-26) [30-Dec-26]
+- DXY was about 106.77 on 30-Dec-26, near a 22-month high (Reuters via Global Banking & Finance, 30-Dec-26) [30-Dec-26]
+- Spreads at 31-Aug-26: EMBI GD 235bp, CEMBI BD 240bp (SSGA, 16-Sep-26) [30-Dec-26]
+- Spreads at 30-Nov-26: EMBI GD 219bp, CEMBI BD 213bp (SSGA, 18-Dec-26) [30-Dec-26]
 ## 6. Catalysts and events
 - 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26) [24-Dec-26]
 - 26-Jan-27 Brazil Copom meeting begins, decision 27-Jan-27 (Focus coverage, 21-Dec-26) [24-Dec-26]
 - 26-Jan-27 Chile BCCh meeting concludes, begins 25-Jan-27 (BCCh, 15-Dec-26) [24-Dec-26]
 - 29-Jan-27 BanRep rate decision (BanRep, Dec-26) [24-Dec-26]
 - 03-Feb-27 RBI MPC begins, runs to 05-Feb-27 (RBI coverage, 04-Dec-26) [24-Dec-26]
+- 08-Jan-27 US December employment report (BLS, 04-Dec-26) [30-Dec-26]
+- 13-Jan-27 US December CPI (BLS, 10-Dec-26) [30-Dec-26]
+- 27-Jan-27 FOMC decision, meeting of 26–27-Jan-27 (Federal Reserve calendar, Dec-26) [30-Dec-26]
+- 19-Mar-27 US stopgap funding expires (CNBC, 12-Dec-26) [30-Dec-26]
 ## 7. Questions for management
 - Confirm total gross lease + financial debt at 31-Mar-26 and H1 FY27 dividend distributions to ICD.
 - Detail Boeing 777X delivery delays and 2027-2029 fleet capex commitments.
@@ -69,3 +81,21 @@ _(levels from Reza via [BBG]; never from memory)_
 - [Calendar] 26-Jan-27 Chile BCCh meeting concludes, begins 25-Jan-27 (BCCh, 15-Dec-26)
 - [Calendar] 29-Jan-27 BanRep rate decision (BanRep, Dec-26)
 - [Calendar] 03-Feb-27 RBI MPC begins, runs to 05-Feb-27 (RBI coverage, 04-Dec-26)
+
+### 30-Dec-26 (run 2026-12-30_0800_em-macro-regime-us-rates-dollar-commodities-and-risk-appetit)
+- [Monetary] The FOMC's 09-Dec-26 median projections put the policy rate at 4.1% for end-2026 and 4.6% for end-2027, with core PCE at 3.3% and 2.7% (Federal Reserve SEP, 09-Dec-26)
+- [Market] UST par yields on 29-Dec-26: 2Y 4.85%, 5Y 4.89%, 10Y 5.07%, 30Y 5.46%; 10Y high since 16-Sep-26 was 5.31% on 05-Oct-26 (US Treasury, 29-Dec-26)
+- [Market] Brent settled at USD 89.37 and WTI at USD 78.93 on 29-Dec-26 (Nation Thailand, 29-Dec-26)
+- [Market] DXY was about 106.77 on 30-Dec-26, near a 22-month high (Reuters via Global Banking & Finance, 30-Dec-26)
+- [Market] Spreads at 31-Aug-26: EMBI GD 235bp, CEMBI BD 240bp (SSGA, 16-Sep-26)
+- [Market] Spreads at 30-Nov-26: EMBI GD 219bp, CEMBI BD 213bp (SSGA, 18-Dec-26)
+- [Snapshot] Moody's revised Colombia's outlook to negative from stable and affirmed Baa3 on 17-Dec-26 (Portafolio and MarketScreener, Dec-26)
+- [Snapshot] Fitch affirmed Turkey at BB-, stable outlook, on 17-Jul-26 (Türkiye Today, Jul-26)
+- [Snapshot] Moody's raised Egypt to B3 from Caa1 with a positive outlook on 16-Oct-26 (secondary press, Oct-26)
+- [Politics] Democrats won control of both houses of the US Congress on 03-Nov-26 (NPR via KUOW, 03-Nov-26)
+- [Fiscal] US stopgap funding was signed on 12-Dec-26 and runs to 19-Mar-27 (CNBC, 12-Dec-26)
+- [Politics] Brazil's electoral court admitted Flávio Bolsonaro's abuse-of-power action against the Lula–Alckmin ticket on 22-Dec-26 (O Povo, 23-Dec-26)
+- [Calendar] 08-Jan-27 US December employment report (BLS, 04-Dec-26)
+- [Calendar] 13-Jan-27 US December CPI (BLS, 10-Dec-26)
+- [Calendar] 27-Jan-27 FOMC decision, meeting of 26–27-Jan-27 (Federal Reserve calendar, Dec-26)
+- [Calendar] 19-Mar-27 US stopgap funding expires (CNBC, 12-Dec-26)

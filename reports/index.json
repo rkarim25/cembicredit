@@ -1,5 +1,14 @@
 [
   {
+    "topic": "EM macro regime: US rates, dollar, commodities and risk appetite",
+    "slug": "em-macro-regime-us-rates-dollar-commodities-and-risk-appetit",
+    "updated": "30-Dec-26",
+    "status": "Draft",
+    "open_items": 8,
+    "run": "2026-12-30_0800_em-macro-regime-us-rates-dollar-commodities-and-risk-appetit",
+    "path": "reports/em-macro-regime-us-rates-dollar-commodities-and-risk-appetit.md"
+  },
+  {
     "topic": "South Africa sovereign credit",
     "slug": "south-africa-sovereign-credit",
     "updated": "30-Dec-26",
@@ -547,15 +556,6 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
-  },
-  {
-    "topic": "EM macro regime: US rates, dollar, commodities and risk appetite",
-    "slug": "em-macro-regime-us-rates-dollar-commodities-and-risk-appetit",
-    "updated": "05-Nov-26",
-    "status": "Draft",
-    "open_items": 9,
-    "run": "2026-11-05_1200_em-macro-regime-us-rates-dollar-commodities-and-risk-appetit",
-    "path": "reports/em-macro-regime-us-rates-dollar-commodities-and-risk-appetit.md"
   },
   {
     "topic": "Tullow Oil",
