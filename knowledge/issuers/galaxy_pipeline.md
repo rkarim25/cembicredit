@@ -21,14 +21,20 @@ _USD m unless the record says otherwise; audited years only._
 - Benchmark bond: GALAXY 2.625% Mar 2036 ($1.55bn, XS2249741245) & 2.940% Sep 2040 ($1.88bn, XS2300197030).
 - Model: `models/Galaxy_Pipeline_Credit_Model.xlsx`; Cognitive Credit: not covered or not downloaded.
 - Record last updated: 2026-12-24.
+- Mozambique: Moody's Caa3 stable (Sep-26), S&P CCC negative (25-Sep-26), Fitch CC (Dec-26) (Club of Mozambique and Lusa, Sep-Dec-26) [31-Dec-26]
 
 ## 1. Business and jurisdiction
 ## 2. Financials and liquidity
 ## 3. Capital structure and documentation
+- Senegal: bondholder steering committee reporting about $3.2bn face asks for treatment of TRS and regional development finance exposures and simultaneous talks (committee statement, 29-Dec-26) [31-Dec-26]
+- Senegal: IMF DSA classifies TRS as external debt; gross stock about $1.78bn at end-2025, treatment left to negotiation (CNBC Africa/Reuters, 22-Dec-26) [31-Dec-26]
 ## 4. Ownership, governance, sovereign links
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 ## 6. Catalysts and events
+- 29-Dec-26: Ethiopia new-bond payment of $183.59m principal and $88.01m interest due; payment not confirmed on the day (The Reporter, 26-Dec-26; Frontline Africa, 29-Dec-26) [31-Dec-26]
+- 15-Jan-27: Ethiopia interest of about $21.95m due on the 6.15% 2029 notes (The Reporter, 26-Dec-26) [31-Dec-26]
+- 15-Jul-27: Ethiopia principal of $101.99m and interest of about $21.95m due; about $306m principal follows in Jul-28 and Jul-29 (The Reporter, 26-Dec-26) [31-Dec-26]
 ## 7. Questions for management
 _(none recorded yet)_
 ## Data sources
@@ -37,3 +43,15 @@ _(none recorded yet)_
 
 ## Dated facts log
 - Initiated USD project-bond model: FY25 AssetCo dividends $818.8m, interest paid $178.5m, principal amortised $383.2m, amortised debt $6,337.0m (Q3-26 liabilities $5.96bn, DSCR 1.45x), Aa2/AA. (Galaxy FY24-FY25 Audited FS & Q3-26 Quarterly Update (USD m), 2026-12-24)
+
+### 31-Dec-26 (run 2026-12-31_1149_frontier-sovereign-restructurings-common-framework-pipeline-)
+- [Restructuring] Senegal: bondholder steering committee reporting about $3.2bn face asks for treatment of TRS and regional development finance exposures and simultaneous talks (committee statement, 29-Dec-26)
+- [Restructuring] Senegal: IMF DSA classifies TRS as external debt; gross stock about $1.78bn at end-2025, treatment left to negotiation (CNBC Africa/Reuters, 22-Dec-26)
+- [IMF] Senegal: DSA targets by end-2031 are external debt at 55% of GDP in present value, external debt service at 24% of revenue and 22% of exports (CNBC Africa/Reuters, 22-Dec-26)
+- [Calendar] 29-Dec-26: Ethiopia new-bond payment of $183.59m principal and $88.01m interest due; payment not confirmed on the day (The Reporter, 26-Dec-26; Frontline Africa, 29-Dec-26)
+- [Calendar] 15-Jan-27: Ethiopia interest of about $21.95m due on the 6.15% 2029 notes (The Reporter, 26-Dec-26)
+- [Calendar] 15-Jul-27: Ethiopia principal of $101.99m and interest of about $21.95m due; about $306m principal follows in Jul-28 and Jul-29 (The Reporter, 26-Dec-26)
+- [IMF] Zambia: 36-month ECF of $1.43bn approved 14-Dec-26, about $205m available immediately (allAfrica, 16-Dec-26)
+- [Snapshot] Mozambique: Moody's Caa3 stable (Sep-26), S&P CCC negative (25-Sep-26), Fitch CC (Dec-26) (Club of Mozambique and Lusa, Sep-Dec-26)
+- [Fiscal] Gabon: arrears CFA1,198.8bn at Jun-26, of which external CFA437.3bn (CNBC Africa/Reuters, 19-Oct-26)
+- [Fiscal] Gabon: audit puts government debt at 68.9% of GDP at end-2025, against 84.2% per the IMF and 80.5% per Fitch (MarketForces, 22-Nov-26)
