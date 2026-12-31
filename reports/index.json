@@ -1,5 +1,14 @@
 [
   {
+    "topic": "Turkey sovereign credit",
+    "slug": "turkey-sovereign-credit",
+    "updated": "31-Dec-26",
+    "status": "Draft",
+    "open_items": 9,
+    "run": "2026-12-31_0502_turkey-sovereign-credit",
+    "path": "reports/turkey-sovereign-credit.md"
+  },
+  {
     "topic": "EM macro regime: US rates, dollar, commodities and risk appetite",
     "slug": "em-macro-regime-us-rates-dollar-commodities-and-risk-appetit",
     "updated": "30-Dec-26",
@@ -565,14 +574,5 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
-  },
-  {
-    "topic": "Turkey sovereign credit",
-    "slug": "turkey-sovereign-credit",
-    "updated": "05-Nov-26",
-    "status": "Draft",
-    "open_items": 12,
-    "run": "2026-11-05_1000_turkey-sovereign-credit",
-    "path": "reports/turkey-sovereign-credit.md"
   }
 ]

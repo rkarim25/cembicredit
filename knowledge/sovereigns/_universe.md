@@ -1,6 +1,6 @@
 # HY CEEMEA sovereign universe
 
-_Status table regenerated 30-Dec-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
+_Status table regenerated 31-Dec-26 by the pipeline from knowledge pages and reports. Ratings are the latest filed on each page (agency by agency, dated there)._
 
 | Sovereign | Page | Latest report | Updated | Open items | Ratings (as filed) |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ _Status table regenerated 30-Dec-26 by the pipeline from knowledge pages and rep
 | Morocco | `knowledge/sovereigns/morocco.md` | `reports/morocco-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Mar-26); Moody's Ba1 (Positive, 06-Mar-26); Fitch BB+ (Stable, 17-Sep-26) (Rating Agencies, Sep-26). |
 | Mozambique | `knowledge/sovereigns/mozambique.md` | `reports/mozambique-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch LTFC CC (24-Jul-26); S&P LTFC CCC / LC SD (25-Sep-26); Moody's LTFC Caa3 Stable (18-Oct-24). |
 | Namibia | `knowledge/sovereigns/namibia.md` | `reports/namibia-sovereign-credit.md` | 08-Oct-26 | 8 |  |
-| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 29-Dec-26 | 10 | | Import cover | 6.3 months | end-2026F (months of current external payments) | Fitch via Nairametrics | |
+| Nigeria | `knowledge/sovereigns/nigeria.md` | `reports/nigeria-sovereign-credit.md` | 29-Dec-26 | 10 | | Current account | 6.4 % GDP | 2026F | Fitch via Nairametrics | |
 | North Macedonia | `knowledge/sovereigns/north-macedonia.md` | `reports/north-macedonia-sovereign-credit.md` | 08-Oct-26 | 9 |  |
 | Oman | `knowledge/sovereigns/oman.md` | `reports/oman-sovereign-credit.md` | 08-Oct-26 | 9 | Ratings: S&P BBB- (Stable, 27-Sep-24, affirmed Sep-26); Moody's Baa3 (Stable, 10-Jul-25); Fitch BBB- (Positive, 04-Dec-26 — revised from Sta |
 | Pakistan | `knowledge/sovereigns/pakistan.md` | `reports/pakistan-sovereign-credit.md` | 08-Oct-26 | 10 |  |
@@ -56,7 +56,7 @@ _Status table regenerated 30-Dec-26 by the pipeline from knowledge pages and rep
 | Tajikistan | `knowledge/sovereigns/tajikistan.md` | `reports/tajikistan-sovereign-credit.md` | 08-Oct-26 | 8 |  |
 | Thailand | `knowledge/sovereigns/thailand.md` | none yet |  |  |  |
 | Tunisia | `knowledge/sovereigns/tunisia.md` | `reports/tunisia-sovereign-credit.md` | 08-Oct-26 | 5 | Ratings: Fitch B- (Stable) [08-Sep-26]; Moody's Caa1 (Stable) [16-Jul-26]. (Fitch / Moody's, 08-Sep-26) |
-| Turkey | `knowledge/sovereigns/turkey.md` | `reports/turkey-sovereign-credit.md` | 05-Nov-26 | 12 | | Real GDP growth | 2.6 % | 2026F (Fitch Dec-26 outlook) | Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) | |
+| Turkey | `knowledge/sovereigns/turkey.md` | `reports/turkey-sovereign-credit.md` | 31-Dec-26 | 9 | | Real GDP growth | 2.6 % | 2026F (Fitch Dec-26 outlook) | Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) | |
 | UAE credit | `knowledge/sovereigns/uae-credit.md` | none yet |  |  |  |
 | UAE | `knowledge/sovereigns/uae.md` | `reports/uae-sovereign-credit.md` | 09-Oct-26 | 7 |  |
 | Ukraine | `knowledge/sovereigns/ukraine.md` | `reports/ukraine-sovereign-credit.md` | 23-Dec-26 | 10 | Ratings: S&P CCC+/Stable (22-Jan-26), Fitch CCC (22-Dec-25), Moody's Ca/Caa3 (Rating Agencies, Jan-26) |

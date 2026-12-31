@@ -125340,85 +125340,85 @@ window.SOVEREIGNS = [
   "region": "CEEMEA",
   "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "19-Dec-26",
+  "asof": "31-Dec-26",
   "fx_regime": "managed float",
-  "commodity": "Net energy importer; Brent is the price that matters (USD 112.44 on 30-Oct-26, +13% in October; S&P names Turkey among the importers most exposed to the oil shock)",
+  "commodity": "Energy importer, with Brent the key price (USD 91.04 on 28-Dec-26); gold price affects reserve valuation",
   "ratings": {
    "fitch": {
     "rating": "BB-",
     "outlook": "Stable",
-    "date": "17-Jul-26"
+    "date": "21-Dec-26"
    },
    "sp": {
     "rating": "BB-",
     "outlook": "Stable",
-    "date": "17-Apr-26"
+    "date": "21-Dec-26"
    },
    "moodys": {
     "rating": "Ba3",
     "outlook": "Stable",
-    "date": "Jan-26"
+    "date": "25-Jul-25"
    }
   },
   "imf": {
-   "programme": null,
+   "programme": "None (2026 Article IV surveillance only)",
    "size_usd_bn": null,
    "approved": null,
    "next_review": null,
    "risk_of_debt_distress": null,
-   "source": "No IMF programme found in the adjudicated document; unconfirmed",
-   "asof": "05-Nov-26"
+   "source": "IMF 2026 Article IV staff statement, as republished",
+   "asof": "01-Dec-26"
   },
   "politics": {
-   "next_election": null,
-   "note": "Fitch flags a possible early election in late 2027",
-   "source": "Fitch via Voice of Emirates",
-   "asof": "18-Jul-26"
+   "next_election": "Officials have floated Mar-Apr 2028; Fitch expects late 2027 or early 2028",
+   "note": "Main credit risk is a change of economic team or pre-election fiscal and credit easing",
+   "source": "Reuters via Yahoo, 15-Oct-26; tafs.uz, 21-Dec-26",
+   "asof": "21-Dec-26"
   },
   "ind": {
-   "cpi_latest_yoy_pct": 29.77,
+   "cpi_latest_yoy_pct": 30.08,
    "policy_rate_pct": 36.0,
    "current_account_pct_gdp": -2.7,
-   "gross_reserves_usd_bn": 162.2,
-   "short_term_external_debt_usd_bn": 170.7,
-   "external_debt_pct_gdp": 31.8,
+   "gross_reserves_usd_bn": 143.26,
+   "short_term_external_debt_usd_bn": 236.3,
+   "external_debt_pct_gdp": 31.0,
    "gov_debt_pct_gdp": 29.5,
-   "fiscal_balance_pct_gdp": -5.2,
+   "fiscal_balance_pct_gdp": -3.1,
    "import_cover_months": 5.128,
    "fdi_net_pct_gdp": 0.81,
-   "real_gdp_growth_pct": 2.6,
+   "real_gdp_growth_pct": 2.7,
    "nominal_gdp_usd_bn": 1640.2,
-   "inflation_expectation_12m_pct": 23.89,
+   "inflation_expectation_12m_pct": 23.74,
    "gefr_usd_bn": 208.0,
    "current_account_4q_usd_bn": -39.03,
    "reserves_net_of_drains_usd_bn": 67.924,
-   "net_reserves_usd_bn": 137.1,
-   "ex_ante_real_rate_pct": 12.11,
-   "reserves_to_std": 0.95,
+   "net_reserves_usd_bn": 34.3,
+   "ex_ante_real_rate_pct": 12.26,
+   "reserves_to_std": 0.61,
    "reer_z_10y": 0.55,
    "reer_latest": 110.42,
    "reserves_12m_pct": -26.0,
    "ctot_12m_pct": -0.6,
-   "gefr_pct_reserves": 128.2
+   "gefr_pct_reserves": 145.2
   },
   "src": {
-   "cpi_latest_yoy_pct": "TurkStat via RT\u00c9 and Daily Sabah 03-Nov-26",
-   "policy_rate_pct": "TCMB one-week repo rate, MPC decision via H\u00fcrriyet Daily News 22-Oct-26",
+   "cpi_latest_yoy_pct": "TurkStat 03-Dec-26",
+   "policy_rate_pct": "TCMB MPC decision (Turkish Minute) 10-Dec-26",
    "current_account_pct_gdp": "TCMB, Jul-26 Jul-26",
-   "gross_reserves_usd_bn": "TCMB weekly data via Turkish press 23-Oct-26 | gross incl. gold (gold about USD 103bn, FX about USD 59bn); second-hand print",
-   "short_term_external_debt_usd_bn": "TCMB 30-Jun-26 | by remaining maturity",
-   "external_debt_pct_gdp": "HMB (Treasury and Finance Ministry) 30-Jun-26 | gross external debt USD 539.0bn",
-   "gov_debt_pct_gdp": "HMB 30-Jun-26 | central government debt",
-   "fiscal_balance_pct_gdp": "HMB, FY26 deficit tracking Aug-26",
+   "gross_reserves_usd_bn": "TCMB via H\u00fcrriyet Daily News 18-Dec-26 | Gross incl. gold (gold 86.18, FX 57.08)",
+   "short_term_external_debt_usd_bn": "TCMB via H\u00fcrriyet Daily News, 17-Dec-26 31-Oct-26 | Short-term external debt by remaining maturity (original maturity: USD 169.6bn)",
+   "external_debt_pct_gdp": "Finance Minister estimate; debt stock per AA, 20-Nov-26 30-Sep-26 | Gross external debt (USD 549.2bn) to GDP, approximate, on Finance Minister's GDP estimate",
+   "gov_debt_pct_gdp": "Ministry of Treasury and Finance (HMB) 30-Jun-26 | Central government debt",
+   "fiscal_balance_pct_gdp": "Medium-Term Programme, central government balance (ING) 07-Sep-26",
    "import_cover_months": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
    "fdi_net_pct_gdp": "World Bank WDI (FDI liabilities) 2025",
-   "real_gdp_growth_pct": "Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) 18-Dec-26",
+   "real_gdp_growth_pct": "IMF 2026 Article IV staff statement, as republished 01-Dec-26",
    "nominal_gdp_usd_bn": "IMF WEO 2026 08-Oct-26",
-   "inflation_expectation_12m_pct": "Market participants survey via H\u00fcrriyet Daily News (date unconfirmed) Oct-26",
+   "inflation_expectation_12m_pct": "December expectations survey average (H\u00fcrriyet Daily News) 30-Dec-26",
    "gefr_usd_bn": "TCMB/HMB 30-Jun-26 | CA deficit + external amortisation due in 12m",
    "current_account_4q_usd_bn": "IMF BOP 28-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 28-Dec-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
-   "net_reserves_usd_bn": "IMF International Liquidity and reserve template Aug-26 | gross reserves net of predetermined 1y drains (IMF international liquidity template); not net ex swaps and banks' FX required reserves",
+   "net_reserves_usd_bn": "Ekoturk 18-Dec-26 | Net reserves, press calculation; net ex swaps USD 3.9bn",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reserves_to_std": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-11 vs trailing 120-month mean (BIS real broad EER))",
@@ -125428,8 +125428,8 @@ window.SOVEREIGNS = [
    "gefr_pct_reserves": "derived from the inputs above ()"
   },
   "derived": {
-   "ex_ante_real_rate_pct": 12.11,
-   "reserves_to_std": 0.95,
+   "ex_ante_real_rate_pct": 12.26,
+   "reserves_to_std": 0.61,
    "reer_z_10y": 0.55,
    "reer_z_10y_note": "latest 2026-11 vs trailing 120-month mean (BIS real broad EER)",
    "reer_latest": 110.42,
@@ -125437,11 +125437,12 @@ window.SOVEREIGNS = [
    "reserves_12m_pct_note": "gross reserves incl. gold, 2025-11 to 2026-11 (IMF International Liquidity)",
    "ctot_12m_pct": -0.6,
    "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)",
-   "gefr_pct_reserves": 128.2
+   "gefr_pct_reserves": 145.2
   },
   "series": {
    "fiscal_balance_pct_gdp": {
-    "2026E": -5.2
+    "2026E": -3.1,
+    "2027F": -3.5
    },
    "current_account_pct_gdp": {
     "2026E": -2.7
@@ -125453,8 +125454,9 @@ window.SOVEREIGNS = [
     "2026E": 31.8
    },
    "real_gdp_growth_pct": {
-    "2026E": 2.8,
-    "2026F": 2.6
+    "2026E": 2.7,
+    "2026F": 2.6,
+    "2027F": 3.6
    },
    "nominal_gdp_usd_bn": {
     "2026E": 1640.2
@@ -128595,23 +128597,23 @@ window.SOVEREIGNS = [
    "fdi_liabilities_usd_bn": "IMF Balance of Payments (BPM6), quarterly; Direct investment, equity, net incurrence of liabilities (inward FDI equity flow), USD bn"
   },
   "asof_ind": {
-   "cpi_latest_yoy_pct": "Oct-26",
-   "policy_rate_pct": "Oct-26",
+   "cpi_latest_yoy_pct": "Nov-26",
+   "policy_rate_pct": "Dec-26",
    "current_account_pct_gdp": "2026 projection (range -2.6 to -2.8, midpoint)",
-   "gross_reserves_usd_bn": "23-Oct-26",
-   "short_term_external_debt_usd_bn": "30-Jun-26",
-   "external_debt_pct_gdp": "30-Jun-26",
+   "gross_reserves_usd_bn": "18-Dec-26",
+   "short_term_external_debt_usd_bn": "Oct-26",
+   "external_debt_pct_gdp": "Q3-26",
    "gov_debt_pct_gdp": "Q2-26",
    "fiscal_balance_pct_gdp": "2026E",
    "import_cover_months": "2025",
    "fdi_net_pct_gdp": "2025",
-   "real_gdp_growth_pct": "2026F (Fitch Dec-26 outlook)",
+   "real_gdp_growth_pct": "2026E",
    "nominal_gdp_usd_bn": "2026E",
-   "inflation_expectation_12m_pct": "Oct-26",
+   "inflation_expectation_12m_pct": "End-2027",
    "gefr_usd_bn": "Jun-26",
    "current_account_4q_usd_bn": "2025-Q4 to 2026-Q3",
    "reserves_net_of_drains_usd_bn": "2026-11",
-   "net_reserves_usd_bn": "Aug-26",
+   "net_reserves_usd_bn": "18-Dec-26",
    "ex_ante_real_rate_pct": "derived",
    "reserves_to_std": "derived",
    "reer_z_10y": "derived",
@@ -128621,8 +128623,8 @@ window.SOVEREIGNS = [
    "gefr_pct_reserves": "derived"
   },
   "report": {
-   "open_items": "12",
-   "updated": "05-Nov-26",
+   "open_items": "9",
+   "updated": "31-Dec-26",
    "status": "Draft"
   }
  },

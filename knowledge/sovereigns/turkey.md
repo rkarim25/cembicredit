@@ -63,6 +63,9 @@ Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_
 - EUR 2bn 8-year Eurobond due Mar-34, 5.15% coupon, EUR 6.5bn orders, issued Feb-26 (AGBI, Feb-26) [05-Nov-26]
 - Fitch BB-/Stable and S&P BB-/Stable reported maintained (tafs/Anadolu, 21-Dec-26) [28-Dec-26]
 - Moody's upgraded to Ba3 Stable from B1 on 25-Jul-25 (AGBI, Jul-25) [28-Dec-26]
+- Fitch and S&P BB-/Stable, unchanged in December 2026 reporting (tafs.uz, 21-Dec-26) [31-Dec-26]
+- Moody's Ba3/Stable after July 2026 periodic review; upgraded from B1 on 25-Jul-25 (Türkiye Today, 29-Dec-26; AGBI, Jul-25) [31-Dec-26]
+- EUR 1.25bn green bond due 2034 issued 19-Nov-26 at 6.125%; 2026 international issuance USD 13.6bn (Aposto, 17-Dec-26) [31-Dec-26]
 
 ## 1. External position
 - Gross external debt $539.0B, 31.8% of GDP, at 30-Jun-26 (HMB, 30-Jun-26) [08-Oct-26]
@@ -104,6 +107,12 @@ Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_
 - TCMB swaps with domestic banks USD 18.3bn at 11-Dec-26; corporate NDFs USD 9.1bn (ING via Bosphorus News, 17-Dec-26) [28-Dec-26]
 - Current account deficit USD 26.79bn in Jan–Oct-26; Oct-26 surplus USD 1.04bn (TCMB via Hürriyet Daily News, 11-Dec-26) [28-Dec-26]
 - 2027 external repayments USD 20.1bn, of which principal USD 12.7bn; planned sovereign issuance USD 13bn (ING, 11-Nov-26) [28-Dec-26]
+- Correction: USD 170.7bn at 30-Jun-26 is consistent with original-maturity short-term external debt (reported as 170.6bn), not remaining maturity (Turkish Minute, 17-Sep-26) [31-Dec-26]
+- Short-term external debt at end-Oct-26: USD 169.6bn original maturity, USD 236.3bn remaining maturity (Hürriyet Daily News citing TCMB, 17-Dec-26) [31-Dec-26]
+- Gross external debt USD 549.2bn at 30-Sep-26; public sector USD 203.8bn; original-maturity short-term USD 173.1bn (AA, 20-Nov-26) [31-Dec-26]
+- Gross reserves incl. gold USD 143.26bn at 18-Dec-26 (gold 86.18bn, FX 57.08bn); trough USD 136.7bn at 27-Nov-26 (Hürriyet Daily News, 24-Dec-26; Turkish Minute, 04-Dec-26) [31-Dec-26]
+- Net reserves USD 34.3bn and net ex swaps USD 3.9bn at 18-Dec-26, press calculation (Ekoturk, 24-Dec-26) [31-Dec-26]
+- Current account surplus USD 1.04bn in Oct-26; 12-month deficit USD 38.4bn (QNC, 12-Dec-26) [31-Dec-26]
 ## 2. Fiscal position
 - Central government debt 29.5% of GDP at Q2-26 (HMB, 30-Jun-26) [08-Oct-26]
 - Central government budget deficit tracking about 5.2% of GDP for FY26, post-earthquake reconstruction outlays (HMB, Aug-26) [08-Oct-26]
@@ -116,6 +125,8 @@ Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_
 - Central government debt 29.5% of GDP at Q2-26; FY26 deficit tracking about 5.2% of GDP (HMB, 30-Jun-26 and Aug-26) [05-Nov-26]
 - Sep-26 central government deficit TRY 532.2bn (TRY 309.6bn in Sep-25), primary deficit TRY 269.2bn; spending +34.1% y/y, revenue +22.7% (Ministry of Finance via Alo Maliye, 15-Oct-26) [05-Nov-26]
 - Budget deficit forecast 3.1% of GDP for 2026 and 3.5% for 2027 (Anadolu Agency, 16-Oct-26) [28-Dec-26]
+- 2027 programme: USD 13bn international issuance target; external debt service TRY 1,160.4bn; domestic borrowing TRY 6,761.7bn (Foreks, 30-Oct-26) [31-Dec-26]
+- Jan–Nov 2026 central government deficit TRY 2.18tn (Hürriyet Daily News, 15-Dec-26) [31-Dec-26]
 ## 3. Monetary and financial
 - Headline CPI 29.73% YoY (+1.84% MoM), core CPI-C 28.70% YoY, Sep-26 (TurkStat, 03-Oct-26) [08-Oct-26]
 - 1-week repo policy rate 37.00%, held at the Sep-26 MPC; fifth consecutive hold per the 07-Oct-26 run (TCMB, Sep-26) [08-Oct-26]
@@ -141,9 +152,14 @@ Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_
 - Policy rate held at 36% on 10-Dec-26; overnight lending 39%, borrowing 34.5%; one-week repo auctions suspended since late Nov-26 (TCMB decision via Türkiye Today; IMF mission, 01-Dec-26) [28-Dec-26]
 - Nov-26 CPI 30.08% y/y; 12-month expectation 24.11% (TurkStat and TCMB survey via Turkish Minute, 11-Dec-26) [28-Dec-26]
 - 2027 policy text: 5% target ±2pp, no FX level target, reserve strengthening to continue (TCMB via Dünya, 18-Dec-26) [28-Dec-26]
+- One-week repo auctions suspended 26-Nov-26, effective funding up 300bp to 39% (IMF staff statement as republished, 01-Dec-26) [31-Dec-26]
+- Policy rate held at 36% on 10-Dec-26, corridor 34.5% to 39% (Turkish Minute, 10-Dec-26) [31-Dec-26]
+- November 2026 CPI 30.08% y/y, 1.11% m/m (TurkStat, 03-Dec-26) [31-Dec-26]
+- 2027 policy: 5% target (±2pp), no exchange rate level commitment, reserve building as conditions allow (Hürriyet Daily News, 20-Dec-26) [31-Dec-26]
 ## 4. Growth and structure
 - Real GDP growth 3.4% for 2026E and nominal GDP $1,640.2B for 2026E (IMF WEO, 2026) [08-Oct-26]
 - Net monthly minimum wage up 30% to TL36,521 for 2027 (Arab News, 23-Dec-26) [28-Dec-26]
+- Net minimum wage for 2027 up 30% to TRY 36,521 (Arab News, 23-Dec-26) [31-Dec-26]
 ## 5. Institutions, politics, willingness
 - Domestic investment-fund crisis: SPK ordered 131 funds liquidated, over USD 18bn and 455,758 investors (run 2026-10-07_2235, tier 3 sources; liquidator banks and bank exposure are open [MANAGEMENT] items) [08-Oct-26]
 - SPK ordered the liquidation of 131 investment funds, over USD 18bn and 455,758 investors, as reported by tier 3 sources (run 2026-10-07_2235, 07-Oct-26) [08-Oct-26]
@@ -159,6 +175,7 @@ Monthly series held: contingent_drains_usd_bn, cpi_yoy_pct, ctot_net_export_gdp_
 - Elections scheduled 14-May-28; İmamoğlu convicted with a political ban in Nov-26, not final (Türkiye Today, 21-Dec-26; Turkish Minute, 18-Nov-26) [28-Dec-26]
 ## 6. IMF and official sector
 - 2026 Article IV mission: inflation 29.9% end-2026 and 23.7% end-2027; growth 2.7% and 3.6%; no programme described (IMF via Disruption Banking, 01-Dec-26) [28-Dec-26]
+- 2026 Article IV mission projects inflation 29.9% end-2026 and 23.7% end-2027, growth 2.7% in 2026 and 3.6% in 2027 (IMF statement as republished, 01-Dec-26) [31-Dec-26]
 ## 7. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
 - Borsa Istanbul had its worst month since 2008 in Sep-26 (Daily Sabah, Oct-26) [14-Oct-26]
@@ -166,6 +183,7 @@ _(levels from Reza via [BBG]; never from memory)_
 - Brent 111.11 on 22-Oct-26; IMF Oct-26 WEO oil assumption USD 95.74 for 2026 and USD 87.39 for 2027 (Trading Economics, 22-Oct-26; IMF WEO summaries, 13-Oct-26) [27-Oct-26]
 - Brent 112.44 on 30-Oct-26, +13% in October; IMF Oct-26 WEO oil assumption USD 95.74 for 2026 and USD 87.39 for 2027 (Trading Economics, Financefeeds, 30-Oct-26; IMF WEO summaries, 13-Oct-26) [05-Nov-26]
 - 5Y CDS 279bp; 2036 USD Eurobond yield 8.09% (Ahlatcı Yatırım via Hibya, 23-Dec-26) [28-Dec-26]
+- MSCI may reassess emerging market status without concrete improvement by Jun-27 (AFP via France 24, 20-Oct-26) [31-Dec-26]
 ## 8. Restructuring and recovery (if relevant)
 - SPK ordered 131 funds (about USD 18.3bn, TL890bn, 7.7% of fund portfolio value) into liquidation on 17–18-Sep-26; 17 funds settled on 08-Oct-26 with payments to about 44,000 investors; Is Bankasi and Ziraat named as liquidators for some funds; payout cap TL1m per investor (Daily Sabah, 12-Oct-26) [14-Oct-26]
 - SPK ordered 131 funds (about USD 18.3bn, TL890bn) into liquidation on 17–18-Sep-26; 17 settled 08-Oct-26; payout cap TL1m per investor; no state guarantee for funds (Daily Sabah, 12-Oct-26) [22-Oct-26]
@@ -187,6 +205,10 @@ _(levels from Reza via [BBG]; never from memory)_
 - 21-Jan-27 MPC decision (TCMB 2027 calendar) [28-Dec-26]
 - 11-Feb-27 TCMB Inflation Report (search summary of TCMB 2027 policy text, 18-Dec-26) [28-Dec-26]
 - 16-Apr-27 S&P scheduled review (tafs/Anadolu, 21-Dec-26) [28-Dec-26]
+- 04-Jan-27 December CPI release (Hürriyet Daily News, 30-Dec-26) [31-Dec-26]
+- 15-Jan-27 Fitch scheduled review; also 09-Jul-27 and 17-Dec-27 (tafs.uz, 21-Dec-26) [31-Dec-26]
+- 21-Jan-27 MPC; next 18-Mar-27 (Hürriyet Daily News, 20-Dec-26) [31-Dec-26]
+- 16-Apr-27 S&P scheduled review; also 15-Oct-27 (tafs.uz, 21-Dec-26) [31-Dec-26]
 ## 10. Questions for the finance ministry / IMF mission
 
 ## Data sources
@@ -362,3 +384,27 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 21-Jan-27 MPC decision (TCMB 2027 calendar)
 - [Calendar] 11-Feb-27 TCMB Inflation Report (search summary of TCMB 2027 policy text, 18-Dec-26)
 - [Calendar] 16-Apr-27 S&P scheduled review (tafs/Anadolu, 21-Dec-26)
+
+### 31-Dec-26 (run 2026-12-31_0502_turkey-sovereign-credit)
+- [Snapshot] Fitch and S&P BB-/Stable, unchanged in December 2026 reporting (tafs.uz, 21-Dec-26)
+- [Snapshot] Moody's Ba3/Stable after July 2026 periodic review; upgraded from B1 on 25-Jul-25 (Türkiye Today, 29-Dec-26; AGBI, Jul-25)
+- [Snapshot] EUR 1.25bn green bond due 2034 issued 19-Nov-26 at 6.125%; 2026 international issuance USD 13.6bn (Aposto, 17-Dec-26)
+- [External] Correction: USD 170.7bn at 30-Jun-26 is consistent with original-maturity short-term external debt (reported as 170.6bn), not remaining maturity (Turkish Minute, 17-Sep-26)
+- [External] Short-term external debt at end-Oct-26: USD 169.6bn original maturity, USD 236.3bn remaining maturity (Hürriyet Daily News citing TCMB, 17-Dec-26)
+- [External] Gross external debt USD 549.2bn at 30-Sep-26; public sector USD 203.8bn; original-maturity short-term USD 173.1bn (AA, 20-Nov-26)
+- [External] Gross reserves incl. gold USD 143.26bn at 18-Dec-26 (gold 86.18bn, FX 57.08bn); trough USD 136.7bn at 27-Nov-26 (Hürriyet Daily News, 24-Dec-26; Turkish Minute, 04-Dec-26)
+- [External] Net reserves USD 34.3bn and net ex swaps USD 3.9bn at 18-Dec-26, press calculation (Ekoturk, 24-Dec-26)
+- [External] Current account surplus USD 1.04bn in Oct-26; 12-month deficit USD 38.4bn (QNC, 12-Dec-26)
+- [Fiscal] 2027 programme: USD 13bn international issuance target; external debt service TRY 1,160.4bn; domestic borrowing TRY 6,761.7bn (Foreks, 30-Oct-26)
+- [Fiscal] Jan–Nov 2026 central government deficit TRY 2.18tn (Hürriyet Daily News, 15-Dec-26)
+- [Monetary] One-week repo auctions suspended 26-Nov-26, effective funding up 300bp to 39% (IMF staff statement as republished, 01-Dec-26)
+- [Monetary] Policy rate held at 36% on 10-Dec-26, corridor 34.5% to 39% (Turkish Minute, 10-Dec-26)
+- [Monetary] November 2026 CPI 30.08% y/y, 1.11% m/m (TurkStat, 03-Dec-26)
+- [Monetary] 2027 policy: 5% target (±2pp), no exchange rate level commitment, reserve building as conditions allow (Hürriyet Daily News, 20-Dec-26)
+- [Growth] Net minimum wage for 2027 up 30% to TRY 36,521 (Arab News, 23-Dec-26)
+- [IMF] 2026 Article IV mission projects inflation 29.9% end-2026 and 23.7% end-2027, growth 2.7% in 2026 and 3.6% in 2027 (IMF statement as republished, 01-Dec-26)
+- [Market] MSCI may reassess emerging market status without concrete improvement by Jun-27 (AFP via France 24, 20-Oct-26)
+- [Calendar] 04-Jan-27 December CPI release (Hürriyet Daily News, 30-Dec-26)
+- [Calendar] 15-Jan-27 Fitch scheduled review; also 09-Jul-27 and 17-Dec-27 (tafs.uz, 21-Dec-26)
+- [Calendar] 21-Jan-27 MPC; next 18-Mar-27 (Hürriyet Daily News, 20-Dec-26)
+- [Calendar] 16-Apr-27 S&P scheduled review; also 15-Oct-27 (tafs.uz, 21-Dec-26)

@@ -1,6 +1,6 @@
 # CEMBI Fundamental Credit Flags & Recommendations
 
-**Updated:** 30-Dec-26  
+**Updated:** 31-Dec-26  
 **Methodology:** Strictly sourced signals from reported company filings and Cognitive Credit models (`database/issuers/*.json`). Forecast (`*E`) rows are excluded; corporate leverage, FCF, coverage, and margin signals use 12M periods (`20XXA`, `FYXX`, `LTM`) or same-type interim YoY comparisons; RCF and maturity-wall flags are strictly gated on non-legacy verified schedules.  
 **Interactive View:** [Open Interactive Flags Dashboard](https://rkarim25.github.io/cembicredit/flags.html)
 
