@@ -16,7 +16,7 @@
     "model_file": "Arcelik_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-81f3-80f8-f6591fa7be9e",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Arcelik_Credit_Model.xlsx",
-    "last_updated": "2026-12-24",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "TRY",
     "provenance": "financials built 25-Nov-26 from Ar\u00e7elik FY2025 Audited & 9M 2026 KAP IAS 29 Statements + S&P Rating Action; quotes await [BBG]",
@@ -100,7 +100,7 @@
     "source": "Benchmark 8.50% Sep-28 USD Eurobond XS2695038401 (alongside substantial TRY/EUR bank & syndicated loans)."
   },
   "credit_view": {
-    "last_updated": "2026-12-02",
+    "last_updated": "2026-12-31",
     "verdict": {
       "stance": "Underweight / Margin Squeeze, S&P Downgrade to B & Dec-26 Covenant Waiver Pursuit",
       "target_price": null,
@@ -125,6 +125,7 @@
       "ownership_governance": "Ko\u00e7 Holding (~57% economic/voting control); Borsa Istanbul listed (ARCLK)."
     },
     "recent_drivers": [
+      "2026-12-31: 31-Dec-26 Executive Reorganisation & Direct Ko\u00e7 Holding Reporting Eff. 01-Jan-27 \u2014 Effective 01-Jan-27, Ar\u00e7elik's executive structure realigns with the GM reporting directly to Ko\u00e7 Holding CEO and a European CCO transition ahead of Q127 bank covenant/waiver follow-up following Nov-26 downgrades.",
       "Nov-26 Dual Downgrade: Fitch downgraded Ar\u00e7elik to 'B' Negative and senior unsecured notes to 'CCC+' on delayed deleveraging and prior-ranking opco debt; S&P cut to 'B' Negative ('28 notes 'B-') citing <1x interest coverage and negative 2026 FOCF.",
       "Late-26: S&P downgraded Ar\u00e7elik to B; pursuing Dec-26 covenant waivers after 9M26 net loss of TRY 5.77bn and TRY 36.3bn interest/fin costs.",
       "2025A: FY25 rev TRY 523.93bn (-6.6% real YoY), EBITDA margin 5.9%, FCF turned positive +TRY 5.7bn, MGL-adjusted net leverage 3.74x. FY25 S&P adjusted EBITDA ~TRY 25bn (~4.8% margin); total financial debt elevated (scaled toward TRY 289bn by late 2026)."
@@ -208,6 +209,14 @@
       "topic": "S&P Downgrade to B & Dec-26 Covenant Waivers",
       "source": "S&P Global / Ar\u00e7elik 9M26 (Late-26)",
       "note": "S&P downgraded Ar\u00e7elik to B; 9M26 sales TRY 435.3bn, net loss TRY 5.77bn, fin expenses TRY 36.3bn; pursuing Dec-26 covenant waivers."
+    },
+    {
+      "issuer_id": "arcelik",
+      "issuer_name": "Ar\u00e7elik (Beko)",
+      "sector": "Industrials",
+      "topic": "31-Dec-26 Executive Reorganisation & Direct Ko\u00e7 Holding Reporting Eff. 01-Jan-27",
+      "source": "Ar\u00e7elik KAP / Trade Press Disclosure (31-Dec-26)",
+      "note": "Effective 01-Jan-27, Ar\u00e7elik's executive structure realigns with the GM reporting directly to Ko\u00e7 Holding CEO and a European CCO transition ahead of Q127 bank covenant/waiver follow-up following Nov-26 downgrades."
     }
   ],
   "next_earnings_release": {
@@ -595,6 +604,19 @@
       "ebitda": 26000.0,
       "fcf": -11400.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 26000.0,
+      "fcf": -11400.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "recovery_analysis": {
@@ -607,6 +629,13 @@
     "thesis": "S&P downgraded Ar\u00e7elik to 'B' in late 2026 as 9M26 net losses hit TRY 5.77bn under TRY 36.3bn financial expenses and weak European appliance demand. Management is seeking Dec-2026 covenant waivers and executing JV rationalizations (Hitachi/LG) to protect liquidity; Ko\u00e7 Holding parentage remains key backstop. Structural recovery anchored by Turkey industrials asset perimeter and ARCLK 8.50% Sep 2028 ($400M, XS2695038401) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "31-Dec-26 Executive Reorganisation & Direct Ko\u00e7 Holding Reporting Eff. 01-Jan-27",
+      "source": "Ar\u00e7elik KAP / Trade Press Disclosure (31-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Effective 01-Jan-27, Ar\u00e7elik's executive structure realigns with the GM reporting directly to Ko\u00e7 Holding CEO and a European CCO transition ahead of Q127 bank covenant/waiver follow-up following Nov-26 downgrades."
+    },
     {
       "date": "2026-12-24",
       "title": "Peer Deepening \u2014 9M26 OCF Burn (-TRY 28.3bn) & Capex Cut",

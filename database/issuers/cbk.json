@@ -1,0 +1,230 @@
+{
+  "metadata": {
+    "id": "cbk",
+    "name": "Commercial Bank of Kuwait K.P.S.C. (Al-Tijari)",
+    "ticker": "CBK",
+    "country": "Kuwait",
+    "region": "GCC",
+    "sector": "Banks",
+    "type": "bank",
+    "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+    "tier": "IG",
+    "benchmark_bond": "CBK KD 100m Subordinated Tier 2 Bonds (CBK+3.00%) & LT Funding Programme",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Commercial_Bank_of_Kuwait_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Commercial_Bank_of_Kuwait_Credit_Model.xlsx",
+    "last_updated": "2026-12-31",
+    "model_type": "bank",
+    "financials_currency": "KWD",
+    "provenance": "Initiated 31-Dec-26 from CBK Audited FY2025 Annual Report (EY/Deloitte IFRS, KWD m) & Deloitte-Reviewed 9M 2026 Interim FS (30-Sep-26); quotes await [BBG].",
+    "notion_id": "4471d0ad-68c6-8111-9bb2-fc2615f1a0ed"
+  },
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Commercial Bank of Kuwait FY2025 Audited AR (2024 Comparative IFRS, KWD m)",
+      "assets": 4665.9,
+      "loans": 2806.9,
+      "deposits": 2489.8,
+      "equity": 745.7,
+      "nii": 117.7,
+      "operating_income": 180.0,
+      "net_profit": 157.2,
+      "cet1_pct": 15.43,
+      "car_pct": 18.95,
+      "npl_pct": 0.0,
+      "observations": {
+        "notes": "FY24 assets KD 4,665.9m, loans KD 2,806.9m, customer deposits KD 2,489.8m, NII KD 117.7m, operating income KD 180.0m, net profit KD 157.2m (boosted by KD 58.9m one-off Al-Muthanna/legal recovery), CET1 15.43%, CAR 18.95%, NPL reported 0.00% prior to Mar-25 zero-NPL policy revocation."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "KWD",
+      "source": "Commercial Bank of Kuwait FY2025 Audited Annual Report (KWD m)",
+      "assets": 5363.11,
+      "loans": 2973.94,
+      "deposits": 2610.88,
+      "equity": 784.5,
+      "nii": 120.2,
+      "operating_income": 188.9,
+      "net_profit": 121.2,
+      "cet1_pct": 15.07,
+      "car_pct": 18.34,
+      "npl_pct": 0.61,
+      "cir_pct": 34.6,
+      "observations": {
+        "notes": "FY25 assets rose 14.9% YoY to KD 5,363.1m, net loans KD 2,973.9m, customer deposits KD 2,610.9m (+CDs KD 226.2m), other borrowed funds KD 1,039.2m (incl. KD 100m T2 + KD 511.5m repos); NII KD 120.2m, op income KD 188.9m, net profit KD 121.2m (normalized ex-2024 recovery); CET1 15.07%, CAR 18.34%, Stage 3 NPLs 0.61% (KD 19.3m / KD 3,175.9m)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "KWD",
+      "source": "Commercial Bank of Kuwait Deloitte-Reviewed 9M 2026 Interim FS (30-Sep-26, KWD m)",
+      "assets": 5285.47,
+      "loans": 2947.9,
+      "deposits": 2266.77,
+      "equity": 801.69,
+      "nii": 93.25,
+      "operating_income": 141.92,
+      "net_profit": 85.23,
+      "car_pct": 17.7,
+      "npl_pct": 1.5,
+      "observations": {
+        "notes": "9M26 assets KD 5,285.5m, net loans KD 2,947.9m, customer deposits KD 2,266.8m plus CDs KD 484.9m (= KD 2,751.6m total deposits & CDs), other borrowed funds KD 1,135.0m (KD 100m T2 at CBK+3.00% + KD 1,035.0m LT borrowings incl. KD 609.8m repos); NII KD 93.25m, op income KD 141.92m, NPAT KD 85.23m. CAR 17.7%, LCR 178.7%, NSFR 105.4%, Stage 3 NPL rose from 0.61% to 1.50% (KD 47.3m / KD 3,158.8m) amid Feb-26 regional escalation."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "CBK KD 100m Subordinated Tier 2 Bonds",
+      "instrument_type": "Subordinated Tier 2 Bonds (KWD)",
+      "currency": "KWD",
+      "amount_outstanding_usd_m": 326.0,
+      "coupon": "CBK Discount Rate + 3.00%",
+      "maturity": "2030-2034",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "Kuwait",
+      "notes": "KD 100.0m carrying value across YE25 & 9M26 (Note 8, ~KWD 0.307/USD)."
+    },
+    {
+      "tranche_name": "Long-Term Unsecured & Repo Borrowings (2023-2030)",
+      "instrument_type": "Senior Term Borrowings & Collateralised Repos",
+      "currency": "USD/KWD",
+      "amount_outstanding_usd_m": 3371.0,
+      "coupon": "1.38% to 5.00% Effective",
+      "maturity": "2026-2030",
+      "seniority": "Senior Unsecured / Secured Repo (KD 609.8m)",
+      "governing_law": "English / Kuwait",
+      "notes": "9M26 KD 1,035.0m total (up from KD 939.1m YE25), comprising KD 425.2m unsecured LT borrowings + KD 609.8m collateralised repos (backed by KD 622.9m securities)."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 610.0,
+    "2027": 450.0,
+    "2028": 450.0,
+    "2029": 450.0,
+    "2030_plus": 1737.0,
+    "total_outstanding_usd_m": 3697.0,
+    "source": "9M26 Note 8 Other Borrowed Funds (KD 1,135.0m incl. KD 609.8m repos, converted at 0.307 KWD/USD)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "CBK D-SIB Support ('a' Fitch GSR) / 17.7% CAR",
+    "restructuring_framework": "Central Bank of Kuwait Law No. 32 of 1968",
+    "thesis": "Kuwait's oldest commercial bank backed by 'A' Fitch / 'A2' Moody's systemic support, 17.7% CAR (15.1% CET1 YE25), 178.7% LCR, and ultra-high general precautionary provisions exceeding Stage 3 NPLs."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "Central Bank of Kuwait Basel III thresholds (actual 9M26 CAR 17.7%; YE25 CET1 15.07%, CAR 18.34%).",
+    "liquidity_covenant": "9M26 LCR 178.7%, NSFR 105.4%, Leverage Ratio 10.5% \u2014 well above temporary CBK relief floors (LCR/NSFR 80% per 9M26 Note 15).",
+    "asset_quality": "Revoked historic zero-NPL write-off rule in Mar-25; Stage 3 NPL ratio sits at 1.50% (KD 47.34m) as of 30-Sep-26 with strong precautionary general reserves.",
+    "negative_pledge": "Repo collateralised borrowings backed by KD 622.9m investment securities; KD 100m Sub T2 subordinated to senior wholesale obligations."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Central Bank of Kuwait Liquidity Windows & KD 1,035m LT Wholesale/Repo Stack",
+    "total_committed_capacity_usd_m": 4000.0,
+    "drawn_amount_usd_m": 3697.0,
+    "undrawn_available_usd_m": 303.0,
+    "drawn_margin": "1.38%-5.00% LT / CBK+300bps T2",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2026-2030",
+    "syndicate_banks": "International Syndicated Lenders & CBK",
+    "rcf_financial_covenants": "9M26 LCR 178.7% & NSFR 105.4% post-Feb-26 geopolitical escalation; CDs doubled YTD from KD 226.2m to KD 484.9m as customer deposits dipped.",
+    "data_quality": "Filings-Backed (Boursa Kuwait AR25 & 9M26 FS)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Zero-NPL Asset Quality & Wholesale Funding Balance",
+      "management_target": "Maintain CAR >17% and LCR >150% while absorbing Stage 3 normalization",
+      "current_runrate": "9M26 CAR 17.7%, LCR 178.7%, NSFR 105.4%, NPL 1.50% (+89bps YTD)",
+      "tracking_status": "On Track (Strong Buffers; NPL Tick Up)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-15",
+    "period_reporting": "FY 2026 Audited Consolidated FS (Boursa Kuwait)",
+    "confirmation_status": "Estimated (Annual February Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-31",
+    "verdict": {
+      "stance": "Neutral / High-Grade Kuwaiti Sovereign-Support Bank Proxy (A / A2)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "CBK combines fortress-like Kuwaiti capitalisation (17.7% CAR, 10.5% leverage ratio) and sovereign support ('A' Fitch GSR 'a') with 178.7% LCR. While 9M26 customer deposits fell -13.2% YTD (replaced via KD 259m CDs and +KD 98m repos) and Stage 3 NPLs edged up from 0.61% to 1.50% amid regional conflict headwinds, low 9M26 credit costs and 34.6% cost-to-income underpin stable earnings."
+    },
+    "positives": [
+      "Strong sovereign-backed ratings: Fitch 'A' Stable (GSR 'a', affirmed Dec-26) and Moody's 'A2' Stable (BCA baa3).",
+      "Robust capitalisation and regulatory liquidity: 9M26 CAR 17.7% (YE25 CET1 15.07%), LCR 178.7%, NSFR 105.4%, Basel III leverage 10.5%.",
+      "Conservative provisioning heritage even after revoking CBK's pre-2025 zero-NPL write-off practice (1.50% NPL still low vs CEMBI peers)."
+    ],
+    "negatives": [
+      "Wholesale & repo funding reliance increased in 9M26: core customer deposits dropped KD 344m (-13.2% YTD) while CDs grew +114% to KD 484.9m and repos hit KD 609.8m.",
+      "Stage 3 gross NPL ratio doubled from 0.61% (YE25) to 1.50% (9M26, KD 47.3m) alongside Note 15 Middle East geopolitical stress.",
+      "High Kuwait real estate/corporate loan concentration and structural competition from NBK, KFH, and Boubyan."
+    ],
+    "background": {
+      "operational_perimeter": "Fifth-largest Kuwaiti conventional bank (KD 5.29bn assets) focused on corporate project contracting, real estate, and treasury/investment securities.",
+      "ownership_and_parentage": "Boursa Kuwait-listed (Al-Tijari); backed by major Kuwaiti institutional holdings (~23%+ Al-Sharq / Al-Futouh / PIFSS ecosystem)."
+    },
+    "recent_drivers": [
+      "9M26 Reviewed FS (KWD m): Net profit KD 85.23m, NII KD 93.25m, Op Income KD 141.92m, CAR 17.7%, LCR 178.7%, NSFR 105.4%.",
+      "Dec-26 Fitch affirmed IDR at 'A' Stable (VR bb+, GSR a).",
+      "Funding mix shifted in 9M26 as customer deposits eased to KD 2,266.8m while CDs doubled to KD 484.9m and repos rose to KD 609.8m."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-15",
+        "event": "FY2026 Audited Financial Results",
+        "impact": "Medium \u2014 checks Q426 deposit recovery and year-end Stage 3 migration."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "CBK Temporary Regulatory Liquidity Floor Expiration Watch",
+        "impact": "Low \u2014 CBK already operates at 178.7% LCR vs normal 100% minimum."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What drove the KD 344m (-13.2% YTD) customer deposit contraction in 9M26 alongside the pivot to KD 484.9m CDs and KD 609.8m repos, and has core funding normalized in Q426?",
+        "relevance": "Assesses net interest margin compression and asset encumbrance.",
+        "conviction_trigger": "Core CASA/time deposits rebuild >KD 2.5bn without wider CD spreads."
+      },
+      {
+        "question": "Which sectors drove the Stage 3 NPL increase from 0.61% (KD 19.3m) at YE25 to 1.50% (KD 47.3m) at 30-Sep-26?",
+        "relevance": "Monitors asset-quality trajectory post Feb-26 regional disruption.",
+        "conviction_trigger": "Peak NPLs capped <2.0% with >200% total provision coverage."
+      }
+    ]
+  },
+  "supplementary_data": {
+    "liquidity_coverage_ratio_lcr_pct": 178.7,
+    "net_stable_funding_ratio_nsfr_pct": 105.4,
+    "repo_borrowings_kwd_m": 609.78
+  },
+  "market_history": [
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

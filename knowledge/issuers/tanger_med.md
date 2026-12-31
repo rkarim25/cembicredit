@@ -4,7 +4,7 @@ _Page created 27-Dec-26 from `database/issuers/tanger_med.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BBB- Stable (S&P) / Baa3 (Moody's).
 

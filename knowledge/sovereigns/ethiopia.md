@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -106,3 +106,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 27-Dec-26 (CEMBI credit & macro desk update — Post-Exchange Settlement Window)
 - [Restructuring] Post-18-Dec settlement of $880m/$897.54m 6.15% Jul-2029 replacement Eurobonds (98.46% vote); holding-period instruction deadline stands at 17-Feb-27 ahead of late Jan-27 IMF Board vote on 6th ECF Review ($205m) + new 18-month RSF ($599m) (MoFED / IMF, Dec-26).
+
+### 31-Dec-26 (CEMBI news integration — Regional Diplomacy / Sudan Border)
+- [Politics] On 30-Dec-26, Ethiopia issued a sharp diplomatic rebuke toward the UK and Arab League over Sudan's Metema cross-border shelling allegations, highlighting lingering Horn of Africa regional friction alongside Ethiopia's post-default market normalization and Jan-27 IMF review window (Reuters / Addis Standard, 30-Dec-26).

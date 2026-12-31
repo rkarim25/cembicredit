@@ -16,7 +16,7 @@
     "model_file": "Energean_Israel_Finance_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c68169a7b5d2ca7ebff89f",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Energean_Israel_Finance_Credit_Model.xlsx",
-    "last_updated": "2026-12-01",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built from Energean Israel FY24/FY25 & 9M 2026 Standalone Interim Filings (19-Nov-26); quotes await [BBG]"
@@ -31,9 +31,13 @@
       "ebitda": 1160.0,
       "net_debt": 2950.0,
       "observations": {
-        "notes": "Group FY24 revenue ~$1.77bn, net debt $2.95bn."
+        "notes": "Energean Group FY24 rev $1.77bn, EBITDAX $1,160m, CFO $1,122m, dev/prod capex $733m, cash tax $6m, net debt $2.95bn."
       },
-      "calculated_ebitda": 1160.0
+      "calculated_ebitda": 1160.0,
+      "cfo": 1122.0,
+      "ocf": 1122.0,
+      "capex": 733.0,
+      "tax_expense": 6.0
     },
     {
       "period": "2025A",
@@ -47,8 +51,12 @@
       "net_debt": 3260.0,
       "net_leverage": 2.9,
       "observations": {
-        "notes": "FY25 group revenue $1.77bn (sales $1.72bn), Adjusted EBITDAX $1,117m, net loss -$258m (Cassiopea impairment), net debt $3.26bn (2.9x EBITDAX); weighted avg maturity 6 yrs."
-      }
+        "notes": "Energean Group FY25 rev $1.77bn, EBITDAX $1,117m, CFO $1,144m (+2% YoY incl. +$203m WC & $162m cash tax), dev/prod capex cut 20% to $587m (+$62m decom), net debt $3.26bn (2.9x)."
+      },
+      "cfo": 1144.0,
+      "ocf": 1144.0,
+      "capex": 587.0,
+      "tax_expense": 162.0
     },
     {
       "period": "9M26",
@@ -60,7 +68,7 @@
       "gross_debt": 2760.0,
       "net_debt": 2668.8,
       "net_profit": 261.6,
-      "observations": "Standalone 9M26 rev $914.0m (Gas $567.7m / ~3.72 bcm; Liquids $348.6m post-2nd oil train start-up); operating profit $451.5m; net profit $261.6m (+27% YoY); total borrowings $2,760m (incl. $1,979m SSNs), cash $91.2m. Parent Group 9M26 Adj. EBITDAX $888m (+7% YoY), Net Debt $3,345m (~2.8x)."
+      "observations": "Standalone 9M26 Energean Israel rev $914.0m (Gas $567.7m / 3.72 bcm; Liquids $348.6m post-2nd oil train), Op Profit $451.5m, Net Profit $261.6m (+27% YoY), debt $2,760m, cash $91.2m. Parent Group 9M26: rev $1,311m, Adj EBITDAX $888m (+7% YoY), Capex $708m (incl. $540m Katlan, $24m Irena), Group H126 FCF $250m (+35% YoY on $501m OCF), Net Debt $3,345m (~2.8x)."
     }
   ],
   "capital_structure_tranches": [
@@ -199,6 +207,14 @@
       "topic": "FY25 EBITDAX $1.12bn & 2026 Israel Operational Interruptions",
       "source": "Energean LSE / Filings (2026)",
       "note": "FY25 group revenue $1.77bn, EBITDAX $1.12bn, net debt $3.26bn (2.9x); IL0011736738 & IL0011736811 senior secured notes."
+    },
+    {
+      "issuer_id": "energean_israel",
+      "issuer_name": "Energean Israel Finance",
+      "sector": "Energy",
+      "topic": "FY24-FY25 Group CFO/Capex & 9M26 Katlan Capex Update (31-Dec-26)",
+      "source": "Energean plc FY25 Results & 9M 2026 Trading Update (LSE RNS)",
+      "note": "FY25 CFO $1,144m vs $587m capex (+$162m tax); 9M26 Group EBITDAX $888m (+7% YoY), Capex $708m ($540m Katlan), H126 Group FCF $250m (+35% YoY)."
     }
   ],
   "historical_notes": [
@@ -565,6 +581,19 @@
       "date": "2026-12-30",
       "period_name": "2026-12-30",
       "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1160.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
       "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
       "price": null,
       "ytm": null,

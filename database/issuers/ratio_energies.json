@@ -388,6 +388,19 @@
       "ebitda": 247.8,
       "fcf": 109.5,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.68,
+      "ebitda": 247.8,
+      "fcf": 109.5,
+      "guidance_status": "On Track"
     }
   ]
 }

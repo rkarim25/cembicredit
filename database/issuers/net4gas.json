@@ -286,6 +286,19 @@
       "ebitda": 4060.0,
       "fcf": 2385.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 4060.0,
+      "fcf": 2385.0,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

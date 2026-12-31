@@ -408,6 +408,14 @@
     "sector": "Transportation"
   },
   {
+    "issuer_id": "airbaltic",
+    "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+    "sector": "Transportation",
+    "topic": "SDNY Ch.11 Year-End Status Following EUR 175m DIP Order",
+    "source": "SDNY Case 26-12188 Filings (Dec-26)",
+    "note": "Enters 2027 under SDNY Chapter 11 protection following final EUR 175m superpriority DIP facility order (SVP/Barclays/Oaktree) while pursuing creditor plan negotiations & Pratt & Whitney AOG claims."
+  },
+  {
     "sector": "TMT",
     "topic": "Deleveraging & Margin Expansion",
     "source": "Airtel Africa H1 FY27 LSE",
@@ -773,6 +781,14 @@
     "note": "Multi-country presence mitigates single-market macroeconomic or political volatility."
   },
   {
+    "issuer_id": "aragvi",
+    "issuer_name": "Aragvi / Trans-Oil",
+    "sector": "Consumer",
+    "topic": "Year-End RD/SD Restructuring & First Cash-Flow Forecast Delivery Window",
+    "source": "Aragvi Consent Notice / Fitch / S&P (Dec-26)",
+    "note": "Closed 2026 under 'RD'/'SD' while delivering first rolling 3-month cash forecast (18-Dec) ahead of the 31-Jan-27 detailed FY27 business plan deadline."
+  },
+  {
     "issuer_id": "arcelik",
     "sector": "Industrials",
     "topic": "Nov-26 Fitch B / CCC+ & S&P B / B- Downgrades",
@@ -792,6 +808,14 @@
     "topic": "S&P Downgrade to B & Dec-26 Covenant Waivers",
     "source": "S&P Global / Arçelik 9M26 (Late-26)",
     "note": "S&P downgraded Arçelik to B; 9M26 sales TRY 435.3bn, net loss TRY 5.77bn, fin expenses TRY 36.3bn; pursuing Dec-26 covenant waivers."
+  },
+  {
+    "issuer_id": "arcelik",
+    "issuer_name": "Arçelik (Beko)",
+    "sector": "Industrials",
+    "topic": "31-Dec-26 Executive Reorganisation & Direct Koç Holding Reporting Eff. 01-Jan-27",
+    "source": "Arçelik KAP / Trade Press Disclosure (31-Dec-26)",
+    "note": "Effective 01-Jan-27, Arçelik's executive structure realigns with the GM reporting directly to Koç Holding CEO and a European CCO transition ahead of Q127 bank covenant/waiver follow-up following Nov-26 downgrades."
   },
   {
     "issuer_id": "ardshinbank",
@@ -1361,6 +1385,14 @@
     "issuer_name": "Braskem S.A."
   },
   {
+    "issuer_id": "braskem",
+    "issuer_name": "Braskem S.A.",
+    "sector": "Materials",
+    "topic": "Petrobras Naphtha Commercial Credit Facility Extended to 31-Mar-27 (R$2.35bn)",
+    "source": "Braskem CVM Filing / Petrobras Disclosure (30-Dec-26)",
+    "note": "Extended commercial raw-material naphtha credit facility with Petrobras through 31-Mar-27 with R$2.35bn limit, preserving critical feedstock liquidity during Braskem's São Paulo RJ creditor-adhesion window through 17-Jan-27."
+  },
+  {
     "issuer_id": "brd_ro",
     "section": "Financials & Capital",
     "date": "2026-12-19",
@@ -1872,6 +1904,14 @@
     "note": "9M26 total income AED 18.58bn (+7%), 9M NP AED 5.61bn, Assets AED 427.0bn (+10% YTD financing), CAR 16.5%."
   },
   {
+    "issuer_id": "dib",
+    "issuer_name": "Dubai Islamic Bank",
+    "sector": "Banks",
+    "topic": "DIB Shareholders Approved 100% EIB Acquisition & ENBD 51.4% Control Deal (19-Dec / YE26)",
+    "source": "DFM Disclosure / Moody's / Reuters (Dec-26)",
+    "note": "Following 19-Dec-26 EGM approval for DIB's 100% acquisition of Emirates Islamic via share issuance and ENBD's SPA for ICD's ~18.9% DIB stake, consolidation into a 51.4%-ENBD-controlled Islamic flagship advances toward early-2027 close."
+  },
+  {
     "issuer_id": "digi",
     "sector": "Technology",
     "topic": "9M26 EBITDA €528m (+21%) & €600m 2031 Notes",
@@ -2026,6 +2066,14 @@
     "note": "DTEK O&G restructured $425m bond to Dec-2029 at 9.875%; DTEK Renewables rated CC by Fitch on €281m Nov-2027 green bond refi risk."
   },
   {
+    "issuer_id": "dtek",
+    "issuer_name": "DTEK Energy",
+    "sector": "Utilities",
+    "topic": "30-Dec-26 Massive Russian Missile/Drone Grid Strikes Ahead of Year-End",
+    "source": "Reuters / Ukraine Energy Ministry / DTEK Release (30-Dec-26)",
+    "note": "Severe 30-Dec-26 Russian strikes triggered emergency blackouts across Kryvyi Rih, Kharkiv (223 miners temporarily trapped underground before rescue), and Kyiv, sustaining thermal/grid capex strain entering 2027."
+  },
+  {
     "issuer_id": "dubai_holding",
     "sector": "Real Estate",
     "topic": "AED 500bn+ Asset Base & GRE Footprint",
@@ -2171,6 +2219,14 @@
     "source": "Emirates Islamic 9M26 Release / Nasdaq Dubai"
   },
   {
+    "issuer_id": "emirates_islamic",
+    "issuer_name": "Emirates Islamic Bank PJSC",
+    "sector": "Banks",
+    "topic": "DIB 100% Acquisition Approved Ahead of Early-2027 Closing Under ENBD 51.4%",
+    "source": "DFM Disclosure (Dec-26)",
+    "note": "DIB shareholders approved issuing new shares for 100% of Emirates Islamic on 19-Dec-26 alongside ENBD's agreement to acquire ICD's DIB stake, preserving Dubai GRE linkage under ENBD majority control."
+  },
+  {
     "issuer_id": "emlak",
     "sector": "Real Estate",
     "topic": "9M26 KAP Rebuild (TRY 20.63bn Op Profit)",
@@ -2255,6 +2311,14 @@
     "note": "9M26 PBT record AED 24.3bn, Assets AED 1.38tn (+18% YTD), NPL improved to 2.0%, CET1 13.4%."
   },
   {
+    "issuer_id": "enbd",
+    "issuer_name": "Emirates NBD",
+    "sector": "Banks",
+    "topic": "Progress on DIB + Emirates Islamic Consolidation (~51.4% Controlling Stake)",
+    "source": "DFM Disclosure / ENBD Release (Dec-26)",
+    "note": "Shareholder approvals in late-Dec-26 clear the path for ENBD to hold a ~51.4% controlling stake in the merged DIB + Emirates Islamic Islamic banking platform in early 2027."
+  },
+  {
     "issuer_id": "endeavour_mining",
     "sector": "Materials",
     "topic": "Q326 Swing to $263m Net Cash ($2.25bn YTD EBITDA)",
@@ -2281,6 +2345,14 @@
     "topic": "FY25 EBITDAX $1.12bn & 2026 Israel Operational Interruptions",
     "source": "Energean LSE / Filings (2026)",
     "note": "FY25 group revenue $1.77bn, EBITDAX $1.12bn, net debt $3.26bn (2.9x); IL0011736738 & IL0011736811 senior secured notes."
+  },
+  {
+    "issuer_id": "energean_israel",
+    "issuer_name": "Energean Israel Finance",
+    "sector": "Energy",
+    "topic": "FY24-FY25 Group CFO/Capex & 9M26 Katlan Capex Update (31-Dec-26)",
+    "source": "Energean plc FY25 Results & 9M 2026 Trading Update (LSE RNS)",
+    "note": "FY25 CFO $1,144m vs $587m capex (+$162m tax); 9M26 Group EBITDAX $888m (+7% YoY), Capex $708m ($540m Katlan), H126 Group FCF $250m (+35% YoY)."
   },
   {
     "issuer_id": "energo_pro",
@@ -2634,6 +2706,14 @@
     "topic": "Q326 Primary Credit Baseline",
     "source": "First Quantum Minerals Q3 2026 Financial Results Release (Oct/Nov-26), read 07-Dec-26",
     "note": "Q326 standalone revenue surged to $2,086m and EBITDA to $844m (vs $400m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; net debt ~$5.3bn."
+  },
+  {
+    "issuer_id": "first_quantum",
+    "issuer_name": "First Quantum Minerals Ltd.",
+    "sector": "Metals & Mining",
+    "topic": "FY25 Strict FCF ($512m) & Q326 CFO ($600m) Deepened (31-Dec-26)",
+    "source": "First Quantum FY2025 AR & Q3 2026 Filings",
+    "note": "FY25 CFO $2,082m (after $378m tax), Capex $1,134m, Cash Interest $436m -> Strict FCF +$512m; Q326 CFO $600m, FY26 capex guidance $1.15bn-$1.25bn."
   },
   {
     "issuer_id": "firstrand",
@@ -3653,6 +3733,14 @@
     "note": "FY25 revenue KZT 2,757.1bn (+27.4% YoY; ~$5.65bn incl. other income), adj EBITDA ~$1.79bn / 31.6% margin (~KZT 871.2bn), net debt KZT 3,349.4bn (49% FX debt; 51% state-related debt); rating agency net adj debt/EBITDA ~4.8x."
   },
   {
+    "issuer_id": "ktz",
+    "issuer_name": "Kazakhstan Temir Zholy (KTZ)",
+    "sector": "Infrastructure & Rail",
+    "topic": "FY25 Audited CFO (KZT 746.8bn) & Investing Outflow (31-Dec-26)",
+    "source": "KTZ Consolidated IFRS FS FY2025 (HKEX/KASE)",
+    "note": "FY25 EBIT KZT 671.8bn, Net CFO KZT 746,797m (+122% YoY vs KZT 336,597m), net investing outflow KZT 932,267m on strategic rolling-stock/rail capex."
+  },
+  {
     "sector": "Banks",
     "topic": "KFH Parentage & Capital Buffer",
     "source": "Kuveyt Türk 9M26 / Fitch",
@@ -4286,6 +4374,14 @@
     "topic": "Jul-26 €1.2bn Eurobond Restructuring Closed",
     "source": "Naftogaz / FinPoint (Jul-26)",
     "note": "Extended €695m to Jan-32 and $584m to Jan-33 at 8.95% coupon; FY25 rev UAH 270.91bn, NI UAH 5.83bn."
+  },
+  {
+    "issuer_id": "naftogaz",
+    "issuer_name": "Naftogaz of Ukraine",
+    "sector": "Energy",
+    "topic": ">400 Infrastructure Attacks Suffered in 2026 (~2x 2025 Frequency)",
+    "source": "Naftogaz Group Operational Disclosure (30-Dec-26)",
+    "note": "Naftogaz disclosed >400 Russian attacks on gas production/storage infrastructure in 2026 (~2x 2025 intensity) ahead of 30-Dec-26 grid strikes and the 15-Jan-27 8.95% restructured bond coupon date."
   },
   {
     "issuer_id": "nakilat",
@@ -5462,6 +5558,14 @@
     "note": "Confirmed 100% conversion of $500m 4.25% 2028 convertible bonds (XS2725834043) into 398,946,762 ordinary shares on 21-Dec-26 (settlement finalisation 28-Dec-26) with $0 cash outflow, removing $500m debt overhang."
   },
   {
+    "issuer_id": "sibanye",
+    "issuer_name": "Sibanye-Stillwater",
+    "sector": "Materials",
+    "topic": "Year-End Post-$500m 2028 Convertible Redemption & Mimosa/DRDGOLD Settlement Status",
+    "source": "JSE SENS (23-30 Dec-26)",
+    "note": "Closed 2026 post-full $500m 2028 CB conversion (398.95m shares, zero cash outflow), leaving gross debt sharply lower ahead of H1-27 DRDGOLD tailings closing."
+  },
+  {
     "sector": "TMT",
     "topic": "2030 Refinancing & Margin Profile",
     "source": "Silknet / Fitch",
@@ -5601,6 +5705,14 @@
     "topic": "FY25 Audited Results & Fitch SCP Upgrade",
     "source": "SOCAR FY25 IFRS / Fitch / Moody's (2026)",
     "note": "FY25 rev AZN 86.3bn, EBITDA AZN 10.9bn (+26% YoY), cash AZN 8.72bn (+AZN 6.26bn deposits) vs debt AZN 15.10bn. Moody's Baa3 / Fitch BBB- (SCP bb) / S&P BB Pos."
+  },
+  {
+    "issuer_id": "socar",
+    "issuer_name": "SOCAR (State Oil Company of Azerbaijan)",
+    "sector": "Energy",
+    "topic": "FY25 EY-Audited Operating & Net Profit (31-Dec-26)",
+    "source": "SOCAR Audited Consolidated IFRS FS FY2025",
+    "note": "FY25 Operating Profit AZN 5,234m (+80% YoY), Gross Profit AZN 12.6bn, Net Profit ~AZN 2.95bn alongside AZN 10.9bn EBITDA & 0.59x net leverage."
   },
   {
     "sector": "Banks",
@@ -6149,6 +6261,14 @@
     "note": "Proved plus probable commercial reserves provide a durable 12-18 year production life, underpinning long-dated senior paper."
   },
   {
+    "issuer_id": "tullow",
+    "issuer_name": "Tullow Oil",
+    "sector": "Energy",
+    "topic": "Year-End Post-Restructuring & Ghana Field Liquidity Status (30-Dec-26)",
+    "source": "Tullow Oil IR / Market Coverage (30-Dec-26)",
+    "note": "Shares rallied into 29-30 Dec-26 on year-end trading as desk focus remains on post-restructuring 2028 notes liquidity, $188m unrestricted cash, and Jubilee/TEN 2027 guidance."
+  },
+  {
     "issuer_id": "tupras",
     "issuer_name": "Tüpraş (Turkish Petroleum)",
     "sector": "Energy",
@@ -6518,6 +6638,14 @@
     "topic": "H126 $262m Cash (0.9x Leverage) Ahead of Feb-27 Maturity",
     "source": "VF Ukraine / Fitch (2026)",
     "note": "FY25 rev UAH 27.8bn, OIBDA UAH 14.0bn; H126 cash $262m, net debt $294m (0.9x); ~$280m Feb-27 maturity (XS2114201622)."
+  },
+  {
+    "issuer_id": "vodafone_ukraine",
+    "issuer_name": "Vodafone Ukraine (PrJSC VF Ukraine)",
+    "sector": "Technology",
+    "topic": "31-Dec-26 Scheduled Par Redemption of $273.66m Feb-27 Eurobonds Executed/Effective",
+    "source": "Vodafone Ukraine Notice / Interfax-Ukraine (31-Dec-26)",
+    "note": "Scheduled 31-Dec-26 early full redemption at par of remaining $273.66m principal on 9.625% Feb-2027 Eurobonds (XS2114201622) funded via up to $350m US DFC loan facility following mid-Dec EGM $280m RBI deposit clearance."
   },
   {
     "issuer_id": "warba_bank",

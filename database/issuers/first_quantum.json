@@ -16,10 +16,12 @@
     "model_file": "First_Quantum_Credit_Model.xlsx",
     "notion_id": "42f1d0ad-68c6-81cd-a667-ec0c0042b8ba",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/First_Quantum_Credit_Model.xlsx",
-    "last_updated": "2026-12-13",
+    "last_updated": "2026-12-31",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "USD",
-    "provenance": "First Quantum Minerals FY24/FY25 Audited & Q3 2026 Filings + Fitch, read 07-Dec-26; quotes await [BBG]"
+    "provenance": "First Quantum Minerals FY24/FY25 Audited & Q3 2026 Filings + Fitch, read 07-Dec-26; quotes await [BBG]",
+    "fcf_2025a": 512.0,
+    "fcf_latest_audited": 512.0
   },
   "financials_multi_year": [
     {
@@ -53,9 +55,14 @@
       "net_debt": 5192.0,
       "net_leverage": 3.08,
       "observations": {
-        "notes": "FY25 revenue $5,237m, EBITDA $1,684m, capex $1,134m, net debt cut to $5,192m (3.08x) bolstered by $1bn 7.25% 2034 notes & $1bn gold stream."
+        "notes": "FY25 rev $5,237m, EBITDA $1,684m, CFO $2,082m (after $378m cash tax) - Capex $1,134m - Cash Interest $436m = Strict FCF +$512m; net debt cut to $5,192m (3.08x) bolstered by $1bn 7.25% 2034 notes & $1bn gold stream."
       },
-      "operating_cash_flow": 2100.0
+      "operating_cash_flow": 2100.0,
+      "cfo": 2082.0,
+      "ocf": 2082.0,
+      "tax_expense": 378.0,
+      "cash_interest": 436.0,
+      "fcf": 512.0
     },
     {
       "period": "Q326",
@@ -69,8 +76,10 @@
       "ebitda_margin_pct": 40.46,
       "net_debt": 5300.0,
       "observations": {
-        "notes": "Q326 standalone revenue surged to $2,086m and EBITDA to $844m (vs $400m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; net debt ~$5.3bn."
-      }
+        "notes": "Q326 standalone rev $2,086m, EBITDA $844m, CFO $600m (up sharply vs $130m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; FY26 capex guidance narrowed to $1,150m-$1,250m; net debt ~$5.3bn."
+      },
+      "cfo": 600.0,
+      "ocf": 600.0
     }
   ],
   "capital_structure_tranches": [
@@ -460,6 +469,19 @@
       "ebitda": 1443.0,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.83,
+      "ebitda": 1443.0,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "next_earnings_release": {
@@ -478,6 +500,15 @@
       "topic": "Q326 Primary Credit Baseline",
       "source": "First Quantum Minerals Q3 2026 Financial Results Release (Oct/Nov-26), read 07-Dec-26",
       "note": "Q326 standalone revenue surged to $2,086m and EBITDA to $844m (vs $400m Q226) on Kansanshi S3 ramp-up, Cobre Panama stockpile processing, and stronger copper prices; net debt ~$5.3bn."
+    },
+    {
+      "issuer_id": "first_quantum",
+      "issuer_name": "First Quantum Minerals Ltd.",
+      "sector": "Metals & Mining",
+      "topic": "FY25 Strict FCF ($512m) & Q326 CFO ($600m) Deepened (31-Dec-26)",
+      "source": "First Quantum FY2025 AR & Q3 2026 Filings",
+      "note": "FY25 CFO $2,082m (after $378m tax), Capex $1,134m, Cash Interest $436m -> Strict FCF +$512m; Q326 CFO $600m, FY26 capex guidance $1.15bn-$1.25bn."
     }
-  ]
+  ],
+  "fcf_accounting_rule": "First Quantum Minerals reports IFRS CFO (FY25 $2,082.0m; Q326 $600.0m) after cash income taxes paid ($378.0m FY25) while classifying cash interest paid ($436.0m FY25, excl. $90m capitalized interest) in financing activities. Strict desk FCF deducts both PP&E Capex ($1,134.0m) and Cash Interest Paid ($436.0m): FY25 +$512.0m."
 }

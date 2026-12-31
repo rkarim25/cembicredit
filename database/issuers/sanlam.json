@@ -1,0 +1,265 @@
+{
+  "metadata": {
+    "id": "sanlam",
+    "name": "Sanlam Limited",
+    "ticker": "SLM",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Financials",
+    "type": "corp",
+    "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+    "tier": "IG",
+    "benchmark_bond": "Sanlam Life SLI5-SLI11 Sub Notes (R6.07bn, 2026-2032) & Santam Sub FRNs (R4.09bn, 2027-2032)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Sanlam_Limited_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sanlam_Limited_Credit_Model.xlsx",
+    "last_updated": "2026-12-31",
+    "model_type": "corp",
+    "financials_currency": "ZAR",
+    "provenance": "Initiated 31-Dec-26 from Sanlam Limited PwC/KPMG-Audited Annual Financial Statements 2025 (IFRS 17, ZAR m) & Unaudited 1H 2026 Results Media Release (10-Sep-26); quotes await [BBG].",
+    "fcf_2024a": null,
+    "net_leverage_2024a": 0.0,
+    "net_leverage_2025a": 0.0,
+    "notion_id": "4471d0ad-68c6-810d-b3ea-e6de36a7948b"
+  },
+  "ebitda_reconciliation_comment": "IFRS 17 Financial Services / Insurance Conglomerate: Revenue = Insurance Revenue (R102,903m FY25; R93,475m FY24) + Other Operations Revenue (R25,749m FY25; R25,357m FY24). Operating EBITDA proxy = Net Operating Result before equity-accounted earnings & HoldCo finance costs (R22,738m FY25; R25,139m FY24; incl. Insurance Service Result R13,899m FY25 / R12,935m FY24; D&A Note 1.1: R1,485m FY25 / R1,360m FY24). Gross Debt = Group Term Finance (R18,578m FY25; R19,769m FY24) + Lease Liabilities (R1,520m / R1,685m), strictly excluding policyholder investment contracts (R649.0bn) and consolidated fund liabilities (R134.3bn).",
+  "fcf_accounting_rule": "Under IFRS 17 / IAS 7, Sanlam's Consolidated CFO (R5,490m FY24; R2,428m FY25) reflects net operating insurance/investment working-capital flows AFTER interest paid (R1,919m FY24; R1,969m FY25), tax paid (R6,922m FY24; R8,085m FY25), and group dividends paid (R9,624m FY24; R11,171m FY25). Consistent with insurance peers QIC and PZU, industrial FCF is left null while capital/solvency cover (183% YE25, 177% 1H26) and HoldCo discretionary capital (R2.3bn 1H26) govern debt service capacity.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Sanlam Limited Audited Annual Financial Statements 2025 (Restated FY24 Comparative IFRS 17, ZAR m)",
+      "revenue": 118832.0,
+      "ebit": 25139.0,
+      "da": 1360.0,
+      "calculated_ebitda": 25139.0,
+      "reported_ebitda": 25139.0,
+      "ebitda": 25139.0,
+      "ebitda_margin_pct": 21.15,
+      "net_profit": 24844.0,
+      "cfo": 5490.0,
+      "ocf": 5490.0,
+      "capex": 1079.0,
+      "cash_interest": 1919.0,
+      "tax_expense": 6922.0,
+      "cash": 34602.0,
+      "gross_debt": 21454.0,
+      "net_debt": -13148.0,
+      "net_leverage": 0.0,
+      "assets": 1133544.0,
+      "equity": 110155.0,
+      "observations": {
+        "notes": "FY24 audited IFRS 17 rev R118,832m (R93,475m insurance + R25,357m other ops), Net Operating Result R25,139m (Insurance Service Result R12,935m), PBT R29,513m, Net Profit R24,844m (R21,604m cont + R3,240m disc); Group Term Finance R19,769m + Leases R1,685m = R21,454m (0.85x gross debt/operating result) vs R34,602m cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ZAR",
+      "source": "Sanlam Limited Audited Annual Financial Statements 2025 (PwC/KPMG, IFRS 17, ZAR m)",
+      "revenue": 128652.0,
+      "ebit": 22738.0,
+      "da": 1485.0,
+      "calculated_ebitda": 22738.0,
+      "reported_ebitda": 22738.0,
+      "ebitda": 22738.0,
+      "ebitda_margin_pct": 17.67,
+      "net_profit": 18712.0,
+      "cfo": 2428.0,
+      "ocf": 2428.0,
+      "capex": 875.0,
+      "cash_interest": 1969.0,
+      "tax_expense": 8085.0,
+      "cash": 36179.0,
+      "gross_debt": 20098.0,
+      "net_debt": -16081.0,
+      "net_leverage": 0.0,
+      "assets": 1295698.0,
+      "equity": 111522.0,
+      "observations": {
+        "notes": "FY25 audited rev R128,652m (R102,903m insurance + R25,749m other), Insurance Service Result R13,899m, Net Operating Result R22,738m, Net Profit R18,712m; Group Economic Solvency Cover 183% (Eligible Own Funds R122,878m / SCR R67,048m, 87% Tier 1); Term Finance reduced to R18,578m + Leases R1,520m = R20,098m (0.88x gross leverage)."
+      }
+    },
+    {
+      "period": "H126",
+      "is_audited": false,
+      "currency": "ZAR",
+      "source": "Sanlam Limited 1H 2026 Financial Results Release (10-Sep-26, ZAR m)",
+      "net_profit": 7400.0,
+      "observations": {
+        "notes": "1H26 trading release: Core earnings grew +1% YoY to R7,400m (strong life/asset mgmt growth offset by SA/Africa weather & large loss claims), new business +22% YoY to R224bn, net client cash flows +64% YoY to R78bn, Group Solvency Cover 177%, Discretionary Capital R2,300m (target R1-3bn). Completed Ninety One SA active AM sale for 9% stake, SanlamAllianz Morocco merger (Jul-26), and GoTyme SA banking approval."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Standard Bank Unsecured Bridge Facility (JIBAR+107bps)",
+      "instrument_type": "Senior Unsecured Bank Bridge Loan",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 255.0,
+      "coupon": "3M JIBAR + 107bps (ZARONIA transition)",
+      "maturity": "2026-2027",
+      "seniority": "Senior Unsecured",
+      "governing_law": "South Africa",
+      "notes": "Original R6.5bn Sep-24 bridge repaid down by R2.0bn to R4,531m at YE25; extended to 31-Mar-26 and managed post-90 One / Santam funding actions."
+    },
+    {
+      "tranche_name": "Sanlam Life Insurance Subordinated Bonds (SLI5\u2013SLI11)",
+      "instrument_type": "JSE Domestic DMTN Subordinated Bonds (Gtd. by Sanlam Ltd)",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 342.0,
+      "coupon": "3M JIBAR+134-174bps / 8.42% Fixed (SLI7)",
+      "maturity": "2026-2032",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "South Africa",
+      "notes": "R6,072m total carrying value at YE25 across SLI5 (Aug-26), SLI6/SLI7 (Aug-28), SLI8 (Apr-29), SLI9 (Oct-30), SLI10 (Apr-30), SLI11 (Apr-32)."
+    },
+    {
+      "tranche_name": "Sanlam & Santam Subordinated Callable Floating Rate Notes (May-22/27c, Apr-28, Oct-30/32)",
+      "instrument_type": "Subordinated Callable Tier 2 Notes",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 230.0,
+      "coupon": "3M JIBAR + 120-159bps",
+      "maturity": "2028-2032",
+      "seniority": "Subordinated Tier 2",
+      "governing_law": "South Africa",
+      "notes": "R4,088m total at YE25 (R1bn Sanlam May-22/32; R1bn Santam Apr-28; R1.53bn 5Y + R470m 7Y Santam Oct-25 issues). Redeemed R1bn Nov-20/25 FRN on call date."
+    },
+    {
+      "tranche_name": "Sanlam MYR 200m 5.30% Subordinated Callable Notes & Assupol / RCF / Margin Debt",
+      "instrument_type": "Subordinated MYR Notes, RCF & Margin Preference Shares",
+      "currency": "MYR/ZAR",
+      "amount_outstanding_usd_m": 212.0,
+      "coupon": "5.30% Fixed (MYR) / JIBAR+Margin / 6.6-7.0% Prefs",
+      "maturity": "2027-2031",
+      "seniority": "Subordinated / Margin Financing",
+      "governing_law": "Malaysia / South Africa",
+      "notes": "MYR 200m R814m + R900m Jun-29 RCF/GBF (R602m drawn) + Assupol R177m (ASP02U/03U Sep-27) + R1,535m margin preference shares + R759m other."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 300.0,
+    "2027": 70.0,
+    "2028": 170.0,
+    "2029": 130.0,
+    "2030_plus": 376.0,
+    "total_outstanding_usd_m": 1046.0,
+    "source": "Sanlam AFS 2025 Note 23 Term Finance (R18,578m at ~17.75 ZAR/USD)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": "Prudential Insurance Solvency Resolution (SAM / PA 177%-183% SCR)",
+    "restructuring_framework": "South African Insurance Act (SAM) & Twin Peaks Prudential Authority",
+    "thesis": "Sub-Saharan Africa's largest non-banking financial services group (R1.30trn assets, R111.5bn equity, 177% 1H26 Solvency cover) with conservatively managed HoldCo/OpCo term finance (R18.6bn, <0.9x operating result) supported by R2.3bn HoldCo discretionary capital and pan-African/Indian (Shriram, SanlamAllianz, Santam) diversification."
+  },
+  "covenant_analysis": {
+    "capital_adequacy_covenant": "Prudential Authority SAM Group Solvency Capital Requirement minimum 100% (internal target >=150%; actual 183% YE25, 177% 1H26; 87% Tier 1 Own Funds).",
+    "leverage_covenant": "Conservative term finance gearing: R18.58bn term debt against R111.5bn IFRS equity (~16.7% debt/equity; <0.9x Net Operating Result).",
+    "interest_coverage_ratio": "FY25 Net Operating Result R22,738m vs R1,809m finance cost other (12.6x operating cover).",
+    "negative_pledge": "Subordinated Tier 2 notes carry standard JSE DMTN regulatory deferral/viability terms aligned with zaAA- S&P issue rating."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "R900m Jun-29 RCF/GBF + Group Discretionary Capital & Unencumbered Cash",
+    "total_committed_capacity_usd_m": 2090.0,
+    "drawn_amount_usd_m": 34.0,
+    "undrawn_available_usd_m": 2056.0,
+    "drawn_margin": "JIBAR/ZARONIA + Margin",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2029-06-30",
+    "syndicate_banks": "Standard Bank & SA Tier-1 Banks",
+    "rcf_financial_covenants": "1H26 Discretionary Capital R2.3bn (within R1bn-R3bn target band) plus R36.2bn group consolidated cash (YE25) vs R18.6bn total term finance.",
+    "data_quality": "Filings-Backed (JSE AFS 2025 & 1H26 Release)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Full-Year 2026 Core Earnings & Capital Efficiency",
+      "management_target": "Meet FY26 guidance via working-capital/cash conversion normalization and R1-3bn discretionary capital band",
+      "current_runrate": "1H26 Core earnings R7.4bn (+1% YoY), Net client cash flows R78bn (+64% YoY), Solvency 177%, Discretionary Capital R2.3bn",
+      "tracking_status": "On Track"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-05",
+    "period_reporting": "FY 2026 Audited Annual Results (JSE)",
+    "confirmation_status": "Estimated (Annual Early-March Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-31",
+    "verdict": {
+      "stance": "Overweight / Core South African IG Financial Conglomerate (zaAA+ / zaAA- Sub)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Sanlam pairs dominant South African life, general insurance (Santam), and asset/wealth market share with expanding Pan-African (SanlamAllianz inaugural dividend) and Indian (Shriram) franchises. Gross term finance sits below 0.9x annual net operating result (R22.7bn FY25) alongside 177% 1H26 SAM solvency cover and R2.3bn HoldCo discretionary capital."
+    },
+    "positives": [
+      "Defensive Tier-1 regulatory capital: 183% YE25 and 177% 1H26 Group Economic Solvency Cover (87% Tier 1) with R2.3bn Discretionary Capital.",
+      "Moderate financial leverage (R18.6bn term finance + R1.5bn leases vs R111.5bn equity and R22.7bn FY25 Net Operating Result).",
+      "Exceptional 1H26 commercial momentum: +22% new business to R224bn and +64% net client cash inflows to R78bn; Ninety One SA swap & SanlamAllianz integration unlock cash."
+    ],
+    "negatives": [
+      "Elevated SA/Pan-African catastrophe weather and large loss claims damped 1H26 core earnings growth (+1% YoY to R7.4bn) and underwriting margins.",
+      "Subordinated DMTN/MYR notes absorb statutory insurer loss/deferral triggers beneath senior policyholder obligations.",
+      "Ongoing M&A capital deployment across Shriram India, Santam buyout/Syndicate 1918 startup losses, and GoTyme SA rollout (Q1-27)."
+    ],
+    "background": {
+      "operational_perimeter": "Pan-African & emerging-market financial services group operating five clusters: Sanlam Life & Savings, Sanlam Investments, Santam (general insurance), SanlamAllianz (Pan-Africa JV), and Asia (Shriram ecosystem).",
+      "ownership_and_parentage": "JSE/NSX/A2X-listed (SLM) with Ubuntu-Botho (~12%+) strategic BEE empowerment shareholder."
+    },
+    "recent_drivers": [
+      "1H26 Results (10-Sep-26): Core earnings R7.4bn (+1% YoY), Net client flows R78bn (+64%), Solvency 177%, Discretionary Capital R2.3bn.",
+      "Oct-26 S&P affirmed zaAA+ HoldCo / zaAAA Sanlam Life & zaAA- subordinated notes ratings following Santam/acquisition reviews.",
+      "Completed active SA asset management disposal to Ninety One (9% stake) and SanlamAllianz Morocco merger (Jul-26), receiving inaugural SanlamAllianz dividend."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-05",
+        "event": "FY2026 Annual Financial Statements & Cash Conversion Audit",
+        "impact": "Medium \u2014 checks 2H26 weather-claim normalization and Standard Bank bridge / JIBAR-ZARONIA rollover."
+      },
+      {
+        "date": "2027-05-16",
+        "event": "Sanlam R1.0bn 2032 Subordinated Callable FRN Optional Call Date",
+        "impact": "Low \u2014 routine DMTN tier-2 refinancing execution."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What refinancing plan applies to the Standard Bank bridge balance (R4,531m YE25) and Santam buyout funding alongside maintaining R1bn-R3bn Discretionary Capital?",
+        "relevance": "Tracks HoldCo gross term finance trajectory post-FY26.",
+        "conviction_trigger": "Group term finance remains <R20bn with Discretionary Capital >=R2bn."
+      },
+      {
+        "question": "What normalized combined ratio is expected at Santam and Syndicate 1918 (R1.3bn GWP) after elevated 1H26 weather losses?",
+        "relevance": "Drives cash dividend upstreaming from general insurance.",
+        "conviction_trigger": "Santam underwriting margin returns comfortably inside 5%-10% target band."
+      }
+    ]
+  },
+  "supplementary_data": {
+    "group_solvency_cover_pct": 177.0,
+    "discretionary_capital_zar_m": 2300.0
+  },
+  "market_history": [
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 25139.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ]
+}

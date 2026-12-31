@@ -310,6 +310,19 @@
       "ebitda": 396.0,
       "fcf": 254.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 396.0,
+      "fcf": 254.0,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

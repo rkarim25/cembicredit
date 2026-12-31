@@ -1,10 +1,10 @@
 {
   "generated_at": "31-Dec-26",
   "summary": {
-    "improving": 196,
-    "deteriorating": 99,
-    "watch": 43,
-    "total_flagged": 338
+    "improving": 197,
+    "deteriorating": 101,
+    "watch": 45,
+    "total_flagged": 343
   },
   "issuers": {
     "zorlu": {
@@ -122,7 +122,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -158,7 +158,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -266,7 +266,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -302,7 +302,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -344,7 +344,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -380,8 +380,86 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
+    "astarta": {
+      "id": "astarta",
+      "name": "Astarta Holding PLC",
+      "ticker": "ASTPW",
+      "sector": "Consumer",
+      "region": "CEE",
+      "country": "Ukraine",
+      "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-81c3-a4d7-ee3836298afc",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -100,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -91.4,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "Reported 2025A free cash flow was -EUR 91.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.57,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "Net leverage expanded by +1.57x from 0.69x (2024A) to 2.26x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 97.5,
+          "period": "9M26",
+          "source": "9M26 Balance Sheet (EUR 147.70m ST = $173.1m; EUR 191.11m LT = $223.9m; EUR 338.81m total converted at 1.1717 USD/EUR to $397.0m).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 190.7m versus USD 93.2m cash at 9M26, leaving a USD 97.5m refinancing gap."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Underweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-31)",
+          "explanation": "Credit desk maintains a cautious positioning (Underweight / Watch (31-Dec-26 Covenant Breach Disclosure in Note 2b)) due to fundamental or liquidity headwinds."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -4.8,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "EBITDA margin contracted by -4.8pp from 26.0% (2024A) to 21.2% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },
@@ -949,6 +1027,84 @@
         }
       ]
     },
+    "enlight": {
+      "id": "enlight",
+      "name": "Enlight Renewable Energy Ltd.",
+      "ticker": "ENLT",
+      "sector": "Utilities",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-811c-9bfc-da8caa7a4faf",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1529.9,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,529.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.76,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Reported 2025A net leverage stands at 9.76x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 536.4,
+          "period": "9M26",
+          "source": "9M26 6-K Consolidated BS ($517.5m ST loans + $192.1m ST debentures + $13.1m ST leases = $722.7m ST; $639.8m LT debentures + $276.2m converts + $4,640.3m LT project loans + $272.8m LT leases + $79.2m NCI = $5,908.3m LT).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 1,272.7m versus USD 736.3m cash at 9M26, leaving a USD 536.4m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.63,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Net leverage expanded by +0.63x from 9.13x (2024A) to 9.76x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 11.5,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "EBITDA margin expanded by +11.5pp from 71.3% (2024A) to 82.8% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
     "gtc": {
       "id": "gtc",
       "name": "Globe Trade Centre S.A. (GTC)",
@@ -1508,7 +1664,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1520,7 +1676,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -3764,7 +3920,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-24)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Agency rating (Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -3956,7 +4112,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -4202,7 +4358,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Underweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Underweight / Margin Squeeze, S&P Downgrade to B & Dec-26 Covenant Waiver Pursuit) due to fundamental or liquidity headwinds."
         },
         {
@@ -4214,7 +4370,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Agency rating (B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -6464,7 +6620,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
@@ -7741,6 +7897,48 @@
         }
       ]
     },
+    "veon": {
+      "id": "veon",
+      "name": "VEON Ltd.",
+      "ticker": "VEON",
+      "sector": "Technology",
+      "region": "CEEMEA",
+      "country": "UAE",
+      "rating": "BB- (S&P) / BB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-81cd-950f-e8cada366113",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 3.0,
+          "period": "2025A",
+          "source": "VEON Ltd. SEC Form 20-F FY2025 (Audited Consolidated IFRS, USD m)",
+          "explanation": "EBITDA margin expanded by +3.0pp from 42.2% (2024A) to 45.2% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-31)",
+          "explanation": "VEON transformed its HoldCo credit profile in 2026 via its $1.4bn 2031/2033 (6.95%/7.45%) bond issuance, retiring $886m of 2027 notes and prepaying its $210m SOFR+425bps term loan. With $755m HoldCo cash, 1.05x ex-lease net leverage, $561m 9M26 FCF, and Nasdaq"
+        }
+      ]
+    },
     "wizz_air": {
       "id": "wizz_air",
       "name": "Wizz Air Holdings Plc",
@@ -8886,7 +9084,7 @@
       "spread_bp": 90,
       "ytm": 5.1,
       "price": 99.7,
-      "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
+      "notion_id": "3e01d0ad-68c6-81e5-95a2-c5beda79282d",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -11370,7 +11568,7 @@
       "spread_bp": 70,
       "ytm": 4.9,
       "price": 100.25,
-      "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
+      "notion_id": "3e01d0ad-68c6-8104-bef3-eadd2c969ca0",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -10,
@@ -13454,7 +13652,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -13891,6 +14089,48 @@
         }
       ]
     },
+    "cbk": {
+      "id": "cbk",
+      "name": "Commercial Bank of Kuwait K.P.S.C. (Al-Tijari)",
+      "ticker": "CBK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-8111-9bb2-fc2615f1a0ed",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.07,
+          "period": "2025A",
+          "source": "Commercial Bank of Kuwait FY2025 Audited Annual Report (KWD m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 15.07% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 0.89,
+          "period": "9M26",
+          "source": "Commercial Bank of Kuwait Deloitte-Reviewed 9M 2026 Interim FS (30-Sep-26, KWD m)",
+          "explanation": "NPL ratio deteriorated by +0.89pp from 0.61% (2025A) to 1.50% (9M26)."
+        }
+      ]
+    },
     "dukhan_bank": {
       "id": "dukhan_bank",
       "name": "Dukhan Bank Q.P.S.C.",
@@ -14056,6 +14296,48 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-24)",
           "explanation": "Agency rating (Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    "sanlam": {
+      "id": "sanlam",
+      "name": "Sanlam Limited",
+      "ticker": "SLM",
+      "sector": "Financials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-810d-b3ea-e6de36a7948b",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.0,
+          "period": "2025A",
+          "source": "Sanlam Limited Audited Annual Financial Statements 2025 (PwC/KPMG, IFRS 17, ZAR m)",
+          "explanation": "Conservative 2025A net leverage of 0.00x (net cash ZAR 16,081.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -3.5,
+          "period": "2025A",
+          "source": "Sanlam Limited Audited Annual Financial Statements 2025 (PwC/KPMG, IFRS 17, ZAR m)",
+          "explanation": "EBITDA margin contracted by -3.5pp from 21.1% (2024A) to 17.7% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },
@@ -14260,7 +14542,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D (S&P) / RD (Fitch) / Ca (Moody's)",
           "period": "LTM_2Q26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (D (S&P) / RD (Fitch) / Ca (Moody's)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14296,7 +14578,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Restructuring",
           "period": "LTM_2Q26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)) due to fundamental or liquidity headwinds."
         },
         {
@@ -14404,7 +14686,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-27)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14440,7 +14722,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "LTM_1H26",
-          "source": "Desk Credit View (2026-12-19)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)) due to fundamental or liquidity headwinds."
         },
         {
@@ -14482,7 +14764,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -14518,8 +14800,86 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27) due to fundamental or liquidity headwinds."
+        }
+      ]
+    },
+    {
+      "id": "astarta",
+      "name": "Astarta Holding PLC",
+      "ticker": "ASTPW",
+      "sector": "Consumer",
+      "region": "CEE",
+      "country": "Ukraine",
+      "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-81c3-a4d7-ee3836298afc",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -100,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (EUR M)",
+          "metric_value": -91.4,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "Reported 2025A free cash flow was -EUR 91.4m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 1.57,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "Net leverage expanded by +1.57x from 0.69x (2024A) to 2.26x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 97.5,
+          "period": "9M26",
+          "source": "9M26 Balance Sheet (EUR 147.70m ST = $173.1m; EUR 191.11m LT = $223.9m; EUR 338.81m total converted at 1.1717 USD/EUR to $397.0m).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 190.7m versus USD 93.2m cash at 9M26, leaving a USD 97.5m refinancing gap."
+        },
+        {
+          "code": "stance_underweight_distressed",
+          "category": "desk_stance",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Desk Stance: Underweight / Distressed Caution",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Underweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-31)",
+          "explanation": "Credit desk maintains a cautious positioning (Underweight / Watch (31-Dec-26 Covenant Breach Disclosure in Note 2b)) due to fundamental or liquidity headwinds."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -4.8,
+          "period": "2025A",
+          "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+          "explanation": "EBITDA margin contracted by -4.8pp from 26.0% (2024A) to 21.2% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },
@@ -15088,6 +15448,84 @@
       ]
     },
     {
+      "id": "enlight",
+      "name": "Enlight Renewable Energy Ltd.",
+      "ticker": "ENLT",
+      "sector": "Utilities",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-811c-9bfc-da8caa7a4faf",
+      "direction": "deteriorating",
+      "recommendation": "Underweight / Reduce",
+      "score": -75,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -1529.9,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 1,529.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 9.76,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Reported 2025A net leverage stands at 9.76x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        },
+        {
+          "code": "liq_maturity_wall",
+          "category": "liquidity",
+          "direction": "deteriorating",
+          "severity": "high",
+          "title": "Near-Term Debt Maturity Wall Exceeds Liquidity",
+          "metric_label": "2026-2027 Maturities vs Cash (USD M)",
+          "metric_value": 536.4,
+          "period": "9M26",
+          "source": "9M26 6-K Consolidated BS ($517.5m ST loans + $192.1m ST debentures + $13.1m ST leases = $722.7m ST; $639.8m LT debentures + $276.2m converts + $4,640.3m LT project loans + $272.8m LT leases + $79.2m NCI = $5,908.3m LT).",
+          "explanation": "Scheduled 2026-2027 maturities total USD 1,272.7m versus USD 736.3m cash at 9M26, leaving a USD 536.4m refinancing gap."
+        },
+        {
+          "code": "lev_releveraging_yoy",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Balance-Sheet Releveraging Pressure",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": 0.63,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "Net leverage expanded by +0.63x from 9.13x (2024A) to 9.76x (2025A), eroding debt-service headroom."
+        },
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 11.5,
+          "period": "2025A",
+          "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+          "explanation": "EBITDA margin expanded by +11.5pp from 71.3% (2024A) to 82.8% (2025A), improving unit profitability and cash conversion."
+        }
+      ]
+    },
+    {
       "id": "gtc",
       "name": "Globe Trade Centre S.A. (GTC)",
       "ticker": "GTC",
@@ -15646,7 +16084,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -15658,7 +16096,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Distressed Hold",
           "period": "2025A",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Distressed Hold / Wartime Infrastructure Damage vs Tariff Caps & Renewables Surge) due to fundamental or liquidity headwinds."
         }
       ]
@@ -17902,7 +18340,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Positive Outlook",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2026-11-24)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Agency rating (Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
         },
         {
@@ -18094,7 +18532,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ / Caa2 (Post-Restructuring)",
           "period": "LTM_1H26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Rated CCC+ / Caa2 (Post-Restructuring) alongside post-restructuring or constructive desk positioning (Neutral / Cautious (Overweight Withdrawn)); warrants event-driven monitoring for execution and geopolitical catalysts."
         },
         {
@@ -18340,7 +18778,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Underweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-02)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Credit desk maintains a cautious positioning (Underweight / Margin Squeeze, S&P Downgrade to B & Dec-26 Covenant Waiver Pursuit) due to fundamental or liquidity headwinds."
         },
         {
@@ -18352,7 +18790,7 @@
           "metric_label": "Rating Outlook",
           "metric_value": "Negative Outlook",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-24)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Agency rating (B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
@@ -20602,7 +21040,7 @@
           "metric_label": "Desk Verdict",
           "metric_value": "Overweight",
           "period": "9M26",
-          "source": "Desk Credit View (2026-12-30)",
+          "source": "Desk Credit View (2026-12-31)",
           "explanation": "Emirates Islamic delivered 9M26 operating profit of AED 3.3bn (+7% YoY) and net profit of AED 2.7bn as assets scaled to AED 158.3bn with a sector-leading 29.5% cost-to-income ratio. NPF dropped from 4.4% (FY24) to 2.4% (151.5% coverage) alongside 15.1% CET1 an"
         }
       ]
@@ -21880,6 +22318,48 @@
       ]
     },
     {
+      "id": "veon",
+      "name": "VEON Ltd.",
+      "ticker": "VEON",
+      "sector": "Technology",
+      "region": "CEEMEA",
+      "country": "UAE",
+      "rating": "BB- (S&P) / BB- (Fitch)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-81cd-950f-e8cada366113",
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 25,
+      "flags": [
+        {
+          "code": "margin_expansion_yoy",
+          "category": "margins",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Operating Margin Expansion",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": 3.0,
+          "period": "2025A",
+          "source": "VEON Ltd. SEC Form 20-F FY2025 (Audited Consolidated IFRS, USD m)",
+          "explanation": "EBITDA margin expanded by +3.0pp from 42.2% (2024A) to 45.2% (2025A), improving unit profitability and cash conversion."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2026-12-31)",
+          "explanation": "VEON transformed its HoldCo credit profile in 2026 via its $1.4bn 2031/2033 (6.95%/7.45%) bond issuance, retiring $886m of 2027 notes and prepaying its $210m SOFR+425bps term loan. With $755m HoldCo cash, 1.05x ex-lease net leverage, $561m 9M26 FCF, and Nasdaq"
+        }
+      ]
+    },
+    {
       "id": "wizz_air",
       "name": "Wizz Air Holdings Plc",
       "ticker": "WIZZ",
@@ -23024,7 +23504,7 @@
       "spread_bp": 90,
       "ytm": 5.1,
       "price": 99.7,
-      "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
+      "notion_id": "3e01d0ad-68c6-81e5-95a2-c5beda79282d",
       "direction": "improving",
       "recommendation": "Overweight / Opportunistic",
       "score": 15,
@@ -25508,7 +25988,7 @@
       "spread_bp": 70,
       "ytm": 4.9,
       "price": 100.25,
-      "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
+      "notion_id": "3e01d0ad-68c6-8104-bef3-eadd2c969ca0",
       "direction": "deteriorating",
       "recommendation": "Underweight / Reduce",
       "score": -10,
@@ -27592,7 +28072,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2026-12-31)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -28030,6 +28510,48 @@
       ]
     },
     {
+      "id": "cbk",
+      "name": "Commercial Bank of Kuwait K.P.S.C. (Al-Tijari)",
+      "ticker": "CBK",
+      "sector": "Banks",
+      "region": "GCC",
+      "country": "Kuwait",
+      "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-8111-9bb2-fc2615f1a0ed",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "bank_capital_fortress",
+          "category": "capital",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Fortress Bank Capital Cushion",
+          "metric_label": "CET1 Ratio (%)",
+          "metric_value": 15.07,
+          "period": "2025A",
+          "source": "Commercial Bank of Kuwait FY2025 Audited Annual Report (KWD m)",
+          "explanation": "Strong 2025A cet1 ratio (%) of 15.07% provides substantial loss-absorption capacity for senior and subordinated bank bondholders."
+        },
+        {
+          "code": "bank_npl_trend_yoy",
+          "category": "asset_quality",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Rising Non-Performing Loan Trend",
+          "metric_label": "NPL Ratio YoY Change (pp)",
+          "metric_value": 0.89,
+          "period": "9M26",
+          "source": "Commercial Bank of Kuwait Deloitte-Reviewed 9M 2026 Interim FS (30-Sep-26, KWD m)",
+          "explanation": "NPL ratio deteriorated by +0.89pp from 0.61% (2025A) to 1.50% (9M26)."
+        }
+      ]
+    },
+    {
       "id": "dukhan_bank",
       "name": "Dukhan Bank Q.P.S.C.",
       "ticker": "DUBK",
@@ -28194,6 +28716,48 @@
           "period": "9M26",
           "source": "Issuer Credit Rating (2026-12-24)",
           "explanation": "Agency rating (Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        }
+      ]
+    },
+    {
+      "id": "sanlam",
+      "name": "Sanlam Limited",
+      "ticker": "SLM",
+      "sector": "Financials",
+      "region": "Africa",
+      "country": "South Africa",
+      "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": "4471d0ad-68c6-810d-b3ea-e6de36a7948b",
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 0.0,
+          "period": "2025A",
+          "source": "Sanlam Limited Audited Annual Financial Statements 2025 (PwC/KPMG, IFRS 17, ZAR m)",
+          "explanation": "Conservative 2025A net leverage of 0.00x (net cash ZAR 16,081.0m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "margin_compression_yoy",
+          "category": "margins",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "EBITDA Margin Compression",
+          "metric_label": "EBITDA Margin YoY Change (pp)",
+          "metric_value": -3.5,
+          "period": "2025A",
+          "source": "Sanlam Limited Audited Annual Financial Statements 2025 (PwC/KPMG, IFRS 17, ZAR m)",
+          "explanation": "EBITDA margin contracted by -3.5pp from 21.1% (2024A) to 17.7% (2025A), pressuring earnings quality and coverage."
         }
       ]
     },

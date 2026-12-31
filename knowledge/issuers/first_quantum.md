@@ -4,14 +4,14 @@ _Page created 07-Dec-26 from `database/issuers/first_quantum.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Fitch / S&P HY Copper Producer (Zambia / Panama).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|
 | 2024A | 4802.0 | 1443.0 |  | 5530.0 | 3.83 |  |
-| 2025A | 5237.0 | 1684.0 |  | 5192.0 | 3.08 |  |
+| 2025A | 5237.0 | 1684.0 | 512.0 | 5192.0 | 3.08 |  |
 _USD m unless the record says otherwise; audited years only._
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=first_quantum) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/first_quantum.json)

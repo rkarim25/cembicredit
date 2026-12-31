@@ -1,0 +1,275 @@
+{
+  "metadata": {
+    "id": "astarta",
+    "name": "Astarta Holding PLC",
+    "ticker": "ASTPW",
+    "country": "Ukraine",
+    "region": "CEE",
+    "sector": "Consumer",
+    "type": "corp",
+    "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+    "tier": "CCC",
+    "benchmark_bond": "Bilateral & IFI Senior Secured Bank Facilities (\u20ac198.1m Bank Debt + \u20ac140.7m Leases; No Public Eurobond)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Astarta_Holding_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Astarta_Holding_Credit_Model.xlsx",
+    "last_updated": "2026-12-31",
+    "model_type": "corp",
+    "financials_currency": "EUR",
+    "provenance": "Initiated 31-Dec-26 from Astarta Holding PLC FY2025 Audited Annual Report (Ernst & Young / KPMG IFRS-EU, EUR m) & Unaudited 9M 2026 Condensed Consolidated FS; unrated WSE issuer.",
+    "fcf_2024a": 87.2,
+    "fcf_2025a": -91.43,
+    "net_leverage_2024a": 0.69,
+    "net_leverage_2025a": 2.26,
+    "notion_id": "4471d0ad-68c6-81c3-a4d7-ee3836298afc"
+  },
+  "fcf_accounting_rule": "Astarta's IFRS Statement of Cash Flows reports CFO (FY24 EUR 167.04m; FY25 EUR 36.47m; 9M26 EUR 67.92m) AFTER cash income taxes paid (EUR 6.20m / EUR 6.23m / EUR 3.53m) but BEFORE bank interest paid (EUR 3.41m / EUR 3.52m / EUR 4.94m) and lease interest paid (EUR 21.59m / EUR 22.18m / EUR 17.82m), which sit in Financing activities. Strict desk FCF deducts both Capex and total Cash Interest Paid: FY24 +EUR 87.20m, FY25 -EUR 91.43m, 9M26 +EUR 3.39m.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Astarta Holding PLC FY2025 Audited Annual Report (FY24 Comparative IFRS-EU, EUR m)",
+      "revenue": 612.15,
+      "ebit": 110.38,
+      "da": 48.97,
+      "calculated_ebitda": 159.35,
+      "reported_ebitda": 159.4,
+      "ebitda": 159.35,
+      "ebitda_margin_pct": 26.0,
+      "net_profit": 83.25,
+      "cfo": 167.04,
+      "ocf": 167.04,
+      "capex": 54.85,
+      "cash_interest": 24.99,
+      "tax_expense": 6.2,
+      "fcf": 87.2,
+      "cash": 48.37,
+      "gross_debt": 158.91,
+      "net_debt": 110.54,
+      "net_leverage": 0.69,
+      "total_assets": 748.22,
+      "equity": 549.46,
+      "observations": {
+        "notes": "FY24 audited EUR 612.15m rev, EBIT EUR 110.38m + D&A EUR 48.97m = EBITDA EUR 159.35m; CFO EUR 167.04m - Capex EUR 54.85m - Total Cash Interest EUR 24.99m (EUR 3.41m bank + EUR 21.59m land leases) = Strict FCF +EUR 87.20m. Bank debt EUR 26.95m vs EUR 48.37m cash (net cash ex-leases) + EUR 131.97m leases = 0.69x total net leverage."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "EUR",
+      "source": "Astarta Holding PLC FY2025 Audited Annual Report (IFRS-EU, EUR m)",
+      "revenue": 471.93,
+      "ebit": 50.34,
+      "da": 49.71,
+      "calculated_ebitda": 100.05,
+      "reported_ebitda": 99.7,
+      "ebitda": 100.05,
+      "ebitda_margin_pct": 21.2,
+      "net_profit": 19.94,
+      "cfo": 36.47,
+      "ocf": 36.47,
+      "capex": 102.21,
+      "cash_interest": 25.69,
+      "tax_expense": 6.23,
+      "fcf": -91.43,
+      "cash": 40.24,
+      "gross_debt": 266.71,
+      "net_debt": 226.47,
+      "net_leverage": 2.26,
+      "total_assets": 869.38,
+      "equity": 552.89,
+      "observations": {
+        "notes": "FY25 rev fell -22.9% YoY to EUR 471.93m on lower grain/sugar realizations & working capital build; EBIT EUR 50.34m + D&A EUR 49.71m = Calc EBITDA EUR 100.05m. CFO compressed to EUR 36.47m alongside heavy EUR 102.21m soybean-crush/capex spend & EUR 25.69m total interest paid -> Strict FCF -EUR 91.43m; bank debt jumped 5x from EUR 26.95m to EUR 134.25m (+ EUR 132.46m land leases)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "EUR",
+      "source": "Astarta Holding PLC Unaudited 9M 2026 Condensed Consolidated FS (pp.19-33, EUR m)",
+      "revenue": 307.91,
+      "ebit": -1.79,
+      "da": 41.66,
+      "calculated_ebitda": 39.88,
+      "reported_ebitda": 39.9,
+      "ebitda": 39.88,
+      "ebitda_margin_pct": 13.0,
+      "net_profit": -28.83,
+      "cfo": 67.92,
+      "ocf": 67.92,
+      "capex": 41.77,
+      "cash_interest": 22.76,
+      "tax_expense": 3.53,
+      "fcf": 3.39,
+      "cash": 93.24,
+      "gross_debt": 338.81,
+      "net_debt": 245.57,
+      "total_assets": 908.23,
+      "equity": 512.31,
+      "observations": {
+        "notes": "9M26 rev EUR 307.91m, Q3/9M IAS 41 biological fair value losses compressed EBIT to -EUR 1.79m (Calc EBITDA EUR 39.88m vs EUR 101.46m in 9M25; LTM EBITDA EUR 38.09m -> ~6.4x total net leverage), net loss -EUR 28.83m. Gross debt reached EUR 338.81m (EUR 198.14m bank loans + EUR 140.67m IFRS 16 leases) vs EUR 93.24m cash. Note 2b warns of expected 31-Dec-26 bank covenant breach unless waivers/amendments are agreed."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Long-Term Secured Bank & IFI Term Facilities (EUR 5.0m 5.0% EUR / EUR 61.9m 6.39% USD at YE25)",
+      "instrument_type": "Senior Secured Project & Term Bank Debt",
+      "currency": "USD/EUR",
+      "amount_outstanding_usd_m": 108.0,
+      "coupon": "5.00% EUR / 6.39% USD (WAIR)",
+      "maturity": "2027-2031",
+      "seniority": "Senior Secured (Pledged PPE EUR 74.8m YE25)",
+      "governing_law": "Ukrainian / European IFI",
+      "notes": "9M26 non-current loans & borrowings EUR 81.37m + EUR 10.80m current portion of LT loans."
+    },
+    {
+      "tranche_name": "Short-Term Working Capital & Seasonal Crop Facilities (4.63% WAIR USD at YE25)",
+      "instrument_type": "Short-Term Bank Facilities",
+      "currency": "USD/UAH/EUR",
+      "amount_outstanding_usd_m": 124.0,
+      "coupon": "4.63% WAIR (USD)",
+      "maturity": "2026-2027",
+      "seniority": "Senior Secured / Working Capital",
+      "governing_law": "Ukrainian",
+      "notes": "9M26 short-term bank loans rose to EUR 105.97m (up from EUR 67.32m at YE25) alongside EUR 93.24m cash build."
+    },
+    {
+      "tranche_name": "IFRS 16 Agricultural Land Lease Liabilities",
+      "instrument_type": "Agricultural Land Lease Obligations",
+      "currency": "UAH",
+      "amount_outstanding_usd_m": 165.0,
+      "coupon": "~22% UAH Implied Lease Discount Rate",
+      "maturity": "Ongoing Land Leases",
+      "seniority": "Operating / Lease Priority",
+      "governing_law": "Ukrainian Land Code",
+      "notes": "9M26 total lease liabilities EUR 140.67m (EUR 109.74m LT + EUR 30.93m ST); 9M26 cash lease interest EUR 17.82m."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 173.1,
+    "2027": 17.6,
+    "2028": 52.7,
+    "2029": 52.7,
+    "2030_plus": 100.9,
+    "total_outstanding_usd_m": 397.0,
+    "source": "9M26 Balance Sheet (EUR 147.70m ST = $173.1m; EUR 191.11m LT = $223.9m; EUR 338.81m total converted at 1.1717 USD/EUR to $397.0m)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 75.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 75.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "Cyprus Parent / Ukrainian Operating Subsidiaries (Bank Waiver Framework)",
+    "thesis": "Leading Ukrainian sugar, soybean processing, and grain producer (WSE-listed, ~EUR 512m equity, ~EUR 326m PP&E, EUR 188m inventories vs EUR 198m gross bank debt). Earnings compression to LTM EUR 38.1m EBITDA against EUR 245.6m total net debt (6.4x) prompted Note 2b's 31-Dec-26 covenant breach disclosure; however, EUR 93.2m cash and EUR 188m grain/sugar inventories comfortably cover EUR 198m bank debt."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "ACTIVE WATCH (Note 2b, 9M26 FS): Management expects certain borrowing financial covenants will NOT be met as at 31-Dec-26 unless further waivers or amendments are agreed; lender discussions ongoing.",
+    "interest_coverage_ratio": "9M26 Calc EBITDA EUR 39.88m vs EUR 22.76m total interest paid (1.75x total; ~8.1x bank interest only).",
+    "collateral_coverage": "Bank debt EUR 198.14m backed by EUR 74.8m pledged PP&E plus EUR 188.3m grain/sugar inventory & EUR 93.2m cash.",
+    "going_concern": "Auditor/management Note 2b highlights material uncertainty around wartime export routes, commodity prices, and pending 31-Dec-26 lender covenant waivers."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Cash on Hand + Committed Bilateral / IFI Crop & Capex Facilities",
+    "total_committed_capacity_usd_m": 240.0,
+    "drawn_amount_usd_m": 232.0,
+    "undrawn_available_usd_m": 109.0,
+    "drawn_margin": "4.63%-6.39% WAIR (USD/EUR)",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2026-2031",
+    "syndicate_banks": "Ukrainian & European Commercial Banks / IFI Partners (EBRD/EIB/IFC Track)",
+    "rcf_financial_covenants": "9M26 cash balance rose to EUR 93.24m (up from EUR 40.24m at YE25) alongside EUR 105.97m short-term seasonal crop lines; 31-Dec-26 covenant waiver negotiations underway.",
+    "data_quality": "Filings-Backed (WSE AR25 & 9M26 PDF)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "31-Dec-26 Bank Covenant Waiver & Soybean Crush Ramp-Up",
+      "management_target": "Secure lender waivers/amendments for 31-Dec-26 testing and normalize crush/sugar margins",
+      "current_runrate": "LTM 9M26 EBITDA fell to EUR 38.1m (-63% YoY in 9M26) raising total net leverage to 6.4x (4.2x ex-leases LTM? Wait: net bank debt EUR 104.9m vs EUR 38.1m LTM EBITDA = 2.75x ex-leases)",
+      "tracking_status": "Watch / Covenant Waiver Pending"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-04-15",
+    "period_reporting": "FY 2026 Audited Annual Report (WSE)",
+    "confirmation_status": "Estimated (Annual April Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-31",
+    "verdict": {
+      "stance": "Underweight / Watch (31-Dec-26 Covenant Breach Disclosure in Note 2b)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Astarta faces acute year-end covenant pressure after 9M26 EBITDA dropped 61% YoY to EUR 39.9m (net loss -EUR 28.8m) following a -EUR 91.4m strict FY25 FCF capex/inventory cycle. Note 2b explicitly flags an expected 31-Dec-26 bank covenant breach pending ongoing lender waivers, though EUR 93.2m cash and EUR 188m inventories provide hard working-capital backing."
+    },
+    "positives": [
+      "Conservative balance sheet asset base: EUR 512.3m equity, EUR 325.7m PP&E, EUR 188.3m liquid inventories, and EUR 93.2m cash at 30-Sep-26.",
+      "Ex-lease bank net debt is EUR 104.9m (EUR 198.1m bank debt less EUR 93.2m cash), well covered by stored agricultural commodities.",
+      "High-margin vertically integrated sugar, grain/oilseed crushing (soybean oil/meal), and dairy franchise generating EUR 159.4m peak FY24 EBITDA."
+    ],
+    "negatives": [
+      "Explicit Note 2b warning (9M26 FS p.33): management expects borrowing financial covenants to be breached as of 31-Dec-26 unless waivers/amendments are agreed.",
+      "9M26 net loss of -EUR 28.8m and LTM EBITDA drop to EUR 38.1m pushed total net leverage (incl. EUR 140.7m land leases) to 6.4x.",
+      "Ongoing wartime power, export-route logistics, and biological fair-value volatility following -EUR 91.4m FY25 capex-driven cash burn."
+    ],
+    "background": {
+      "operational_perimeter": "Vertically integrated Ukrainian agri-industrial group operating ~216k hectares of leased farmland, sugar refineries, soybean/grain storage, and dairy farms (listed on Warsaw Stock Exchange).",
+      "ownership_and_parentage": "WSE-listed public company controlled by founder Viktor Ivanchyk (~40%+) with Fairfax Financial Holdings as major institutional shareholder (~29.9%)."
+    },
+    "recent_drivers": [
+      "9M26 Condensed FS (EUR m): Rev EUR 307.9m, EBITDA EUR 39.9m (vs EUR 101.5m 9M25), Net Loss -EUR 28.8m, strict FCF +EUR 3.4m (CFO EUR 67.9m - Capex EUR 41.8m - Cash Interest EUR 22.8m).",
+      "Gross bank debt expanded from EUR 26.9m (YE24) -> EUR 134.2m (YE25) -> EUR 198.1m (9M26) to finance EUR 102.2m FY25 capex & inventory accumulation.",
+      "Note 2b going-concern & 31-Dec-26 covenant waiver negotiations remain live credit watch items entering Q1 2027."
+    ],
+    "catalysts": [
+      {
+        "date": "2026-12-31",
+        "event": "31-Dec-26 Financial Covenant Test & Waiver Execution",
+        "impact": "High \u2014 failure to secure lender waivers risks cross-default / reclassification of EUR 81.4m LT debt."
+      },
+      {
+        "date": "2027-04-15",
+        "event": "FY2026 Audited Annual Report & EY Audit Opinion",
+        "impact": "High \u2014 confirms waiver documentation and post-harvest working-capital release."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Which specific bank facilities (DSCR vs Net Debt/EBITDA) trigger the anticipated 31-Dec-26 covenant breach in Note 2b, and have formal standstill/waiver letters been signed prior to year-end?",
+        "relevance": "Determines immediate reclassification and default risk.",
+        "conviction_trigger": "Executed multi-quarter covenant holiday covering FY26-H127."
+      },
+      {
+        "question": "How much of the EUR 188.3m inventory stockpile will liquidate into cash during Q426/Q127 to retire EUR 106.0m short-term bank loans?",
+        "relevance": "Tests seasonal deleveraging capacity.",
+        "conviction_trigger": "EUR 50m+ seasonal WC inflow lowers bank net debt below EUR 60m."
+      }
+    ]
+  },
+  "supplementary_data": {
+    "bank_debt_eur_m": 198.14,
+    "lease_liabilities_eur_m": 140.67,
+    "covenant_waiver_pending": true
+  },
+  "market_history": [
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.69,
+      "ebitda": 159.35,
+      "fcf": 87.2,
+      "guidance_status": "On Track"
+    }
+  ]
+}

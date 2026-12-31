@@ -266,6 +266,19 @@
       "ebitda": 310678.0,
       "fcf": 215651.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.37,
+      "ebitda": 310678.0,
+      "fcf": 215651.0,
+      "guidance_status": "On Track"
     }
   ]
 }

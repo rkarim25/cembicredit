@@ -4,14 +4,14 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
-| CPI y/y | 29.77 % | Oct-26 | TurkStat via RTÉ and Daily Sabah |
-| Policy rate | 36 % | Oct-26 | TCMB one-week repo rate, MPC decision via Hürriyet Daily New |
-| Real policy rate | 12.11 % | derived |  |
-| Gross reserves | 162.2 USD bn | 23-Oct-26 | TCMB weekly data via Turkish press |
+| CPI y/y | 30.08 % | Nov-26 | TurkStat |
+| Policy rate | 36 % | Dec-26 | TCMB MPC decision (Turkish Minute) |
+| Real policy rate | 12.26 % | derived |  |
+| Gross reserves | 143.26 USD bn | 18-Dec-26 | TCMB via Hürriyet Daily News |
 | Reserves, 12m change | -26 % | derived | gross reserves incl. gold, 2025-11 to 2026-11 (IMF Internati |
 | Reserves net of 1y drains | 67.92 USD bn | 2026-11 | IMF reserve template |
 | Import cover | 5.13 months | 2025 | World Bank WDI |
@@ -19,10 +19,10 @@ _Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the 
 | Current account | -2.7 % GDP | 2026 projection (range -2.6 to -2.8, midpoint) | TCMB, Jul-26 |
 | REER z-score (10y) | 0.55 sd | derived | latest 2026-11 vs trailing 120-month mean (BIS real broad EE |
 | Terms of trade, 12m change | -0.6 % | derived | commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net  |
-| Government debt | 29.5 % GDP | Q2-26 | HMB |
-| Fiscal balance | -5.2 % GDP | 2026E | HMB, FY26 deficit tracking |
-| External debt | 31.8 % GDP | 30-Jun-26 | HMB (Treasury and Finance Ministry) |
-| Real GDP growth | 2.6 % | 2026F (Fitch Dec-26 outlook) | Fitch Ratings Turkey Sovereign / Bank Outlook (Dec-26) |
+| Government debt | 29.5 % GDP | Q2-26 | Ministry of Treasury and Finance (HMB) |
+| Fiscal balance | -3.1 % GDP | 2026E | Medium-Term Programme, central government balance (ING) |
+| External debt | 31 % GDP | Q3-26 | Finance Minister estimate; debt stock per AA, 20-Nov-26 |
+| Real GDP growth | 2.7 % | 2026E | IMF 2026 Article IV staff statement, as republished |
 | Nominal GDP | 1,640 USD bn | 2026E | IMF WEO 2026 |
 | Bank NPL ratio | 2.6 % | 2026-Q2 | IMF FSI |
 | Bank capital ratio | 16.59 % | 2026-Q2 | IMF FSI |

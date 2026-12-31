@@ -269,6 +269,19 @@
       "ebitda": 10380.0,
       "fcf": 5950.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.15,
+      "ebitda": 10380.0,
+      "fcf": 5950.0,
+      "guidance_status": "On Track"
     }
   ]
 }

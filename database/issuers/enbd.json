@@ -14,9 +14,9 @@
     "ytm": 4.9,
     "spread_bp": 70,
     "model_file": "Emirates_NBD_Credit_Model.xlsx",
-    "notion_id": "3df1d0ad68c681afbac4c1e95132bc44",
+    "notion_id": "3e01d0ad-68c6-8104-bef3-eadd2c969ca0",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Emirates_NBD_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "model_type": "bank",
     "provenance": "financials rebuilt 25-Nov-26 from Emirates NBD FY2025 Audited & 9M 2026 Interim Financial Statements (DFM / IR, Nov-26)",
     "financials_currency": "AED"
@@ -128,6 +128,14 @@
       "topic": "9M26 NPL Down to 2.0%",
       "source": "ENBD Q3/9M 2026 Release",
       "note": "9M26 PBT record AED 24.3bn, Assets AED 1.38tn (+18% YTD), NPL improved to 2.0%, CET1 13.4%."
+    },
+    {
+      "issuer_id": "enbd",
+      "issuer_name": "Emirates NBD",
+      "sector": "Banks",
+      "topic": "Progress on DIB + Emirates Islamic Consolidation (~51.4% Controlling Stake)",
+      "source": "DFM Disclosure / ENBD Release (Dec-26)",
+      "note": "Shareholder approvals in late-Dec-26 clear the path for ENBD to hold a ~51.4% controlling stake in the merged DIB + Emirates Islamic Islamic banking platform in early 2027."
     }
   ],
   "earnings_presentation_intelligence": {
@@ -1342,6 +1350,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "A2 / A+",
+      "price": 100.25,
+      "ytm": 4.9,
+      "spread_bp": 70,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1454,6 +1475,7 @@
       "ownership_governance": "55.8% Investment Corporation of Dubai (ICD); DFM-listed (EMIRATESNBD)."
     },
     "recent_drivers": [
+      "2026-12-31: Progress on DIB + Emirates Islamic Consolidation (~51.4% Controlling Stake) \u2014 Shareholder approvals in late-Dec-26 clear the path for ENBD to hold a ~51.4% controlling stake in the merged DIB + Emirates Islamic Islamic banking platform in early 2027.",
       "Dec-23-26 Landmark M&A: ENBD signed SPA with ICD to acquire ICD's entire ~18.9% direct stake (~2.02bn shares) in Dubai Islamic Bank (DIB) for ~$4.8bn via 469.035m new ENBD shares (lifting ICD's ENBD stake 40.9% -> 45.0%). Combined with DIB's Nov-26 takeover of Emirates Islamic, ENBD gains ~51.4% majority control of DIB (subject to CBUAE/CMA/shareholder approvals).",
       "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
       "9M26 (Nov-26): Assets AED 1.38tn (+18% YTD), NII AED 29.4bn (+14%), NPAT AED 19.3bn, CET1 13.4%, NPL 2.0%.",
@@ -1477,7 +1499,7 @@
         "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Emirates NBD."
       }
     ],
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "management_questions": [
       {
         "question": "Detail DenizBank T\u00fcrkiye 9M26 IAS 29 net monetary loss and standalone capital adequacy.",
@@ -1498,6 +1520,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "Progress on DIB + Emirates Islamic Consolidation (~51.4% Controlling Stake)",
+      "source": "DFM Disclosure / ENBD Release (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Shareholder approvals in late-Dec-26 clear the path for ENBD to hold a ~51.4% controlling stake in the merged DIB + Emirates Islamic Islamic banking platform in early 2027."
+    },
     {
       "date": "2026-11-22",
       "title": "Q3/9M 2026 Results: Record AED 24.3bn PBT, Assets +18% YTD & NPL 2.0%",

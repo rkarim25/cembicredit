@@ -16,7 +16,7 @@
     "model_file": "SOCAR_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8134-a012-fa080dd51149",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/SOCAR_Credit_Model.xlsx",
-    "last_updated": "2026-11-24",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "AZN",
     "provenance": "financials built 24-Nov-26 from SOCAR FY2024 & FY2025 EY-audited IFRS financial statements; quotes await [BBG] capture",
@@ -53,9 +53,11 @@
       "net_debt": 6384.0,
       "net_leverage": 0.59,
       "observations": {
-        "notes": "FY25 audited revenue AZN 86.3bn (~$50.8bn), EBITDA AZN 10.9bn (+26% YoY, ~$6.4bn), operating profit AZN 5.2bn, CFO +136% YoY. Cash AZN 8,719m (plus AZN 6,261m bank deposits = ~AZN 14.98bn total liquidity) vs AZN 15,103m total debt; Fitch upgraded SCP to 'bb'."
+        "notes": "FY25 EY-audited (unmodified): rev AZN 86.3bn (~$50.8bn), Gross Profit AZN 12.6bn, Operating Profit AZN 5,234m (+80% YoY), EBITDA AZN 10.9bn (+26% YoY), Net Profit ~AZN 2.95bn, CFO +136% YoY; Cash AZN 8,719m (+AZN 6,261m bank deposits) vs AZN 15,103m debt (0.59x)."
       },
-      "calculated_ebitda": 10900.0
+      "calculated_ebitda": 10900.0,
+      "ebit": 5234.0,
+      "net_profit": 2950.0
     }
   ],
   "capital_structure_tranches": [
@@ -198,6 +200,14 @@
       "topic": "FY25 Audited Results & Fitch SCP Upgrade",
       "source": "SOCAR FY25 IFRS / Fitch / Moody's (2026)",
       "note": "FY25 rev AZN 86.3bn, EBITDA AZN 10.9bn (+26% YoY), cash AZN 8.72bn (+AZN 6.26bn deposits) vs debt AZN 15.10bn. Moody's Baa3 / Fitch BBB- (SCP bb) / S&P BB Pos."
+    },
+    {
+      "issuer_id": "socar",
+      "issuer_name": "SOCAR (State Oil Company of Azerbaijan)",
+      "sector": "Energy",
+      "topic": "FY25 EY-Audited Operating & Net Profit (31-Dec-26)",
+      "source": "SOCAR Audited Consolidated IFRS FS FY2025",
+      "note": "FY25 Operating Profit AZN 5,234m (+80% YoY), Gross Profit AZN 12.6bn, Net Profit ~AZN 2.95bn alongside AZN 10.9bn EBITDA & 0.59x net leverage."
     }
   ],
   "next_earnings_release": {
@@ -590,6 +600,19 @@
       "date": "2026-12-30",
       "period_name": "2026-12-30",
       "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 8700.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
       "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
       "price": null,
       "ytm": null,

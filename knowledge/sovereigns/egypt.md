@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -197,3 +197,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 27-Dec-26 (CEMBI credit & macro desk update — Post-IMF Transformation Plan)
 - [Growth] Government unveiled its homegrown National Economic Transformation Program (2027-2030) on 24-Dec-26 following 15-Dec EFF expiration, targeting 6.8% real GDP growth and ~20% investment-to-GDP by FY30 via private investment, tax expansion, and half-yearly public progress tracking with no immediate follow-up IMF loan sought (SIS / Daily News Egypt, 24-Dec-26).
+
+### 31-Dec-26 (CEMBI year-end macro status)
+- [External] Closes 2026 with ~$57.57bn CBE net international reserves (Nov-26), 20.00%/21.00% CBE policy corridor, and 14.3% Nov-26 CPI ahead of the 31-Jan-27 $2.0bn 7.50% Eurobond maturity and Apr-27 start of monthly Saudi deposit repayments (CBE / Daily News Egypt, Dec-26).

@@ -16,7 +16,7 @@
     "model_file": "Sibanye_Stillwater_Credit_Model.xlsx",
     "notion_id": "3e81d0ad-68c6-812c-8773-d4d4c1c63b3a",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Sibanye_Stillwater_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Deepened 25-Dec-26 with SEC 20-F XBRL FY24 cash flows (CIK 0001786909) & 23-Dec-26 SENS confirming 100% ($500m) 2028 CB share conversion; quotes await [BBG].",
@@ -135,7 +135,7 @@
     "source": "Nov-26 early redemption accelerates $500m 2028 CB elimination (equity conversion/cash) by Dec-26, leaving 2029 & 2031 senior notes."
   },
   "credit_view": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "verdict": {
       "stance": "Overweight / Rapid Deleveraging via $500m CB Early Redemption & Precious Metals Surge",
       "target_price": null,
@@ -160,6 +160,7 @@
       "ownership_governance": "JSE & NYSE listed (SSW / SBSW)."
     },
     "recent_drivers": [
+      "2026-12-31: Year-End Post-$500m 2028 Convertible Redemption & Mimosa/DRDGOLD Settlement Status \u2014 Closed 2026 post-full $500m 2028 CB conversion (398.95m shares, zero cash outflow), leaving gross debt sharply lower ahead of H1-27 DRDGOLD tailings closing.",
       "Late-Dec-26 PGM/Gold Cash Recovery & Balance Sheet Focus: 2026 bullion rally and PGM operational restructuring stabilized US/SA EBITDA cushion ahead of FY26 annual reporting.",
       "100% $500m Convertible Conversion Completed (23-Dec-26 SENS): All $500m 4.25% 2028 convertible bonds (XS2725834043) converted into 398,946,762 ordinary shares ahead of 21-Dec-26 redemption \u2014 cutting gross debt by $500m with $0 cash outflow.",
       "DRDGOLD Kloof 2 & Cooke 4 South Tailings Sale (21-Dec-26): Agreed R818m (~$46m) sale lifting stake in DRDGOLD to 51.21%, following $220m Mimosa disposal to Implats.",
@@ -321,6 +322,14 @@
       "topic": "Dec-26 $500m Convertible Bond 100% Equity Conversion",
       "source": "Sibanye-Stillwater JSE SENS (23-Dec-26)",
       "note": "Confirmed 100% conversion of $500m 4.25% 2028 convertible bonds (XS2725834043) into 398,946,762 ordinary shares on 21-Dec-26 (settlement finalisation 28-Dec-26) with $0 cash outflow, removing $500m debt overhang."
+    },
+    {
+      "issuer_id": "sibanye",
+      "issuer_name": "Sibanye-Stillwater",
+      "sector": "Materials",
+      "topic": "Year-End Post-$500m 2028 Convertible Redemption & Mimosa/DRDGOLD Settlement Status",
+      "source": "JSE SENS (23-30 Dec-26)",
+      "note": "Closed 2026 post-full $500m 2028 CB conversion (398.95m shares, zero cash outflow), leaving gross debt sharply lower ahead of H1-27 DRDGOLD tailings closing."
     }
   ],
   "next_earnings_release": {
@@ -708,6 +717,19 @@
       "ebitda": 1950.0,
       "fcf": -610.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": -610.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "recovery_analysis": {
@@ -720,6 +742,13 @@
     "thesis": "Sibanye announced in Nov-26 the early redemption of its $500m 4.25% 2028 convertible bond to slash gross debt toward ~$1.1bn, backed by Q326 adj EBITDA rising 9% YoY to $662m (R10.8bn) and 0.59x YE25 net leverage. Eliminating the 2028 CB removes ~1/3 of gross debt and de-risks the 2029/2031 senior notes. Structural recovery anchored by South Africa materials asset perimeter and SSW 6.25% Senior Notes Nov 2031 (USG8118LAA64) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "Year-End Post-$500m 2028 Convertible Redemption & Mimosa/DRDGOLD Settlement Status",
+      "source": "JSE SENS (23-30 Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Closed 2026 post-full $500m 2028 CB conversion (398.95m shares, zero cash outflow), leaving gross debt sharply lower ahead of H1-27 DRDGOLD tailings closing."
+    },
     {
       "date": "2026-12-27",
       "title": "21-Dec-26 $500m 4.25% 2028 CB 100% Share Conversion ($0 Cash Outflow)",

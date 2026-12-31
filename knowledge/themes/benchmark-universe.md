@@ -32,7 +32,7 @@ State-owned issuers with explicit or implicit support sit in EMBI by index rule 
 
 ## CEMBI Broad Diversified, CEEMEA
 
-The corporate universe lives in `database/issuers/*.json` (390 issuers today: 243 corporates, 147 banks; 386 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
+The corporate universe lives in `database/issuers/*.json` (395 issuers today: 247 corporates, 148 banks; 391 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
 
 | CEEMEA country | Where CEMBI weight sits | Issuers covered (examples) |
 |---|---|---|
@@ -110,3 +110,10 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - **UAE**: Added Emirates Development Bank P.J.S.C. (`edb_uae`, Banks/DFI, 100% UAE Federal Gov owned, Fitch `AA-` Stable Dec-26 / S&P `AA`, KPMG-audited FY24/25 & reviewed 9M26 loans AED 8.78bn [+40.1% YTD] / Stage 3 NPL 1.43% / Equity AED 7.02bn [41.1%] / $5.0bn upsized EMTN shelf).
 - **South Africa**: Added Exxaro Resources Limited (`exxaro`, Materials, audited FY24/25 AFS & reviewed 1H26 rev R22,128m / EBITDA R5,583m / CFO R5,201m / FCF R2,811m / R6.4bn ex-energy net cash post-R10.3bn manganese acquisition + R5.5bn undrawn Nov-2030 corporate RCF).
 - **Hungary**: Added Gedeon Richter Plc (`gedeon_richter`, Healthcare, FY24/25 & Q3/9M26 rev HUF 695.9bn [+11.7% CER] / Clean EBIT +25% CER / Calc EBITDA HUF 262.1bn / CFO HUF 230.5bn / record pre-M&A FCF HUF 223.4bn / HUF 296.2bn net cash).
+
+## 31-Dec-26 Universe Expansion (+5 CEEMEA Issuers -> 395 Issuers Total)
+- **UAE (DIFC) / Ukraine & Eurasia TMT**: Added VEON Ltd. (`veon`, Technology, `BB-/BB-` S&P/Fitch, SEC 20-F & 3Q26 6-K rev $3,779m / Calc EBITDA $1,642m / FCF +$561m / ex-lease net leverage 1.05x / $1.4bn 2031-2033 refinancing).
+- **Ukraine**: Added Astarta Holding PLC (`astarta`, Consumer/Agri-Industrial, WSE-listed AR25 & 9M26 rev EUR 307.9m / EBITDA EUR 39.9m / strict FCF +EUR 3.4m vs FY25 -EUR 91.4m / Note 2b 31-Dec-26 bank covenant breach waiver watch).
+- **Kuwait**: Added Commercial Bank of Kuwait K.P.S.C. (`cbk`, Banks, Fitch `A` Stable Dec-26 / Moody's `A2`, FY25 & 9M26 reviewed FS assets KD 5,285.5m / CAR 17.7% / LCR 178.7% / NSFR 105.4% / NPL 1.50%).
+- **South Africa**: Added Sanlam Limited (`sanlam`, Financials/Insurance, Fitch `AA+(zaf)` / S&P `zaAA+` HoldCo & `AAA(zaf)/zaAAA` OpCos, FY24-25 PwC/KPMG IFRS 17 AFS rev R128.7bn / Net Operating Result R22.7bn / 1H26 Solvency 177% / Discretionary Capital R2.3bn).
+- **Israel**: Added Enlight Renewable Energy Ltd. (`enlight`, Utilities, `A2.il / A.il`, SEC 20-F & 3Q26 6-K rev & tax benefits $640.7m / Adj EBITDA $468.0m / ~80% non-recourse project debt / $420m topco cash + $472m RCF).

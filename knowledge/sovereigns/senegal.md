@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -106,3 +106,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 ### 27-Dec-26 (CEMBI credit & macro desk update — Dec 21-22 IMF/DSA)
 - [IMF] IMF Executive Board approved 36-month $2.0bn-$2.1bn (SDR 1,537.1m) Extended Credit Facility on 21-Dec-26 with ~$365.6m immediate budget support and waivers covering ~$900m historical data-misreporting breaches (IMF, 21-Dec-26).
 - [Restructuring] Joint IMF/World Bank DSA (22-Dec-26) assessed public debt ($49.61bn or 112.4% of GDP at end-2025) as unsustainable, estimating $6.55bn creditor relief required across 2026-2029; Senegal formally requested G20 Common Framework treatment backed by 20-member Official Creditor Committee co-chaired by France & China (IMF/WB DSA, 22-Dec-26).
+
+### 31-Dec-26 (CEMBI news integration — Bondholder Committee Warning)
+- [Restructuring] An ad-hoc bondholder committee holding ~$3.2bn of Senegal's Eurobonds publicly urged authorities on 30-Dec-26 to expedite creditor talks and provide full clarity on public debt perimeter, arrears, and domestic/external burden-sharing following the 21-22 Dec IMF ECF ($2.0bn-$2.1bn) and G20 Common Framework request (Bondholder Committee Release / Reuters, 30-Dec-26).

@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "id": "veon",
+    "name": "VEON Ltd.",
+    "ticker": "VEON",
+    "country": "UAE",
+    "region": "CEEMEA",
+    "sector": "Technology",
+    "type": "corp",
+    "rating": "BB- (S&P) / BB- (Fitch)",
+    "tier": "BB",
+    "benchmark_bond": "VEON MidCo 7.45% Jun 2033 ($700m) & 6.95% Jun 2031 ($700m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "VEON_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/VEON_Credit_Model.xlsx",
+    "last_updated": "2026-12-31",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 31-Dec-26 from SEC Form 20-F FY2025 (FY24/FY25 audited IFRS, USD m) & Form 6-K 3Q/9M 2026 Unaudited FS (30-Sep-26); quotes await [BBG].",
+    "fcf_2024a": 243.0,
+    "fcf_2025a": 404.0,
+    "net_leverage_2024a": 1.5,
+    "net_leverage_2025a": 1.71,
+    "notion_id": "4471d0ad-68c6-81cd-950f-e8cada366113"
+  },
+  "fcf_accounting_rule": "In VEON's IFRS Statement of Cash Flows, operating cash flow (CFO: $1,150m FY24; $1,353m FY25; $1,309m 9M26) is stated AFTER cash interest paid ($431m FY24; $399m FY25; $287m 9M26) and income taxes paid ($266m FY24; $379m FY25; $223m 9M26). Strict FCF equals CFO minus Capex (purchases of PP&E + intangible assets): FY24 $243.0m ($1,150m - $907m), FY25 $404.0m ($1,353m - $949m), and 9M26 $561.0m ($1,309m - $748m). Reported net leverage incl. leases per VEON 3Q26 release is 1.68x (1.05x ex-leases LTM EBITDAaL).",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "VEON Ltd. SEC Form 20-F FY2025 (FY24 Audited Comparative IFRS, USD m)",
+      "revenue": 4004.0,
+      "ebit": 1110.0,
+      "da": 728.0,
+      "calculated_ebitda": 1690.0,
+      "reported_ebitda": 1690.0,
+      "ebitda": 1690.0,
+      "ebitda_margin_pct": 42.2,
+      "net_profit": 487.0,
+      "cfo": 1150.0,
+      "ocf": 1150.0,
+      "capex": 907.0,
+      "cash_interest": 431.0,
+      "tax_expense": 266.0,
+      "fcf": 243.0,
+      "cash": 1689.0,
+      "gross_debt": 4694.0,
+      "net_debt": 3005.0,
+      "net_leverage": 1.78,
+      "total_assets": 8036.0,
+      "equity": 1257.0,
+      "observations": {
+        "notes": "FY24 audited rev $4,004m, cost of service $515m + SG&A $1,799m -> Calc Cash EBITDA $1,690m (42.2% margin); D&A $728m ($529m depr + $199m amort). CFO $1,150m (after $431m interest & $266m tax paid) - $907m capex ($627m PPE + $280m intang) = FCF $243m. Bank loans & bonds principal $3,348m (incl. leases/deriv carrying debt $4,694m) vs $1,689m cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "VEON Ltd. SEC Form 20-F FY2025 (Audited Consolidated IFRS, USD m)",
+      "revenue": 4399.0,
+      "ebit": 1439.0,
+      "da": 802.0,
+      "calculated_ebitda": 1990.0,
+      "reported_ebitda": 2009.4,
+      "ebitda": 1990.0,
+      "ebitda_margin_pct": 45.2,
+      "net_profit": 591.0,
+      "cfo": 1353.0,
+      "ocf": 1353.0,
+      "capex": 949.0,
+      "cash_interest": 399.0,
+      "tax_expense": 379.0,
+      "fcf": 404.0,
+      "cash": 1732.0,
+      "gross_debt": 5145.0,
+      "net_debt": 3413.0,
+      "net_leverage": 1.71,
+      "total_assets": 9215.0,
+      "equity": 1634.0,
+      "observations": {
+        "notes": "FY25 rev $4,399m (+9.9% YoY), cost of service $526m + SG&A $1,883m -> Calc Cash EBITDA $1,990m vs Reported EBITDA $2,009.4m; EBIT $1,439m incl. $400m disposal gain & -$162m Kyivstar SPAC listing expense. CFO $1,353m (after $399m interest & $379m tax paid) - $949m capex ($733m PPE + $216m intang; capex ex-licenses $930.4m) = FCF $404m. Carrying debt & deriv $5,145m (loans/bonds principal $3,143m + leases $1,760m); YE25 net debt ex-leases $1,729m (1.09x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "VEON Ltd. Form 6-K Unaudited 3Q/9M 2026 Financial Statements (30-Sep-26, USD m)",
+      "revenue": 3779.0,
+      "ebit": 1060.0,
+      "da": 665.0,
+      "calculated_ebitda": 1642.0,
+      "reported_ebitda": 1645.0,
+      "ebitda": 1642.0,
+      "ebitda_margin_pct": 43.4,
+      "net_profit": 488.0,
+      "cfo": 1309.0,
+      "ocf": 1309.0,
+      "capex": 748.0,
+      "cash_interest": 287.0,
+      "tax_expense": 223.0,
+      "fcf": 561.0,
+      "cash": 2033.0,
+      "gross_debt": 5611.0,
+      "net_debt": 3578.0,
+      "total_assets": 10283.0,
+      "equity": 2049.0,
+      "observations": {
+        "notes": "9M26 rev $3,779m (Q3 $1,303m, +16.9% YoY), Calc Cash EBITDA $1,642m vs Reported $1,645m (Q3 $577m, +10.2% YoY). CFO $1,309m (after $287m interest & $223m tax paid) - $748m capex ($571m PPE + $177m intang; ex-licenses $561m) = FCF $561m (mgmt Q3 EFCF $201m). Total debt & deriv $5,611m (principal $5,162m = $3,171m bonds/loans + $1,876m leases + $115m LT payables) vs $2,033m cash ($755m HQ; $532m Pakistan banking deposits; $444m Ukraine restricted). Reported net leverage 1.68x (1.05x ex-leases LTM EBITDAaL). Raised FY26 guidance to 16%-18% revenue & 10%-12% EBITDA growth."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "VEON MidCo B.V. 7.450% Senior Notes due Jun 2033",
+      "instrument_type": "Senior Unsecured Eurobond (Luxembourg Euro MTF)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 700.0,
+      "coupon": "7.450% Fixed",
+      "maturity": "2033-06-01",
+      "seniority": "Senior Unsecured (Gtd. by VEON Amsterdam B.V.)",
+      "governing_law": "New York / English",
+      "notes": "Issued 01-Jun-26 (BB- S&P/Fitch, NC3) as part of $1.4bn dual-tranche refinancing."
+    },
+    {
+      "tranche_name": "VEON MidCo B.V. 6.950% Senior Notes due Jun 2031",
+      "instrument_type": "Senior Unsecured Eurobond (Luxembourg Euro MTF)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 700.0,
+      "coupon": "6.950% Fixed",
+      "maturity": "2031-06-01",
+      "seniority": "Senior Unsecured (Gtd. by VEON Amsterdam B.V.)",
+      "governing_law": "New York / English",
+      "notes": "Issued 01-Jun-26 (BB- S&P/Fitch, NC2); VEON quarterly filings cite ~6.90% headline note table rate."
+    },
+    {
+      "tranche_name": "VEON MidCo B.V. 9.000% Senior Notes due Jul 2029",
+      "instrument_type": "Senior Unsecured Private Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 200.0,
+      "coupon": "9.000% Fixed",
+      "maturity": "2029-07-15",
+      "seniority": "Senior Unsecured",
+      "governing_law": "New York",
+      "notes": "Outstanding post Jun-26 refinancing (per 20-F Note & 3Q26 Note 8)."
+    },
+    {
+      "tranche_name": "VEON MidCo B.V. 3.375% Senior Notes due Nov 2027 (Stub)",
+      "instrument_type": "Senior Unsecured Notes (Post-Tender Residual)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 124.9,
+      "coupon": "3.375% Fixed",
+      "maturity": "2027-11-25",
+      "seniority": "Senior Unsecured",
+      "governing_law": "English",
+      "isin": "XS2824764521 / XS2824766146",
+      "notes": "Reduced from $1,011m via 01-Jun-26 cash tender ($886.1m tendered/cancelled for $877m cash)."
+    },
+    {
+      "tranche_name": "OpCo Bank Facilities (PMCL Pakistan, KaR-Tel KZ, Banglalink BD, Unitel UZ)",
+      "instrument_type": "Local Currency OpCo Bank Loans & Syndicated Facilities",
+      "currency": "PKR/KZT/BDT/UZS",
+      "amount_outstanding_usd_m": 1446.0,
+      "coupon": "KIBOR+55-60bps / KZT 15.5-20.5% / UZS 20-24%",
+      "maturity": "2026-2035",
+      "seniority": "OpCo Senior Unsecured (Structurally Senior to HQ)",
+      "governing_law": "Local / English",
+      "notes": "YE25 OpCo principal: PMCL $873m, Banglalink $236m, KaR-Tel $219m, Unitel $174m + other $113m; excluding $1,877m IFRS 16 tower/spectrum leases."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 746.0,
+    "2027": 450.0,
+    "2028": 800.0,
+    "2029": 850.0,
+    "2030_plus": 2316.0,
+    "total_outstanding_usd_m": 5162.0,
+    "source": "VEON 3Q26 Note 8 ($3,171m bonds/loans + $1,876m leases + $115m LT payables) adjusted for Jun-26 $886m 2027 tender, Jul-26 $210m term loan payoff & $1.4bn 2031/2033 issuance."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 102.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.5,
+    "restructuring_framework": "Bermuda / Dutch HoldCo + Multi-Jurisdiction OpCo Perimeter",
+    "thesis": "DIFC-headquartered EM digital telecom operator generating ~$2.2bn LTM EBITDA across Ukraine (Kyivstar Nasdaq-listed subsidiary), Pakistan (JazzWorld/Mobilink Bank), Kazakhstan (Beeline), Uzbekistan, and Bangladesh. Net leverage ex-leases sits at 1.05x (1.68x total) with $755m HQ cash after extending HQ debt wall to 2031-2033; structural subordination to $1.45bn local OpCo debt & IFRS 16 tower leases is offset by $755m HoldCo cash and ~$1.8bn Kyivstar equity stake value."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "BB- (S&P / Fitch) Senior Unsecured 2031/2033 Notes carry standard HY incurrence, negative pledge, and CoC put covenants; no HQ maintenance test following Jul-26 $210m syndicated term loan early repayment.",
+    "interest_coverage_ratio": "9M26 Calc Cash EBITDA $1,642m vs $287m cash interest paid (~5.7x cash interest cover).",
+    "change_of_control_put": "101% CoC put on June 2026 $1.4bn notes; LetterOne (~45.5%) participation in $200m 3rd buyback announced Sep-26.",
+    "cross_default_threshold": "Standard $50m-$75m cross-default threshold across VEON MidCo B.V. / VEON Amsterdam B.V. indentures."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "VEON HQ Liquidity Reserve + Multi-Country OpCo Bank Facilities",
+    "total_committed_capacity_usd_m": 2033.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 2033.0,
+    "drawn_margin": "USD Fixed 6.95%/7.45% HQ; OpCo Local Rates",
+    "undrawn_commitment_fee": "N/A (Cash balance)",
+    "maturity": "2031-2033",
+    "syndicate_banks": "Citi, JPMorgan, Barclays, ICBC Standard, GCC/Pakistani/Kazakh Banks",
+    "rcf_financial_covenants": "9M26 total cash & deposits $2,033m ($755m unrestricted HQ USD cash; $532m Pakistan banking deposits; $444m Ukraine restricted cash).",
+    "data_quality": "Filings-Backed (SEC 20-F & 3Q26 6-K)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY2026 Consolidated Revenue & EBITDA Growth (Raised at 3Q26)",
+      "management_target": "16%-18% USD revenue growth (upgraded from 7%-9%) and 10%-12% EBITDA growth; 17%-19% capex intensity",
+      "current_runrate": "9M26 revenue $3,779m (+16.9% Q3 YoY) and Q3 EBITDA $577m (+10.2% YoY), 9M26 FCF $561m",
+      "tracking_status": "On Track (Upgraded)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY 2026 Consolidated Results & Form 20-F",
+    "confirmation_status": "Estimated (Annual March Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-31",
+    "verdict": {
+      "stance": "Overweight / Core CEEMEA BB- Carry & Refinancing Winner",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "VEON transformed its HoldCo credit profile in 2026 via its $1.4bn 2031/2033 (6.95%/7.45%) bond issuance, retiring $886m of 2027 notes and prepaying its $210m SOFR+425bps term loan. With $755m HoldCo cash, 1.05x ex-lease net leverage, $561m 9M26 FCF, and Nasdaq-listed Kyivstar upside, BB- HoldCo risk-reward is supported despite Ukraine/Pakistan FX controls."
+    },
+    "positives": [
+      "Conservative 1.05x ex-lease net leverage (1.68x incl. leases) and $561m strict 9M26 FCF (+404m FY25 FCF).",
+      "Zero near-term HQ maturity wall after tendering $886m of Nov-27 3.375% notes and prepaying the $210m Mar-27 term loan.",
+      "$755m HoldCo cash buffer outside restricted subsidiaries plus liquid publicly listed Kyivstar Group (KGL) stake (~$140m raised on 6% Feb-26 secondary).",
+      "Upgraded FY26 guidance (16%-18% rev, 10%-12% EBITDA) fueled by Pakistan JazzWorld digital banking/spectrum and Ukraine resilience."
+    ],
+    "negatives": [
+      "Geographic concentration in Ukraine (~$444m restricted cash under NBU FX controls) and Pakistan/Bangladesh local-currency repatriation constraints.",
+      "Structural subordination to ~$1.45bn OpCo bank debt (PMCL, KaR-Tel, Banglalink, Unitel) and $1.88bn lease obligations.",
+      "Active equity shareholder returns ($200m third buyback initiated Sep-26 incl. LetterOne proportional participation) alongside $240m Pakistan spectrum deferred liability."
+    ],
+    "background": {
+      "operational_perimeter": "DIFC-headquartered emerging-markets connectivity and digital operator serving ~150m customers across Ukraine (Kyivstar), Pakistan (JazzWorld/Mobilink Bank), Kazakhstan (Beeline), Uzbekistan (Beeline UZ), and Bangladesh (Banglalink).",
+      "ownership_and_parentage": "Nasdaq-listed public company (VEON); LetterOne holds ~45.5% minority stake under frozen governance arrangements with zero board seats."
+    },
+    "recent_drivers": [
+      "3Q/9M26 6-K (USD m): Rev $3,779m, Calc Cash EBITDA $1,642m (Reported $1,645m), CFO $1,309m, Capex $748m -> FCF $561m.",
+      "01-Jun-26 issued $700m 6.95% 2031 & $700m 7.45% 2033 notes (BB-/BB-), tendered $886.1m of 2027 3.375% notes, and repaid $210m term loan early on 24-Jul-26.",
+      "Raised FY26 guidance to 16%-18% rev / 10%-12% EBITDA growth while launching $200m buyback program."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-18",
+        "event": "FY2026 Full-Year Results & 20-F Release",
+        "impact": "Medium \u2014 verifies full-year $750m+ FCF run-rate and HQ upstream dividends from Kazakhstan/Ukraine."
+      },
+      {
+        "date": "2027-11-25",
+        "event": "Maturity of remaining $124.9m VEON MidCo 3.375% Notes",
+        "impact": "Low \u2014 easily absorbed by $755m HQ cash balance."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What quantum of FY26/FY27 upstream cash repatriation from Kyivstar and Beeline Kazakhstan sits above debt service to support HoldCo liquidity?",
+        "relevance": "Tests true HQ cash flow coverage ex-trapped NBU cash.",
+        "conviction_trigger": ">$350m annual unrestricted HQ upstream remittances cover 2x HQ interest + buybacks."
+      },
+      {
+        "question": "Will JazzWorld's PKR $240m 15-year spectrum obligation be settled lump-sum in 2027 or deferred over 6 years at KIBOR+3%?",
+        "relevance": "Affects Pakistan OpCo leverage and capex intensity.",
+        "conviction_trigger": "Staggered KIBOR+3% schedule preserves Pakistan FCF self-funding."
+      }
+    ]
+  },
+  "supplementary_data": {
+    "opco_debt_usd_m": 1446.0,
+    "hq_cash_usd_m": 755.0,
+    "restricted_ukraine_cash_usd_m": 444.0
+  },
+  "market_history": [
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "BB- (S&P) / BB- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.78,
+      "ebitda": 1690.0,
+      "fcf": 243.0,
+      "guidance_status": "On Track"
+    }
+  ]
+}

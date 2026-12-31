@@ -4,7 +4,7 @@ _Page created 30-Dec-26 from `database/issuers/mtn_nigeria.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-).
 

@@ -16,7 +16,7 @@
     "model_file": "Vodafone_Ukraine_Credit_Model.xlsx",
     "notion_id": "4251d0ad68c681d88145cf1973929efb",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Vodafone_Ukraine_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "financials deepened 19-Dec-26 from Vodafone Ukraine FY24/FY25 Audited Reports & H126/9M26 Results Releases (UAH m); quotes await [BBG]"
@@ -101,7 +101,7 @@
     "source": "VF Ukraine ~$280m-$300m remaining principal on Feb-27 notes (XS2114201622) after Feb-25 $99.9m partial paydown + subsequent amortization."
   },
   "credit_view": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "verdict": {
       "stance": "Neutral / Low-Leverage Ukrainian Telco (0.9x) vs Feb-27 NBU FX Transfer Watch",
       "target_price": null,
@@ -126,6 +126,7 @@
       "ownership_governance": "100% owned by NEQSOL Holding (Azerbaijan)."
     },
     "recent_drivers": [
+      "2026-12-31: 31-Dec-26 Scheduled Par Redemption of $273.66m Feb-27 Eurobonds Executed/Effective \u2014 Scheduled 31-Dec-26 early full redemption at par of remaining $273.66m principal on 9.625% Feb-2027 Eurobonds (XS2114201622) funded via up to $350m US DFC loan facility following mid-Dec EGM $280m RBI deposit clearance.",
       "Dec-16-26 EGM & Year-End Redemption: Shareholders approved up to $280m deposit at Raiffeisen Bank International AG alongside 31-Dec-26 early par redemption of $273.66m Feb-27 Eurobonds funded via $350m US DFC loan (eliminating near-term Eurobond wall).",
       "29-Dec-26 update: 2 days ahead of 31-Dec-26 early par redemption of remaining $273.66m 9.625% Feb-27 Eurobonds (XS2114201622) via $350m US DFC facility & $280m RBI deposit clearance; announced Jan 1, 2027 IoT business tariff adjustments to offset diesel/power blackout expenses while 5G test base hit 2m nationwide.",
       "23-Dec-26 Tariff Adjustments & 31-Dec Par Call Countdown: Implemented Flexx TOP pricing adjustments for new subscribers (effective 23-Dec-26) to offset diesel/battery grid backup costs ahead of the 31-Dec-26 early par redemption of $273.66m Feb-27 notes via $350m US DFC financing.",
@@ -133,6 +134,11 @@
       "31-Dec-26 Early Full Par Redemption Countdown: $273.66m remaining 9.625% Feb-27 Eurobonds (XS2114201622) slated for early par takeout on 31-Dec-26 via up to $350m US DFC financing."
     ],
     "catalysts": [
+      {
+        "date": "2027-02-11",
+        "event": "Remaining Eurobond Final Coupon/Settlement Window Post 31-Dec Par Call",
+        "impact": "Positive \u2014 removes Feb-27 refinancing wall and exits CCC restructuring overhang."
+      },
       {
         "date": "2026-12-31",
         "event": "Scheduled Early Par Redemption of $273.66m 9.625% Feb-2027 Notes via $350m US DFC Facility",
@@ -230,9 +236,24 @@
       "topic": "H126 $262m Cash (0.9x Leverage) Ahead of Feb-27 Maturity",
       "source": "VF Ukraine / Fitch (2026)",
       "note": "FY25 rev UAH 27.8bn, OIBDA UAH 14.0bn; H126 cash $262m, net debt $294m (0.9x); ~$280m Feb-27 maturity (XS2114201622)."
+    },
+    {
+      "issuer_id": "vodafone_ukraine",
+      "issuer_name": "Vodafone Ukraine (PrJSC VF Ukraine)",
+      "sector": "Technology",
+      "topic": "31-Dec-26 Scheduled Par Redemption of $273.66m Feb-27 Eurobonds Executed/Effective",
+      "source": "Vodafone Ukraine Notice / Interfax-Ukraine (31-Dec-26)",
+      "note": "Scheduled 31-Dec-26 early full redemption at par of remaining $273.66m principal on 9.625% Feb-2027 Eurobonds (XS2114201622) funded via up to $350m US DFC loan facility following mid-Dec EGM $280m RBI deposit clearance."
     }
   ],
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "31-Dec-26 Scheduled Par Redemption of $273.66m Feb-27 Eurobonds Executed/Effective",
+      "source": "Vodafone Ukraine Notice / Interfax-Ukraine (31-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Scheduled 31-Dec-26 early full redemption at par of remaining $273.66m principal on 9.625% Feb-2027 Eurobonds (XS2114201622) funded via up to $350m US DFC loan facility following mid-Dec EGM $280m RBI deposit clearance."
+    },
     {
       "id": "vodafone-ukraine-20261229",
       "date": "29-Dec-26",
@@ -656,6 +677,19 @@
       "date": "2026-12-30",
       "period_name": "2026-12-30",
       "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "CCC / CCC+ (S&P / Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 12220.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
       "rating": "CCC / CCC+ (S&P / Fitch)",
       "price": null,
       "ytm": null,

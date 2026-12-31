@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "id": "enlight",
+    "name": "Enlight Renewable Energy Ltd.",
+    "ticker": "ENLT",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Utilities",
+    "type": "corp",
+    "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+    "tier": "IG",
+    "benchmark_bond": "ENLT TASE Unsecured Debentures (Series C/D/G/H, ~$1.19bn Consolidated Debentures)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Enlight_Renewable_Energy_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Enlight_Renewable_Energy_Credit_Model.xlsx",
+    "last_updated": "2026-12-31",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 31-Dec-26 from Enlight SEC Form 20-F FY2025 (KPMG-audited IFRS, USD m) & Form 6-K 3Q/9M 2026 Unaudited FS (30-Sep-26); quotes await [BBG].",
+    "fcf_2024a": -643.98,
+    "fcf_2025a": -1529.92,
+    "net_leverage_2024a": 9.13,
+    "net_leverage_2025a": 9.76,
+    "notion_id": "4471d0ad-68c6-811c-9bfc-da8caa7a4faf"
+  },
+  "fcf_accounting_rule": "Enlight's IFRS operating cash flow (CFO: $255.28m FY24; $282.65m FY25; $289.07m 9M26) is stated after cash income taxes paid ($11.25m / $14.27m) and before construction-heavy growth capex ($899.26m FY24; $1,812.57m FY25; $2,089.38m 9M26). Strict FCF = CFO - Capex = -$643.98m (FY24), -$1,529.92m (FY25), -$1,800.31m (9M26), financed via non-recourse construction debt (~80% of LT debt), US tax-equity partnerships, TASE bonds (+$350m Series G in H126), and equity ($420m in H126). Note: 3Q26 CFO/Capex includes $103.23m cash interest paid.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (FY24 Audited IFRS, USD m)",
+      "revenue": 398.8,
+      "ebit": 175.54,
+      "da": 108.89,
+      "calculated_ebitda": 284.43,
+      "reported_ebitda": 289.0,
+      "ebitda": 284.43,
+      "ebitda_margin_pct": 71.3,
+      "net_profit": 66.51,
+      "cfo": 255.28,
+      "ocf": 255.28,
+      "capex": 899.26,
+      "cash_interest": 74.89,
+      "tax_expense": 18.28,
+      "fcf": -643.98,
+      "cash": 387.43,
+      "gross_debt": 2982.5,
+      "net_debt": 2595.07,
+      "net_leverage": 9.13,
+      "total_assets": 5546.89,
+      "equity": 1440.93,
+      "observations": {
+        "notes": "FY24 total revenue & tax benefits $398.80m ($377.94m rev + $20.86m US PTC/ITC), EBIT $175.54m + D&A $108.89m = Calc EBITDA $284.43m (Adj EBITDA ~$289m); CFO $255.28m vs $899.26m capex -> FCF -$643.98m; unrestricted cash $387.43m (excl. $148.3m restricted project cash) vs ~$2.98bn gross debt."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Enlight Renewable Energy Ltd. SEC Form 20-F FY2025 (KPMG Audited IFRS, USD m)",
+      "revenue": 582.26,
+      "ebit": 332.18,
+      "da": 149.92,
+      "calculated_ebitda": 482.1,
+      "reported_ebitda": 482.1,
+      "ebitda": 482.1,
+      "ebitda_margin_pct": 82.8,
+      "net_profit": 160.7,
+      "cfo": 282.65,
+      "ocf": 282.65,
+      "capex": 1812.57,
+      "cash_interest": 86.86,
+      "tax_expense": 43.88,
+      "fcf": -1529.92,
+      "cash": 528.5,
+      "gross_debt": 5232.9,
+      "net_debt": 4704.4,
+      "net_leverage": 9.76,
+      "total_assets": 8629.9,
+      "equity": 1994.94,
+      "observations": {
+        "notes": "FY25 rev & tax benefits $582.26m (+46% YoY; incl. $93.67m US tax benefits), EBIT $332.18m (aided by $96.43m Sunlight disposal gain) + D&A $149.92m = EBITDA $482.10m; CFO $282.65m vs $1,812.57m greenfield build capex -> FCF -$1,529.92m. Carrying total financial debt & leases $5,232.9m (~80% non-recourse SPV project debt) vs $528.50m unrestricted cash (+$539.8m restricted)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Enlight Renewable Energy Ltd. Form 6-K Unaudited 3Q/9M 2026 FS (30-Sep-26, USD m)",
+      "revenue": 640.65,
+      "ebit": 268.37,
+      "da": 146.58,
+      "calculated_ebitda": 414.95,
+      "reported_ebitda": 468.0,
+      "ebitda": 414.95,
+      "ebitda_margin_pct": 64.8,
+      "net_profit": 102.5,
+      "cfo": 289.07,
+      "ocf": 289.07,
+      "capex": 2089.38,
+      "cash_interest": 103.23,
+      "tax_expense": 6.51,
+      "fcf": -1800.31,
+      "cash": 736.33,
+      "gross_debt": 6631.0,
+      "net_debt": 5894.67,
+      "total_assets": 11030.28,
+      "equity": 2624.33,
+      "observations": {
+        "notes": "9M26 rev & tax benefits surged to $640.65m ($509.19m rev + $131.47m US tax benefits), Calc EBITDA $414.95m (Reported Adj EBITDA $468.0m incl. $30m Sunlight gain), CFO $289.07m vs $2,089.38m US/Israel/Europe construction capex -> FCF -$1,800.31m. Unrestricted cash $736.33m ($420m topco + $316m subs; excl. $272m restricted) vs $6,631.0m consolidated debt/leases/other fin liab (~80% non-recourse project debt, ~86% fixed/hedged). Raised 2026 guidance to $810m-$830m rev & $575m-$590m Adj EBITDA."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Enlight Project Finance Non-Recourse SPV Debt (Country Acres, CO-Bar, Quail Ranch, Gecama, Israel)",
+      "instrument_type": "Non-Recourse Project Finance Bank & Institutional Loans",
+      "currency": "USD/EUR/ILS",
+      "amount_outstanding_usd_m": 5157.8,
+      "coupon": "~86% Fixed/Hedged Project Rates",
+      "maturity": "2027-2042",
+      "seniority": "Project SPV Senior Secured (Non-Recourse to HoldCo)",
+      "governing_law": "US / Europe / Israel",
+      "notes": "9M26 BS: $4,640.3m LT bank loans + $517.5m ST bank loans; ~80% of consolidated LT debt is non-recourse project finance repaid substantially via tax equity at COD."
+    },
+    {
+      "tranche_name": "Enlight Series G Unsecured TASE Debentures (incl. +$350m H126 Expansion)",
+      "instrument_type": "Senior Unsecured Debentures (TASE, Non-Index-Linked ILS)",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 497.0,
+      "coupon": "5.00% Orig / 4.40% H126 Tap",
+      "maturity": "2033-09-01",
+      "seniority": "HoldCo Senior Unsecured (25% amort. Sep-30 to Sep-33)",
+      "governing_law": "Israel",
+      "notes": "Feb-25 NIS 468.8m (~$131m) orig issue expanded by +$350m in H126 at 4.4% (+75bps over Gov't of Israel); $600m minimum equity covenant."
+    },
+    {
+      "tranche_name": "Enlight Series D Unsecured TASE Debentures",
+      "instrument_type": "Senior Unsecured Debentures (TASE, Non-Index-Linked ILS)",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 325.0,
+      "coupon": "1.50% Coupon (5.3% Eff.)",
+      "maturity": "2029-09-01",
+      "seniority": "HoldCo Senior Unsecured (50% due Sep-27 / 50% Sep-29)",
+      "governing_law": "Israel",
+      "notes": "Unsecured NIS 1.18bn total par value; NIS 1,250m equity & 65% standalone net debt/net cap covenants."
+    },
+    {
+      "tranche_name": "Enlight Series C & Series H Convertible TASE Debentures",
+      "instrument_type": "Senior Unsecured Convertible Debentures (TASE, Non-Index-Linked ILS)",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 289.0,
+      "coupon": "1.50% Ser C / 4.00% Ser H",
+      "maturity": "2028-2033",
+      "seniority": "HoldCo Senior Unsecured Convertible",
+      "governing_law": "Israel",
+      "notes": "9M26 total carrying convertible debentures $276.2m (Ser C single payment 01-Sep-28, conv NIS 240/sh; Ser H 25%/yr amort Sep-30 to Sep-33). Series F matured/repaid ($185m) Sep-26."
+    },
+    {
+      "tranche_name": "IFRS 16 Project Land Leases & Non-Controlling Interest Project Loans",
+      "instrument_type": "Project Land Leases & JV Partner Loans",
+      "currency": "USD/EUR/ILS",
+      "amount_outstanding_usd_m": 365.2,
+      "coupon": "Imputed Project Lease / JV Rates",
+      "maturity": "2027-2050",
+      "seniority": "Project OpCo Lease / Subordinated JV",
+      "governing_law": "US / Europe / Israel",
+      "notes": "9M26 BS: $286.0m total lease liabilities ($272.8m LT + $13.1m ST) + $79.2m NCI loans."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 722.7,
+    "2027": 550.0,
+    "2028": 580.0,
+    "2029": 620.0,
+    "2030_plus": 4158.3,
+    "total_outstanding_usd_m": 6631.0,
+    "source": "9M26 6-K Consolidated BS ($517.5m ST loans + $192.1m ST debentures + $13.1m ST leases = $722.7m ST; $639.8m LT debentures + $276.2m converts + $4,640.3m LT project loans + $272.8m LT leases + $79.2m NCI = $5,908.3m LT)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 90.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 90.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 10.5,
+    "restructuring_framework": "Israeli Companies Law / Non-Recourse SPV Ringfencing",
+    "thesis": "Fast-scaling global renewable IPP (Clenera US + Europe + Israel) backed by long-term contracted solar/wind/storage PPAs, $420m topco cash ($736m total unrestricted cash), $2.62bn IFRS equity, and ~80% non-recourse project debt (where US construction loans deleverage ~40%-50% via tax equity at COD). Consolidated 9.8x headline net leverage is structurally overstated during construction peaks; HoldCo TASE debentures carry A2.il/A.il ratings."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "TASE Series D/C/G/H covenants require consolidated Net Financial Debt / EBITDA <=15.0x (Series C/D/G), standalone Net Debt / Net Cap <=65%, equity/assets >=25% standalone, and minimum consolidated equity >=$600m (Series G actual 9M26 $2,624m).",
+    "interest_coverage_ratio": "9M26 Calc EBITDA $415.0m (Adj EBITDA $468.0m) vs $103.2m cash interest paid (~4.0x-4.5x).",
+    "negative_pledge": "HoldCo commitment not to grant floating charges over all assets; project assets pledged exclusively on non-recourse SPV basis (~80% LT debt).",
+    "headroom": "Ample equity ($2.62bn vs $600m Series G floor) and interest-rate protection (~86% fixed/hedged consolidated LT debt)."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Enlight $520m Committed Corporate Credit Facilities + $1.8bn LC/Surety Facilities",
+    "total_committed_capacity_usd_m": 1256.0,
+    "drawn_amount_usd_m": 48.0,
+    "undrawn_available_usd_m": 1208.0,
+    "drawn_margin": "Bank Hapoalim / Bank Leumi Corporate Margins",
+    "undrawn_commitment_fee": "Standard Corporate Commitment",
+    "maturity": "2027-2029",
+    "syndicate_banks": "Bank Hapoalim, Bank Leumi, BNP Paribas, MEAG, US Tax-Equity Consortium",
+    "rcf_financial_covenants": "9M26 unrestricted cash $736.3m ($420m at parent topco, $316m at subs) + $472m undrawn RCF ($48m/$520m drawn); $630m/$1.8bn LC lines utilized.",
+    "data_quality": "Filings-Backed (SEC 20-F & 3Q26 6-K)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY2026 Consolidated Revenue & Adjusted EBITDA (Raised at 3Q26)",
+      "management_target": "FY26 Revenue & Income $810m-$830m and Adjusted EBITDA $575m-$590m (up from $745m-$765m / $545m-$560m)",
+      "current_runrate": "9M26 Revenue & Tax Benefits $640.7m, Reported Adj EBITDA $468.0m (excl. $30m Sunlight gain: $438.0m)",
+      "tracking_status": "Outperforming (Guidance Raised)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-24",
+    "period_reporting": "FY 2026 Audited Annual Results & Form 20-F",
+    "confirmation_status": "Estimated (Annual Late-February Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2026-12-31",
+    "verdict": {
+      "stance": "Neutral / High-Growth IG Domestic IPP with Heavy Construction Capex (A2.il / A.il)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Enlight is compounding operational scale rapidly (+46% FY25 rev, 9M26 Adj EBITDA $468m, FY26 guidance lifted to $575m-$590m EBITDA) across contracted US, European, and Israeli solar/wind/BESS assets. While consolidated construction capex ($2.09bn 9M26) keeps headline net debt at $5.89bn, ~80% is non-recourse SPV debt offset at COD by US tax-equity inflows, leaving HoldCo anchored by $420m topco cash and $472m undrawn RCF."
+    },
+    "positives": [
+      "~80% of $5.6bn LT debt is non-recourse project finance (~86% fixed/hedged), shielding HoldCo from single-project risks.",
+      "H126 $420m equity offering + $350m Series G expansion (4.4% coupon) reinforced $420m HoldCo cash + $472m undrawn RCF + $2.62bn IFRS equity.",
+      "Upgraded FY26 guidance ($810m-$830m revenue, $575m-$590m Adj EBITDA) backed by 15-20Y contracted PPAs across US (Clenera), Europe, and Israel."
+    ],
+    "negatives": [
+      "Negative FCF (-$1.53bn FY25, -$1.80bn 9M26) driven by $2.0bn+ annual construction capex requires uninterrupted tax-equity and project debt execution.",
+      "Heavy reliance on US IRA Production/Investment Tax Credits ($131.5m 9M26 income) exposes long-term US economics to policy/tariff shifts.",
+      "Israel geopolitical/grid risk alongside HoldCo TASE amortization stepping up from Sep-27 (50% Series D)."
+    ],
+    "background": {
+      "operational_perimeter": "Israeli renewable IPP (Nasdaq/TASE: ENLT) operating utility-scale solar, wind, and energy storage across Israel, Europe (Spain/Serbia/Hungary/Croatia/Sweden), and the US via subsidiary Clenera.",
+      "ownership_and_parentage": "Widely held public company (TA-35 / Nasdaq) with institutional Israeli pension/insurance shareholders."
+    },
+    "recent_drivers": [
+      "3Q/9M26 6-K (USD m): Rev & Tax Benefits $640.7m, Calc EBITDA $415.0m (Adj EBITDA $468.0m), CFO $289.1m, Capex $2,089.4m -> FCF -$1,800.3m.",
+      "Raised H126 capital: $420m equity private placement + $350m Series G 4.4% bonds (+75bps vs IL Gov) + $2.6bn CO-Bar project financing, while fully repaying $185m Series F in Sep-26.",
+      "Guidance raised to $810m-$830m revenue and $575m-$590m Adj EBITDA for FY26."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-24",
+        "event": "FY2026 Full-Year Results & 2027 Capex / Tax-Equity Plan",
+        "impact": "Medium \u2014 verifies CO-Bar/Country Acres COD conversions and HoldCo leverage ratio."
+      },
+      {
+        "date": "2027-09-01",
+        "event": "Series D Debentures First 50% Principal Amortization (~$162m equiv)",
+        "impact": "Low \u2014 easily funded by $420m topco cash + $472m RCF."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What proportion of current $5.16bn bank project debt converts to tax equity vs long-term term loans upon COD of Country Acres and CO-Bar in 2027?",
+        "relevance": "Determines post-construction consolidated net leverage compression.",
+        "conviction_trigger": "$1bn+ tax-equity paydowns stabilize consolidated net debt/EBITDA <6.5x."
+      },
+      {
+        "question": "How sensitive are US Clenera 2027-2028 safe-harbored project returns to potential US tariff or IRA tax-credit modifications?",
+        "relevance": "Tests durability of $130m+/yr US tax benefit cash inflows.",
+        "conviction_trigger": "Full equipment procurement safe-harbor locked for >90% of 2027-28 pipeline."
+      }
+    ]
+  },
+  "supplementary_data": {
+    "non_recourse_project_debt_pct": 80.0,
+    "fixed_or_hedged_debt_pct": 86.0,
+    "topco_cash_usd_m": 420.0
+  },
+  "market_history": [
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.13,
+      "ebitda": 284.43,
+      "fcf": -643.98,
+      "guidance_status": "On Track"
+    }
+  ]
+}

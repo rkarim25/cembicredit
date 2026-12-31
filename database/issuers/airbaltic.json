@@ -16,7 +16,7 @@
     "model_file": "airBaltic_Credit_Model.xlsx",
     "notion_id": "4391d0ad-68c6-814b-b44d-f960a1d1d8d2",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/airBaltic_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "financials_currency": "EUR",
     "provenance": "financials built 17-Dec-26 from airBaltic Annual Reports 2024/2025, 9M 2026 Unaudited Results & SDNY Chapter 11 Filings (Case 26-12188, EUR m); quotes await [BBG]",
@@ -157,7 +157,7 @@
     "thesis": "EUR 380m 2029 senior secured bondholders (XS2800678224) were primed by the EUR 350m SVP-led DIP facility (04-Dec-26 >75% vote) in return for secondary liens on ~EUR 255m unencumbered/spare assets (8 A220s, 7 engines, simulator). Recovery hinges on fleet downsizing (54->36 A220s), fuel normalization, and Latvian state / strategic equity exit financing by Jun-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2026-12-31",
     "verdict": {
       "stance": "Distressed / SDNY Final EUR 175m DIP Priming Entered; Plan Exclusivity Extended to May-27",
       "target_price": null,
@@ -179,6 +179,7 @@
     ],
     "background": "Air Baltic Corporation AS (airBaltic) is Latvia's majority state-owned flag carrier operating an all-Airbus A220-300 fleet out of Riga, Tallinn, Vilnius, and Tampere plus ACMI wet-leasing across Europe; entered SDNY Chapter 11 on 14-Sep-26.",
     "recent_drivers": [
+      "2026-12-31: SDNY Ch.11 Year-End Status Following EUR 175m DIP Order \u2014 Enters 2027 under SDNY Chapter 11 protection following final EUR 175m superpriority DIP facility order (SVP/Barclays/Oaktree) while pursuing creditor plan negotiations & Pratt & Whitney AOG claims.",
       "Dec-17-26 SDNY DIP & Fleet Milestone: SDNY entered Final DIP Order approving EUR 125m Tranche 2 (completing EUR 350m Chapter 11 DIP financing) and approved additional Airbus A220-300 lease rejections reducing ongoing fleet lease burn.",
       "23-Dec-26 received EUR 125m Tranche 2 DIP bringing drawn total to EUR 300m of EUR 350m; Ch.11 exit targeted mid-2027.",
       "17\u201322 Dec 26 SDNY Final Order & EUR 125m Tranche 2 Draw (EUR 300m/350m): Judge Beckerman entered Final DIP Order unlocking second EUR 125m winter draw (~EUR 300m of EUR 350m DIP envelope) ahead of 13-Mar-27 investment & 12-May-27 plan deadlines; Fitch withdrew ratings.",
@@ -249,6 +250,13 @@
     "confirmation_status": "Estimated (CEE/EU ESMA Audited Annual Report Cycle)"
   },
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "SDNY Ch.11 Year-End Status Following EUR 175m DIP Order",
+      "source": "SDNY Case 26-12188 Filings (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Enters 2027 under SDNY Chapter 11 protection following final EUR 175m superpriority DIP facility order (SVP/Barclays/Oaktree) while pursuing creditor plan negotiations & Pratt & Whitney AOG claims."
+    },
     {
       "id": "airbaltic-20261229",
       "date": "29-Dec-26",
@@ -368,6 +376,14 @@
       "topic": "17-Dec-26 SDNY DIP priming hearing after 04-Dec >75% consent on EUR",
       "issuer_name": "airBaltic (Air Baltic Corporation AS)",
       "sector": "Transportation"
+    },
+    {
+      "issuer_id": "airbaltic",
+      "issuer_name": "airBaltic (Air Baltic Corporation AS)",
+      "sector": "Transportation",
+      "topic": "SDNY Ch.11 Year-End Status Following EUR 175m DIP Order",
+      "source": "SDNY Case 26-12188 Filings (Dec-26)",
+      "note": "Enters 2027 under SDNY Chapter 11 protection following final EUR 175m superpriority DIP facility order (SVP/Barclays/Oaktree) while pursuing creditor plan negotiations & Pratt & Whitney AOG claims."
     }
   ],
   "market_history": [
@@ -544,6 +560,19 @@
       "date": "2026-12-30",
       "period_name": "2026-12-30",
       "timestamp": "2026-12-30T05:24:18.567482",
+      "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 8.08,
+      "ebitda": 158.3,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
       "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
       "price": null,
       "ytm": null,

@@ -4,7 +4,7 @@ _Page created 29-Dec-26 from `database/issuers/freedom_holding.json`. Dated, sou
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 30-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B+ / B2 (Freedom Bank KZ / HoldCo NR).
 

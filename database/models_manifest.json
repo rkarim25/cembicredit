@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:08:03Z",
-  "verified_count": 386,
+  "generated_at": "2026-12-31T05:34:36Z",
+  "verified_count": 391,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -614,6 +614,18 @@
       ],
       "audit_passed": true
     },
+    "astarta": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Astarta_Holding_Credit_Model.xlsx",
+      "currency": "EUR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "attijariwafa": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1092,6 +1104,18 @@
       "provenance": "Filings-Full",
       "model_file": "CBD_Credit_Model.xlsx",
       "currency": "AED",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "cbk": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Commercial_Bank_of_Kuwait_Credit_Model.xlsx",
+      "currency": "KWD",
       "periods": [
         "2024A",
         "2025A",
@@ -1719,6 +1743,18 @@
       "provenance": "Filings-Full",
       "model_file": "Enerjisa_Enerji_Credit_Model.xlsx",
       "currency": "TRY",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
+    "enlight": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Enlight_Renewable_Energy_Credit_Model.xlsx",
+      "currency": "USD",
       "periods": [
         "2024A",
         "2025A",
@@ -3823,6 +3859,18 @@
       ],
       "audit_passed": true
     },
+    "sanlam": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Sanlam_Limited_Credit_Model.xlsx",
+      "currency": "ZAR",
+      "periods": [
+        "2024A",
+        "2025A",
+        "H126"
+      ],
+      "audit_passed": true
+    },
     "santander_pl": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -4512,6 +4560,18 @@
         "2025A",
         "H125",
         "H126"
+      ],
+      "audit_passed": true
+    },
+    "veon": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "VEON_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },

@@ -16,7 +16,7 @@
     "model_file": "Aragvi_Holding_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681089456caf1fef61b55",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Aragvi_Holding_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2026-12-31",
     "model_type": "corp",
     "fcf_2024a": -52.2,
     "net_leverage_2024a": 3.47,
@@ -689,6 +689,14 @@
       "topic": "Geographic Diversification",
       "source": "Investor Presentations",
       "note": "Multi-country presence mitigates single-market macroeconomic or political volatility."
+    },
+    {
+      "issuer_id": "aragvi",
+      "issuer_name": "Aragvi / Trans-Oil",
+      "sector": "Consumer",
+      "topic": "Year-End RD/SD Restructuring & First Cash-Flow Forecast Delivery Window",
+      "source": "Aragvi Consent Notice / Fitch / S&P (Dec-26)",
+      "note": "Closed 2026 under 'RD'/'SD' while delivering first rolling 3-month cash forecast (18-Dec) ahead of the 31-Jan-27 detailed FY27 business plan deadline."
     }
   ],
   "earnings_presentation_intelligence": {
@@ -1932,6 +1940,19 @@
       "ebitda": 212.5,
       "fcf": -52.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2026-12-31",
+      "period_name": "2026-12-31",
+      "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+      "price": 89.0,
+      "ytm": 12.15,
+      "spread_bp": 780,
+      "net_leverage": 3.47,
+      "ebitda": 212.5,
+      "fcf": -52.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -2093,7 +2114,7 @@
     }
   },
   "credit_view": {
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-31",
     "verdict": {
       "stance": "Distressed / Defaulted (S&P SD / Fitch RD Dec-26 on Nov-20 Coupon Miss)",
       "target_price": null,
@@ -2118,6 +2139,7 @@
       "ownership_governance": "Privately held agribusiness group; elevated related-party/working-capital intensity requires close monitoring of inventory pledges."
     },
     "recent_drivers": [
+      "2026-12-31: Year-End RD/SD Restructuring & First Cash-Flow Forecast Delivery Window \u2014 Closed 2026 under 'RD'/'SD' while delivering first rolling 3-month cash forecast (18-Dec) ahead of the 31-Jan-27 detailed FY27 business plan deadline.",
       "17\u201318 Dec 26 ING Borrowing Base PXF Extension: Lead syndicate agent ING extended the Group Borrowing Base PXF by 6 months to 30-Jun-27 ahead of the 18-Dec first rolling 3-month cash flow delivery milestone under restructured terms.",
       "17\u201318 Dec-26 TOI Borrowing Base & 3M CF Milestone: Trans-Oil extended/modified the Borrowing Base export finance facility for Swiss trading arm TOI Commodities SA by 6 months (17-Dec), ahead of today's (18-Dec) first rolling 3M cash flow forecast delivery under SD/RD.",
       "18-Dec-26 First Rolling 3M Cash Flow Delivery: Follows 15-Dec-26 RNS consent approval (93.51% on 2029s / 99.19% on 2031s) and PXF facility extension to 30-Jun-27.",
@@ -2178,6 +2200,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2026-12-31",
+      "title": "Year-End RD/SD Restructuring & First Cash-Flow Forecast Delivery Window",
+      "source": "Aragvi Consent Notice / Fitch / S&P (Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Closed 2026 under 'RD'/'SD' while delivering first rolling 3-month cash forecast (18-Dec) ahead of the 31-Jan-27 detailed FY27 business plan deadline."
+    },
     {
       "date": "2026-12-27",
       "title": "Post-Consent Execution Watch (18-Dec Rolling CF & Jan-27 Business Plan)",
