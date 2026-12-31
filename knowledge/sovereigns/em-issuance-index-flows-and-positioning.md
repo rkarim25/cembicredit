@@ -42,3 +42,11 @@ _Created by the pipeline on 09-Oct-26. Facts below are dated and sourced; views 
 - [Calendar] 29-Jan-27: Saudi Arabia and the Philippines begin phased entry to GBI-EM (BigGo Finance, 06-Nov-26)
 - [Calendar] 13-Mar-27: Senegal repayment of at least €333m on the 2028 euro bond (Reuters via Investing.com, 21-Dec-26)
 - [Calendar] 30-Jun-27: deadline for MSCI decision on Indonesia's equity market classification (The TRADE, Oct-26)
+
+### 31-Dec-26 (run 2026-12-31_0949_em-sovereign-issuance-index-flows-and-positioning)
+- [Market] US 10-year Treasury yield 5.07% on 29-Dec-26 (FRED DGS10, 30-Dec-26)
+- [Market] ICE BofA EM Corporate Plus OAS 192bp on 29-Dec-26; corporate index, not the sovereign EMBI (FRED BAMLEMCBPIOAS, 30-Dec-26)
+- [Market] Gross hard-currency EM sovereign issuance Jan–Nov-26 by region: Latin America $75.0bn, Middle East and Africa $69.1bn, EM Europe $64.6bn, Asia $38.7bn (Fortun tracker, 29-Dec-26; single compilation)
+- [Restructuring] Senegal Eurobond steering committee holds about $3.2bn face; asks for a defined perimeter including total return swaps, and simultaneous talks with all creditor groups (Reuters via CNBC Africa, 30-Dec-26)
+- [Market] Argentina's funding for the 09-Jan-27 payment: $1.4bn Treasury balance, $1.0bn multilateral inflows, $340m privatisation proceeds, remainder from central bank dollar purchases; China swap excluded (Particle, c.24-Dec-26; aggregator)
+- [Calendar] 09-Jan-27: Argentina bond payment of about $4.4bn (Particle, c.24-Dec-26)

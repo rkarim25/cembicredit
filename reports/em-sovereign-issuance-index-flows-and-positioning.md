@@ -1,163 +1,166 @@
 ---
 topic: EM sovereign issuance, index flows and positioning
 slug: em-sovereign-issuance-index-flows-and-positioning
-updated: 23-Dec-26
-run: 2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning
+updated: 31-Dec-26
+run: 2026-12-31_0949_em-sovereign-issuance-index-flows-and-positioning
 status: Draft
 open_items: 7
 ---
 
 # EM sovereign issuance, index flows and positioning
 
-Research is done; I'm writing the truth document now.
-
-# EM sovereign issuance, index flows and positioning
-
-_Updated 23-Dec-26 · run 2026-12-23_1000_em-sovereign-issuance-index-flows-and-positioning_
+_Updated 31-Dec-26 · run 2026-12-31_0949_em-sovereign-issuance-index-flows-and-positioning_
 
 ## Open items
 1. [BBG: JPEIGLSP Index / OAS] Latest EMBI GD spread, IG and HY sub-index spreads, and their 12-month and 10-year percentiles.
-2. [BBG: EM new issue calendar] Announced January-27 sovereign hard-currency pipeline, and the 2026 full-year sovereign gross and net totals.
-3. [BBG: EPFR or J.P. Morgan EM bond fund flows, weekly] December-26 flows, hard currency and local currency separately.
-4. [BBG: SENEGL dollar and euro curves / YAS price and yield] Levels after the 21-Dec-26 IMF approval.
+2. [BBG: EM new issue calendar / sovereign USD and EUR] Announced January-27 pipeline, and 2026 full-year sovereign gross and net totals.
+3. [BBG: EPFR or J.P. Morgan EM bond fund flows / weekly] December-26 flows, hard currency and local currency separately.
+4. [BBG: SENEGL USD and EUR curves / YAS price and yield] Current levels, including the euro amortising line with a 13-Mar-27 payment.
 5. [REZA] Do you have J.P. Morgan or other bank forecasts for 2027 EM sovereign gross and net supply?
 6. [REZA] What is your position against benchmark in HY CEEMEA hard-currency sovereigns, including Senegal, Egypt and Nigeria, and how much cash is free for January new issues?
 7. [REZA] Do you have a December J.P. Morgan EM client survey or another debt positioning survey?
 
 ## View
-- Spread cushion is thin: EMBI GD was 219bp with a 7.25% yield at 30-Nov-26 (SSGA, Medium).
-- Fund flows were negative in November, and the one December reading (+$1.4bn, week to 09-Dec-26) does not establish a turn (Medium-Low).
-- The primary market is closed for year-end, and January-27 is shaping up to be crowded (9fin, Medium).
-- Judgement: hold cash for January new-issue concessions rather than add index exposure now (Medium-Low).
-- Biggest risk: January supply meeting a further US long-end selloff, with the 10-year at 5.02% on 21-Dec-26 (FRED, High).
-- Senegal is the main HY CEEMEA event: IMF approval is done and bondholder terms are not.
-- GBI-EM inclusion of Saudi Arabia and the Philippines from 29-Jan-27 is a local-currency event, phased over ten months.
-- Overall confidence: Medium on spread and rates; Low on annual supply, positioning and 2027 net supply.
+- Judgement: hold cash for January new-issue concessions and select by name; do not add index exposure before supply prices (Medium-Low).
+- Spread cushion is thin: EMBI GD was 219bp at 30-Nov-26 (SSGA, Medium), and the US 10-year was 5.07% on 29-Dec-26 (FRED, High).
+- November fund flows were negative, and one reported weekly inflow in December does not establish a turn (Medium-Low).
+- CEEMEA supply is expected to bunch into early January (9fin, Medium); no sovereign deals are identified by name.
+- Senegal bondholders are pressing for talks in 2027; no restructuring terms have been published.
+- Argentina's payment of about $4.4bn on 09-Jan-27 looks likely to be met (Medium-Low).
+- GBI-EM entry of Saudi Arabia and the Philippines from 29-Jan-27 affects local currency, not hard-currency supply.
+- Biggest risk: heavy January supply meeting a further US long-end selloff.
+- Overall confidence: Medium on rates and spread direction of risk; Low on 2027 net supply, current spread level and positioning.
 
 ## What changed
-- **Supply:** the data now run to November. Gross sovereign issuance is slightly behind 2025 ($247.3bn against $250.4bn), where September data showed it about 3% ahead. The source is downgraded to Low confidence because it is a single tier 4 compilation.
-- **Spread:** a dated level now exists (219bp at 30-Nov-26).
-- **Flows:** the direction turned negative in November, from net inflows in Q3.
-- **Rates and oil:** the Fed hiked on 09-Dec-26. Brent is reported at $90.61, against above $116 in late October.
-- **Index:** November press reports give final weights of 2.71% for Saudi Arabia and 1.64% for the Philippines, replacing the April estimates of 2.52% and 1.78%.
-- **Senegal:** added as the main event risk.
-- **Closed:** post-September issuance, October flow direction, index weights and phasing (press sourced), and MSCI Indonesia (an equity classification matter).
-- **Dropped:** the "record pace" reconciliation, which no longer changes the conclusion. It is not resolved.
+- **Rates:** the US 10-year rose to 5.07% on 29-Dec-26 from 5.02% on 21-Dec-26.
+- **Senegal:** the bondholder committee, holding about $3.2bn, set out its process demands on 29/30-Dec-26.
+- **Argentina:** the funding sources for the 09-Jan-27 payment are now identified.
+- **Supply:** the January–November totals are unchanged. A Bloomberg-based relay shows second-half issuance well down to 13-Nov-26.
+- **Index:** the phasing period and eligible debt figures conflict between sources. The conclusion is unaffected.
+- **Open items:** none closed.
 
 ## Analysis
 
+### Spread and rates
+- EMBI GD spread was 219bp and yield 7.25% at 30-Nov-26: +12bp on the month and -34bp year to date ([SSGA](https://www.ssga.com/hk/en/institutional/insights/emerging-market-debt-commentary-nov-2026), 18-Dec-26, Medium).
+- November return was -0.54% and year to date +0.12%. HY fell more than IG in the month (-0.72% against -0.34%) but leads year to date (+1.87% against -1.67%) (SSGA, 18-Dec-26, Medium).
+- The US 10-year was 5.04% on 28-Dec-26 and 5.07% on 29-Dec-26 ([FRED DGS10](https://fred.stlouisfed.org/series/DGS10), 30-Dec-26, High).
+- The ICE BofA EM corporate spread was 192bp on 29-Dec-26 against 194bp on 22-Dec-26 ([FRED](https://fred.stlouisfed.org/series/BAMLEMCBPIOAS), 30-Dec-26, High). It is a corporate proxy and does not measure the sovereign index.
+- The Fed raised its target range 25bp to 4.00–4.25% on 09-Dec-26 ([Federal Reserve](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm), 09-Dec-26, High).
+- Brent was $88.09 on 29-Dec-26 ([FRED/EIA](https://fred.stlouisfed.org/series/DCOILBRENTEU), High).
+- No December EMBI GD spread or percentile was found.
+
 ### Supply in 2026
-- Gross hard-currency sovereign issuance was $247.3bn in Jan–Nov-26 against $250.4bn a year earlier. November was $19.7bn against a ten-year November average of $15.8bn (Fortun tracker, 10-Dec-26, Low: single compilation).
-- IG was $164.1bn and HY $83.2bn (same source, Low).
-- Top issuers were Mexico $20.8bn, Saudi Arabia $14.8bn, Türkiye $13.5bn, Indonesia $12.3bn and Kuwait $11.3bn (same source, Low).
-- The tracker gives both 231 and 293 bonds without reconciling them.
-- There was no hard-currency sovereign issuance in the week to 18-Dec-26 (Gramercy, 19-Dec-26, Medium).
+- Gross hard-currency sovereign issuance was $247.3bn in January–November against $250.4bn a year earlier. IG was $164.1bn and HY $83.2bn ([Fortun tracker](https://jonathanfortun.com/data/em/sovereign-issuance), 29-Dec-26, Low: single compilation).
+- November was $19.7bn against a ten-year November average of $15.8bn (same source, Low).
+- By region: Latin America $75.0bn, Middle East and Africa $69.1bn, EM Europe $64.6bn and Asia $38.7bn (same source, Low).
+- The largest issuers were Mexico $20.8bn, Saudi Arabia $14.8bn, Türkiye $13.5bn, Indonesia $12.3bn and Kuwait $11.3bn (same source, Low).
+- The tracker reports both 231 and 293 bonds without reconciling them.
+- Dollar and euro sovereign sales were $69bn from 01-Jul-26 to 13-Nov-26, reported as down 41% ([Briefs, citing Bloomberg](https://www.briefs.co/news/emerging-market-sovereign-bond-supply-plummets-pushing-price/), 15-Nov-26, Low). The article contradicts itself on the comparison year.
 
-### 2027 supply
-- January is "already shaping up to be crowded", as deals shelved in H2-26 return alongside planned early funding (9fin, 18-Dec-26, Medium).
-- Citi expects EM sovereign hard-currency issuance to fall about 11% in 2027. This comes from a secondary summary that was read for this run, not from Citi's note (N100 Research, 08-Dec-26, Low).
-- CEEMEA forecasts cover all international issuers, so they are not comparable with the Citi sovereign figure (Debtwire, 09-Dec-26, Medium):
-  - Citi sees volume broadly in line with 2026.
-  - Societe Generale and Deutsche Bank see growth.
-  - Regional redemptions rise from $164bn to $171bn.
-- Citi also expects African sovereign dollar deals to exceed the 25 counted in 2026 (Bloomberg via Streamline, 18-Nov-26, Low).
-- Saudi Arabia's 2027 borrowing plan had not been found. The budget deficit is reported at about SAR191bn (search summary of press coverage, Low).
-- Mexico's 2027 financing plan prioritises domestic debt, with external borrowing as a complement (SHCP, 18-Dec-26, High). A $13.5bn external ceiling appears only in a search summary (Low).
-- Net sovereign supply for 2027 was not found. Lower gross supply should not yet be counted as spread support.
-
-### Spread, returns and rates
-- EMBI GD spread was 219bp at 30-Nov-26: +12bp on the month and -34bp year to date. Yield was 7.25% (SSGA, 18-Dec-26, Medium).
-- November return was -0.54%, with -0.63% from spread and +0.09% from Treasuries. Year to date was +0.12% (same source, Medium).
-- HY led the November fall (-0.72% against -0.34% for IG) but remains ahead year to date (+1.87% against -1.67%) (same source, Medium).
-- Week to 18-Dec-26: hard-currency sovereigns -0.18% (IG -0.35%, HY -0.03%), local currency -0.09%. The losses were rate-driven (Gramercy, 19-Dec-26, Medium).
-- The US 10-year was 5.02% on 21-Dec-26, against 4.84% on 15-Dec-26 (FRED DGS10, High).
-- The Fed raised its target 25bp to 4.00–4.25% on 09-Dec-26, and its projections point to further tightening in 2027 (press coverage, Medium).
-- Brent was $90.61 on 21-Dec-26 (Vantage citing AP, Low).
-- No December spread level or percentile was found.
+### January and 2027 supply
+- January is expected to be crowded as deals shelved in the second half return alongside early funding ([9fin](https://www.9fin.com/insights/ceemea-2027-bond-outlook), 18-Dec-26, Medium; preview only).
+- There was no hard-currency sovereign issuance in the week to 18-Dec-26 ([Gramercy](https://www.gramercy.com/2026/12/em-weekly-december-19-2026/), 19-Dec-26, Medium).
+- Citi is reported to expect 2027 sovereign hard-currency issuance about 11% lower ([N100 Research](https://buynasdaq100.substack.com/p/why-citi-starts-2027-with-a-6040), 08-Dec-26, Low).
+- For CEEMEA international issuers of all types, Citi expects broadly flat volume, while Societe Generale and Deutsche Bank expect growth. Redemptions rise from $164bn to $171bn ([Debtwire](https://ionanalytics.com/insights/debtwire/resilient-bond-markets-gear-up-for-fresh-funding-push-as-issuers-diversify-and-race-to-seize-issuance-windows-ceemea-dcm-2027-outlook/), 09-Dec-26, Medium).
+- No Saudi 2027 borrowing plan was found. The 2026 plan, about SAR217bn, was released in early January ([MEED](https://www.meed.com/saudi-arabia-approves-58bn-of-borrowing-for-2026), Jan-26, Medium).
+- Mexico's 2027 plan prioritises domestic debt, with external borrowing as a complement ([SHCP](https://www.gob.mx/shcp/prensa/326581), 18-Dec-26, High).
+- No 2027 net sovereign supply figure was found. Lower gross supply should not yet be counted as spread support.
 
 ### Flows and positioning
-The measures below cover different universes and should not be added or netted.
+These measures cover different universes and should not be added or netted.
 
 | Measure | Period | Reading | Confidence |
 |---|---|---|---|
 | J.P. Morgan, via SSGA | Nov-26 | Hard currency -$4.1bn; local currency -$0.2bn | Medium |
-| IIF portfolio flows, via Fortun | Nov-26 | Total -$22.8bn; debt -$5.0bn (China -$13.4bn, other EM +$8.4bn) | Low |
-| EPFR, via BofA Flow Show relay | Week to 09-Dec-26 | EM debt +$1.4bn, first inflow in six weeks | Medium-Low |
+| IIF portfolio flows, via [Fortun](https://jonathanfortun.com/research/iif-6814) | Nov-26 | Total -$22.8bn; debt -$5.0bn (China -$13.4bn, other EM +$8.4bn) | Low |
+| EPFR, via [BofA Flow Show relay](https://www.tickmill.com/blog/institutional-insights-bofa-flow-show-111226) | Week to 09-Dec-26 | EM debt +$1.4bn, first inflow in six weeks | Medium-Low |
 
-- The IIF split shows debt inflows outside China in November, so its debt outflow is a China effect.
-- A $24.2bn outflow from EM bond funds over five weeks appears in an AI-generated news item (Pluang, 18-Dec-26, Low). It is not used for sizing.
-- A claimed record $96bn of 2026 inflows rests on a low-quality page and is not used (Low).
-- No EM debt positioning survey for December was found. Crowding cannot be measured from what is available.
+- A relay puts the preceding five weeks of outflows at $24.2bn ([GazeWire](https://gazewire.com/economy/macroeconomics/em-debt-funds-take-in-1-4bn-after-24-2bn-exit-but-fed-path-clouds-outlook), 16-Dec-26, Low). It is not used for sizing.
+- No weekly data after 09-Dec-26 with a hard and local split, and no December positioning survey, was found.
 
 ### Index changes
-- Saudi Arabia and the Philippines enter GBI-EM from 29-Jan-27, phased over ten months (BigGo, 06-Nov-26, Medium).
-- Final weights are reported at 2.71% and 1.64%. Eligible debt is eight Saudi riyal sukuk ($79bn) and nine Philippine bonds ($50bn) (same source, Medium; J.P. Morgan notice not seen).
-- The country cap falls from 10% to 9%, affecting China, India, Mexico, Malaysia and Indonesia (same source, Medium).
-- MSCI's Indonesia consultation concerns equity market status, with a decision due by 30-Jun-27 (The TRADE, Oct-26, Medium).
+- Saudi Arabia and the Philippines enter GBI-EM from 29-Jan-27 on a phased basis, and the country cap falls from 10% to 9% ([Saudi MoF](https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_23042026.aspx), 23-Apr-26, High for the start date).
+- Final weights are reported at 2.71% and 1.64% ([BigGo](https://finance.biggo.com/news/3b3ca760-901f-497d-99d9-68b8a612b531), 06-Nov-26, Medium-Low). The April estimate for Saudi Arabia was 2.52%.
+- Phasing is reported as ten months (BigGo) and as nine months ([Asharq Al-Awsat](https://english.aawsat.com/business/5358021-22-trillion-bond-issuance-test-debt-market-liquidity-2027), 29-Dec-26). Saudi eligible debt is reported at $69bn and $79bn.
+- The J.P. Morgan index notice has not been seen.
 
 ### Senegal
-- The IMF approved a three-year, $2bn Extended Credit Facility on 21-Dec-26, with $365.6m disbursed immediately (Reuters via Investing.com, 21/22-Dec-26, Medium; IMF release not read).
-- The financing gap is $11.3bn over 2026–29, of which about $6.55bn is to come from creditor relief (same source, Medium).
-- Senegal has $5.2bn of Eurobonds. It has requested G20 Common Framework treatment and plans to exclude domestic debt (same source, Medium).
-- Overdue external payments were $1.23bn at mid-November, including $731m to private creditors (same source, Medium). The article does not say which instruments are overdue.
-- At least €333m falls due on 13-Mar-27 on the 2028 euro bond. The May-33 dollar bond was 52.01c on 22-Dec-26 (same source, LSEG, Medium).
-- Moody's rates Senegal Ca (29-Oct-26) and S&P CC (Sep-26) (search summary, Low).
-- Judgement: relief of this size makes a Eurobond haircut or material coupon and maturity concession likely (Medium-Low). No terms have been published.
+- The IMF approved a three-year Extended Credit Facility of about $2bn on 21-Dec-26. Creditor relief required for 2026–29 is about $6.55bn ([Reuters via Investing.com](https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378), 21-Dec-26, Medium).
+- The bondholder steering committee reports about $3.2bn face across dollar and euro lines ([Reuters via CNBC Africa](https://www.cnbcafrica.com/2026/senegal-bondholder-group-says-more-work-needed-to-avoid-long-restructuring), 30-Dec-26, Medium). It asks for:
+  - a defined debt perimeter, including total return swaps and regional development finance exposures;
+  - timely information sharing and consultation with commercial creditors;
+  - simultaneous negotiations among all creditor groups.
+- The government's October timetable reportedly targeted agreement in principle with bondholders in Dec-26 ([EconoTimes](https://econotimes.com/Senegal-Bondholders-Seek-Parallel-Talks-on-Debt-Treatment-1790585), Low; search summary). No agreement has been reported.
+- The May-33 dollar bond was indicated 52.145 bid and 53.946 ask on 29-Dec-26 ([Bondsupermart](https://www.bondsupermart.com/bsm/bond-factsheet/AN6331648), Low; search extract).
+- Overdue external payments were $1.23bn at mid-November, including $731m to private creditors (Reuters, 21-Dec-26, Medium).
+- Moody's rates Senegal Ca, stable ([Sovereign Creditor Review](https://www.sovereigncreditorreview.com/senegal/), rating dated 29-Oct-26, Low). S&P rates it CC, negative ([AFREEQUE](https://afreeque.com/en/news/stories/senegal-sovereign-debt), rating dated 04-Sep-26, Low).
+- Moody's is reported to expect 35–65% losses for external private creditors ([AFREEQUE](https://afreeque.com/en/news/moody-s-forecasts-35-to-65-losses-on-senegal-s-external-debt), Low).
+- Judgement: negotiations are likely to run well into 2027, with a haircut or material coupon and maturity concession the base case (Medium-Low).
 
-### Other sovereign events
-- Moody's moved Colombia's Baa3 outlook to negative (Gramercy, 19-Dec-26, Medium).
-- S&P raised South Africa to BB+ foreign currency and BBB- local currency in November (Gramercy, 05-Dec-26, Medium).
-- Argentina has a payment of about $4.4bn due on 09-Jan-27. The IMF completed its third review on 15-Dec-26, releasing about $900m (Gramercy, 19-Dec-26, Medium).
+### Argentina
+- About $4.4bn is due to bondholders on 09-Jan-27 ([Particle](https://particle.news/story/argentina-closes-2026-imf-account-as-it-prepares-to-meet-44-billion-bond-payment-on-jan-9), c.24-Dec-26, Medium-Low: aggregator of local press).
+- Officials cite $1.4bn of Treasury balances, $1.0bn of pending multilateral inflows, $340m of privatisation proceeds and central bank dollar purchases for the remainder (same source). A second item puts the purchases at about $1.8bn ([Particle](https://particle.news/story/argentina-pays-last-2026-imf-instalment-readies-funding-for-44-billion-january-bond), Low).
+- The activated $1.788bn China swap will not be used for this payment (same source, Medium-Low).
+- Judgement: the payment is likely to be met, and the pressure moves to later 2027 funding (Medium-Low). Foreign-currency redemptions in 2027 are reported at about $28.4bn (Low).
+
+### Ratings dispersion
+- Colombia: Moody's Baa3, outlook revised to negative ([Gramercy](https://www.gramercy.com/2026/12/em-weekly-december-19-2026/), 19-Dec-26, Medium).
+- South Africa: S&P raised to BB+ foreign currency and BBB- local currency in Nov-26 ([SAnews](https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade), Medium).
+- Mexico: S&P BBB foreign currency, outlook negative ([S&P](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3560935), 12-May-26, Medium).
+- Judgement: rating direction differs widely across large issuers, which favours name selection over index exposure (Medium).
 
 ## Where the models disagreed
-Only one position (claude) was supplied, with no rebuttals, so there was no disagreement between models. The judge changed or checked the following.
+Only one position (claude) was supplied, with no rebuttals, so there was no disagreement between models. The judge checked or changed the following.
 
-1. **Fortun issuance data:** the position rated it tier 3, Medium. It is a single independent compilation, so it is now tier 4, Low (evidence hierarchy).
-2. **Senegal May-33 price date:** the position dated 52.01c at 21-Dec-26. The article places it on Tuesday, 22-Dec-26, which is used (the source as read).
-3. **Flow measures:** the three series are kept separate and not reconciled (no averaging).
-4. **GBI-EM weights:** the April estimates come from a higher tier, but the November figures are later and are reported as final. November is used at Medium confidence (recency and specificity).
+1. **Colombia S&P rating:** the position reported a cut to BB- with conflicting sources. It is omitted as unverified (evidence hierarchy).
+2. **GBI-EM phasing and eligible debt:** the position used one source. Both conflicting figures are now shown, without averaging (no splitting the difference).
+3. **Senegal price and Moody's loss range:** retained at Low confidence, because neither was re-read for this adjudication (tier 4).
+4. **Argentina:** the position's view that the payment will be met is retained at Medium-Low, because the support is an aggregator of official claims (tier 4).
 
 ## Management questions
 None
 
 ## Knowledge base updates
-- [Market] EMBI GD spread 219bp and yield 7.25% at 30-Nov-26; November return -0.54%, year to date +0.12% (SSGA EMD commentary, 18-Dec-26)
-- [Market] J.P. Morgan reported November-26 net outflows of $4.1bn from EM hard-currency and $0.2bn from local-currency bonds (SSGA citing J.P. Morgan, 18-Dec-26)
-- [Market] Gross hard-currency EM sovereign issuance Jan–Nov-26 was $247.3bn (IG $164.1bn, HY $83.2bn) against $250.4bn a year earlier (Fortun tracker, 10-Dec-26; single compilation)
-- [Market] GBI-EM final weights reported as Saudi Arabia 2.71% and Philippines 1.64%, phased over ten months; country cap 9% (BigGo Finance, 06-Nov-26; J.P. Morgan notice not seen)
-- [Market] US 10-year Treasury yield 5.02% on 21-Dec-26 (FRED DGS10, 22-Dec-26)
-- [Restructuring] Senegal: IMF $2bn three-year ECF approved 21-Dec-26; $11.3bn financing gap 2026–29; about $6.55bn creditor relief sought; Common Framework requested; domestic debt to be excluded (Reuters via Investing.com, 21-Dec-26)
-- [Restructuring] Senegal Eurobonds outstanding $5.2bn; overdue external payments $1.23bn at mid-Nov-26, including $731m to private creditors (Reuters via Investing.com, 21-Dec-26)
-- [Snapshot] Colombia: Moody's Baa3, outlook revised to negative (Gramercy EM Weekly, 19-Dec-26)
-- [Snapshot] South Africa: S&P BB+ foreign currency, BBB- local currency, Nov-26 (Gramercy EM Weekly, 05-Dec-26)
-- [Calendar] 09-Jan-27: Argentina debt payment of about $4.4bn (Gramercy EM Weekly, 19-Dec-26)
-- [Calendar] 29-Jan-27: Saudi Arabia and the Philippines begin phased entry to GBI-EM (BigGo Finance, 06-Nov-26)
-- [Calendar] 13-Mar-27: Senegal repayment of at least €333m on the 2028 euro bond (Reuters via Investing.com, 21-Dec-26)
-- [Calendar] 30-Jun-27: deadline for MSCI decision on Indonesia's equity market classification (The TRADE, Oct-26)
+- [Market] US 10-year Treasury yield 5.07% on 29-Dec-26 (FRED DGS10, 30-Dec-26)
+- [Market] ICE BofA EM Corporate Plus OAS 192bp on 29-Dec-26; corporate index, not the sovereign EMBI (FRED BAMLEMCBPIOAS, 30-Dec-26)
+- [Market] Gross hard-currency EM sovereign issuance Jan–Nov-26 by region: Latin America $75.0bn, Middle East and Africa $69.1bn, EM Europe $64.6bn, Asia $38.7bn (Fortun tracker, 29-Dec-26; single compilation)
+- [Restructuring] Senegal Eurobond steering committee holds about $3.2bn face; asks for a defined perimeter including total return swaps, and simultaneous talks with all creditor groups (Reuters via CNBC Africa, 30-Dec-26)
+- [Market] Argentina's funding for the 09-Jan-27 payment: $1.4bn Treasury balance, $1.0bn multilateral inflows, $340m privatisation proceeds, remainder from central bank dollar purchases; China swap excluded (Particle, c.24-Dec-26; aggregator)
+- [Calendar] 09-Jan-27: Argentina bond payment of about $4.4bn (Particle, c.24-Dec-26)
 
 ## Sources
-Read directly for this run:
-- [SSGA, EMD commentary November 2026](https://www.ssga.com/hk/en/institutional/insights/emerging-market-debt-commentary-nov-2026), 18-Dec-26, tier 3.
-- [Fortun, EM sovereign issuance tracker](https://jonathanfortun.com/data/em/sovereign-issuance), 10-Dec-26, tier 4 (page partly read).
-- [Fortun, IIF Capital Flows Tracker](https://jonathanfortun.com/research/iif-6814), 07-Dec-26, tier 4 relaying IIF.
+Fetched and read in this run's adjudication:
+- [Reuters via CNBC Africa, Senegal bondholders](https://www.cnbcafrica.com/2026/senegal-bondholder-group-says-more-work-needed-to-avoid-long-restructuring), 30-Dec-26, tier 3.
+- [FRED DGS10](https://fred.stlouisfed.org/series/DGS10), 30-Dec-26, tier 2.
+- [FRED EM corporate OAS](https://fred.stlouisfed.org/series/BAMLEMCBPIOAS), 30-Dec-26, tier 2.
+- [Fortun issuance tracker](https://jonathanfortun.com/data/em/sovereign-issuance), 29-Dec-26, tier 4 (partly read).
+- [Briefs, citing Bloomberg](https://www.briefs.co/news/emerging-market-sovereign-bond-supply-plummets-pushing-price/), 15-Nov-26, tier 4.
+- [Asharq Al-Awsat](https://english.aawsat.com/business/5358021-22-trillion-bond-issuance-test-debt-market-liquidity-2027), 29-Dec-26, tier 3.
+- [Particle, Argentina](https://particle.news/story/argentina-closes-2026-imf-account-as-it-prepares-to-meet-44-billion-bond-payment-on-jan-9), c.24-Dec-26, tier 4.
+
+Carried from the previous version, the position or search summaries, not re-read:
+- [SSGA EMD commentary](https://www.ssga.com/hk/en/institutional/insights/emerging-market-debt-commentary-nov-2026), 18-Dec-26, tier 3.
+- [Federal Reserve statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm), 09-Dec-26, tier 2.
+- [FRED/EIA Brent](https://fred.stlouisfed.org/series/DCOILBRENTEU), Dec-26, tier 2.
 - [Gramercy EM Weekly](https://www.gramercy.com/2026/12/em-weekly-december-19-2026/), 19-Dec-26, tier 3.
-- [FRED DGS10](https://fred.stlouisfed.org/series/DGS10), 22-Dec-26, tier 2.
 - [Reuters via Investing.com, Senegal](https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378), 21-Dec-26, tier 3.
-- [BigGo Finance, GBI-EM](https://finance.biggo.com/news/3b3ca760-901f-497d-99d9-68b8a612b531), 06-Nov-26, tier 4 (aggregator).
-- [Tickmill, BofA Flow Show](https://www.tickmill.com/blog/institutional-insights-bofa-flow-show-111226), 11-Dec-26, tier 4 relaying BofA.
-- [Pluang](https://pluang.com/en/news-feed/investor-tarik-dana-dari-obligasi-pasar-berkembang), 18-Dec-26, tier 4.
-- [Debtwire, CEEMEA 2027 outlook](https://ionanalytics.com/insights/debtwire/resilient-bond-markets-gear-up-for-fresh-funding-push-as-issuers-diversify-and-race-to-seize-issuance-windows-ceemea-dcm-2027-outlook/), 09-Dec-26, tier 3.
-- [9fin, CEEMEA 2027 outlook](https://www.9fin.com/insights/ceemea-2027-bond-outlook), 18-Dec-26, tier 3 (truncated).
-- [N100 Research on Citi's 2027 outlook](https://buynasdaq100.substack.com/p/why-citi-starts-2027-with-a-6040), 08-Dec-26, tier 4.
-- [Streamline, Citi on African issuance](https://streamlinefeed.co.ke/news/citi-sees-african-bond-boom-extending-into-2027), 18-Nov-26, tier 4.
+- [Saudi MoF](https://www.mof.gov.sa/en/MediaCenter/news/Pages/News_23042026.aspx), 23-Apr-26, tier 2.
+- [BigGo, GBI-EM](https://finance.biggo.com/news/3b3ca760-901f-497d-99d9-68b8a612b531), 06-Nov-26, tier 4.
+- [9fin](https://www.9fin.com/insights/ceemea-2027-bond-outlook), 18-Dec-26, tier 3.
+- [Debtwire](https://ionanalytics.com/insights/debtwire/resilient-bond-markets-gear-up-for-fresh-funding-push-as-issuers-diversify-and-race-to-seize-issuance-windows-ceemea-dcm-2027-outlook/), 09-Dec-26, tier 3.
+- [N100 Research on Citi](https://buynasdaq100.substack.com/p/why-citi-starts-2027-with-a-6040), 08-Dec-26, tier 4.
+- [MEED, Saudi 2026 borrowing plan](https://www.meed.com/saudi-arabia-approves-58bn-of-borrowing-for-2026), Jan-26, tier 3.
 - [SHCP Comunicado 108](https://www.gob.mx/shcp/prensa/326581), 18-Dec-26, tier 2.
+- [Fortun IIF tracker](https://jonathanfortun.com/research/iif-6814), 07-Dec-26, tier 4.
+- [Tickmill, BofA Flow Show](https://www.tickmill.com/blog/institutional-insights-bofa-flow-show-111226), 11-Dec-26, tier 4.
+- [GazeWire](https://gazewire.com/economy/macroeconomics/em-debt-funds-take-in-1-4bn-after-24-2bn-exit-but-fed-path-clouds-outlook), 16-Dec-26, tier 4.
+- [EconoTimes, Senegal](https://econotimes.com/Senegal-Bondholders-Seek-Parallel-Talks-on-Debt-Treatment-1790585), Dec-26, tier 4.
+- [Bondsupermart, Senegal May-33](https://www.bondsupermart.com/bsm/bond-factsheet/AN6331648), 29-Dec-26, tier 4.
+- [Sovereign Creditor Review](https://www.sovereigncreditorreview.com/senegal/), Dec-26, tier 4.
+- [AFREEQUE, Senegal ratings](https://afreeque.com/en/news/stories/senegal-sovereign-debt) and [Moody's loss range](https://afreeque.com/en/news/moody-s-forecasts-35-to-65-losses-on-senegal-s-external-debt), tier 4.
+- [Particle, Argentina funding](https://particle.news/story/argentina-pays-last-2026-imf-instalment-readies-funding-for-44-billion-january-bond), Dec-26, tier 4.
+- [SAnews, South Africa](https://www.sanews.gov.za/south-africa/sp-upgrades-south-africa-moving-country-closer-investment-grade), Nov-26, tier 3.
+- [S&P, Mexico](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3560935), 12-May-26, tier 2.
 
-Seen as search results or cited by the position, not re-read:
-- [Saudi budget coverage](https://theinsightinternational.com/saudi-arabia-approves-2027-budget-deficit-november-24/), Nov-26, tier 4.
-- [Senegal ratings coverage](https://afreeque.com/en/news/stories/senegal-sovereign-debt), tier 4.
-- [Fed decision, Advisor Perspectives](https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026), 09-Dec-26, tier 3.
-- [Vantage citing AP, Brent](https://www.vantagemarkets.com/market-news/gold-price-drifts-lower-crude-oil-rebound-december-22-2026/), 22-Dec-26, tier 4.
-- [The TRADE, MSCI Indonesia](https://www.thetradenews.com/msci-weighing-up-two-step-reclassification-from-emerging-to-standalone-market-status-for-indonesia/), Oct-26, tier 3.
-- [Gramercy EM Weekly](https://www.gramercy.com/2026/12/em-weekly-december-5-2026/), 05-Dec-26, tier 3.
-
-Searched, not found: a 2027 J.P. Morgan sovereign supply forecast, a December positioning survey, the J.P. Morgan index notice, and the January-27 sovereign deal pipeline by name.
+Searched, not found: a 2027 J.P. Morgan sovereign supply forecast, a named January-27 sovereign pipeline, a Saudi 2027 borrowing plan and a December positioning survey. The 26-Dec-26 Gramercy weekly returned a 404.

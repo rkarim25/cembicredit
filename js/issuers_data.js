@@ -351,7 +351,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
         "price": null,
         "ytm": null,
@@ -963,7 +963,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -1480,7 +1480,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -2145,7 +2145,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 / BB- / AAA(zaf)",
         "price": null,
         "ytm": null,
@@ -2872,7 +2872,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B (Fitch) / AA-(nga)",
         "price": null,
         "ytm": null,
@@ -3213,7 +3213,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
         "price": null,
         "ytm": null,
@@ -4625,7 +4625,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 / BBB",
         "price": 96.5,
         "ytm": 6.45,
@@ -5419,7 +5419,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- (Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -6885,7 +6885,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A",
         "price": 99.8,
         "ytm": 5.05,
@@ -7523,7 +7523,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
         "price": null,
         "ytm": null,
@@ -8123,7 +8123,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -9536,7 +9536,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
         "price": 98.0,
         "ytm": 9.25,
@@ -10285,7 +10285,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- (Implied ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -10872,7 +10872,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -11468,7 +11468,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
         "price": null,
         "ytm": null,
@@ -12076,7 +12076,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -12744,7 +12744,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
         "price": null,
         "ytm": null,
@@ -13350,7 +13350,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -13948,7 +13948,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 (Moody's) / AAA (China Chengxin)",
         "price": null,
         "ytm": null,
@@ -14614,7 +14614,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 (Moody's) / BBB (Fitch)",
         "price": null,
         "ytm": null,
@@ -16228,7 +16228,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Positive (Fitch, Oct-26) / B3",
         "price": 103.24,
         "ytm": 9.26,
@@ -16941,7 +16941,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -17409,7 +17409,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's Nov-26)",
         "price": null,
         "ytm": null,
@@ -17976,7 +17976,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
         "price": null,
         "ytm": null,
@@ -18455,7 +18455,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (S&P, Oct-26)",
         "price": null,
         "ytm": null,
@@ -19269,7 +19269,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "D / Ca (Distressed — Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
         "price": null,
         "ytm": null,
@@ -19821,7 +19821,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
         "price": null,
         "ytm": null,
@@ -20192,7 +20192,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -21586,7 +21586,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (Fitch) / Ba3 (Moody's)",
         "price": 100.2,
         "ytm": 6.45,
@@ -22221,7 +22221,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -22797,7 +22797,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
         "price": null,
         "ytm": null,
@@ -23335,7 +23335,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
         "price": null,
         "ytm": null,
@@ -24790,7 +24790,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- / Baa2",
         "price": 100.1,
         "ytm": 5.25,
@@ -25575,7 +25575,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -26130,7 +26130,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -26607,7 +26607,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / Ba2 Corporate HY Benchmark",
         "price": null,
         "ytm": null,
@@ -27158,7 +27158,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -27569,7 +27569,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
         "price": null,
         "ytm": null,
@@ -28143,7 +28143,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
         "price": null,
         "ytm": null,
@@ -28783,7 +28783,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Negative (Fitch, Nov-26)",
         "price": null,
         "ytm": null,
@@ -29413,7 +29413,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -30168,7 +30168,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
         "price": null,
         "ytm": null,
@@ -30714,7 +30714,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -32074,7 +32074,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B1",
         "price": 99.66,
         "ytm": 8.13,
@@ -34212,7 +34212,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
         "price": 89.0,
         "ytm": 12.15,
@@ -35193,7 +35193,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
         "price": null,
         "ytm": null,
@@ -35834,7 +35834,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
         "price": null,
         "ytm": null,
@@ -36300,7 +36300,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
         "price": null,
         "ytm": null,
@@ -36768,7 +36768,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -38646,7 +38646,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (S&P) / BB (Fitch)",
         "price": 87.0,
         "ytm": 16.0,
@@ -39087,7 +39087,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
         "price": null,
         "ytm": null,
@@ -39679,7 +39679,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (S&P / Moody's / Fitch)",
         "price": null,
         "ytm": null,
@@ -40251,7 +40251,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -40824,7 +40824,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -42174,7 +42174,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch, 2026)",
         "price": 96.5,
         "ytm": 8.95,
@@ -42868,7 +42868,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
         "price": null,
         "ytm": null,
@@ -44228,7 +44228,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / Ba3",
         "price": 98.5,
         "ytm": 8.45,
@@ -44985,7 +44985,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -45596,7 +45596,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -46118,7 +46118,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -46650,7 +46650,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
         "price": null,
         "ytm": null,
@@ -47184,7 +47184,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -47744,7 +47744,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
         "price": null,
         "ytm": null,
@@ -48337,7 +48337,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -48846,7 +48846,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -49348,7 +49348,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -49940,7 +49940,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -51449,7 +51449,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch, 2026) / B+",
         "price": 101.8,
         "ytm": 6.85,
@@ -51903,7 +51903,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
         "price": null,
         "ytm": null,
@@ -52249,7 +52249,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "ilA+ Negative (S&P Maalot)",
         "price": null,
         "ytm": null,
@@ -52812,7 +52812,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -53413,7 +53413,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
         "price": null,
         "ytm": null,
@@ -53956,7 +53956,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Negative (Fitch; VR bbb-) — Erste Group Subsidiary",
         "price": null,
         "ytm": null,
@@ -54486,7 +54486,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
         "price": null,
         "ytm": null,
@@ -54782,7 +54782,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
         "price": null,
         "ytm": null,
@@ -55074,7 +55074,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
         "price": null,
         "ytm": null,
@@ -55734,7 +55734,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / Ba2",
         "price": null,
         "ytm": null,
@@ -56331,7 +56331,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -56954,7 +56954,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
         "price": null,
         "ytm": null,
@@ -58357,7 +58357,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B",
         "price": 101.5,
         "ytm": 8.85,
@@ -59048,7 +59048,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
         "price": null,
         "ytm": null,
@@ -59633,7 +59633,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
         "price": null,
         "ytm": null,
@@ -60168,7 +60168,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -60750,7 +60750,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -61391,7 +61391,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -63566,7 +63566,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
         "price": 51.8,
         "ytm": 19.8,
@@ -64293,7 +64293,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 / BBB+ (Société Générale Group-linked, IG)",
         "price": null,
         "ytm": null,
@@ -64887,7 +64887,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (S&P/Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -65536,7 +65536,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A+ (Fitch) / BBB+ (CI)",
         "price": null,
         "ytm": null,
@@ -66026,7 +66026,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
         "price": null,
         "ytm": null,
@@ -66582,7 +66582,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -66817,7 +66817,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
         "price": null,
         "ytm": null,
@@ -67404,7 +67404,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -68835,7 +68835,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- / BBB",
         "price": 97.2,
         "ytm": 5.35,
@@ -69467,7 +69467,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
         "price": null,
         "ytm": null,
@@ -70038,7 +70038,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch, 2026) / Ba3",
         "price": null,
         "ytm": null,
@@ -70576,7 +70576,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A+ / A1 (Erste Group Core Subsidiary)",
         "price": null,
         "ytm": null,
@@ -71999,7 +71999,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- / A3",
         "price": 99.8,
         "ytm": 4.95,
@@ -72774,7 +72774,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -74000,7 +74000,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (Fitch, May-26)",
         "price": 105.0,
         "ytm": 8.6,
@@ -74616,7 +74616,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -75155,7 +75155,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 (Moody's) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -75620,7 +75620,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -76176,7 +76176,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -76673,7 +76673,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -77282,7 +77282,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -78734,7 +78734,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
         "price": 101.0,
         "ytm": 7.25,
@@ -79193,7 +79193,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
         "price": null,
         "ytm": null,
@@ -80398,7 +80398,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated / Sovereign-Capped (Nigeria B / B3 / B)",
         "price": null,
         "ytm": null,
@@ -81964,7 +81964,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
         "price": null,
         "ytm": null,
@@ -83587,7 +83587,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / Ba3 / B+",
         "price": 99.5,
         "ytm": 8.15,
@@ -84382,7 +84382,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
         "price": null,
         "ytm": null,
@@ -85040,7 +85040,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
         "price": null,
         "ytm": null,
@@ -85582,7 +85582,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch, VR bb-)",
         "price": null,
         "ytm": null,
@@ -86211,7 +86211,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
         "price": null,
         "ytm": null,
@@ -87680,7 +87680,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 / A",
         "price": 99.7,
         "ytm": 5.1,
@@ -88422,7 +88422,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
         "price": null,
         "ytm": null,
@@ -89080,7 +89080,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -89576,7 +89576,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
         "price": null,
         "ytm": null,
@@ -90151,7 +90151,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A (Fitch) / A3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -91615,7 +91615,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
         "price": 98,
         "ytm": 5.35,
@@ -93239,7 +93239,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
         "price": 68.5,
         "ytm": 18.5,
@@ -94075,7 +94075,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
         "price": null,
         "ytm": null,
@@ -94654,7 +94654,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
         "price": null,
         "ytm": null,
@@ -95245,7 +95245,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Stable (S&P, Nov-26)",
         "price": null,
         "ytm": null,
@@ -95559,7 +95559,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -96148,7 +96148,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- (S&P) / BBB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -96555,7 +96555,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -97076,7 +97076,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -97458,7 +97458,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -98022,7 +98022,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
         "price": null,
         "ytm": null,
@@ -98468,7 +98468,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -98852,7 +98852,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -100246,7 +100246,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / Baa1",
         "price": null,
         "ytm": null,
@@ -100932,7 +100932,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
         "price": null,
         "ytm": null,
@@ -101486,7 +101486,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "NR (Dubai State-Owned)",
         "price": null,
         "ytm": null,
@@ -102082,7 +102082,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A+ Stable (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -103483,7 +103483,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Local",
         "price": 97.5,
         "ytm": 10.5,
@@ -105015,7 +105015,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 / A+",
         "price": 100.25,
         "ytm": 4.9,
@@ -105775,7 +105775,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / Ba3 (S&P / Moody's)",
         "price": null,
         "ytm": null,
@@ -106324,7 +106324,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
         "price": null,
         "ytm": null,
@@ -106904,7 +106904,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
         "price": null,
         "ytm": null,
@@ -107516,7 +107516,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
         "price": null,
         "ytm": null,
@@ -108069,7 +108069,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -108612,7 +108612,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Sovereign-Anchored Domestic Leader (Sabancı / E.ON JV)",
         "price": null,
         "ytm": null,
@@ -108923,7 +108923,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
         "price": null,
         "ytm": null,
@@ -109539,7 +109539,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB (S&P) / BBB- (Fitch)",
         "price": null,
         "ytm": null,
@@ -110160,7 +110160,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -111612,7 +111612,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
         "price": 98.2,
         "ytm": 5.55,
@@ -112361,7 +112361,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -113818,7 +113818,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 98.5,
         "ytm": 7.95,
@@ -115421,7 +115421,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
         "price": 99.0,
         "ytm": 8.5,
@@ -116184,7 +116184,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -116676,7 +116676,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 (Moody's) / BBB- (Fitch)",
         "price": null,
         "ytm": null,
@@ -117146,7 +117146,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
         "price": null,
         "ytm": null,
@@ -117435,7 +117435,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
         "price": null,
         "ytm": null,
@@ -118794,7 +118794,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa3 / AA-",
         "price": 100.5,
         "ytm": 4.85,
@@ -119287,7 +119287,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
         "price": null,
         "ytm": null,
@@ -119714,7 +119714,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
         "price": null,
         "ytm": null,
@@ -120068,7 +120068,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -120554,7 +120554,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- / CCC+ AT1 (Fitch)",
         "price": null,
         "ytm": null,
@@ -121106,7 +121106,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
         "price": null,
         "ytm": null,
@@ -121726,7 +121726,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
         "price": null,
         "ytm": null,
@@ -122382,7 +122382,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch) / B (S&P)",
         "price": null,
         "ytm": null,
@@ -122945,7 +122945,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
         "price": null,
         "ytm": null,
@@ -124344,7 +124344,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 / BB-",
         "price": 98.8,
         "ytm": 6.75,
@@ -125073,7 +125073,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (Fitch, 2026)",
         "price": null,
         "ytm": null,
@@ -125706,7 +125706,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -126044,7 +126044,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
         "price": null,
         "ytm": null,
@@ -126443,7 +126443,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -127826,7 +127826,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 99.8,
         "ytm": 6.55,
@@ -129349,7 +129349,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
         "price": 98.2,
         "ytm": 9.1,
@@ -129805,7 +129805,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
         "price": null,
         "ytm": null,
@@ -130171,7 +130171,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -130803,7 +130803,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (S&P, Jun-26)",
         "price": null,
         "ytm": null,
@@ -131468,7 +131468,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (S&P/Fitch)",
         "price": null,
         "ytm": null,
@@ -131978,7 +131978,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
         "price": null,
         "ytm": null,
@@ -132416,7 +132416,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -132936,7 +132936,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch, VR bbb-) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -133322,7 +133322,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -133856,7 +133856,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch) / BB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -134968,7 +134968,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ (S&P)",
         "price": 99.5,
         "ytm": 7.85,
@@ -136692,7 +136692,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- / Baa3",
         "price": 100.2,
         "ytm": 6.05,
@@ -137404,7 +137404,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -137962,7 +137962,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 Positive (Moody's) / Aaa(za)",
         "price": null,
         "ytm": null,
@@ -138484,7 +138484,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
         "price": null,
         "ytm": null,
@@ -138943,7 +138943,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
         "price": null,
         "ytm": null,
@@ -139480,7 +139480,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch) / A3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -140875,7 +140875,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B / B3",
         "price": 98.1,
         "ytm": 7.35,
@@ -142425,7 +142425,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 / BBB-",
         "price": 99.0,
         "ytm": 6.2,
@@ -143251,7 +143251,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -143893,7 +143893,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -145338,7 +145338,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B / B2",
         "price": 94.25,
         "ytm": 8.75,
@@ -145858,7 +145858,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -147260,7 +147260,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- (Fitch / Sovereign Floor)",
         "price": 99.0,
         "ytm": 5.5,
@@ -147892,7 +147892,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -148509,7 +148509,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -149172,7 +149172,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
         "price": null,
         "ytm": null,
@@ -149735,7 +149735,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -151154,7 +151154,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B2",
         "price": 91.5,
         "ytm": 10.25,
@@ -151867,7 +151867,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B / B- (Capped by Kenya Sovereign)",
         "price": null,
         "ytm": null,
@@ -152452,7 +152452,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / Ba2 (Implied, Net Cash)",
         "price": null,
         "ytm": null,
@@ -153130,7 +153130,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (Fitch) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -153393,7 +153393,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC+ (S&P) / CCC- (Fitch)",
         "price": null,
         "ytm": null,
@@ -153949,7 +153949,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
         "price": null,
         "ytm": null,
@@ -154530,7 +154530,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -155969,7 +155969,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 99.5,
         "ytm": 6.85,
@@ -156429,7 +156429,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
         "price": null,
         "ytm": null,
@@ -157796,7 +157796,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch & S&P, 2026)",
         "price": 98.5,
         "ytm": 9.1,
@@ -158501,7 +158501,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+)",
         "price": null,
         "ytm": null,
@@ -159137,7 +159137,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- (Fitch) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -159784,7 +159784,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
         "price": null,
         "ytm": null,
@@ -160341,7 +160341,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -160909,7 +160909,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B3 / B- (Capped by Kenya Sovereign)",
         "price": null,
         "ytm": null,
@@ -161481,7 +161481,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -161992,7 +161992,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC- (Fitch)",
         "price": null,
         "ytm": null,
@@ -163395,7 +163395,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 / A",
         "price": 99.2,
         "ytm": 5.2,
@@ -164086,7 +164086,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
         "price": null,
         "ytm": null,
@@ -164546,7 +164546,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -165161,7 +165161,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
         "price": null,
         "ytm": null,
@@ -166693,7 +166693,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
         "price": 88.5,
         "ytm": 6.75,
@@ -168280,7 +168280,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / BB+",
         "price": 98.5,
         "ytm": 6.85,
@@ -169006,7 +169006,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 Stable (Moody's) / A Stable (Fitch/S&P)",
         "price": null,
         "ytm": null,
@@ -170441,7 +170441,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- / B3",
         "price": 89.5,
         "ytm": 10.45,
@@ -171029,7 +171029,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 Stable (Moody's, Oct-26)",
         "price": null,
         "ytm": null,
@@ -171524,7 +171524,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -172087,7 +172087,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Positive (Fitch) / Ba3",
         "price": null,
         "ytm": null,
@@ -172558,7 +172558,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -173252,7 +173252,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -173892,7 +173892,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -174385,7 +174385,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
         "price": null,
         "ytm": null,
@@ -175723,7 +175723,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (Fitch, 2026)",
         "price": 98.8,
         "ytm": 8.25,
@@ -177108,7 +177108,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
         "price": 98.5,
         "ytm": 7.85,
@@ -178552,7 +178552,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
         "price": 98.2,
         "ytm": 8.75,
@@ -180119,7 +180119,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Stable (Fitch, May-26) / Caa1",
         "price": null,
         "ytm": null,
@@ -180768,7 +180768,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
         "price": null,
         "ytm": null,
@@ -181463,7 +181463,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 / BBB+",
         "price": null,
         "ytm": null,
@@ -182950,7 +182950,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB / BBB",
         "price": 98.0,
         "ytm": 5.65,
@@ -183713,7 +183713,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -184447,7 +184447,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
         "price": null,
         "ytm": null,
@@ -185084,7 +185084,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -185541,7 +185541,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -186114,7 +186114,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
         "price": null,
         "ytm": null,
@@ -186723,7 +186723,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
         "price": null,
         "ytm": null,
@@ -187235,7 +187235,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
         "price": null,
         "ytm": null,
@@ -187829,7 +187829,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Positive (Fitch) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -189427,7 +189427,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC+ (S&P) / CCC- (Fitch)",
         "price": 93.27,
         "ytm": 14.98,
@@ -190215,7 +190215,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -191596,7 +191596,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC (Fitch, 2026) / Caa2",
         "price": 82.5,
         "ytm": 13.1,
@@ -192276,7 +192276,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
         "price": null,
         "ytm": null,
@@ -192783,7 +192783,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -193389,7 +193389,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -194891,7 +194891,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB-",
         "price": 98.0,
         "ytm": 5.5,
@@ -195532,7 +195532,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -196963,7 +196963,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
         "price": 99.4,
         "ytm": 6.9,
@@ -197430,7 +197430,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
         "price": null,
         "ytm": null,
@@ -198110,7 +198110,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
         "price": null,
         "ytm": null,
@@ -198776,7 +198776,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -199387,7 +199387,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -200151,7 +200151,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Restructured (Jul-26) / CCC",
         "price": null,
         "ytm": null,
@@ -200860,7 +200860,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA- Sr Sec / A+ Sub (Fitch)",
         "price": null,
         "ytm": null,
@@ -201407,7 +201407,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -202065,7 +202065,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -202692,7 +202692,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
         "price": null,
         "ytm": null,
@@ -203156,7 +203156,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (S&P Oct-25 / Fitch)",
         "price": null,
         "ytm": null,
@@ -203590,7 +203590,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -204208,7 +204208,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
         "price": null,
         "ytm": null,
@@ -204826,7 +204826,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -205454,7 +205454,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
         "price": null,
         "ytm": null,
@@ -206119,7 +206119,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
         "price": null,
         "ytm": null,
@@ -206738,7 +206738,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
         "price": null,
         "ytm": null,
@@ -207056,7 +207056,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
         "price": null,
         "ytm": null,
@@ -207553,7 +207553,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -208156,7 +208156,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -208658,7 +208658,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA(ZA) Stable (GCR Ratings)",
         "price": null,
         "ytm": null,
@@ -208945,7 +208945,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
         "price": null,
         "ytm": null,
@@ -209358,7 +209358,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
         "price": null,
         "ytm": null,
@@ -210767,7 +210767,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+)",
         "price": 99.5,
         "ytm": 6.45,
@@ -211541,7 +211541,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -212147,7 +212147,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba1 (Moody's) / BB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -212629,7 +212629,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -213208,7 +213208,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
         "price": null,
         "ytm": null,
@@ -214629,7 +214629,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
         "price": 97.8,
         "ytm": 5,
@@ -216208,7 +216208,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P / Fitch)",
         "price": 99.5,
         "ytm": 5.9,
@@ -216728,7 +216728,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
         "price": null,
         "ytm": null,
@@ -218139,7 +218139,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ / A3",
         "price": 98.8,
         "ytm": 5.05,
@@ -218693,7 +218693,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -219413,7 +219413,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
         "price": null,
         "ytm": null,
@@ -220542,7 +220542,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
         "price": null,
         "ytm": null,
@@ -221969,7 +221969,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
         "price": 103.5,
         "ytm": 7.65,
@@ -222736,7 +222736,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- (S&P) / BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -223173,7 +223173,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
         "price": null,
         "ytm": null,
@@ -223766,7 +223766,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC (Fitch, Affirmed Sep-26)",
         "price": null,
         "ytm": null,
@@ -224418,7 +224418,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Stable (S&P Dec-26 post-restructuring, up from SD)",
         "price": null,
         "ytm": null,
@@ -224938,7 +224938,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable/Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -226334,7 +226334,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch, Sep-26) / Baa1 Stable (Moody's, Jul-26)",
         "price": 99.2,
         "ytm": 5.3,
@@ -227134,7 +227134,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
         "price": null,
         "ytm": null,
@@ -227810,7 +227810,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 (Moody's) / A- (S&P)",
         "price": null,
         "ytm": null,
@@ -228492,7 +228492,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB (S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -229039,7 +229039,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -229702,7 +229702,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -231151,7 +231151,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
         "price": 97.2,
         "ytm": 5.95,
@@ -231934,7 +231934,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 (Moody's) / A (Fitch)",
         "price": null,
         "ytm": null,
@@ -232426,7 +232426,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (S&P & AM Best)",
         "price": null,
         "ytm": null,
@@ -232968,7 +232968,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -234368,7 +234368,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa3 / A+",
         "price": 99.5,
         "ytm": 5.0,
@@ -235077,7 +235077,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -235523,7 +235523,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's SNP/Issuer)",
         "price": null,
         "ytm": null,
@@ -236875,7 +236875,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A-",
         "price": 100.8,
         "ytm": 4.75,
@@ -237614,7 +237614,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -238025,7 +238025,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
         "price": null,
         "ytm": null,
@@ -238601,7 +238601,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 Stable (Moody's) / Aa2.za",
         "price": null,
         "ytm": null,
@@ -239956,7 +239956,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 / A",
         "price": 99.6,
         "ytm": 5.15,
@@ -241538,7 +241538,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch)",
         "price": 98.5,
         "ytm": 5.75,
@@ -242254,7 +242254,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B+ Stable (Fitch RR4 / S&P)",
         "price": null,
         "ytm": null,
@@ -242828,7 +242828,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -244270,7 +244270,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A+",
         "price": 98.8,
         "ytm": 5.05,
@@ -244801,7 +244801,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
         "price": null,
         "ytm": null,
@@ -245383,7 +245383,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -246704,7 +246704,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated Publicly (Nordic HY / B-Implied)",
         "price": null,
         "ytm": null,
@@ -247414,7 +247414,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's) / BB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -248062,7 +248062,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -248329,7 +248329,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
         "price": null,
         "ytm": null,
@@ -248838,7 +248838,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
         "price": null,
         "ytm": null,
@@ -249535,7 +249535,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Neg (Fitch)",
         "price": null,
         "ytm": null,
@@ -250166,7 +250166,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Stable (Fitch / S&P)",
         "price": null,
         "ytm": null,
@@ -251621,7 +251621,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
         "price": 98.4,
         "ytm": 7.85,
@@ -252477,7 +252477,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa3 (Moody's) / A+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -253953,7 +253953,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A",
         "price": 99.2,
         "ytm": 5.15,
@@ -254781,7 +254781,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B / B2 / B",
         "price": null,
         "ytm": null,
@@ -255391,7 +255391,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
         "price": null,
         "ytm": null,
@@ -255988,7 +255988,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
         "price": null,
         "ytm": null,
@@ -256771,7 +256771,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba3 (Moody's) / BB- (S&P)",
         "price": null,
         "ytm": null,
@@ -257489,7 +257489,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -258870,7 +258870,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 99.5,
         "ytm": 6.85,
@@ -259433,7 +259433,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
         "price": null,
         "ytm": null,
@@ -260766,7 +260766,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A-",
         "price": 100.1,
         "ytm": 4.95,
@@ -262327,7 +262327,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
         "price": 102.0,
         "ytm": 7.95,
@@ -263109,7 +263109,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -263742,7 +263742,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -265128,7 +265128,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- / B3 (Angola Sovereign Cap)",
         "price": 97.2,
         "ytm": 9.15,
@@ -265705,7 +265705,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A (Fitch) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -266331,7 +266331,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
         "price": null,
         "ytm": null,
@@ -267808,7 +267808,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
         "price": 98.0,
         "ytm": 6.85,
@@ -269382,7 +269382,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1 / A+",
         "price": 97.5,
         "ytm": 4.85,
@@ -269893,7 +269893,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- Stable (S&P) / Baa1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -270549,7 +270549,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -271089,7 +271089,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)",
         "price": null,
         "ytm": null,
@@ -271528,7 +271528,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A1.il Stable (Midroog)",
         "price": null,
         "ytm": null,
@@ -271876,7 +271876,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -273267,7 +273267,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Aa3 / AA-",
         "price": 98.5,
         "ytm": 4.9,
@@ -274010,7 +274010,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BBB- Stable (Fitch) / A(pol) Stable",
         "price": null,
         "ytm": null,
@@ -274630,7 +274630,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
         "price": null,
         "ytm": null,
@@ -275273,7 +275273,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB (Fitch)",
         "price": null,
         "ytm": null,
@@ -275953,7 +275953,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -276579,7 +276579,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
         "price": null,
         "ytm": null,
@@ -277028,7 +277028,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Positive (Fitch) / VR bb-",
         "price": null,
         "ytm": null,
@@ -277481,7 +277481,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B- Stable (Fitch) / B- (S&P)",
         "price": null,
         "ytm": null,
@@ -277947,7 +277947,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -278453,7 +278453,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Positive (S&P) / zaAAA",
         "price": null,
         "ytm": null,
@@ -279210,7 +279210,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 / BBB- / BBB-",
         "price": null,
         "ytm": null,
@@ -280710,7 +280710,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
         "price": 98.0,
         "ytm": 9.85,
@@ -282296,7 +282296,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / BB-",
         "price": 99.2,
         "ytm": 7.45,
@@ -283078,7 +283078,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -283770,7 +283770,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (Fitch) / B1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -285255,7 +285255,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / BB-",
         "price": 99.8,
         "ytm": 7.15,
@@ -287247,7 +287247,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC+ / Caa2 (Post-Restructuring)",
         "price": 97.0,
         "ytm": 16.5,
@@ -289548,7 +289548,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / BB-",
         "price": 99.5,
         "ytm": 7.2,
@@ -291126,7 +291126,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch, 2026) / B1",
         "price": 99.8,
         "ytm": 6.75,
@@ -292687,7 +292687,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB / BB-",
         "price": 96.8,
         "ytm": 6.95,
@@ -293440,7 +293440,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -294946,7 +294946,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "RD / D (Selective Default, 2026)",
         "price": 64.0,
         "ytm": 19.25,
@@ -295712,7 +295712,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC (Fitch upgrade from RD, Nov-26)",
         "price": null,
         "ytm": null,
@@ -296016,7 +296016,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC / VR ccc (Fitch)",
         "price": null,
         "ytm": null,
@@ -296599,7 +296599,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / BB Negative (S&P)",
         "price": null,
         "ytm": null,
@@ -297189,7 +297189,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B2 Stable (Moody's) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -297734,7 +297734,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -298395,7 +298395,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -298975,7 +298975,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -300365,7 +300365,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 99.2,
         "ytm": 6.95,
@@ -300897,7 +300897,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
         "price": null,
         "ytm": null,
@@ -301198,7 +301198,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (S&P) / BB- (Fitch)",
         "price": null,
         "ytm": null,
@@ -301675,7 +301675,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
         "price": null,
         "ytm": null,
@@ -302226,7 +302226,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
         "price": null,
         "ytm": null,
@@ -302934,7 +302934,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CCC / CCC+ (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -303543,7 +303543,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A- / A (Kuwaiti CBK-Regulated Islamic Bank)",
         "price": null,
         "ytm": null,
@@ -304139,7 +304139,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B+ (Fitch / S&P)",
         "price": null,
         "ytm": null,
@@ -304675,7 +304675,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "CEE ULCC Aviation (€3.0bn EMTN Programme; €500m Jan-26 Bond Repaid)",
         "price": null,
         "ytm": null,
@@ -306083,7 +306083,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- / B1",
         "price": 99.4,
         "ytm": 6.75,
@@ -306846,7 +306846,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -307282,7 +307282,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
         "price": null,
         "ytm": null,
@@ -307912,7 +307912,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -308404,7 +308404,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "BB- (Fitch, supported) / Moody's Rated",
         "price": null,
         "ytm": null,
@@ -310527,7 +310527,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
         "price": 63.5,
         "ytm": 27.2,
@@ -311535,7 +311535,7 @@ const MASTER_ISSUERS = [
       {
         "date": "2026-12-31",
         "period_name": "2026-12-31",
-        "timestamp": "2026-12-31T05:27:57.531551",
+        "timestamp": "2026-12-31T05:34:46.151116",
         "rating": "A Stable (S&P)",
         "price": null,
         "ytm": null,
