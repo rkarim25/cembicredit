@@ -4,14 +4,15 @@ _Page created 08-Oct-26 from `database/issuers/rajhi.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
-- RAJHI 4.865% May 2030 Sukuk (XS3038530229): price 100.8, YTM 4.75%, spread 55bp (as of 2026-12-12).
-- Rating as recorded: A1 / A-.
+- Al Rajhi Sukuk 5.047% Mar-29 / 4.865% May-30 Sr & 5.651% Mar-36 T2 / 6.375% AT1 Perp: price 100.8, YTM 4.75%, spread 55bp (as of 2027-01-01).
+- Rating as recorded: Aa3 (Moody's) / A (S&P) / A (Fitch).
 
 | Period | Net interest income | Total income | CET1 % | CAR % | NPL % |
 |---|---:|---:|---:|---:|---:|
-| 2025A |  |  |  |  |  |
+| 2024A |  |  | 16.0 | 20.21 | 0.76 |
+| 2025A |  |  | 16.6 | 21.85 | 0.75 |
 
 [Company page](https://rkarim25.github.io/cembicredit/company.html?id=rajhi) · [Peer comparison](https://rkarim25.github.io/cembicredit/comps.html) · [Record](https://rkarim25.github.io/cembicredit/database/issuers/rajhi.json)
 <!-- auto-data-end -->

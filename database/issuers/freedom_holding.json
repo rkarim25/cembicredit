@@ -328,6 +328,19 @@
       "ebitda": 954.7,
       "fcf": -1108.2,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 954.7,
+      "fcf": -1108.2,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

@@ -262,6 +262,19 @@
       "ebitda": 48.9,
       "fcf": 0.5,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 48.9,
+      "fcf": 0.5,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

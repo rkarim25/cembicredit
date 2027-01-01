@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "id": "pan_african",
+    "name": "Pan African Resources plc",
+    "ticker": "PAF",
+    "country": "South Africa",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03)",
+    "tier": "HY",
+    "benchmark_bond": "Pan African ZAR DMTN Senior Notes (PARS02/PARS03, $51.5m equiv.)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Pan_African_Resources_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Pan_African_Resources_Credit_Model.xlsx",
+    "last_updated": "2027-01-01",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 01-Jan-27 from Pan African Resources Summarised Audited FY2026 Results (YE 30-Jun-26, PwC/IFRS) & Integrated Annual Report 2026 (USD m); quotes await [BBG].",
+    "fcf_2025a": 19.9,
+    "net_leverage_2025a": 0.66,
+    "notion_id": "4481d0ad-68c6-81d6-b604-debc2997b961"
+  },
+  "fcf_accounting_rule": "In Pan African Resources' IFRS Statement of Cash Flows, dividends paid to shareholders ($23.7m FY25, $58.5m FY26) are deducted inside net cash generated from operating activities ($154.9m FY25, $557.0m FY26), alongside cash tax paid ($20.1m FY25, $74.1m FY26) and finance costs paid ($21.4m FY25, $15.0m FY26). Pre-dividend OCF is $178.5m (FY25) and $615.5m (FY26); subtracting investing capex (PP&E + exploration + intangibles: $158.6m FY25, $216.1m FY26) yields strict pre-dividend FCF of +$19.9m (FY25) and +$399.4m (FY26).",
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Pan African Resources Audited FY2026 SENS Comparative (YE 30-Jun-25, USD m)",
+      "revenue": 540.0,
+      "ebit": 215.9,
+      "calculated_ebitda": 226.6,
+      "reported_ebitda": 226.6,
+      "ebitda": 226.6,
+      "ebitda_margin_pct": 42.0,
+      "net_profit": 140.6,
+      "cfo": 178.5,
+      "ocf": 178.5,
+      "capex": 158.6,
+      "cash_interest": 21.4,
+      "tax_expense": 20.1,
+      "fcf": 19.9,
+      "cash": 49.5,
+      "gross_debt": 193.9,
+      "net_debt": 150.5,
+      "net_leverage": 0.66,
+      "total_assets": 1004.5,
+      "equity": 546.7,
+      "observations": {
+        "notes": "FY25 (ended Jun-25, 196.5 koz @ $2,735/oz) rev $540.0m, EBIT $215.9m (incl. $28.0m bargain purchase gain), Adj EBITDA $226.6m, PAT $140.6m. Pre-dividend OCF $178.5m (reported $154.9m + $23.7m div) - $158.6m capex = +$19.9m strict FCF. Borrowings $190.0m + $3.7m leases vs $49.5m cash; net debt $150.5m (0.66x)."
+      }
+    },
+    {
+      "period": "2026A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Pan African Resources Audited FY2026 SENS & Integrated Annual Report (YE 30-Jun-26, USD m)",
+      "revenue": 1156.5,
+      "ebit": 545.8,
+      "da": 60.1,
+      "calculated_ebitda": 605.9,
+      "reported_ebitda": 609.4,
+      "ebitda": 609.4,
+      "ebitda_margin_pct": 52.7,
+      "net_profit": 356.9,
+      "cfo": 615.5,
+      "ocf": 615.5,
+      "capex": 216.1,
+      "cash_interest": 15.0,
+      "tax_expense": 74.1,
+      "fcf": 399.4,
+      "cash": 246.2,
+      "gross_debt": 59.3,
+      "net_debt": -185.7,
+      "net_leverage": -0.3,
+      "total_assets": 1608.1,
+      "equity": 1036.0,
+      "observations": {
+        "notes": "FY26 (ended Jun-26, 272.3 koz @ $4,235/oz, $1,867/oz AISC) rev $1,156.5m (+114% YoY), EBIT $545.8m, D&A $60.1m -> Calc EBITDA $605.9m / Adj EBITDA $609.4m (+169%), PAT $356.9m. Pre-div OCF $615.5m (reported $557.0m + $58.5m div) - $216.1m cash capex = +$399.4m FCF. Repaid $149.3m debt (term loan, Realside & Australian facilities cleared), swinging to $185.7m net cash ($246.2m cash & ST inv vs $51.5m DMTN + $7.8m leases)."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Pan African ZAR Domestic Medium-Term Note (DMTN) Bonds (PARS02 / PARS03)",
+      "instrument_type": "South African Listed Senior Notes (JSE)",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 51.5,
+      "coupon": "JIBAR / ZARONIA + margin (transition Sep-26)",
+      "maturity": "2027-2029",
+      "seniority": "Senior Unsecured / Guaranteed",
+      "governing_law": "South African",
+      "notes": "Only remaining institutional debt at 30-Jun-26 ($51.5m equiv.; $12.9m current / $38.6m non-current) after PARS01, Term Loan, Realside & NT Australia loans were settled in full."
+    },
+    {
+      "tranche_name": "South African Revolving Credit Facility (RCF)",
+      "instrument_type": "Senior Secured Revolving Credit Facility",
+      "currency": "ZAR",
+      "amount_outstanding_usd_m": 0.1,
+      "coupon": "ZARONIA + margin",
+      "maturity": "2028-06-30",
+      "seniority": "Senior Secured",
+      "governing_law": "South African",
+      "notes": "Virtually undrawn ($0.06m balance at 30-Jun-26 vs $14.0m YE25); transitioned JIBAR -> ZARONIA on 12-Aug-26."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 13.0,
+    "2028": 19.3,
+    "2029": 19.2,
+    "2030_plus": 0.0,
+    "total_outstanding_usd_m": 51.5,
+    "source": "Audited FY26 Note 16 Borrowings ($51.5m DMTN + $0.06m RCF; $13.0m due in FY27; excludes $7.8m leases)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "UK Companies Act / South African Companies Act",
+    "thesis": "Degeared to $185.7m net cash ($246.2m cash & ST investments vs $51.5m DMTN bonds) with +$399.4m FY26 FCF and low-cost tailings retreatment (Elikhulu/MTR ~91% of output at $1,702/oz AISC)."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "All RCF/DMTN covenants comfortably met in net cash position (-0.30x net leverage).",
+    "restricted_payments_covenant": "Proposed record FY26 final dividend of $96.2m (total FY26 $113.6m) easily covered by $399.4m FCF.",
+    "change_of_control_put": "Standard JSE DMTN / RCF CoC provisions.",
+    "negative_pledge": "Remaining DMTN obligations rank senior across South African OpCos; Australian subsidiary debt fully retired."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "South African RCF & Cash / Short-Term Deposit Pool",
+    "total_committed_capacity_usd_m": 100.0,
+    "drawn_amount_usd_m": 0.1,
+    "undrawn_available_usd_m": 99.9,
+    "drawn_margin": "ZARONIA + margin",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-06-30",
+    "syndicate_banks": "South African Banking Syndicate (RMB / Nedbank / Standard Bank)",
+    "rcf_financial_covenants": "JIBAR-to-ZARONIA addenda signed 12-Aug-26; $246.2m cash & ST investments vs $51.5m DMTN debt at 30-Jun-26.",
+    "data_quality": "Filings-Backed (Audited FY26 SENS Note 16)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY27 Production & AISC Guidance",
+      "management_target": "280,000-302,000 oz gold production; AISC $2,075-$2,175/oz (at USD/ZAR 17.00); Soweto Cluster ($216m capex) FID",
+      "current_runrate": "FY26 actual 272,310 oz (+38.6% YoY) at $1,867/oz AISC and +$399.4m strict FCF",
+      "tracking_status": "On Track (MTR Expansion & White Devil Ramp)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "H1 FY2027 Interim Financial Results (6M ended 31-Dec-26, LSE/JSE)",
+    "confirmation_status": "Estimated (Annual February Interim Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-01",
+    "verdict": {
+      "stance": "Positive / Net-Cash South African & Australian Tailings/Gold Producer (-0.30x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Pan African swung from $150.5m net debt in FY25 to $185.7m net cash in FY26 on +$399.4m strict FCF ($609.4m Adj. EBITDA, 52.7% margin), retiring its term loan, Realside, and Australian debt in full. With only $51.5m of ZAR DMTN notes remaining and 280-302 koz FY27 output guided, credit protection is exceptional ahead of potential $216m Soweto Cluster capex."
+    },
+    "positives": [
+      "Swung to $185.7m net cash ($246.2m cash & ST deposits vs $51.5m DMTN debt) after $149.3m FY26 debt repayments.",
+      "Low-cost surface tailings foundation (Elikhulu $1,231/oz & MTR $1,389/oz AISC) and 100% unhedged spot gold exposure.",
+      "Geographic diversification via Tennant Mines (Australia, White Devil ramp) and Emmerson Resources acquisition (Jun-26)."
+    ],
+    "negatives": [
+      "ZAR appreciation (16.90 avg vs 18.17 FY25) and power/reagent inflation lifting FY27 AISC guidance to $2,075-$2,175/oz.",
+      "Large prospective capital commitments: $216m Soweto Cluster tailings DFS plus $113.6m FY26 dividend payout.",
+      "Deep-level underground SA mining exposure (Barberton/Evander) carries higher unit costs and operational/safety risk."
+    ],
+    "background": {
+      "business_overview": "Mid-tier gold producer (272.3 koz FY26, guiding 280-302 koz FY27) operating Barberton, Evander, Elikhulu & MTR (South Africa) and Tennant Mines (Australia).",
+      "asset_perimeter": "Surface tailings retreatment (~40% of output) and underground mines in Mpumalanga/Gauteng SA plus Tennant Creek NT Australia.",
+      "ownership_governance": "Dual-listed LSE (FTSE 250) / JSE (Top 40) / ASX CDI; widely held institutional register."
+    },
+    "recent_drivers": [
+      "FY26 audited results: revenue +114% to $1,156.5m, Adj. EBITDA +169% to $609.4m, strict FCF +$399.4m, net cash $185.7m.",
+      "Completed Emmerson Resources acquisition (Jun-26) & ASX secondary listing; signed JIBAR->ZARONIA addenda (Aug-26)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-18",
+        "event": "H1 FY27 interim results (6M ended 31-Dec-26) & Soweto Cluster ($216m) capex update."
+      },
+      {
+        "date": "2027-09-15",
+        "event": "FY27 full-year audited results & PARS02/03 DMTN maturity roll updates."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Will the $216m Soweto Cluster tailings build be funded entirely from cash/OCF without tapping the RCF or issuing new DMTNs?",
+        "relevance": "Confirms retention of net cash balance sheet through FY27-28."
+      },
+      {
+        "question": "What is the expected AISC trajectory at Tennant Mines as White Devil ramps toward 48-52 koz in FY27?",
+        "relevance": "Validates margin sustainability across the Australian diversification leg."
+      },
+      {
+        "question": "Does management plan to early-redeem the remaining $51.5m PARS02/03 DMTN notes as PARS01 was settled?",
+        "relevance": "Assesses local bond supply and liquidity allocation vs dividends/buybacks."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Initiated Coverage from Audited FY26 SENS & Integrated Annual Report",
+      "source": "Pan African Resources FY26 Audited Results (YE 30-Jun-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated corporate model covering FY25-FY26 ($1,156.5m rev, $609.4m Adj. EBITDA, +$399.4m FCF, $185.7m net cash) and ZAR DMTN stack."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "pan_african",
+      "sector": "Materials",
+      "topic": "FY26 Record Results & Net Cash Flip (+$185.7m Net Cash, +$399m FCF)",
+      "source": "Pan African Resources FY2026 Audited AFS (YE 30-Jun-26)",
+      "note": "FY26 revenue jumped to $1,156.5m, Adj EBITDA $609.4m, strict pre-div FCF +$399.4m; swung from $147.6m net debt in FY25 to $185.7m net cash (-0.30x). MTR + Tennant Mines scaling FY27 output."
+    },
+    {
+      "issuer_id": "pan_african",
+      "sector": "Materials",
+      "topic": "Conservative ZAR DMTN Bond Stack ($51.5m PARS02/03 vs ZAR 3.4bn Liquidity)",
+      "source": "Pan African Resources FY26 Liquidity & Debt Notes",
+      "note": "Total debt only $68.1m vs $253.8m cash at Jun-26; ZAR 850m ($51.5m) senior unsecured DMTN Notes (PARS02 2027, PARS03 2029) backed by ZAR 3.4bn RCF headroom."
+    }
+  ]
+}

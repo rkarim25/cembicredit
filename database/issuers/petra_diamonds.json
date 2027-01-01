@@ -7,7 +7,7 @@
     "region": "Africa",
     "sector": "Materials",
     "type": "corp",
-    "rating": "B- Stable (S&P Dec-26 post-restructuring, up from SD)",
+    "rating": "B- (S&P Dec-26) / Missed 31-Dec-26 2L Coupon Watch",
     "tier": "Distressed",
     "benchmark_bond": "PDL 10.5%/11.5% 2L Notes Mar 2030 ($228M, XS2289895927)",
     "price": null,
@@ -16,7 +16,7 @@
     "model_file": "Petra_Diamonds_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-818d-bf78-cb31d040e202",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Petra_Diamonds_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-01",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from Petra Diamonds FY25/FY26 Reports, S&P SD Action (Jul-26) & Nov-26 LSE Suspension; quotes await [BBG]",
@@ -90,14 +90,14 @@
     "source": "$228m 2L notes extended to Mar-30 + ~$94m RCF/other debt implied by $322m consolidated net debt; senior interest deferred to Jan-27."
   },
   "credit_view": {
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-01",
     "verdict": {
-      "stance": "Speculative Recovery / Dec-26 Restructuring Closed, S&P Upgraded to 'B-' Stable",
+      "stance": "Distressed Watch / Missed 31-Dec-26 ~$12m 2L Coupon Post-Restructuring",
       "target_price": null,
       "current_price": null,
       "ytm": null,
       "spread_bp": null,
-      "summary": "Distressed diamond producer under acute liquidity and structural lab-grown price pressure (~$348m net debt, Finsch in business rescue). CEO Vivek Gadodia resigned effective late Nov-26 amid a sweeping strategic review weighing Cullinan asset sales; interim standstill and diamantaire advance payments bridge immediate operations."
+      "summary": "On 31-Dec-2026, Petra Diamonds announced via LSE inside-information release that subsidiary Petra Diamonds US$ Treasury Plc would not be in a position to make its scheduled ~US$12m (10.5%) coupon due 31-Dec-2026 under the Senior Secured Second-Lien Notes due 2030 (just weeks after closing its Dec-26 restructuring and S&P 'SD'->'B-' upgrade). Severe liquidity strain ($7m cash / $348m net debt at Q1-FY27) and depressed rough diamond pricing put renewed restructuring / grace-period execution in immediate focus."
     },
     "positives": [
       "2L notes ($228m) already extended from Mar-26 to Mar-30 with PIK/share-coupon flexibility.",
@@ -115,6 +115,7 @@
       "ownership_governance": "LSE listed (PDL, trading suspended Nov-26)."
     },
     "recent_drivers": [
+      "31-Dec-26 Coupon Non-Payment (LSE Inside Information): Announced Petra Diamonds US$ Treasury Plc cannot make the scheduled ~US$12m (10.5%) interest payment due 31-Dec-26 on the 2030 2L Notes; triggers immediate grace-period/standstill watch.",
       "Late-Dec-26 Post-SD Upgrade Baseline: S&P upgraded PDL back to B- Stable (from SD) in Dec-26 following 2030 2L restructuring implementation and deferred interest settlement mechanics ahead of Jan-27 coupon test.",
       "Dec-26: Closed comprehensive restructuring \u2014 extended RCF to Dec-2029, extended 2L Notes to Mar-2030, and completed \u00a318.8m rights issue.",
       "Dec-26: S&P upgraded Petra Diamonds from 'SD' (Selective Default) to 'B-' with Stable Outlook.",
@@ -124,6 +125,10 @@
       "Dec-26 strategic review continues under interim chair Lerato Molebatsi weighing asset disposals alongside reporting delays and 15-Jan-27 deferred interest milestone."
     ],
     "catalysts": [
+      {
+        "date": "2027-01-15",
+        "event": "Grace-period resolution / bondholder standstill update following missed 31-Dec-26 ~$12m 2L coupon."
+      },
       {
         "date": "2027-01-31",
         "event": "Jan-2027 Deferred 2L Coupon / Post-Restructuring Liquidity & Audit Restoration Check",
@@ -642,6 +647,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Lagging"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "B- (S&P Dec-26) / Missed 31-Dec-26 2L Coupon Watch",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "Lagging"
     }
   ],
   "recovery_analysis": {
@@ -654,6 +672,13 @@
     "thesis": "In Nov-26 Petra Diamonds' LSE shares were suspended after delaying FY26 audited accounts and its CEO resigned amid Finsch business rescue proceedings. Liquidity was temporarily patched by a $20m Cullinan diamond advance-payment offtake and a 12-month senior lender extension ahead of the Jan-27 deferred interest deadline. Structural recovery anchored by South Africa materials asset perimeter and PDL 10.5%/11.5% 2L Notes Mar 2030 ($228M, XS2289895927) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Missed 31-Dec-26 ~$12m 2L Senior Secured Coupon Notice",
+      "source": "Petra Diamonds LSE Inside Information RNS (31-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Disclosed inability to pay scheduled ~US$12m interest due 31-Dec-26 on 10.5% 2030 2L Notes shortly after Dec-26 restructuring close."
+    },
     {
       "date": "2026-12-20",
       "title": "Dec-26 Restructuring Closed (RCF Dec-29, 2L Mar-30, \u00a318.8m Rights) & S&P Upgrade 'SD'->'B-'",

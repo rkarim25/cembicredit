@@ -4,7 +4,7 @@ _Page created 20-Dec-26 from `database/issuers/artea_bankas.json`. Dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A3 Pos Deposit / Baa1 Pos Senior (Moody's).
 

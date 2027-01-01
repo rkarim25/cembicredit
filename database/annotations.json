@@ -584,6 +584,20 @@
     "source": "Alior Bank 3Q26 Presentation & LuxSE"
   },
   {
+    "issuer_id": "allied_gold",
+    "sector": "Materials",
+    "topic": "Kurmuk (Ethiopia) Commissioning & 9M26 Inflection ($480m Adj EBITDA, Net Cash)",
+    "source": "Allied Gold Corp. 3Q26 6-K & FY25 40-F (SEC EDGAR)",
+    "note": "9M26 rev $1,118.5m, Adj EBITDA $479.9m; $379.1m cash exceeded $107.3m 8.75% 2028 Convertible face (~$282m net cash). Kurmuk commissioned in Q3-26 targeting >600 koz/yr group output."
+  },
+  {
+    "issuer_id": "allied_gold",
+    "sector": "Materials",
+    "topic": "Sadiola (Mali) Fiscal Dispute & Streaming/Prepay Obligations",
+    "source": "Allied Gold 3Q26 SEC 6-K",
+    "note": "Sadiola operating under Mali 2023 code negotiations plus Kurmuk/Cote d'Ivoire Wheaton/Triple Flag streams and gold prepay obligations require transition monitoring."
+  },
+  {
     "issuer_id": "allwyn",
     "issuer_name": "Allwyn International a.s.",
     "sector": "Consumer & Gaming",
@@ -870,6 +884,13 @@
     "note": "AVIASG 9.75% 2029 notes trade at 87c (16.0% YTM / +1120bp spread). 104 call date arrives 22 October 2026. Gross debt €933M, net debt €807M (€765M at Aug-31 cash), net leverage 2.5x. Refinancing viable once ACMI cash burn stabilizes into 2027."
   },
   {
+    "issuer_id": "astarta",
+    "sector": "Consumer",
+    "topic": "Note 2b 31-Dec-26 Covenant Breach Disclosure & 9M26 EBITDA Compression",
+    "source": "Astarta Holding PLC 9M26 Interim FS & AR25 (WSE)",
+    "note": "9M26 rev EUR 307.9m, EBITDA EUR 39.9m (-61% YoY), net loss -EUR 28.8m, strict FCF +EUR 3.4m (vs -EUR 91.4m FY25); Note 2b explicitly flags expected 31-Dec-26 bank covenant breach requiring waiver."
+  },
+  {
     "issuer_id": "attijariwafa",
     "sector": "Banks",
     "topic": "S&P BB+ Upgrade & FY24 (MAD 11.7bn NPAT, 36.1% CIR)",
@@ -985,6 +1006,20 @@
     "topic": "9M26 $3.05bn EBITDA",
     "source": "Azule Energy Q3/9M 2026 Release",
     "note": "9M26 revenue $3.60bn (+32% YoY), EBITDA $3.05bn, PAT $391m at $89/bbl average realized oil; $850m 2031 & $650m 8.625% 2033 bonds."
+  },
+  {
+    "issuer_id": "b2gold",
+    "sector": "Materials",
+    "topic": "9M26 FCF Inflection & Post-Prepay Inflection (+$133m Strict FCF ex $470m Prepays)",
+    "source": "B2Gold Corp. 3Q26 6-K MDA & FS / FY25 40-F (SEC EDGAR)",
+    "note": "9M26 rev $2,784.5m, Calc EBITDA $1,593.9m, CFO $787.2m (weighted down by final $470m gold prepay deliveries); net debt $252.6m (0.14x); Goose mine ramp and Antelope/Gramalote upside."
+  },
+  {
+    "issuer_id": "b2gold",
+    "sector": "Materials",
+    "topic": "Mali Regime Tax Overhaul & $460m 2.75% 2030 Convertibles",
+    "source": "B2Gold FY25 40-F / 3Q26 SEC 6-K",
+    "note": "Fekola complex (~50%+ production) transitioned to 2023 Mali Mining Code (+$206m FY24 settlement + ~35% state/local share); $460m 2.75% Feb-30 Convertibles + $800m RCF ($400m drawn)."
   },
   {
     "issuer_id": "banca_transilvania",
@@ -1452,6 +1487,13 @@
     "topic": "AT1 Refinancing & Capital",
     "source": "CBD 9M26 DFM Filing",
     "note": "Jul-26 $600m 6.625% AT1 lifted Tier 1 to 14.39% and CAR to 15.53% (CET1 12.71%)."
+  },
+  {
+    "issuer_id": "cbk",
+    "sector": "Banks",
+    "topic": "Fortress Capitalization (17.7% CAR, 178.7% LCR) vs Deposit Outflows",
+    "source": "Commercial Bank of Kuwait 9M26 Reviewed FS & Fitch Dec-26",
+    "note": "9M26 assets KD 5,285.5m, CAR 17.7%, LCR 178.7%, NSFR 105.4%, Stage 3 NPL 1.50%; customer deposits -13.2% YTD replaced via KD 259m CDs & +KD 98m repos."
   },
   {
     "issuer_id": "cbq",
@@ -2366,6 +2408,13 @@
     "topic": "9M26 Op. Earnings +12% & 1.1x Leverage",
     "source": "Enerjisa FY25/9M26 KAP",
     "note": "FY25 RAB TRY 84bn (+42%), 13.49% reg WACC; 9M26 op. earnings TRY 62.1bn (+12%), UNI TRY 11.6bn (+58%), leverage 1.1x."
+  },
+  {
+    "issuer_id": "enlight",
+    "sector": "Utilities",
+    "topic": "9M26 Scale-Up ($468m Adj EBITDA) vs Heavy Construction Capex & Project Debt",
+    "source": "Enlight Renewable Energy 3Q26 Form 6-K & 20-F (SEC EDGAR)",
+    "note": "9M26 rev & tax benefits $640.7m, Adj EBITDA $468.0m, FY26 guidance lifted to $575m-$590m EBITDA; ~80% non-recourse project debt alongside $420m topco cash + $472m RCF."
   },
   {
     "issuer_id": "epif",
@@ -3421,6 +3470,20 @@
     "topic": "FY25 AAA/Aaa Benchmark Anchor: 64.0% S&P RAC & $15.8bn Treasury Liquidity",
     "source": "IsDB FY2025 OCR FS & Nov-2026 Investor Presentation",
     "note": "Assets $42.37bn, NI $874.3m, S&P RAC 64.0%, Equity/Assets 42.6%, Liquid Assets/Liabilities 65.2% ($15.8bn treasury pool)."
+  },
+  {
+    "issuer_id": "ithaca_energy",
+    "sector": "Energy",
+    "topic": "9M26 Results & Balance Sheet Strength (0.43x Net Leverage, +$804.5m Strict FCF)",
+    "source": "Ithaca Energy plc Q3/9M 2026 & FY2025 Releases (LSE)",
+    "note": "9M26 production 114.6 kboe/d, rev $2,551.1m, Adj EBITDAX $1,784.0m, CFO $1,551.5m, strict FCF +$804.5m; adj net debt cut to $988.5m (0.43x), liquidity $1.90bn; $750m 2029 & $686.3m 2031 Notes."
+  },
+  {
+    "issuer_id": "ithaca_energy",
+    "sector": "Energy",
+    "topic": "UK Windfall Tax (EPL) Sunset & 52.4% Delek Group Control",
+    "source": "Ithaca Energy FY25 AR & UK Autumn Budget 2026",
+    "note": "Effective tax rate pushed to 78% under UK EPL until Mar-30 sunset; RBL extended to Dec-32 provides $1.9bn liquidity cushion alongside Shell-JV Tornado acquisition ($195m)."
   },
   {
     "issuer_id": "ittihad",
@@ -4766,6 +4829,20 @@
     "note": "$650m 8.75% due May-2033 (XS2586007036, NC28) and $750m 7.30% due Jul-2035 (XS2988670878, NC30)."
   },
   {
+    "issuer_id": "pan_african",
+    "sector": "Materials",
+    "topic": "FY26 Record Results & Net Cash Flip (+$185.7m Net Cash, +$399m FCF)",
+    "source": "Pan African Resources FY2026 Audited AFS (YE 30-Jun-26)",
+    "note": "FY26 revenue jumped to $1,156.5m, Adj EBITDA $609.4m, strict pre-div FCF +$399.4m; swung from $147.6m net debt in FY25 to $185.7m net cash (-0.30x). MTR + Tennant Mines scaling FY27 output."
+  },
+  {
+    "issuer_id": "pan_african",
+    "sector": "Materials",
+    "topic": "Conservative ZAR DMTN Bond Stack ($51.5m PARS02/03 vs ZAR 3.4bn Liquidity)",
+    "source": "Pan African Resources FY26 Liquidity & Debt Notes",
+    "note": "Total debt only $68.1m vs $253.8m cash at Jun-26; ZAR 850m ($51.5m) senior unsecured DMTN Notes (PARS02 2027, PARS03 2029) backed by ZAR 3.4bn RCF headroom."
+  },
+  {
     "issuer_id": "pearl",
     "sector": "Energy",
     "topic": "Nov-26 $500m 10.375% Nov-31 Refinancing Bond",
@@ -5101,6 +5178,13 @@
   {
     "issuer_id": "rajhi",
     "sector": "Banks",
+    "topic": "01-Jan-27 Primary Filings Overhaul (FY24A-FY25A-9M26 Full Bank Model & Sukuk Stack)",
+    "source": "Al Rajhi FY24-25 FS & 3Q26 Release/Pres (Tadawul / IR)",
+    "note": "SAR 1,075.6bn assets, NII SAR 25,325m (+16.7% YoY 9M26), OpInc SAR 32,528m, NP SAR 20,870m, CAR 23.64% (Q3 $600m T2 social sukuk), CET1 16.8%, NPL 0.76%, CIR 22.16%."
+  },
+  {
+    "issuer_id": "rajhi",
+    "sector": "Banks",
     "topic": "9M26 Results: 23.6% CAR & +16.7% Financing Income",
     "source": "Al Rajhi Tadawul Filings (Nov-26)",
     "note": "9M26 assets SAR 1.08tn, NFI SAR 25.33bn (+16.7%), NPAT SAR 20.87bn (+13.3%), Tier 1 21.5%, CAR 23.6%, NPL 0.76%."
@@ -5315,6 +5399,13 @@
     "metric": "Consolidated IFRS Leverage & Dim Sum Issuance",
     "value": "FY25 Rev KZT 18.77trn, EBITDA KZT 5.62trn, Cash KZT 3.60trn, Net Debt KZT 8.08trn (1.44x); Oct-26 RMB 3bn Dim Sum",
     "source": "Samruk-Kazyna FY25 Annual Report & HKEX/AIX"
+  },
+  {
+    "issuer_id": "sanlam",
+    "sector": "Financials",
+    "topic": "Strong Solvency (177%) & Core Cash Earnings (R128.7bn FY25 IFRS 17 Rev)",
+    "source": "Sanlam Limited PwC/KPMG FY25 AFS & 1H26 Results (JSE)",
+    "note": "FY25 Net Operating Result R22.7bn, 1H26 Core Earnings R7.4bn, Group Solvency 177%, Discretionary Capital R2.3bn; gross term finance <0.9x annual net op result."
   },
   {
     "issuer_id": "santander_pl",
@@ -6596,6 +6687,13 @@
     "date": "2026-12-25",
     "source": "Valterra H1-26 Interim Booklet (27-Jul-26)",
     "note": "H1-26 rev R81,811m (+93% YoY), Adj. EBITDA R33,391m (+404%), OCF R32,707m, FCF R25,500m, Net Cash R23,700m vs R2.0bn DMTN FRNs & R54.8bn total liquidity."
+  },
+  {
+    "issuer_id": "veon",
+    "sector": "Technology",
+    "topic": "$1.4bn 2031/2033 Refinancing & 1.05x Ex-Lease Net Leverage",
+    "source": "VEON Ltd. 3Q26 Form 6-K & 20-F (SEC EDGAR)",
+    "note": "3Q26/9M26 rev $3,779m, Calc EBITDA $1,642m, FCF +$561m; retired $886m 2027 notes and prepaid $210m term loan via $1.4bn 6.95%/7.45% 2031-33 notes, leaving $755m HoldCo cash."
   },
   {
     "issuer_id": "vestel",

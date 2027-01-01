@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "id": "allied_gold",
+    "name": "Allied Gold Corporation",
+    "ticker": "AAUC",
+    "country": "Côte d'Ivoire",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
+    "tier": "HY",
+    "benchmark_bond": "Allied Gold 8.75% Unsecured Convertible Debentures due Sep 2028 ($107.3m face / $153.2m FV)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Allied_Gold_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Allied_Gold_Credit_Model.xlsx",
+    "last_updated": "2027-01-01",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 01-Jan-27 from SEC Form 40-F FY2025 (2024A/2025A Audited IFRS, USD m) & Form 6-K 3Q/9M 2026 Interim FS (30-Sep-26); quotes await [BBG].",
+    "fcf_2024a": -82.6,
+    "fcf_2025a": 81.9,
+    "net_leverage_2024a": -0.69,
+    "net_leverage_2025a": -0.59,
+    "notion_id": "4481d0ad-68c6-818d-881b-ff3271daadaa"
+  },
+  "fcf_accounting_rule": "In Allied Gold's IFRS Statement of Cash Flows, CFO ($110.8m FY24, $514.0m FY25, $2.2m 9M26) is stated after income taxes paid ($180.3m 9M26) and working capital / stockpile builds ($228.8m 9M26 ahead of Kurmuk startup), with borrowing costs largely capitalized to Kurmuk ($4.7m 9M26 in investing). Strict FCF = CFO minus Investing Cash Capex ($193.4m FY24, $432.1m FY25, $363.8m 9M26): -$82.6m (FY24), +$81.9m (FY25), -$361.6m (9M26 peak Kurmuk build).",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Allied Gold Corp. SEC Form 40-F FY2025 MD&A (2024 Audited Comparative IFRS, USD m)",
+      "revenue": 730.4,
+      "ebit": 13.9,
+      "da": 47.6,
+      "calculated_ebitda": 186.2,
+      "reported_ebitda": 186.2,
+      "ebitda": 186.2,
+      "ebitda_margin_pct": 25.5,
+      "net_profit": -119.6,
+      "cfo": 110.8,
+      "ocf": 110.8,
+      "capex": 193.4,
+      "fcf": -82.6,
+      "cash": 225.0,
+      "gross_debt": 96.4,
+      "net_debt": -128.6,
+      "net_leverage": -0.69,
+      "total_assets": 1319.9,
+      "equity": 416.3,
+      "observations": {
+        "notes": "FY24 rev $730.4m, EBIT $13.9m, D&A $47.6m, Adj EBITDA $186.2m (reported -$61.5m post one-off Mali settlement), CFO $110.8m - $193.4m investing capex = -$82.6m FCF. YE24 cash $225.0m vs $96.4m convertible borrowings."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Allied Gold Corp. SEC Form 40-F FY2025 & 9M26 BS Comparative (USD m)",
+      "revenue": 1331.8,
+      "ebit": 263.9,
+      "da": 71.7,
+      "calculated_ebitda": 335.6,
+      "reported_ebitda": 523.8,
+      "ebitda": 523.8,
+      "ebitda_margin_pct": 39.3,
+      "net_profit": 3.3,
+      "cfo": 514.0,
+      "ocf": 514.0,
+      "capex": 432.1,
+      "fcf": 81.9,
+      "cash": 479.8,
+      "gross_debt": 169.8,
+      "net_debt": -310.0,
+      "net_leverage": -0.59,
+      "total_assets": 2123.7,
+      "equity": 504.7,
+      "observations": {
+        "notes": "FY25 rev $1,331.8m (+82.3% YoY), EBIT $263.9m, D&A $71.7m -> Calc EBITDA $335.6m / Adj EBITDA $523.8m (ex-derivative/contingent MTM), CFO $514.0m - $432.1m investing capex = +$81.9m FCF. Cash $479.8m vs $154.3m FV convertibles + $15.5m leases (ex-$396.8m Wheaton stream deferred revenue)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Allied Gold Corp. SEC Form 6-K 3Q/9M 2026 Interim FS & MD&A (30-Sep-26, USD m)",
+      "revenue": 1118.5,
+      "ebit": 302.9,
+      "da": 60.8,
+      "calculated_ebitda": 363.7,
+      "reported_ebitda": 479.9,
+      "ebitda": 479.9,
+      "ebitda_margin_pct": 42.9,
+      "net_profit": 35.5,
+      "cfo": 2.2,
+      "ocf": 2.2,
+      "capex": 363.8,
+      "tax_expense": 180.3,
+      "fcf": -361.6,
+      "cash": 379.1,
+      "gross_debt": 181.6,
+      "net_debt": -197.5,
+      "total_assets": 2551.9,
+      "equity": 954.7,
+      "observations": {
+        "notes": "9M26 rev $1,118.5m (+23.7% YoY, 284.6 koz), EBIT $302.9m, D&A $60.8m -> Calc EBITDA $363.7m / Adj EBITDA $479.9m (42.9%), NPAT $35.5m. Pre-tax/WC OCF $411.3m reduced by $180.3m cash tax paid & $228.8m WC/stockpile build to $2.2m CFO; less $363.8m Kurmuk/mine capex = -$361.6m FCF (funded via $298.9m equity raise). Cash $379.1m vs $153.2m FV convertibles ($107.3m face) + $28.4m leases; Kurmuk commissioned Q3-26."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Allied Gold 8.75% Unsecured Convertible Debentures due Sep 2028",
+      "instrument_type": "Convertible Senior Unsecured Debentures",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 107.3,
+      "coupon": "8.750% Fixed (Semi-annual)",
+      "maturity": "2028-09-30",
+      "seniority": "Senior Unsecured",
+      "governing_law": "Canadian / Ontario",
+      "notes": "$107.28m face ($153.2m IFRS fair value at 30-Sep-26 Note 17); convertible at $17.37/share; soft-call forced conversion trigger after Aug-26 at >115% ($19.98)."
+    },
+    {
+      "tranche_name": "$50m Syndicated Revolving Credit Facility (Undrawn)",
+      "instrument_type": "Senior Secured Revolving Credit Facility",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 0.0,
+      "coupon": "SOFR + 350-450 bps",
+      "maturity": "2027-12-18",
+      "seniority": "Senior Secured",
+      "governing_law": "Canadian / Ontario",
+      "notes": "$40m committed + $10m accordion executed Dec-24; completely undrawn at 30-Sep-26 alongside $379.1m unrestricted cash."
+    },
+    {
+      "tranche_name": "Wheaton Precious Metals Stream & Gold Prepay Deferred Revenue",
+      "instrument_type": "Precious Metals Stream & Prepay Obligation",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 417.2,
+      "coupon": "In-kind Gold Delivery Obligations",
+      "maturity": "2026-2035",
+      "seniority": "Asset-Linked Stream / Prepay ($175.3m Current)",
+      "governing_law": "English / Canadian",
+      "notes": "Deferred revenue $417.2m at 30-Sep-26 ($175.3m current prepay delivery + $242.0m non-current stream) supporting Kurmuk construction."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 2.0,
+    "2027": 6.6,
+    "2028": 114.0,
+    "2029": 7.0,
+    "2030_plus": 8.0,
+    "total_outstanding_usd_m": 135.7,
+    "source": "9M26 Note 17/18 principal ($107.3m 2028 Convertibles + $28.4m leases; $0 RCF drawn; excludes $417.2m deferred stream revenue)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "Ontario CBCA / Multi-Jurisdictional (CDI, Mali, Ethiopia)",
+    "thesis": "Net cash $197.5m ex-stream ($379.1m cash vs $107.3m face convertibles + $28.4m leases) post-$298.9m equity raise; gold collars expire Dec-26 and Kurmuk (Ethiopia) entered production in Q3-26."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Full compliance on $50m RCF (undrawn; $379.1m cash vs $107.3m face convertibles).",
+    "restricted_payments_covenant": "Advancing 2027 base dividend & up to 10% NCIB once Kurmuk ramps and collars roll off.",
+    "change_of_control_put": "100%+ conversion/put protection on 8.75% 2028 Convertibles (Zijin Gold deal terminated Jul-26).",
+    "negative_pledge": "Convertibles unsecured; stream/prepay obligations ring-fenced to Kurmuk/Côte d'Ivoire deliveries."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$50m Corporate Revolving Credit Facility & Unrestricted Cash",
+    "total_committed_capacity_usd_m": 50.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 50.0,
+    "drawn_margin": "SOFR + 350-450 bps",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2027-12-18",
+    "syndicate_banks": "International Mining Lenders",
+    "rcf_financial_covenants": "$379.1m cash + $50m undrawn RCF = $429.1m liquidity at 30-Sep-26; gold collars ($371/oz drag in Q3) expire Dec-26.",
+    "data_quality": "Filings-Backed (SEC Form 6-K Note 17 & Form 40-F)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "2026 Production & Kurmuk Commissioning / Collar Expiry",
+      "management_target": "375-400 koz core mines + 25-35 koz Kurmuk ramp in Q4-26; collars expire Dec-26; 2027 FCF inflection",
+      "current_runrate": "9M26 284.6 koz (+9% YoY), AISC $2,277/oz, $479.9m Adj. EBITDA; Kurmuk ore introduced Q3-26",
+      "tracking_status": "On Track (Kurmuk Now Producing)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-31",
+    "period_reporting": "FY 2026 Audited Consolidated FS (SEC Form 40-F)",
+    "confirmation_status": "Estimated (Annual Late-March Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-01",
+    "verdict": {
+      "stance": "Constructive / Net-Cash West & East African Gold Producer Entering Kurmuk Harvest",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Allied Gold closed 9M26 with $379.1m cash vs $107.3m face 8.75% 2028 convertibles ($197.5m net cash ex-stream) after raising $298.9m equity to complete its flagship Kurmuk mine in Ethiopia (now commissioning). With Kurmuk capex rolling off, $371/oz gold collar hedges expiring Dec-26, and Sadiola/CDI scaling, 2027 marks a major FCF inflection, though Mali/Ethiopia sovereign and stream-delivery risks remain."
+    },
+    "positives": [
+      "Net cash position ($379.1m cash vs $107.3m face convertibles + $28.4m leases) reinforced by $298.9m 9M26 equity raise.",
+      "Kurmuk (Ethiopia, lowest-cost mine) entered production in Q3-26 as heavy construction capex ($363.8m 9M26) winds down.",
+      "Gold collar hedges (-$371/oz Q3 / -$480/oz 9M26 revenue drag) expired Dec-26, unlocking full spot upside in 2027."
+    ],
+    "negatives": [
+      "Heavy $417.2m deferred stream/prepay liability ($175.3m current) creates non-cash revenue & physical gold delivery commitments.",
+      "9M26 CFO fell to $2.2m due to $180.3m cash taxes paid and $228.8m VAT/stockpile working capital build.",
+      "Jurisdictional exposure to Mali (Sadiola), Côte d'Ivoire (Bonikro/Agbaou), and Ethiopia (Kurmuk), plus terminated Zijin M&A (Jul-26)."
+    ],
+    "background": {
+      "business_overview": "African senior gold producer operating Sadiola (Mali), Côte d'Ivoire Complex (Bonikro/Agbaou), and Kurmuk (Ethiopia).",
+      "asset_perimeter": "$2.55bn total assets ($1.61bn PP&E/mining properties, $954.7m equity) at 30-Sep-26.",
+      "ownership_governance": "NYSE/TSX-listed (AAUC); led by former Yamana Gold management team (Peter Marrone)."
+    },
+    "recent_drivers": [
+      "9M26 revenue +23.7% YoY to $1,118.5m, Adj. EBITDA +52.2% YoY to $479.9m; Kurmuk commissioned and $298.9m equity raised.",
+      "Terminated Zijin Gold transaction in Jul-26; announced 2027 base dividend and 10% NCIB framework as FCF inflects."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-01-15",
+        "event": "Q4-26 production release confirming Kurmuk initial ramp & post-collar 2027 guidance."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 audited Form 40-F & 2027 Kurmuk FCF / NCIB execution update."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How fast will the $175.3m current deferred prepay liability amortize in 2027, and what net FCF remains after stream deliveries?",
+        "relevance": "Distinguishes headline EBITDA from unrestricted cash flow."
+      },
+      {
+        "question": "Will the company exercise its soft-call forced conversion on the $107.3m 8.75% 2028 convertibles above $19.98?",
+        "relevance": "Determines potential early debt extinguishment."
+      },
+      {
+        "question": "What working capital release is expected in 2027 from Kurmuk ore stockpiles and Mali/CDI VAT recoveries?",
+        "relevance": "Key bridge from 9M26 $2.2m CFO back to normalized cash conversion."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Initiated Coverage from SEC Form 40-F FY25 & Form 6-K 9M26",
+      "source": "Allied Gold Corp. SEC Form 40-F FY25 & Form 6-K 30-Sep-26",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated corporate model covering 2024A-9M26 ($1,118.5m 9M26 rev, $479.9m Adj. EBITDA, $379.1m cash vs $107.3m face convertibles) and mapped Kurmuk ramp + Wheaton stream obligations."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.69,
+      "ebitda": 186.2,
+      "fcf": -82.6,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "allied_gold",
+      "sector": "Materials",
+      "topic": "Kurmuk (Ethiopia) Commissioning & 9M26 Inflection ($480m Adj EBITDA, Net Cash)",
+      "source": "Allied Gold Corp. 3Q26 6-K & FY25 40-F (SEC EDGAR)",
+      "note": "9M26 rev $1,118.5m, Adj EBITDA $479.9m; $379.1m cash exceeded $107.3m 8.75% 2028 Convertible face (~$282m net cash). Kurmuk commissioned in Q3-26 targeting >600 koz/yr group output."
+    },
+    {
+      "issuer_id": "allied_gold",
+      "sector": "Materials",
+      "topic": "Sadiola (Mali) Fiscal Dispute & Streaming/Prepay Obligations",
+      "source": "Allied Gold 3Q26 SEC 6-K",
+      "note": "Sadiola operating under Mali 2023 code negotiations plus Kurmuk/Cote d'Ivoire Wheaton/Triple Flag streams and gold prepay obligations require transition monitoring."
+    }
+  ]
+}

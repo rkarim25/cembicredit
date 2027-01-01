@@ -162,15 +162,6 @@
     "path": "reports/metinvest.md"
   },
   {
-    "topic": "Ukraine sovereign credit",
-    "slug": "ukraine-sovereign-credit",
-    "updated": "23-Dec-26",
-    "status": "Draft",
-    "open_items": 10,
-    "run": "2026-12-23_0800_ukraine-sovereign-credit",
-    "path": "reports/ukraine-sovereign-credit.md"
-  },
-  {
     "topic": "Akbank",
     "slug": "akbank",
     "updated": "09-Oct-26",
@@ -574,5 +565,14 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
+  },
+  {
+    "topic": "Ukraine sovereign credit",
+    "slug": "ukraine-sovereign-credit",
+    "updated": "01-Jan-27",
+    "status": "Draft",
+    "open_items": 9,
+    "run": "2027-01-01_0501_ukraine-sovereign-credit",
+    "path": "reports/ukraine-sovereign-credit.md"
   }
 ]

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:34:36Z",
-  "verified_count": 391,
+  "generated_at": "2027-01-01T05:16:27Z",
+  "verified_count": 395,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -419,6 +419,18 @@
       ],
       "audit_passed": true
     },
+    "allied_gold": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Allied_Gold_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "allwyn": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -694,6 +706,18 @@
       "periods": [
         "2024A",
         "2025A"
+      ],
+      "audit_passed": true
+    },
+    "b2gold": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "B2Gold_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -2502,6 +2526,17 @@
       ],
       "audit_passed": true
     },
+    "ithaca_energy": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Ithaca_Energy_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "ittihad": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3456,6 +3491,17 @@
       ],
       "audit_passed": true
     },
+    "pan_african": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Pan_African_Resources_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2025A",
+        "2026A"
+      ],
+      "audit_passed": true
+    },
     "pearl": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -3701,6 +3747,7 @@
       "model_file": "Al_Rajhi_Bank_Credit_Model.xlsx",
       "currency": "SAR",
       "periods": [
+        "2024A",
         "2025A",
         "9M26"
       ],

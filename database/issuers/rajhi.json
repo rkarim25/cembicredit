@@ -7,50 +7,86 @@
     "region": "Middle East",
     "sector": "Banks",
     "type": "bank",
-    "rating": "A1 / A-",
+    "rating": "Aa3 (Moody's) / A (S&P) / A (Fitch)",
     "tier": "IG",
-    "benchmark_bond": "RAJHI 4.865% May 2030 Sukuk (XS3038530229)",
+    "benchmark_bond": "Al Rajhi Sukuk 5.047% Mar-29 / 4.865% May-30 Sr & 5.651% Mar-36 T2 / 6.375% AT1 Perp",
     "price": 100.8,
     "ytm": 4.75,
     "spread_bp": 55,
     "model_file": "Al_Rajhi_Bank_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681638bc7f769eb59d81d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Al_Rajhi_Bank_Credit_Model.xlsx",
-    "last_updated": "2026-12-12",
+    "last_updated": "2027-01-01",
     "model_type": "bank",
-    "provenance": "financials rebuilt 25-Nov-26 from Al Rajhi Bank FY2025 Audited & 9M 2026 Interim Financial Statements (Tadawul / IR, Nov-26)",
+    "provenance": "Rebuilt 01-Jan-27 from Al Rajhi Bank FY2024 Audited IFRS FS (KPMG), FY2025 4Q25 Release/FactSheet & 9M26 3Q26 Release/Presentation (SAR m)",
     "financials_currency": "SAR"
   },
   "financials_multi_year": [
     {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "SAR",
+      "source": "Al Rajhi Bank FY2024 Audited IFRS Consolidated FS (KPMG, SAR m) & 4Q25 Release Comparative",
+      "assets": 972444.0,
+      "loans": 693410.0,
+      "deposits": 654989.0,
+      "equity": 123139.0,
+      "nii": 24843.0,
+      "operating_income": 32055.0,
+      "net_profit": 19722.0,
+      "cet1_pct": 16.0,
+      "car_pct": 20.21,
+      "npl_pct": 0.76,
+      "cir_pct": 24.87,
+      "observations": {
+        "notes": "FY24 assets SAR 972.4bn, net financing SAR 693.4bn, customer deposits SAR 655.0bn, total equity SAR 123.1bn; net financing & investment income SAR 24,843m, total operating income SAR 32,055m, net income after Zakat SAR 19,722m. CET1 16.0%, Tier 1 19.29%, Total CAR 20.21%, LCR 120.09%, NPL 0.76% (159.4% coverage)."
+      },
+      "total_operating_income": 32055.0,
+      "tier1_pct": 19.29
+    },
+    {
       "period": "2025A",
       "is_audited": true,
       "currency": "SAR",
-      "source": "Al Rajhi Bank FY2025 Audited Consolidated Financial Statements (Tadawul / IR), read 25-Nov-26",
-      "assets": 1040000.0,
+      "source": "Al Rajhi Bank FY2025 4Q25 Earnings Release, Fact Sheet & 3Q26 Presentation Comparative (SAR m)",
+      "assets": 1043268.0,
+      "loans": 752760.0,
+      "deposits": 667288.0,
+      "equity": 142912.0,
+      "nii": 29846.0,
+      "operating_income": 39094.0,
+      "net_profit": 24792.0,
+      "cet1_pct": 16.6,
+      "car_pct": 21.85,
+      "npl_pct": 0.75,
+      "cir_pct": 23.35,
       "observations": {
-        "notes": "FY25 total assets reached SAR 1.04tn."
+        "notes": "FY25 assets crossed SAR 1.043tn (+7.3% YoY), net financing SAR 752.8bn (+8.6%), deposits SAR 667.3bn (64.8% CASA), equity SAR 142.9bn; NII SAR 29,846m (+20.1%), op income SAR 39,094m (+22.0%), record net profit after Zakat SAR 24,792m (+25.7%). CET1 16.6%, Tier 1 20.49%, CAR 21.85%, LCR 168.74%, LDR 82.81%, NPL 0.75% (152.5% coverage), ROE 23.36%."
       },
-      "net_profit": 24790.0,
-      "deposits": 667280.0,
-      "loans": 752759.9
+      "total_operating_income": 39094.0,
+      "tier1_pct": 20.49
     },
     {
       "period": "9M26",
       "is_audited": false,
       "currency": "SAR",
-      "source": "Al Rajhi Bank 9M 2026 Unaudited Financial Results (Tadawul / IR, Nov-26), read 25-Nov-26",
-      "assets": 1076000.0,
-      "nii": 25330.0,
+      "source": "Al Rajhi Bank 3Q 2026 Earnings Release, Fact Sheet & Investor Presentation (30-Sep-26, SAR m)",
+      "assets": 1075636.0,
+      "loans": 774859.0,
+      "deposits": 700277.0,
+      "equity": 154669.0,
+      "nii": 25325.0,
+      "operating_income": 32528.0,
       "net_profit": 20870.0,
-      "tier1_pct": 21.5,
-      "car_pct": 23.6,
+      "cet1_pct": 16.8,
+      "car_pct": 23.64,
       "npl_pct": 0.76,
+      "cir_pct": 22.16,
       "observations": {
-        "notes": "9M26 assets SAR 1,076bn (+1.8% YoY), net financing & investment income SAR 25.33bn (+16.7% YoY), NPAT SAR 20.87bn (+13.3% YoY), Tier 1 21.5%, CAR 23.6%, NPL 0.76% (152% coverage)."
+        "notes": "9M26 assets SAR 1,075.6bn (+1.8% YoY), net financing SAR 774.9bn (+2.5% YoY; corp +9.3%, SME +32.2%), deposits SAR 700.3bn (61% CASA), debt securities & term financing SAR 63.0bn (-21% YTD), equity SAR 154.7bn (incl. SAR 31.7bn+ equity AT1 sukuk); NII SAR 25,325m (+16.7%), op income SAR 32,528m (+13.4%), net profit SAR 20,870m (+13.3%). CET1 16.8%, Tier 1 21.53%, CAR 23.64%, LCR 165.76%, LDR 83.60%, CoR 0.41%, NPL 0.76% (152.1% coverage). Issued $600m T2 social sukuk in Q3-26."
       },
-      "loans": 774860.0,
-      "deposits": 700280.0
+      "total_operating_income": 32528.0,
+      "tier1_pct": 21.53
     }
   ],
   "supplementary_data": {
@@ -63,13 +99,13 @@
     "debt_maturities_quality": "legacy_unverified_needs_prospectus"
   },
   "debt_maturities": {
-    "2025": 2256.0,
-    "2026": 3760.0,
-    "2027": 5264.0,
-    "2028": 3384.0,
-    "2029": 2256.0,
-    "2030_plus": 1880.0,
-    "total_outstanding_usd_m": 18800.0
+    "2026": 1500.0,
+    "2027": 3000.0,
+    "2028": 3500.0,
+    "2029": 3500.0,
+    "2030_plus": 5300.0,
+    "total_outstanding_usd_m": 16800.0,
+    "source": "3Q26 Debt Securities & Term Financing SAR 63,004m (~$16.8bn at 3.75 SAR/USD), excluding SAR 31.7bn perpetual equity AT1 sukuk."
   },
   "recovery_analysis": {
     "distressed_floor_px": 82.0,
@@ -81,6 +117,13 @@
     "thesis": "World's largest Islamic retail bank; sub-1% cost of funds; 68% salary-assigned retail mortgages; ROE >20%."
   },
   "annotations": [
+    {
+      "issuer_id": "rajhi",
+      "sector": "Banks",
+      "topic": "01-Jan-27 Primary Filings Overhaul (FY24A-FY25A-9M26 Full Bank Model & Sukuk Stack)",
+      "source": "Al Rajhi FY24-25 FS & 3Q26 Release/Pres (Tadawul / IR)",
+      "note": "SAR 1,075.6bn assets, NII SAR 25,325m (+16.7% YoY 9M26), OpInc SAR 32,528m, NP SAR 20,870m, CAR 23.64% (Q3 $600m T2 social sukuk), CET1 16.8%, NPL 0.76%, CIR 22.16%."
+    },
     {
       "issuer_id": "rajhi",
       "sector": "Banks",
@@ -160,145 +203,72 @@
   },
   "capital_structure_tranches": [
     {
-      "instrument": "Al Rajhi Sukuk Ltd 4.865% Senior Sukuk due May 2030",
-      "tranche_name": "Al Rajhi Sukuk Ltd 4.865% Senior Sukuk due May 2030",
-      "instrument_type": "Senior Unsecured Sukuk",
+      "tranche_name": "Al Rajhi Sukuk Limited USD Senior Unsecured Sukuk Stack (2028-2030)",
+      "instrument_type": "Senior Unsecured USD Sukuk (RegS)",
       "currency": "USD",
-      "amount_issued_usd_m": 1000.0,
-      "outstanding_usd_m": 1000.0,
-      "amount_outstanding_usd_m": 1000.0,
-      "amount_usd_m": 1000.0,
-      "coupon": "4.865%",
-      "maturity": "2030-05-19",
-      "maturity_date": "2030-05-19",
+      "amount_outstanding_usd_m": 3400.0,
+      "coupon": "4.750% (Apr-28) / 5.047% (Mar-29) / 4.865% (May-30)",
+      "maturity": "2028-04-05 to 2030-05-19",
       "seniority": "Senior Unsecured",
       "governing_law": "English",
-      "isin": "XS3038530229"
+      "isin": "XS2607535684 / XS2761205900 / XS3038530229",
+      "notes": "Includes sustainable senior unsecured sukuks and private placements under Debt Securities Issued (SAR 49.0bn at 1H26, SAR 63.0bn total debt & term financing at 3Q26)."
     },
     {
-      "instrument": "Al Rajhi Sukuk 5.651% Subordinated Sustainability due 2036 (NC31)",
-      "tranche_name": "Al Rajhi Sukuk 5.651% Subordinated Sustainability due 2036 (NC31)",
+      "tranche_name": "Al Rajhi Tier 2 Subordinated Sukuk (incl. 5.651% Mar-36 & Q3-26 $600m Social T2)",
       "instrument_type": "Subordinated Tier 2 Sukuk",
       "currency": "USD",
-      "amount_issued_usd_m": 1000.0,
-      "outstanding_usd_m": 1000.0,
-      "amount_outstanding_usd_m": 1000.0,
-      "amount_usd_m": 1000.0,
-      "coupon": "5.651%",
-      "maturity": "2036-06-01",
-      "maturity_date": "2036-06-01",
+      "amount_outstanding_usd_m": 1350.0,
+      "coupon": "5.651% Fixed (Reset Sep-30) / Q3-26 Social T2",
+      "maturity": "2036-03-16",
       "seniority": "Subordinated Tier 2",
       "governing_law": "English",
-      "isin": "XS3124428254"
+      "isin": "XS3124428254",
+      "notes": "Q3-26 saw successful issuance of $600m USD Tier 2 social sukuk lifting Total CAR to 23.64%."
+    },
+    {
+      "tranche_name": "Syndicated Term Financing & Equity AT1 Perpetual Sukuk (incl. 6.375% XS2819196879)",
+      "instrument_type": "Term Financing & Equity-Accounted AT1 Mudaraba Sukuk",
+      "currency": "USD/SAR",
+      "amount_outstanding_usd_m": 15360.0,
+      "coupon": "Floating SOFR+margin (Term) / 6.375% Fixed-to-Reset (AT1 Call May-29)",
+      "maturity": "2026-2030 / Perpetual",
+      "seniority": "Senior Syndicated (SAR 25.9bn) / Deeply Subordinated AT1 (SAR 31.7bn)",
+      "governing_law": "English / Saudi Arabia",
+      "isin": "XS2819196879",
+      "notes": "1H26 Note 11(c) term financing SAR 25,863m (maturing up to 2030) and Note 12 equity AT1 sukuk SAR 31,744m (incl. Jan-Mar 2026 issuances)."
     }
   ],
   "rcf_facility_liquidity": {
-    "facility_name": "Committed Syndicated Interbank Liquidity Facility",
-    "total_committed_capacity_usd_m": 1200.0,
-    "drawn_amount_usd_m": 250.0,
-    "undrawn_available_usd_m": 950.0,
-    "drawn_margin": "SOFR + 110 bps",
-    "undrawn_commitment_fee": "38.5 bps",
-    "maturity": "2027-09-30 (with 1-year extension option)",
-    "syndicate_banks": "Consortium of 14 international correspondent banks",
-    "rcf_financial_covenants": "Minimum CET1 of 10.5%, Minimum LCR of 115%",
-    "data_quality": "legacy_template_unverified"
+    "facility_name": "SAMA Liquidity Facilities, Securitisation Conduit & Multi-Currency Sukuk Programmes",
+    "total_committed_capacity_usd_m": 25000.0,
+    "drawn_amount_usd_m": 16800.0,
+    "undrawn_available_usd_m": 8200.0,
+    "drawn_margin": "4.75%-5.65% Fixed Sukuk / SOFR Term",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2026-2036",
+    "syndicate_banks": "Global Sukuk Syndicate / SAMA",
+    "rcf_financial_covenants": "9M26 SAR 50.7bn cash & SAMA balances + SAR 32.4bn interbank + SAR 179.0bn net investments (mostly Saudi gov sukuk); SAR 14.8bn loans securitized in 9M26.",
+    "data_quality": "Filings-Backed (Al Rajhi Bank FY24-25 & 3Q26 Releases/FS)"
   },
   "covenant_analysis": {
-    "capital_adequacy_covenant": {
-      "covenant_type": "Regulatory Minimum CAR Ratio",
-      "covenant_threshold": "12.0% (Pillar 1 + Pillar 2 + Conservation Buffer)",
-      "actual_current": "20.5%",
-      "headroom": "+8.5% (+850 bps excess capital)",
-      "status": "Compliant - Strong Buffer"
-    },
-    "cet1_ratio_covenant": {
-      "covenant_type": "Minimum Common Equity Tier 1 Ratio",
-      "covenant_threshold": "8.5% Regulatory Minimum",
-      "actual_current": "16.8%",
-      "headroom": "+8.3% (+830 bps buffer)",
-      "status": "Compliant - Robust Headroom"
-    },
-    "liquidity_coverage_covenant": {
-      "covenant_type": "Minimum Liquidity Coverage Ratio (LCR)",
-      "covenant_threshold": "100.0% Statutory Minimum",
-      "actual_current": "178.5%",
-      "headroom": "+78.5% excess high-quality liquid assets (HQLA)",
-      "status": "Compliant"
-    },
-    "large_exposure_limit": {
-      "covenant_type": "Single Counterparty Group Exposure",
-      "covenant_threshold": "Max 25.0% of Total Regulatory Capital",
-      "actual_current": "14.2% top group exposure",
-      "headroom": "10.8% headroom below regulatory cap",
-      "status": "Compliant"
-    },
-    "cross_default_threshold": "$40.0M threshold triggering cross-default under Senior Eurobond terms."
+    "capital_adequacy_covenant": "SAMA Basel III minima easily exceeded: 9M26 CET1 16.8%, Tier 1 21.53%, Total CAR 23.64% vs ~13% regulatory D-SIB floor.",
+    "liquidity_covenant": "9M26 LCR 165.76% (above 100% minimum), LDR 83.60%, Basel III leverage ratio 13.0%.",
+    "asset_quality": "Stage 3 NPL ratio 0.76% (Retail 0.35%, Non-Retail 1.44%) with 152.1% NPL coverage and 0.41% 9M26 Cost of Risk.",
+    "negative_pledge": "Senior sukuk rank pari passu with senior unsecured obligations; Tier 2 and AT1 equity sukuk carry standard PONV loss-absorption."
   },
   "management_guidance_tracker": [
     {
-      "guidance_metric": "2025E Gross Loan Book Growth",
-      "management_target": "+12.0% - 15.0% YoY organic lending expansion",
-      "current_runrate": "+13.8% YoY annualized loan disbursement",
-      "tracking_status": "On Track",
-      "variance_analysis": "Corporate trade finance and residential mortgage origination performing strongly.",
-      "last_guided_source": "Al Rajhi Bank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "On your last call, management guided full-year revenue of +12.0% - 15.0% YoY organic lending expansion. With current run-rate at +13.8% YoY annualized loan disbursement, do you officially reaffirm this target for the full year, or are you seeing customer volume or pricing pressure?",
-      "relevance_to_credit": "Verifies top-line operating scale and confirms whether unit pricing is holding up against local currency inflation and input cost escalation."
-    },
-    {
-      "guidance_metric": "Net Interest Margin (NIM)",
-      "management_target": "3.90% - 4.15%",
-      "current_runrate": "4.02%",
-      "tracking_status": "On Track",
-      "variance_analysis": "Asset yield repricing outpacing deposit cost inflation; sticky CASA base.",
-      "last_guided_source": "Al Rajhi Bank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management committed to an EBITDA target of 3.90% - 4.15%. Given recent cost inflation and supply chain dynamics, what is your latest margin visibility, and does this target rely on any one-off adjustments or asset revaluations?",
-      "relevance_to_credit": "EBITDA is the cash generation anchor of the credit. Slippage directly impacts interest coverage ratios and debt service headroom."
-    },
-    {
-      "guidance_metric": "Cost-to-Income Ratio (CIR)",
-      "management_target": "< 38.0%",
-      "current_runrate": "36.8%",
-      "tracking_status": "Ahead of Target",
-      "variance_analysis": "Digital branch automation and back-office straight-through processing cutting overhead.",
-      "last_guided_source": "Al Rajhi Bank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management guided a target of < 38.0% for Cost-to-Income Ratio (CIR). Can you confirm whether current execution at 36.8% remains strictly on track, and what key operational milestones remain for the next two quarters?",
-      "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
-    },
-    {
-      "guidance_metric": "Cost of Risk (Credit Impairment)",
-      "management_target": "< 75 - 90 bps of gross loans",
-      "current_runrate": "68 bps annualized credit cost",
-      "tracking_status": "Ahead of Target",
-      "variance_analysis": "Conservative underwriting and robust commercial recoveries preserving asset quality.",
-      "last_guided_source": "Al Rajhi Bank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management guided a target of < 75 - 90 bps of gross loans for Cost of Risk (Credit Impairment). Can you confirm whether current execution at 68 bps annualized credit cost remains strictly on track, and what key operational milestones remain for the next two quarters?",
-      "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
-    },
-    {
-      "guidance_metric": "Dividend Payout Ratio",
-      "management_target": "40.0% of annual attributable net profit",
-      "current_runrate": "40.0% payout proposed",
-      "tracking_status": "On Track",
-      "variance_analysis": "Internal capital generation (+160 bps) comfortably funds organic balance sheet growth.",
-      "last_guided_source": "Al Rajhi Bank Q4 / FY2024 & Q1 2025 Investor Presentation & Earnings Conference Call",
-      "last_verified_period": "H1 / 6M 2025 Review",
-      "verification_question": "Management guided a target of 40.0% of annual attributable net profit for Dividend Payout Ratio. Can you confirm whether current execution at 40.0% payout proposed remains strictly on track, and what key operational milestones remain for the next two quarters?",
-      "relevance_to_credit": "Validates management's operational execution credibility and confirms whether strategic milestones driving the credit thesis remain intact."
+      "guidance_metric": "FY26 Financing Growth, Margin, Cost-to-Income & Capital Targets",
+      "management_target": "Net financing low-single-digit growth; NPM +30-40bps; C/I <23%; ROE >23.5%; CoR 35-45bps; Tier 1 >21%",
+      "current_runrate": "9M26 net financing +2.5% YoY; NPM +42bps (3.51%); C/I 22.16%; ROE 23.26%; CoR 0.41%; Tier 1 21.53%",
+      "tracking_status": "Tracking / Slightly Ahead on Margin & Capital"
     }
   ],
   "next_earnings_release": {
     "scheduled_date": "2027-01-28",
-    "period_reporting": "FY 2026 Audited",
-    "confirmation_status": "Estimated",
-    "call_time": "15:00 Riyadh",
-    "ir_webcast_url": "https://www.alrajhibank.com.sa/en/about-alrajhi-bank/investor-relations",
-    "days_to_earnings": 63
+    "period_reporting": "FY 2026 Audited Consolidated Financial Statements (Tadawul)",
+    "confirmation_status": "Estimated (Annual Late-January Cycle)"
   },
   "management_questions": [
     {
@@ -1345,6 +1315,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Aa3 (Moody's) / A (S&P) / A (Fitch)",
+      "price": 100.8,
+      "ytm": 4.75,
+      "spread_bp": 55,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "broker_snapshots": [
@@ -1433,68 +1416,68 @@
     "last_reconciled": "2026-09-20"
   },
   "credit_view": {
+    "last_updated": "2027-01-01",
     "verdict": {
-      "stance": "Overweight / Record Q3 SAR 7.11bn Profit, 23.3% ROE & 22.2% CIR",
-      "summary": "World's largest Islamic bank generated SAR 20.87bn 9M26 net profit (+13.3% YoY) as financing income jumped 16.7% to SAR 25.33bn, maintaining fortress 21.5% Tier 1 / 23.6% CAR and 0.76% NPL (152% coverage). Unrivalled zero-cost retail CASA franchise.",
+      "stance": "Core IG Overweight / Flagship Saudi Retail & Islamic Anchor (Aa3/A/A)",
       "target_price": null,
       "current_price": 100.8,
       "ytm": 4.75,
-      "spread_bp": 55
+      "spread_bp": 55,
+      "summary": "Al Rajhi Bank is the world's largest Islamic bank (SAR 1,075.6bn assets, $287bn) combining an unmatched 61% non-profit-bearing CASA franchise, industry-low 22.2% cost-to-income, and 0.76% NPLs (152% covered). Active mortgage/consumer securitisation (SAR 14.8bn in 9M26) and Q3-26 $600m T2 social sukuk lifted Total CAR to 23.6% and cut wholesale debt 21% YTD."
     },
     "positives": [
-      "Unmatched profitability & efficiency: 23.3% ROE, 22.2% CIR, +13.3% YoY 9M net profit (SAR 20.87bn).",
-      "Captive Saudi retail Islamic CASA deposit moat supporting ~0.9% NPL and ~20.5% CAR.",
-      "A1/A- IG ratings with growing corporate/SME diversification."
+      "Elite deposit moat: SAR 700.3bn customer deposits with 61% CASA and 83.6% LDR underpin 3.51% NIM (+42bps YoY in 9M26).",
+      "Fortress capital and efficiency: 23.64% Total CAR, 21.53% Tier 1, 16.8% CET1, 13.0% leverage ratio, and 22.16% cost-to-income.",
+      "Pristine asset quality: 0.76% NPL ratio with 152.1% coverage and 0.41% CoR; SAR 14.8bn 9M26 loan securitisation frees RWA."
     ],
     "negatives": [
-      "Rapid corporate financing expansion requires monitoring vs historical retail focus.",
-      "Tightest spreads among Saudi banks limit bond capital appreciation.",
-      "Direct linkage to Saudi Arabia sovereign credit ceiling, local policy rate cycles, and FX volatility."
+      "High reliance on AT1/T2 hybrid capital (~4.7% spread between 16.8% CET1 and 21.5% Tier 1 via SAR 31.7bn equity sukuk).",
+      "Corporate & SME mix shift (+32.2% YoY SME growth) nudged 9M26 Cost of Risk up +10bps YoY to 0.41%.",
+      "Potential Ejada Systems IPO/deconsolidation and elevated Saudi system-wide deposit competition as Vision 2030 funding scales."
     ],
     "background": {
-      "business_overview": "World's largest Islamic bank by market cap and Saudi Arabia's premier retail banking franchise.",
-      "asset_perimeter": "Al Rajhi Saudi Arabia, Al Rajhi Capital, Malaysia/Jordan/Kuwait.",
-      "ownership_governance": "Widely held Saudi institutional/retail & Rajhi family; Tadawul-listed (1120)."
+      "business_overview": "World's largest Islamic bank serving 22.2m customers across Saudi Arabia (512 branches), Malaysia (13), Jordan (13), and Kuwait (2).",
+      "asset_perimeter": "SAR 774.9bn net financing (62% retail, 29% corporate, 9% SME), SAR 179.0bn investment book, and Al Rajhi Capital / Emkan / urpay.",
+      "ownership_governance": "Tadawul-listed (1120.SR, SAR 380bn market cap at 3Q26), anchored by Al Rajhi family & PIF/GOSI institutional holdings under SAMA supervision."
     },
     "recent_drivers": [
-      "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA (repo 4.75%), CBUAE (Base Rate 4.15%), QCB (deposit 4.35%/repo 4.60%), and CBB (o/n deposit 4.75%) matched +25bps, sustaining elevated GCC NIMs and floating debt costs.",
-      "9M26 (Nov-26): NFI +16.7% to SAR 25.33bn, NPAT +13.3% to SAR 20.87bn, CAR 23.6%, Tier 1 21.5%, NPL 0.76%.",
-      "Q3/9M 2026 Results: Record Q3 NP SAR 7.11bn (+12% YoY), 9M NP SAR 20.87bn (+13.3%), Assets SAR 1.08tn (+1.8%), Financing SAR 775bn (+2.5%), ROE 23.3%, CIR 22.2%.",
-      "9M26 assets SAR 1,076bn (+1.8% YoY), net financing & investment income SAR 25.33bn (+16.7% YoY), NPAT SAR 20.87bn (+13.3% YoY), Tier 1 21.5%, CAR 23.6%, NPL 0.76% (152% coverage)."
+      "09/10-Dec-26 Fed & GCC +25bps Hike: FOMC raised fed funds +25bps to 4.00%-4.25% (12-0); SAMA matched (+25bps to 4.75% repo), sustaining Saudi NIM tailwinds.",
+      "9M26 Net Profit +13.3% YoY to SAR 20,870m on 3.51% NIM (+42bps YoY) and 14.9% fee income growth; Q3-26 $600m T2 social sukuk lifted Total CAR to 23.64%.",
+      "9M26 wholesale debt securities & term financing declined 21.1% YTD to SAR 63.0bn alongside SAR 14.8bn retail loan securitisations."
     ],
     "catalysts": [
       {
-        "date": "Feb 2027",
-        "event": "FY2026 Audited Results & Retail Mortgage / Rate Cut Outlook",
-        "impact": "Confirms NIM expansion as SAIBOR eases on fixed-rate mortgage book."
+        "date": "2027-01-28",
+        "event": "FY2026 audited full-year results & dividend announcement (Tadawul)."
       },
       {
-        "date": "2027-01-28",
-        "event": "FY 2026 Audited",
-        "impact": "Provides audited FY26 figures, updated leverage/capital print, and 2027 guidance for Al Rajhi Bank."
+        "date": "2027-04-28",
+        "event": "Q1 2027 results & Vision 2030 corporate/SME asset quality update."
       }
     ],
-    "last_updated": "2026-12-12",
     "management_questions": [
       {
-        "question": "Quantify NIM tailwind from SAIBOR easing on fixed-rate retail mortgage assets in 2027.",
-        "focus_area": "NIM & Rates",
-        "relevance": "Fixed-rate retail book benefits from falling rates.",
-        "conviction_trigger": "ROE sustained >22%."
+        "question": "What is the expected 2027 pace of mortgage and consumer loan securitisations, and how much RWA relief does it generate?",
+        "relevance": "Key driver of capital efficiency and wholesale funding reduction."
       },
       {
-        "question": "Detail Stage 2 loan migration, restructuring trends, and specific NPL coverage outlook into 2027.",
-        "focus_area": "Asset Quality",
-        "relevance": "Core predictor of credit costs."
+        "question": "How is stage 2 migration evolving in the fast-growing SME book (+32% YoY) under elevated rates?",
+        "relevance": "Monitors CoR trajectory against 35-45bps FY26 guidance."
       },
       {
-        "question": "Confirm 2027 senior vs subordinated (Tier 2 / AT1) wholesale issuance pipeline and call economics.",
-        "focus_area": "Capital & Supply",
-        "relevance": "Governs spread curve technicals."
+        "question": "What are refinancing/call plans for the SAR 31.7bn AT1 equity sukuk stack and 2027 senior maturities?",
+        "relevance": "Determines senior vs subordinated sukuk technicals."
       }
     ]
   },
   "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "01-Jan-27 Primary Filings Enrichment: Added FY24 Audited IFRS + Full NII/OpInc/Equity/CET1/CIR/Capital Stack",
+      "source": "Al Rajhi Bank FY24 Audited FS (KPMG), 4Q25 Release/FactSheet & 3Q26 Release/Presentation",
+      "status": "Current Living View",
+      "summary": "Expanded Al Rajhi Bank (rajhi) model to full 2024A-2025A-9M26 series from audited FS & Tadawul filings: SAR 1,075.6bn assets, SAR 774.9bn financing, SAR 700.3bn deposits (61% CASA), SAR 154.7bn equity, 23.64% Total CAR / 21.53% Tier 1 / 16.8% CET1, 0.76% NPL, SAR 63.0bn debt & term financing (-21% YTD) incl. Q3-26 $600m T2 social sukuk."
+    },
     {
       "date": "2026-12-07",
       "title": "Filings Enrichment: Al Rajhi FY25 PAT (SAR 24.79bn) & 9M26 Loans/Deposits",

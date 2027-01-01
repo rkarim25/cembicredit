@@ -16,7 +16,7 @@
     "model_file": "Elbit_Systems_Credit_Model.xlsx",
     "notion_id": "42a1d0ad-68c6-8155-96b0-c63c227b76da",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Elbit_Systems_Credit_Model.xlsx",
-    "last_updated": "2026-12-27",
+    "last_updated": "2027-01-01",
     "model_type": "Corporate Credit Model (9-Tab)",
     "financials_currency": "USD",
     "provenance": "Elbit Systems FY25 Audited & Q3/9M 2026 Filings, read 2026-12-02; quotes await [BBG]"
@@ -43,7 +43,10 @@
       "da": 171.4,
       "ebit": 671.4,
       "fcf": 552.8,
-      "net_debt": -245.5
+      "net_debt": -245.5,
+      "ocf": 778.4,
+      "total_assets": 12661.5,
+      "equity": 4130.0
     },
     {
       "period": "9M26",
@@ -55,10 +58,20 @@
       "capex": 226.2,
       "fcf": 636.3,
       "net_debt": -913.0,
-      "observations": "9M26 rev $6,728m (Q326 $2,252.1m, +17.2% YoY; GAAP op inc $232.5m / 10.3%), CFO $862.5m (vs $461m 9M25), capex $226.2m, FCF $636.3m; net cash ~$913m incl. swaps; record backlog $33.0bn (~74% outside Israel).",
+      "observations": {
+        "notes": "9M26 Form 6-K: rev $6,728.0m (+16.2% YoY), EBIT $656.4m (vs $479.0m), D&A $142.3m -> Calc Cash EBITDA $798.7m (11.9%), NPAT $512.4m. CFO $862.5m (incl. $1,142.8m contract liabilities inflow) - $226.2m capex = +$636.3m FCF. Cash+ST deposits $1,229.4m ($174.0m cash + $1,055.4m ST deposits) vs $322.4m gross debt ex-leases ($64.7m ST + $85.7m curr + $4.5m LT + $172.0m Series B/C/D notes)."
+      },
       "net_profit": 512.4,
       "cash": 174.0,
-      "gross_debt": 327.0
+      "gross_debt": 327.0,
+      "ebit": 656.4,
+      "da": 142.3,
+      "calculated_ebitda": 798.7,
+      "ebitda": 798.7,
+      "ebitda_margin_pct": 11.9,
+      "ocf": 862.5,
+      "total_assets": 14737.1,
+      "equity": 4570.9
     },
     {
       "period": "2024A",
@@ -75,7 +88,8 @@
       "da": 158.4,
       "ebit": 489.1,
       "calculated_ebitda": 647.5,
-      "fcf": 319.5
+      "fcf": 319.5,
+      "ocf": 534.6
     },
     {
       "period": "Q326",
@@ -549,6 +563,19 @@
       "date": "2026-12-31",
       "period_name": "2026-12-31",
       "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 319.5,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
       "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
       "price": null,
       "ytm": null,

@@ -32,7 +32,7 @@ State-owned issuers with explicit or implicit support sit in EMBI by index rule 
 
 ## CEMBI Broad Diversified, CEEMEA
 
-The corporate universe lives in `database/issuers/*.json` (395 issuers today: 247 corporates, 148 banks; 391 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
+The corporate universe lives in `database/issuers/*.json` (400 issuers today: 251 corporates, 149 banks; 396 CC/Filings-verified models, 4 Excluded pending fuller disclosures, 0 Legacy) and on the screener. The table by region and sector with the latest stored quotes is `themes/corporate-monitor.md`. Sector method notes: `frameworks/ceemea-sector-primers.md`; banks: `frameworks/em-bank-credit.md`.
 
 | CEEMEA country | Where CEMBI weight sits | Issuers covered (examples) |
 |---|---|---|
@@ -117,3 +117,10 @@ South Africa, Turkey, Poland, Hungary, Czech Republic, Romania (and Serbia since
 - **Kuwait**: Added Commercial Bank of Kuwait K.P.S.C. (`cbk`, Banks, Fitch `A` Stable Dec-26 / Moody's `A2`, FY25 & 9M26 reviewed FS assets KD 5,285.5m / CAR 17.7% / LCR 178.7% / NSFR 105.4% / NPL 1.50%).
 - **South Africa**: Added Sanlam Limited (`sanlam`, Financials/Insurance, Fitch `AA+(zaf)` / S&P `zaAA+` HoldCo & `AAA(zaf)/zaAAA` OpCos, FY24-25 PwC/KPMG IFRS 17 AFS rev R128.7bn / Net Operating Result R22.7bn / 1H26 Solvency 177% / Discretionary Capital R2.3bn).
 - **Israel**: Added Enlight Renewable Energy Ltd. (`enlight`, Utilities, `A2.il / A.il`, SEC 20-F & 3Q26 6-K rev & tax benefits $640.7m / Adj EBITDA $468.0m / ~80% non-recourse project debt / $420m topco cash + $472m RCF).
+
+## 01-Jan-27 Universe Expansion (+4 New CEEMEA Issuers & Al Rajhi Deepening -> 399 Issuers Total)
+- **Saudi Arabia (Deepened Existing Dossier)**: Upgraded Al Rajhi Bank (`rajhi`, Banks, Moody's `Aa3` / S&P `A` / Fitch `A`) with full audited `2024A`–`2025A`–`9M26` primary FS series (9M26 assets SAR 1,075.6bn / net financing SAR 774.9bn / deposits SAR 700.3bn [61% CASA] / CAR 23.64% / CET1 16.8% / NPL 0.76% / LCR 165.8% / USD Senior, Social T2 & AT1 Sukuk stack).
+- **Israel / UK North Sea**: Added Ithaca Energy plc (`ithaca_energy`, Energy, 52.4% Delek Group, `B1/BB-`, 9M26 rev $2,551.1m / Adj. EBITDAX $1,784.0m / strict FCF +$804.5m / Adj. Net Debt $988.5m [0.43x] / $1.90bn liquidity / $750m 8.125% 2029 & $686.3m 5.50% 2031 Senior Notes).
+- **South Africa**: Added Pan African Resources plc (`pan_african`, Materials, LSE/JSE, FY26 audited rev $1,156.5m / Adj. EBITDA $609.4m / strict FCF +$399.4m / swung to $185.7m net cash [-0.30x] / $51.5m ZAR DMTN PARS02-03).
+- **Namibia / Mali**: Added B2Gold Corp. (`b2gold`, Materials, SEC 40-F & 9M26 6-K, FY25 rev $3,061.2m / Calc EBITDA $1,823.1m / 9M26 rev $2,784.5m / strict FCF +$133.4m post-final prepaid gold delivery / $252.6m net debt [0.12x] / $460m 2.75% 2030 Convertibles & $800m RCF).
+- **Côte d'Ivoire / Mali / Ethiopia**: Added Allied Gold Corporation (`allied_gold`, Materials, SEC 40-F & 9M26 6-K, FY25 Adj. EBITDA $523.8m / 9M26 rev $1,118.5m / Adj. EBITDA $479.9m / $379.1m cash vs $107.3m face 8.75% 2028 Convertibles / Kurmuk commissioned Q3-26).

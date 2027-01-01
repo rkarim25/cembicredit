@@ -8,51 +8,51 @@
     "asof": "19-Sep-26"
   },
   "imf": {
-    "programme": "EFF",
+    "programme": "Extended Fund Facility (EFF); combined second and third reviews completed 22-Dec-26",
     "size_usd_bn": 8.1,
     "approved": null,
-    "next_review": "Combined 2nd/3rd EFF review (~$1.6bn disbursement tranche) & 4th review pending $165.5bn 2026-29 external financing gap assurance",
-    "risk_of_debt_distress": "IMF (late-Dec 26): public debt assessed unsustainable (~114.2% GDP 2026E) with $165.5bn 2026-29 financing gap requiring further official/commercial restructuring",
-    "source": "IMF / Interfax / Reuters (23-25 Dec 26)",
-    "asof": "25-Dec-26"
+    "next_review": "Fourth review, 01-Jun-27 on the July 2026 schedule; may have changed at the December review",
+    "risk_of_debt_distress": "Debt assessed as unsustainable; restructuring remains feasible",
+    "source": "IMF press release (22-Dec-26); IMF Country Report 26/188 (06-Jul-26); Interfax-Ukraine (26-Dec-26)",
+    "asof": "26-Dec-26"
   },
   "politics": {
     "next_election": null,
-    "note": "NBU Governor Pyshnyy dismissed 22-Dec-26, First Deputy Oliinyk acting; holiday truces agreed for 31-Dec-26 to 02-Jan-27 and 06-Jan-27 to 08-Jan-27, final agreement not ready",
-    "source": "Interfax, 22-Dec-26; Al Jazeera, 11-Dec-26; CBS News and Kyiv Post, Dec-26",
-    "asof": "22-Dec-26"
+    "note": "War ongoing. New Year truce covering 31-Dec-26 and 01-Jan-27; further truce planned around Orthodox Christmas. Abu Dhabi talks flagged by the Kremlin for January, unconfirmed by Washington or Kyiv. NBU governor dismissed 22-Dec-26; acting head in place.",
+    "source": "The Defense Post (31-Dec-26); Interfax-Ukraine (22-Dec-26)",
+    "asof": "31-Dec-26"
   },
   "indicators": {
     "cpi_latest_yoy_pct": {
       "value": 12.0,
       "period": "Nov-26",
-      "source": "Kyiv Post",
+      "source": "Kyiv Post, NBU rate decision coverage",
       "asof": "17-Dec-26"
     },
     "policy_rate_pct": {
       "value": 16.5,
       "period": "Dec-26",
-      "source": "NBU decision via Kyiv Post",
+      "source": "NBU key rate decision, reported by Kyiv Post",
       "asof": "17-Dec-26"
     },
     "gross_reserves_usd_bn": {
       "value": 56.4,
       "definition": "NBU gross international reserves",
       "period": "01-Dec-26",
-      "source": "NBU via Open4Business, 07-Dec-26",
+      "source": "Open4Business citing NBU (07-Dec-26)",
       "asof": "01-Dec-26"
     },
     "import_cover_months": {
       "value": 4.9,
       "period": "01-Dec-26",
-      "source": "NBU via Open4Business, 07-Dec-26",
+      "source": "Open4Business citing NBU (07-Dec-26)",
       "asof": "01-Dec-26"
     },
     "gov_debt_pct_gdp": {
       "value": 114.2,
-      "definition": "IMF public debt, December projection; not reconciled with the July pre-restructuring debt series",
+      "definition": "Public debt, IMF December 2026 projection",
       "period": "2026E",
-      "source": "IMF via Arab News/Reuters and Interfax",
+      "source": "IMF debt analysis as reported by Interfax-Ukraine",
       "asof": "23-Dec-26"
     },
     "fdi_net_pct_gdp": {
@@ -65,8 +65,8 @@
     "real_gdp_growth_pct": {
       "value": -0.8,
       "period": "2026E",
-      "source": "IMF December projection via Arab News/Reuters and Interfax",
-      "asof": "23-Dec-26"
+      "source": "IMF press release on combined second and third EFF reviews; Interfax-Ukraine",
+      "asof": "22-Dec-26"
     },
     "current_account_pct_gdp": {
       "value": -18.9,
@@ -102,10 +102,22 @@
     },
     "net_reserves_usd_bn": {
       "value": 42.4,
-      "definition": "NBU net international reserves; differs from IMF template reserves net of one-year drains",
+      "definition": "NBU net international reserves (differs from IMF template reserves net of one-year drains)",
       "period": "01-Dec-26",
-      "source": "NBU via Open4Business, 07-Dec-26",
+      "source": "Open4Business citing NBU (07-Dec-26)",
       "asof": "01-Dec-26"
+    },
+    "primary_balance_pct_gdp": {
+      "value": -6.3,
+      "period": "2026E",
+      "source": "IMF debt analysis as reported by Interfax-Ukraine",
+      "asof": "26-Dec-26"
+    },
+    "eurobonds_outstanding_usd_bn": {
+      "value": 18.2,
+      "period": "30-Dec-26",
+      "source": "BondTerminal (aggregator, low confidence), sum of eight restructured sovereign lines",
+      "asof": "30-Dec-26"
     }
   },
   "ratings": {
@@ -117,17 +129,17 @@
     "fitch": {
       "rating": "CCC",
       "outlook": null,
-      "date": "Oct-26"
+      "date": "27-Oct-26"
     },
     "moodys": {
       "rating": "Ca",
       "outlook": "Stable",
-      "date": null
+      "date": "30-May-25"
     }
   },
   "series": {
     "gov_debt_pct_gdp": {
-      "2025": 98.4,
+      "2025": 107.1,
       "2026E": 114.2,
       "2027F": 127.2,
       "2028F": 131.7
@@ -151,19 +163,24 @@
     },
     "nominal_gdp_usd_bn": {
       "2026E": 225.3
+    },
+    "primary_balance_pct_gdp": {
+      "2026E": -6.3,
+      "2027F": -10.6
     }
   },
   "series_sources": {
-    "gov_debt_pct_gdp": "IMF December projection via Arab News/Reuters and Interfax, 23-Dec-26",
-    "real_gdp_growth_pct": "IMF December projection via Arab News/Reuters and Interfax, 23-Dec-26",
+    "gov_debt_pct_gdp": "IMF debt analysis via Interfax-Ukraine, 23-Dec-26 and 26-Dec-26",
+    "real_gdp_growth_pct": "IMF press release and Interfax-Ukraine, 22/23-Dec-26",
     "current_account_pct_gdp": "IMF WEO, 19-Oct-26",
-    "fiscal_balance_pct_gdp": "2027 state budget via Ukrainska Pravda, 10-Dec-26 (budget deficit, not an IMF projection)",
+    "fiscal_balance_pct_gdp": "2027 state budget deficit as passed (not an IMF projection), Ukrainska Pravda, 10-Dec-26",
     "nominal_gdp_usd_bn": "IMF WEO, 19-Oct-26",
-    "gross_reserves_usd_bn": "NBU October-26 year-end forecast via Open4Business, 07-Dec-26"
+    "gross_reserves_usd_bn": "NBU October-26 year-end forecast via Open4Business, 07-Dec-26",
+    "primary_balance_pct_gdp": "IMF debt analysis via Interfax-Ukraine, 26-Dec-26"
   },
   "slug": "ukraine",
-  "asof": "26-Dec-26",
-  "run": "2026-12-23_0800_ukraine-sovereign-credit",
+  "asof": "01-Jan-27",
+  "run": "2027-01-01_0501_ukraine-sovereign-credit",
   "derived": {
     "ex_ante_real_rate_pct": 4.5,
     "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
@@ -3306,6 +3323,119 @@
         "reer_z_10y": -0.14,
         "reer_z_10y_note": "latest 2026-10 vs trailing 120-month mean (IMF CPI-based REER)",
         "reer_latest": 87.2262,
+        "reserves_12m_pct": 3.0,
+        "reserves_12m_pct_note": "gross reserves incl. gold, 2025-11 to 2026-11 (IMF International Liquidity)",
+        "ctot_12m_pct": -1.1,
+        "ctot_12m_pct_note": "commodity terms of trade, 2025-07 to 2026-07 (IMF CTOT, net exports to GDP weights)"
+      }
+    },
+    {
+      "asof": "26-Dec-26",
+      "run": "2026-12-23_0800_ukraine-sovereign-credit",
+      "indicators": {
+        "cpi_latest_yoy_pct": {
+          "value": 12.0,
+          "period": "Nov-26",
+          "source": "Kyiv Post, NBU rate decision coverage",
+          "asof": "17-Dec-26"
+        },
+        "policy_rate_pct": {
+          "value": 16.5,
+          "period": "Dec-26",
+          "source": "NBU key rate decision, reported by Kyiv Post",
+          "asof": "17-Dec-26"
+        },
+        "gross_reserves_usd_bn": {
+          "value": 56.4,
+          "definition": "NBU gross international reserves",
+          "period": "01-Dec-26",
+          "source": "Open4Business citing NBU (07-Dec-26)",
+          "asof": "01-Dec-26"
+        },
+        "import_cover_months": {
+          "value": 4.9,
+          "period": "01-Dec-26",
+          "source": "Open4Business citing NBU (07-Dec-26)",
+          "asof": "01-Dec-26"
+        },
+        "gov_debt_pct_gdp": {
+          "value": 114.2,
+          "definition": "Public debt, IMF December 2026 projection",
+          "period": "2026E",
+          "source": "IMF debt analysis as reported by Interfax-Ukraine",
+          "asof": "23-Dec-26"
+        },
+        "fdi_net_pct_gdp": {
+          "value": 0.758,
+          "period": "2025",
+          "source": "World Bank WDI",
+          "asof": "08-Oct-26",
+          "definition": "official annual series (filled automatically; a run's sourced point replaces it)"
+        },
+        "real_gdp_growth_pct": {
+          "value": -0.8,
+          "period": "2026E",
+          "source": "IMF press release on combined second and third EFF reviews; Interfax-Ukraine",
+          "asof": "22-Dec-26"
+        },
+        "current_account_pct_gdp": {
+          "value": -18.9,
+          "period": "2026E",
+          "source": "IMF WEO",
+          "asof": "19-Oct-26"
+        },
+        "fiscal_balance_pct_gdp": {
+          "value": -14.9,
+          "period": "2027 budget",
+          "source": "2027 state budget via Ukrainska Pravda",
+          "asof": "10-Dec-26"
+        },
+        "nominal_gdp_usd_bn": {
+          "value": 225.3,
+          "period": "2026E",
+          "source": "IMF WEO",
+          "asof": "19-Oct-26"
+        },
+        "current_account_4q_usd_bn": {
+          "value": -24.81,
+          "period": "2025-Q3 to 2026-Q2",
+          "source": "IMF BOP",
+          "asof": "28-Dec-26",
+          "definition": "Current account balance, sum of the last four reported quarters, USD bn (auto-filled)"
+        },
+        "reserves_net_of_drains_usd_bn": {
+          "value": 46.607,
+          "period": "2026-11",
+          "source": "IMF reserve template",
+          "asof": "28-Dec-26",
+          "definition": "Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)"
+        },
+        "net_reserves_usd_bn": {
+          "value": 42.4,
+          "definition": "NBU net international reserves (differs from IMF template reserves net of one-year drains)",
+          "period": "01-Dec-26",
+          "source": "Open4Business citing NBU (07-Dec-26)",
+          "asof": "01-Dec-26"
+        },
+        "primary_balance_pct_gdp": {
+          "value": -6.3,
+          "period": "2026E",
+          "source": "IMF debt analysis as reported by Interfax-Ukraine",
+          "asof": "26-Dec-26"
+        },
+        "eurobonds_outstanding_usd_bn": {
+          "value": 18.2,
+          "period": "30-Dec-26",
+          "source": "BondTerminal (aggregator, low confidence), sum of eight restructured sovereign lines",
+          "asof": "30-Dec-26"
+        }
+      },
+      "derived": {
+        "ex_ante_real_rate_pct": 4.5,
+        "ex_ante_real_rate_note": "ex-post (policy minus latest CPI); no expectation series",
+        "reer_z_10y": -0.02,
+        "reer_z_10y_note": "latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER)",
+        "reer_latest": 88.2007,
         "reserves_12m_pct": 3.0,
         "reserves_12m_pct_note": "gross reserves incl. gold, 2025-11 to 2026-11 (IMF International Liquidity)",
         "ctot_12m_pct": -1.1,

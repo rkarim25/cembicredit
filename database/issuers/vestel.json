@@ -470,6 +470,19 @@
       "ebitda": 1254.5,
       "fcf": -13774.6,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 61.42,
+      "ebitda": 1254.5,
+      "fcf": -13774.6,
+      "guidance_status": "On Track"
     }
   ]
 }

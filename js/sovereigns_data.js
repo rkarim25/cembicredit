@@ -130451,7 +130451,7 @@ window.SOVEREIGNS = [
   "region": "CEEMEA",
   "group": "Emerging Europe, Caucasus and Central Asia",
   "ceemea": true,
-  "asof": "26-Dec-26",
+  "asof": "01-Jan-27",
   "fx_regime": "managed float",
   "commodity": "Grain and agricultural exports (cross-border grain logistics); imports of energy, power equipment and defence materiel; grain prices and energy prices matter",
   "ratings": {
@@ -130463,28 +130463,28 @@ window.SOVEREIGNS = [
    "fitch": {
     "rating": "CCC",
     "outlook": null,
-    "date": "Oct-26"
+    "date": "27-Oct-26"
    },
    "moodys": {
     "rating": "Ca",
     "outlook": "Stable",
-    "date": null
+    "date": "30-May-25"
    }
   },
   "imf": {
-   "programme": "EFF",
+   "programme": "Extended Fund Facility (EFF); combined second and third reviews completed 22-Dec-26",
    "size_usd_bn": 8.1,
    "approved": null,
-   "next_review": "Combined 2nd/3rd EFF review (~$1.6bn disbursement tranche) & 4th review pending $165.5bn 2026-29 external financing gap assurance",
-   "risk_of_debt_distress": "IMF (late-Dec 26): public debt assessed unsustainable (~114.2% GDP 2026E) with $165.5bn 2026-29 financing gap requiring further official/commercial restructuring",
-   "source": "IMF / Interfax / Reuters (23-25 Dec 26)",
-   "asof": "25-Dec-26"
+   "next_review": "Fourth review, 01-Jun-27 on the July 2026 schedule; may have changed at the December review",
+   "risk_of_debt_distress": "Debt assessed as unsustainable; restructuring remains feasible",
+   "source": "IMF press release (22-Dec-26); IMF Country Report 26/188 (06-Jul-26); Interfax-Ukraine (26-Dec-26)",
+   "asof": "26-Dec-26"
   },
   "politics": {
    "next_election": null,
-   "note": "NBU Governor Pyshnyy dismissed 22-Dec-26, First Deputy Oliinyk acting; holiday truces agreed for 31-Dec-26 to 02-Jan-27 and 06-Jan-27 to 08-Jan-27, final agreement not ready",
-   "source": "Interfax, 22-Dec-26; Al Jazeera, 11-Dec-26; CBS News and Kyiv Post, Dec-26",
-   "asof": "22-Dec-26"
+   "note": "War ongoing. New Year truce covering 31-Dec-26 and 01-Jan-27; further truce planned around Orthodox Christmas. Abu Dhabi talks flagged by the Kremlin for January, unconfirmed by Washington or Kyiv. NBU governor dismissed 22-Dec-26; acting head in place.",
+   "source": "The Defense Post (31-Dec-26); Interfax-Ukraine (22-Dec-26)",
+   "asof": "31-Dec-26"
   },
   "ind": {
    "cpi_latest_yoy_pct": 12.0,
@@ -130500,6 +130500,8 @@ window.SOVEREIGNS = [
    "current_account_4q_usd_bn": -24.81,
    "reserves_net_of_drains_usd_bn": 46.607,
    "net_reserves_usd_bn": 42.4,
+   "primary_balance_pct_gdp": -6.3,
+   "eurobonds_outstanding_usd_bn": 18.2,
    "ex_ante_real_rate_pct": 4.5,
    "reer_z_10y": -0.02,
    "reer_latest": 88.2007,
@@ -130507,19 +130509,21 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": -1.1
   },
   "src": {
-   "cpi_latest_yoy_pct": "Kyiv Post 17-Dec-26",
-   "policy_rate_pct": "NBU decision via Kyiv Post 17-Dec-26",
-   "gross_reserves_usd_bn": "NBU via Open4Business, 07-Dec-26 01-Dec-26 | NBU gross international reserves",
-   "import_cover_months": "NBU via Open4Business, 07-Dec-26 01-Dec-26",
-   "gov_debt_pct_gdp": "IMF via Arab News/Reuters and Interfax 23-Dec-26 | IMF public debt, December projection; not reconciled with the July pre-restructuring debt series",
+   "cpi_latest_yoy_pct": "Kyiv Post, NBU rate decision coverage 17-Dec-26",
+   "policy_rate_pct": "NBU key rate decision, reported by Kyiv Post 17-Dec-26",
+   "gross_reserves_usd_bn": "Open4Business citing NBU (07-Dec-26) 01-Dec-26 | NBU gross international reserves",
+   "import_cover_months": "Open4Business citing NBU (07-Dec-26) 01-Dec-26",
+   "gov_debt_pct_gdp": "IMF debt analysis as reported by Interfax-Ukraine 23-Dec-26 | Public debt, IMF December 2026 projection",
    "fdi_net_pct_gdp": "World Bank WDI 08-Oct-26 | official annual series (filled automatically; a run's sourced point replaces it)",
-   "real_gdp_growth_pct": "IMF December projection via Arab News/Reuters and Interfax 23-Dec-26",
+   "real_gdp_growth_pct": "IMF press release on combined second and third EFF reviews; Interfax-Ukraine 22-Dec-26",
    "current_account_pct_gdp": "IMF WEO 19-Oct-26",
    "fiscal_balance_pct_gdp": "2027 state budget via Ukrainska Pravda 10-Dec-26",
    "nominal_gdp_usd_bn": "IMF WEO 19-Oct-26",
    "current_account_4q_usd_bn": "IMF BOP 28-Dec-26 | Current account balance, sum of the last four reported quarters, USD bn (auto-filled)",
    "reserves_net_of_drains_usd_bn": "IMF reserve template 28-Dec-26 | Official reserve assets less predetermined short-term net drains (one year), USD bn (auto-filled)",
-   "net_reserves_usd_bn": "NBU via Open4Business, 07-Dec-26 01-Dec-26 | NBU net international reserves; differs from IMF template reserves net of one-year drains",
+   "net_reserves_usd_bn": "Open4Business citing NBU (07-Dec-26) 01-Dec-26 | NBU net international reserves (differs from IMF template reserves net of one-year drains)",
+   "primary_balance_pct_gdp": "IMF debt analysis as reported by Interfax-Ukraine 26-Dec-26",
+   "eurobonds_outstanding_usd_bn": "BondTerminal (aggregator, low confidence), sum of eight restructured sovereign lines 30-Dec-26",
    "ex_ante_real_rate_pct": "derived from the inputs above ()",
    "reer_z_10y": "derived from the inputs above (latest 2026-11 vs trailing 120-month mean (IMF CPI-based REER))",
    "reer_latest": "derived from the inputs above ()",
@@ -130539,7 +130543,7 @@ window.SOVEREIGNS = [
   },
   "series": {
    "gov_debt_pct_gdp": {
-    "2025": 98.4,
+    "2025": 107.1,
     "2026E": 114.2,
     "2027F": 127.2,
     "2028F": 131.7
@@ -130563,6 +130567,10 @@ window.SOVEREIGNS = [
    },
    "nominal_gdp_usd_bn": {
     "2026E": 225.3
+   },
+   "primary_balance_pct_gdp": {
+    "2026E": -6.3,
+    "2027F": -10.6
    }
   },
   "hist": {
@@ -133374,6 +133382,8 @@ window.SOVEREIGNS = [
    "current_account_4q_usd_bn": "2025-Q3 to 2026-Q2",
    "reserves_net_of_drains_usd_bn": "2026-11",
    "net_reserves_usd_bn": "01-Dec-26",
+   "primary_balance_pct_gdp": "2026E",
+   "eurobonds_outstanding_usd_bn": "30-Dec-26",
    "ex_ante_real_rate_pct": "derived",
    "reer_z_10y": "derived",
    "reer_latest": "derived",
@@ -133381,8 +133391,8 @@ window.SOVEREIGNS = [
    "ctot_12m_pct": "derived"
   },
   "report": {
-   "open_items": "10",
-   "updated": "23-Dec-26",
+   "open_items": "9",
+   "updated": "01-Jan-27",
    "status": "Draft"
   }
  },

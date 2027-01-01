@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "id": "ithaca_energy",
+    "name": "Ithaca Energy plc",
+    "ticker": "ITH",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Energy",
+    "type": "corp",
+    "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
+    "tier": "BB",
+    "benchmark_bond": "Ithaca Energy 8.125% Oct-29 ($750m, US46567TAC80) & 5.50% Jul-31 (€450m+Tap)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Ithaca_Energy_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Ithaca_Energy_Credit_Model.xlsx",
+    "last_updated": "2027-01-01",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 01-Jan-27 from Ithaca Energy Q3 2026 Reviewed Interim Report (30-Sep-26, Deloitte ISRE 2410) & FY2025 Full-Year Results; 52.4% owned by Delek Group (Israel); quotes await [BBG].",
+    "fcf_2025a": 683.3,
+    "net_leverage_2025a": 0.56,
+    "notion_id": "4481d0ad-68c6-81b3-99fd-f277ef521b57"
+  },
+  "fcf_accounting_rule": "In Ithaca Energy's IFRS Statement of Cash Flows, net cash from operating activities ($1,495.5m 9M26) is after cash taxation paid ($63.2m 9M26) and decommissioning spend ($195.7m 9M26) but BEFORE bank interest & charges paid ($98.2m 9M26 in CFF) and capital expenditure ($592.8m 9M26). Strict FCF = CFO ($1,495.5m) - Capex ($592.8m) - Cash Interest ($98.2m) = $804.5m in 9M26. FY25 management reported FCF is $683.3m.",
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Ithaca Energy FY2025 Results & Q3 2026 Interim Report Comparative (USD m)",
+      "revenue": 2916.0,
+      "calculated_ebitda": 2031.0,
+      "reported_ebitda": 2031.0,
+      "ebitda": 2031.0,
+      "ebitda_margin_pct": 69.7,
+      "cfo": 1745.3,
+      "ocf": 1745.3,
+      "fcf": 683.3,
+      "cash": 170.1,
+      "gross_debt": 1534.0,
+      "net_debt": 1258.2,
+      "net_leverage": 0.56,
+      "total_assets": 8447.0,
+      "equity": 2571.8,
+      "observations": {
+        "notes": "FY25 value from production $2,916m (119 kboe/d), Adj. EBITDAX $2,031m ($47/boe), CFO $1,745.3m, FCF $683.3m. YE25 borrowings carrying $1,421.8m (principal $1,428.3m + $112.2m leases = $1,534m) vs $170.1m cash; Adj. Net Debt $1,258.2m (0.56x pro forma leverage)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Ithaca Energy Q3 2026 Deloitte-Reviewed Interim Report (30-Sep-26, USD m)",
+      "revenue": 2551.1,
+      "ebit": 1038.4,
+      "da": 720.5,
+      "calculated_ebitda": 1758.9,
+      "reported_ebitda": 1784.0,
+      "ebitda": 1784.0,
+      "ebitda_margin_pct": 69.9,
+      "net_profit": 264.4,
+      "cfo": 1495.5,
+      "ocf": 1495.5,
+      "capex": 592.8,
+      "cash_interest": 98.2,
+      "tax_expense": 63.2,
+      "fcf": 804.5,
+      "cash": 597.8,
+      "gross_debt": 1751.2,
+      "net_debt": 988.5,
+      "total_assets": 9663.3,
+      "equity": 2103.6,
+      "observations": {
+        "notes": "9M26 rev $2,551.1m (125 kboe/d; Q3 record Adj EBITDAX $663m), 9M26 Adj EBITDAX $1,784.0m (Calc EBITDA $1,758.9m from $1,038.4m EBIT + $720.5m DD&A), NPAT $264.4m. CFO $1,495.5m (after $63.2m tax paid & $195.7m decom) - $592.8m capex - $98.2m cash interest = $804.5m FCF. Gross carrying borrowings $1,619.5m + $131.7m leases; Adj. Net Debt $988.5m (0.43x pro forma leverage), $1,897.8m liquidity."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Ithaca Energy (North Sea) plc 8.125% Senior Unsecured Notes due 2029",
+      "instrument_type": "Senior Unsecured Notes (144A/RegS)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 750.0,
+      "coupon": "8.125% Fixed",
+      "maturity": "2029-10-15",
+      "seniority": "Senior Unsecured (Guaranteed)",
+      "governing_law": "New York / English",
+      "isin": "US46567TAC80",
+      "notes": "Flagship USD benchmark bond; $750.0m principal at 30-Sep-26 Note 13."
+    },
+    {
+      "tranche_name": "Ithaca Energy 5.500% Senior Unsecured Notes due 2031 (EUR450m + H1-26 Tap)",
+      "instrument_type": "Senior Unsecured Eurobonds (Swapped to USD ~6.7%)",
+      "currency": "EUR",
+      "amount_outstanding_usd_m": 686.3,
+      "coupon": "5.500% EUR (~6.7% USD swapped)",
+      "maturity": "2031-07-15",
+      "seniority": "Senior Unsecured (Guaranteed)",
+      "governing_law": "New York / English",
+      "notes": "Issued in Q3-25 (€450m / $528.3m) and tapped in Q2-26 ($182.1m net tap proceeds), bringing carrying principal to $686.3m at 30-Sep-26."
+    },
+    {
+      "tranche_name": "Project Capital Expenditure Facility ($150m) & $1.8bn RBL (Undrawn, Ext. Dec-32)",
+      "instrument_type": "Secured RBL & Project Facility",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 150.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2032-12-31",
+      "seniority": "Senior Secured (Structurally Senior to Notes)",
+      "governing_law": "English",
+      "notes": "$150.0m Project Capex Facility drawn; $1.8bn RBL ($0 drawn at 30-Sep-26, $1,300m+ available + $1bn accordion) amended/extended on 12-Oct-26 to Dec-2032."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 750.0,
+    "2030_plus": 836.3,
+    "total_outstanding_usd_m": 1586.3,
+    "source": "9M26 Note 13 principal ($750.0m 2029s + $686.3m 2031s + $150.0m project facility; excludes $131.7m IFRS 16 leases)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 3.5,
+    "restructuring_framework": "English Law Scheme / Restructuring Plan",
+    "thesis": "FTSE 100 / Eni UK combined North Sea producer at 0.43x net leverage ($988.5m adj. net debt vs ~$2.3bn annualised EBITDAX) with $1.90bn liquidity and 62 mmboe hedged into 2029."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Full RBL compliance (0.43x pro forma net leverage vs <2.0x typical RBL/bond incurrence thresholds).",
+    "restricted_payments_covenant": "30% post-tax CFFO dividend commitment ($560-580m FY26 upgraded guidance; $452m paid in 9M26).",
+    "change_of_control_put": "Standard 101% CoC put on 2029 & 2031 Senior Notes (Delek Group 52.4% / Eni UK ~37%).",
+    "negative_pledge": "Notes structurally subordinated to secured RBL ($0 drawn) and $150m project capex facility."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Amended & Extended $1.8bn RBL Facility (+ $1.0bn Accordion)",
+    "total_committed_capacity_usd_m": 1800.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1300.0,
+    "drawn_margin": "SOFR + RBL Grid (Improved Oct-26)",
+    "undrawn_commitment_fee": "35% of margin",
+    "maturity": "2032-12-31",
+    "syndicate_banks": "International Energy RBL Syndicate",
+    "rcf_financial_covenants": "Extended 12-Oct-26 to 31-Dec-2032 with $1bn accordion; total available liquidity $1,897.8m at 30-Sep-26 ($597.8m cash + $1,300m RBL).",
+    "data_quality": "Filings-Backed (Q3 2026 Interim Report Note 13 & Subsequent Events)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "FY26 Production, Opex, Capex, Cash Tax & Dividend",
+      "management_target": "123-127 kboe/d; opex $800-840m ($17-19/boe); prod capex $600-700m; Rosebank capex $225-255m; cash tax $290-340m; div $560-580m",
+      "current_runrate": "9M26 125 kboe/d, $18.2/boe opex, $456m prod capex, $167m Rosebank capex, $63.2m cash tax, $452m dividends paid",
+      "tracking_status": "On Track / Guidance Narrowed Upward"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-18",
+    "period_reporting": "FY 2026 Audited Full-Year Results (LSE)",
+    "confirmation_status": "Estimated (Annual March Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-01",
+    "verdict": {
+      "stance": "Constructive / BB-/B1 Deleveraged North Sea & Delek Core Engine (0.43x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Ithaca Energy combines FTSE 100 scale (125 kboe/d, 9M26 Adj. EBITDAX $1,784m, 0.43x net leverage) with $1.90bn liquidity after extending its $1.8bn RBL to Dec-2032. While UK EPL (38% windfall tax to 2030), Rosebank capex, and the $860m Suncor Canada acquisition (closing H1-27) lift cash outlays, 62 mmboe of 2026-29 hedges ($60-67/bbl oil floors) protect bondholders."
+    },
+    "positives": [
+      "Ultra-low 0.43x net leverage ($988.5m adj. net debt) and $1,897.8m liquidity ($597.8m cash + undrawn RBL extended to Dec-32).",
+      "High-netback Eni UK combined portfolio: $18.2/boe unit opex vs $24/boe basin average; Rosebank first oil slated for H1 2027.",
+      "62.0 mmboe hedged from Q4-26 to 2029 ($60-67/bbl oil floors, 78-82p/therm gas floors) plus Suncor Canada OECD diversification."
+    ],
+    "negatives": [
+      "UK Energy Profits Levy (38% rate extended to Mar-2030) drives heavy cash tax ($290-340m FY26) and volatile deferred tax.",
+      "$860m (+up to $250m contingent) Suncor East Coast Canada acquisition closing H1-27 and $560-580m annual shareholder dividends consume FCF.",
+      "2029/2031 Senior Notes are structurally subordinated to $1.8bn RBL (when drawn) and $2.81bn gross decommissioning liabilities."
+    ],
+    "background": {
+      "business_overview": "Leading UK North Sea E&P (125 kboe/d in 9M26, 52% liquids / 48% gas) expanding into Offshore East Coast Canada via Suncor asset deal.",
+      "asset_perimeter": "Eni UK combined portfolio (Captain, Cygnus, Elgin Franklin, J-Area, Rosebank 20%) + pending Terra Nova / White Rose (Canada).",
+      "ownership_governance": "LSE FTSE 100 listed (ITH.L); 52.4% controlled by Delek Group (Israel) and ~37% by Eni UK."
+    },
+    "recent_drivers": [
+      "9M26 record Q3 Adj. EBITDAX ($663m, 9M $1,784m), CFO $1,495.5m, net leverage down to 0.43x; RBL amended/extended to Dec-2032 in Oct-26.",
+      "Announced $860m Suncor Offshore East Coast Canada acquisition (103 mmboe 2P, ~30 kboe/d) on 05-Oct-26, closing H1 2027."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-18",
+        "event": "FY2026 audited full-year results & 2027 Rosebank/Canada funding update."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Expected H1-27 first oil at Rosebank & completion of $860m Suncor Canada acquisition."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How much of the $860m Suncor Canada consideration will be funded via cash vs RBL/in-country secured debt at H1-27 close?",
+        "relevance": "Defines pro forma net leverage and RBL priority subordination."
+      },
+      {
+        "question": "What is the expected 2027 cash tax bill after UK EPL capital allowances on Rosebank & infill drilling?",
+        "relevance": "Critical to post-tax FCF coverage of the $560-580m dividend."
+      },
+      {
+        "question": "What is the refinancing plan for the $150m project capex facility and 2029 $750m 8.125% notes?",
+        "relevance": "Guides curve positioning between 2029 USD and 2031 EUR bonds."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Initiated Coverage from Q3 2026 Reviewed Interim Report & FY25 Results",
+      "source": "Ithaca Energy Q3 2026 Report (Deloitte ISRE 2410) & FY25 Results",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated corporate credit model covering 2025A-9M26 ($1,784m 9M26 Adj. EBITDAX, $804.5m strict FCF, 0.43x net leverage, $1.90bn liquidity) and mapped 2029/2031 Senior Notes & RBL."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "ithaca_energy",
+      "sector": "Energy",
+      "topic": "9M26 Results & Balance Sheet Strength (0.43x Net Leverage, +$804.5m Strict FCF)",
+      "source": "Ithaca Energy plc Q3/9M 2026 & FY2025 Releases (LSE)",
+      "note": "9M26 production 114.6 kboe/d, rev $2,551.1m, Adj EBITDAX $1,784.0m, CFO $1,551.5m, strict FCF +$804.5m; adj net debt cut to $988.5m (0.43x), liquidity $1.90bn; $750m 2029 & $686.3m 2031 Notes."
+    },
+    {
+      "issuer_id": "ithaca_energy",
+      "sector": "Energy",
+      "topic": "UK Windfall Tax (EPL) Sunset & 52.4% Delek Group Control",
+      "source": "Ithaca Energy FY25 AR & UK Autumn Budget 2026",
+      "note": "Effective tax rate pushed to 78% under UK EPL until Mar-30 sunset; RBL extended to Dec-32 provides $1.9bn liquidity cushion alongside Shell-JV Tornado acquisition ($195m)."
+    }
+  ]
+}

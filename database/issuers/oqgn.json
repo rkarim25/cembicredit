@@ -324,6 +324,19 @@
       "ebitda": 81.8,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.26,
+      "ebitda": 81.8,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ]
 }

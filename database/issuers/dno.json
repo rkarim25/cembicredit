@@ -400,6 +400,19 @@
       "ebitda": 333.3,
       "fcf": 58.8,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.3,
+      "ebitda": 333.3,
+      "fcf": 58.8,
+      "guidance_status": "On Track"
     }
   ]
 }

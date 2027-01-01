@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "id": "b2gold",
+    "name": "B2Gold Corp.",
+    "ticker": "BTG",
+    "country": "Namibia",
+    "region": "Africa",
+    "sector": "Materials",
+    "type": "corp",
+    "rating": "NR (Convertible Senior Notes $460m / RCF $800m)",
+    "tier": "HY",
+    "benchmark_bond": "B2Gold 2.75% Convertible Senior Unsecured Notes due Feb 2030 ($460m)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "B2Gold_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/B2Gold_Credit_Model.xlsx",
+    "last_updated": "2027-01-01",
+    "model_type": "corp",
+    "financials_currency": "USD",
+    "provenance": "Initiated 01-Jan-27 from SEC Form 40-F FY2025 (2024A/2025A Audited IFRS, USD m) & Form 6-K 3Q/9M 2026 Interim FS (30-Sep-26); quotes await [BBG].",
+    "fcf_2024a": -52.4,
+    "fcf_2025a": 14.6,
+    "net_leverage_2024a": 0.11,
+    "net_leverage_2025a": 0.12,
+    "notion_id": "4481d0ad-68c6-8198-afbe-fa7bb9ec8f31"
+  },
+  "fcf_accounting_rule": "In B2Gold's IFRS Statement of Cash Flows, operating cash flow ($877.6m FY24 incl. $500m prepaid gold proceeds; $895.8m FY25 after $288.8m prepaid delivery; $699.3m 9M26 after $291.2m final prepaid delivery) is AFTER cash income taxes paid ($360.0m FY24, $502.0m FY25, $399.0m 9M26) and BEFORE interest & commitment fees paid in CFF ($11.6m FY24, $18.4m FY25, $18.8m 9M26) and capex ($918.4m FY24, $862.8m FY25, $547.1m 9M26). Strict FCF = CFO - Capex - Cash Interest: -$52.4m (FY24), +$14.6m (FY25), +$133.4m (9M26).",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "B2Gold Corp. SEC Form 40-F FY2025 (2024 Audited Comparative IFRS, USD m)",
+      "revenue": 1902.0,
+      "ebit": -248.3,
+      "da": 367.4,
+      "calculated_ebitda": 922.6,
+      "ebitda": 922.6,
+      "ebitda_margin_pct": 48.5,
+      "net_profit": -626.7,
+      "cfo": 877.6,
+      "ocf": 877.6,
+      "capex": 918.4,
+      "cash_interest": 11.6,
+      "tax_expense": 360.0,
+      "fcf": -52.4,
+      "cash": 337.0,
+      "gross_debt": 437.9,
+      "net_debt": 100.9,
+      "net_leverage": 0.11,
+      "total_assets": 4814.0,
+      "equity": 3035.7,
+      "observations": {
+        "notes": "FY24 rev $1,902.0m, EBIT -$248.3m (burdened by -$876.4m Fekola/Goose impairments & +$72.9m disposal gains; ex-impairment/disposal calc EBITDA $922.6m), CFO $877.6m (incl. $500m prepaid gold proceeds) - $918.4m capex - $11.6m cash int = -$52.4m strict FCF."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "B2Gold Corp. SEC Form 40-F FY2025 (Audited Consolidated IFRS, USD m)",
+      "revenue": 3061.2,
+      "ebit": 1382.3,
+      "da": 440.8,
+      "calculated_ebitda": 1823.1,
+      "ebitda": 1823.1,
+      "ebitda_margin_pct": 59.6,
+      "net_profit": 426.7,
+      "cfo": 895.8,
+      "ocf": 895.8,
+      "capex": 862.8,
+      "cash_interest": 18.4,
+      "tax_expense": 502.0,
+      "fcf": 14.6,
+      "cash": 380.4,
+      "gross_debt": 598.3,
+      "net_debt": 217.9,
+      "net_leverage": 0.12,
+      "total_assets": 5879.3,
+      "equity": 3641.5,
+      "observations": {
+        "notes": "FY25 rev $3,061.2m (+60.9% YoY), EBIT $1,382.3m, D&A $440.8m -> Calc EBITDA $1,823.1m (59.6%), NPAT $426.7m. CFO $895.8m (after -$288.8m prepaid gold delivery & $502.0m taxes paid) - $862.8m capex - $18.4m cash int = +$14.6m strict FCF. Debt $598.3m ($375.3m conv + $143.8m RCF + $27.0m equip + $52.2m leases) vs $380.4m cash -> $217.9m net debt (0.12x)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "B2Gold Corp. SEC Form 6-K 3Q/9M 2026 Interim FS (30-Sep-26, USD m)",
+      "revenue": 2784.5,
+      "ebit": 1685.6,
+      "da": 401.4,
+      "calculated_ebitda": 1593.9,
+      "ebitda": 1593.9,
+      "ebitda_margin_pct": 57.3,
+      "net_profit": 1038.7,
+      "cfo": 699.3,
+      "ocf": 699.3,
+      "capex": 547.1,
+      "cash_interest": 18.8,
+      "tax_expense": 399.0,
+      "fcf": 133.4,
+      "cash": 293.6,
+      "gross_debt": 546.2,
+      "net_debt": 252.6,
+      "total_assets": 6220.0,
+      "equity": 4405.9,
+      "observations": {
+        "notes": "9M26 gold rev $2,784.5m (+38.7% YoY), EBIT $1,685.6m (incl. $292.4m sale gain + $253.5m impairment reversal - $52.8m writeoff -> ex-one-offs EBIT $1,192.5m + $401.4m D&A = $1,593.9m Calc EBITDA), NPAT $1,038.7m. CFO $699.3m (after final -$291.2m prepaid gold delivery & $399m taxes paid) - $547.1m capex - $18.8m cash int = +$133.4m FCF. Gross debt $546.2m (conv $386.5m + RCF $90.4m [$95m drawn / $705m avail] + equip $19.8m + leases $49.6m) + $254.4m gold stream."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "B2Gold Corp. 2.75% Convertible Senior Unsecured Notes due Feb 2030",
+      "instrument_type": "Convertible Senior Unsecured Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 460.0,
+      "coupon": "2.750% Fixed",
+      "maturity": "2030-02-01",
+      "seniority": "Senior Unsecured",
+      "governing_law": "New York / Canadian",
+      "notes": "Issued 28-Jan-25 ($460m aggregate principal; carrying debt value $386.5m at 30-Sep-26 Note 11)."
+    },
+    {
+      "tranche_name": "$800m Revolving Credit Facility (+ $200m Accordion)",
+      "instrument_type": "Senior Secured Revolving Credit Facility",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 95.0,
+      "coupon": "SOFR + margin",
+      "maturity": "2028-12-17",
+      "seniority": "Senior Secured",
+      "governing_law": "New York / Canadian",
+      "notes": "$95.0m drawn ($90.4m carrying) and $705.0m undrawn available at 30-Sep-26; matures 17-Dec-2028."
+    },
+    {
+      "tranche_name": "Goose Mine Gold Stream Obligation & Equipment Loans",
+      "instrument_type": "Gold Stream Derivative Liability & Equipment Debt",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 274.2,
+      "coupon": "Gold Delivery Stream (2.78%/1.44%/1.01% Goose) / Equip Loans",
+      "maturity": "2026-2035",
+      "seniority": "Asset-Linked Stream / Equipment Secured",
+      "governing_law": "Canadian",
+      "notes": "$254.4m fair-value gold stream (Note 15) + $19.8m equipment loans ($49.6m leases); $500m prepaid gold sales fully delivered by 30-Sep-26!"
+    }
+  ],
+  "debt_maturities": {
+    "2026": 8.0,
+    "2027": 25.0,
+    "2028": 98.0,
+    "2029": 5.0,
+    "2030_plus": 489.0,
+    "total_outstanding_usd_m": 625.0,
+    "source": "9M26 Note 11 principal ($460m 2030 Conv + $95m 2028 RCF + $19.8m equip + $49.6m leases; excludes $254.4m gold stream)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 95.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 95.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 4.0,
+    "restructuring_framework": "Canadian CBCA / US Chapter 15",
+    "thesis": "Negligible 0.12x net leverage ($252.6m net debt vs ~$2.1bn annualised EBITDA), $998.6m total liquidity ($293.6m cash + $705m undrawn RCF), and prepaid gold obligation cleared in 9M26."
+  },
+  "covenant_analysis": {
+    "debt_incurrence_covenant": "Full $800m RCF compliance; 0.12x net leverage leaves massive headroom.",
+    "restricted_payments_covenant": "Paid $78.1m dividends & $205.2m NCIB buybacks in 9M26 while turning FCF positive.",
+    "change_of_control_put": "Fundamental change conversion/put protection on $460m 2030 Convertible Notes.",
+    "negative_pledge": "2030 Convertibles rank senior unsecured behind $800m secured RCF ($95m drawn)."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "$800m International Syndicated Revolving Credit Facility (+ $200m Accordion)",
+    "total_committed_capacity_usd_m": 800.0,
+    "drawn_amount_usd_m": 95.0,
+    "undrawn_available_usd_m": 705.0,
+    "drawn_margin": "SOFR + RCF Margin",
+    "undrawn_commitment_fee": "N/A",
+    "maturity": "2028-12-17",
+    "syndicate_banks": "International Syndicate",
+    "rcf_financial_covenants": "$705m undrawn RCF + $293.6m cash = $998.6m liquidity at 30-Sep-26; Goose Mine now ramping after capex peak.",
+    "data_quality": "Filings-Backed (SEC Form 6-K Note 11 & Form 40-F)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Post-Prepay Cash Generation & Goose Mine Ramp",
+      "management_target": "Full prepaid gold delivery completed in 9M26; falling capex as Goose & Fekola Regional scale",
+      "current_runrate": "9M26 $699.3m CFO (even after $291.2m non-cash prepay delivery) -> +$133.4m strict FCF; $0 prepaid gold left",
+      "tracking_status": "Inflecting Positively (Prepay Burden Cleared)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-25",
+    "period_reporting": "FY 2026 Audited Consolidated Financial Statements (SEC Form 40-F / 6-K)",
+    "confirmation_status": "Estimated (Annual Late-February Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-01",
+    "verdict": {
+      "stance": "Constructive / Ultra-Low Leverage Africa/Global Gold Miner (0.12x Net Leverage)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "B2Gold combines ~$1.6bn 9M26 EBITDA and 0.12x net leverage ($252.6m net debt) with $998.6m liquidity ($293.6m cash + $705m undrawn RCF) and zero remaining prepaid gold deliveries after settling the $500m facility in 9M26. While Mali fiscal/tax exposure (Fekola, $399m 9M26 cash tax, $375m VAT receivables) warrants discipline, Goose capex is rolling off sharply."
+    },
+    "positives": [
+      "Ultra-low 0.12x net leverage ($546.2m gross debt vs $293.6m cash) and $705m undrawn RCF maturing Dec-2028.",
+      "$500m prepaid gold sales fully delivered by 30-Sep-26 ($291.2m final delivery in 9M26), unlocking >$300m/yr of clean cash flow.",
+      "Diversified production across Otjikoto (Namibia), Fekola (Mali), Masbate (Philippines), and newly commissioned Goose (Canada)."
+    ],
+    "negatives": [
+      "Mali fiscal & regulatory concentration: Fekola remains core earnings contributor amid high royalties ($344.5m 9M26) and $374.7m VAT receivables.",
+      "Elevated 2025-26 capex cycle ($862.8m FY25, $547.1m 9M26) and $283.3m combined 9M26 dividends/buybacks kept cash near $294m.",
+      "Structural subordination of $460m 2030 Convertibles behind $800m secured RCF and $254.4m Goose gold stream."
+    ],
+    "background": {
+      "business_overview": "Senior gold producer operating Fekola (Mali), Otjikoto (Namibia), Masbate (Philippines), and Goose (Nunavut, Canada).",
+      "asset_perimeter": "$6.22bn total assets ($4.08bn mining interests, $374.7m VAT receivables, $4.41bn equity) at 30-Sep-26.",
+      "ownership_governance": "NYSE/TSX-listed (BTG / BTO, $4.41bn equity); widely held institutional shareholder base."
+    },
+    "recent_drivers": [
+      "9M26 gold revenue +38.7% YoY to $2,784.5m, NPAT $1,038.7m, strict FCF +$133.4m despite $291.2m final prepaid gold delivery.",
+      "Completed $324.9m mining asset disposal proceeds in 9M26 and reduced RCF draw from $144m to $95m."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-25",
+        "event": "FY2026 audited full-year results & 2027 capex/Goose production guidance."
+      },
+      {
+        "date": "2027-05-06",
+        "event": "Q1 2027 results — first clean post-prepay cash conversion print."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "With the $500m prepaid gold obligation fully retired, what is management's capital allocation split between RCF paydown and NCIB buybacks in 2027?",
+        "relevance": "Determines net cash build vs equity returns."
+      },
+      {
+        "question": "What is the expected timeline for recovering the $329.6m long-term VAT receivables in Mali and operating jurisdictions?",
+        "relevance": "Material working capital liquidity unlock."
+      },
+      {
+        "question": "How is Goose Mine ramping toward steady-state costs and capex roll-off in 2027?",
+        "relevance": "Key driver of consolidated FCF inflection."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Initiated Coverage from SEC Form 40-F FY25 & Form 6-K 9M26",
+      "source": "B2Gold Corp. SEC Form 40-F FY25 & Form 6-K 30-Sep-26",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated corporate model covering 2024A-9M26 ($3,061.2m FY25 rev, $1,823.1m Calc EBITDA, +$133.4m 9M26 FCF, $252.6m net debt) and $460m 2030 Convertibles + $800m RCF."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (Convertible Senior Notes $460m / RCF $800m)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.11,
+      "ebitda": 922.6,
+      "fcf": -52.4,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "b2gold",
+      "sector": "Materials",
+      "topic": "9M26 FCF Inflection & Post-Prepay Inflection (+$133m Strict FCF ex $470m Prepays)",
+      "source": "B2Gold Corp. 3Q26 6-K MDA & FS / FY25 40-F (SEC EDGAR)",
+      "note": "9M26 rev $2,784.5m, Calc EBITDA $1,593.9m, CFO $787.2m (weighted down by final $470m gold prepay deliveries); net debt $252.6m (0.14x); Goose mine ramp and Antelope/Gramalote upside."
+    },
+    {
+      "issuer_id": "b2gold",
+      "sector": "Materials",
+      "topic": "Mali Regime Tax Overhaul & $460m 2.75% 2030 Convertibles",
+      "source": "B2Gold FY25 40-F / 3Q26 SEC 6-K",
+      "note": "Fekola complex (~50%+ production) transitioned to 2023 Mali Mining Code (+$206m FY24 settlement + ~35% state/local share); $460m 2.75% Feb-30 Convertibles + $800m RCF ($400m drawn)."
+    }
+  ]
+}

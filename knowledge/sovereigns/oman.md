@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 01-Jan-27: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -84,3 +84,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 06-Dec-26 (CEMBI credit & news pass)
 - [Snapshot] Fitch Ratings affirmed Oman's Long-Term IDR at `BBB-` and revised the Outlook to Positive from Stable on 04-Dec-26, citing fiscal prudence, a projected 0.8% of GDP budget surplus in 2026, and government debt declining toward 29.9% of GDP (Fitch Ratings, 04-Dec-26).
+
+### 01-Jan-27 (CEMBI news integration — Early-2027 Issuance Watch)
+- [Market] Market reports on 31-Dec-26 flagged Oman (Baa3/BBB-/BBB-) exploring early-2027 international Eurobond issuance ahead of ~$3bn in 2027 external bond maturities (including ~$1.63bn maturing in March 2027), while remaining price-sensitive amid US 10Y Treasury yields spiking above 5.10% and elevated Middle East geopolitical risk (9fin / Market Reports, 31-Dec-26).

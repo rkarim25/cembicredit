@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
     "tier": "CCC",
-    "benchmark_bond": "Bilateral & IFI Senior Secured Bank Facilities (\u20ac198.1m Bank Debt + \u20ac140.7m Leases; No Public Eurobond)",
+    "benchmark_bond": "Bilateral & IFI Senior Secured Bank Facilities (€198.1m Bank Debt + €140.7m Leases; No Public Eurobond)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -231,12 +231,12 @@
       {
         "date": "2026-12-31",
         "event": "31-Dec-26 Financial Covenant Test & Waiver Execution",
-        "impact": "High \u2014 failure to secure lender waivers risks cross-default / reclassification of EUR 81.4m LT debt."
+        "impact": "High — failure to secure lender waivers risks cross-default / reclassification of EUR 81.4m LT debt."
       },
       {
         "date": "2027-04-15",
         "event": "FY2026 Audited Annual Report & EY Audit Opinion",
-        "impact": "High \u2014 confirms waiver documentation and post-harvest working-capital release."
+        "impact": "High — confirms waiver documentation and post-harvest working-capital release."
       }
     ],
     "management_questions": [
@@ -270,6 +270,28 @@
       "ebitda": 159.35,
       "fcf": 87.2,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.69,
+      "ebitda": 159.35,
+      "fcf": 87.2,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "astarta",
+      "sector": "Consumer",
+      "topic": "Note 2b 31-Dec-26 Covenant Breach Disclosure & 9M26 EBITDA Compression",
+      "source": "Astarta Holding PLC 9M26 Interim FS & AR25 (WSE)",
+      "note": "9M26 rev EUR 307.9m, EBITDA EUR 39.9m (-61% YoY), net loss -EUR 28.8m, strict FCF +EUR 3.4m (vs -EUR 91.4m FY25); Note 2b explicitly flags expected 31-Dec-26 bank covenant breach requiring waiver."
     }
   ]
 }

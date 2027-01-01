@@ -730,6 +730,19 @@
       "ebitda": 1950.0,
       "fcf": -610.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Ba3 (Moody's) / BB- (S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 1950.0,
+      "fcf": -610.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "recovery_analysis": {

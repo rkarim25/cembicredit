@@ -4,9 +4,9 @@ _Page created 25-Nov-26 from `database/issuers/petra_diamonds.json`. Dated, sour
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
-- Rating as recorded: B- Stable (S&P Dec-26 post-restructuring, up from SD).
+- Rating as recorded: B- (S&P Dec-26) / Missed 31-Dec-26 2L Coupon Watch.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
 |---|---:|---:|---:|---:|---:|---:|

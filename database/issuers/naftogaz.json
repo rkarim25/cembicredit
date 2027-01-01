@@ -16,7 +16,7 @@
     "model_file": "Naftogaz_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-810f-bf5b-e2f2f02690ca",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Naftogaz_Credit_Model.xlsx",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "model_type": "corp",
     "financials_currency": "UAH",
     "provenance": "Updated 30-Dec-26 from Naftogaz Unaudited 9M 2026 Condensed Consolidated Interim FS (incl. 31-Dec-25 BS comparative & Note 880000.15 borrowings, UAH m).",
@@ -137,7 +137,7 @@
     "source": "Jul-26 \u20ac1.2bn Eurobond restructuring pushed all principal out to Jan-2032 (EUR) and Jan-2033 (USD)."
   },
   "credit_view": {
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "verdict": {
       "stance": "Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes",
       "target_price": null,
@@ -162,6 +162,7 @@
       "ownership_governance": "100% Cabinet of Ministers of Ukraine."
     },
     "recent_drivers": [
+      "30-Dec-26 / 01-Jan-27 Update: Ukrgasvydobuvannya launched international PSA partner tender across 4 gas blocks (30-Dec); residential gas tariff fixed at UAH 7.96/cbm through Apr-27 while NEURC lifted business gas distribution tariffs 76%-94% eff. 01-Jan-27.",
       "2026-12-31: >400 Infrastructure Attacks Suffered in 2026 (~2x 2025 Frequency) \u2014 Naftogaz disclosed >400 Russian attacks on gas production/storage infrastructure in 2026 (~2x 2025 intensity) ahead of 30-Dec-26 grid strikes and the 15-Jan-27 8.95% restructured bond coupon date.",
       "9M26 Note 880000.15 debt overhaul verified: EBRD EUR 500m (UAH 24.5bn) extended to 5-Jun-29 with Canada guarantee; Kondor Eurobonds (UAH 63.7bn) extended to Jan-2032/Jan-2033 at 8.95%; EBRD SCRF provided UAH 4.36bn gas grant alongside CFO UAH 37.7bn / FCF UAH 4.8bn.",
       "Swiss CHF 50m Winter Gas Guarantee Finalized (22\u201323 Dec-26): Switzerland's Federal Council finalized a multi-use CHF 50m guarantee via SERV supporting gas procurement from Swiss traders (Axpo Solutions AG), alongside INGO board liability cover.",
@@ -685,6 +686,19 @@
       "ebitda": null,
       "fcf": null,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Restructured (Jul-26) / CCC",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
     }
   ],
   "recovery_analysis": {
@@ -697,6 +711,13 @@
     "thesis": "Naftogaz completed a landmark July 2026 restructuring of its \u20ac1.2bn Kondor Finance Eurobonds (>90% consent), pushing \u20ac695m to Jan-2032 and $584m to Jan-2033 at 8.95% coupons and eliminating near-term refinancing cliffs. War damage (229 strikes in 2025), winter gas import needs, and PSO receivables keep fundamental risk elevated. Structural recovery anchored by Ukraine energy asset perimeter and NAFTO 8.95% Jan 2033 ($584M, XS2027393938) seniority."
   },
   "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Ukrgasvydobuvannya 4-Block PSA Tender & Jan-27 Gas Distribution Tariff Hike",
+      "source": "Naftogaz / Ukranews / NEURC (30-31 Dec 2026)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Launched international PSA tender for four gas blocks while NEURC enacted 76%-94% business distribution tariff increases eff. 01-Jan-27."
+    },
     {
       "date": "2026-12-31",
       "title": ">400 Infrastructure Attacks Suffered in 2026 (~2x 2025 Frequency)",

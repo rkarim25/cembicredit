@@ -16,7 +16,7 @@
     "model_file": "AngloGold_Ashanti_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-816e-97c8-f51a85d14f86",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/AngloGold_Ashanti_Credit_Model.xlsx",
-    "last_updated": "2026-12-26",
+    "last_updated": "2027-01-01",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "financials built 25-Nov-26 from AngloGold Ashanti FY24/FY25 SEC 20-F & Q3 2026 Financial Results (Nov-26); quotes await [BBG]",
@@ -46,7 +46,8 @@
       "cash_interest": 126.0,
       "tax_expense": 189.0,
       "fcf": 752.0,
-      "gross_debt": 1984.0
+      "gross_debt": 1984.0,
+      "ocf": 1968.0
     },
     {
       "period": "2025A",
@@ -70,7 +71,10 @@
       "cash_interest": 164.0,
       "tax_expense": 758.0,
       "fcf": 3171.0,
-      "gross_debt": 2044.0
+      "gross_debt": 2044.0,
+      "ocf": 4784.0,
+      "total_assets": 15078.0,
+      "equity": 9916.0
     },
     {
       "period": "Q326",
@@ -110,7 +114,7 @@
       "cfo": 4521.0,
       "capex": 1412.0,
       "cash_interest": 90.0,
-      "tax_expense": 1022.0,
+      "tax_expense": 1019.0,
       "fcf": 2617.0,
       "cash": 3060.0,
       "fcf_bridge": {
@@ -127,7 +131,11 @@
       "reported_ebitda": 5833.0,
       "ebitda": 5833.0,
       "gross_debt": 1804.0,
-      "net_debt": -1256.0
+      "net_debt": -1256.0,
+      "ocf": 4521.0,
+      "net_profit": 3581.0,
+      "total_assets": 16227.0,
+      "equity": 11163.0
     }
   ],
   "capital_structure_tranches": [
@@ -694,6 +702,19 @@
       "date": "2026-12-31",
       "period_name": "2026-12-31",
       "timestamp": "2026-12-31T05:34:46.151116",
+      "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.21,
+      "ebitda": 2747.0,
+      "fcf": 752.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
       "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
       "price": null,
       "ytm": null,

@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/ihs.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
-- IHS 10.25% 2027: price 91.5, YTM 10.25%, spread 590bp (as of 2026-12-27).
+- IHS 10.25% 2027: price 91.5, YTM 10.25%, spread 590bp (as of 2027-01-01).
 - Rating as recorded: B+ / B2.
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |

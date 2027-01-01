@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 31-Dec-26: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 01-Jan-27: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -301,3 +301,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 - [Calendar] 20-Jan-27: Bank of Ghana policy decision, meeting 18 to 20-Jan-27 (BoG, 18-Nov-26)
 - [Calendar] 16-Feb-27: DDEP payment of GH¢40.1bn before buybacks (2027 Budget Speech, 12-Nov-26)
 - [Calendar] 02-Jul-27: Eurobond payment of US$580m (2027 Budget Speech, 12-Nov-26)
+
+### 01-Jan-27 (CEMBI news integration — Sinking Fund Pre-Funding Check)
+- [Fiscal] Ahead of the scheduled 02-Jan-27 US$590m Eurobond debt service maturity, Ministry of Finance sinking fund buffers stood at ~US$480m in the US Dollar Sinking Fund (11-Nov-26, tracking ~US$600m target by Dec-26 to fully pre-fund the Jan-27 payment) alongside ~GH¢29bn accumulated in the Cedi Sinking Fund for Feb-27 DDEP obligations; Finance Minister Forson targeted pre-clearing obligations around 31-Dec-26 (GhanaWeb / GNA / MoF, Dec-26).

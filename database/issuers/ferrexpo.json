@@ -420,6 +420,19 @@
       "ebitda": 69.3,
       "fcf": -9.8,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -1.45,
+      "ebitda": 69.3,
+      "fcf": -9.8,
+      "guidance_status": "On Track"
     }
   ]
 }

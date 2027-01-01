@@ -16,7 +16,7 @@
     "model_file": "Braskem_Credit_Model.xlsx",
     "notion_id": "3e31d0ad68c6819baaa2de6d03346ec9",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Braskem_Credit_Model.xlsx",
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "cognitive_credit_id": "braskem",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/braskem/description",
     "model_type": "corp",
@@ -2113,10 +2113,23 @@
       "ebitda": 5759.0,
       "fcf": -2330.0,
       "guidance_status": "Under Watch"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+      "price": 51.8,
+      "ytm": 19.8,
+      "spread_bp": 1580,
+      "net_leverage": 10.2,
+      "ebitda": 5759.0,
+      "fcf": -2330.0,
+      "guidance_status": "Under Watch"
     }
   ],
   "credit_view": {
-    "last_updated": "2026-12-31",
+    "last_updated": "2027-01-01",
     "verdict": {
       "stance": "Distressed Restructuring / Late-Nov-26 Agreement in Principle (> $10.9bn Claims)",
       "target_price": null,
@@ -2142,6 +2155,7 @@
       "ownership_governance": "Novonor (controlling voting shareholder, bank-pledged shares) and Petrobras (co-controlling / major shareholder) locked in protracted governance and equity-injection negotiations."
     },
     "recent_drivers": [
+      "30-Dec-26 Form 6-K: Extended commercial credit limit agreement with Petrobras through 31-Mar-2027 and expanded facility limit from R$350m to R$2.35bn to support feedstock liquidity during restructuring.",
       "2026-12-31: Petrobras Naphtha Commercial Credit Facility Extended to 31-Mar-27 (R$2.35bn) \u2014 Extended commercial raw-material naphtha credit facility with Petrobras through 31-Mar-27 with R$2.35bn limit, preserving critical feedstock liquidity during Braskem's S\u00e3o Paulo RJ creditor-adhesion window through 17-Jan-27.",
       "Late-Dec-26 Judicial & Trade Milestones: Sao Paulo bankruptcy court ordered Braskem to submit its definitive recuperacao extrajudicial plan matching Nov-23 AIP within 30 days and extended stay to 20-Jun-27, while Brazil Gecex enacted definitive PE/PP antidumping duties through Dec-2031.",
       "Late-Dec 2026: Brazil's Executive Management Committee (Gecex) approved full antidumping duties on US/Canadian PE imports through Apr-2031 and extended PP duties on South Africa/India through Dec-2031, supporting domestic resin spreads alongside Borealis supply renewal amid $10.9bn RJ stay.",
@@ -2231,6 +2245,13 @@
     }
   ],
   "historical_notes": [
+    {
+      "date": "2027-01-01",
+      "title": "Petrobras Commercial Credit Limit Extended to 31-Mar-27 & Expanded to R$2.35bn",
+      "source": "Braskem SEC Form 6-K (30-Dec-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Extended Petrobras feedstock credit line through 31-Mar-27 and lifted limit from R$350m to R$2.35bn."
+    },
     {
       "date": "2026-12-31",
       "title": "Petrobras Naphtha Commercial Credit Facility Extended to 31-Mar-27 (R$2.35bn)",

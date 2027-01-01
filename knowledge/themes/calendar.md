@@ -45,11 +45,6 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 | tbc | NBR (Romania) | Autumn monetary policy meeting date not found in the sources checked (2025 pattern: 12-Nov); confirm on bnr.ro | [REZA] or next Romania run |
 
 ## From runs (date first; verify before relying on it)
-- 18-Dec-26: Aragvi / Trans-Oil first monthly rolling 3-month cash flow forecast delivery under consent terms (Aragvi consent notice, Dec-26)
-- 18-Dec-26: Braskem SDNY Chapter 15 & Brazil RJ court documentation ruling window following 07-08 Dec recognition hearings (SDNY / ICIS, Dec-26)
-- 18-Dec-26: Ethiopia expected settlement of $880M 6.15% Jul-2029 restructured Eurobond exchange exiting 3-year sovereign default (MoFED / Fitch, Dec-26)
-- 18-Dec-26: Ethiopia $1.0bn Eurobond exchange settled into $880m 6.15% amortising notes due 15-Jul-29 (98.46% vote); Moody's upgraded to Caa1 Positive (16-Dec), Fitch B- / RD exit upon settlement, S&P CCC+ (MoFED / Fitch / Moody's, Dec-26)
-- 18-Dec-26: Vestel Elektronik (VESTEL) Fitch IDR upgraded from 'C' to 'CCC' following $487.67m Distressed Debt Exchange settlement on 2029 Eurobond (Fitch / Vestel KAP, Dec-26)
 - 21-Dec-26: Sibanye-Stillwater (SSW) $500m 4.25% 2028 convertible bond (XS2725834043) redeemed with 100% conversion into 398,946,762 ordinary shares (total 3,229.5m shares; $0 cash outflow confirmed via 23-Dec SENS)
 - 24-Dec-26: Egypt unveiled post-IMF National Economic Transformation Program (2027-2030) targeting 6.8% real GDP growth and ~20% investment rate by FY30 with semi-annual reporting (SIS / Prime Minister's Office, 24-Dec-26).
 - 28-Dec-26: Sibanye-Stillwater settlement finalisation post-$500m 2028 CB 100% share conversion (XS2725834043) (Sibanye SENS, 23-Dec-26)
@@ -65,7 +60,8 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 31-Dec-26: Vodafone Ukraine (VODUKR) ~$300m 9.625% Feb-27 Eurobond par call redemption step-down ahead of refinancing execution (VF Ukraine Filings, Dec-26)
 - 31-Dec-26: Sampa Otomotiv (SAMPA) Phase 1 (61.7k sqm) Sampa Valley factory completion milestone ahead of 2027 Phase 2 air-spring/foundry capex (Sampa Q3-26 Oslo Bors Report)
 - 31-Dec-26 holiday truce to 02-Jan-27, second window 06-Jan-27 to 08-Jan-27 (Al Jazeera, CBS News, Dec-26) (Ukraine sovereign credit, run 2026-12-23_0800_ukraine-sovereign-credit)
-- 31-Dec-26: Braskem extended Petrobras commercial naphtha credit line through 31-Mar-27 (R$2.35bn limit); Arçelik executive reorganisation with GM reporting to Koç Holding CEO eff. 01-Jan-27; DTEK & Naftogaz navigating 30-Dec Russian grid strikes.
+- 31-Dec-26: Braskem extended Petrobras commercial naphtha credit line through 31-Mar-27 (R$2.35bn limit, Form 6-K 30-Dec); Arçelik executive reorganisation with GM reporting to Koç Holding CEO eff. 01-Jan-27; DTEK & Naftogaz navigating 30-Dec Russian grid strikes (7/10 Kyiv districts up to 21.5h outages); Naftogaz launched 4-block international PSA tender (30-Dec) ahead of NEURC +76%-94% business gas distribution tariff hike eff. 01-Jan-27.
+- 31-Dec-26: Petra Diamonds (PDL) announced via LSE inside-information release that subsidiary Petra Diamonds US$ Treasury Plc cannot make its scheduled ~US$12m (10.5%) coupon due 31-Dec-26 on the Senior Secured 2L Notes due 2030 (XS2289895927), placing post-restructuring liquidity under immediate watch.
 - 01-Jan-27: Georgia Global Utilities / GWP (GEOGLB) GNERC Regulatory Period 4 (2027-2029) Tbilisi water tariff implementation (GGU 9M26 Filings)
 - 02-Jan-27: Eurobond payment of US$590m (2027 Budget Speech, 12-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 04-Jan-27 December CPI release (Hürriyet Daily News, 30-Dec-26) (Turkey sovereign credit, run 2026-12-31_0502_turkey-sovereign-credit)
@@ -75,7 +71,9 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 12-Jan-27: proposed IEBC talks with the opposition (HapaKenya, 25-Dec-26) (Kenya sovereign credit, run 2026-12-28_1000_kenya-sovereign-credit)
 - 13-Jan-27 US December CPI (BLS, 10-Dec-26) (EM macro regime: US rates, dollar, commodities and risk appetite, run 2026-12-30_0800_em-macro-regime-us-rates-dollar-commodities-and-risk-appetit)
 - 15-Jan-27: Ferrexpo plc (FXPO) Q4 / FY 2026 Production Report & Black Sea / Ukrainian Power Utilization Update (Ferrexpo IR Cycle)
-- 15-Jan-27: Petra Diamonds deferred senior debt interest payment date & delayed FY26 audited accounts deadline; $348m net debt / $7m cash watch (S&P SD / Petra release, Nov-26)
+- 15-Jan-27: Petra Diamonds grace-period / standstill update following missed 31-Dec-26 ~$12m 2L coupon & delayed FY26 audited accounts deadline; $348m net debt / $7m cash watch (Petra LSE RNS, 31-Dec-26)
+- 21-Jan-27: CBRT (Turkey) first 2027 MPC policy rate decision (current 1-week repo 36.0%; CBRT Monetary Policy for 2027 framework, Dec-26)
+- 28-Jan-27: Al Rajhi Bank (ALRAJHI) FY2026 audited full-year results & dividend announcement (Tadawul IR cycle)
 - 15-Jan-27: Naftogaz / Kondor Finance restructured €695m Jan-32 (XS2027394233) & $584m Jan-33 (XS2027393938) 8.95% coupon date (Naftogaz restructuring docs, Jul-26)
 - 15-Jan-27: National Treasury release of FY2026/27 Budget Policy Statement (National Treasury, Oct-26) (Kenya sovereign credit, run 2026-10-08_1222_kenya-sovereign-credit)
 - 15-Jan-27 Fitch scheduled review date for Turkey (tafs.uz, 21-Dec-26) (Oil and EM credit: exporters versus importers, run 2026-12-25_0800_oil-and-em-credit-exporters-versus-importers)
@@ -88,7 +86,7 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 20-Jan-27: Bank of Ghana policy decision, meeting 18 to 20-Jan-27 (BoG, 18-Nov-26) (Ghana sovereign credit, run 2026-12-28_0800_ghana-sovereign-credit)
 - 21-Jan-27: Bahrain Mumtalakat Sukuk Holding $500m 4.100% Senior Sukuk final maturity (XS2103157991) (Cbonds / Fitch, Dec-26)
 - 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26) (Local-currency EM rates: ex-ante real rates and FX carry ranking, run 2026-12-24_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank)
-- 21-Jan-27 EU leaders due to revisit 2027 Ukraine financing (Euromaidan Press, 22-Dec-26) (Ukraine sovereign credit, run 2026-12-23_0800_ukraine-sovereign-credit)
+- 21-Jan-27 next NBU rate decision, as reported (Interfax, 28-Dec-26) (Ukraine sovereign credit, run 2027-01-01_0501_ukraine-sovereign-credit)
 - 21-Jan-27 MPC decision (TCMB 2027 calendar) (Turkey, run 2026-12-28_0504_turkey)
 - 21-Jan-27 MPC; next 18-Mar-27 (Hürriyet Daily News, 20-Dec-26) (Turkey sovereign credit, run 2026-12-31_0502_turkey-sovereign-credit)
 - 25-Jan-27: Emirates Islamic FY2026 Consolidated Financial Results (estimated, Emirates Islamic IR, Dec-26)
@@ -102,6 +100,8 @@ Maintained by hand and by runs. Add an entry with its source; remove it after th
 - 30-Jan-27: Arab Bank Plc FY2026 Consolidated Financial Results (estimated, Arab Bank IR, Dec-26)
 - 31-Jan-27: Aragvi / Trans-Oil detailed FY2027 business plan delivery deadline under consent terms (Aragvi consent notice, Dec-26)
 - 31-Jan-27: $2.0bn 7.5% Eurobond matures (africaneurobonds, 25-Dec-26) (Egypt sovereign credit, run 2026-12-25_1000_egypt-sovereign-credit)
+- 31-Jan-27 VAT-exemption bill due to the Rada; adoption by end-Apr-27 (Interfax, Dec-26) (Ukraine sovereign credit, run 2027-01-01_0501_ukraine-sovereign-credit)
+- 01-Feb-27 Eurobond coupons of about US$289m (BondTerminal, 31-Dec-26) (Ukraine sovereign credit, run 2027-01-01_0501_ukraine-sovereign-credit)
 - 03-Feb-27 RBI MPC begins, runs to 05-Feb-27 (RBI coverage, 04-Dec-26) (Local-currency EM rates: ex-ante real rates and FX carry ranking, run 2026-12-24_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank)
 - 05-Feb-27: DNO ASA (DNO) Q4 / FY 2026 Interim Results & Capricorn Energy Offer Closing Update (Oslo Bors / DNO IR Cycle)
 - 07-Feb-27: CEC Bank EUR 281.9m 7.50% SNP (CECRO28E / XS2574275280) first call date / step-to-float reset (CEC Bank H1 2026 Note 16)

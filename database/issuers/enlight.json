@@ -253,12 +253,12 @@
       {
         "date": "2027-02-24",
         "event": "FY2026 Full-Year Results & 2027 Capex / Tax-Equity Plan",
-        "impact": "Medium \u2014 verifies CO-Bar/Country Acres COD conversions and HoldCo leverage ratio."
+        "impact": "Medium — verifies CO-Bar/Country Acres COD conversions and HoldCo leverage ratio."
       },
       {
         "date": "2027-09-01",
         "event": "Series D Debentures First 50% Principal Amortization (~$162m equiv)",
-        "impact": "Low \u2014 easily funded by $420m topco cash + $472m RCF."
+        "impact": "Low — easily funded by $420m topco cash + $472m RCF."
       }
     ],
     "management_questions": [
@@ -292,6 +292,28 @@
       "ebitda": 284.43,
       "fcf": -643.98,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-01",
+      "period_name": "2027-01-01",
+      "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.13,
+      "ebitda": 284.43,
+      "fcf": -643.98,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "enlight",
+      "sector": "Utilities",
+      "topic": "9M26 Scale-Up ($468m Adj EBITDA) vs Heavy Construction Capex & Project Debt",
+      "source": "Enlight Renewable Energy 3Q26 Form 6-K & 20-F (SEC EDGAR)",
+      "note": "9M26 rev & tax benefits $640.7m, Adj EBITDA $468.0m, FY26 guidance lifted to $575m-$590m EBITDA; ~80% non-recourse project debt alongside $420m topco cash + $472m RCF."
     }
   ]
 }
