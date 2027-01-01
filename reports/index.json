@@ -135,15 +135,6 @@
     "path": "reports/pearl-petroleum.md"
   },
   {
-    "topic": "Local-currency EM rates: ex-ante real rates and FX carry ranking",
-    "slug": "local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank",
-    "updated": "24-Dec-26",
-    "status": "Draft",
-    "open_items": 7,
-    "run": "2026-12-24_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank",
-    "path": "reports/local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank.md"
-  },
-  {
     "topic": "Metinvest",
     "slug": "metinvest",
     "updated": "24-Dec-26",
@@ -565,6 +556,15 @@
     "open_items": 14,
     "run": "2027-01-01_0800_gulf-support-and-anchors-for-em-sovereigns",
     "path": "reports/gulf-support-and-anchors-for-em-sovereigns.md"
+  },
+  {
+    "topic": "Local-currency EM rates: ex-ante real rates and FX carry ranking",
+    "slug": "local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank",
+    "updated": "01-Jan-27",
+    "status": "Draft",
+    "open_items": 7,
+    "run": "2027-01-01_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank",
+    "path": "reports/local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank.md"
   },
   {
     "topic": "Ukraine sovereign credit",

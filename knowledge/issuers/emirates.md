@@ -24,6 +24,11 @@ _USD m unless the record says otherwise; audited years only._
 - Moody's revised Colombia's outlook to negative from stable and affirmed Baa3 on 17-Dec-26 (Portafolio and MarketScreener, Dec-26) [30-Dec-26]
 - Fitch affirmed Turkey at BB-, stable outlook, on 17-Jul-26 (Türkiye Today, Jul-26) [30-Dec-26]
 - Moody's raised Egypt to B3 from Caa1 with a positive outlook on 16-Oct-26 (secondary press, Oct-26) [30-Dec-26]
+- Brazil: S&P affirmed BB/B, stable, on 25-Jun-26 (S&P, 25-Jun-26) [01-Jan-27]
+- South Africa: S&P upgraded the foreign-currency rating to BB+ from BB, outlook stable (National Treasury, 28-Nov-26) [01-Jan-27]
+- South Africa: Moody's revised the Ba2 outlook to positive on 22-May-26 (SAnews, May-26) [01-Jan-27]
+- Poland: Moody's cut to A3 from A2, outlook stable, on 18-Sep-26 (Notes from Poland, 19-Sep-26) [01-Jan-27]
+- Poland: S&P revised the outlook to negative, affirmed foreign-currency A- and cut local-currency to A- on 06-Nov-26 (Polish Ministry of Finance, Nov-26) [01-Jan-27]
 
 ## 1. Business and jurisdiction
 ## 2. Financials and liquidity
@@ -36,6 +41,7 @@ _(levels from Reza via [BBG]; never from memory)_
 - DXY was about 106.77 on 30-Dec-26, near a 22-month high (Reuters via Global Banking & Finance, 30-Dec-26) [30-Dec-26]
 - Spreads at 31-Aug-26: EMBI GD 235bp, CEMBI BD 240bp (SSGA, 16-Sep-26) [30-Dec-26]
 - Spreads at 30-Nov-26: EMBI GD 219bp, CEMBI BD 213bp (SSGA, 18-Dec-26) [30-Dec-26]
+- Brent rose 7.13% to USD90.33 and the 10Y UST was about 5.2% on 31-Dec-26 (The National, 31-Dec-26) [01-Jan-27]
 ## 6. Catalysts and events
 - 21-Jan-27 CBRT MPC decision (Turkish Minute, 10-Dec-26) [24-Dec-26]
 - 26-Jan-27 Brazil Copom meeting begins, decision 27-Jan-27 (Focus coverage, 21-Dec-26) [24-Dec-26]
@@ -46,6 +52,10 @@ _(levels from Reza via [BBG]; never from memory)_
 - 13-Jan-27 US December CPI (BLS, 10-Dec-26) [30-Dec-26]
 - 27-Jan-27 FOMC decision, meeting of 26–27-Jan-27 (Federal Reserve calendar, Dec-26) [30-Dec-26]
 - 19-Mar-27 US stopgap funding expires (CNBC, 12-Dec-26) [30-Dec-26]
+- 04-Jan-27 Turkey December CPI [01-Jan-27]
+- 04-Jan-27 Peru December CPI (Trading Economics, Dec-26) [01-Jan-27]
+- 12-Jan-27 Brazil December IPCA [01-Jan-27]
+- 18-Mar-27 CBRT MPC decision, following 21-Jan-27 (MENAFN, 19-Dec-26) [01-Jan-27]
 ## 7. Questions for management
 - Confirm total gross lease + financial debt at 31-Mar-26 and H1 FY27 dividend distributions to ICD.
 - Detail Boeing 777X delivery delays and 2027-2029 fleet capex commitments.
@@ -99,3 +109,20 @@ _(levels from Reza via [BBG]; never from memory)_
 - [Calendar] 13-Jan-27 US December CPI (BLS, 10-Dec-26)
 - [Calendar] 27-Jan-27 FOMC decision, meeting of 26–27-Jan-27 (Federal Reserve calendar, Dec-26)
 - [Calendar] 19-Mar-27 US stopgap funding expires (CNBC, 12-Dec-26)
+
+### 01-Jan-27 (run 2027-01-01_1000_local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank)
+- [External] Turkey: week to 25-Dec-26, gross reserves USD146.44bn, net reserves about USD36.4bn, net reserves ex-swaps about USD7.7bn (Bloomberg HT and Türkiye Today, 31-Dec-26)
+- [Monetary] Turkey: CBRT's 2027 policy text keeps the 5% inflation target (±2pp) and the one-week repo rate as the main instrument (MENAFN, 19-Dec-26)
+- [Fiscal] Turkey: 2027 net monthly minimum wage TRY36,521, up 30% (Turkish Minute, 23-Dec-26)
+- [Monetary] Colombia: 2027 minimum wage agreement of +10.1% to COP1,927,746, reached 15-Dec-26 (Finance Colombia, 18-Dec-26)
+- [Monetary] India: RBI CPI forecasts of 6.3% Oct–Dec 26, 6.1% Jan–Mar 27, 5.8% Apr–Jun 27 and 5.3% Jul–Sep 27 (Business Standard, 04-Dec-26)
+- [Snapshot] Brazil: S&P affirmed BB/B, stable, on 25-Jun-26 (S&P, 25-Jun-26)
+- [Snapshot] South Africa: S&P upgraded the foreign-currency rating to BB+ from BB, outlook stable (National Treasury, 28-Nov-26)
+- [Snapshot] South Africa: Moody's revised the Ba2 outlook to positive on 22-May-26 (SAnews, May-26)
+- [Snapshot] Poland: Moody's cut to A3 from A2, outlook stable, on 18-Sep-26 (Notes from Poland, 19-Sep-26)
+- [Snapshot] Poland: S&P revised the outlook to negative, affirmed foreign-currency A- and cut local-currency to A- on 06-Nov-26 (Polish Ministry of Finance, Nov-26)
+- [Market] Brent rose 7.13% to USD90.33 and the 10Y UST was about 5.2% on 31-Dec-26 (The National, 31-Dec-26)
+- [Calendar] 04-Jan-27 Turkey December CPI
+- [Calendar] 04-Jan-27 Peru December CPI (Trading Economics, Dec-26)
+- [Calendar] 12-Jan-27 Brazil December IPCA
+- [Calendar] 18-Mar-27 CBRT MPC decision, following 21-Jan-27 (MENAFN, 19-Dec-26)
