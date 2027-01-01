@@ -40969,12 +40969,12 @@ window.SOVEREIGNS = [
  {
   "slug": "gulf-support-and-anchors-for-em-s",
   "country": "Gulf support and anchors for EM sovereigns",
-  "region": "Multi-country (Gulf creditors; EM recipients include Egypt, Pakistan, Bahrain, Jordan)",
+  "region": "Cross-regional theme (Middle East, North Africa, South Asia)",
   "group": "Middle East and North Africa",
   "ceemea": true,
-  "asof": "24-Dec-26",
+  "asof": "01-Jan-27",
   "fx_regime": null,
-  "commodity": "Oil: Brent sets Gulf fiscal capacity to fund support; NBK expects USD 90/bbl average in 2026 and USD 80/bbl in 2027",
+  "commodity": "Cross-country theme: oil is the relevant price for Gulf fiscal capacity; Brent March-delivery contract settled at USD 90.33/bbl on 31-Dec-26",
   "ratings": {},
   "imf": {},
   "politics": {

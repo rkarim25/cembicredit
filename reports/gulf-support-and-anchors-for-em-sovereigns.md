@@ -1,173 +1,193 @@
 ---
 topic: Gulf support and anchors for EM sovereigns
 slug: gulf-support-and-anchors-for-em-sovereigns
-updated: 24-Dec-26
-run: 2026-12-24_0800_gulf-support-and-anchors-for-em-sovereigns
+updated: 01-Jan-27
+run: 2027-01-01_0800_gulf-support-and-anchors-for-em-sovereigns
 status: Draft
-open_items: 12
+open_items: 14
 ---
 
 # Gulf support and anchors for EM sovereigns
 
-_Updated 24-Dec-26 · run 2026-12-24_0800_gulf-support-and-anchors-for-em-sovereigns_
+_Updated 01-Jan-27 · run 2027-01-01_0800_gulf-support-and-anchors-for-em-sovereigns_
 
 ## Open items
 1. [REZA] Has Bloomberg or a meeting confirmed the reported one-year renewal of the Saudi USD 5.3bn deposit at the Central Bank of Egypt (CBE), its new maturity, and the roughly USD 10bn of Saudi investments reported in Sep-26?
-2. [MANAGEMENT] CBE or Egypt MoF: which Gulf deposits are committed beyond 15-Dec-26, on what terms, and will the Apr-27 to Sep-28 Saudi instalments be paid or rolled?
-3. [MANAGEMENT] Bahrain MoF: how will the USD 2.5bn of 2027 foreign currency bond redemptions be funded, and is a new GCC package agreed?
-4. [REZA] Is a UAE-led Bahrain loan (reported at up to USD 10bn, unsourced) under discussion, and with what size, tenor and conditions?
-5. [MANAGEMENT] State Bank of Pakistan (SBP): are the Saudi deposits callable or conditional before maturity, and what are the Chinese deposit amounts and tenors?
-6. [REZA] Has any Gulf-side contact (Saudi MoF, ADQ, QIA, PIF) signalled new deposits or equity conversions for Egypt, Pakistan or Bahrain?
-7. [REZA] Any Bloomberg or FT items since Jun-26 on Gulf deposits or stakes for Jordan, Oman, Turkey or Sri Lanka?
-8. [REZA] Do you want deposit-adjusted usable reserves for Egypt and Pakistan added to the sovereign model?
-9. [BBG: EGYPT 2035 Eurobond / YAS yield and Z-spread] Level since the 16-Oct-26 Moody's upgrade and the 15-Dec-26 programme expiry.
-10. [BBG: PAKIS 2036 Eurobond / YAS Z-spread] Level against B-rated peers.
-11. [BBG: BHRAIN 5-year CDS and 2030s USD bond / Z-spread vs OMAN and KSA] How much GCC support is priced in.
-12. [BBG: BRENT / front-month and 12-month forward] Oil level for Gulf fiscal capacity.
+2. [MANAGEMENT] CBE or Egypt MoF: which Gulf deposits are committed beyond 15-Dec-26, and will the Apr-27 to Sep-28 Saudi instalments be paid or rolled?
+3. [MANAGEMENT] CBE: what is the maturity of each Kuwaiti and Qatari deposit, and was Kuwait's Sep-26 USD 2bn tranche renewed?
+4. [MANAGEMENT] Bahrain MoF: how will the USD 2.5bn of 2027 foreign currency bond redemptions be funded, and is a new GCC package agreed?
+5. [REZA] Do Bloomberg or Asharq items on a UAE-led Bahrain loan (reported at up to USD 10bn) give size, tenor, conditions or timing?
+6. [MANAGEMENT] Central Bank of Bahrain: what reconciles the reported Aug/Sep-26 reserve figures of USD 3.8bn, 3.1bn and 2.3bn, and how much of the UAE swap is drawn?
+7. [MANAGEMENT] State Bank of Pakistan (SBP): what is the maturity of the Saudi USD 3bn, are Saudi deposits callable early, and is the Chinese USD 4bn rollover for Mar-27 agreed?
+8. [REZA] Has any Gulf contact (Saudi MoF, ADQ, QIA, PIF) signalled new deposits or equity conversions for Egypt, Pakistan or Bahrain?
+9. [REZA] Any Bloomberg or FT items since Jun-26 on Gulf deposits or stakes for Jordan, Oman, Turkey or Sri Lanka?
+10. [REZA] Do you want deposit-adjusted reserves for Egypt and Pakistan added to the sovereign model?
+11. [BBG: EGYPT 2035 Eurobond / YAS yield and Z-spread] Level since the 15-Dec-26 programme expiry.
+12. [BBG: PAKIS 2036 Eurobond / YAS Z-spread] Level against B-rated peers.
+13. [BBG: BHRAIN 5-year CDS and 2030s USD bond / Z-spread vs OMAN and KSA] How much GCC support is priced in.
+14. [BBG: BRENT / 12-month forward] Oil level for Gulf fiscal capacity.
 
 ## View
-- Gulf support is a conditional liquidity anchor with terms that differ by recipient. It should not be counted as new money or as bondholder recovery support (Medium).
-- Egypt: the programme-linked lock ended with the IMF arrangement on 15-Dec-26. About USD 7.8bn of Saudi money falls due or is scheduled in 2027 if the reported renewal is for one year (inference, Low–Medium).
-- Pakistan: Saudi Arabia is the main Gulf anchor after the USD 3.45bn UAE repayment in Apr-26. SBP FX reserves were about USD 21.8bn on 11-Dec-26 (High).
-- Bahrain: the ratings depend most on Gulf support. Reserves are falling, USD 2.5bn of bonds mature in 2027, and I found no new package (Medium).
-- Jordan: the anchor rests on grants and official finance more than Gulf deposits (Medium).
-- Biggest risk: Gulf support is delayed or conditioned as Bahrain's and Egypt's 2027 payments fall due.
-- Confidence: Medium. Deposit terms beyond headline amounts rest largely on press reports, and no market levels were obtained.
+- Gulf support mainly defers payments and should not be counted as new money or bondholder recovery (Medium).
+- Reliance, highest first: Bahrain, Egypt, Pakistan, Jordan (judgement, Medium).
+- Egypt: the programme-linked deposit lock has lapsed. About USD 9.8bn of Gulf money is scheduled or reported to fall due in 2027 (Low–Medium).
+- Pakistan: SBP reserves were about USD 22.7bn on 24-Dec-26. Saudi and Chinese deposits of USD 12bn equal about 53% of that (Medium).
+- Bahrain: USD 2.5bn of bonds mature in 2027 against USD 3.8bn of reserves, and no new package is confirmed (Medium).
+- Biggest risk: Bahraini support arrives late or with conditions around the March redemption.
+- Confidence: Medium. Deposit tenors rest largely on press reports, and no market levels were obtained.
 
 ## What changed
-- **Egypt programme:** the final reviews were completed on 11-Dec-26 and the arrangement expired on 15-Dec-26.
-- **Egypt deposits:** USD 5bn of Saudi short-term deposits is now long-term with instalments from Apr-27. The separate USD 5.3bn was reportedly renewed for one year.
-- **Egypt rating:** Moody's upgraded to B3, positive, on 16-Oct-26.
-- **Pakistan:** the UAE has been repaid, so the "Saudi, China and UAE USD 12.5bn to Sep-27" line is superseded.
-- **Bahrain, Fitch:** resolved at B, stable (23-Feb-26). The "B+, negative" report and its debt and deficit projections appear to date from Feb-25, not Feb-26.
-- **Bahrain, other:** S&P affirmed B/B on 20-Nov-26, and the 2027 bond maturities are now identified.
-- **Open items:** the Fitch rating and CBE reserve questions are closed. Items 3–5 are new or sharpened.
+- **Egypt 2027 calendar:** the estimate rises from USD 7.8bn (Saudi only) to USD 9.8bn with Kuwait's April tranche.
+- **Egypt reserves:** added the IMF definition under which short-term GCC deposits are not deducted from programme reserves.
+- **Pakistan:** SBP reserves updated from USD 21.8bn (11-Dec-26) to USD 22.7bn (24-Dec-26). The Saudi USD 3bn rollover has no confirmed tenor, and the USD 4bn Chinese deposit falls due in Mar-27.
+- **Bahrain:** reserve estimates conflict. The UAE agreements of 23-Dec-26 disclosed no financial amount.
+- **Jordan:** IMF projections now quantify GCC budget grants.
+- **Syria:** added small Saudi arrears support.
+- **Open items:** none closed. Kuwait/Qatar maturities and Bahrain reserve reconciliation are new.
 
 ## Analysis
+
 ### Egypt
-- The IMF Board completed the final Extended Fund Facility and Resilience and Sustainability Facility reviews on 11-Dec-26, making about USD 2.3bn available. Both arrangements expired on 15-Dec-26 (The Edge, 12-Dec-26, High).
-- The IMF said a successor arrangement is for the authorities to decide (The Edge, 12-Dec-26, Medium). The Prime Minister said on 04-Jun-26 that no further funding programme was needed for now (same source, Medium).
-- Net international reserves were USD 57.57bn at end-Nov-26 (CBE via The Edge, 12-Dec-26, High).
-- Gulf deposits of about USD 18.3bn comprise Saudi Arabia USD 10.3bn, Kuwait USD 4bn and Qatar USD 4bn (Arab Finance citing Asharq Business, Dec-26, Medium). They equal about 32% of reserves.
-- The same report says the IMF expects the deposits to remain available, with no new loan needed in its baseline (Low–Medium). I did not see IMF staff wording or any written post-programme commitment.
-- The earlier assurance not to withdraw the USD 18.3bn ran only to the end of the programme (Amwal Al Ghad, 12-Oct-26, Medium).
-- USD 5bn of Saudi deposits was reclassified as long-term, with equal monthly instalments from Apr-27 to Sep-28 (CBE external position to Mar-26 via Al Manassa, 03-Dec-26; CNBC Arabia, 12-Mar-26, Medium). This implies about USD 2.5bn in 2027.
-- The separate USD 5.3bn due in Oct-26 was reportedly renewed for one year (Al-Araby, 31-Oct-26, Medium–Low). Al Manassa (03-Dec-26) says the CBE has not confirmed it. The renewal adds no reserves.
-- Kuwait's September tranche of USD 2bn was extended from Sep-25 to Sep-26. The April tranche outcome was not reported as of 05-May-26 (Asharq Al-Awsat, Medium). I found no result for the Sep-26 maturity.
-- Ratings: Moody's B3, positive (16-Oct-26). S&P B/B, stable, and Fitch B, stable (affirmed Oct-26) (EnterpriseAM, 11-Oct-26 and 18-Oct-26, Medium).
+- The IMF approved the final programme reviews, unlocking about USD 2.3bn, and both arrangements expired on 15-Dec-26 (SEE News, 12-Dec-26; The Edge, 12-Dec-26, High).
+- The assurance that USD 18.3bn of GCC deposits would not be withdrawn, except for equity purchases, ran only to the programme's end (IMF Country Report 26/224, Aug-26, High).
+- The IMF is reported to expect the deposits to remain available (Arab Finance, Dec-26, search summary, Low–Medium). I found no written commitment after the programme.
+- The deposits are reported as Saudi Arabia USD 10.3bn, Kuwait USD 4bn and Qatar USD 4bn (Arab Finance citing Asharq Business, Dec-26, Medium).
+- Net international reserves were USD 57.57bn at end-Nov-26 (CBE via The Edge, 12-Dec-26, High). The deposits equal about 32% of that figure.
+- The IMF programme definition does not count GCC deposits with original maturity under 360 days as reserve-related liabilities (Country Report 26/224, High).
+- Deducting all USD 18.3bn would leave about USD 39.3bn. This is a stress calculation and may not match any official net measure (Medium).
+
+| Reported 2027 item | USD bn | Basis | Confidence |
+|---|---:|---|---|
+| Saudi instalments, Apr-27 to Dec-27 | about 2.5 | USD 5bn repayable Apr-27 to Sep-28, assumed in equal monthly amounts (Al Manassa, 03-Dec-26) | Medium–Low |
+| Saudi deposit renewed from Oct-26 | 5.3 | Press reports of a one-year renewal; no CBE confirmation | Low–Medium |
+| Kuwait April tranche | 2.0 | Renewal per an unnamed CBE official (Masrawy, 08-Jun-26); one-year term from other press | Low–Medium |
+| Total | about 9.8 | About 17% of end-Nov-26 reserves | Low–Medium |
+
+- The total would be about USD 11.8bn if Kuwait's September tranche was also renewed for one year. I found no confirmed outcome for that tranche.
+- The renewals add no reserves.
+- Ratings: Moody's B3, positive (16-Oct-26); S&P B/B, stable, and Fitch B, stable (Oct-26) (EnterpriseAM, 11-Oct-26 and 18-Oct-26, Medium).
 - S&P cites USD 9.5bn of portfolio outflows and FY25/26 interest at 68% of revenue (EnterpriseAM, 11-Oct-26, Medium).
 
 ### Pakistan
-- SBP FX reserves were about USD 21.8bn on 11-Dec-26. The SBP expects about USD 23bn by end-Dec-26 and USD 25bn by end-FY27 (SBP Monetary Policy Statement, 14-Dec-26, High).
-- The 11-Dec figure precedes the USD 1.2bn IMF disbursement (Dawn, 16-Dec-26, High). I found no 18-Dec figure.
-- The UAE was repaid USD 3.45bn, completed on 23-Apr-26 (Khaleej Times; Dawn, Apr-26, High).
-- Saudi deposits total USD 8bn, including USD 3bn added in Apr-26, with USD 5bn extended to Dec-28 (Tribune, 29-Jul-26, Medium). This is about 37% of the 11-Dec reserve figure.
-- The April 2026 signing statement on the USD 3bn did not state a tenor (Arab News, 17-Apr-26, Medium).
-- The UAE exit shows that a repeatedly rolled Gulf deposit can be called (High on the event).
-- Ratings: S&P B, stable (22-Jul-26, Medium). Moody's B3 (24-Aug-26) and Fitch B- (13-Apr-26) come from an aggregator (pakera.pk, Low–Medium).
+- SBP reserves rose USD 144m to USD 22.69bn in the week to 24-Dec-26 (Pakera, 01-Jan-27, Medium). The prior week was USD 22.55bn, including the IMF inflow (economy.com.pk, 28-Dec-26, Medium).
+- Saudi deposits total USD 8bn, of which USD 5bn runs to Dec-28 (Tribune, 29-Jul-26, Medium).
+- The finance minister confirmed the rollover of the other USD 3bn in Nov-26. No official tenor was found (Anadolu and Nukta, Nov-26, Medium). A one-year Dawn report found in search dates from Dec-25.
+- China's USD 4bn deposit is due for rollover in Mar-27. The assurance rests on finance ministry sources and is subject to final confirmation (Nukta, 05-Nov-26, Medium).
+- Kuwait is expected to extend a USD 300m facility (same source, Medium).
+- Saudi deposits equal about 35% of the 24-Dec reserve figure, and Saudi plus Chinese deposits about 53%.
+- Pakistan completed repayment of USD 3.45bn to the UAE on 23-Apr-26 (Khaleej Times; Dawn, Apr-26, High). A history of rollovers is therefore no commitment.
+- Press references to a Saudi, Chinese and UAE USD 12.5bn pledge to Sep-27 conflict with that repayment and should not be relied on.
+- Ratings: S&P B, stable (22-Jul-26); Moody's B3, stable (24-Aug-26); Fitch B-, stable (13-Apr-26, search summary) (Medium).
 
 ### Bahrain
-- S&P affirmed B/B, stable, on 20-Nov-26, citing expected Gulf support (Investing.com via Yahoo, Medium).
-- Gross FX reserves fell from USD 6.3bn in Feb-26 to USD 3.8bn in Sep-26, despite a USD 1bn bond in June (same source, Medium).
-- Foreign currency bond redemptions in 2027 are USD 2.5bn: USD 1bn in March, USD 500m in August and USD 1bn in September (S&P research update via search summary, page not opened, Medium). AGSI puts total foreign currency debt repayments at USD 2.7bn in each of 2027 and 2028, and USD 4.5bn in 2029 (30-Nov-26, Medium).
-- The UAE swap, signed in Apr-26, is about USD 5.4bn (BHD 2bn) (S&P via Investing.com, Medium).
-- S&P projects a 2026 deficit of 12.3% of GDP, net general government debt of 155% of GDP by 2029, and interest near 45% of revenue (Medium).
-- Fitch cut to B from B+, stable, on 23-Feb-26 (Semafor, 25-Feb-26; Reuters via ARY, Medium–High). Moody's is B2, outlook negative (Apr-26, Medium).
-- AGSI expects more Gulf support, possibly with stricter conditions, but warns that consensus may not form before year-end (30-Nov-26, Medium).
-- The report of a UAE-led loan of up to USD 10bn names no original source (Geopolitics Central, 10-Nov-26, Low).
+- S&P affirmed B/B, stable, on 20-Nov-26 (Investing.com via Yahoo, Medium–High).
+- Gross FX reserves fell from USD 6.3bn in Feb-26 to USD 3.8bn in Sep-26, despite a USD 1bn bond in June (same source).
+- Capital Economics gives USD 3.08bn for Aug-26 (Middle East Observer, 01-Nov-26, Medium). AGBI is reported as giving USD 2.3bn for Sep-26 (search summary, Low).
+- The 2027 foreign currency bond redemptions of USD 2.5bn equal 66% of the S&P reserve figure and 109% of the AGBI figure.
+- The redemptions are USD 1bn in March, USD 500m in August and USD 1bn in September (S&P research update via search summary, Medium). AGSI gives total 2027 foreign currency debt repayments of USD 2.7bn (30-Nov-26, Medium).
+- The UAE swap is about USD 5.4bn (BHD 2bn), signed in Apr-26 (S&P via Investing.com, Medium–High).
+- S&P is also reported to assume that the remaining USD 2.7bn of the 2018 GCC package is available if needed (search summary; research update not opened, Low–Medium).
+- S&P projects a 2026 deficit of 12.3% of GDP, net general government debt rising from 129% of GDP in 2025 to 155% by 2029, and interest near 45% of revenue (Medium–High).
+- Fitch is at B, stable (23-Feb-26); Moody's at B2, negative (Apr-26) (Semafor, 25-Feb-26; The National, 18-Apr-26, Medium).
+- No new package had been confirmed as of late Oct-26 (Middle East Observer, 01-Nov-26), and my search found no later announcement (Medium).
+- The UAE and Bahrain signed eight agreements on 23-Dec-26. The report states no deposit, loan or grant amount (The National, 23-Dec-26, High on the report).
+- Analysts expect new support to carry reform conditions and possibly asset stakes (EnterpriseAM, 18-Nov-26; AGSI, 30-Nov-26, Medium). That raises timing risk.
+- The reported UAE-led loan of up to USD 10bn remains unverified (Geopolitics Central, 10-Nov-26, Low).
 
 ### Jordan
-- S&P affirmed BB-, stable, citing foreign assistance of about 12% of GDP, including USD 2.1bn of expected US support in 2026 (Jordan News, action of 28-Aug-26, Medium). Fitch affirmed BB-, stable, in May-26 (Qazinform, Medium).
+- The IMF shows GCC budget grants of USD 23m in 2025, and projects USD 283m in 2026 and USD 189m in 2027 (Country Report 26/146, Jun-26, High).
+- The same report projects US grants of USD 837m in 2026 and USD 685m in 2027.
+- GCC deposit repayments were USD 333m in 2024 and USD 500m in 2025, with none scheduled after (High).
+- S&P affirmed BB-, stable (28-Aug-26), and Fitch BB-, stable (May-26) (Jordan News; Qazinform, Medium).
 - The IMF released about USD 288m on 17-Dec-26 (SEE News, 19-Dec-26, Medium).
-- I found no 2026 Gulf deposit or new Gulf grant pledge in this run's search.
 
-### Turkey, Oman, Sri Lanka
-- Turkey's gross reserves were USD 142bn in the week to 20-Nov-26, down almost USD 17bn in the week. The report mentions no Gulf support (The Private Banker, 26-Nov-26, Medium).
-- Turkey ended the earlier Saudi USD 5bn deposit in 2024 (Bloomberg headline, 24-Jul-24, Medium). I did not verify a 2026 replacement.
-- Saudi Arabia, Turkey and Pakistan signed a defence agreement in 2026. I found no financial terms attached to it (Carnegie, Aug-26, Medium).
-- I found no new Gulf deposit or swap for Oman or Sri Lanka.
+### Other recipients
+- **Turkey:** gross reserves were USD 142bn in the week to 20-Nov-26, down almost USD 17bn on the week, with no Gulf support mentioned (The Private Banker, 26-Nov-26, Medium). A USD 5bn Saudi deposit was due to be returned in 2024 (Bloomberg headline, 24-Jul-24, Medium).
+- **Sri Lanka:** gross official reserves were USD 7.3bn at end-Nov-26 (Newswire, 31-Dec-26, search summary, Medium). I found no new Gulf deposit.
+- **Oman:** I found no new Gulf deposit or swap.
+- **Syria:** the Saudi Fund for Development signed a USD 90m bridge deposit with the Islamic Development Bank on 31-Dec-26 to help settle arrears (The Edge, 31-Dec-26, Medium).
 
 ### Gulf capacity
-- Saudi Arabia's FY27 budget puts the deficit at SAR 245bn in 2026 and SAR 191bn (3.6% of GDP) in 2027 (Zawya on the budget statement, Nov-26, Medium). The 2026 figure compares with SAR 165bn projected before the conflict (Nasser Saidi & Associates, 03-Oct-26, Medium).
-- NBK expects oil to average USD 90/bbl in 2026 and USD 80/bbl in 2027 (NBK Oil Brief, 03-Dec-26, Medium).
-- Ratings as of May-26: Saudi Aa3 and Qatar Aa2, Kuwait A1 (Moody's); UAE AA- (Fitch) (The National, 23-May-26, Medium). Not rechecked.
-- A tighter Saudi fiscal position may make external support more conditional (inference, Low).
+- Saudi Arabia's FY27 budget puts the deficit at SAR 245bn (4.9% of GDP) in 2026 and SAR 191bn (3.6%) in 2027 (MoF Budget Statement, Nov-26, High).
+- Debt rises from SAR 1,733bn to SAR 1,923bn, and government reserves at the Saudi central bank stay near SAR 399bn (same source).
+- Brent for March delivery settled at USD 90.33 on 31-Dec-26, up 7.1% on the day and about 48% over 2026 (The National, 01-Jan-27, High).
+- NBK expects oil to average USD 80/bbl in 2027 (NBK Oil Brief, 03-Dec-26, Medium).
+- Saudi willingness and conditions are likely to matter more than capacity (judgement, Low–Medium).
 
-### Recovery and reserves treatment
-- Deposits reduce near-term default risk but do not add to bondholder recovery. Conversion into asset stakes can place value outside the bond claim (inference from the sovereign framework, Low–Medium).
-- I found no document setting out how these deposits would rank in a restructuring.
-- Rolled deposits should be shown separately in gross reserves and reserves net of one-year drains (framework, section 10a).
+### Recovery treatment
+- Rolled deposits reduce near-term default risk but do not add to bondholder recovery. Conversion into asset stakes can move value outside the bond claim (inference, Low–Medium).
+- The IMF counts GCC deposits in Egypt's public debt (Country Report 26/224, High). I found no document setting out their ranking in a restructuring.
+- Show rolled deposits separately in gross reserves and in reserves net of one-year drains.
 
 ## Where the models disagreed
-Only one position (claude) was supplied, with no rebuttal, so there was no adversarial check between models. The points settled against earlier evidence are:
-1. **Fitch Bahrain:** the knowledge base had B+, negative (Feb-26), and the position had B, stable. B, stable, is adopted on two independent press reports; the B+ article appears to be from 2025 (rule: more recent and specific source wins).
-2. **Saudi USD 5.3bn:** the position and fresh searches both rest on press reports of renewal. It stays unconfirmed (rule: no primary confirmation).
+Only one position (claude) was supplied, with no rebuttal, so there was no adversarial check between models. The points settled against the previous version and fresh searches were:
+1. **Egypt 2027 total:** the previous version had USD 7.8bn and the position USD 9.8bn. USD 9.8bn is adopted at Low–Medium confidence, as it adds a renewal reported from an unnamed CBE official (rule: more specific source).
+2. **Pakistan reserves:** the position had USD 22.55bn (18-Dec-26); a later search found USD 22.69bn (24-Dec-26). The later figure is adopted (rule: more recent source).
+3. **Saudi USD 3bn tenor:** the position suggested one year from unsourced reporting, and a one-year Dawn article proved to be from Dec-25. The tenor is left open (rule: no reliable source).
+4. **Bahrain reserves:** three figures conflict. S&P's USD 3.8bn is the base case as a rating agency figure reported by the press, with the others shown (rule: evidence hierarchy).
 
 ## Management questions
-1. Egypt MoF or CBE: what Gulf deposit commitments, with tenors, survive the programme expiry?
-2. Egypt: was the Saudi USD 5.3bn renewed, to what date, and are conversions into investment still under negotiation?
-3. Egypt: does the financing plan assume the Apr-27 to Sep-28 instalments are paid in cash or rolled?
-4. Bahrain MoF: what is the funding plan for March 2027, and how much of the UAE swap has been drawn?
-5. Bahrain: would new GCC support carry fiscal conditions?
-6. SBP: are the Saudi deposits tied to IMF programme performance, and can they be recalled early?
-7. SBP: what are the maturity dates of the Chinese and Saudi deposits over the next 24 months?
+1. Bahrain MoF: what is the funding plan for the March 2027 redemption, and how much of the UAE swap is drawn?
+2. Egypt MoF or CBE: which Gulf deposit commitments, and with what tenors, survive the programme's expiry?
+3. Egypt: does the financing plan assume the Saudi instalments from Apr-27 are paid in cash, rolled or converted into investment?
+4. SBP: what are the maturity dates of the Saudi and Chinese deposits over the next 24 months?
+5. SBP: are the Saudi deposits tied to IMF programme performance, and can they be recalled early?
+6. Bahrain MoF: would new GCC support carry fiscal conditions or asset sales, and when would it disburse?
+7. CBE: was the Saudi USD 5.3bn renewed, and to what date?
 
 ## Knowledge base updates
-- [IMF] Egypt's final EFF and RSF reviews were completed on 11-Dec-26 (about USD 2.3bn); both arrangements expired on 15-Dec-26 (The Edge, 12-Dec-26)
-- [External] Egypt net international reserves were USD 57.57bn at end-Nov-26 (CBE via The Edge, 12-Dec-26)
-- [External] Gulf deposits at the CBE are about USD 18.3bn: Saudi Arabia USD 10.3bn, Kuwait USD 4bn, Qatar USD 4bn (Arab Finance citing Asharq Business, Dec-26)
-- [External] USD 5bn of Saudi deposits at the CBE is classed long-term, repayable in equal monthly instalments from Apr-27 to Sep-28 (CBE external position via Al Manassa, 03-Dec-26)
-- [External] The Saudi USD 5.3bn CBE deposit due Oct-26 was reported renewed for one year; not confirmed by the CBE (Al-Araby, 31-Oct-26; Al Manassa, 03-Dec-26)
-- [Snapshot] Egypt: Moody's B3 positive (16-Oct-26); S&P B/B stable and Fitch B stable (affirmed Oct-26) (EnterpriseAM, 11-Oct-26 and 18-Oct-26)
-- [External] SBP FX reserves were about USD 21.8bn on 11-Dec-26; SBP expects about USD 23bn at end-Dec-26 and USD 25bn at end-FY27 (SBP Monetary Policy Statement, 14-Dec-26)
-- [External] Pakistan completed repayment of USD 3.45bn of UAE deposits on 23-Apr-26 (Khaleej Times; Dawn, Apr-26)
-- [Snapshot] Bahrain: S&P B/B stable (20-Nov-26); Fitch B stable (23-Feb-26); Moody's B2 negative (Apr-26) (Investing.com, 20-Nov-26; Semafor, 25-Feb-26; The National, 18-Apr-26)
-- [External] Bahrain gross FX reserves were USD 3.8bn in Sep-26 against USD 6.3bn in Feb-26 (S&P via Investing.com, 20-Nov-26)
-- [External] UAE–Bahrain five-year currency swap of about USD 5.4bn (BHD 2bn), Apr-26 (S&P via Investing.com, 20-Nov-26)
-- [Fiscal] S&P projects Bahrain's 2026 deficit at 12.3% of GDP and net general government debt at 155% of GDP by 2029 (Investing.com, 20-Nov-26)
-- [Fiscal] Correction: the Fitch projection of Bahrain debt at about 136% of GDP in 2026 with a B+ negative rating appears to date from Feb-25, not Feb-26 (arab.news; rating history via Semafor, 25-Feb-26)
-- [Calendar] Mar-27 Bahrain USD 1bn bond redemption; further USD 500m in Aug-27 and USD 1bn in Sep-27 (S&P, 20-Nov-26)
-- [Calendar] Apr-27 first monthly instalment on the USD 5bn Saudi deposit at the CBE (Al Manassa, 03-Dec-26)
+- [External] IMF programme reserve-related liabilities for Egypt exclude CBE deposits with original maturity under 360 days owed to official GCC creditors (IMF Country Report 26/224, Aug-26)
+- [External] Kuwait renewed the USD 2bn CBE deposit due Apr-26, per an unnamed CBE official; no new maturity given (Masrawy, 08-Jun-26)
+- [External] SBP FX reserves were USD 22.69bn and total liquid reserves USD 27.77bn in the week to 24-Dec-26 (Pakera, 01-Jan-27; Pakistan Times headline)
+- [External] The Saudi USD 3bn deposit at the SBP was rolled over in Nov-26; no official tenor found (Anadolu; Nukta, 05-Nov-26)
+- [External] China's USD 4bn deposit at the SBP is due for rollover in Mar-27, subject to final confirmation (Nukta, 05-Nov-26)
+- [External] Bahrain reserve estimates conflict: USD 3.8bn Sep-26 (S&P), USD 3.08bn Aug-26 (Capital Economics), USD 2.3bn Sep-26 (AGBI, search summary) (Investing.com, 20-Nov-26; Middle East Observer, 01-Nov-26; AGBI, Nov-26)
+- [External] Jordan GCC budget grants: USD 23m in 2025, projected USD 283m in 2026 and USD 189m in 2027; no GCC deposit repayments after 2025 (IMF Country Report 26/146, Jun-26)
+- [Fiscal] Saudi deficit SAR 245bn in 2026 and SAR 191bn in 2027 budget; debt SAR 1,733bn rising to SAR 1,923bn (Saudi MoF FY27 Budget Statement, Nov-26)
+- [Politics] UAE and Bahrain signed eight agreements on 23-Dec-26, with no financial amount reported (The National, 23-Dec-26)
+- [External] Saudi Fund for Development signed a USD 90m bridge deposit with the Islamic Development Bank for Syria's arrears (The Edge, 31-Dec-26)
+- [Market] Brent for March delivery settled at USD 90.33/bbl on 31-Dec-26 (The National, 01-Jan-27)
+- [Calendar] Mar-27 China's USD 4bn deposit at the SBP due for rollover (Nukta, 05-Nov-26)
 
 ## Sources
-**Tier 2**
-- SBP Monetary Policy Statement, 14-Dec-26: https://www.sbp.org.pk/assets/documents/press-release/PR-14-December-2026.pdf
-- S&P Bahrain research update, Nov-26 (search summary only; page refused access): https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3665618
-- Sovereign credit framework, sections 6 and 10a (repo).
+**Tier 2** (the IMF and Saudi MoF documents are cited from the position and were not re-read here)
+- [IMF Country Report 26/224, Egypt, Aug-26](https://www.imf.org/-/media/files/publications/cr/2026/english/1egyea2026002.pdf)
+- [IMF Country Report 26/146, Jordan, Jun-26](https://www.imf.org/-/media/files/publications/cr/2026/english/1jorea2026001.pdf)
+- [Saudi MoF FY27 Budget Statement, Nov-26](https://www.mof.gov.sa/documents/d/group-328541/bud-2027-eng-final)
+- [S&P Bahrain research update, Nov-26](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3665618) (search summary only)
 
-**Tier 3**
-- The Edge, 12-Dec-26: https://edgeconsultancykw.com/imf-completes-egypt-final-program-reviews-unlocking-2-3-billion/
-- Arab Finance, Dec-26 (undated page; content via search summary): https://www.arabfinance.com/en/news/newdetails/imf-expects-gulf-deposits-to-remain-available-to-back-in-egypt-after-loan-program-ends
-- Al Manassa, 03-Dec-26: https://manassa.news/en/news/35306
-- CNBC Arabia, 12-Mar-26 (headline): https://www.cnbcarabia.com/160809/2026/03/12/
-- Al-Araby, 31-Oct-26: https://www.alaraby.co.uk/economy/مصادر-تجديد-وديعة-سعودية-لمصر-بـ53-مليارات-دولار
-- Amwal Al Ghad, 12-Oct-26: https://en.amwalalghad.com/beyond-the-imf-can-egypt-turn-economic-stability-into-independence/
-- Asharq Al-Awsat, 05-May-26: https://english.aawsat.com/gulf/5269714-kuwait-renews-egypt-deposit-reinforcing-bilateral-ties
-- EnterpriseAM, 11-Oct-26: https://enterpriseam.com/egypt/2026/10/11/sp-affirmed-egypts-sovereign-credit-at-b-b-and-fitch-ratings-at-b-both-with-a-stable-outlook/
-- EnterpriseAM, 18-Oct-26: https://enterpriseam.com/egypt/2026/10/18/moodys-raises-egypts-local-and-foreign-currency-ratings-to-b3-and-kept-a-positive-outlook/
-- Dawn, 16-Dec-26: https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf
-- Khaleej Times, Apr-26: https://www.khaleejtimes.com/business/pakistan-completes-repayment-of-345-billion-to-uae
-- Dawn, Apr-26: https://www.dawn.com/news/1994616
-- Tribune, 29-Jul-26 (carried from previous version).
-- Arab News Pakistan, 17-Apr-26: https://www.arabnews.pk/pakistan/riyadh-islamabad-sign-agreement-to-roll-over-3-billion-saudi-deposit-2640220
-- Profit/Pakistan Today, 22-Jul-26 (carried).
-- Investing.com via Yahoo, 20-Nov-26: https://finance.yahoo.com/economy/policy/articles/p-affirms-bahrain-b-b-230026981.html
-- AGSI, 30-Nov-26: https://agsi.org/analysis/bahrains-familiar-economic-predicament/
-- Semafor, 25-Feb-26: https://www.semafor.com/article/02/25/2026/bahrain-hit-by-another-credit-downgrade
-- ARY News (Reuters), Feb-26: https://arynews.tv/fitch-downgrades-bahrain-to-b-on-rising-debt-wider-deficits
-- The National, 18-Apr-26 and 23-May-26 (carried).
-- Jordan News, Aug-26: https://www.jordannews.jo/Section-112/Economy/S-P-Affirms-Jordan-s-Credit-Rating-at-BB-Despite-Regional-Pressures-54860
-- Qazinform, May-26: https://qazinform.com/news/fitch-affirms-jordans-bb-rating-with-stable-outlook-citing-economic-resilience-3988be
-- SEE News, 19-Dec-26: https://see.news/imf-unlocks-288-million-for-jordan-forecasts-faster-economic-growth-in-2027
-- The Private Banker, 26-Nov-26: https://leprivatebanker.com/2026/11/26/turkeys-central-bank-reserves-plunge-17-billion-in-a-week-to-lowest-since-may-2025-as-lender-opens-3-billion-swap-window/
-- Bloomberg, 24-Jul-24 (headline): https://www.bloomberg.com/news/articles/2024-07-24/turkish-central-bank-set-to-return-5-billion-saudi-deposit
-- Carnegie, Aug-26: https://carnegieendowment.org/middle-east/diwan/2026/08/the-mecca-agreement-unpacked
-- Zawya, Nov-26: https://www.zawya.com/en/economy/saudi-arabia-estimates-fiscal-deficit-of-3.6-of-gdp-in-2027-finance-ministry-says-1459338
-- Nasser Saidi & Associates, 03-Oct-26: https://nassersaidi.com/2026/10/03/gcc-outlook-saudi-budget-dubai-tourism-aviation/
-- NBK Oil Brief, 03-Dec-26: https://www.nbk.com/dam/jcr:571a8097-1945-44f1-8401-2ee6d0cf8c38/NBKOilbrief20261203E.pdf
+**Tier 3, read or searched in this adjudication**
+- [Al Manassa, 03-Dec-26](https://manassa.news/en/news/35306)
+- [Masrawy, 08-Jun-26](https://www.masrawy.com/news/news-banking/details/2026/6/8/2999504/)
+- [SEE News, 12-Dec-26](https://see.news/imf-approves-final-reviews-of-egypts-programme-unlocking-23-billion-in-new-funding)
+- [Investing.com via Yahoo, 20-Nov-26](https://finance.yahoo.com/economy/policy/articles/p-affirms-bahrain-b-b-230026981.html)
+- [The National, UAE–Bahrain agreements, 23-Dec-26](https://www.thenationalnews.com/news/uae/2026/12/23/uae-and-bahrain-strengthen-strategic-partnership-as-eight-agreements-signed/)
+- [The National, Brent, 01-Jan-27](https://www.thenationalnews.com/business/energy/2027/01/01/brent-posts-biggest-annual-gain-in-five-years-as-iran-looms-over-2027/)
+- [Nukta, 05-Nov-26](https://nukta.com/pakistan-gets-usd-4-3-billion-loan-rollover-assurances-from-china-kuwait)
+- [Anadolu, Nov-26](https://aa.com.tr/en/middle-east/saudi-arabia-extends-3b-financing-rollover-to-pakistan/4112243) (search summary)
+- [Dawn, Dec-25](https://www.dawn.com/news/1959179)
+- [Newswire, 31-Dec-26](https://www.newswire.lk/2026/12/31/sri-lankas-foreign-reserves-rise-to-us7-3-billion-further-increase-expected/) (search summary)
+
+**Tier 3, from the position or previous version**
+- [The Edge, Egypt reviews, 12-Dec-26](https://edgeconsultancykw.com/imf-completes-egypt-final-program-reviews-unlocking-2-3-billion/)
+- [The Edge, Syria, 31-Dec-26](https://edgeconsultancykw.com/saudi-fund-islamic-development-bank-syria-arrears-deposit)
+- [Arab Finance, Dec-26](https://www.arabfinance.com/en/news/newdetails/imf-expects-gulf-deposits-to-remain-available-to-back-in-egypt-after-loan-program-ends)
+- [EnterpriseAM, 11-Oct-26](https://enterpriseam.com/egypt/2026/10/11/sp-affirmed-egypts-sovereign-credit-at-b-b-and-fitch-ratings-at-b-both-with-a-stable-outlook/)
+- [EnterpriseAM, 18-Oct-26](https://enterpriseam.com/egypt/2026/10/18/moodys-raises-egypts-local-and-foreign-currency-ratings-to-b3-and-kept-a-positive-outlook/)
+- [economy.com.pk, 28-Dec-26](https://economy.com.pk/pakistan-sbp-reserves-december-18-2026-imf-inflow-703-million/)
+- Tribune, 29-Jul-26; Profit/Pakistan Today, 22-Jul-26
+- [Profit, 24-Aug-26](https://profit.pakistantoday.com.pk/2026/08/24/moodys-upgrades-pakistan-rating-to-b3)
+- [Khaleej Times, Apr-26](https://www.khaleejtimes.com/business/pakistan-completes-repayment-of-345-billion-to-uae); [Dawn, Apr-26](https://www.dawn.com/news/1994616)
+- [Middle East Observer, 01-Nov-26](https://meobserver.news/economy/2026/11/01/bahrain-faces-deep-economic-contraction-as-debt-and-financing-risks-mount/)
+- [AGBI, Nov-26](https://www.agbi.com/analysis/economy/2026/11/war-hit-bahrain-faces-fiscal-reckoning/) (search summary only)
+- [AGSI, 30-Nov-26](https://agsi.org/analysis/bahrains-familiar-economic-predicament/)
+- [EnterpriseAM, 18-Nov-26](https://enterpriseam.com/menaplus/2026/11/18/gulf-neighbors-are-expected-to-tie-bahrains-next-rescue-to-imf-style-reforms-and-asset-stakes/)
+- [Semafor, 25-Feb-26](https://www.semafor.com/article/02/25/2026/bahrain-hit-by-another-credit-downgrade); The National, 18-Apr-26
+- [Jordan News, Aug-26](https://www.jordannews.jo/Section-112/Economy/S-P-Affirms-Jordan-s-Credit-Rating-at-BB-Despite-Regional-Pressures-54860); [Qazinform, May-26](https://qazinform.com/news/fitch-affirms-jordans-bb-rating-with-stable-outlook-citing-economic-resilience-3988be)
+- [SEE News, Jordan, 19-Dec-26](https://see.news/imf-unlocks-288-million-for-jordan-forecasts-faster-economic-growth-in-2027)
+- [The Private Banker, 26-Nov-26](https://leprivatebanker.com/2026/11/26/turkeys-central-bank-reserves-plunge-17-billion-in-a-week-to-lowest-since-may-2025-as-lender-opens-3-billion-swap-window/); [Bloomberg headline, 24-Jul-24](https://www.bloomberg.com/news/articles/2024-07-24/turkish-central-bank-set-to-return-5-billion-saudi-deposit)
+- [NBK Oil Brief, 03-Dec-26](https://www.nbk.com/dam/jcr:571a8097-1945-44f1-8401-2ee6d0cf8c38/NBKOilbrief20261203E.pdf)
 
 **Tier 4**
-- pakera.pk ratings aggregator: https://pakera.pk/pakistan-credit-rating-moodys-sp-fitch-2026/
-- Geopolitics Central, 10-Nov-26: https://geopoliticscentral.substack.com/p/bahrains-10-billion-bailout-is-abu
-
-The EnterpriseAM, Jordan, Saudi budget, Nasser Saidi, pakera.pk and Geopolitics Central items are taken from the position and were not re-read in this adjudication.
+- [Pakera, SBP reserves, 01-Jan-27](https://pakera.pk/sbp-reserves-end-december-2026/)
+- [Geopolitics Central, 10-Nov-26](https://geopoliticscentral.substack.com/p/bahrains-10-billion-bailout-is-abu)

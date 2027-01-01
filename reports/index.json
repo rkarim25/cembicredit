@@ -135,15 +135,6 @@
     "path": "reports/pearl-petroleum.md"
   },
   {
-    "topic": "Gulf support and anchors for EM sovereigns",
-    "slug": "gulf-support-and-anchors-for-em-sovereigns",
-    "updated": "24-Dec-26",
-    "status": "Draft",
-    "open_items": 12,
-    "run": "2026-12-24_0800_gulf-support-and-anchors-for-em-sovereigns",
-    "path": "reports/gulf-support-and-anchors-for-em-sovereigns.md"
-  },
-  {
     "topic": "Local-currency EM rates: ex-ante real rates and FX carry ranking",
     "slug": "local-currency-em-rates-ex-ante-real-rates-and-fx-carry-rank",
     "updated": "24-Dec-26",
@@ -565,6 +556,15 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
+  },
+  {
+    "topic": "Gulf support and anchors for EM sovereigns",
+    "slug": "gulf-support-and-anchors-for-em-sovereigns",
+    "updated": "01-Jan-27",
+    "status": "Draft",
+    "open_items": 14,
+    "run": "2027-01-01_0800_gulf-support-and-anchors-for-em-sovereigns",
+    "path": "reports/gulf-support-and-anchors-for-em-sovereigns.md"
   },
   {
     "topic": "Ukraine sovereign credit",

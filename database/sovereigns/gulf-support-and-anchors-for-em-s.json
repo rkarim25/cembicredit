@@ -1,11 +1,11 @@
 {
   "country": "Gulf support and anchors for EM sovereigns",
-  "region": "Multi-country (Gulf creditors; EM recipients include Egypt, Pakistan, Bahrain, Jordan)",
+  "region": "Cross-regional theme (Middle East, North Africa, South Asia)",
   "fiscal_year": "Multi-country (varies by sovereign)",
   "commodity_exposure": {
-    "value": "Oil: Brent sets Gulf fiscal capacity to fund support; NBK expects USD 90/bbl average in 2026 and USD 80/bbl in 2027",
-    "source": "NBK Oil Brief",
-    "asof": "03-Dec-26"
+    "value": "Cross-country theme: oil is the relevant price for Gulf fiscal capacity; Brent March-delivery contract settled at USD 90.33/bbl on 31-Dec-26",
+    "source": "The National",
+    "asof": "01-Jan-27"
   },
   "politics": {
     "next_election": null,
@@ -18,8 +18,8 @@
   "series": {},
   "series_sources": {},
   "slug": "gulf-support-and-anchors-for-em-s",
-  "asof": "24-Dec-26",
-  "run": "2026-12-24_0800_gulf-support-and-anchors-for-em-sovereigns",
+  "asof": "01-Jan-27",
+  "run": "2027-01-01_0800_gulf-support-and-anchors-for-em-sovereigns",
   "derived": {},
   "history": [
     {
@@ -37,6 +37,12 @@
     {
       "asof": "29-Oct-26",
       "run": "2026-10-29_0800_gulf-support-and-anchors-for-em-sovereigns",
+      "indicators": {},
+      "derived": {}
+    },
+    {
+      "asof": "24-Dec-26",
+      "run": "2026-12-24_0800_gulf-support-and-anchors-for-em-sovereigns",
       "indicators": {},
       "derived": {}
     }
