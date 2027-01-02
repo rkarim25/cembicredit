@@ -4,7 +4,7 @@ _Page created 01-Jan-27 from `database/issuers/ithaca_energy.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B1 (Moody's) / BB- (S&P/Fitch).
 

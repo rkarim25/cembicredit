@@ -300,6 +300,19 @@
       "ebitda": 1313399.0,
       "fcf": 389848.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.29,
+      "ebitda": 1313399.0,
+      "fcf": 389848.0,
+      "guidance_status": "On Track"
     }
   ]
 }

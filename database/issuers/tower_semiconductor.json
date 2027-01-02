@@ -1,0 +1,277 @@
+{
+  "metadata": {
+    "id": "tower_semiconductor",
+    "name": "Tower Semiconductor Ltd.",
+    "ticker": "TSEM",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "TMT / Semiconductors",
+    "type": "corporate",
+    "rating": "ilAA- Stable (S&P Maalot Local) / Unrated International (Net Cash Foundry)",
+    "tier": "IG",
+    "benchmark_bond": "Tower Semiconductor Debt Facilities & Equipment/Fab Lease Obligations ($153.7m Total Debt)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Tower_Semiconductor_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Tower_Semiconductor_Credit_Model.xlsx",
+    "last_updated": "2027-01-02",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Initiated 02-Jan-27 from Tower Semiconductor FY2025 Form 20-F (XBRL CompanyFacts) & Q3/9M 2026 Form 6-K EX-99.1 (02-Nov-26, USD m).",
+    "notion_id": "4491d0ad-68c6-81ac-a728-c81fd37c0672"
+  },
+  "fcf_accounting_rule": "Strict Desk Formula: US GAAP CFO (net of cash interest & cash tax paid) minus Investments in Property & Equipment, net.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+      "revenue": 1436.1,
+      "ebit": 191.3,
+      "da": 266.3,
+      "ebitda": 457.6,
+      "net_income": 207.2,
+      "cfo": 448.7,
+      "ocf": 448.7,
+      "capex": 436.2,
+      "cash_interest": 4.3,
+      "tax_expense": 23.5,
+      "fcf": 12.5,
+      "cash": 1218.2,
+      "gross_debt": 180.8,
+      "net_debt": -1037.4,
+      "net_leverage": -2.27,
+      "observations": {
+        "notes": "2024A audited US GAAP: Rev $1,436.1m, EBIT $191.3m, D&A $266.3m, Calc EBITDA $457.6m, NPAT $207.2m, CFO $448.7m, Capex $436.2m, FCF $12.5m; Cash paid interest $4.3m, tax $23.5m. Cash+ST deposits $1,218.2m vs Debt $180.8m (net cash $1,037.4m)."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+      "revenue": 1566.1,
+      "ebit": 194.2,
+      "da": 303.1,
+      "ebitda": 497.3,
+      "net_income": 218.8,
+      "cfo": 395.5,
+      "ocf": 395.5,
+      "capex": 444.4,
+      "cash_interest": 4.7,
+      "tax_expense": 20.3,
+      "fcf": -48.9,
+      "cash": 1151.9,
+      "gross_debt": 161.5,
+      "net_debt": -990.4,
+      "net_leverage": -1.99,
+      "observations": {
+        "notes": "2025A audited US GAAP: Rev $1,566.1m, EBIT $194.2m, D&A $303.1m, Calc EBITDA $497.3m, NPAT $218.8m, CFO $395.5m, Capex $444.4m, FCF -$48.9m; Cash paid interest $4.7m, tax $20.3m. Cash+ST deposits $1,151.9m vs Debt $161.5m (net cash $990.4m)."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Tower Semiconductor Q3 2026 Form 6-K EX-99.1 (02-Nov-26, 3M ended 30-Sep-26, USD m)",
+      "revenue": 526.0,
+      "ebit": 127.1,
+      "da": 79.4,
+      "ebitda": 206.5,
+      "net_income": 119.9,
+      "cfo": 185.2,
+      "ocf": 185.2,
+      "capex": 190.7,
+      "cash_interest": null,
+      "tax_expense": 19.2,
+      "fcf": -5.5,
+      "cash": 1472.9,
+      "gross_debt": 153.7,
+      "net_debt": -1319.2,
+      "net_leverage": null,
+      "observations": {
+        "notes": "Q326 GAAP: Record Rev $526.0m (+33% YoY), Gross Profit $179.0m, EBIT $127.1m (2.5x YoY), D&A ex-SBC/intangibles $79.4m ($90.5m incl $11.0m SBC/int amort), Calc EBITDA $206.5m, NPAT $119.9m, Tax provision $19.2m, CFO $185.2m (incl. +$22.8m customer advances), Capex $190.7m, Q3 FCF -$5.5m. Guiding Q426 record Rev $600m (+/-5%)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Tower Semiconductor Q3/9M 2026 Form 6-K EX-99.1 (02-Nov-26, 9M ended 30-Sep-26, USD m)",
+      "revenue": 1399.9,
+      "ebit": 282.0,
+      "da": null,
+      "ebitda": null,
+      "net_income": 278.1,
+      "cfo": null,
+      "ocf": null,
+      "capex": null,
+      "cash_interest": null,
+      "tax_expense": 41.3,
+      "fcf": null,
+      "cash": 1472.9,
+      "gross_debt": 153.7,
+      "net_debt": -1319.2,
+      "net_leverage": null,
+      "observations": {
+        "notes": "9M26 IS & BS (6-K PR omits 9M CF): Rev $1,399.9m (+24.3% YoY), Gross Profit $427.5m, EBIT $282.0m (+129% YoY), NPAT $278.1m, Tax provision $41.3m. 30-Sep-26 Cash+ST deposits $1,472.9m vs Gross Debt $153.7m ($13.5m ST + $140.3m LT) = $1,319.2m Net Cash. Interim leverage n/m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Japanese Fab Bank Term Loans & Equipment Financing (TPSCo / Fab Facilities)",
+      "instrument_type": "Subsidiary Bank & Equipment Debt",
+      "currency": "JPY/USD",
+      "amount_outstanding_usd_m": 153.7,
+      "coupon": "Low Fixed / Floating Japanese Bank & Lease Rates",
+      "maturity": "2026-2031",
+      "seniority": "Subsidiary Secured / Pari Passu Debt",
+      "governing_law": "Japan / Israel",
+      "notes": "30-Sep-26 BS total debt $153.7m ($13.5m current + $140.3m non-current), covered 9.6x by $1,472.9m cash & ST deposits."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 13.5,
+    "2027": 35.0,
+    "2028": 35.0,
+    "2029": 35.0,
+    "2030_plus": 35.2,
+    "total_outstanding_usd_m": 153.7,
+    "source": "Q3 2026 Balance Sheet (30-Sep-26): $13.5m short-term debt + $140.3m long-term debt vs $1,472.9m cash & ST deposits."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 98.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 98.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.5,
+    "restructuring_framework": "Israeli Companies Law / Japanese Fab Ringfence",
+    "thesis": "Fortress balance sheet ($1,319.2m net cash at Sep-26, 9.6x cash-to-gross-debt) benefiting from rapid AI optical connectivity demand: SiPho annualized run-rate reaching $1.1bn in Q426 (5x 2025), total FY26 rev crossing ~$2.0bn ($600m Q426 guidance), and customer prepayment/contract extensions to 2029."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Minimal funded debt ($153.7m vs $1,472.9m cash); standard subsidiary/facility equity & leverage covenants easily satisfied.",
+    "interest_coverage_ratio": "FY25 Calc EBITDA $497.3m vs $4.7m cash interest paid (>100x); net interest income positive ($37.4m 9M26 financing & other income).",
+    "negative_pledge": "Standard facility asset-level security on Japanese fab equipment; parent Migdal HaEmek assets unencumbered.",
+    "headroom": "Maximum headroom — $1.32bn net cash absorbs heavy Track-1 Japan 300mm & Agrate SiPho capex expansion."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Tower Semiconductor Cash Reserves & Customer Prepayment Funding",
+    "total_committed_capacity_usd_m": 1472.9,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1472.9,
+    "drawn_margin": "n/a (Self-Funded Cash Balance Sheet)",
+    "undrawn_commitment_fee": "n/a",
+    "maturity": "On-Demand Cash + ST Deposits",
+    "syndicate_banks": "Israeli & Japanese Tier-1 Relationship Banks",
+    "rcf_financial_covenants": "$1,472.9m cash & ST deposits (+30% vs YE24) supplemented by multi-year customer prepayments.",
+    "data_quality": "Filings-Backed (Form 20-F & 3Q26 Form 6-K)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Q4 2026 Revenue & AI Silicon Photonics (SiPho) Expansion",
+      "management_target": "Q426 Revenue $600m (+/-5%, implying FY26 ~$2.0bn annual & $2.4bn run-rate; SiPho Q4 annualized run-rate $1.1bn = 5x 2025)",
+      "current_runrate": "Q326 Record Revenue $526.0m (+33% YoY), 9M26 Rev $1,399.9m (+24.3% YoY), Q3 EBIT $127.1m (24.2% margin)",
+      "tracking_status": "Outperforming (Record Margin & AI SiPho Inflection)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-11",
+    "period_reporting": "FY 2026 Audited Results & 2027 Capex Plan",
+    "confirmation_status": "Estimated (Mid-February Annual 6-K Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-02",
+    "verdict": {
+      "stance": "Overweight / Fortress Net Cash Foundry ($1.32bn Net Cash; SiPho Hyperscale Inflection)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Tower Semiconductor is inflecting strongly on AI data-center optical transceiver demand (SiPho reaching a $1.1bn annualized run-rate in Q426, driving Q326 revenue to a record $526m and Q4 guidance to $600m). With $1,472.9m cash/deposits vs just $153.7m total debt ($1,319.2m net cash) and multi-year customer capacity contracts extended through 2029, financial risk is negligible despite elevated fab expansion capex ($190.7m in Q326)."
+    },
+    "positives": [
+      "$1,319.2m net cash balance ($1,472.9m cash + ST deposits vs $153.7m debt = 9.6x cash coverage of gross debt) plus net interest income.",
+      "Breakout AI infrastructure operating leverage: Q326 EBIT surged 2.5x YoY to $127.1m (24.2% margin) with Q426 revenue guided to $600m.",
+      "Customer co-investment & long-term contract extensions through 2029 de-risk Track-1 Japan 300mm and global SiPho capacity expansions."
+    ],
+    "negatives": [
+      "Heavy capital intensity ($444m FY25 capex; $191m Q326 capex) keeps GAAP FCF near breakeven during multi-fab capacity builds.",
+      "Geopolitical exposure to Northern Israel fab footprint (Migdal HaEmek HQ/fabs) and semiconductor cycle cyclicality.",
+      "Execution risk on Japan 300mm Track-1 ramp and Agrate STMicroelectronics JV utilization if AI optical capex pauses."
+    ],
+    "background": {
+      "operational_perimeter": "Israeli analog/mixed-signal specialty semiconductor foundry (RF-SOI, SiPho, SiGe, power management, CIS) operating fabs in Migdal HaEmek (Israel), Newport Beach & San Antonio (US), and Uozu/Tonami/Arai (Japan via 51% TPSCo), plus Agrate (Italy).",
+      "ownership_and_parentage": "Dual-listed public company (NASDAQ/TASE: TSEM); widely held institutional ownership after 2023 Intel merger termination ($353m breakup fee)."
+    },
+    "recent_drivers": [
+      "Q3/9M26 6-K (02-Nov-26): Q3 revenue jumped +33% YoY to $526m, EBIT $127.1m (2.5x YoY), CFO $185.2m, Capex $190.7m; 9M26 revenue $1,399.9m (+24.3%) and NPAT $278.1m.",
+      "FY26 Guidance Surge: Guiding Q426 revenue of $600m (+36% YoY) -> ~$2.0bn FY26 annual revenue and $2.4bn run-rate, anchored by Q4 SiPho $1.1bn annualized run-rate (5x FY25).",
+      "Balance Sheet Strength: Cash & ST deposits expanded +$321m YTD to $1,472.9m (30-Sep-26) while gross debt declined to $153.7m (Net cash $1,319.2m)."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-11",
+        "event": "Q4/FY26 Full-Year Results & 2027 Capex / Margin Outlook",
+        "impact": "High — verifies Q4 $600m revenue delivery and 2027 FCF trajectory post-Japan Track-1 peak spend."
+      },
+      {
+        "date": "2027-03-31",
+        "event": "FY2026 Form 20-F Release (Full Audited 9M/Q4 Cash Flow & Lease Schedule)",
+        "impact": "Medium — provides audited full-year CF & capex split by fab."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What total 2027 capital expenditure budget (gross vs customer prepayments) is earmarked for Track-1 Japan 300mm and additional SiPho tools?",
+        "relevance": "Determines whether FCF inflects sustainably above $200m+ in 2027.",
+        "conviction_trigger": "Net capex intensities drop toward <22% of revenue as $2.4bn run-rate scales."
+      },
+      {
+        "question": "How concentrated is the $1.1bn SiPho run-rate across top hyperscaler optical module customers, and what take-or-pay protections cover extended 2029 contracts?",
+        "relevance": "Tests revenue durability in an AI optical digestion scenario.",
+        "conviction_trigger": "Multi-customer qualification with non-refundable prepayments >=20% of expansion capex."
+      },
+      {
+        "question": "Will Tower maintain its >$1.2bn net cash fortress vs opportunistic Israeli/global acquisitions or shareholder returns?",
+        "relevance": "Monitors balance sheet conservatism.",
+        "conviction_trigger": "Minimum $1.0bn net cash buffer preserved."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "Coverage Initiation: Tower Semiconductor (2024A-2025A 20-F & Q3/9M26 6-K)",
+      "source": "Tower Semiconductor FY2025 Form 20-F & Q3 2026 Form 6-K (02-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated credit coverage: 2025A Rev $1,566.1m / Calc EBITDA $497.3m / Net Cash $990.4m -> Q326 record Rev $526.0m / EBIT $127.1m / Cash $1,472.9m / Gross Debt $153.7m ($1.32bn net cash), Q426 guided $600m."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "ilAA- Stable (S&P Maalot Local) / Unrated International (Net Cash Foundry)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -2.27,
+      "ebitda": 457.6,
+      "fcf": 12.5,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "tower_semiconductor",
+      "sector": "TMT / Semiconductors",
+      "topic": "Net Cash Fortress & AI SiPho Growth Inflection",
+      "source": "Tower Semi 20-F & Q3 2026 Form 6-K (02-Nov-26)",
+      "note": "$1,472.9m cash/ST deposits vs $153.7m debt ($1.32bn net cash); Q326 Rev $526m (+33% YoY), Q426 guidance $600m with SiPho hitting $1.1bn annualized run-rate."
+    }
+  ]
+}

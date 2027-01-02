@@ -1,6 +1,6 @@
 // CEMBI Credit Master Platform - Cumulative Historical Snapshots Time Series
-// Last Snapshot Recorded: 2027-01-01 (2027-01-01T05:19:53.940122)
-// Total Issuers: 399
+// Last Snapshot Recorded: 2027-01-02 (2027-01-02T05:22:21.990997)
+// Total Issuers: 404
 
 window.CREDIT_HISTORY_DATA = {
   "ACWA": {
@@ -1041,6 +1041,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa2 / BBB",
+        "price": 96.5,
+        "ytm": 6.45,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa2 / BBB",
         "price": 96.5,
         "ytm": 6.45,
@@ -2098,6 +2111,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 / A",
+        "price": 99.8,
+        "ytm": 5.05,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -3139,6 +3165,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
+        "price": 98.0,
+        "ytm": 9.25,
+        "spread_bp": 485,
+        "net_leverage": 1.72,
+        "ebitda": 7360.0,
+        "fcf": 1432.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch, early-26) / B2 exp (Moody's)",
         "price": 98.0,
         "ytm": 9.25,
@@ -4196,6 +4235,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 79.5,
         "fcf": -33.9,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B- Positive (Fitch, Oct-26) / B3",
+        "price": 103.24,
+        "ytm": 9.26,
+        "spread_bp": 452,
+        "net_leverage": 6.08,
+        "ebitda": 79.5,
+        "fcf": -33.9,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -5237,6 +5289,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": 100.2,
+        "ytm": 6.45,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- (Fitch) / Ba3 (Moody's)",
         "price": 100.2,
         "ytm": 6.45,
@@ -6294,6 +6359,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- / Baa2",
+        "price": 100.1,
+        "ytm": 5.25,
+        "spread_bp": 105,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -7335,6 +7413,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / B1",
+        "price": 99.66,
+        "ytm": 8.13,
+        "spread_bp": 329,
+        "net_leverage": 5.3,
+        "ebitda": 584.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / B1",
         "price": 99.66,
         "ytm": 8.13,
@@ -8392,6 +8483,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 212.5,
         "fcf": -52.2,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "RD (Fitch Dec-26) / SD (S&P Dec-26, Notes 'D')",
+        "price": 89.0,
+        "ytm": 12.15,
+        "spread_bp": 780,
+        "net_leverage": 3.47,
+        "ebitda": 212.5,
+        "fcf": -52.2,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -9433,6 +9537,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable (Fitch, 2026)",
+        "price": 96.5,
+        "ytm": 8.95,
+        "spread_bp": 455,
+        "net_leverage": 4.2,
+        "ebitda": 4940.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable (Fitch, 2026)",
         "price": 96.5,
         "ytm": 8.95,
@@ -10490,6 +10607,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4099.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ / Ba3",
+        "price": 98.5,
+        "ytm": 8.45,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": 4099.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -11531,6 +11661,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable (Fitch, 2026) / B+",
+        "price": 101.8,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": 385.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable (Fitch, 2026) / B+",
         "price": 101.8,
         "ytm": 6.85,
@@ -12588,6 +12731,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ / B",
+        "price": 101.5,
+        "ytm": 8.85,
+        "spread_bp": 480,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -13629,6 +13785,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- / BBB",
+        "price": 97.2,
+        "ytm": 5.35,
+        "spread_bp": 130,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- / BBB",
         "price": 97.2,
         "ytm": 5.35,
@@ -14686,6 +14855,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- / A3",
+        "price": 99.8,
+        "ytm": 4.95,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -15727,6 +15909,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
+        "price": 101.0,
+        "ytm": 7.25,
+        "spread_bp": 320,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB+ (S&P upgraded) / Ba2 (Moody's)",
         "price": 101.0,
         "ytm": 7.25,
@@ -16784,6 +16979,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated / Sovereign-Capped (Nigeria B / B3 / B)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -17825,6 +18033,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Unrated Notes / Nigeria Sovereign Ceiling B / B3 / B (Fitch withdrew DIL B+(nga))",
         "price": null,
         "ytm": null,
@@ -18882,6 +19103,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / Ba3 / B+",
+        "price": 99.5,
+        "ytm": 8.15,
+        "spread_bp": 410,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -19923,6 +20157,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A3 / A",
+        "price": 99.7,
+        "ytm": 5.1,
+        "spread_bp": 90,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A3 / A",
         "price": 99.7,
         "ytm": 5.1,
@@ -20980,6 +21227,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5450.0,
         "fcf": 3309.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ (Fitch) / Baa2 (Moody's)",
+        "price": 98,
+        "ytm": 5.35,
+        "spread_bp": 120,
+        "net_leverage": 4.1,
+        "ebitda": 5450.0,
+        "fcf": 3309.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -22021,6 +22281,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+        "price": 68.5,
+        "ytm": 18.5,
+        "spread_bp": 1410,
+        "net_leverage": null,
+        "ebitda": 520.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
         "price": 68.5,
         "ytm": 18.5,
@@ -23078,6 +23351,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5217.8,
         "fcf": 6316.1,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ / Baa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.51,
+        "ebitda": 5217.8,
+        "fcf": 6316.1,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -24119,6 +24405,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Local",
+        "price": 97.5,
+        "ytm": 10.5,
+        "spread_bp": 610,
+        "net_leverage": null,
+        "ebitda": 9363.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Local",
         "price": 97.5,
         "ytm": 10.5,
@@ -25176,6 +25475,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 / A+",
+        "price": 100.25,
+        "ytm": 4.9,
+        "spread_bp": 70,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -26217,6 +26529,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
+        "price": 98.2,
+        "ytm": 5.55,
+        "spread_bp": 150,
+        "net_leverage": 2.66,
+        "ebitda": 1270.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa2 Negative (Moody's, Nov-26) / BBB (Fitch)",
         "price": 98.2,
         "ytm": 5.55,
@@ -27274,6 +27599,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 646.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B1",
+        "price": 98.5,
+        "ytm": 7.95,
+        "spread_bp": 355,
+        "net_leverage": null,
+        "ebitda": 646.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -28315,6 +28653,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
+        "price": 99.0,
+        "ytm": 8.5,
+        "spread_bp": 445,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ (Fitch) / B2 (Moody's) / B (S&P)",
         "price": 99.0,
         "ytm": 8.5,
@@ -29372,6 +29723,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa3 / AA-",
+        "price": 100.5,
+        "ytm": 4.85,
+        "spread_bp": 65,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -30413,6 +30777,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 / BB-",
+        "price": 98.8,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 / BB-",
         "price": 98.8,
         "ytm": 6.75,
@@ -31470,6 +31847,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B1",
+        "price": 99.8,
+        "ytm": 6.55,
+        "spread_bp": 195,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -32511,6 +32901,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
+        "price": 98.2,
+        "ytm": 9.1,
+        "spread_bp": 470,
+        "net_leverage": 2.38,
+        "ebitda": 10260.0,
+        "fcf": -447.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch, Nov-26) / B2 (Moody's)",
         "price": 98.2,
         "ytm": 9.1,
@@ -33568,6 +33971,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2847.4,
         "fcf": 802.8,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- / Baa3",
+        "price": 100.2,
+        "ytm": 6.05,
+        "spread_bp": 200,
+        "net_leverage": null,
+        "ebitda": 2847.4,
+        "fcf": 802.8,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -34609,6 +35025,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B / B3",
+        "price": 98.1,
+        "ytm": 7.35,
+        "spread_bp": 275,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B / B3",
         "price": 98.1,
         "ytm": 7.35,
@@ -35666,6 +36095,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 / BBB-",
+        "price": 99.0,
+        "ytm": 6.2,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -36707,6 +37149,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B / B2",
+        "price": 94.25,
+        "ytm": 8.75,
+        "spread_bp": 440,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B / B2",
         "price": 94.25,
         "ytm": 8.75,
@@ -37764,6 +38219,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5503.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- (Fitch / Sovereign Floor)",
+        "price": 99.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": -0.85,
+        "ebitda": 5503.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -38805,6 +39273,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / B2",
+        "price": 91.5,
+        "ytm": 10.25,
+        "spread_bp": 590,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / B2",
         "price": 91.5,
         "ytm": 10.25,
@@ -39862,6 +40343,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 225,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -40903,6 +41397,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch & S&P, 2026)",
+        "price": 98.5,
+        "ytm": 9.1,
+        "spread_bp": 505,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch & S&P, 2026)",
         "price": 98.5,
         "ytm": 9.1,
@@ -41960,6 +42467,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 / A",
+        "price": 99.2,
+        "ytm": 5.2,
+        "spread_bp": 115,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -43001,6 +43521,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
+        "price": 88.5,
+        "ytm": 6.75,
+        "spread_bp": 270,
+        "net_leverage": 0.58,
+        "ebitda": 2001000.0,
+        "fcf": 1199100.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB (S&P) / Baa1 (Moody's) / BBB (Fitch)",
         "price": 88.5,
         "ytm": 6.75,
@@ -44058,6 +44591,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 158900.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB / BB+",
+        "price": 98.5,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": 4.24,
+        "ebitda": 158900.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -45099,6 +45645,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- / B3",
+        "price": 89.5,
+        "ytm": 10.45,
+        "spread_bp": 610,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 103.2,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- / B3",
         "price": 89.5,
         "ytm": 10.45,
@@ -46156,6 +46715,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3176.5,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ Stable (Fitch, 2026)",
+        "price": 98.8,
+        "ytm": 8.25,
+        "spread_bp": 385,
+        "net_leverage": 2.2,
+        "ebitda": 3176.5,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -47197,6 +47769,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
+        "price": 98.5,
+        "ytm": 7.85,
+        "spread_bp": 345,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- Negative (Fitch, Sep-26) / B3 Negative (Moody's, late-26)",
         "price": 98.5,
         "ytm": 7.85,
@@ -48254,6 +48839,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 149.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ Stable (Fitch downgrade from BB-, Sep-26)",
+        "price": 98.2,
+        "ytm": 8.75,
+        "spread_bp": 435,
+        "net_leverage": 2.13,
+        "ebitda": 149.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -49295,6 +49893,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- Stable (Fitch, May-26) / Caa1",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- Stable (Fitch, May-26) / Caa1",
         "price": null,
         "ytm": null,
@@ -50352,6 +50963,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB / BBB",
+        "price": 98.0,
+        "ytm": 5.65,
+        "spread_bp": 160,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -51393,6 +52017,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC+ (S&P) / CCC- (Fitch)",
+        "price": 93.27,
+        "ytm": 14.98,
+        "spread_bp": 1022,
+        "net_leverage": 1.1,
+        "ebitda": 957.0,
+        "fcf": 252.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC+ (S&P) / CCC- (Fitch)",
         "price": 93.27,
         "ytm": 14.98,
@@ -52450,6 +53087,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CCC (Fitch, 2026) / Caa2",
+        "price": 82.5,
+        "ytm": 13.1,
+        "spread_bp": 875,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -53491,6 +54141,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB-",
+        "price": 98.0,
+        "ytm": 5.5,
+        "spread_bp": 145,
+        "net_leverage": 0.74,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB-",
         "price": 98.0,
         "ytm": 5.5,
@@ -54548,6 +55211,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 60095.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba2 (Moody's) / BB- Pos (S&P)",
+        "price": 99.4,
+        "ytm": 6.9,
+        "spread_bp": 285,
+        "net_leverage": 0.7,
+        "ebitda": 60095.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -55589,6 +56265,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+)",
+        "price": 99.5,
+        "ytm": 6.45,
+        "spread_bp": 155,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa3 Stable (Moody's, Dec-26) / Fitch Withdrawn (Nov-26 at BB+)",
         "price": 99.5,
         "ytm": 6.45,
@@ -56646,6 +57335,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's) / A Stable (S&P / Fitch)",
+        "price": 97.8,
+        "ytm": 5,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -57687,6 +58389,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (S&P / Fitch)",
+        "price": 99.5,
+        "ytm": 5.9,
+        "spread_bp": 185,
+        "net_leverage": null,
+        "ebitda": 1100.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (S&P / Fitch)",
         "price": 99.5,
         "ytm": 5.9,
@@ -58744,6 +59459,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": 4270.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ / A3",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 4270.0,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -59785,6 +60513,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
+        "price": 103.5,
+        "ytm": 7.65,
+        "spread_bp": 360,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Neg (Fitch) / B+ Neg (S&P)",
         "price": 103.5,
         "ytm": 7.65,
@@ -60842,6 +61583,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 10878.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Stable (Fitch, Sep-26) / Baa1 Stable (Moody's, Jul-26)",
+        "price": 99.2,
+        "ytm": 5.3,
+        "spread_bp": 125,
+        "net_leverage": 0.34,
+        "ebitda": 10878.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -61883,6 +62637,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
+        "price": 97.2,
+        "ytm": 5.95,
+        "spread_bp": 190,
+        "net_leverage": 0.0,
+        "ebitda": 43211.0,
+        "fcf": -229597.0,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (S&P, Sep-26) / Baa2 Stable (Moody's)",
         "price": 97.2,
         "ytm": 5.95,
@@ -62940,6 +63707,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa3 / A+",
+        "price": 99.5,
+        "ytm": 5.0,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -63981,6 +64761,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Aa3 (Moody's) / A (S&P) / A (Fitch)",
+        "price": 100.8,
+        "ytm": 4.75,
+        "spread_bp": 55,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Aa3 (Moody's) / A (S&P) / A (Fitch)",
         "price": 100.8,
         "ytm": 4.75,
@@ -65038,6 +65831,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 / A",
+        "price": 99.6,
+        "ytm": 5.15,
+        "spread_bp": 95,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -66079,6 +66885,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch)",
+        "price": 98.5,
+        "ytm": 5.75,
+        "spread_bp": 170,
+        "net_leverage": null,
+        "ebitda": 4243.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch)",
         "price": 98.5,
         "ytm": 5.75,
@@ -67136,6 +67955,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 / A+",
+        "price": 98.8,
+        "ytm": 5.05,
+        "spread_bp": 100,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -68177,6 +69009,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Unrated Publicly (Nordic HY / B-Implied)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.15,
+        "ebitda": 78.0,
+        "fcf": -96.76,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Unrated Publicly (Nordic HY / B-Implied)",
         "price": null,
         "ytm": null,
@@ -69234,6 +70079,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 60012.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (S&P, Nov-26) / Ba1 Neg (Moody's)",
+        "price": 98.4,
+        "ytm": 7.85,
+        "spread_bp": 365,
+        "net_leverage": 1.23,
+        "ebitda": 60012.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -70275,6 +71133,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A1 / A",
+        "price": 99.2,
+        "ytm": 5.15,
+        "spread_bp": 110,
+        "net_leverage": null,
+        "ebitda": 37700.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A1 / A",
         "price": 99.2,
         "ytm": 5.15,
@@ -71332,6 +72203,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B1",
+        "price": 99.5,
+        "ytm": 6.85,
+        "spread_bp": 245,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -72373,6 +73257,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A1 / A-",
+        "price": 100.1,
+        "ytm": 4.95,
+        "spread_bp": 75,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A1 / A-",
         "price": 100.1,
         "ytm": 4.95,
@@ -73430,6 +74327,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / Ba2 Sukuk (Moody's, 2026) / BB Neg (S&P, 2026)",
+        "price": 102.0,
+        "ytm": 7.95,
+        "spread_bp": 390,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -74471,6 +75381,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- / B3 (Angola Sovereign Cap)",
+        "price": 97.2,
+        "ytm": 9.15,
+        "spread_bp": 475,
+        "net_leverage": null,
+        "ebitda": 3400.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- / B3 (Angola Sovereign Cap)",
         "price": 97.2,
         "ytm": 9.15,
@@ -75528,6 +76451,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / Ba2 Pos (Moody's)",
+        "price": 98.0,
+        "ytm": 6.85,
+        "spread_bp": 280,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -76569,6 +77505,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A1 / A+",
+        "price": 97.5,
+        "ytm": 4.85,
+        "spread_bp": 80,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A1 / A+",
         "price": 97.5,
         "ytm": 4.85,
@@ -77626,6 +78575,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa3 / AA-",
+        "price": 98.5,
+        "ytm": 4.9,
+        "spread_bp": 85,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -78667,6 +79629,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
+        "price": 98.0,
+        "ytm": 9.85,
+        "spread_bp": 550,
+        "net_leverage": null,
+        "ebitda": 177.6,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable (S&P, Sep-26) / Ba3 Implied",
         "price": 98.0,
         "ytm": 9.85,
@@ -79724,6 +80699,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5700.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / BB-",
+        "price": 99.2,
+        "ytm": 7.45,
+        "spread_bp": 340,
+        "net_leverage": 1.1,
+        "ebitda": 5700.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -80765,6 +81753,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB / BB-",
+        "price": 99.8,
+        "ytm": 7.15,
+        "spread_bp": 310,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB / BB-",
         "price": 99.8,
         "ytm": 7.15,
@@ -81822,6 +82823,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1008.1,
         "fcf": 141.8,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CCC+ / Caa2 (Post-Restructuring)",
+        "price": 97.0,
+        "ytm": 16.5,
+        "spread_bp": 1180,
+        "net_leverage": 1.41,
+        "ebitda": 1008.1,
+        "fcf": 141.8,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -82863,6 +83877,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB / BB-",
+        "price": 99.5,
+        "ytm": 7.2,
+        "spread_bp": 315,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB / BB-",
         "price": 99.5,
         "ytm": 7.2,
@@ -83920,6 +84947,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB / BB-",
+        "price": 96.8,
+        "ytm": 6.95,
+        "spread_bp": 290,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -84961,6 +86001,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch, 2026) / B1",
+        "price": 99.8,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch, 2026) / B1",
         "price": 99.8,
         "ytm": 6.75,
@@ -86018,6 +87071,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 420.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "RD / D (Selective Default, 2026)",
+        "price": 64.0,
+        "ytm": 19.25,
+        "spread_bp": 1485,
+        "net_leverage": null,
+        "ebitda": 420.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -87059,6 +88125,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- / B1",
+        "price": 99.2,
+        "ytm": 6.95,
+        "spread_bp": 235,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- / B1",
         "price": 99.2,
         "ytm": 6.95,
@@ -88116,6 +89195,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B1",
+        "price": 99.4,
+        "ytm": 6.75,
+        "spread_bp": 215,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -89157,6 +90249,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
+        "price": 63.5,
+        "ytm": 27.2,
+        "spread_bp": 2250,
+        "net_leverage": 3.62,
+        "ebitda": 15958.0,
+        "fcf": -4991.7,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Caa1 Neg (Moody's) / CC (Fitch, 01-Dec-26 post-RD cure)",
         "price": 63.5,
         "ytm": 27.2,
@@ -90561,6 +91666,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 5759.0,
         "fcf": -2330.0,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "D (S&P) / RD (Fitch) / Ca (Moody's)",
+        "price": 51.8,
+        "ytm": 19.8,
+        "spread_bp": 1580,
+        "net_leverage": 10.2,
+        "ebitda": 5759.0,
+        "fcf": -2330.0,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -91446,6 +92564,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ Stable (Fitch, May-26)",
+        "price": 105.0,
+        "ytm": 8.6,
+        "spread_bp": 391,
+        "net_leverage": null,
+        "ebitda": 212.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ Stable (Fitch, May-26)",
         "price": 105.0,
         "ytm": 8.6,
@@ -92347,6 +93478,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 240.5,
         "fcf": -80.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ (S&P)",
+        "price": 99.5,
+        "ytm": 7.85,
+        "spread_bp": 420,
+        "net_leverage": null,
+        "ebitda": 240.5,
+        "fcf": -80.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -93089,6 +94233,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- (S&P) / BB (Fitch)",
+        "price": 87.0,
+        "ytm": 16.0,
+        "spread_bp": 1120,
+        "net_leverage": 4.69,
+        "ebitda": 322.9,
+        "fcf": -189.2,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- (S&P) / BB (Fitch)",
         "price": 87.0,
         "ytm": 16.0,
@@ -93847,6 +95004,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 521.0,
         "fcf": 508.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B- (Implied) / CCC+ (Geopolitical Floor)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.05,
+        "ebitda": 521.0,
+        "fcf": 508.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -94303,6 +95473,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB / Ba2",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB / Ba2",
         "price": null,
         "ytm": null,
@@ -94775,6 +95958,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2477.3,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 / BBB+",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.8,
+        "ebitda": 2477.3,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -95231,6 +96427,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Neg (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.08,
+        "ebitda": 684.0,
+        "fcf": null,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Neg (Fitch)",
         "price": null,
         "ytm": null,
@@ -95703,6 +96912,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 539.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B / B2 / B",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.66,
+        "ebitda": 539.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -96159,6 +97381,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB (Fitch)",
         "price": null,
         "ytm": null,
@@ -96631,6 +97866,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4600.0,
         "fcf": 2068.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 / BBB- / BBB-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.11,
+        "ebitda": 4600.0,
+        "fcf": 2068.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -97074,6 +98322,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 / BB- / AAA(zaf)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 / BB- / AAA(zaf)",
         "price": null,
         "ytm": null,
@@ -97533,6 +98794,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B (Fitch) / AA-(nga)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -97976,6 +99250,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -98435,6 +99722,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -98878,6 +100178,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A (Fitch) / A3 (Moody's) / A (S&P)",
         "price": null,
         "ytm": null,
@@ -99337,6 +100650,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 Pos (Moody's dep) / Baa3 Pos (Sr) / BBB+ (Scope)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -99767,6 +101093,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A+ (Fitch) / BBB+ (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A+ (Fitch) / BBB+ (CI)",
         "price": null,
         "ytm": null,
@@ -100213,6 +101552,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -100643,6 +101995,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -101089,6 +102454,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1311123.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- (Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1311123.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -101519,6 +102897,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 709.6,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch) / BB+ Positive (CI)",
         "price": null,
         "ytm": null,
@@ -101965,6 +103356,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -102395,6 +103799,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Stable (Fitch, Oct-26) / Ba2 Stable (Moody's, Baa3 Pos opco dep)",
         "price": null,
         "ytm": null,
@@ -102841,6 +104258,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -103279,6 +104709,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -103696,6 +105139,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B3 Positive (Moody's, Oct-26) / B Stable (Fitch, VR b) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -104129,6 +105585,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -104546,6 +106015,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable (Fitch) / B (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable (Fitch) / B (S&P)",
         "price": null,
         "ytm": null,
@@ -104979,6 +106461,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 315.6,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (S&P, Jun-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 315.6,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -105396,6 +106891,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 11290.0,
+        "fcf": 13172.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA Stable (Fitch) / Aa2 (Moody's) / AA (S&P)",
         "price": null,
         "ytm": null,
@@ -105829,6 +107337,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4561.0,
         "fcf": 1788.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Positive (Fitch, SCP bb+) / BB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 4561.0,
+        "fcf": 1788.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -106246,6 +107767,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Stable (Fitch, Mar-26, VR b+) / BB Stable (S&P, mid-26)",
         "price": null,
         "ytm": null,
@@ -106679,6 +108213,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA Negative (Fitch) / AA- (S&P) / Aa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -107096,6 +108643,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8700.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa3 Stable (Moody's) / BBB- Stable (Fitch, SCP bb) / BB Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -107529,6 +109089,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch, Mar-26, VR b) / BB- Negative (S&P, Jul-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Under Watch"
       }
     ]
   },
@@ -107946,6 +109519,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -108379,6 +109965,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1300.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Positive (Fitch, Nov-26, SCP b+) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.57,
+        "ebitda": 1300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -108783,6 +110382,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa3 Stable (Moody's Dec-26) / BB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -109203,6 +110815,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": 30114.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa2 (Moody's) / AA (S&P) / AA (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 30114.5,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -109607,6 +111232,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA- (Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.6,
+        "ebitda": 4509.3,
+        "fcf": -296.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA- (Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -110027,6 +111665,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 (Moody's) / BBB (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -110431,6 +112082,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Negative (Fitch, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.6,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Negative (Fitch, Nov-26)",
         "price": null,
         "ytm": null,
@@ -110851,6 +112515,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2747.0,
         "fcf": 752.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 (Moody's) / BB+ (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.21,
+        "ebitda": 2747.0,
+        "fcf": 752.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -111255,6 +112932,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 26000.0,
+        "fcf": -11400.0,
+        "guidance_status": "Under Watch"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-)",
         "price": null,
         "ytm": null,
@@ -111675,6 +113365,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Government of Dubai GRE (Unrated / Subsidiary Rated)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -112079,6 +113782,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Restructured (Jul-26) / CCC",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Restructured (Jul-26) / CCC",
         "price": null,
         "ytm": null,
@@ -112499,6 +114215,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -112903,6 +114632,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba1 (Moody's) / BB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1041.2,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba1 (Moody's) / BB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -113323,6 +115065,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Lagging"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B- (S&P Dec-26) / Missed 31-Dec-26 2L Coupon Watch",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Lagging"
       }
     ]
   },
@@ -113727,6 +115482,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": -122306.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Aa3 (Moody's) / A+ (Fitch) / A+ (S&P)",
         "price": null,
         "ytm": null,
@@ -114147,6 +115915,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 (Moody's) / A- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -114551,6 +116332,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Aa3 (Moody's) / A+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.2,
+        "ebitda": 232600.0,
+        "fcf": 85300.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Aa3 (Moody's) / A+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -114971,6 +116765,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1950.0,
         "fcf": -610.0,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba3 (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1950.0,
+        "fcf": -610.0,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -115375,6 +117182,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC (Fitch upgrade from RD, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": -500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC (Fitch upgrade from RD, Nov-26)",
         "price": null,
         "ytm": null,
@@ -115795,6 +117615,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -116186,6 +118019,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A+ Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -116593,6 +118439,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 8650.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA- / Aa2 (Implied Abu Dhabi GRE)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 8650.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -116984,6 +118843,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (S&P, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (S&P, Oct-26)",
         "price": null,
         "ytm": null,
@@ -117391,6 +119263,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (S&P / Moody's / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -117782,6 +119667,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (S&P / Fitch) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -118189,6 +120087,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A Stable (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -118580,6 +120491,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A Stable (Fitch) / A2 Stable (Moody's) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -118987,6 +120911,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 / BBB+ (Implied Dubai Utility)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -119378,6 +121315,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- Stable (S&P, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- Stable (S&P, Nov-26)",
         "price": null,
         "ytm": null,
@@ -119785,6 +121735,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA- Stable (S&P/Fitch) / Aa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -120176,6 +122139,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB+ Stable (Fitch, 2026)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.5,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB+ Stable (Fitch, 2026)",
         "price": null,
         "ytm": null,
@@ -120583,6 +122559,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB / Ba2 (Implied, Net Cash)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -120974,6 +122963,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Positive (Fitch) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.0,
+        "ebitda": 276.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Positive (Fitch) / B Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -121381,6 +123383,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 825000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB (Fitch) / Baa2 Stable (Moody's, Nov-26) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 825000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -121772,6 +123787,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- (S&P) / BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- (S&P) / BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -122179,6 +124207,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB (S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -122570,6 +124611,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.73,
+        "ebitda": 4925401.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -122977,6 +125031,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / BB Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -123355,6 +125422,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA- (Implied ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.7,
+        "ebitda": 3860.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA- (Implied ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -123749,6 +125829,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A3 (Moody's) / AAA (China Chengxin)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -124127,6 +126220,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.17,
+        "ebitda": 939.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / BB- (Bahrain Sovereign-Linked)",
         "price": null,
         "ytm": null,
@@ -124521,6 +126627,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -124899,6 +127018,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- (S&P/Fitch) / A1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- (S&P/Fitch) / A1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -125293,6 +127425,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1272.7,
         "fcf": -164.3,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.77,
+        "ebitda": 1272.7,
+        "fcf": -164.3,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -125671,6 +127816,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- (S&P) / BBB+ (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.95,
+        "ebitda": 8500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- (S&P) / BBB+ (Fitch)",
         "price": null,
         "ytm": null,
@@ -126065,6 +128223,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1330.0,
         "fcf": 313.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / Ba3 (S&P / Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.55,
+        "ebitda": 1330.0,
+        "fcf": 313.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -126443,6 +128614,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1160.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / BB- (S&P / Fitch Project-Secured)",
         "price": null,
         "ytm": null,
@@ -126837,6 +129021,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1379.0,
         "fcf": 782.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB (S&P) / BBB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.3,
+        "ebitda": 1379.0,
+        "fcf": 782.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -127215,6 +129412,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 221.1,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- (S&P/Fitch)",
         "price": null,
         "ytm": null,
@@ -127609,6 +129819,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -127987,6 +130210,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -128381,6 +130617,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1210.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA- (S&P) / AA- (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1210.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -128759,6 +131008,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A1 (Moody's) / A (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A1 (Moody's) / A (Fitch)",
         "price": null,
         "ytm": null,
@@ -129153,6 +131415,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- (Fitch) / B1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -129531,6 +131806,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC / CCC+ (S&P / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 12220.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC / CCC+ (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -129925,6 +132213,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 500.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / B+ (Fitch / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -130290,6 +132591,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba3 Stable (Moody's) / BB- (S&P)",
         "price": null,
         "ytm": null,
@@ -130671,6 +132985,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Neg (Fitch) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -131036,6 +133363,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -131417,6 +133757,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2200.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- Stable (Fitch, Nov-26) / A (S&P) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.23,
+        "ebitda": 2200.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -131782,6 +134135,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Stable (Fitch, Sr Sec BB+ / RR3)",
         "price": null,
         "ytm": null,
@@ -132163,6 +134529,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "NR (Dubai State-Owned)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -132528,6 +134907,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.9,
+        "ebitda": 1005.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB Stable (Fitch / S&P) / Baa2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -132909,6 +135301,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Positive (Fitch, Oct-26) / B- Stable (S&P) / A Stable (Agusto, Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -133274,6 +135679,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 Positive (Moody's) / Aaa(za)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 Positive (Moody's) / Aaa(za)",
         "price": null,
         "ytm": null,
@@ -133655,6 +136073,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 16318.0,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.18,
+        "ebitda": 16318.0,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -134020,6 +136451,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Positive (Fitch, Sep-26) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -134401,6 +136845,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 115000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- Stable (S&P) / Baa1 Stable (Moody's) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 115000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -134766,6 +137223,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA- Sr Sec / A+ Sub (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA- Sr Sec / A+ Sub (Fitch)",
         "price": null,
         "ytm": null,
@@ -135147,6 +137617,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's) / BBB+ Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -135512,6 +137995,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Stable (Fitch) / A2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -135893,6 +138389,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4905000.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 Stable (Moody's) / BBB Stable (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 4905000.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -136258,6 +138767,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Stable (Fitch) / Ba1 (Moody's) / BBB+ (GCR)",
         "price": null,
         "ytm": null,
@@ -136639,6 +139161,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / Ba3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -136991,6 +139526,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Stable (Fitch) / A- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Stable (Fitch) / A- Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -137359,6 +139907,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- Positive (Fitch) / Ba3 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -137711,6 +140272,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B2 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -138079,6 +140653,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / Ba2 Positive (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -138431,6 +141018,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa1 Stable (Moody's) / BBB (Fitch) / A (JCR)",
         "price": null,
         "ytm": null,
@@ -138799,6 +141399,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- Stable (Fitch, VR bb-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -139151,6 +141764,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A (Fitch) / A3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A (Fitch) / A3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -139519,6 +142145,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (S&P) / B3 Stable (Moody's) / B- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -139871,6 +142510,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.36,
+        "ebitda": 5500.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ Stable (S&P) / Baa2 Negative (Moody's)",
         "price": null,
         "ytm": null,
@@ -140239,6 +142891,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3600.0,
         "fcf": 900.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (Fitch) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.9,
+        "ebitda": 3600.0,
+        "fcf": 900.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -140591,6 +143256,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ / A- (Commerzbank-Owned Polish D-SIB)",
         "price": null,
         "ytm": null,
@@ -140959,6 +143637,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 143.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 6.26,
+        "ebitda": 143.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -141311,6 +144002,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC (Fitch, Affirmed Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": -1242.5,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC (Fitch, Affirmed Sep-26)",
         "price": null,
         "ytm": null,
@@ -141679,6 +144383,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A Stable (Fitch) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -142031,6 +144748,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -142399,6 +145129,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba2 Stable (Moody's) / Aa2.za",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -142751,6 +145494,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ Stable (Fitch) / A- Negative (S&P)",
         "price": null,
         "ytm": null,
@@ -143119,6 +145875,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1252.0,
         "fcf": 970.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Stable (Fitch) / Baa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.67,
+        "ebitda": 1252.0,
+        "fcf": 970.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -143479,6 +146248,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 6470.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- Stable (Fitch) / A(pol) Stable",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.7,
+        "ebitda": 6470.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -143818,6 +146600,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- / Ba1 (Strong IG-Adjacent Profile)",
         "price": null,
         "ytm": null,
@@ -144173,6 +146968,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- / Sovereign-Linked (Samruk-Kazyna 41% / BAE 17%)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -144512,6 +147320,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ Stable (S&P / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.25,
+        "ebitda": 629.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ Stable (S&P / Fitch)",
         "price": null,
         "ytm": null,
@@ -144867,6 +147688,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba1 / BB+ (Aligned with Morocco Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -145206,6 +148040,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Stable (Fitch) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -145561,6 +148408,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1399.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch, 2026) / Ba3",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1399.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -145900,6 +148760,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 / BB- (Aligned with South Africa Sovereign)",
         "price": null,
         "ytm": null,
@@ -146255,6 +149128,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ / Baa1 (Aligned with ORLEN Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.1,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -146594,6 +149480,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A / A2 (Israel's 5th-Largest Banking Group)",
         "price": null,
         "ytm": null,
@@ -146949,6 +149848,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B / B- (Capped by Kenya Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -147288,6 +150200,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B3 / B- (Capped by Kenya Sovereign)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B3 / B- (Capped by Kenya Sovereign)",
         "price": null,
         "ytm": null,
@@ -147643,6 +150568,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 Stable (Moody's) / A Stable (Fitch/S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -147982,6 +150920,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ Positive (Fitch) / Ba3",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ Positive (Fitch) / Ba3",
         "price": null,
         "ytm": null,
@@ -148337,6 +151288,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 Stable (Moody's) / A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -148676,6 +151640,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba1 Stable (Moody's) / BB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -149031,6 +152008,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A3 / A- (Aligned with OMV Group) / Romania BBB-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -149370,6 +152360,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ Stable (Fitch) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -149725,6 +152728,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- Stable (Fitch) / A3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -150064,6 +153080,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.11,
+        "ebitda": 370.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -150419,6 +153448,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 489.4,
         "fcf": 154.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ / Baa3 (Groupe ADP Subsidiary)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.52,
+        "ebitda": 489.4,
+        "fcf": 154.4,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -150745,6 +153787,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -151087,6 +154142,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -151413,6 +154481,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba1 / Baa3 Sovereign-Linked (Oman Moody's Baa3 / Fitch BBB-)",
         "price": null,
         "ytm": null,
@@ -151755,6 +154836,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ Negative (Fitch; VR bbb-) \u2014 Erste Group Subsidiary",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -152081,6 +155175,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba1 / BB Sovereign-Linked (Morocco Ba1/BB+)",
         "price": null,
         "ytm": null,
@@ -152423,6 +155530,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's) / A Negative (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -152749,6 +155869,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Sovereign-Anchored Domestic Leader (Sabanc\u0131 / E.ON JV)",
         "price": null,
         "ytm": null,
@@ -153091,6 +156224,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / Ba1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -153417,6 +156563,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A Stable (Fitch) / A3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A Stable (Fitch) / A3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -153759,6 +156918,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 / BB+ Dual-Listed Specialist Bank (SA/UK)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -154085,6 +157257,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch) / kzAA- (S&P)",
         "price": null,
         "ytm": null,
@@ -154427,6 +157612,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -154753,6 +157951,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa3 / Ba1 Moody's Tier (Hungarian #2 Bank)",
         "price": null,
         "ytm": null,
@@ -155095,6 +158306,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ / B2 Sovereign-Anchored (Mumtalakat 44%+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -155421,6 +158645,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ / Baa2 Stable (Fitch / S&P / Moody's)",
         "price": null,
         "ytm": null,
@@ -155763,6 +159000,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 17900.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ Stable (Fitch RR4 / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 4.4,
+        "ebitda": 17900.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -156089,6 +159339,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- Stable (Fitch / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- Stable (Fitch / S&P)",
         "price": null,
         "ytm": null,
@@ -156431,6 +159694,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ / Sovereign-Capped Blue-Chip JSE Retailer",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -156765,6 +160041,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -157078,6 +160367,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "AA- / Aa3 Parent Ecosystem (ADNOC Group)",
         "price": null,
         "ytm": null,
@@ -157407,6 +160709,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2300.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA+ Local (S&P Maalot / Midroog Aa1.il)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -157720,6 +161035,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ / A- (SAMA-Regulated Saudi Islamic Bank)",
         "price": null,
         "ytm": null,
@@ -158049,6 +161377,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Positive (S&P) / Baa3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -158362,6 +161703,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.1,
+        "ebitda": 710.2,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB+ Positive (Fitch, SCP bb) / Ba1 Stable (Moody's, BCA ba3)",
         "price": null,
         "ytm": null,
@@ -158691,6 +162045,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A+ / A1 (Erste Group Core Subsidiary)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -159004,6 +162371,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 (Moody's) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 (Moody's) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -159333,6 +162713,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": 319.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA- Local / Crossover Defense Prime (Net Cash $913m)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 319.5,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -159646,6 +163039,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ / Baa1 Parent Ecosystem (Emaar Properties)",
         "price": null,
         "ytm": null,
@@ -159975,6 +163381,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- Stable (Fitch, VR bbb-) / A2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -160288,6 +163707,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch) / BB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 126.2,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch) / BB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -160617,6 +164049,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (S&P Upgrade Nov-26) / Fitch Withdrawn (Sep-26 at B+)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -160930,6 +164375,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- / Baa3 Polish State-Backed Copper & Silver Major (0.3x Net Lev)",
         "price": null,
         "ytm": null,
@@ -161259,6 +164717,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 / BBB- Sovereign-Capped (20.3% CAR, 2.0% NPL)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -161572,6 +165043,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Local / Defensive Turkish Grocery Leader (TRY 9.7bn 9M26 FCF)",
         "price": null,
         "ytm": null,
@@ -161901,6 +165385,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 374.4,
         "fcf": 207.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (Fitch, Oct-26) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 374.4,
+        "fcf": 207.4,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -162214,6 +165711,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A3 / BBB+ (Erste Group Strategic Integration)",
         "price": null,
         "ytm": null,
@@ -162543,6 +166053,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -162856,6 +166379,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 / BB+ (Vodafone Group Subsidiary, 1.3x Pro-Forma Lev)",
         "price": null,
         "ytm": null,
@@ -163185,6 +166721,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- / A (Kuwaiti CBK-Regulated Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -163485,6 +167034,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ Stable (Fitch, Dec-26) / BB (IIRA)",
         "price": null,
         "ytm": null,
@@ -163801,6 +167363,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -164101,6 +167676,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.46,
+        "ebitda": 6806.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB Stable (Fitch) / BB+ Hybrids (Fitch Dec-26)",
         "price": null,
         "ytm": null,
@@ -164417,6 +168005,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": 463.3,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / BB- Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": 463.3,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -164717,6 +168318,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.0,
+        "ebitda": 4801.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -165033,6 +168647,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Positive (S&P) / zaAAA",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -165320,6 +168947,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.73,
+        "ebitda": 3036.8,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Tadawul-listed (2382); Corporate / Rig-Backed Debt Profile",
         "price": null,
         "ytm": null,
@@ -165623,6 +169263,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's Nov-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -165910,6 +169563,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.83,
+        "ebitda": 1443.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Fitch / S&P HY Copper Producer (Zambia / Panama)",
         "price": null,
         "ytm": null,
@@ -166213,6 +169879,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 765.4,
         "fcf": 46.8,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aa2 (Moody's) / A+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 15.72,
+        "ebitda": 765.4,
+        "fcf": 46.8,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -166500,6 +170179,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "LSE / NGX Listed Tier-1 Nigerian Bank (43.8% CAR at FY25)",
         "price": null,
         "ytm": null,
@@ -166803,6 +170495,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CEE ULCC Aviation (\u20ac3.0bn EMTN Programme; \u20ac500m Jan-26 Bond Repaid)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -167077,6 +170782,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB / Ba2 Corporate HY Benchmark",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.2,
+        "ebitda": 1545.5,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB / Ba2 Corporate HY Benchmark",
         "price": null,
         "ytm": null,
@@ -167367,6 +171085,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 355.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- Stable (Fitch) / B+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 355.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -167641,6 +171372,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch) / BB (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch) / BB (S&P)",
         "price": null,
         "ytm": null,
@@ -167931,6 +171675,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable (S&P Oct-25 / Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -168205,6 +171962,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 510.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (S&P / Fitch) / B1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -168495,6 +172265,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's) / A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -168769,6 +172552,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa3 Stable (Moody's Feb-26) / BBB- Stable (Fitch) / BB+ (S&P)",
         "price": null,
         "ytm": null,
@@ -169059,6 +172855,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CCC- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -169341,6 +173150,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA(ZA) Stable (GCR Ratings)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -169602,6 +173424,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A2 Stable (Moody's) / A- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -169879,6 +173714,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -170140,6 +173988,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -170417,6 +174278,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3300.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch / S&P) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.81,
+        "ebitda": 3300.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -170678,6 +174552,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B- / CCC+ AT1 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B- / CCC+ AT1 (Fitch)",
         "price": null,
         "ytm": null,
@@ -170955,6 +174842,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- (Fitch) / Ba1 Tier 2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -171224,6 +175124,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -171472,6 +175385,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch) / BBB- (S&P)",
         "price": null,
         "ytm": null,
@@ -171736,6 +175662,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB Stable (Fitch) / Ba1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -171984,6 +175923,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A+ Stable (Fitch) / A2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A+ Stable (Fitch) / A2 (Moody's)",
         "price": null,
         "ytm": null,
@@ -172248,6 +176200,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB (Fitch/S&P) / Baa2 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -172483,6 +176448,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB+ Stable (Fitch, 2026 upgrade from BB)",
         "price": null,
         "ytm": null,
@@ -172734,6 +176712,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Stable (Fitch Dec-26) / BBB- Stable (S&P Dec-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -172969,6 +176960,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.32,
+        "ebitda": 193.951,
+        "fcf": -14.592,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch, SCP bbb- Sep-26) / Ba1 (Moody's)",
         "price": null,
         "ytm": null,
@@ -173220,6 +177224,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- (Fitch, supported) / Moody's Rated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -173442,6 +177459,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable / AAA(nga) (Fitch) / B3 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -173680,6 +177710,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 398.2,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 Stable (Moody's Apr-26) / BBB- Stable (Fitch) / BB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.02,
+        "ebitda": 398.2,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -173902,6 +177945,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.05,
+        "ebitda": 532.7,
+        "fcf": -166.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ Stable (S&P) / Baa1 Stable (Moody's)",
         "price": null,
         "ytm": null,
@@ -174140,6 +178196,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -174370,6 +178439,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A3 Senior Unsecured / A2 Deposits (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -174579,6 +178661,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 8.08,
+        "ebitda": 158.3,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "D / Ca (Distressed \u2014 Voluntary SDNY Chapter 11 Filed 14-Sep-26)",
         "price": null,
         "ytm": null,
@@ -174804,6 +178899,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 468.3,
         "fcf": -832.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.51,
+        "ebitda": 468.3,
+        "fcf": -832.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -175013,6 +179121,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 9.1,
+        "ebitda": 560.0,
+        "fcf": -1019.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa2 Stable (Moody's) / BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -175238,6 +179359,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 824.0,
         "fcf": 245.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB Stable (S&P) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.36,
+        "ebitda": 824.0,
+        "fcf": 245.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -175455,6 +179589,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 588.4,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 Stable (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.12,
+        "ebitda": 588.4,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -175651,6 +179798,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Positive (Fitch) / Ba3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -175863,6 +180023,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 87.8,
         "fcf": 53.2,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (S&P) / BB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.72,
+        "ebitda": 87.8,
+        "fcf": 53.2,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -176059,6 +180232,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B Stable / Senior Sukuk B RR4 (Fitch)",
         "price": null,
         "ytm": null,
@@ -176271,6 +180457,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 108.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Stable / B+ Senior Secured RR3 (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 14.22,
+        "ebitda": 108.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -176475,6 +180674,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 Stable (Moody's) / BBB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -176658,6 +180870,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.92,
+        "ebitda": 47726.0,
+        "fcf": -20424.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -176857,6 +181082,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ / Unrated Publicly (CBB-Regulated Domestic Islamic Bank)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -177040,6 +181278,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa1 / BBB+ (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Group-linked, IG)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa1 / BBB+ (Soci\u00e9t\u00e9 G\u00e9n\u00e9rale Group-linked, IG)",
         "price": null,
         "ytm": null,
@@ -177239,6 +181490,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 32953.1,
         "fcf": -13612.1,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B- Stable (Fitch) / B- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.22,
+        "ebitda": 32953.1,
+        "fcf": -13612.1,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -177430,6 +181694,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B2 Stable (Moody's) / B Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -177600,6 +181877,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A3 Pos Deposit / Baa1 Pos Senior (Moody's)",
         "price": null,
         "ytm": null,
@@ -177786,6 +182076,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A3 Deposit / Baa2 Senior / Ba3 AT1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -177956,6 +182259,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.08,
+        "ebitda": 1450.9,
+        "fcf": -550.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -178142,6 +182458,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 335.4,
         "fcf": 216.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.29,
+        "ebitda": 335.4,
+        "fcf": 216.5,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -178312,6 +182641,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A- Stable (S&P & AM Best)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.13,
+        "ebitda": 513.7,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A- Stable (S&P & AM Best)",
         "price": null,
         "ytm": null,
@@ -178498,6 +182840,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1254.5,
         "fcf": -13774.6,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CCC (Fitch upgraded from C on 18-Dec-26) / B- (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 61.42,
+        "ebitda": 1254.5,
+        "fcf": -13774.6,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -178655,6 +183010,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A3 Pos Deposit (Moody's) / BBB- Pos (S&P) / BBB Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -178828,6 +183196,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 316.11,
         "fcf": 303.34,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 (Moody's) / BBB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.58,
+        "ebitda": 316.11,
+        "fcf": 303.34,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -178985,6 +183366,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.16,
+        "ebitda": 182.88,
+        "fcf": -6.84,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB- Stable (Fitch) / BB- Positive (S&P)",
         "price": null,
         "ytm": null,
@@ -179158,6 +183552,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -179323,6 +183730,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1049.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa1 Negative (Moody's) / BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.65,
+        "ebitda": 1049.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -179467,6 +183887,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A2 Stable (Moody's) / BBB+ Positive (Fitch)",
         "price": null,
         "ytm": null,
@@ -179627,6 +184060,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "Ahead of Target"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A (Fitch) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "Ahead of Target"
       }
     ]
   },
@@ -179771,6 +184217,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A1.il Stable (Midroog)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.93,
+        "ebitda": 211.67,
+        "fcf": 53.36,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A1.il Stable (Midroog)",
         "price": null,
         "ytm": null,
@@ -179931,6 +184390,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- Positive (Fitch) / VR bb-",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -180083,6 +184555,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 397.86,
         "fcf": 54.45,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.58,
+        "ebitda": 397.86,
+        "fcf": 54.45,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -180214,6 +184699,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.4,
+        "ebitda": 704.5,
+        "fcf": 725.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB Stable (S&P)",
         "price": null,
         "ytm": null,
@@ -180361,6 +184859,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 308.0,
         "fcf": 136.3,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB- Stable/Positive (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.39,
+        "ebitda": 308.0,
+        "fcf": 136.3,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -180492,6 +185003,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Baa2 Stable (Moody's SNP/Issuer)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Baa2 Stable (Moody's SNP/Issuer)",
         "price": null,
         "ytm": null,
@@ -180639,6 +185163,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 247.8,
         "fcf": 109.5,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.68,
+        "ebitda": 247.8,
+        "fcf": 109.5,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -180778,6 +185315,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2 Stable (Moody's LT Deposit/Senior) / Aaa Covered",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -180896,6 +185446,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.3,
+        "ebitda": 514.0,
+        "fcf": -26.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BB Stable (S&P, Apr-26) / BB Negative (Fitch, Apr-26)",
         "price": null,
         "ytm": null,
@@ -181030,6 +185593,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 690.6,
         "fcf": 222.7,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1 Stable (Moody's) / A+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 15.81,
+        "ebitda": 690.6,
+        "fcf": 222.7,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -181148,6 +185724,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 8.0,
+        "ebitda": 814.3,
+        "fcf": 631.3,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -181282,6 +185871,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 Stable (Moody's LT) / Sovereign Oman BBB- Pos (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -181408,6 +186010,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba2 Stable (Moody's, Sep-26) / BB Stable (Fitch, Sep-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -181513,6 +186128,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.3,
+        "ebitda": 333.3,
+        "fcf": 58.8,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / B1 Equivalent (Nordic HY USD Bond Issuer; Unrated / Crossover)",
         "price": null,
         "ytm": null,
@@ -181634,6 +186262,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 69.3,
         "fcf": -9.8,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated / Distressed Equity-Funded Ukraine Exporter (Net Cash)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.45,
+        "ebitda": 69.3,
+        "fcf": -9.8,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -181739,6 +186380,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.62,
+        "ebitda": 648.0,
+        "fcf": 249.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB Stable (Fitch) / BBB- (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -181860,6 +186514,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 385.5,
         "fcf": -635.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba3 Stable (Moody's) / B+ Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.68,
+        "ebitda": 385.5,
+        "fcf": -635.4,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -181965,6 +186632,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.26,
+        "ebitda": 81.8,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Positive (Fitch, Dec-26) / Ba1 (Moody's, Parent OQ / Sovereign Oman)",
         "price": null,
         "ytm": null,
@@ -182086,6 +186766,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Baa3 / BBB- Equivalent (Unrated / Low-Leverage JSE/LSE Leader)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -182178,6 +186871,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB+ Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB+ Stable (Fitch)",
         "price": null,
         "ytm": null,
@@ -182286,6 +186992,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 92.8,
         "fcf": 10.1,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B Positive (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 3.3,
+        "ebitda": 92.8,
+        "fcf": 10.1,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -182378,6 +187097,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Unrated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.0,
+        "ebitda": 1.1,
+        "fcf": 19.6,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -182486,6 +187218,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 2374.0,
         "fcf": -542.3,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba1 Stable (Moody's, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.71,
+        "ebitda": 2374.0,
+        "fcf": -542.3,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -182578,6 +187323,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Unrated",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 5.18,
+        "ebitda": 435.4,
+        "fcf": -76.8,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Unrated",
         "price": null,
         "ytm": null,
@@ -182686,6 +187444,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 196.77,
         "fcf": 103.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A- Stable (S&P) / Baa1 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 11.48,
+        "ebitda": 196.77,
+        "fcf": 103.4,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -182765,6 +187536,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 231055.0,
+        "fcf": 102223.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
         "price": null,
         "ytm": null,
@@ -182860,6 +187644,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 132.61,
         "fcf": 12.25,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Ba2 Stable (Moody's) / BB Stable (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 132.61,
+        "fcf": 12.25,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -182939,6 +187736,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B (Fitch) / B3 (Moody's) / A-(nga) (GCR)",
         "price": null,
         "ytm": null,
@@ -183034,6 +187844,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Local AA+ (GCR/Kenya) / Sovereign Ceiling B- / B3 (Kenya)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183113,6 +187936,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2958.7,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "BBB- Stable (S&P) / Baa3 (Moody's)",
         "price": null,
         "ytm": null,
@@ -183208,6 +188044,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3669.8,
         "fcf": 3538.6,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated / NYSE: ZIM ($35/sh Hapag-Lloyd M&A Pending GCA Review)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 3669.8,
+        "fcf": 3538.6,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183274,6 +188123,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "ilA+ Negative (S&P Maalot)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 396.0,
+        "fcf": 254.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "ilA+ Negative (S&P Maalot)",
         "price": null,
         "ytm": null,
@@ -183356,6 +188218,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 3494.0,
         "fcf": 1271.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "ilAA / Aa2.il Stable (S&P Maalot / Midroog)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 3494.0,
+        "fcf": 1271.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183422,6 +188297,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "CCC+ (S&P) / CCC- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 284.0,
+        "fcf": 113.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "CCC+ (S&P) / CCC- (Fitch)",
         "price": null,
         "ytm": null,
@@ -183504,6 +188392,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Aaa (Moody's) / AAA (S&P) / AAA (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183570,6 +188471,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 48.9,
+        "fcf": 0.5,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "NR / Distressed Wind-Down (Post-Asset Sale)",
         "price": null,
         "ytm": null,
@@ -183652,6 +188566,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "CCC / VR ccc (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183705,6 +188632,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 2798.9,
+        "fcf": 2878.7,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
         "price": null,
         "ytm": null,
@@ -183774,6 +188714,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1101.2,
         "fcf": 3561.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A3 / A- (Qatari Diar 45% Sovereign-Backed)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 1101.2,
+        "fcf": 3561.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183827,6 +188780,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 183.4,
+        "fcf": 32.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
         "price": null,
         "ytm": null,
@@ -183896,6 +188862,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 954.7,
         "fcf": -1108.2,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "B+ / B2 (Freedom Bank KZ / HoldCo NR)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 954.7,
+        "fcf": -1108.2,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183957,6 +188936,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 4060.0,
         "fcf": 2385.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BBB+ Stable / Sr Unsecured A- (Fitch, late-25)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 4060.0,
+        "fcf": 2385.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -183997,6 +188989,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.52,
+        "ebitda": 1381001.0,
+        "fcf": 56060.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "NGX: DANGCEM / GCR AAA(NG) / AA+ National Scale",
         "price": null,
         "ytm": null,
@@ -184053,6 +189058,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA- Stable (Fitch, Dec-26) / AA Stable (S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184093,6 +189111,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -1.15,
+        "ebitda": 10380.0,
+        "fcf": 5950.0,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor)",
         "price": null,
         "ytm": null,
@@ -184149,6 +189180,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 310678.0,
         "fcf": 215651.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BSE: RICHTER / Investment-Grade Equivalent (Unlevered CEE Pharma Anchor)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.37,
+        "ebitda": 310678.0,
+        "fcf": 215651.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184197,6 +189241,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1313399.0,
         "fcf": 389848.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "NGX: MTNN / GCR AA+ / Data & Fintech Anchor (Parent MTN Group Ba2 / BB-)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 2.29,
+        "ebitda": 1313399.0,
+        "fcf": 389848.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184224,6 +189281,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.69,
+        "ebitda": 159.35,
+        "fcf": 87.2,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
         "price": null,
         "ytm": null,
@@ -184267,6 +189337,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": null,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184294,6 +189377,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 9.13,
+        "ebitda": 284.43,
+        "fcf": -643.98,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
         "price": null,
         "ytm": null,
@@ -184337,6 +189433,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 25139.0,
         "fcf": null,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.0,
+        "ebitda": 25139.0,
+        "fcf": null,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184372,6 +189481,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 1690.0,
         "fcf": 243.0,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "BB- (S&P) / BB- (Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 1.78,
+        "ebitda": 1690.0,
+        "fcf": 243.0,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184386,6 +189508,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -0.69,
+        "ebitda": 186.2,
+        "fcf": -82.6,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
         "price": null,
         "ytm": null,
@@ -184416,6 +189551,19 @@ window.CREDIT_HISTORY_DATA = {
         "ebitda": 922.6,
         "fcf": -52.4,
         "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "NR (Convertible Senior Notes $460m / RCF $800m)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": 0.11,
+        "ebitda": 922.6,
+        "fcf": -52.4,
+        "guidance_status": "On Track"
       }
     ]
   },
@@ -184430,6 +189578,19 @@ window.CREDIT_HISTORY_DATA = {
         "date": "2027-01-01",
         "period_name": "2027-01-01",
         "timestamp": "2027-01-01T05:19:53.940122",
+        "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
         "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
         "price": null,
         "ytm": null,
@@ -184459,6 +189620,129 @@ window.CREDIT_HISTORY_DATA = {
         "net_leverage": null,
         "ebitda": null,
         "fcf": null,
+        "guidance_status": "On Track"
+      },
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "CAMT": {
+    "ticker": "CAMT",
+    "name": "Camtek Ltd.",
+    "sector": "TMT / Semiconductors",
+    "country": "Israel",
+    "benchmark_bond": "Camtek 0.00% Convertible Senior Notes due 2030 ($500m Par Rule 144A)",
+    "snapshots": [
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated (0.00% Convertible Senior Notes due 2030, $500m Par)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -2.33,
+        "ebitda": 118.8,
+        "fcf": 111.8,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "DLEKG": {
+    "ticker": "DLEKG",
+    "name": "Delek Group Ltd.",
+    "sector": "Oil & Gas",
+    "country": "Israel",
+    "benchmark_bond": "Delek Group TASE Debentures Series M / MA / MB (ILS 4,747m Par HoldCo Senior Unsecured)",
+    "snapshots": [
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A2.il Stable (Midroog / Moody's) / ilA- Stable (Maalot / S&P)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": null,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "OPCE": {
+    "ticker": "OPCE",
+    "name": "OPC Energy Ltd.",
+    "sector": "Utilities",
+    "country": "Israel",
+    "benchmark_bond": "OPCE TASE Debentures Series B / C / D / E (ILS Denominated, A1.il Positive)",
+    "snapshots": [
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": null,
+        "ebitda": 265.0,
+        "fcf": null,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "TSEM": {
+    "ticker": "TSEM",
+    "name": "Tower Semiconductor Ltd.",
+    "sector": "TMT / Semiconductors",
+    "country": "Israel",
+    "benchmark_bond": "Tower Semiconductor Debt Facilities & Equipment/Fab Lease Obligations ($153.7m Total Debt)",
+    "snapshots": [
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "ilAA- Stable (S&P Maalot Local) / Unrated International (Net Cash Foundry)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -2.27,
+        "ebitda": 457.6,
+        "fcf": 12.5,
+        "guidance_status": "On Track"
+      }
+    ]
+  },
+  "WIX": {
+    "ticker": "WIX",
+    "name": "Wix.com Ltd.",
+    "sector": "TMT / Software",
+    "country": "Israel",
+    "benchmark_bond": "WIX 0.00% Convertible Senior Notes due 2030 ($1,150m Par, Sep-30) & $500m Bank Facility",
+    "snapshots": [
+      {
+        "date": "2027-01-02",
+        "period_name": "2027-01-02",
+        "timestamp": "2027-01-02T05:22:21.990997",
+        "rating": "Unrated (2030 0.00% Convertible Senior Notes & $500m Bank Hapoalim Credit Facility)",
+        "price": null,
+        "ytm": null,
+        "spread_bp": null,
+        "net_leverage": -4.11,
+        "ebitda": 131.2,
+        "fcf": 478.1,
         "guidance_status": "On Track"
       }
     ]

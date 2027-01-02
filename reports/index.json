@@ -135,15 +135,6 @@
     "path": "reports/pearl-petroleum.md"
   },
   {
-    "topic": "Metinvest",
-    "slug": "metinvest",
-    "updated": "24-Dec-26",
-    "status": "Draft",
-    "open_items": 14,
-    "run": "2026-12-24_1200_metinvest",
-    "path": "reports/metinvest.md"
-  },
-  {
     "topic": "Akbank",
     "slug": "akbank",
     "updated": "09-Oct-26",
@@ -547,6 +538,15 @@
     "open_items": 4,
     "run": "2026-10-08_1730_zambia-sovereign-credit",
     "path": "reports/zambia-sovereign-credit.md"
+  },
+  {
+    "topic": "Metinvest",
+    "slug": "metinvest",
+    "updated": "02-Jan-27",
+    "status": "Draft",
+    "open_items": 14,
+    "run": "2027-01-02_0502_metinvest",
+    "path": "reports/metinvest.md"
   },
   {
     "topic": "Gulf support and anchors for EM sovereigns",

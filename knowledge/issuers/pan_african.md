@@ -4,7 +4,7 @@ _Page created 01-Jan-27 from `database/issuers/pan_african.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03).
 

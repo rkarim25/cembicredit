@@ -222,7 +222,8 @@
     },
     "recent_drivers": [
       "9M26 gold revenue +38.7% YoY to $2,784.5m, NPAT $1,038.7m, strict FCF +$133.4m despite $291.2m final prepaid gold delivery.",
-      "Completed $324.9m mining asset disposal proceeds in 9M26 and reduced RCF draw from $144m to $95m."
+      "Completed $324.9m mining asset disposal proceeds in 9M26 and reduced RCF draw from $144m to $95m.",
+      "FY26 Capital Intensity & Mali Receivables: Completed $324.9m asset disposals and reduced RCF utilization to $95m ahead of 2027 Goose Mine capex roll-off, while $329.6m LT Mali VAT receivables remain key WC release lever."
     ],
     "catalysts": [
       {
@@ -231,7 +232,7 @@
       },
       {
         "date": "2027-05-06",
-        "event": "Q1 2027 results — first clean post-prepay cash conversion print."
+        "event": "Q1 2027 results \u2014 first clean post-prepay cash conversion print."
       }
     ],
     "management_questions": [
@@ -263,6 +264,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (Convertible Senior Notes $460m / RCF $800m)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.11,
+      "ebitda": 922.6,
+      "fcf": -52.4,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "NR (Convertible Senior Notes $460m / RCF $800m)",
       "price": null,
       "ytm": null,

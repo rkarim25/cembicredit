@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T05:16:27Z",
-  "verified_count": 395,
+  "generated_at": "2027-01-02T05:22:18Z",
+  "verified_count": 400,
   "excluded_count": 4,
   "issuers": {
     "4ig": {
@@ -1110,6 +1110,19 @@
       ],
       "audit_passed": true
     },
+    "camtek": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Camtek_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "canpack": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -1390,6 +1403,18 @@
         "2025A",
         "FY26",
         "H127"
+      ],
+      "audit_passed": true
+    },
+    "delek_group": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Delek_Group_Credit_Model.xlsx",
+      "currency": "ILS",
+      "periods": [
+        "2025A",
+        "Q326",
+        "9M26"
       ],
       "audit_passed": true
     },
@@ -3432,6 +3457,18 @@
       ],
       "audit_passed": true
     },
+    "opc_energy": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "OPC_Energy_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "oq": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -4390,6 +4427,19 @@
       ],
       "audit_passed": true
     },
+    "tower_semiconductor": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Tower_Semiconductor_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "Q326",
+        "9M26"
+      ],
+      "audit_passed": true
+    },
     "transnet": {
       "verified": true,
       "provenance": "Filings-Full",
@@ -4682,6 +4732,18 @@
         "2024A",
         "2025A",
         "H126"
+      ],
+      "audit_passed": true
+    },
+    "wix_com": {
+      "verified": true,
+      "provenance": "Filings-Full",
+      "model_file": "Wix_Credit_Model.xlsx",
+      "currency": "USD",
+      "periods": [
+        "2024A",
+        "2025A",
+        "9M26"
       ],
       "audit_passed": true
     },

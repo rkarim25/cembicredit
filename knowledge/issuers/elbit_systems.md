@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/elbit_systems.json`. Dated, sourc
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: AA- Local / Crossover Defense Prime (Net Cash $913m).
 

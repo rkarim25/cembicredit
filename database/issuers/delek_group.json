@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "id": "delek_group",
+    "name": "Delek Group Ltd.",
+    "ticker": "DLEKG",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Oil & Gas",
+    "type": "corporate",
+    "rating": "A2.il Stable (Midroog / Moody's) / ilA- Stable (Maalot / S&P)",
+    "tier": "IG",
+    "benchmark_bond": "Delek Group TASE Debentures Series M / MA / MB (ILS 4,747m Par HoldCo Senior Unsecured)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Delek_Group_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Delek_Group_Credit_Model.xlsx",
+    "last_updated": "2027-01-02",
+    "model_type": "corporate",
+    "financials_currency": "ILS",
+    "provenance": "Initiated 02-Jan-27 from Delek Group Q3/9M 2026 TASE Consolidated & Standalone Financial Statements (17-Nov-26, 232p PDF, ILS m) including FY2025 Audited Comparative & FY2024 HoldCo BS.",
+    "notion_id": "4491d0ad-68c6-81ed-9384-c08b2daeec86"
+  },
+  "fcf_accounting_rule": "Strict Desk Formula on Consolidated IFRS (General + Isracard): FCF = CFO - Capex (PP&E, O&G E&P assets, financial PPE), with Consolidated Cash Interest & Tax Paid disclosed explicitly under Note (e) in ILS millions. HoldCo standalone liquidity ($880m ILS cash + $500m ILS RCF vs ILS 4,733m Series M/MA/MB carrying debt) tracked separately against covenant & upstream dividend coverage.",
+  "financials_multi_year": [
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "ILS",
+      "source": "Delek Group Q3 2026 Report (FY2025 Audited Consolidated IFRS Comparative, pp.108-122, ILS m)",
+      "revenue": 5971.0,
+      "gross_profit": 2139.0,
+      "ebit": 1709.0,
+      "da": 822.0,
+      "ebitda": 2531.0,
+      "reported_ebitda": null,
+      "net_income": 3790.0,
+      "cfo": 2713.0,
+      "ocf": 2713.0,
+      "capex": 1187.0,
+      "cash_interest": 1473.0,
+      "tax_expense": 190.0,
+      "fcf": 1526.0,
+      "cash": 2677.0,
+      "gross_debt": 14753.0,
+      "net_debt": 12076.0,
+      "net_leverage": 4.77,
+      "observations": {
+        "notes": "2025A Consolidated IFRS (ILS m): General Rev ILS 4,148m + Isracard Fin Rev (from Q3-25 acquisition) ILS 1,823m = ILS 5,971m; EBIT ILS 1,709m (General 1,970m + Fin -261m); D&A ILS 822m (General 694m + Fin 128m); Calc EBITDA ILS 2,531m; Net Profit ILS 3,790m (incl. ILS 2,820m Ithaca deconsolidation accounting gain). CFO ILS 2,713m, Capex ILS 1,187m (38+1039+110), Cash Interest Paid ILS 1,473m (Gen 826 + Fin 647), Tax Paid ILS 190m (Gen 20 + Fin 170). YE25 Cash+ST Inv ILS 2,677m (Gen 2,192 + Fin 485) vs Fin Debt ILS 14,753m (Gen 10,796 + Fin 3,957, excl. leases & Isracard card payables). HoldCo Solo Debt ILS 4,574m external (+ILS 437m interco) vs HoldCo Cash+ST Inv ILS 1,441m; HoldCo Divs Recd ILS 1,636m vs Interest Paid ILS 391m."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "ILS",
+      "source": "Delek Group Q3 2026 Reviewed Consolidated & Standalone FS (3M ended 30-Sep-26, pp.110-122, ILS m)",
+      "revenue": 2353.0,
+      "gross_profit": 672.0,
+      "ebit": 985.0,
+      "da": 206.0,
+      "ebitda": 1191.0,
+      "reported_ebitda": null,
+      "net_income": 666.0,
+      "cfo": 1456.0,
+      "ocf": 1456.0,
+      "capex": 246.0,
+      "cash_interest": 184.0,
+      "tax_expense": 120.0,
+      "fcf": 1210.0,
+      "cash": 3828.0,
+      "gross_debt": 15950.0,
+      "net_debt": 12122.0,
+      "net_leverage": null,
+      "observations": {
+        "notes": "Q326 Consolidated (ILS m): General Rev ILS 1,286m + Fin Rev ILS 1,067m = ILS 2,353m; EBIT ILS 985m (Gen 926 + Fin 59); D&A ILS 206m (Gen 117 + Fin 89); Calc EBITDA ILS 1,191m; NPAT ILS 666m. Combined 100% Israel+North Sea O&G EBITDAX hit record $921m (Ithaca $663m). Q326 CFO ILS 1,456m, Capex ILS 246m (24+169+53), Cash Int ILS 184m (103+81), Tax ILS 120m (85+35). HoldCo Solo Q3 Divs Recd ILS 446m vs Interest Paid ILS 80m."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "ILS",
+      "source": "Delek Group Q3 2026 Reviewed Consolidated & Standalone FS (9M ended 30-Sep-26, pp.108-122 & p.173-178, ILS m)",
+      "revenue": 6345.0,
+      "gross_profit": 1483.0,
+      "ebit": 2024.0,
+      "da": 756.0,
+      "ebitda": 2780.0,
+      "reported_ebitda": null,
+      "net_income": 1288.0,
+      "cfo": 3201.0,
+      "ocf": 3201.0,
+      "capex": 1143.0,
+      "cash_interest": 782.0,
+      "tax_expense": 324.0,
+      "fcf": 2058.0,
+      "cash": 3828.0,
+      "gross_debt": 15950.0,
+      "net_debt": 12122.0,
+      "net_leverage": null,
+      "observations": {
+        "notes": "9M26 Consolidated (ILS m): General Rev ILS 3,384m + Fin Rev ILS 2,961m = ILS 6,345m; EBIT ILS 2,024m (Gen 1,767 incl. 585 associate income + Fin 257); D&A ILS 756m (Gen 555 + Fin 201); Calc EBITDA ILS 2,780m (combined O&G 100% EBITDAX $2,367m). CFO ILS 3,201m, Capex ILS 1,143m (41+937+165), Cash Int ILS 782m (551+231), Tax ILS 324m (261+63). Cash+ST Inv ILS 3,828m (Gen 3,323m + Isracard 505m); Gross Fin Debt ILS 15,950m (Gen 11,947m + Fin 4,003m, excl. ILS 67m leases & Isracard card payables). HoldCo Solo Debt ILS 4,733m (Series M/MA/MB par 4,747m) vs HoldCo Cash+ST Inv ILS 880m + ILS 500m RCF (= ILS 3,853m HoldCo net debt); 9M26 HoldCo Divs Recd ILS 1,038m vs Cash Interest Paid ILS 331m (3.1x cover); Interim leverage n/m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Delek Group HoldCo Senior Unsecured Series M, MA & MB Debentures",
+      "instrument_type": "HoldCo Unsecured TASE Bonds",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 1280.0,
+      "coupon": "Series M 5.69% (ILS 1,810m, 2028-33); Series MA 5.68% (ILS 1,916m, 2029-35); Series MB 5.08% (ILS 1,021m, 2028-36) — All Unlinked ILS",
+      "maturity": "2028-2036",
+      "seniority": "HoldCo Senior Unsecured (Structurally Subordinated to NewMed / Ithaca / Isracard OpCo Debt)",
+      "governing_law": "Israeli Law / TASE",
+      "notes": "ILS 4,747m par (ILS 4,733m carrying; ~USD 1.28bn eq at ILS 3.70/USD). Zero HoldCo bond principal maturities until Dec-2028; rated A2.il Stable / ilA- Stable."
+    },
+    {
+      "tranche_name": "NewMed Energy & Consolidated General Subsidiary Debt",
+      "instrument_type": "Leviathan / NewMed Bonds & Subsidiary Bank Debt",
+      "currency": "USD/ILS",
+      "amount_outstanding_usd_m": 1950.0,
+      "coupon": "Leviathan Secured USD Notes & NewMed Sep-26 4.54% Series B (ILS 1,751m + Oct-26 ILS 450m tap)",
+      "maturity": "2026-2036",
+      "seniority": "OpCo Secured / Subsidiary Unsecured (Senior to HoldCo)",
+      "governing_law": "New York / Israel",
+      "notes": "Consolidated General debt (ILS 11,947m total) minus HoldCo Series M/MA/MB (ILS 4,733m) = ILS 7,214m (~$1.95bn) at consolidated subs (chiefly NewMed / Leviathan), excl. deconsolidated associate Ithaca (~50.7%)."
+    },
+    {
+      "tranche_name": "Isracard Financial Activity Debt (Bank Credit & Tradable CP/Bonds)",
+      "instrument_type": "Non-Recourse Financial Subsidiary Funding",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 1082.0,
+      "coupon": "Market ILS / BOI Rates",
+      "maturity": "2026-2030",
+      "seniority": "Ringfenced Financial Subsidiary (Non-Recourse to Delek HoldCo)",
+      "governing_law": "Israeli Law / Banking Supervision",
+      "notes": "ILS 4,003m carrying (ILS 2,838m bank borrowings + ILS 1,165m marketable bonds & CP) against ILS 27,762m Isracard card/bank receivables."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 1677.0,
+    "2027": 400.0,
+    "2028": 1500.0,
+    "2029": 1800.0,
+    "2030_plus": 10573.0,
+    "total_outstanding_usd_m": 15950.0,
+    "source": "Consolidated ex-lease debt (ILS 15,950m at 30-Sep-26; note HoldCo standalone bond schedule Appendix A p.104 shows ILS 0 principal due in Q4-26 & FY27, ILS 334m in 2028, ILS 396m in 2029, ILS 373m in 2030, ILS 3,644m in 2031+ = ILS 4,747m)."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 7.0,
+    "restructuring_framework": "Israeli Companies Law / HoldCo Sum-of-the-Parts Collateral Value",
+    "thesis": "Delek HoldCo bonds (ILS 4,747m par, rated A2.il/ilA- Stable) have zero principal maturities until Dec-2028, HoldCo liquidity of ILS 880m cash + ILS 500m undrawn RCF, and 3.1x cash dividend interest cover (ILS 1,038m 9M26 divs vs ILS 331m cash interest paid), underpinned by controlling stakes in NewMed (Leviathan 15-Jan-26 expansion FID), Ithaca Energy (~50.7%, $1,784m 9M26 EBITDAX, Suncor Canada acquisition), and 40.4% Isracard."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Series M/MA/MB trust deeds require Consolidated Equity >= ILS 3,250m (maintenance; ILS 3,500m dividend lock-up; step-up <ILS 3,350m) and Solo Equity / Solo Assets >= 18% maintenance (22% distribution lock-up). Rating downgrade below A3/A2 triggers up to 1.0% coupon step-up; sub-BBB- EoD.",
+    "interest_coverage_ratio": "9M26 HoldCo cash dividends received ILS 1,038m vs HoldCo cash interest paid ILS 331m (3.14x); FY25 ILS 1,636m vs ILS 391m (4.18x).",
+    "negative_pledge": "HoldCo negative pledge against floating charges on overall HoldCo assets under Series M/MA/MB deeds.",
+    "headroom": "Huge covenant headroom: 30-Sep-26 Consolidated Equity ILS 9,790m (vs ILS 3,250m floor = +ILS 6.5bn buffer); Solo Equity/Assets 67.1% (9,790 / 14,594 vs 18%/22% triggers)."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Delek HoldCo Committed Unutilized Bank Credit Facilities",
+    "total_committed_capacity_usd_m": 373.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 373.0,
+    "drawn_margin": "ILS Prime / Bank Facility Spreads",
+    "undrawn_commitment_fee": "Standard HoldCo Undrawn Fee",
+    "maturity": "2027-2029",
+    "syndicate_banks": "Israeli Banking Syndicate (Hapoalim / Leumi / Discount)",
+    "rcf_financial_covenants": "30-Sep-26 HoldCo unrestricted cash & ST investments ILS 880m (~$238m) + ILS 500m (~$135m) undrawn committed bank facilities cover HoldCo bond interest + opex through 2029 before subsidiary dividends.",
+    "data_quality": "Filings-Backed (Delek Group Q3 2026 Report PDF p.101-104 & p.173-178)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Leviathan Expansion Phase 1B & Isracard Efficiency Plan",
+      "management_target": "Leviathan 15-Jan-26 FID ($2.36bn 100% / $1.07bn NewMed share -> 21 BCM/yr by H2 2029) & 15-Nov-26 Isracard 2027 320-370 FTE cost plan; Ithaca 125 kboe/d 9M26 + Suncor Canada closing H1 2027",
+      "current_runrate": "9M26 combined Israel+North Sea EBITDAX $2,367m (Q3 $921m record), HoldCo Net Debt ILS 3,853m, 9M26 HoldCo divs ILS 1,038m",
+      "tracking_status": "Outperforming (Record Q3 EBITDAX & Leviathan FID Active)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-25",
+    "period_reporting": "FY 2026 Audited Annual Results & Standalone Schedules",
+    "confirmation_status": "Estimated (Late-March TASE Annual Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-02",
+    "verdict": {
+      "stance": "Overweight / High-Quality IG HoldCo (A2.il / ilA- Stable; 3.1x Dividend Interest Cover)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Delek HoldCo credit quality has structurally transformed via multi-year bond liability management (Series M/MA/MB ILS 4,747m par at 5.08%-5.69% unlinked, zero principal due until Dec-2028) and diversified cash-generative core assets (NewMed Leviathan 15.8-21 BCM gas platform, 50.7%-owned Ithaca generating record $663m Q3 EBITDAX, and 40.4%-owned Isracard returning to profit). HoldCo net debt (ILS 3,853m) sits at ~24% LTV against ILS 9,790m equity with 3.1x 9M26 dividend interest coverage."
+    },
+    "positives": [
+      "Cleared near-term HoldCo wall: zero HoldCo bond principal maturities through Nov-2028 against ILS 880m HoldCo cash + ILS 500m undrawn committed credit lines.",
+      "Strong HoldCo cash upstreaming: ILS 1,038m dividends received in 9M26 (ILS 1,636m FY25) vs ILS 331m HoldCo cash interest paid (3.1x-4.2x cover).",
+      "Substantial asset & covenant cushion: ILS 9,790m equity (vs ILS 3,250m bond floor) and 67.1% solo equity/assets (vs 18% maintenance / 22% distribution lock-up)."
+    ],
+    "negatives": [
+      "HoldCo structural subordination to non-recourse operating debt at NewMed/Leviathan (including Sep/Oct-26 ILS 2.2bn Series B), Ithaca Energy, and Isracard (ILS 4.0bn fin debt).",
+      "Heavy capital commitment cycles: Leviathan Phase 1B ($2.36bn 100% capex) and Ithaca UK EPL cash taxes + Suncor Canada $860m acquisition could temper variable dividends.",
+      "HoldCo equity distributions remain elevated (ILS 750m dividends paid in 9M26, ILS 1,035m in FY25), keeping HoldCo net debt stable near ILS 3.85bn."
+    ],
+    "background": {
+      "operational_perimeter": "Israeli energy & financial investment HoldCo controlling ~54% NewMed Energy (Leviathan offshore gas / Aphrodite), ~50.7% Ithaca Energy (UK North Sea, deconsolidated associate from Q3-25), and ~40.4% Isracard (credit cards/payments consolidated from Q3-25).",
+      "ownership_and_parentage": "TASE-listed (TA-35: DLEKG), controlled by Yitzhak Tshuva (~50%)."
+    },
+    "recent_drivers": [
+      "Q3/9M26 Report (17-Nov-26, ILS m): Consolidated Rev ILS 6,345m, EBIT ILS 2,024m, Calc EBITDA ILS 2,780m, CFO ILS 3,201m, Capex ILS 1,143m -> FCF ILS 2,058m; HoldCo net debt ILS 3,853m.",
+      "Capital Allocation & Subsidiary Debt: NewMed reached Jan-26 Leviathan 21 BCM/yr FID and raised ILS 2.2bn Series B bonds (4.54%) in Sep/Oct-26; Isracard returned to 9M26 pre-tax profit of ILS 257m and approved Nov-26 cost cuts.",
+      "Balance Sheet Simplification: HoldCo repaid ILS 238m bank loan and settled ILS 511m intercompany loan via in-kind dividend during 9M26, leaving Series M/MA/MB (ILS 4,747m) as sole HoldCo funded debt."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-25",
+        "event": "FY 2026 Annual Results & Q4 Dividend Declaration",
+        "impact": "Medium — confirms YE26 HoldCo LTV and FY27 NewMed/Ithaca dividend run-rate."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Ithaca $860m Suncor Canada Closing & Aphrodite EGAS HGA Progress",
+        "impact": "Medium — expands non-UK gas/oil cash diversification supporting HoldCo asset value."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "Given ILS 750m common dividends paid in 9M26 (~72% of ILS 1,038m HoldCo dividends received), what HoldCo net debt target (currently ILS 3.85bn) does management maintain through Leviathan Phase 1B capex?",
+        "relevance": "Tests whether HoldCo deleverages further ahead of 2028-2029 amortizations or distributes excess NewMed/Ithaca cash.",
+        "conviction_trigger": "HoldCo Net Debt held below ILS 4.0bn and Solo Cash >=18 months of HoldCo interest."
+      },
+      {
+        "question": "How much will NewMed's ILS 2.2bn Series B issuance and $1.07bn Leviathan capex reduce NewMed's distributions to Delek HoldCo in 2027-2028?",
+        "relevance": "Key driver of HoldCo cash interest coverage.",
+        "conviction_trigger": "Combined NewMed + Ithaca + Isracard HoldCo dividends remain >ILS 900m/yr (>2.7x HoldCo interest)."
+      },
+      {
+        "question": "Does management plan to tap Series MB/new unsecured bonds for opportunistic 2027 liability management vs equity/Isracard deleveraging?",
+        "relevance": "Monitors gross HoldCo debt ceiling.",
+        "conviction_trigger": "Net LTV stays <30% under any refinancing."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "Coverage Initiation: Delek Group Ltd. (Q3/9M26 TASE Consolidated & HoldCo Standalone)",
+      "source": "Delek Group Q3 2026 Report (17-Nov-26, PDF pp.101-122 & 173-178)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated institutional coverage: Consolidated 9M26 Rev ILS 6,345m, EBITDA ILS 2,780m, CFO ILS 3,201m, FCF ILS 2,058m; HoldCo Series M/MA/MB ILS 4,747m par vs ILS 880m cash + ILS 500m RCF, 3.1x dividend interest cover, A2.il/ilA- Stable."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "A2.il Stable (Midroog / Moody's) / ilA- Stable (Maalot / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "delek_group",
+      "sector": "Oil & Gas",
+      "topic": "HoldCo Senior Unsecured Series M/MA/MB & Sum-of-Parts Coverage",
+      "source": "Delek Group Q3 2026 TASE Filing (17-Nov-26)",
+      "note": "ILS 4,747m HoldCo bonds with zero maturities until Dec-2028, ILS 880m cash + ILS 500m RCF, 3.1x 9M26 dividend interest cover, backed by NewMed, 50.7% Ithaca, and 40.4% Isracard."
+    }
+  ]
+}

@@ -253,12 +253,12 @@
       {
         "date": "2027-02-24",
         "event": "FY2026 Full-Year Results & 2027 Capex / Tax-Equity Plan",
-        "impact": "Medium — verifies CO-Bar/Country Acres COD conversions and HoldCo leverage ratio."
+        "impact": "Medium \u2014 verifies CO-Bar/Country Acres COD conversions and HoldCo leverage ratio."
       },
       {
         "date": "2027-09-01",
         "event": "Series D Debentures First 50% Principal Amortization (~$162m equiv)",
-        "impact": "Low — easily funded by $420m topco cash + $472m RCF."
+        "impact": "Low \u2014 easily funded by $420m topco cash + $472m RCF."
       }
     ],
     "management_questions": [
@@ -271,6 +271,11 @@
         "question": "How sensitive are US Clenera 2027-2028 safe-harbored project returns to potential US tariff or IRA tax-credit modifications?",
         "relevance": "Tests durability of $130m+/yr US tax benefit cash inflows.",
         "conviction_trigger": "Full equipment procurement safe-harbor locked for >90% of 2027-28 pipeline."
+      },
+      {
+        "question": "How will management fund the Sep-27 Series D 50% amortization (~$162m equiv) out of $420m HoldCo cash vs $472m corporate RCF alongside US CO-Bar/Country Acres equity checks?",
+        "relevance": "Tracks HoldCo liquidity buffer durability through 2027 debt service.",
+        "conviction_trigger": "HoldCo liquidity (cash + undrawn RCF) remains >$600m post-Series D payment."
       }
     ]
   },
@@ -297,6 +302,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 9.13,
+      "ebitda": 284.43,
+      "fcf": -643.98,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "A2.il Stable (Midroog / Moody's) / A.il Stable (Maalot / S&P)",
       "price": null,
       "ytm": null,

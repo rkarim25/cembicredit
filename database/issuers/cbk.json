@@ -124,7 +124,7 @@
   },
   "covenant_analysis": {
     "capital_adequacy_covenant": "Central Bank of Kuwait Basel III thresholds (actual 9M26 CAR 17.7%; YE25 CET1 15.07%, CAR 18.34%).",
-    "liquidity_covenant": "9M26 LCR 178.7%, NSFR 105.4%, Leverage Ratio 10.5% — well above temporary CBK relief floors (LCR/NSFR 80% per 9M26 Note 15).",
+    "liquidity_covenant": "9M26 LCR 178.7%, NSFR 105.4%, Leverage Ratio 10.5% \u2014 well above temporary CBK relief floors (LCR/NSFR 80% per 9M26 Note 15).",
     "asset_quality": "Revoked historic zero-NPL write-off rule in Mar-25; Stage 3 NPL ratio sits at 1.50% (KD 47.34m) as of 30-Sep-26 with strong precautionary general reserves.",
     "negative_pledge": "Repo collateralised borrowings backed by KD 622.9m investment securities; KD 100m Sub T2 subordinated to senior wholesale obligations."
   },
@@ -186,12 +186,12 @@
       {
         "date": "2027-02-15",
         "event": "FY2026 Audited Financial Results",
-        "impact": "Medium — checks Q426 deposit recovery and year-end Stage 3 migration."
+        "impact": "Medium \u2014 checks Q426 deposit recovery and year-end Stage 3 migration."
       },
       {
         "date": "2027-06-30",
         "event": "CBK Temporary Regulatory Liquidity Floor Expiration Watch",
-        "impact": "Low — CBK already operates at 178.7% LCR vs normal 100% minimum."
+        "impact": "Low \u2014 CBK already operates at 178.7% LCR vs normal 100% minimum."
       }
     ],
     "management_questions": [
@@ -204,6 +204,11 @@
         "question": "Which sectors drove the Stage 3 NPL increase from 0.61% (KD 19.3m) at YE25 to 1.50% (KD 47.3m) at 30-Sep-26?",
         "relevance": "Monitors asset-quality trajectory post Feb-26 regional disruption.",
         "conviction_trigger": "Peak NPLs capped <2.0% with >200% total provision coverage."
+      },
+      {
+        "question": "What is the call/refinancing timeline on the KD 100m Subordinated Tier 2 Bonds (CBK+3.00%) alongside Central Bank of Kuwait provisioning & dividend approvals?",
+        "relevance": "Assesses regulatory capital optimization while maintaining 17.7% CAR well above CBK minimums.",
+        "conviction_trigger": "CAR preserved >16.5% post-dividend with timely Tier 2 call or replacement."
       }
     ]
   },
@@ -230,6 +235,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "A Stable (Fitch, VR bb+ / GSR a, Dec-26) / A2 Stable (Moody's, BCA baa3)",
       "price": null,
       "ytm": null,

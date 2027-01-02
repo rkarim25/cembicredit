@@ -4,7 +4,7 @@ _Page created 28-Nov-26 from `database/issuers/ipoteka.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: BB Positive (Fitch, Sep-26) / BB- Positive (S&P).
 

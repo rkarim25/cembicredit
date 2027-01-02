@@ -4,7 +4,7 @@ _Page created 25-Nov-26 from `database/issuers/arcelik.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Negative (Fitch, Nov-26; Sr Unsec CCC+) / B Negative (S&P, Nov-26; '28 Notes B-).
 

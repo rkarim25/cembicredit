@@ -1,10 +1,10 @@
 {
-  "generated_at": "01-Jan-27",
+  "generated_at": "02-Jan-27",
   "summary": {
-    "improving": 201,
+    "improving": 204,
     "deteriorating": 101,
-    "watch": 45,
-    "total_flagged": 347
+    "watch": 47,
+    "total_flagged": 352
   },
   "issuers": {
     "zorlu": {
@@ -200,7 +200,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -1664,7 +1664,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2027-01-01)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -2248,6 +2248,60 @@
           "period": "H1_FY27",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "S&P 'BB' Positive outlook (mirroring South Africa's Nov-26 upgrade to BB+) with transformed balance sheet post-Swiftnet tower disposal: FY26 EBITDA R12.48bn (28.1% margin), FCF R3.07bn, and 0.5x-0.6x net leverage."
+        }
+      ]
+    },
+    "wix_com": {
+      "id": "wix_com",
+      "name": "Wix.com Ltd.",
+      "ticker": "WIX",
+      "sector": "TMT / Software",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (2030 0.00% Convertible Senior Notes & $500m Bank Hapoalim Credit Facility)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -11.77,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Net leverage improved by 11.77x from -4.11x (2024A) to -15.88x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 573.0,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Generated USD 573.0m of positive free cash flow in 2025A (1721% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -15.88,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Conservative 2025A net leverage of -15.88x (net cash USD 528.9m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -3349,6 +3403,60 @@
         }
       ]
     },
+    "camtek": {
+      "id": "camtek",
+      "name": "Camtek Ltd.",
+      "ticker": "CAMT",
+      "sector": "TMT / Semiconductors",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (0.00% Convertible Senior Notes due 2030, $500m Par)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 127.1,
+          "period": "2025A",
+          "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+          "explanation": "Generated USD 127.1m of positive free cash flow in 2025A (91% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -2.37,
+          "period": "2025A",
+          "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+          "explanation": "Conservative 2025A net leverage of -2.37x (net cash USD 331.3m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2027-01-02)",
+          "explanation": "Camtek exhibits an exceptionally defensive bondholder profile: $877.1m cash, deposits & marketable securities stand against $489.2m of 0.00% Convertible Notes due Sep-2030 ($387.9m net cash, 1.79x gross debt cash cover), generating net interest income ($22.2m"
+        }
+      ]
+    },
     "dae": {
       "id": "dae",
       "name": "Dubai Aerospace Enterprise (DAE)",
@@ -4042,6 +4150,60 @@
           "period": "2025A",
           "source": "OETC FY25 Annual Report & Fitch Review",
           "explanation": "EBITDA margin contracted by -3.8pp from 98.8% (2024A) to 95.0% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    "opc_energy": {
+      "id": "opc_energy",
+      "name": "OPC Energy Ltd.",
+      "ticker": "OPCE",
+      "sector": "Utilities",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 180.0,
+          "period": "2025A",
+          "source": "OPC Energy KPMG-Reviewed Q3/9M26 Interim FS FY2025 Comparative (Kenon 6-K EX-99.2, USD m) & Kenon 20-F Note 26",
+          "explanation": "Generated USD 180.0m of positive free cash flow in 2025A (61% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2027-01-02)",
+          "explanation": "Agency rating (A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2027-01-02)",
+          "explanation": "OPC combines resilient contracted Israeli power cash flows with accelerating US CPV gas/renewable scale (9M26 Rev $1,271m, Prop. Adj. EBITDA $492m) and $1,418m unrestricted cash. While 9M26 capex ($724m) drove negative FCF (-$472m) and consolidation of CPV Sho"
         }
       ]
     },
@@ -13856,7 +14018,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2027-01-01)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -14335,6 +14497,48 @@
         }
       ]
     },
+    "delek_group": {
+      "id": "delek_group",
+      "name": "Delek Group Ltd.",
+      "ticker": "DLEKG",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A2.il Stable (Midroog / Moody's) / ilA- Stable (Maalot / S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ILS M)",
+          "metric_value": 1526.0,
+          "period": "2025A",
+          "source": "Delek Group Q3 2026 Report (FY2025 Audited Consolidated IFRS Comparative, pp.108-122, ILS m)",
+          "explanation": "Generated ILS 1,526.0m of positive free cash flow in 2025A (60% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 4.77,
+          "period": "2025A",
+          "source": "Delek Group Q3 2026 Report (FY2025 Audited Consolidated IFRS Comparative, pp.108-122, ILS m)",
+          "explanation": "Reported 2025A net leverage stands at 4.77x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
     "dukhan_bank": {
       "id": "dukhan_bank",
       "name": "Dukhan Bank Q.P.S.C.",
@@ -14628,6 +14832,48 @@
           "explanation": "Agency rating (Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
         }
       ]
+    },
+    "tower_semiconductor": {
+      "id": "tower_semiconductor",
+      "name": "Tower Semiconductor Ltd.",
+      "ticker": "TSEM",
+      "sector": "TMT / Semiconductors",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilAA- Stable (S&P Maalot Local) / Unrated International (Net Cash Foundry)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -48.9,
+          "period": "2025A",
+          "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 48.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.99,
+          "period": "2025A",
+          "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+          "explanation": "Conservative 2025A net leverage of -1.99x (net cash USD 990.4m) provides exceptional financial flexibility and insulation against higher funding costs."
+        }
+      ]
     }
   },
   "list": [
@@ -14824,7 +15070,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC+ (S&P) / CCC- (Fitch)",
           "period": "H126",
-          "source": "Issuer Credit Rating (2026-12-30)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Issuer carries distressed/default rating (CCC+ (S&P) / CCC- (Fitch)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -16288,7 +16534,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
           "period": "2025A",
-          "source": "Issuer Credit Rating (2027-01-01)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Issuer carries distressed/default rating (CCC- (Fitch Energy) / CC (Fitch Renewables)), reflecting elevated restructuring, payment-suspension, or severe recovery-uncertainty risk."
         },
         {
@@ -16872,6 +17118,60 @@
           "period": "H1_FY27",
           "source": "Desk Credit View (2026-12-12)",
           "explanation": "S&P 'BB' Positive outlook (mirroring South Africa's Nov-26 upgrade to BB+) with transformed balance sheet post-Swiftnet tower disposal: FY26 EBITDA R12.48bn (28.1% margin), FCF R3.07bn, and 0.5x-0.6x net leverage."
+        }
+      ]
+    },
+    {
+      "id": "wix_com",
+      "name": "Wix.com Ltd.",
+      "ticker": "WIX",
+      "sector": "TMT / Software",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (2030 0.00% Convertible Senior Notes & $500m Bank Hapoalim Credit Facility)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 55,
+      "flags": [
+        {
+          "code": "lev_deleveraging_yoy",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "high",
+          "title": "Meaningful Deleveraging Trajectory",
+          "metric_label": "Net Leverage YoY Change (x)",
+          "metric_value": -11.77,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Net leverage improved by 11.77x from -4.11x (2024A) to -15.88x (2025A) in USD reporting, strengthening balance-sheet cushion."
+        },
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 573.0,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Generated USD 573.0m of positive free cash flow in 2025A (1721% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -15.88,
+          "period": "2025A",
+          "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+          "explanation": "Conservative 2025A net leverage of -15.88x (net cash USD 528.9m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     },
@@ -17974,6 +18274,60 @@
       ]
     },
     {
+      "id": "camtek",
+      "name": "Camtek Ltd.",
+      "ticker": "CAMT",
+      "sector": "TMT / Semiconductors",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "Unrated (0.00% Convertible Senior Notes due 2030, $500m Par)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 127.1,
+          "period": "2025A",
+          "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+          "explanation": "Generated USD 127.1m of positive free cash flow in 2025A (91% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -2.37,
+          "period": "2025A",
+          "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+          "explanation": "Conservative 2025A net leverage of -2.37x (net cash USD 331.3m) provides exceptional financial flexibility and insulation against higher funding costs."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2027-01-02)",
+          "explanation": "Camtek exhibits an exceptionally defensive bondholder profile: $877.1m cash, deposits & marketable securities stand against $489.2m of 0.00% Convertible Notes due Sep-2030 ($387.9m net cash, 1.79x gross debt cash cover), generating net interest income ($22.2m"
+        }
+      ]
+    },
+    {
       "id": "dae",
       "name": "Dubai Aerospace Enterprise (DAE)",
       "ticker": "DAE",
@@ -18666,6 +19020,60 @@
           "period": "2025A",
           "source": "OETC FY25 Annual Report & Fitch Review",
           "explanation": "EBITDA margin contracted by -3.8pp from 98.8% (2024A) to 95.0% (2025A), pressuring earnings quality and coverage."
+        }
+      ]
+    },
+    {
+      "id": "opc_energy",
+      "name": "OPC Energy Ltd.",
+      "ticker": "OPCE",
+      "sector": "Utilities",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "improving",
+      "recommendation": "Overweight / Opportunistic",
+      "score": 40,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (USD M)",
+          "metric_value": 180.0,
+          "period": "2025A",
+          "source": "OPC Energy KPMG-Reviewed Q3/9M26 Interim FS FY2025 Comparative (Kenon 6-K EX-99.2, USD m) & Kenon 20-F Note 26",
+          "explanation": "Generated USD 180.0m of positive free cash flow in 2025A (61% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "outlook_positive",
+          "category": "rating_outlook",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Positive Agency Rating Outlook / Upgrade Catalyst",
+          "metric_label": "Rating Outlook",
+          "metric_value": "Positive Outlook",
+          "period": "9M26",
+          "source": "Issuer Credit Rating (2027-01-02)",
+          "explanation": "Agency rating (A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)) carries a Positive Outlook or Watch Positive, pointing toward potential rating upgrade and spread compression."
+        },
+        {
+          "code": "stance_overweight",
+          "category": "desk_stance",
+          "direction": "improving",
+          "severity": "low",
+          "title": "Desk Stance: Overweight Fundamental Conviction",
+          "metric_label": "Desk Verdict",
+          "metric_value": "Overweight",
+          "period": "9M26",
+          "source": "Desk Credit View (2027-01-02)",
+          "explanation": "OPC combines resilient contracted Israeli power cash flows with accelerating US CPV gas/renewable scale (9M26 Rev $1,271m, Prop. Adj. EBITDA $492m) and $1,418m unrestricted cash. While 9M26 capex ($724m) drove negative FCF (-$472m) and consolidation of CPV Sho"
         }
       ]
     },
@@ -28480,7 +28888,7 @@
           "metric_label": "Credit Rating",
           "metric_value": "Restructured (Jul-26) / CCC",
           "period": "9M26",
-          "source": "Issuer Credit Rating (2027-01-01)",
+          "source": "Issuer Credit Rating (2027-01-02)",
           "explanation": "Rated Restructured (Jul-26) / CCC alongside post-restructuring or constructive desk positioning (Neutral / Maturity Wall Cleared to 2032-33 Amid Heavy Infrastructure Strikes); warrants event-driven monitoring for execution and geopolitical catalysts."
         }
       ]
@@ -28960,6 +29368,48 @@
       ]
     },
     {
+      "id": "delek_group",
+      "name": "Delek Group Ltd.",
+      "ticker": "DLEKG",
+      "sector": "Oil & Gas",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "A2.il Stable (Midroog / Moody's) / ilA- Stable (Maalot / S&P)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_strong_generation",
+          "category": "fcf",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Strong Free Cash Flow Conversion",
+          "metric_label": "FCF (ILS M)",
+          "metric_value": 1526.0,
+          "period": "2025A",
+          "source": "Delek Group Q3 2026 Report (FY2025 Audited Consolidated IFRS Comparative, pp.108-122, ILS m)",
+          "explanation": "Generated ILS 1,526.0m of positive free cash flow in 2025A (60% of EBITDA), supporting organic deleveraging and bondholder carry."
+        },
+        {
+          "code": "lev_elevated_stress",
+          "category": "leverage",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Elevated Net Leverage Burden",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": 4.77,
+          "period": "2025A",
+          "source": "Delek Group Q3 2026 Report (FY2025 Audited Consolidated IFRS Comparative, pp.108-122, ILS m)",
+          "explanation": "Reported 2025A net leverage stands at 4.77x, above the 4.5x high-risk threshold and leaving limited tolerance for earnings or refinancing shocks."
+        }
+      ]
+    },
+    {
       "id": "dukhan_bank",
       "name": "Dukhan Bank Q.P.S.C.",
       "ticker": "DUBK",
@@ -29250,6 +29700,48 @@
           "period": "H126",
           "source": "Issuer Credit Rating (2026-12-12)",
           "explanation": "Agency rating (Aa2 (Moody's) / AA+ Negative (Fitch, May-26) / AA- (S&P)) carries a Negative Outlook or Watch Negative, signaling heightened downgrade risk over the next 12-18 months."
+        }
+      ]
+    },
+    {
+      "id": "tower_semiconductor",
+      "name": "Tower Semiconductor Ltd.",
+      "ticker": "TSEM",
+      "sector": "TMT / Semiconductors",
+      "region": "Middle East",
+      "country": "Israel",
+      "rating": "ilAA- Stable (S&P Maalot Local) / Unrated International (Net Cash Foundry)",
+      "spread_bp": null,
+      "ytm": null,
+      "price": null,
+      "notion_id": null,
+      "direction": "watch",
+      "recommendation": "Hold / Watch",
+      "score": 0,
+      "flags": [
+        {
+          "code": "fcf_burn_concern",
+          "category": "fcf",
+          "direction": "deteriorating",
+          "severity": "medium",
+          "title": "Negative Free Cash Flow Burn",
+          "metric_label": "FCF (USD M)",
+          "metric_value": -48.9,
+          "period": "2025A",
+          "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+          "explanation": "Reported 2025A free cash flow was -USD 48.9m, indicating ongoing cash burn after capex, cash interest, and taxes that increases reliance on external liquidity."
+        },
+        {
+          "code": "lev_net_cash_fortress",
+          "category": "leverage",
+          "direction": "improving",
+          "severity": "medium",
+          "title": "Net-Cash / Ultra-Low Leverage Balance Sheet",
+          "metric_label": "Net Leverage (x)",
+          "metric_value": -1.99,
+          "period": "2025A",
+          "source": "Tower Semiconductor FY2025 Form 20-F (SEC XBRL CompanyFacts, USD m)",
+          "explanation": "Conservative 2025A net leverage of -1.99x (net cash USD 990.4m) provides exceptional financial flexibility and insulation against higher funding costs."
         }
       ]
     }

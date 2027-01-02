@@ -1438,6 +1438,19 @@
       "ebitda": null,
       "fcf": 103.2,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "B- / B3",
+      "price": 89.5,
+      "ytm": 10.45,
+      "spread_bp": 610,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": 103.2,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {

@@ -16,7 +16,7 @@
     "model_file": "DTEK_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c6810884b0f8366b6f9dce",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/DTEK_Credit_Model.xlsx",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "cognitive_credit_id": "dtek",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/dtek/description",
     "model_type": "corp",
@@ -1464,6 +1464,19 @@
       "ebitda": 520.0,
       "fcf": null,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "CCC- (Fitch Energy) / CC (Fitch Renewables)",
+      "price": 68.5,
+      "ytm": 18.5,
+      "spread_bp": 1410,
+      "net_leverage": null,
+      "ebitda": 520.0,
+      "fcf": null,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "broker_snapshots": [
@@ -1576,6 +1589,7 @@
       "ownership_governance": "100% SCM Group (Rinat Akhmetov)."
     },
     "recent_drivers": [
+      "01-02 Jan 2027 Grid Status (Ukrenergo/NV/Liga): Entered 2027 with nationwide hourly outage schedules and industrial consumption restrictions across Ukrainian oblasts following heavy late-December generation and transmission strikes.",
       "30-31 Dec-26 Grid Strikes: Massive Russian attacks caused emergency outages across 7 of 10 Kyiv districts and Kyiv region (up to 21.5h cuts), straining winter repair capex & generation availability (Kyiv Independent / DTEK).",
       "2026-12-31: 30-Dec-26 Massive Russian Missile/Drone Grid Strikes Ahead of Year-End \u2014 Severe 30-Dec-26 Russian strikes triggered emergency blackouts across Kryvyi Rih, Kharkiv (223 miners temporarily trapped underground before rescue), and Kyiv, sustaining thermal/grid capex strain entering 2027.",
       "Late-Dec-26 Wartime Grid Stress Check: Renewed late-Dec Russian winter energy infrastructure strikes test DTEK thermal generation/distribution repair resilience ahead of Nov-27 DTEK Renewables EUR 281m green bond.",
@@ -1623,6 +1637,13 @@
     ]
   },
   "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "01-02 Jan 2027 Post-Strike Grid Outage Schedules & Industrial Caps",
+      "source": "Ukrenergo / NV / Liga.net (02-Jan-27)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Ukrenergo and DTEK maintained hourly outage schedules and industrial power limits entering 01-02 Jan 2027 to stabilize grid frequency after late-December missile/drone waves."
+    },
     {
       "date": "2027-01-01",
       "title": "Late-Dec 2026 Energy Grid Strikes & Kyiv Emergency Blackouts",

@@ -4,7 +4,7 @@ _Page created 08-Oct-26. Views live in `reports/`; this page holds dated, source
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: latest sourced values from the data record; the dashboard has the full history._
+_Auto data snapshot, 02-Jan-27: latest sourced values from the data record; the dashboard has the full history._
 
 | Indicator | Value | Period | Source |
 |---|---:|---|---|
@@ -304,3 +304,6 @@ Verify a URL the first time it is used; replace it here if it has moved.
 
 ### 01-Jan-27 (CEMBI news integration — Sinking Fund Pre-Funding Check)
 - [Fiscal] Ahead of the scheduled 02-Jan-27 US$590m Eurobond debt service maturity, Ministry of Finance sinking fund buffers stood at ~US$480m in the US Dollar Sinking Fund (11-Nov-26, tracking ~US$600m target by Dec-26 to fully pre-fund the Jan-27 payment) alongside ~GH¢29bn accumulated in the Cedi Sinking Fund for Feb-27 DDEP obligations; Finance Minister Forson targeted pre-clearing obligations around 31-Dec-26 (GhanaWeb / GNA / MoF, Dec-26).
+
+### 02-Jan-27 (Scheduled Eurobond Maturity Check)
+- [Restructuring] Scheduled US$590m restructured Eurobond payment date arrives today (02-Jan-27) against MoF US Dollar Sinking Fund buffers (~US$480m-US$600m target) ahead of the 15-Jan-27 IMF Board PCI review and 16-Feb-27 GH¢40.1bn DDEP maturity (GhanaWeb / 2027 Budget Speech, 02-Jan-27).

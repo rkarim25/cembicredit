@@ -4,7 +4,7 @@ _Page created 27-Nov-26 from `database/issuers/dae.json`. Dated, sourced facts o
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 (Moody's) / BBB (Fitch) / BBB- (S&P).
 

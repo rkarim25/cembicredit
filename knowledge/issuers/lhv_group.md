@@ -4,7 +4,7 @@ _Page created 21-Dec-26 from `database/issuers/lhv_group.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Baa2 Positive Senior (Moody's) / Pank A3 Positive Deposit.
 

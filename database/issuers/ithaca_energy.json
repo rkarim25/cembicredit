@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
     "tier": "BB",
-    "benchmark_bond": "Ithaca Energy 8.125% Oct-29 ($750m, US46567TAC80) & 5.50% Jul-31 (€450m+Tap)",
+    "benchmark_bond": "Ithaca Energy 8.125% Oct-29 ($750m, US46567TAC80) & 5.50% Jul-31 (\u20ac450m+Tap)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -99,7 +99,7 @@
       "maturity": "2031-07-15",
       "seniority": "Senior Unsecured (Guaranteed)",
       "governing_law": "New York / English",
-      "notes": "Issued in Q3-25 (€450m / $528.3m) and tapped in Q2-26 ($182.1m net tap proceeds), bringing carrying principal to $686.3m at 30-Sep-26."
+      "notes": "Issued in Q3-25 (\u20ac450m / $528.3m) and tapped in Q2-26 ($182.1m net tap proceeds), bringing carrying principal to $686.3m at 30-Sep-26."
     },
     {
       "tranche_name": "Project Capital Expenditure Facility ($150m) & $1.8bn RBL (Undrawn, Ext. Dec-32)",
@@ -189,7 +189,8 @@
     },
     "recent_drivers": [
       "9M26 record Q3 Adj. EBITDAX ($663m, 9M $1,784m), CFO $1,495.5m, net leverage down to 0.43x; RBL amended/extended to Dec-2032 in Oct-26.",
-      "Announced $860m Suncor Offshore East Coast Canada acquisition (103 mmboe 2P, ~30 kboe/d) on 05-Oct-26, closing H1 2027."
+      "Announced $860m Suncor Offshore East Coast Canada acquisition (103 mmboe 2P, ~30 kboe/d) on 05-Oct-26, closing H1 2027.",
+      "Delek Associate Linkage & Balance Sheet: Delek Group holds ~50.7% equity stake; 9M26 Record Adj. EBITDAX ($1,784m, Q3 $663m) and $1,495.5m CFO lowered net leverage to 0.43x with Dec-2032 RBL extension & Suncor Canada ($860m) funded cleanly."
     ],
     "catalysts": [
       {
@@ -230,6 +231,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "B1 (Moody's) / BB- (S&P/Fitch)",
       "price": null,
       "ytm": null,

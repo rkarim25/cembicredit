@@ -372,6 +372,19 @@
       "ebitda": 1.1,
       "fcf": 19.6,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Unrated",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 1.1,
+      "fcf": 19.6,
+      "guidance_status": "On Track"
     }
   ],
   "management_questions": [

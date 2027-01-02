@@ -442,6 +442,19 @@
       "ebitda": 211.67,
       "fcf": 53.36,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "A1.il Stable (Midroog)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.93,
+      "ebitda": 211.67,
+      "fcf": 53.36,
+      "guidance_status": "On Track"
     }
   ]
 }

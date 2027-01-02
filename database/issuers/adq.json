@@ -535,6 +535,19 @@
       "ebitda": 47726.0,
       "fcf": -20424.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Aa2 Stable (Moody's) / AA Stable (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 2.92,
+      "ebitda": 47726.0,
+      "fcf": -20424.0,
+      "guidance_status": "On Track"
     }
   ]
 }

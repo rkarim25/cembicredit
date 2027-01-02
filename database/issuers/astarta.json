@@ -9,7 +9,7 @@
     "type": "corp",
     "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
     "tier": "CCC",
-    "benchmark_bond": "Bilateral & IFI Senior Secured Bank Facilities (€198.1m Bank Debt + €140.7m Leases; No Public Eurobond)",
+    "benchmark_bond": "Bilateral & IFI Senior Secured Bank Facilities (\u20ac198.1m Bank Debt + \u20ac140.7m Leases; No Public Eurobond)",
     "price": null,
     "ytm": null,
     "spread_bp": null,
@@ -231,12 +231,12 @@
       {
         "date": "2026-12-31",
         "event": "31-Dec-26 Financial Covenant Test & Waiver Execution",
-        "impact": "High — failure to secure lender waivers risks cross-default / reclassification of EUR 81.4m LT debt."
+        "impact": "High \u2014 failure to secure lender waivers risks cross-default / reclassification of EUR 81.4m LT debt."
       },
       {
         "date": "2027-04-15",
         "event": "FY2026 Audited Annual Report & EY Audit Opinion",
-        "impact": "High — confirms waiver documentation and post-harvest working-capital release."
+        "impact": "High \u2014 confirms waiver documentation and post-harvest working-capital release."
       }
     ],
     "management_questions": [
@@ -249,6 +249,11 @@
         "question": "How much of the EUR 188.3m inventory stockpile will liquidate into cash during Q426/Q127 to retire EUR 106.0m short-term bank loans?",
         "relevance": "Tests seasonal deleveraging capacity.",
         "conviction_trigger": "EUR 50m+ seasonal WC inflow lowers bank net debt below EUR 60m."
+      },
+      {
+        "question": "What normalized EBITDA run-rate and soybean crush/sugar margin floor does management model for FY27 relative to EUR 198.1m gross bank debt?",
+        "relevance": "Tests whether structural cash generation supports bank debt reduction absent extraordinary commodity rallies.",
+        "conviction_trigger": "FY27 EBITDA recovers >EUR 110m restoring gross leverage below 2.0x."
       }
     ]
   },
@@ -275,6 +280,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.69,
+      "ebitda": 159.35,
+      "fcf": 87.2,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "Unrated (WSE-Listed; Covenant Waiver Watch per 9M26 Note 2b)",
       "price": null,
       "ytm": null,

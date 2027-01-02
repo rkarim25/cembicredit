@@ -4,7 +4,7 @@ _Page created 22-Nov-26 from `database/issuers/hapoalim.json`. Dated, sourced fa
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: A- (Fitch) / Baa1 (Moody's dep) / BBB+ (S&P).
 

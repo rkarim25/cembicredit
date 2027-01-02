@@ -255,12 +255,12 @@
       {
         "date": "2027-03-18",
         "event": "FY2026 Full-Year Results & 20-F Release",
-        "impact": "Medium — verifies full-year $750m+ FCF run-rate and HQ upstream dividends from Kazakhstan/Ukraine."
+        "impact": "Medium \u2014 verifies full-year $750m+ FCF run-rate and HQ upstream dividends from Kazakhstan/Ukraine."
       },
       {
         "date": "2027-11-25",
         "event": "Maturity of remaining $124.9m VEON MidCo 3.375% Notes",
-        "impact": "Low — easily absorbed by $755m HQ cash balance."
+        "impact": "Low \u2014 easily absorbed by $755m HQ cash balance."
       }
     ],
     "management_questions": [
@@ -273,6 +273,11 @@
         "question": "Will JazzWorld's PKR $240m 15-year spectrum obligation be settled lump-sum in 2027 or deferred over 6 years at KIBOR+3%?",
         "relevance": "Affects Pakistan OpCo leverage and capex intensity.",
         "conviction_trigger": "Staggered KIBOR+3% schedule preserves Pakistan FCF self-funding."
+      },
+      {
+        "question": "What is the retirement plan for the remaining 2027 3.375% notes stub post-$886.1m tender and how might Kyivstar Nasdaq monetization alter HoldCo capitalization?",
+        "relevance": "Clarifies near-term HoldCo maturity elimination and equity/bondholder alignment.",
+        "conviction_trigger": "2027 stub retired in cash out of HoldCo liquidity without incremental HQ debt."
       }
     ]
   },
@@ -299,6 +304,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "BB- (S&P) / BB- (Fitch)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.78,
+      "ebitda": 1690.0,
+      "fcf": 243.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "BB- (S&P) / BB- (Fitch)",
       "price": null,
       "ytm": null,

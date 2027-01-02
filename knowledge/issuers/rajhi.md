@@ -4,7 +4,7 @@ _Page created 08-Oct-26 from `database/issuers/rajhi.json`. Dated, sourced facts
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Al Rajhi Sukuk 5.047% Mar-29 / 4.865% May-30 Sr & 5.651% Mar-36 T2 / 6.375% AT1 Perp: price 100.8, YTM 4.75%, spread 55bp (as of 2027-01-01).
 - Rating as recorded: Aa3 (Moody's) / A (S&P) / A (Fitch).

@@ -299,6 +299,19 @@
       "ebitda": 183.4,
       "fcf": 32.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "B+ / Sovereign-Linked (Bahrain Mumtalakat Controlled)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 183.4,
+      "fcf": 32.0,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

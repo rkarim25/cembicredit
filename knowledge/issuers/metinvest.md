@@ -4,9 +4,9 @@ _Page created 08-Oct-26 from `database/issuers/metinvest.json`. Dated, sourced f
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
-- METINV 7.65% 2027 ($322-332m): price 93.27, YTM 14.98%, spread 1022bp (as of 2026-12-30).
+- METINV 7.65% 2027 ($322-332m): price 93.27, YTM 14.98%, spread 1022bp (as of 2027-01-02).
 - Rating as recorded: CCC+ (S&P) / CCC- (Fitch).
 
 | Period | Revenue | EBITDA | FCF | Net debt | Net leverage | Interest cover |
@@ -50,6 +50,11 @@ _USD m unless the record says otherwise; audited years only._
 - EU steel quotas for Ukraine cut by 59% against a 46% average cut (EU Perspectives, 22-Dec-26) [24-Dec-26]
 - CEO: both remaining steel mills close to idle, two of four iron ore mines idle and the other two at 40–45% of capacity (SteelOrbis relaying FT, 08-Dec-26) [29-Dec-26]
 - United Coal issued closure notices on 15-Dec-26 for all mines and offices, 309 jobs (Skillings, 21-Dec-26) [29-Dec-26]
+- Restoring one Zaporizhstal blast furnace needs $500mn and plant recovery 2–3 years of peace, per the acting CEO (Ukrinform via UAZMI, 11-Dec-26) [02-Jan-27]
+- United Coal is closing all operations in Virginia, Tennessee and West Virginia, with 309 layoffs by 13-Feb-27 (Cardinal News, 18-Dec-26) [02-Jan-27]
+- Wartime investment is c.$300mn a year against c.$1bn before the war (Metinvest, 21-Dec-26) [02-Jan-27]
+- Headcount is c.50,000 against c.110,000 before the full-scale war (Metinvest, 17-Dec-26) [02-Jan-27]
+- Metinvest is weighing a minority stake in or exit from the Piombino project (Eurometal/Kallanish, 10-Dec-26) [02-Jan-27]
 ## 2. Financials and liquidity
 - End-June 26: gross debt $1,057mn, cash $191mn, net debt $866mn, 1.2x LTM EBITDA ex-JVs (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
 - H1 26: revenue $3,657mn, EBITDA ex-JVs $300mn, net loss $202mn (Metinvest H1 26, 14-Sep-26) [09-Oct-26]
@@ -105,6 +110,9 @@ _USD m unless the record says otherwise; audited years only._
 - EUR20mn seven-year loan signed with the Black Sea Trade and Development Bank in Jul-26 (Metinvest H1 26 presentation, 14-Sep-26) [29-Dec-26]
 - Extension talks ended without agreement; the ad hoc group held more than 50% of the 2026 and 2027 notes and more than 35% of the 2029 notes (Interfax-Ukraine, 03-Feb-26) [29-Dec-26]
 - Bondholder identification began in Nov-26; no transaction announced in the article (Debtwire, 09-Dec-26) [29-Dec-26]
+- The final coupon on the 2027 notes is long, running from 01-Mar-27 to maturity on 01-Oct-27 (Metinvest bond page, read 02-Jan-27) [02-Jan-27]
+- The 2027 coupon due Sep-26 was paid on time (Interfax-Ukraine, 02-Sep-26) [02-Jan-27]
+- DTEK Oil & Gas extended its $425mn notes to 31-Dec-29, coupon raised from 6.75% to 9.875%, with instalments (Interfax, 08-May-26) [02-Jan-27]
 ## 4. Ownership, governance, sovereign links
 ## 5. Market and relative value
 _(levels from Reza via [BBG]; never from memory)_
@@ -129,6 +137,11 @@ _(levels from Reza via [BBG]; never from memory)_
 - 17-Oct-29: $500mn 7.750% notes mature (metinvestholding.com, 16-Oct-26) [24-Dec-26]
 - 01-Mar-27: coupon on the 7.650% 2027 notes (Metinvest IR, read 29-Dec-26) [29-Dec-26]
 - 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 29-Dec-26) [29-Dec-26]
+- 07-Jan-27: naval commanders of Ukraine, Turkey, Romania and Bulgaria meet in Istanbul on Black Sea security (Euromaidan Press, 02-Jan-27) [02-Jan-27]
+- 13-Feb-27: United Coal layoffs due (Cardinal News, 18-Dec-26) [02-Jan-27]
+- 01-Mar-27: coupon on 2027 notes (Metinvest bond page, read 02-Jan-27) [02-Jan-27]
+- 17-May-27: coupon on 2029 notes (Metinvest bond page, read 02-Jan-27) [02-Jan-27]
+- 01-Oct-27: 2027 notes principal of $332.354mn and final coupon due (Metinvest bond page, read 02-Jan-27) [02-Jan-27]
 ## 7. Questions for management
 - Does the company utilize any supply chain financing, reverse factoring, or vendor financing programs with banks, and are these liabilities classified under trade payables or financial debt?
 - What is the current undrawn committed revolving credit facility (RCF) capacity, when does it expire, and what are the specific financial covenant thresholds (e.g. Net Debt/EBITDA, Interest Coverage) with current headroom?
@@ -139,6 +152,7 @@ _(levels from Reza via [BBG]; never from memory)_
 - United Coal sale in its final stage (Metinvest H1 26 presentation, 14-Sep-26) [24-Dec-26]
 - CEO expects further production cuts and an operating loss in H2 26 (SteelOrbis relaying FT, 08-Dec-26) [29-Dec-26]
 - The company states its shareholder is providing funding to support the business; no amount disclosed (Metinvest, 17-Dec-26) [29-Dec-26]
+- "The question now is whether we will be able to survive at all in 2027," Oleksandr Vodoviz (Metinvest, 24-Dec-26) [02-Jan-27]
 ## Data sources
 - Issuer filings and investor relations site; exchange (RNS, Oslo Bors NewsWeb, SEC EDGAR, Euronext Dublin, local exchange).
 - Cognitive Credit when covered; the parsed archive is `database/cognitive_credit_models/metinvest_cognitive_credit.json` if present.
@@ -266,3 +280,19 @@ _(levels from Reza via [BBG]; never from memory)_
 - [Snapshot] Ratings: S&P CCC+ Negative (Jun-26), Moody's Caa3 Stable (Sep-26) per the issuer investor page; Fitch CCC- per the H1 26 presentation against CCC on the investor page (Metinvest, read 29-Dec-26)
 - [Calendar] 01-Mar-27: coupon on the 7.650% 2027 notes (Metinvest IR, read 29-Dec-26)
 - [Calendar] 01-Oct-27: $332.354mn 7.650% notes mature (Metinvest IR, read 29-Dec-26)
+
+### 02-Jan-27 (run 2027-01-02_0502_metinvest)
+- [Business] Restoring one Zaporizhstal blast furnace needs $500mn and plant recovery 2–3 years of peace, per the acting CEO (Ukrinform via UAZMI, 11-Dec-26)
+- [Business] United Coal is closing all operations in Virginia, Tennessee and West Virginia, with 309 layoffs by 13-Feb-27 (Cardinal News, 18-Dec-26)
+- [Business] Wartime investment is c.$300mn a year against c.$1bn before the war (Metinvest, 21-Dec-26)
+- [Business] Headcount is c.50,000 against c.110,000 before the full-scale war (Metinvest, 17-Dec-26)
+- [Capital] The final coupon on the 2027 notes is long, running from 01-Mar-27 to maturity on 01-Oct-27 (Metinvest bond page, read 02-Jan-27)
+- [Capital] The 2027 coupon due Sep-26 was paid on time (Interfax-Ukraine, 02-Sep-26)
+- [Capital] DTEK Oil & Gas extended its $425mn notes to 31-Dec-29, coupon raised from 6.75% to 9.875%, with instalments (Interfax, 08-May-26)
+- [Business] Metinvest is weighing a minority stake in or exit from the Piombino project (Eurometal/Kallanish, 10-Dec-26)
+- [Management] "The question now is whether we will be able to survive at all in 2027," Oleksandr Vodoviz (Metinvest, 24-Dec-26)
+- [Calendar] 07-Jan-27: naval commanders of Ukraine, Turkey, Romania and Bulgaria meet in Istanbul on Black Sea security (Euromaidan Press, 02-Jan-27)
+- [Calendar] 13-Feb-27: United Coal layoffs due (Cardinal News, 18-Dec-26)
+- [Calendar] 01-Mar-27: coupon on 2027 notes (Metinvest bond page, read 02-Jan-27)
+- [Calendar] 17-May-27: coupon on 2029 notes (Metinvest bond page, read 02-Jan-27)
+- [Calendar] 01-Oct-27: 2027 notes principal of $332.354mn and final coupon due (Metinvest bond page, read 02-Jan-27)

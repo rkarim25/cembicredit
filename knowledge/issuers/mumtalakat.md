@@ -4,7 +4,7 @@ _Page created 02-Dec-26 from `database/issuers/mumtalakat.json`. Dated, sourced 
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: B Stable (Fitch, Oct-26) / B Stable (S&P).
 

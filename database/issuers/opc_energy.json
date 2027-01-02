@@ -1,0 +1,281 @@
+{
+  "metadata": {
+    "id": "opc_energy",
+    "name": "OPC Energy Ltd.",
+    "ticker": "OPCE",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "Utilities",
+    "type": "corporate",
+    "rating": "A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)",
+    "tier": "IG",
+    "benchmark_bond": "OPCE TASE Debentures Series B / C / D / E (ILS Denominated, A1.il Positive)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "OPC_Energy_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/OPC_Energy_Credit_Model.xlsx",
+    "last_updated": "2027-01-02",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Initiated 02-Jan-27 from OPC Energy 9M26 KPMG-Reviewed FS (Kenon Form 6-K EX-99.2, 09-Nov-26), OPC 9M26 Board Report (EX-99.1), Kenon FY2025 Form 20-F Note 26, and 31-Dec-26 Project Shay Form 6-K.",
+    "notion_id": "4491d0ad-68c6-8145-90f8-f6a06d90dbfb"
+  },
+  "fcf_accounting_rule": "Strict Desk Formula: FCF = CFO - Capex (US/IFRS operating cash flow after interest/tax inflows vs consolidated construction capex). Cash Interest Paid & Cash Tax Paid reported explicitly as positive outflow magnitudes in supplemental cash flow disclosures.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Kenon Holdings FY2025 Form 20-F (Note 26 & Item 4B OPC Summary, USD m; comparative post-USD functional transition)",
+      "revenue": 751.3,
+      "cost_of_sales_ex_da": 521.9,
+      "ebit": null,
+      "da": null,
+      "ebitda": 265.0,
+      "reported_ebitda": 332.0,
+      "net_income": 53.0,
+      "cfo": null,
+      "ocf": null,
+      "capex": null,
+      "cash_interest": null,
+      "tax_expense": 37.0,
+      "fcf": null,
+      "cash": null,
+      "gross_debt": 1267.0,
+      "net_debt": null,
+      "net_leverage": null,
+      "observations": {
+        "notes": "2024A OPC segment per Kenon 20-F: Revenue $751.3m (Israel $625.0m, US CPV $126.3m), EBITDA incl. proportionate associates $265.0m, Adjusted EBITDA incl. proportionate associates $332.0m, Net profit $53.0m, Total ST+LT debt $1,267.0m."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "OPC Energy KPMG-Reviewed Q3/9M26 Interim FS FY2025 Comparative (Kenon 6-K EX-99.2, USD m) & Kenon 20-F Note 26",
+      "revenue": 869.0,
+      "cost_of_sales_ex_da": 658.0,
+      "ebit": 220.0,
+      "da": 73.0,
+      "ebitda": 293.0,
+      "reported_ebitda": 457.5,
+      "net_income": 132.0,
+      "cfo": 296.0,
+      "ocf": 296.0,
+      "capex": 116.0,
+      "cash_interest": 53.0,
+      "tax_expense": 5.0,
+      "fcf": 180.0,
+      "cash": 913.0,
+      "gross_debt": 2217.0,
+      "net_debt": 1304.0,
+      "net_leverage": 4.45,
+      "observations": {
+        "notes": "2025A consolidated IFRS (USD reporting from 01-Jan-26): Rev $869m, EBIT $220m, D&A $73m, Calc EBITDA $293m, Adj. Proportionate EBITDA $457.5m, NPAT $132m, CFO $296m, Capex $116m, FCF $180m. YE25 unrestricted cash $913m (+$164m restricted); carrying debt $2,217m ($1,631m bank/NCI loans + $586m debentures); consolidated Net Debt/Calc EBITDA 4.45x (vs 2.85x Adj. Proportionate)."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "OPC Energy 9M 2026 KPMG-Reviewed FS (Kenon Form 6-K EX-99.2, period ended 30-Sep-26, USD m)",
+      "revenue": 1271.0,
+      "cost_of_sales_ex_da": null,
+      "ebit": 264.0,
+      "da": 90.0,
+      "ebitda": 354.0,
+      "reported_ebitda": 492.0,
+      "net_income": 162.0,
+      "cfo": 252.0,
+      "ocf": 252.0,
+      "capex": 724.0,
+      "cash_interest": 77.0,
+      "tax_expense": 9.0,
+      "fcf": -472.0,
+      "cash": 1418.0,
+      "gross_debt": 3243.0,
+      "net_debt": 1825.0,
+      "net_leverage": null,
+      "observations": {
+        "notes": "9M26 consolidated includes first-time consolidation of CPV Shore (Q1-26), Basin Ranch, and CPV Maryland (Q2-26): Rev $1,271m, EBIT $264m, D&A $90m, Calc EBITDA $354m (Total EBITDA incl. associates $372m; Prop. Adj EBITDA $492m), NPAT $162m, CFO $252m, Capex $724m, FCF -$472m. Unrestricted cash $1,418m (+$188m restricted); carrying debt $3,243m ($2,415m bank/project loans + $161m NCI loans + $667m debentures). Interim leverage n/m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "OPC Energy TASE Unsecured Debentures (Series B, C, D, E)",
+      "instrument_type": "HoldCo Senior Unsecured Shekel Bonds (Series B/C/D/E)",
+      "currency": "ILS",
+      "amount_outstanding_usd_m": 667.0,
+      "coupon": "Fixed & CPI-linked ILS coupons; Aug-26 Series E issued ~$201m (ILS 600m) / ~$68m Series B prepaid",
+      "maturity": "2026-2035",
+      "seniority": "HoldCo Senior Unsecured",
+      "governing_law": "Israeli Law / TASE",
+      "notes": "Rated A1.il Positive; 9M26 carrying amount $667m following Aug-26 ~$201m Series E tap and Q2-26 ~$68m Series B early redemption."
+    },
+    {
+      "tranche_name": "Non-Recourse Project Finance Bank & Institutional Loans (Israel & US CPV)",
+      "instrument_type": "Secured Project Finance Term Loans & Construction Facilities",
+      "currency": "USD/ILS",
+      "amount_outstanding_usd_m": 2415.0,
+      "coupon": "SOFR / CPI / Fixed Project Rates",
+      "maturity": "2026-2042",
+      "seniority": "OpCo Senior Secured (Non-Recourse Project SPVs)",
+      "governing_law": "New York / Israel",
+      "notes": "9M26 carrying amount $2,415m across Tzomet, Gat, Rotem, Hadera, Sorek, CPV Shore, CPV Maryland ($825m CPV Gen Holdings refi closed Oct-26), and Basin Ranch."
+    },
+    {
+      "tranche_name": "Non-Controlling Interest & Tax-Equity Partner Loans",
+      "instrument_type": "Subordinated JV Partner Loans",
+      "currency": "USD/ILS",
+      "amount_outstanding_usd_m": 161.0,
+      "coupon": "JV Shareholder Loan Terms",
+      "maturity": "Long-Term / Project-Linked",
+      "seniority": "Project JV Partner Loan",
+      "governing_law": "Israel / Delaware",
+      "notes": "9M26 BS carrying value $161m; excluded from external net debt by several domestic lenders."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 280.0,
+    "2027": 310.0,
+    "2028": 340.0,
+    "2029": 350.0,
+    "2030_plus": 1963.0,
+    "total_outstanding_usd_m": 3243.0,
+    "source": "9M26 KPMG-Reviewed Balance Sheet (30-Sep-26): $2,415m project/bank loans + $667m HoldCo debentures + $161m NCI loans; Oct-26 $825m CPV Gen Holdings refi termed out near-term CPV project maturities."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 92.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 92.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 8.5,
+    "restructuring_framework": "Israeli Companies Law / Non-Recourse SPV Project Finance",
+    "thesis": "Dual-engine Israeli-US power IPP backed by 55% Kenon ownership, A1.il Positive rating, $1,418m unrestricted cash (+$188m restricted), contracted Israeli gas-fired/renewable baseload, and transformative US CPV data-center gas/renewable contracting (including 31-Dec-26 Project Shay $265m/yr IG hyperscaler capacity deal)."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "TASE Series B-E indentures enforce consolidated/standalone Net Debt/EBITDA, minimum equity floors, and equity-to-balance-sheet triggers; HoldCo A1.il Positive with ~$1.42bn consolidated unrestricted cash.",
+    "interest_coverage_ratio": "9M26 Calc EBITDA $354m ($492m Prop. Adj. EBITDA) vs $77m consolidated cash interest paid (~4.6x-6.4x).",
+    "negative_pledge": "HoldCo bonds prohibit floating charges over all OPC assets while permitting project-level SPV non-recourse security.",
+    "headroom": "Substantial: Q1-26 equity capital raise, Aug-26 $201m Series E issue, and Oct-26 $825m CPV Gen Holdings refinancing extended maturity profile and cushioned peak US capex."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "OPC Israel & US CPV Project/Corporate Liquidity Facilities",
+    "total_committed_capacity_usd_m": 1650.0,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 1650.0,
+    "drawn_margin": "ILS Prime / SOFR Project Spreads",
+    "undrawn_commitment_fee": "Standard Corporate & CPV Facility Commitment",
+    "maturity": "2027-2031",
+    "syndicate_banks": "Israeli Tier-1 Banks (Hapoalim, Leumi, Mizrahi), International Project Finance Banks",
+    "rcf_financial_covenants": "9M26 unrestricted cash $1,418m + $188m restricted cash following Q1-26 equity raise and Aug-26 $201m Series E issuance.",
+    "data_quality": "Filings-Backed (OPC 9M26 Board Report & KPMG Interim FS)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "US CPV Growth & Project Shay Commercialization",
+      "management_target": "31-Dec-26 signed 20-year ~$265m/yr capacity & netback deal with IG global hyperscaler for 2.1 GW Project Shay (West Virginia; ~$3.3bn capex, COD 2030/31)",
+      "current_runrate": "9M26 Revenue $1,271m (+93% vs FY25 9M following Shore/Maryland consolidation), Prop. Adj. EBITDA $492m",
+      "tracking_status": "Outperforming (Transformational Hyperscaler Contract Signed)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-03-11",
+    "period_reporting": "FY 2026 Audited Annual Results & TASE Periodic Report",
+    "confirmation_status": "Estimated (Mid-March Annual TASE Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-02",
+    "verdict": {
+      "stance": "Overweight / Core IG Growth Power IPP (A1.il Positive; Hyperscaler Contracting Catalyst)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "OPC combines resilient contracted Israeli power cash flows with accelerating US CPV gas/renewable scale (9M26 Rev $1,271m, Prop. Adj. EBITDA $492m) and $1,418m unrestricted cash. While 9M26 capex ($724m) drove negative FCF (-$472m) and consolidation of CPV Shore/Maryland raised debt to $3.24bn, non-recourse project ringfencing, the Oct-26 $825m CPV refi, and the 31-Dec-26 $265m/yr IG hyperscaler capacity deal for Project Shay reinforce A1.il Positive trajectory."
+    },
+    "positives": [
+      "31-Dec-26 Form 6-K: 2.1 GW CPV Project Shay signed long-term capacity & netback agreements (~$265m/yr fixed capacity fee) with an IG global hyperscaler.",
+      "Robust liquidity ($1,418m unrestricted cash + $188m restricted at 9M26) supported by Q1-26 equity raise and Aug-26 $201m Series E issue (A1.il Positive).",
+      "Majority (~74%) of consolidated $3.24bn debt is non-recourse project finance backed by long-term power & capacity contracts."
+    ],
+    "negatives": [
+      "Elevated construction capex ($724m 9M26, -$472m FCF; Project Shay ~$3.3bn capex ahead) keeps consolidated debt expanding through 2027-2030.",
+      "Consolidation of CPV Shore, Maryland, and Basin Ranch increases merchant/PJM spark-spread and interest-rate exposure vs regulated Israel plants.",
+      "Multi-tier corporate structure (55% owned by Kenon Holdings) involves HoldCo TASE debt service ($667m debentures) alongside project SPV distributions."
+    ],
+    "background": {
+      "operational_perimeter": "Leading Israeli IPP (Rotem, Hadera, Tzomet, Gat, Sorek 2) plus US developer/operator CPV Group (combined 2.1 GW+ US thermal/renewables + 2.1 GW Project Shay WV data-center plant).",
+      "ownership_and_parentage": "TASE-listed (TA-35: OPCE); ~55% controlled by Kenon Holdings Ltd. (NYSE/TASE: KEN)."
+    },
+    "recent_drivers": [
+      "9M26 KPMG-Reviewed FS (USD m): Revenue $1,271m, EBIT $264m, Calc EBITDA $354m (Prop. Adj EBITDA $492m), NPAT $162m, CFO $252m, Capex $724m -> FCF -$472m.",
+      "31-Dec-26 Project Shay Milestone: CPV signed 20-year IG hyperscaler capacity & netback contract (~$265m/yr estimated revenues at COD) toward 2027 financial close (~$3.3bn capex).",
+      "Oct-26 completed $825m CPV Gen Holdings project refinancing alongside Aug-26 ~$201m Series E bond issuance (A1.il Positive) and $68m Series B early redemption."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-03-11",
+        "event": "FY 2026 Audited Results & 2027 Basin Ranch / Project Shay Funding Plan",
+        "impact": "High — details 2027 project equity/non-recourse debt split for Project Shay ($3.3bn) ahead of financial close."
+      },
+      {
+        "date": "2027-06-30",
+        "event": "Project Shay Financial Close & Texas TEF Loan Finalization",
+        "impact": "High — locks long-dated non-recourse construction funding for 2.1 GW hyperscaler-backed baseload capacity."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How will OPC fund its proportionate equity check for the ~$3.3bn Project Shay build alongside Basin Ranch and Israeli Sorek 2 capex without raising HoldCo net leverage?",
+        "relevance": "Quantifies future HoldCo equity raises vs TASE bond supply in 2027-2028.",
+        "conviction_trigger": "Parent equity / infrastructure JV co-investment covers >60% of equity commitment while maintaining A1.il Positive."
+      },
+      {
+        "question": "What portion of 9M26 Prop. Adj. EBITDA ($492m) reflects locked PJM/ERCOT capacity auctions & hedges vs unhedged spark spreads?",
+        "relevance": "Separates contracted baseload cash flow from merchant power volatility.",
+        "conviction_trigger": ">70% margin hedged/contracted through 2028."
+      },
+      {
+        "question": "What cash distribution lock-up thresholds govern the Oct-26 $825m CPV Gen Holdings facility?",
+        "relevance": "Assesses cash upstreaming availability to OPC HoldCo.",
+        "conviction_trigger": "Ongoing quarterly distributions with DSCR >1.4x."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "Coverage Initiation: OPC Energy (9M26 IFRS & 31-Dec-26 Project Shay Hyperscaler Deal)",
+      "source": "OPC 9M26 FS (Kenon 6-K EX-99.1/99.2), Kenon 20-F Note 26, & 31-Dec-26 6-K",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated full CEEMEA coverage: 2025A Rev $869m / Calc EBITDA $293m / CFO $296m / FCF $180m -> 9M26 Rev $1,271m / Calc EBITDA $354m (Prop. Adj $492m) / Cash $1,418m / Gross Debt $3,243m. 31-Dec-26 Project Shay signed $265m/yr IG hyperscaler agreement."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "A1.il Positive (Maalot / Midroog TASE Bonds Series B-E)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 265.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "opc_energy",
+      "sector": "Utilities",
+      "topic": "9M26 Consolidation & 31-Dec-26 Project Shay Hyperscaler Deal",
+      "source": "Kenon 6-K EX-99.1/99.2 (09-Nov-26) & EX-99.1 (31-Dec-26)",
+      "note": "9M26 Rev $1,271m, Prop. Adj EBITDA $492m, unrestricted cash $1,418m vs $3,243m gross debt (A1.il Positive). Project Shay 2.1 GW secured ~$265m/yr IG hyperscaler capacity deal."
+    }
+  ]
+}

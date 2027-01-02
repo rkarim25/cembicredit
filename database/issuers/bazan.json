@@ -336,6 +336,19 @@
       "ebitda": 396.0,
       "fcf": 254.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "ilA+ Negative (S&P Maalot)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 396.0,
+      "fcf": 254.0,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

@@ -414,6 +414,19 @@
       "ebitda": 247.8,
       "fcf": 109.5,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Unrated (Project-Secured 15% Leviathan Partner)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 1.68,
+      "ebitda": 247.8,
+      "fcf": 109.5,
+      "guidance_status": "On Track"
     }
   ]
 }

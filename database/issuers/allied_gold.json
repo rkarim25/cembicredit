@@ -3,7 +3,7 @@
     "id": "allied_gold",
     "name": "Allied Gold Corporation",
     "ticker": "AAUC",
-    "country": "Côte d'Ivoire",
+    "country": "C\u00f4te d'Ivoire",
     "region": "Africa",
     "sector": "Materials",
     "type": "corp",
@@ -15,7 +15,7 @@
     "spread_bp": null,
     "model_file": "Allied_Gold_Credit_Model.xlsx",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Allied_Gold_Credit_Model.xlsx",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "model_type": "corp",
     "financials_currency": "USD",
     "provenance": "Initiated 01-Jan-27 from SEC Form 40-F FY2025 (2024A/2025A Audited IFRS, USD m) & Form 6-K 3Q/9M 2026 Interim FS (30-Sep-26); quotes await [BBG].",
@@ -105,7 +105,7 @@
       "total_assets": 2551.9,
       "equity": 954.7,
       "observations": {
-        "notes": "9M26 rev $1,118.5m (+23.7% YoY, 284.6 koz), EBIT $302.9m, D&A $60.8m -> Calc EBITDA $363.7m / Adj EBITDA $479.9m (42.9%), NPAT $35.5m. Pre-tax/WC OCF $411.3m reduced by $180.3m cash tax paid & $228.8m WC/stockpile build to $2.2m CFO; less $363.8m Kurmuk/mine capex = -$361.6m FCF (funded via $298.9m equity raise). Cash $379.1m vs $153.2m FV convertibles ($107.3m face) + $28.4m leases; Kurmuk commissioned Q3-26."
+        "notes": "9M26 rev $1,118.5m (+23.7% YoY, 284.6 koz), EBIT $302.9m, D&A $60.8m -> Calc EBITDA $363.7m / Adj EBITDA $479.9m (42.9%), NPAT $35.5m. Pre-tax/WC OCF $411.3m reduced by $180.3m cash tax paid & $228.8m WC/stockpile build to $2.2m CFO; less $363.8m Kurmuk/mine capex = -$361.6m FCF (funded via $298.9m equity raise). Cash $379.1m vs $153.2m FV convertibles ($107.3m face) + $28.4m leases; Kurmuk commissioned Q3-26. Note 8 Finance Costs: $21.5m expensed ($7.0m borrowings + $2.1m other + $32.7m stream finance + FX/accretion less $39.7m capitalized borrowing costs at 10.1%); $180.3m income tax paid."
       }
     }
   ],
@@ -166,7 +166,7 @@
     "debt_incurrence_covenant": "Full compliance on $50m RCF (undrawn; $379.1m cash vs $107.3m face convertibles).",
     "restricted_payments_covenant": "Advancing 2027 base dividend & up to 10% NCIB once Kurmuk ramps and collars roll off.",
     "change_of_control_put": "100%+ conversion/put protection on 8.75% 2028 Convertibles (Zijin Gold deal terminated Jul-26).",
-    "negative_pledge": "Convertibles unsecured; stream/prepay obligations ring-fenced to Kurmuk/Côte d'Ivoire deliveries."
+    "negative_pledge": "Convertibles unsecured; stream/prepay obligations ring-fenced to Kurmuk/C\u00f4te d'Ivoire deliveries."
   },
   "rcf_facility_liquidity": {
     "facility_name": "$50m Corporate Revolving Credit Facility & Unrestricted Cash",
@@ -211,16 +211,17 @@
     "negatives": [
       "Heavy $417.2m deferred stream/prepay liability ($175.3m current) creates non-cash revenue & physical gold delivery commitments.",
       "9M26 CFO fell to $2.2m due to $180.3m cash taxes paid and $228.8m VAT/stockpile working capital build.",
-      "Jurisdictional exposure to Mali (Sadiola), Côte d'Ivoire (Bonikro/Agbaou), and Ethiopia (Kurmuk), plus terminated Zijin M&A (Jul-26)."
+      "Jurisdictional exposure to Mali (Sadiola), C\u00f4te d'Ivoire (Bonikro/Agbaou), and Ethiopia (Kurmuk), plus terminated Zijin M&A (Jul-26)."
     ],
     "background": {
-      "business_overview": "African senior gold producer operating Sadiola (Mali), Côte d'Ivoire Complex (Bonikro/Agbaou), and Kurmuk (Ethiopia).",
+      "business_overview": "African senior gold producer operating Sadiola (Mali), C\u00f4te d'Ivoire Complex (Bonikro/Agbaou), and Kurmuk (Ethiopia).",
       "asset_perimeter": "$2.55bn total assets ($1.61bn PP&E/mining properties, $954.7m equity) at 30-Sep-26.",
       "ownership_governance": "NYSE/TSX-listed (AAUC); led by former Yamana Gold management team (Peter Marrone)."
     },
     "recent_drivers": [
       "9M26 revenue +23.7% YoY to $1,118.5m, Adj. EBITDA +52.2% YoY to $479.9m; Kurmuk commissioned and $298.9m equity raised.",
-      "Terminated Zijin Gold transaction in Jul-26; announced 2027 base dividend and 10% NCIB framework as FCF inflects."
+      "Terminated Zijin Gold transaction in Jul-26; announced 2027 base dividend and 10% NCIB framework as FCF inflects.",
+      "9M26 Capital Structure & Liquidity: Closed $298.9m equity raise with $379.1m unrestricted cash (+$15.5m restricted) vs $264.1m LT/ST borrowings; 9M26 CFO ($2.2m) absorbed $180.3m cash tax payments and $113.3m Kurmuk inventory build."
     ],
     "catalysts": [
       {
@@ -261,6 +262,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -0.69,
+      "ebitda": 186.2,
+      "fcf": -82.6,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "NR (8.75% Convertible Debentures due 2028 + Gold Stream)",
       "price": null,
       "ytm": null,

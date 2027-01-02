@@ -16,7 +16,7 @@
     "model_file": "Metinvest_Credit_Model.xlsx",
     "notion_id": "3df1d0ad68c681ff8aeff3d6ff934b3c",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Metinvest_Credit_Model.xlsx",
-    "last_updated": "2026-12-30",
+    "last_updated": "2027-01-02",
     "cognitive_credit_id": "metinvest",
     "cognitive_credit_url": "https://app.cognitivecredit.com/company/metinvest/description",
     "model_type": "corp",
@@ -1533,6 +1533,19 @@
       "ebitda": 957.0,
       "fcf": 252.0,
       "guidance_status": "Ahead of Target"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "CCC+ (S&P) / CCC- (Fitch)",
+      "price": 93.27,
+      "ytm": 14.98,
+      "spread_bp": 1022,
+      "net_leverage": 1.1,
+      "ebitda": 957.0,
+      "fcf": 252.0,
+      "guidance_status": "Ahead of Target"
     }
   ],
   "commodity_drivers": {
@@ -1708,6 +1721,13 @@
   },
   "historical_notes": [
     {
+      "date": "2027-01-02",
+      "title": "/run credit Draft (02-Jan-27) & UCC US Chapter 11 Filing (31-Dec-26 Euronext Dublin)",
+      "source": "Metinvest Euronext Dublin Filing (31-Dec-26) / pipeline/run.py (reports/metinvest.md)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Base case remains Oct-27 extension/exchange rather than cash par repayment ($332m notes vs $191m Jun-26 cash); reduce above 90c (~23% YTM) as UCC files US Chapter 11 (closing sale option), Zaporizhstal stays idle after six strikes ($500m/furnace restoration), and 07-Jan-27 Black Sea naval meeting approaches."
+    },
+    {
       "id": "metinvest-20261228",
       "date": "28-Dec-26",
       "title": "Year-End CEO Outlook: $3.5bn FY26 Revenue & H2 Operating Loss Warning",
@@ -1816,6 +1836,7 @@
       "ownership_governance": "SCM Group (Rinat Akhmetov) majority owner; Dutch holding B.V."
     },
     "recent_drivers": [
+      "02-Jan-27 /run credit & UCC Chapter 11 (31-Dec-26 Euronext Dublin): Initiated US Chapter 11 for subsidiary United Coal Company (UCC) after halting sale process, removing UCC disposal proceeds as a cash source for $332m Oct-27 notes ($191m Jun-26 cash); acting CEO estimates $500m per Zaporizhstal blast furnace restoration.",
       "Late-Dec-26 Operations Check: Pokrovske coking coal/Zaporizhstal import-coal logistics adjustment and European Kametsteel/Italian rerolling spreads remain key EBITDA cushions ahead of YE26 cash disclosure.",
       "Dec 22\u201323 CEO EU Trade & CBAM Warning: CEO Yuriy Ryzhenkov warned EU import quotas and CBAM carbon border charges threaten the survival of Ukrainian steel exports amid wartime power outages.",
       "FY26 Revenue Contraction & Liberty Galati Watch: Management flagged depressed FY26 revenue run-rate (~$3.5bn) and ongoing power deficit constraints.",

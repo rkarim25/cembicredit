@@ -281,6 +281,19 @@
       "ebitda": 2798.9,
       "fcf": 2878.7,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Ba2 Positive / zaAA+ (Moody's, FY26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 2798.9,
+      "fcf": 2878.7,
+      "guidance_status": "On Track"
     }
   ],
   "rcf_facility_liquidity": {

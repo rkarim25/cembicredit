@@ -107,7 +107,7 @@
       "notes": "Original R6.5bn Sep-24 bridge repaid down by R2.0bn to R4,531m at YE25; extended to 31-Mar-26 and managed post-90 One / Santam funding actions."
     },
     {
-      "tranche_name": "Sanlam Life Insurance Subordinated Bonds (SLI5–SLI11)",
+      "tranche_name": "Sanlam Life Insurance Subordinated Bonds (SLI5\u2013SLI11)",
       "instrument_type": "JSE Domestic DMTN Subordinated Bonds (Gtd. by Sanlam Ltd)",
       "currency": "ZAR",
       "amount_outstanding_usd_m": 342.0,
@@ -222,12 +222,12 @@
       {
         "date": "2027-03-05",
         "event": "FY2026 Annual Financial Statements & Cash Conversion Audit",
-        "impact": "Medium — checks 2H26 weather-claim normalization and Standard Bank bridge / JIBAR-ZARONIA rollover."
+        "impact": "Medium \u2014 checks 2H26 weather-claim normalization and Standard Bank bridge / JIBAR-ZARONIA rollover."
       },
       {
         "date": "2027-05-16",
         "event": "Sanlam R1.0bn 2032 Subordinated Callable FRN Optional Call Date",
-        "impact": "Low — routine DMTN tier-2 refinancing execution."
+        "impact": "Low \u2014 routine DMTN tier-2 refinancing execution."
       }
     ],
     "management_questions": [
@@ -240,6 +240,11 @@
         "question": "What normalized combined ratio is expected at Santam and Syndicate 1918 (R1.3bn GWP) after elevated 1H26 weather losses?",
         "relevance": "Drives cash dividend upstreaming from general insurance.",
         "conviction_trigger": "Santam underwriting margin returns comfortably inside 5%-10% target band."
+      },
+      {
+        "question": "What capital remittance & FX hedging strategy protects hard-currency HoldCo value across the SanlamAllianz Pan-African JV (Morocco, Egypt, Nigeria)?",
+        "relevance": "Quantifies emerging-market FX translational risk vs core South African cash generation.",
+        "conviction_trigger": "Annual SanlamAllianz & Santam cash dividends keep HoldCo Discretionary Capital in R1bn-R3bn band."
       }
     ]
   },
@@ -265,6 +270,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 0.0,
+      "ebitda": 25139.0,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "AA+(zaf) / zaAA+ HoldCo (Fitch/S&P); AAA(zaf) / zaAAA Sanlam Life & Santam (Stable, Oct-26)",
       "price": null,
       "ytm": null,

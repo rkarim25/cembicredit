@@ -183,7 +183,8 @@
     },
     "recent_drivers": [
       "FY26 audited results: revenue +114% to $1,156.5m, Adj. EBITDA +169% to $609.4m, strict FCF +$399.4m, net cash $185.7m.",
-      "Completed Emmerson Resources acquisition (Jun-26) & ASX secondary listing; signed JIBAR->ZARONIA addenda (Aug-26)."
+      "Completed Emmerson Resources acquisition (Jun-26) & ASX secondary listing; signed JIBAR->ZARONIA addenda (Aug-26).",
+      "H2-26 ASX Listing & ZARONIA Transition: Completed Emmerson Resources deal (Jun-26), dual-listed on ASX, transitioned facilities from JIBAR to ZARONIA (Aug-26), and held $185.7m net cash with $51.5m remaining PARS02/03 DMTNs."
     ],
     "catalysts": [
       {
@@ -224,6 +225,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": null,
+      "fcf": null,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "NR (JSE/LSE FTSE 250 / SA DMTN PARS02-03)",
       "price": null,
       "ytm": null,

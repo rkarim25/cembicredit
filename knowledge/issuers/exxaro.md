@@ -4,7 +4,7 @@ _Page created 30-Dec-26 from `database/issuers/exxaro.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: JSE: EXX / AA+(zaf) Stable National Scale (South African Energy & Minerals Transition Anchor).
 

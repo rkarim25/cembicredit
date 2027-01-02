@@ -4,7 +4,7 @@ _Page created 01-Jan-27 from `database/issuers/b2gold.json`. Dated, sourced fact
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: NR (Convertible Senior Notes $460m / RCF $800m).
 

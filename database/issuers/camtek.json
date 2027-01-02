@@ -1,0 +1,280 @@
+{
+  "metadata": {
+    "id": "camtek",
+    "name": "Camtek Ltd.",
+    "ticker": "CAMT",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "TMT / Semiconductors",
+    "type": "corporate",
+    "rating": "Unrated (0.00% Convertible Senior Notes due 2030, $500m Par)",
+    "tier": "IG",
+    "benchmark_bond": "Camtek 0.00% Convertible Senior Notes due 2030 ($500m Par Rule 144A)",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Camtek_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Camtek_Credit_Model.xlsx",
+    "last_updated": "2027-01-02",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Initiated 02-Jan-27 from Camtek FY2025 Form 20-F (KPMG Audited, 19-Mar-26) & Q3/9M 2026 Form 6-K (04-Nov-26, USD m).",
+    "notion_id": "4491d0ad-68c6-81f1-816f-d6aa3a739935"
+  },
+  "fcf_accounting_rule": "Strict Desk Formula: US GAAP CFO (after cash tax paid) minus Purchase of Fixed & Intangible Assets; zero cash coupon paid on 0.00% Convertible Senior Notes.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+      "revenue": 429.2,
+      "ebit": 108.1,
+      "da": 10.7,
+      "ebitda": 118.8,
+      "net_income": 118.5,
+      "cfo": 122.2,
+      "ocf": 122.2,
+      "capex": 10.4,
+      "cash_interest": 0.0,
+      "tax_expense": 10.5,
+      "fcf": 111.8,
+      "cash": 475.2,
+      "gross_debt": 197.9,
+      "net_debt": -277.3,
+      "net_leverage": -2.33,
+      "observations": {
+        "notes": "2024A audited US GAAP: Rev $429.2m, EBIT $108.1m, D&A $10.7m, Calc EBITDA $118.8m, NPAT $118.5m, CFO $122.2m, Capex $10.4m ($10.1m PPE + $0.3m intangibles), Cash interest paid $0.0m (0% 2026 converts; $22.7m cash interest received), Cash tax paid $10.5m, FCF $111.8m. YE24 total cash+deposits+mkt sec $475.2m ($126.2 cash + $231.0 ST dep + $26.0 LT dep + $117.9 mkt sec; ex-LT deposits $475.2m = $126.2+$231.0+$30.8+$87.1) -> strictly $501.2m incl $26.0m LT deposits; stored $475.2m excl LT deposits vs $197.9m 2026 converts."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Camtek Ltd. FY2025 Form 20-F (KPMG Audited US GAAP, USD m)",
+      "revenue": 496.1,
+      "gross_profit": 250.3,
+      "ebit": 128.2,
+      "da": 11.8,
+      "ebitda": 140.0,
+      "net_income": 50.7,
+      "cfo": 141.9,
+      "ocf": 141.9,
+      "capex": 14.8,
+      "cash_interest": 0.0,
+      "tax_expense": 14.5,
+      "fcf": 127.1,
+      "cash": 851.1,
+      "gross_debt": 519.8,
+      "net_debt": -331.3,
+      "net_leverage": -2.37,
+      "observations": {
+        "notes": "2025A audited US GAAP: Rev $496.1m, Gross Profit $250.3m, EBIT $128.2m, D&A $11.8m, Calc EBITDA $140.0m, GAAP NPAT $50.7m (depressed by $100.9m non-operating note extinguishment loss from retiring $167.1m of 2026 converts; Non-GAAP NPAT $159.0m), CFO $141.9m, Capex $14.8m ($14.4m PPE + $0.4m intangibles), Cash tax $14.5m ($27.4m interest received), FCF $127.1m. Cash+ST deposits+mkt sec $851.1m ($177.8+$411.5+$78.9+$182.9) vs $519.8m convertible debt = $331.3m net cash."
+      }
+    },
+    {
+      "period": "Q326",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Camtek Ltd. Q3 2026 Form 6-K (04-Nov-26, 3M ended 30-Sep-26, USD m)",
+      "revenue": 161.3,
+      "gross_profit": 80.6,
+      "ebit": 39.8,
+      "da": null,
+      "ebitda": null,
+      "net_income": 42.8,
+      "cfo": null,
+      "ocf": null,
+      "capex": null,
+      "cash_interest": 0.0,
+      "tax_expense": 4.1,
+      "fcf": null,
+      "cash": 877.1,
+      "gross_debt": 489.2,
+      "net_debt": -387.9,
+      "net_leverage": null,
+      "observations": {
+        "notes": "Q326 GAAP: Rev $161.3m (+28% YoY), Gross Profit $80.6m (50.0% GM), EBIT $39.8m (+25% YoY), Net income $42.8m (Non-GAAP $50.3m), Tax $4.1m; 6-K condensed PR presents IS & BS only."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Camtek Ltd. Q3/9M 2026 Form 6-K (04-Nov-26, 9M ended 30-Sep-26, USD m)",
+      "revenue": 416.2,
+      "gross_profit": 208.2,
+      "ebit": 94.3,
+      "da": null,
+      "ebitda": null,
+      "net_income": 97.8,
+      "cfo": null,
+      "ocf": null,
+      "capex": null,
+      "cash_interest": 0.0,
+      "tax_expense": 18.8,
+      "fcf": null,
+      "cash": 877.1,
+      "gross_debt": 489.2,
+      "net_debt": -387.9,
+      "net_leverage": null,
+      "observations": {
+        "notes": "9M26 GAAP (IS & BS; CF not included in quarterly 6-K): Rev $416.2m (+13.1% YoY), Gross Profit $208.2m (50.0%), EBIT $94.3m (Non-GAAP $114.6m), Net income $97.8m (Non-GAAP $125.0m), Tax $18.8m. 30-Sep-26 total Cash+deposits+mkt sec $877.1m ($280.6 cash + $256.0 ST dep + $69.9 ST mkt + $270.6 LT mkt) vs $489.2m LT convertible notes carrying = $387.9m net cash. Interim leverage n/m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "0.00% Convertible Senior Notes due 2030 ($500m Par, Rule 144A)",
+      "instrument_type": "Zero-Coupon Senior Unsecured Convertible Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 489.2,
+      "coupon": "0.00% Cash Coupon ($500m Par issued Sep-25; ~$486.5m net proceeds)",
+      "maturity": "2030-09",
+      "seniority": "Senior Unsecured Notes (Sole Funded Debt Tranche)",
+      "governing_law": "New York",
+      "notes": "30-Sep-26 carrying value $489.2m after retiring 2026 converts; covered 1.79x by $877.1m cash, deposits & marketable securities."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 489.2,
+    "total_outstanding_usd_m": 489.2,
+    "source": "Q3 2026 Balance Sheet (30-Sep-26): $489.2m carrying ($500m par 0.00% Convertible Notes due Sep-2030) with zero short-term or intermediate debt maturities."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 98.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 98.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 10.0,
+    "restructuring_framework": "Israeli Companies Law / US NY Law 144A Indenture",
+    "thesis": "Cash-rich asset-light AI semiconductor advanced-packaging inspection leader ($877.1m cash/deposits/mkt securities vs $489.2m zero-coupon 2030 convertible notes = $387.9m net cash, 1.79x cash-to-debt, zero debt maturities until Sep-2030) generating ~90%+ EBITDA-to-FCF conversion ($127.1m FY25 FCF on $140.0m EBITDA)."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Incurrence-light Rule 144A 0.00% convertible indenture with fundamental-change put & conversion protections; zero maintenance leverage covenants.",
+    "interest_coverage_ratio": "0.00% coupon ($0 cash interest paid FY24/FY25/9M26) vs $22.2m 9M26 net financial income earned on cash reserves.",
+    "negative_pledge": "Minimal secured debt capacity; Migdal HaEmek & German (FRT) operating assets are wholly unencumbered.",
+    "headroom": "Maximum headroom: $387.9m net cash plus ~$25m/yr net financial income and >$100m annual asset-light FCF."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Camtek Treasury Liquidity Pool (Cash, ST Deposits & Marketable Securities)",
+    "total_committed_capacity_usd_m": 877.1,
+    "drawn_amount_usd_m": 0.0,
+    "undrawn_available_usd_m": 877.1,
+    "drawn_margin": "n/a (0.00% Coupon Converts Only)",
+    "undrawn_commitment_fee": "n/a",
+    "maturity": "2030-09 (Notes Maturity)",
+    "syndicate_banks": "Self-Funded Treasury + Rule 144A Syndicate",
+    "rcf_financial_covenants": "$877.1m total cash, bank deposits & marketable securities covers total funded debt ($489.2m carrying) 1.79x.",
+    "data_quality": "Filings-Backed (FY25 Form 20-F & 3Q26 Form 6-K)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "HBM / Chiplet Advanced Packaging Metrology Momentum",
+      "management_target": "Expanding high-margin AI/HBM/CoWoS inspection systems & German FRT integration across Asia-Pacific OSATs/IDMs",
+      "current_runrate": "9M26 Rev $416.2m (Q3 accelerated to $161.3m, +28% YoY), 50.0% GAAP gross margin, 9M26 NPAT $97.8m",
+      "tracking_status": "Outperforming (Q3 Revenue Acceleration & Record Net Cash)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-18",
+    "period_reporting": "FY 2026 Audited Results & Full-Year CF / Backlog Update",
+    "confirmation_status": "Estimated (Mid-February Annual 6-K Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-02",
+    "verdict": {
+      "stance": "Overweight / Zero-Coupon Fortress Net Cash Credit ($388m Net Cash; 0% 2030 Converts)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Camtek exhibits an exceptionally defensive bondholder profile: $877.1m cash, deposits & marketable securities stand against $489.2m of 0.00% Convertible Notes due Sep-2030 ($387.9m net cash, 1.79x gross debt cash cover), generating net interest income ($22.2m 9M26) and asset-light cash conversion (~90% EBITDA-to-FCF). Accelerating AI/HBM inspection demand lifted Q326 revenue +28% YoY to $161.3m at a 50.0% GAAP gross margin."
+    },
+    "positives": [
+      "$387.9m net cash ($877.1m cash/deposits/mkt securities vs $489.2m 0% Sep-2030 converts) with zero maturities before 2030 and zero cash coupon burden.",
+      "Asset-light high-margin model: 50.0% GAAP gross margin, 26% FY25 GAAP EBIT margin, and $127.1m FY25 FCF on just $14.8m capex (3% of sales).",
+      "Secular tailwinds in AI high-bandwidth memory (HBM) and chiplet advanced-packaging metrology driving Q326 revenue up +28% YoY to $161.3m."
+    ],
+    "negatives": [
+      "Customer & geographic concentration in Asia-Pacific/OSAT semiconductor packaging capex cycles (China, Taiwan, Korea).",
+      "M&A deployment risk as cash reserves ($877m) incentivize bolt-on metrology deals ($38.4m goodwill/intangibles added in 2026).",
+      "Migdal HaEmek manufacturing concentration exposes physical supply chains to regional Israel escalation risk."
+    ],
+    "background": {
+      "operational_perimeter": "Israeli precision inspection and metrology equipment provider for advanced semiconductor packaging (HBM, Chiplets/2.5D/3D IC, compound semi, CMOS), augmented by German subsidiary FRT.",
+      "ownership_and_parentage": "Dual-listed public company (NASDAQ/TASE: CAMT); Priortech holds strategic minority stake."
+    },
+    "recent_drivers": [
+      "Q3/9M26 6-K (04-Nov-26): 9M26 revenue $416.2m (+13.1% YoY; Q3 surged to $161.3m, +28% YoY), GAAP EBIT $94.3m (22.7% margin), NPAT $97.8m (Non-GAAP $125.0m).",
+      "Liquidity Expansion: Cash, deposits & marketable securities climbed to $877.1m (vs $851.1m YE25 and $489.2m LT converts), yielding $22.2m 9M26 net financial income.",
+      "2025 Liability Management: Issued $500m 0.00% Convertible Notes due Sep-2030 and repurchased $167.1m of 2026 converts, pushing all principal risk beyond 2030."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-18",
+        "event": "Q4/FY26 Full-Year Results & 2026 Full Cash Flow Statement",
+        "impact": "Medium — confirms FY26 full-year FCF generation above $130m+."
+      },
+      {
+        "date": "2027-03-20",
+        "event": "FY2026 Form 20-F Release (HBM/OSAT Order Visibility & Capex Plan)",
+        "impact": "Low — validates geographic mix and cash/deposit deployment."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "How is the $877.1m liquidity pool prioritized between strategic metrology M&A vs potential buybacks/repayment ahead of Sep-2030?",
+        "relevance": "Tracks whether fortress net cash remains ear-marked for bondholder protection.",
+        "conviction_trigger": "Unencumbered cash+mkt securities remain >1.4x gross debt ($700m+)."
+      },
+      {
+        "question": "What share of 9M26 $416.2m revenue stems from AI/HBM vs legacy mobile/automotive packaging?",
+        "relevance": "Quantifies cyclicality against semiconductor capex pauses.",
+        "conviction_trigger": "HBM/chiplet pipeline exceeds 65% of backlog into 2027."
+      },
+      {
+        "question": "Can gross margins expand back toward 51%-52% GAAP once Q326 facility restructuring ($1.1m) & acquisition amortization roll off?",
+        "relevance": "Tests incremental EBIT conversion.",
+        "conviction_trigger": "GAAP operating margin holds >=24% through 2027."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "Coverage Initiation: Camtek Ltd. (FY25 Form 20-F & Q3/9M26 Form 6-K)",
+      "source": "Camtek FY2025 Form 20-F & Q3 2026 Form 6-K (04-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated credit coverage: 2025A Rev $496.1m / Calc EBITDA $140.0m / FCF $127.1m -> 9M26 Rev $416.2m (Q3 $161.3m, +28% YoY) / Cash+Deposits+Mkt Sec $877.1m / Gross Debt $489.2m 0% Sep-2030 converts ($387.9m net cash)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Unrated (0.00% Convertible Senior Notes due 2030, $500m Par)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -2.33,
+      "ebitda": 118.8,
+      "fcf": 111.8,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "camtek",
+      "sector": "TMT / Semiconductors",
+      "topic": "Zero-Coupon 2030 Converts Covered 1.79x by Cash & Deposits",
+      "source": "Camtek 20-F & Q3 2026 Form 6-K (04-Nov-26)",
+      "note": "9M26 Rev $416.2m (Q3 $161.3m, +28% YoY), cash+deposits+mkt sec $877.1m vs $489.2m 0% Sep-2030 convertible notes ($387.9m net cash)."
+    }
+  ]
+}

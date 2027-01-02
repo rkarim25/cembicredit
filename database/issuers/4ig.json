@@ -370,6 +370,19 @@
       "ebitda": 231055.0,
       "fcf": 102223.0,
       "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Ba3 / Proposed Ba1 Int'l Notes (Moody's)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": null,
+      "ebitda": 231055.0,
+      "fcf": 102223.0,
+      "guidance_status": "On Track"
     }
   ]
 }

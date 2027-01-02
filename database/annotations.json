@@ -1449,6 +1449,13 @@
     "note": "9M26 assets KWD 9.4bn, deposits KWD 5.5bn (+6%), loans KWD 5.1bn (+8%), NPAT KWD 22m (Turkey IAS 29 drag), CoR 50bp. $500m 2.75% T2 Dec-31 (XS2265369491) & $500m 5.7492% Perp AT1 (XS2019231823)."
   },
   {
+    "issuer_id": "camtek",
+    "sector": "TMT / Semiconductors",
+    "topic": "Zero-Coupon 2030 Converts Covered 1.79x by Cash & Deposits",
+    "source": "Camtek 20-F & Q3 2026 Form 6-K (04-Nov-26)",
+    "note": "9M26 Rev $416.2m (Q3 $161.3m, +28% YoY), cash+deposits+mkt sec $877.1m vs $489.2m 0% Sep-2030 convertible notes ($387.9m net cash)."
+  },
+  {
     "issuer_id": "canpack",
     "issuer_name": "CANPACK Group, Inc. (CANPACK S.A.)",
     "sector": "Industrials",
@@ -1877,6 +1884,13 @@
     "topic": "SA Infrastructure DFI Outperformance",
     "source": "DBSA FY26 Annual Report",
     "note": "FY26 net profit rose 47% to ZAR 7.8bn with 20.3% cost-to-income and clean audit."
+  },
+  {
+    "issuer_id": "delek_group",
+    "sector": "Oil & Gas",
+    "topic": "HoldCo Senior Unsecured Series M/MA/MB & Sum-of-Parts Coverage",
+    "source": "Delek Group Q3 2026 TASE Filing (17-Nov-26)",
+    "note": "ILS 4,747m HoldCo bonds with zero maturities until Dec-2028, ILS 880m cash + ILS 500m RCF, 3.1x 9M26 dividend interest cover, backed by NewMed, 50.7% Ithaca, and 40.4% Isracard."
   },
   {
     "issuer_id": "denizbank",
@@ -4701,6 +4715,13 @@
     "note": "Contracted multi-year revenue backlog exceeding 6-8x annual revenues guarantees high earnings visibility and predictable debt service capacity."
   },
   {
+    "issuer_id": "opc_energy",
+    "sector": "Utilities",
+    "topic": "9M26 Consolidation & 31-Dec-26 Project Shay Hyperscaler Deal",
+    "source": "Kenon 6-K EX-99.1/99.2 (09-Nov-26) & EX-99.1 (31-Dec-26)",
+    "note": "9M26 Rev $1,271m, Prop. Adj EBITDA $492m, unrestricted cash $1,418m vs $3,243m gross debt (A1.il Positive). Project Shay 2.1 GW secured ~$265m/yr IG hyperscaler capacity deal."
+  },
+  {
     "issuer_id": "oq",
     "sector": "Energy",
     "topic": "FY25 Results: EBITDA +23% ($3.5B) & BBB- Stable",
@@ -6184,6 +6205,13 @@
     "note": "9M26 rev $21.42bn (+20.2% YoY), EBITDAR $3.78bn (17.6%, -6.2pp), net debt ~$9.7bn (2.2x vs 1.6x FY25) after $4.6bn 9M capex."
   },
   {
+    "issuer_id": "tower_semiconductor",
+    "sector": "TMT / Semiconductors",
+    "topic": "Net Cash Fortress & AI SiPho Growth Inflection",
+    "source": "Tower Semi 20-F & Q3 2026 Form 6-K (02-Nov-26)",
+    "note": "$1,472.9m cash/ST deposits vs $153.7m debt ($1.32bn net cash); Q326 Rev $526m (+33% YoY), Q426 guidance $600m with SiPho hitting $1.1bn annualized run-rate."
+  },
+  {
     "issuer_id": "transnet",
     "sector": "Transportation",
     "topic": "18-Dec-26 Port Force Majeure Lifted",
@@ -6758,6 +6786,13 @@
     "topic": "FY26 Guidance ($540m Consolidated EBITDA, ~4.4x Leverage)",
     "source": "WE Soda IR / Fitch (2026)",
     "note": "FY25 proforma EBITDA ~$710m (3.3x), FY26G ~$540m (~4.4x); US92107P7722 9.50% Oct-28 & 9.375% 2031."
+  },
+  {
+    "issuer_id": "wix_com",
+    "sector": "TMT / Software",
+    "topic": "Re-Levering Tender ($1.62bn) & 0% 2030 Converts Coverage",
+    "source": "Wix.com Q3 2026 Form 6-K (10-Nov-26)",
+    "note": "9M26 net debt $584.2m after $1.62bn buyback tender, $500.1m current bank loan, and $1.15bn 0% Sep-2030 converts against $1,045.5m cash & marketable securities."
   },
   {
     "issuer_id": "wizz_air",

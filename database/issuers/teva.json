@@ -16,7 +16,7 @@
     "model_file": "Teva_Pharmaceutical_Credit_Model.xlsx",
     "notion_id": "4261d0ad-68c6-8119-9b78-c7144efee57d",
     "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Teva_Pharmaceutical_Credit_Model.xlsx",
-    "last_updated": "2027-01-01",
+    "last_updated": "2027-01-02",
     "model_type": "corp",
     "fcf_2024a": 2068.0,
     "net_leverage_2024a": 3.11,
@@ -100,7 +100,10 @@
       "net_profit": 234.0,
       "cash": 4085.0,
       "gross_debt": 16718.0,
-      "net_debt": 12633.0
+      "net_debt": 12633.0,
+      "da": 245.0,
+      "ocf": 241.0,
+      "net_income": 234.0
     },
     {
       "period": "9M26",
@@ -743,6 +746,19 @@
       "date": "2027-01-01",
       "period_name": "2027-01-01",
       "timestamp": "2027-01-01T05:19:53.940122",
+      "rating": "Baa3 / BBB- / BBB-",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": 3.11,
+      "ebitda": 4600.0,
+      "fcf": 2068.0,
+      "guidance_status": "On Track"
+    },
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
       "rating": "Baa3 / BBB- / BBB-",
       "price": null,
       "ytm": null,

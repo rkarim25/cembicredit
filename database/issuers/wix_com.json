@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "id": "wix_com",
+    "name": "Wix.com Ltd.",
+    "ticker": "WIX",
+    "country": "Israel",
+    "region": "Middle East",
+    "sector": "TMT / Software",
+    "type": "corporate",
+    "rating": "Unrated (2030 0.00% Convertible Senior Notes & $500m Bank Hapoalim Credit Facility)",
+    "tier": "HY",
+    "benchmark_bond": "WIX 0.00% Convertible Senior Notes due 2030 ($1,150m Par, Sep-30) & $500m Bank Facility",
+    "price": null,
+    "ytm": null,
+    "spread_bp": null,
+    "model_file": "Wix_Credit_Model.xlsx",
+    "github_model_url": "https://raw.githubusercontent.com/rkarim25/cembicredit/main/models/Wix_Credit_Model.xlsx",
+    "last_updated": "2027-01-02",
+    "model_type": "corporate",
+    "financials_currency": "USD",
+    "provenance": "Initiated 02-Jan-27 from Wix.com FY2025 Form 20-F & Q3/9M 2026 Form 6-K EX-99.1 (10-Nov-26, USD m).",
+    "notion_id": "4491d0ad-68c6-81cc-b03e-ddd46bfdc35b"
+  },
+  "fcf_accounting_rule": "Strict Desk Formula: US GAAP CFO (after cash taxes paid) minus Capital Expenditures (PP&E & capitalized software/equipment); note 9M26 cash conversion reflects Front-loaded Base44 AI marketing & buyback/restructuring items.",
+  "financials_multi_year": [
+    {
+      "period": "2024A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Wix.com FY2025 Form 20-F (2024 Comparative Audited US GAAP, USD m)",
+      "revenue": 1760.7,
+      "ebit": 100.1,
+      "da": 31.1,
+      "ebitda": 131.2,
+      "net_income": 138.3,
+      "cfo": 497.4,
+      "ocf": 497.4,
+      "capex": 19.3,
+      "cash_interest": null,
+      "tax_expense": 11.3,
+      "fcf": 478.1,
+      "cash": 1112.5,
+      "gross_debt": 572.9,
+      "net_debt": -539.6,
+      "net_leverage": -4.11,
+      "observations": {
+        "notes": "2024A audited US GAAP: Rev $1,760.7m, EBIT $100.1m, D&A $31.1m (25.2+5.9), Calc EBITDA $131.2m, NPAT $138.3m, CFO $497.4m, Capex $19.3m (17.8+1.5), Cash tax paid $11.3m, FCF $478.1m. YE24 Cash+ST dep+mkt sec $1,112.5m vs $572.9m 2025 convertible notes = $539.6m net cash."
+      }
+    },
+    {
+      "period": "2025A",
+      "is_audited": true,
+      "currency": "USD",
+      "source": "Wix.com FY2025 Form 20-F (Audited US GAAP, USD m)",
+      "revenue": 1993.0,
+      "ebit": 1.8,
+      "da": 31.5,
+      "ebitda": 33.3,
+      "net_income": 50.6,
+      "cfo": 582.9,
+      "ocf": 582.9,
+      "capex": 9.9,
+      "cash_interest": null,
+      "tax_expense": 3.6,
+      "fcf": 573.0,
+      "cash": 1654.7,
+      "gross_debt": 1125.8,
+      "net_debt": -528.9,
+      "net_leverage": -15.88,
+      "observations": {
+        "notes": "2025A audited US GAAP: Rev $1,993.0m, EBIT $1.8m (weighed by Base44 acquisition/AI R&D & S&M ramp), D&A $31.5m, Calc EBITDA $33.3m (CFO boosted by upfront deferred revenue growth & SBC), NPAT $50.6m, CFO $582.9m, Capex $9.9m, Cash tax paid $3.6m, FCF $573.0m. Issued $1,150m 0.00% 2030 convertible notes in Sep-25 & retired $575m 2025 notes; YE25 total cash/deposits/mkt sec $1,654.7m vs $1,125.8m converts carrying = $528.9m net cash."
+      }
+    },
+    {
+      "period": "9M26",
+      "is_audited": false,
+      "currency": "USD",
+      "source": "Wix.com Q3/9M 2026 Form 6-K EX-99.1 (10-Nov-26, period ended 30-Sep-26, USD m)",
+      "revenue": 1674.4,
+      "ebit": -144.9,
+      "da": 24.0,
+      "ebitda": -120.9,
+      "net_income": -147.5,
+      "cfo": 212.4,
+      "ocf": 212.4,
+      "capex": 10.3,
+      "cash_interest": null,
+      "tax_expense": null,
+      "fcf": 202.1,
+      "cash": 1045.5,
+      "gross_debt": 1629.7,
+      "net_debt": 584.2,
+      "net_leverage": null,
+      "observations": {
+        "notes": "9M26 GAAP: Rev $1,674.4m (+13% Q3 YoY to $570m; Base44 nearing $250m ARR), EBIT -$144.9m (reflecting Base44 marketing/compute & restructuring), D&A $24.0m (17.9+6.1), Calc EBITDA -$120.9m, NPAT -$147.5m, CFO $212.4m (Q3 FCF $74.5m / $99.6m ex-restructuring), Capex $10.3m (9.5+0.8), FCF +$202.1m. Pivoted to net debt $584.2m ($1,045.5m cash+deposits+mkt sec vs $1,629.7m debt = $1,129.6m 0% 2030 converts + $500.1m current Bank Hapoalim credit facility) after $1,623.4m share tender offer partially funded by $500m bank debt & $260m private placement. Interim leverage n/m."
+      }
+    }
+  ],
+  "capital_structure_tranches": [
+    {
+      "tranche_name": "Bank Credit Facility Loan (March 2026 Tender Offer Facility)",
+      "instrument_type": "Senior Bank Credit Facility (Current Liability)",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 500.1,
+      "coupon": "Floating Bank Spread",
+      "maturity": "2027 (Current Liability at 30-Sep-26)",
+      "seniority": "Senior Unsecured / Pari Passu (Structurally Above/Shorter Than 2030 Converts)",
+      "governing_law": "Israel / New York",
+      "notes": "$500.1m carrying value under current liabilities at 30-Sep-26 drawn to help fund the $1.62bn share tender offer; carries 2.0x Bank Debt / FCF covenant ratio."
+    },
+    {
+      "tranche_name": "0.00% Convertible Senior Notes due 2030 ($1,150m Par, Capped Call Protected)",
+      "instrument_type": "Zero-Coupon Senior Unsecured Convertible Notes",
+      "currency": "USD",
+      "amount_outstanding_usd_m": 1129.6,
+      "coupon": "0.00% Cash Coupon (Sep-25 Issue, ~$71.9m Capped Call)",
+      "maturity": "2030-09",
+      "seniority": "Senior Unsecured Convertible Notes",
+      "governing_law": "New York",
+      "notes": "$1,150.0m principal ($1,129.6m carrying at 30-Sep-26); zero cash interest burden; $783.8m current deferred revenue supports negative working capital model."
+    }
+  ],
+  "debt_maturities": {
+    "2026": 0.0,
+    "2027": 500.1,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030_plus": 1129.6,
+    "total_outstanding_usd_m": 1629.7,
+    "source": "Q3 2026 Balance Sheet (30-Sep-26): $500.1m current credit facility + $1,129.6m LT 0.00% Convertible Notes due Sep-2030."
+  },
+  "recovery_analysis": {
+    "distressed_floor_px": 88.0,
+    "base_case_px": 100.0,
+    "recovery_floor_pct": 88.0,
+    "recovery_base_pct": 100.0,
+    "implied_stress_ev_multiple": 10.0,
+    "restructuring_framework": "Israeli Companies Law / US 144A NY Law Convertible Indenture",
+    "thesis": "SaaS subscription cash-collection model ($1.67bn 9M26 rev, ~69% non-GAAP gross margin, $783.8m upfront deferred revenue) with $1,045.5m cash & marketable securities vs $500.1m short-term bank loan and $1,129.6m zero-coupon 2030 converts. Near-term GAAP EBIT deficit (-$144.9m) and pivot to $584.2m net debt reflect aggressive $1.62bn buyback tender offer + Base44 AI investment rather than core churn, creating a key watch on Hapoalim facility refinancing and GAAP FCF rebound."
+  },
+  "covenant_analysis": {
+    "leverage_covenant": "Bank credit facility incorporates a 2.0x Bank Debt / FCF maintenance cap alongside minimum liquidity cushions; 0% 2030 converts carry standard conversion/fundamental-change protections.",
+    "interest_coverage_ratio": "0.00% interest on $1,150m converts leaves interest cash burden solely on the $500m bank facility, comfortably covered by $1,045.5m cash/securities (~$30m+/yr interest income earned).",
+    "negative_pledge": "Standard unsecured convertible negative-lien carveouts and bank facility restrictions.",
+    "headroom": "Tightening watch: 9M26 FCF fell to $202.1m ($280m+ LTM est.) against $500.1m bank debt (~1.8x), leaving thin cushion against 2.0x cap until Base44 margin scales >60% and restructuring costs roll off."
+  },
+  "rcf_facility_liquidity": {
+    "facility_name": "Wix Cash, Deposits & Marketable Securities vs $500m Bank Loan",
+    "total_committed_capacity_usd_m": 1045.5,
+    "drawn_amount_usd_m": 500.1,
+    "undrawn_available_usd_m": 545.4,
+    "drawn_margin": "Bank Floating Spread on $500m Loan",
+    "undrawn_commitment_fee": "n/a (Cash/Securities Reserves)",
+    "maturity": "2027 (Bank Loan) / Cash On-Demand",
+    "syndicate_banks": "Bank Hapoalim & Tier-1 Convertible Bookrunners",
+    "rcf_financial_covenants": "30-Sep-26 $1,045.5m cash & marketable securities ($703.4m cash + $10.0m ST deposits + $332.0m mkt sec) covers 2.09x the $500.1m current bank loan.",
+    "data_quality": "Filings-Backed (FY25 Form 20-F & 3Q26 Form 6-K)"
+  },
+  "management_guidance_tracker": [
+    {
+      "guidance_metric": "Base44 ARR & Gross Margin Inflection vs FCF Normalization",
+      "management_target": "Base44 nearing $250m ARR with Q426 non-GAAP gross margin improving >60% (from ~0% Q1 -> 58% Q3) and Q3 ex-restructuring FCF $99.6m (17% margin)",
+      "current_runrate": "9M26 Rev $1,674.4m, Q3 Rev $570m (+13% YoY), 9M26 FCF $202.1m",
+      "tracking_status": "Mixed / Watch (Strong Base44 ARR vs $1.62bn Tender Leverage Pivot)"
+    }
+  ],
+  "next_earnings_release": {
+    "scheduled_date": "2027-02-19",
+    "period_reporting": "FY 2026 Audited Results & 2027 FCF / Bank Loan Refi Plan",
+    "confirmation_status": "Estimated (Late-February Annual Cycle)"
+  },
+  "credit_view": {
+    "last_updated": "2027-01-02",
+    "verdict": {
+      "stance": "Neutral / High-Liquidity SaaS Pivoting to Net Debt ($584m Net Debt After $1.62bn Tender)",
+      "target_price": null,
+      "current_price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "summary": "Wix intentionally re-levered from -$529m net cash (YE25) to $584.2m net debt (Sep-26) by executing a $1,623.4m share tender offer funded with $1,045m balance sheet liquidity drawdown, $500m current bank borrowing, and $260m private equity/warrants. While $1,045.5m cash & securities easily cover the 2027 $500m bank loan and $1.15bn 2030 converts pay 0% cash interest, GAAP operating losses (-$144.9m 9M26) and heavy Base44 AI compute/marketing spend compress headroom on the 2.0x Bank Debt/FCF threshold."
+    },
+    "positives": [
+      "$1,045.5m cash, deposits, and marketable securities at 30-Sep-26 cover the entire $500.1m current bank loan 2.09x while $1,150m 2030 converts pay 0.00% cash interest.",
+      "Resilient subscription flywheel ($783.8m current deferred revenue, Q3 revenue +13% YoY to $570m) amplified by Base44 reaching ~$250m ARR with gross margin expanding from ~0% Q1 to 58% Q3.",
+      "Capex-light software model ($10.3m 9M26 capex = 0.6% of revenue) restores high cash conversion once restructuring & Base44 launch marketing moderate."
+    ],
+    "negatives": [
+      "Aggressive financial policy pivot: $1,623.4m tender offer flipped Wix from $528.9m net cash (YE25) to $584.2m net debt (9M26) with a $500.1m current bank maturity.",
+      "GAAP EBIT swung to -$144.9m in 9M26 (from +$100.1m FY24) and 9M26 FCF fell to $202.1m (vs $573.0m FY25) amid AI inference costs, marketing front-loading, and restructuring.",
+      "Tightening cushion on bank facility ~2.0x Bank Debt / FCF covenant ratio if Base44 compute/S&M keeps FCF below $250m/yr."
+    ],
+    "background": {
+      "operational_perimeter": "Global SaaS web creation, e-commerce, payments (Wix Payments/POS), Studio professional agency platform, and Base44 AI app-generation platform serving SMBs and agencies globally from Tel Aviv HQ.",
+      "ownership_and_parentage": "NASDAQ-listed (WIX); widely held after $1.62bn 2026 share tender & $260m private placement."
+    },
+    "recent_drivers": [
+      "9M26 6-K (10-Nov-26): Revenue $1,674.4m (Q3 $570m, +13% YoY), Base44 nearing $250m ARR (58% non-GAAP GM), but GAAP EBIT -$144.9m and FCF compressed to $202.1m.",
+      "Capital Structure Shift: Executed $1,623.4m share tender offer in 2026 funded via cash drawdown, $500.1m short-term bank loan, and $260m private equity/warrant raise, lifting gross debt to $1,629.7m.",
+      "Launched Studio Two AI agency platform & proprietary Base 1 model lifting Base44 2H26 gross margin trajectory >60%."
+    ],
+    "catalysts": [
+      {
+        "date": "2027-02-19",
+        "event": "Q4/FY26 Results & Bank Hapoalim $500m Facility Paydown / Term-Out Update",
+        "impact": "High — tests whether FCF rebounds toward $400m+ and clarifies $500.1m current facility refinancing."
+      },
+      {
+        "date": "2027-05-15",
+        "event": "Q1 2027 Deferred Revenue Seasonality & Base44 Cohort Retention Readout",
+        "impact": "Medium — confirms annual subscription cash collection bounce without recurring restructuring drag."
+      }
+    ],
+    "management_questions": [
+      {
+        "question": "What portion of the $500.1m current bank credit facility will be repaid out of $1,045.5m existing cash/securities vs refinanced into a multi-year term loan?",
+        "relevance": "Eliminates 2027 current debt refinancing wall and covenant sensitivity.",
+        "conviction_trigger": "Cash paydown of >=$250m or 3Y+ term extension with >2.5x FCF headroom."
+      },
+      {
+        "question": "Excluding one-time restructuring and Base44 customer-acquisition spikes, what steady-state GAAP FCF margin does Wix target in FY27?",
+        "relevance": "Re-anchors deleveraging capacity ahead of the $1.15bn Sep-2030 convertible maturity.",
+        "conviction_trigger": "Normalized FCF recovers >=$450m/yr (>20% margin)."
+      },
+      {
+        "question": "Will management halt additional debt-funded share buybacks until net cash is rebuilt or Bank Debt/FCF drops comfortably below 1.0x?",
+        "relevance": "Assesses financial policy predictability for 2030 bondholders.",
+        "conviction_trigger": "Buybacks strictly gated below free cash flow generation."
+      }
+    ]
+  },
+  "historical_notes": [
+    {
+      "date": "2027-01-02",
+      "title": "Coverage Initiation: Wix.com Ltd. (FY25 Form 20-F & 3Q/9M26 Form 6-K)",
+      "source": "Wix.com FY2025 Form 20-F & Q3 2026 Form 6-K (10-Nov-26)",
+      "status": "Archived / Previous Note Run",
+      "summary": "Initiated credit coverage: 2025A Rev $1,993.0m / FCF $573.0m / Net Cash $528.9m -> 9M26 Rev $1,674.4m / GAAP EBIT -$144.9m / FCF $202.1m / Net Debt $584.2m ($1,045.5m cash+mkt sec vs $500.1m bank facility + $1,129.6m 0% 2030 converts)."
+    }
+  ],
+  "market_history": [
+    {
+      "date": "2027-01-02",
+      "period_name": "2027-01-02",
+      "timestamp": "2027-01-02T05:22:21.990997",
+      "rating": "Unrated (2030 0.00% Convertible Senior Notes & $500m Bank Hapoalim Credit Facility)",
+      "price": null,
+      "ytm": null,
+      "spread_bp": null,
+      "net_leverage": -4.11,
+      "ebitda": 131.2,
+      "fcf": 478.1,
+      "guidance_status": "On Track"
+    }
+  ],
+  "annotations": [
+    {
+      "issuer_id": "wix_com",
+      "sector": "TMT / Software",
+      "topic": "Re-Levering Tender ($1.62bn) & 0% 2030 Converts Coverage",
+      "source": "Wix.com Q3 2026 Form 6-K (10-Nov-26)",
+      "note": "9M26 net debt $584.2m after $1.62bn buyback tender, $500.1m current bank loan, and $1.15bn 0% Sep-2030 converts against $1,045.5m cash & marketable securities."
+    }
+  ]
+}

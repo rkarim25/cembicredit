@@ -4,7 +4,7 @@ _Page created 25-Dec-26 from `database/issuers/omniyat.json`. Dated, sourced fac
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: Ba3 Stable (Moody's) / B+ Stable (S&P).
 

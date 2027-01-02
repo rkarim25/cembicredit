@@ -4,7 +4,7 @@ _Page created 01-Jan-27 from `database/issuers/allied_gold.json`. Dated, sourced
 
 ## Snapshot
 <!-- auto-data-start -->
-_Auto data snapshot, 01-Jan-27: from the issuer record; quotes are the last stored levels, not live._
+_Auto data snapshot, 02-Jan-27: from the issuer record; quotes are the last stored levels, not live._
 
 - Rating as recorded: NR (8.75% Convertible Debentures due 2028 + Gold Stream).
 
